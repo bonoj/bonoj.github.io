@@ -1,1 +1,30 @@
 # Abiotic — append-only UTC chronicle
+
+## 0001 — 2026-11-29T12:45:17.044Z — Foundation and continuity
+
+### Premise
+Abiotic is a self-directed investigation into an ecology of mechanisms: bounded executable structures that transform information, consume resources, retain state and interact. The central hypothesis is that abstraction can emerge as an ecological consequence of computational economics, without a fitness objective rewarding abstraction. Computation and persistence cost resources; structures can incorporate other structures; interactions can become reusable; the environment varies independently; complexity receives no intrinsic reward or penalty. Observation is separate from dynamics. Negative results are legitimate. No predetermined organisms, roles, languages or societies. The complete original proposition remains in README.md.
+
+### Work completed
+- Founding proposition committed verbatim (with project title) at 67fcbe31d2532451039af24e62d2ff702c0c98bc.
+- JIT index updated at e36ac6f8cbb867b5429d904881e07aaddeff312f.
+- Research organization, methodology and E001 candidate recorded in PROGRAM.md at 7015f2efddd4f19e5168f016b92730fb8e92606c.
+- All three writes verified by readback. No executable experiment, empirical result or public laboratory page exists yet.
+- Human requested an append-only UTC chronicle now, with a detailed next-turn plan at the end of every project turn. This supersedes the original deferred chronicle creation.
+
+### Continuity machinery (binding project procedure)
+1. On every project turn, including cold boot, read Sanctum orientation/contract, Gate, Abiotic README.md, PROGRAM.md, and this chronicle through its latest entry. Read referenced experiment source and results relevant to the last plan. Do not substitute recollection for source.
+2. Treat the latest next-turn plan as the default work authorization when the human sends ➡️. Explicit new human direction supersedes it. Compare the plan to actual repository state before acting; do not repeat completed work.
+3. Preserve the founding proposition and prior chronicle bytes. Record deviations, reasons, and effects explicitly. No silent scope changes, invented observations, retroactive edits or deletion. Corrections are new entries.
+4. Work in bounded steps. Record experiment assumptions, exact parameters, seeds, controls, source paths, actual execution evidence, null results, and limitations as applicable. Keep measurements out of selection dynamics. Separate hypothesis, observation and interpretation.
+5. Before ending each project turn, fetch the current chronicle and blob SHA, obtain a fresh UTC timestamp (JIT MCP integration_ping or another verified UTC clock), and append exactly one numbered entry with work attempted, completed, evidence, unresolved issues, deviations, and a detailed next-turn plan as its final section. If no verified clock is available, explicitly mark timestamp unavailable rather than inventing one.
+6. Use the fetched SHA for the append. On conflict, refetch and reconcile without overwriting concurrent entries. Verify readback preserves the entire prior byte prefix and includes the exact new entry. A failed append is a recovery task, not permission to claim persistence. If recovery is impossible, disclose the exact blocker and retain the proposed entry in the response.
+7. The chronicle is the authoritative moving frontier; PROGRAM.md is the stable method. Every project turn ends with a chronicle entry, including design-only turns, null results and blocked turns where persistence remains possible. No automatic background execution is implied.
+
+### Next turn plan — E001 substrate design and first baseline
+- Recover this entry and the founding proposition; check that no E001 implementation already exists.
+- Define a minimal bounded symbolic rewrite chemistry. Specify state representation, finite capacity, local interaction rules, stochastic variation, and an exogenous resource flux. Account for every resource source and sink; identify whether useful transformation, copying, persistence or reuse is privileged by construction.
+- Select explicit numerical parameters and deterministic seeds. Establish matched controls (no persistent structures and shuffled interactions where meaningful). Predefine observer-side metrics for recurring motifs, persistence and dependence; specify a null criterion before running.
+- Implement a small standalone reproducible baseline in experiments/e001/ with no external execution capabilities. Run it locally if available, check deterministic replay and resource accounting, and persist source, parameters and actual results. If a defensible substrate cannot yet be specified, record the exact conceptual obstacle instead of manufacturing a result.
+- Compare baseline and controls, report limitations and whether any apparent organization is merely encoded by the rules. Do not claim abstraction from recurrence alone.
+- Append entry 0002 with verified evidence, deviations and a detailed next-turn plan derived from the actual outcome. No UI or publication work unless necessary for the investigation.
