@@ -207,3 +207,14 @@ The next ➡️ corresponds to Turn 1: construct and execute the catalytic subst
 ### Archival note and next turn plan
 
 The preceding turn pair is preserved in prose; the visual execution ledger is transcribed as Markdown. The persistence-status sentence above describes the original response, not the state after this append. The next arrow executes Turn 1 exactly as specified above. No research implementation was attempted in this archival turn.
+
+## 0006 — 2026-11-29T13:02:55Z — Campaign Turn 1: catalytic substrate executed
+
+Explicit cold boot and execution authorized. Created only E001b files via Gate minimal-file-first procedure; E001a not edited. Source blob fd244c00c007548ce11ef0fc3e82c5dd3ddb37a7, specification 991b5349bb64b2c315ba1b10ac572fd639ca7cf1, smoke evidence b28cd1d0c56520def160475800009a708e762bb2. All exact readbacks passed. Executed the same JS function serialized into source in V8 twice, seed 1, 10000 ticks each; exact replay and every-tick conservation, energy bounds and bond-state checks passed. Node CLI independently untested. No deployment attempted.
+
+Observed: 30000 supplied = 29971 maintenance + 24 formation + 1 cleavage + 4 transformation; zero stored and dissipated. 12 bonds formed, one cleaved, 11 remain. One transformation, zero catalytic transformations. Acceptance passes, but upkeep consumes 99.90% of supply; the substrate nearly freezes. This is not evidence against catalysis or for abstraction. Design choices: quantized bond upkeep ceil(count/8), formation 2, cleavage 1, forced free shedding when upkeep unaffordable, ordered 0-1 motif, one proposal per tick. These are explicit in SPEC.md. No silent retuning to improve results.
+
+### Next turn plan — Campaign Turn 2
+- Recover Chronicle 0005 and this entry, read E001b substrate, SPEC and smoke evidence. Preserve baseline behavior and E001a.
+- Build benchmark.js for five seeds x 20000 ticks under baseline, persistent, transient and expensive conditions, with explicit matched opportunity methodology and observer-only metrics. Keep the smoke parameters as a documented baseline; do not silently tune away starvation. Record control mismatches and any justified additional diagnostic separately. Track transformation counts, energy expenditure, bond lifetimes, catalytic utilization and final states.
+- Execute and verify all twenty runs and persist benchmark.json with actual evidence; minimum one seed across four conditions if a genuine blocker remains. Append Chronicle and refresh README to Turn 3 only on completion; otherwise retain Turn 2 frontier.
