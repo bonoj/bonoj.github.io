@@ -4,9 +4,9 @@
 
 ## Current handoff
 
-**E001 — economics of reuse.** No implementation or measurements yet. ➡️ resumes development: inspect the project directory, then create the first bounded symbolic chemistry in `experiments/e001/`. Begin with a concrete substrate specification and a runnable baseline, not another discussion of the continuation procedure.
+**E001a executed:** [baseline](experiments/e001/baseline.js) · [results](experiments/e001/results.json). Persistence alone elevates motif recurrence without reuse. Five seeds and three modes passed deterministic replay and energy accounting in a direct JS transcription. Controls are not energetically matched; no functional reuse exists yet.
 
-Use finite symbolic strings, local rewrites, stochastic variation and externally supplied potential energy. Account for all energy and storage costs. Set deterministic seeds and observer-side null criteria; compare persistence and shuffled-interaction controls. Run the baseline and verify replay and accounting. Persist the source and actual observations. If the design needs further work, preserve the concrete specification or executable partial experiment and carry the remaining step forward.
+**Next — E001b:** preserve E001a. Design reversible bond chemistry with high-potential feedstock, state costs and structure-dependent reaction barriers. Test matched catalyst controls and targeted removal against random removal. See latest Chronicle for the detailed plan.
 
 ## Invariants
 
