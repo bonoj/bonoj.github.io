@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**Five-turn campaign, step 5 of 5.** Turn 4 complete: [E002 substrate](experiments/e002/substrate.js), [specification](experiments/e002/SPEC.md), [pilot results](experiments/e002/pilot.json). Execute Turn 5 in [Chronicle 0005–0009](CHRONICLE.md): research synthesis and evidence dashboard. Preserve earlier experiments; generalized barriers and higher flux did not overcome maintenance domination.
+**First campaign complete. E003 sustainable turnover, step 1 of 4.** Read [REPORT-001](experiments/REPORT-001.md), [evidence dashboard source](experiments/index.html) and [Chronicle 0010](CHRONICLE.md). Execute the passive-decay sweep: 120 runs at 50000 ticks each with predeclared turnover qualification. Preserve E001/E002 and all evidence. Dashboard live deployment unverified.
 
 ## Invariants
 
