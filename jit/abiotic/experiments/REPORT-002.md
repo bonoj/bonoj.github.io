@@ -1,1 +1,9 @@
-# REPORT-002
+# REPORT-002 — Turnover without indispensability
+
+E003 closes the ring-chemistry campaign. Passive decay broke the absorbing upkeep plateau: at flux 3, hazards 0, 1/4096, 1/1024 and 1/256 qualified 0,7,15,15 of 15 seed pairs. Flux 5 qualified 0,15,15,15. The predeclared lowest qualifying primary-flux hazard was 1/1024. [Sweep](e003/sweep.json) records 120 runs and exact replay.
+
+At the selected regime, [economics](e003/economics.json) records 7902 local, 7466 disabled and 8944 transient transformations, each at 2250000 supplied units. Local beats both in 1/15, below 12/15. The transient comparator changes realized barrier distributions (37929 versus 56642 cost-one proposals), not just persistence; it is not a pure persistence intervention. Of 9545 tracked identities, 911 participated and none repaid allocated upkeep and formation. Equal allocation of bond surcharge is a convention, not marginal causal cost. Signed local savings do not establish system benefit.
+
+[Diagnostic ablation](e003/ablation.json): ten eligible fixed terminal snapshots, five ineligible, 40 branches. Intact 1074, targeted 1089, random 1089, context disabled 1076 transformations. Targeted worse than random 5/10; context disabling reduces one, increases one, leaves eight unchanged; 31 disabled proposals, two successes. Age gaps 1–1143 ticks; removal costs zero in the model; target utilization only 1–2. No confirmatory test possible at this snapshot. Equal totals do not establish equivalence.
+
+Sustained turnover is necessary for this investigation, not proof of utility. Neither functional economics nor dependence screen passed. Composable abstraction remains unsupported. Stop tuning the ring family. The human authorized an independent spatial E004 laboratory: geometry determines encounter and topology, local energy is transported along bonds, and observable transformations are actual events. It is a new physical premise, not a successful continuation of E003's hypothesis. See [E004 specification](e004/SPEC.md). Earlier artifacts remain authoritative for their own experiments.
