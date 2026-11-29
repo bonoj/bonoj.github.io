@@ -1,1 +1,3 @@
-# Drive
+# E004 matched-drive calibration
+
+Repeat leakage-on fixed chain with source sampling population 60 or 1200, 40 keyed draws per tick, accept indices 0–19. Per-source-node attempted input 2/3 or 1/30 per tick, a 20-fold ratio. Five seeds, 3000 ticks, transport on/off. All other calibration rules unchanged. Exact favorable reference parity, exact replay and per-node ledger. Primary screen: far reactions in all five matched-drive on seeds and none off. Equal per-node attempt rate is not equal total source power or topology. No tuning. If matched drive fails, close E004 natural growth investigation.
