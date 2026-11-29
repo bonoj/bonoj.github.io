@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**First campaign complete. E003 sustainable turnover, step 2 of 4.** [Sweep results](experiments/e003/sweep.json) and [specification](experiments/e003/SPEC.md) verified; flux 3, hazard 1/1024 qualifies 15/15. Execute matched functional economics comparisons in [Chronicle 0011](CHRONICLE.md) and [REPORT-001](experiments/REPORT-001.md). Preserve prior experiments and evidence. [Evidence dashboard source](experiments/index.html) remains live-unverified.
+**First campaign complete. E003 sustainable turnover, step 3 of 4.** [Functional economics](experiments/e003/economics.json) failed the 12/15 criterion (1/15). Execute diagnostic matched ablation on eligible live identities as specified in [Chronicle 0012](CHRONICLE.md); confirmatory threshold unattainable at fixed snapshot. Preserve earlier evidence. [Evidence dashboard source](experiments/index.html) remains live-unverified.
 
 ## Invariants
 
