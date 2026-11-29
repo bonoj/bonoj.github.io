@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**Five-turn campaign, step 1 of 5.** Execute Turn 1 in [Chronicle 0005](CHRONICLE.md). Create `experiments/e001b/substrate.js` and `experiments/e001b/SPEC.md`, execute 10,000 ticks and verify conservation, replay and bond validity. The full fixed campaign and acceptance criteria are in Chronicle 0005. Preserve E001a unchanged.
+**Five-turn campaign, step 2 of 5.** Turn 1 complete: [substrate](experiments/e001b/substrate.js), [specification](experiments/e001b/SPEC.md), [smoke evidence](experiments/e001b/smoke.json). Execute Turn 2 in [Chronicle 0005–0006](CHRONICLE.md): benchmark four conditions across five seeds, preserving E001a and documenting the observed upkeep starvation.
 
 ## Invariants
 
