@@ -27,6 +27,7 @@ Canonical entrypoint: https://bonoj.github.io/jit/music/
 | 010 | The Impossible Procession | Six-act composed dramatic arc for harp, bowed strings, and ritual drums; performer mute controls |
 | 011 | The Bathyal | Seven pluckable D Dorian strings; procedural resonances and ocean descent through five depth regions |
 | 012 | Living Ocean | 56 depth-distributed creatures; six families exchanging motifs in spatially coupled call-and-response; touch to call |
+| 013 | The Iron Tide | Original technoceltic composition brief and verbatim turn pair; audio pending |
 
 ## Experience 004 — Field Music
 
@@ -90,3 +91,7 @@ The author requested an in-chat toy whose resonating strings evoke a slow, quiet
 ## Experience 012 — Living Ocean (2026-11-10)
 
 A successor to 011's contemplative descent. Fifty-six creatures are distributed throughout the water column, with only a local neighborhood audible at a given depth. Each creature has a persistent motif, voice, timing, pitch memory, and listening relationships. Calls cause delayed, interval-aware replies from neighbors; the resulting music is an interaction among organisms rather than a uniform random-note generator. Tap creatures to initiate conversations, or simply descend and listen. Drift can be zero. Audio requires a user gesture and stops on navigation. Source: `living-ocean.js`; human instruction and implementation choices: [CHRONICLE.md](CHRONICLE.md). Source committed; Pages and listening unverified.
+
+## Experience 013 — The Iron Tide
+
+[Original turn pair](IRON-TIDE.md) · [Experience](https://bonoj.github.io/jit/music/#iron-tide). The source exchange is preserved verbatim. The panel is a composition notebook, not yet an audio implementation. Source commit `4ceaef6cc72ec2f4ee7297cc8697ba5dad66bf71`. Public deployment and navigation runtime unverified.
