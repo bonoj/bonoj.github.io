@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**First campaign complete. E003 sustainable turnover, step 1 of 4.** Read [REPORT-001](experiments/REPORT-001.md), [evidence dashboard source](experiments/index.html) and [Chronicle 0010](CHRONICLE.md). Execute the passive-decay sweep: 120 runs at 50000 ticks each with predeclared turnover qualification. Preserve E001/E002 and all evidence. Dashboard live deployment unverified.
+**First campaign complete. E003 sustainable turnover, step 2 of 4.** [Sweep results](experiments/e003/sweep.json) and [specification](experiments/e003/SPEC.md) verified; flux 3, hazard 1/1024 qualifies 15/15. Execute matched functional economics comparisons in [Chronicle 0011](CHRONICLE.md) and [REPORT-001](experiments/REPORT-001.md). Preserve prior experiments and evidence. [Evidence dashboard source](experiments/index.html) remains live-unverified.
 
 ## Invariants
 
