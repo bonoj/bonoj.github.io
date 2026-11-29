@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**Five-turn campaign, step 2 of 5.** Turn 1 complete: [substrate](experiments/e001b/substrate.js), [specification](experiments/e001b/SPEC.md), [smoke evidence](experiments/e001b/smoke.json). Execute Turn 2 in [Chronicle 0005–0006](CHRONICLE.md): benchmark four conditions across five seeds, preserving E001a and documenting the observed upkeep starvation.
+**Five-turn campaign, step 3 of 5.** Turn 2 complete: [benchmark runner](experiments/e001b/benchmark.js) and [results](experiments/e001b/benchmark.json). Execute Turn 3 in [Chronicle 0005–0007](CHRONICLE.md): fifteen matched ablation branches across five seeds. No catalytic utilization was observed; document targeting degeneracy, preserve E001a and prior evidence.
 
 ## Invariants
 
