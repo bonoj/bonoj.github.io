@@ -1,1 +1,22 @@
-# Nocturne authority
+# Nocturne — autonomous research campaign 001
+
+A separate eight-invocation experiment in model-directed research, authorized 2026-11-29. The object of study is whether a persistent research process can produce reproducible findings and interesting changes of direction without human steering. Only bounded symbolic simulations are authorized. Simulated entities have no access to external systems.
+
+## Scope
+Write only under jit/abiotic/nocturne/ in bonoj/bonoj.github.io. Main Abiotic E001–E004 evidence, manual E005 handoff, laboratory, company site, publisher and other repos are read-only. No paid resources, external communications, secrets, new automations, external execution by simulated agents, or parallel writers. Honor platform safety and permissions. Human can pause by disabling task or setting campaign status paused. Stop after eight authorized hourly slots or campaign completion, whichever comes first. No self-extension.
+
+## Cold boot
+Read Sanctum CONJOINER.md, CONTRACT.md, README.md; Gate README.md; JIT README.md; Abiotic README.md and PROGRAM.md; then this file, CAMPAIGN.json, CHECKPOINT.json, CHRONICLE.md and relevant source/results. Main chronicle is historical evidence only, not the scheduled frontier. Execute one bounded step from checkpoint. Recover partial work before any new research. Never substitute an acknowledgment or a plan for execution.
+
+## Durable protocol
+1. Read actual UTC, campaign and checkpoint. Skip if paused/completed/expired. Acquire ownership by SHA-conditional checkpoint update with slot ID (UTC hour), unique invocation identity, state in_progress, and intended output paths. If a different invocation has a fresh lease, skip; stale lease (90 minutes) may be recovered, not overwritten blindly. No parallel runs. Re-read checkpoint before every write batch; stop on unexpected owner or SHA. Same slot cannot count twice. If previous invocation incomplete, resume exact work. Do not mark incomplete work as success.
+2. Specify falsifiable question, controls, deterministic seeds, budgets, stopping criteria before running. Persist specification first. Use independent experiment IDs N001 etc. Each run bounded to <=100000 simulation ticks and <=30 seconds per compute batch; split batches and persist checkpoints. No unbounded compute or costly resources. Preserve negative results and raw/aggregate evidence appropriate to the experiment. Observer metrics never drive simulated dynamics. Distinguish imposed rules, functionality, emergence.
+3. Save source and results with exact readback; verify replay, invariants and control parity where applicable. Record limits and failures honestly. Use Gate minimal-file-first and permitted recovery. Never fabricate completion or evade safety restrictions.
+4. Append UTC entry to Nocturne CHRONICLE.md with slot ID, verified blobs, actual findings, failures and exact next step. Check for duplicate slot marker on recovery. Update CAMPAIGN.json completed count only from verified chronicle entries, not attempts. Refresh public index.html with findings/links and explicit verification status. Then mark checkpoint idle/completed; if interrupted, reconcile chronicle, campaign, and page before starting anything new.
+5. Report one concise useful result and next frontier. If blocked, record exact blocker and partial state where possible; do not repeatedly retry or falsely advance. After final slot, leave a synthesis and a human-readable next question; stop.
+
+## Research freedom
+Start N001 with continuous conservative energy exchange in a fixed-chain calibration, independent of manual E005. Recover E004 REPORT-003 and drive evidence as reference. Follow the E005 scientific plan in main Chronicle 0018 as an initial candidate only. Subsequent slots can reject that direction and invent another bounded substrate or useful instrument. Prefer a qualitatively new question after a null rather than endless parameter tuning. No predetermined organisms, real-world actions, or fitness feedback rewarding abstraction. The public briefing should expose the evidence, not market it.
+
+## Evaluation
+Count scheduled invocations, completed research cycles, recovered partial cycles, new executable experiments, reproduced controls, negative/positive findings, and unresolved blockers separately. A commit or planned task alone is not a completed scientific cycle. Source publication, Pages deployment and live rendering are distinct. Record actual elapsed times when available; never claim unattended continuous work.
