@@ -62,3 +62,148 @@ The human authorized continuation. The model implemented a conservative 64-site 
 - Preserve E001a unchanged. Design E001b with reversible bond formation and cleavage, externally supplied high-potential feedstock and explicit costs for bond/state maintenance and transformations.
 - Determine how a persistent structure can alter a reaction barrier without explicitly rewarding reuse; compare against a matched nonpersistent catalyst control. Predefine throughput and targeted-versus-random removal measurements, accounting for intervention costs.
 - Implement and execute a bounded pilot, verify conservation and replay, persist actual observations and update handoff and Chronicle. Avoid claiming abstraction from catalytic activity alone.
+
+## 0005 — 2026-11-29T13:00:45.778Z — Five-turn campaign
+
+### Human
+
+Create a detailed plan for the next five turns that you'll execute on my ➡️.
+
+### Assistant
+
+# Abiotic — five-turn execution campaign
+
+The next five turns will constitute a bounded investigation into whether persistent structures can become economically significant to their surroundings.
+
+Each turn has predetermined artifacts, implementation scope and acceptance criteria. No turn requires inventing its own assignment before beginning work.
+
+All paths below are relative to `jit/abiotic/`.
+
+## Turn 1 — Construct the catalytic substrate
+
+**Objective:** Establish a runnable chemistry with persistent bonds and structure-dependent reaction costs.
+
+Create `experiments/e001b/substrate.js` implementing:
+
+- A 64-site ring with four symbolic species.
+- Reversible bond formation and cleavage between adjacent sites.
+- External energy influx of three units per tick.
+- Energy capacity of 128 units.
+- Lattice maintenance costing one unit per tick.
+- Additional maintenance proportional to bond count.
+- A transformation costing four energy units normally and two near a designated bonded motif.
+- Deterministic seeded randomness.
+- Explicit accounting for supplied, stored, consumed and dissipated energy.
+
+Create `experiments/e001b/SPEC.md` documenting all rules, numerical parameters and assumptions.
+
+**Acceptance:** Execute a 10,000-tick smoke test. Verify energy conservation, deterministic replay and valid bond states.
+
+**Minimum deliverable:** Runnable substrate and specification.
+
+## Turn 2 — Measure the economics of catalysis
+
+**Objective:** Determine whether persistent catalysts improve transformation throughput after accounting for their maintenance costs.
+
+Create `experiments/e001b/benchmark.js`.
+
+Execute five seeds, each for 20,000 ticks, under four conditions:
+
+| Condition | Mechanism |
+|---|---|
+| Baseline | No catalytic effect |
+| Persistent | Bonded motifs reduce reaction costs |
+| Transient | Randomly reassigned catalytic opportunities |
+| Expensive | Persistent catalysis with increased maintenance |
+
+Match catalytic opportunity rates between persistent and transient conditions as closely as possible.
+
+Create `experiments/e001b/benchmark.json` containing transformation counts, energy expenditure, bond lifetimes, catalytic utilization and final state summaries.
+
+**Acceptance:** Twenty completed runs, reproducible measurements and explicit accounting of any control mismatch.
+
+**Minimum deliverable:** Benchmark runner and actual results for at least one seed across all four conditions.
+
+## Turn 3 — Investigate functional dependence
+
+**Objective:** Determine whether the chemistry becomes dependent on particular persistent structures.
+
+Create `experiments/e001b/ablation.js`.
+
+Run the persistent chemistry for 20,000 ticks. Clone the resulting state into three branches: unmodified, targeted removal of highly utilized catalytic bonds, and random removal of an equal number of bonds.
+
+Continue each branch for 10,000 ticks.
+
+Measure throughput degradation, recovery time, replacement cost and cumulative energy expenditure. Repeat for five seeds.
+
+Create `experiments/e001b/ablation.json`.
+
+**Acceptance:** Fifteen completed branches with matched intervention costs and reproducible results.
+
+**Minimum deliverable:** One complete three-branch comparison with recorded measurements.
+
+## Turn 4 — Remove the predetermined catalyst
+
+**Objective:** Investigate whether catalytic significance can arise without explicitly designating a particular motif as special.
+
+Create `experiments/e002/substrate.js` and `experiments/e002/SPEC.md`.
+
+Replace the designated catalytic motif with a general local interaction rule. Reaction barriers depend on neighboring symbolic configurations through a deterministic, seed-generated interaction table.
+
+No symbol or motif receives a privileged identity. No fitness function evaluates catalytic usefulness. Structures form, persist and disappear through the substrate dynamics.
+
+Run five interaction-table seeds for 50,000 ticks each. Record the distribution of structure lifetimes, transformation costs and recurring functional configurations in `experiments/e002/pilot.json`.
+
+**Acceptance:** Five completed simulations, verified accounting and a documented distinction between imposed interaction rules and observed organization.
+
+**Minimum deliverable:** Executable generalized substrate and one completed pilot.
+
+## Turn 5 — Synthesize and challenge the findings
+
+**Objective:** Establish what we have actually learned, rather than manufacture a positive research outcome.
+
+Create `experiments/REPORT-001.md` comparing E001a, E001b and E002.
+
+Address these questions:
+
+- Does persistence produce misleading evidence of organization?
+- Does catalytic activity repay its maintenance costs?
+- Does persistence confer advantages beyond transient catalytic availability?
+- Does targeted removal expose functional dependence?
+- Can economically significant configurations arise without predetermined catalytic identities?
+- What evidence, if any, supports the founding abstraction hypothesis?
+
+Create `experiments/index.html`, a lightweight research dashboard displaying actual persisted measurements, controls and limitations. No fabricated data or decorative simulations.
+
+**Acceptance:** Report grounded in experimental evidence, dashboard displaying real results, and a concrete subsequent research campaign.
+
+**Minimum deliverable:** Complete analytical report.
+
+---
+
+## Campaign execution ledger
+
+Five authorized execution steps
+
+- E001a — Null calibration: Completed previously
+- 1. Catalytic substrate — Implementation and smoke test — Pending
+- 2. Catalytic economics — Controlled benchmark — Pending
+- 3. Functional dependence — Targeted ablation — Pending
+- 4. Generalized chemistry — Undesignated catalytic configurations — Pending
+- 5. Research synthesis — Report and dashboard — Pending
+
+## Common completion procedure
+
+Every execution turn includes implementation, execution, persistence, readback verification, a UTC-timestamped Chronicle entry and an updated README handoff pointing to the next campaign step.
+
+The five-turn sequence remains fixed. Unexpected findings are recorded without expanding the current assignment. Incomplete steps remain pending rather than silently advancing the campaign.
+
+This also constitutes an experiment on the harness itself: does replacing open-ended research handoffs with concrete, predetermined deliverables eliminate premature termination?
+
+**Persistence status:** This campaign is defined here but has not yet been written to the repository. The numerical parameters and experimental design are my decisions.
+
+The next ➡️ corresponds to Turn 1: construct and execute the catalytic substrate.
+
+### Archival note and next turn plan
+
+The preceding turn pair is preserved in prose; the visual execution ledger is transcribed as Markdown. The persistence-status sentence above describes the original response, not the state after this append. The next arrow executes Turn 1 exactly as specified above. No research implementation was attempted in this archival turn.
