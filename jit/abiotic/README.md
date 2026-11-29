@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**Five-turn campaign, step 4 of 5.** Turn 3 complete: [ablation runner](experiments/e001b/ablation.js) and [results](experiments/e001b/ablation.json). Execute Turn 4 in [Chronicle 0005–0008](CHRONICLE.md): generalized E002 local interaction chemistry and five 50000-tick pilots. Preserve all earlier experiments; removal relieved maintenance briefly but no functional targeting was possible.
+**Five-turn campaign, step 5 of 5.** Turn 4 complete: [E002 substrate](experiments/e002/substrate.js), [specification](experiments/e002/SPEC.md), [pilot results](experiments/e002/pilot.json). Execute Turn 5 in [Chronicle 0005–0009](CHRONICLE.md): research synthesis and evidence dashboard. Preserve earlier experiments; generalized barriers and higher flux did not overcome maintenance domination.
 
 ## Invariants
 
