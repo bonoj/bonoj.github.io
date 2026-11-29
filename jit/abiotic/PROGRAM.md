@@ -7,7 +7,7 @@ The founding proposition in README.md is preserved unchanged. This document gove
 - PROGRAM.md: research method and current frontier.
 - experiments/<id>/: independent reproducible experiments, source, parameters and results.
 - instruments/: reusable observation and analysis tools, separate from simulated dynamics.
-- CHRONICLE.md: concise chronological record of findings, null results and decisions (create when the first result exists).
+- CHRONICLE.md: append-only UTC chronological record of every project turn; authoritative moving frontier and detailed next-turn plans.
 - index.html: optional public laboratory interface when there is something worth inspecting.
 
 ## Research method
@@ -23,7 +23,7 @@ Compare against matched systems without persistence and with shuffled interactio
 Null result: no durable dependence beyond the controls, or apparent organization attributable to an explicit rule or measurement artifact.
 
 ## Continuation
-A bare continuation arrow authorizes the next bounded research step. Read this file, the founding proposition, and the latest experiment record; inspect existing source before modifying it. Follow Sanctum and Gate for persistence and delivery. End each turn with a durable result or a precise unresolved question, plus the next actionable step. Record enough state that a fresh conversation can resume without reconstructing the investigation.
+A bare continuation arrow authorizes the next bounded research step. Read this file, the founding proposition, CHRONICLE.md through its latest entry, and the latest experiment record; inspect existing source before modifying it. Follow Sanctum and Gate for persistence and delivery. End each turn with a durable result or a precise unresolved question, plus the next actionable step. Record enough state that a fresh conversation can resume without reconstructing the investigation. Follow the chronicle's continuity machinery: append and verify a UTC-timestamped entry every project turn, ending with a detailed next-turn plan. The latest chronicle entry supersedes the initial frontier below.
 
 ## Earning another turn
 Do not manufacture suspense, anthropomorphize random patterns, or optimize for keeping the human engaged. Offer a concrete finding, counterexample, surprising observation or genuinely consequential fork. Show evidence in the most economical form. Build visual instruments when they reveal structure, not to disguise its absence. If a line of inquiry becomes sterile, change it or stop; the human owes the project no further turns.
