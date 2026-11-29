@@ -27,7 +27,7 @@ Canonical entrypoint: https://bonoj.github.io/jit/music/
 | 010 | The Impossible Procession | Six-act composed dramatic arc for harp, bowed strings, and ritual drums; performer mute controls |
 | 011 | The Bathyal | Seven pluckable D Dorian strings; procedural resonances and ocean descent through five depth regions |
 | 012 | Living Ocean | 56 depth-distributed creatures; six families exchanging motifs in spatially coupled call-and-response; touch to call |
-| 013 | The Iron Tide | Original technoceltic composition brief and verbatim turn pair; audio pending |
+| 013 | The Iron Tide | Original sixteen-bar technoceltic instrumental; five independently mutable synthesized voices |
 
 ## Experience 004 — Field Music
 
@@ -94,4 +94,8 @@ A successor to 011's contemplative descent. Fifty-six creatures are distributed 
 
 ## Experience 013 — The Iron Tide
 
-[Original turn pair](IRON-TIDE.md) · [Experience](https://bonoj.github.io/jit/music/#iron-tide). The source exchange is preserved verbatim. The panel is a composition notebook, not yet an audio implementation. Source commit `4ceaef6cc72ec2f4ee7297cc8697ba5dad66bf71`. Public deployment and navigation runtime unverified.
+[Original turn pair](IRON-TIDE.md) · [Experience](https://bonoj.github.io/jit/music/#iron-tide). The source exchange is preserved verbatim. The panel contains the composition notebook and an original sixteen-bar instrumental study. Source commit `4ceaef6cc72ec2f4ee7297cc8697ba5dad66bf71`. Public deployment and navigation runtime unverified.
+
+### Instrumental proof
+
+142 BPM quarter-note clock, D Dorian; six equal folk eighth-note positions per four-beat industrial bar (compound pulse with two dotted accents against four quarter accents). Five synthesized roles, acoustic-only bars 4/8/12/16, 27.04-second score, no external samples or vocals. User-gesture playback, stem mutes, navigation and visibility stop. Module `iron-tide.js` commit `26decec791f892644d8b5b9e0c2bdb4fc926bd25`; integration `41e110d08818aa10a5d3a33950d73cbfbcbeef30`. Syntax, score bounds, break schedule and exact readback checked; public audio and musical quality not verified. Next: listen and revise timbres and hook before expanding arrangement.
