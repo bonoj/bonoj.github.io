@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**First campaign complete. E003 sustainable turnover, step 4 of 4.** [Diagnostic ablation](experiments/e003/ablation.json) complete; targeted and random removal equal in aggregate, context disable negligible overall. Execute synthesis and evidence dashboard update in [Chronicle 0013](CHRONICLE.md). Preserve earlier evidence; functional dependence not established.
+**E003 closed; E004 spatial chemistry seed implemented.** [Laboratory](index.html) · [spec](experiments/e004/SPEC.md) · [pilot](experiments/e004/pilot.json) · [reports](experiments/index.html). Execute E004 transport experiment and publication verification in [Chronicle 0014](CHRONICLE.md). Recovery checkpoint f6058815; engine and page source verified, live browser not yet verified. Preserve earlier evidence.
 
 ## Invariants
 
