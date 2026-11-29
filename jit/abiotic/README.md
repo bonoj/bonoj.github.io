@@ -1,5 +1,20 @@
 # Abiotic
 
+## Mandatory execution gate — read first
+
+**➡️ means execute the latest chronicle plan now, not discuss it.**
+
+For every Abiotic project turn:
+1. Fetch and read [Sanctum orientation](https://github.com/bonoj/Sanctum/blob/main/CONJOINER.md), [Contract](https://github.com/bonoj/Sanctum/blob/main/CONTRACT.md), [Sanctum index](https://github.com/bonoj/Sanctum/blob/main/README.md), [Gate](https://github.com/bonoj/Gate/blob/main/README.md), [PROGRAM.md](PROGRAM.md), and [CHRONICLE.md](CHRONICLE.md). Inspect relevant source.
+2. Execute the latest next-turn plan, or the human's explicit replacement direction. Use tools to perform and verify the work; prose alone is not execution.
+3. Recover ordinary tool failures using Gate. If a genuine blocker prevents the planned work, record attempted remedies and complete any independent feasible steps.
+4. Obtain verified UTC time, append the next numbered chronicle entry with evidence and a detailed next-turn plan, then fetch it again and verify the old byte prefix and new entry.
+5. **Do not terminate the turn before step 4 succeeds**, except when a genuine tool, permission or platform limitation prevents it after permitted recovery. In that case report the precise blocker and the unpersisted entry. A partial result, conceptual insight, or admission that work was not done is not a substitute for continuing available work.
+
+Completion checklist: recovered sources; executed authorized work; verified evidence; appended chronicle; verified append. Check all five before final response. The chronicle is the moving frontier. This gate is an operational procedure, not a guarantee against platform interruption.
+
+## Founding proposition
+
 I'm interested in building something that discovers things we didn't put into it.
 
 Not another procedural world generator. Not a collection of agents pretending to be a civilization. Something considerably more fundamental.
