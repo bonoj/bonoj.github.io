@@ -1,1 +1,15 @@
-# REPORT-003
+# REPORT-003 — Spatial connectivity is not sufficient
+
+E004 introduced a spatial medium, local encounters, spring bonds and conservative energy exchange. The original browser seed is preserved at f6058815. The three initial pilots demonstrated activity and deterministic replay, not function.
+
+## Evidence
+- [Matched transport](e004/transport.json): five seeds per mode, 3000 ticks, no far-core energy or reactions in either mode. Conductive networks increase some near-source energy integrals while reducing reaction counts. Periodic wrap makes the rightmost bin source-adjacent.
+- [Imposed chain](e004/calibration.json): fixed 60-node topology with favorable drive gives 455 far reactions (all five seeds), zero without conduction. Removing leakage gives 1897, not unlimited reach.
+- [Endpoint-funded growth](e004/growth.json): pooled/on formed 1523 bonds with dark endpoints, pooled/off 3591; maximum sampled extent 43.01 and 33.78 versus original 29.83. No far-core energy in any of 15 runs. Screen failed.
+- [Matched drive](e004/drive.json): 20 runs; favorable reference exact parity. Per-source-node attempted rate 40/60 versus 40/1200 (20-fold difference). Natural source occupancy varies around an initially expected 300 particles; fixed chain has 20 source nodes. Expected chain source attempts per tick 13.333 versus 0.667; matching per-node drive does not match aggregate source power. Favorable on/off accepted 41360/26398, spills 158745/173707, far reactions 455/0. Matched on/off accepted 9903 each, no spills, far reactions zero. Matched conduction energy reached x172–180, reactions x148–156, versus source ending x160. Primary screen failed. The fixed chain is deliberately free of topology formation, motion and decay costs; not a universal upper bound on arbitrary networks.
+
+## Conclusion
+At these parameters, the original chemistry provides no positive evidence of spontaneously useful long-range transport. Even the imposed chain at matched per-node drive fails the criterion. Do not interpret this as a proof that all possible networks fail, or as a causal identification of leakage versus deadband versus consumption. E004 natural growth investigation closes; do not tune it indefinitely. No abstraction claim.
+
+## E005 proposal — transport as a continuous field
+Replace integer deadband transport with conservative fractional-energy exchange on edges, and a spatially distributed, externally maintained energy field with explicitly accounted injection and dissipation. Separate mobility, topology and energy clocks. Local reaction costs and formation costs remain explicit; no selection reward, predefined organism or observer feedback. First calibrate a fixed chain with equal integrated attempted source drive and leakage/reaction rules, comparing integer exchange against continuous conservative exchange; include transport-off and no-leak diagnostics. Predefine numerical tolerance, compare far-region activity and normalized throughput, measure convergence across time steps. Only if a functioning calibrated regime exists, design free topology experiments. This is a proposed substrate, not demonstrated functionality. No E005 implementation in this turn.
