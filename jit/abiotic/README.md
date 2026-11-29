@@ -2,6 +2,8 @@
 
 **Research:** [Program](PROGRAM.md) · **History and next-turn plans:** [Chronicle](CHRONICLE.md) · **Upstream:** [JIT](../README.md) · [Sanctum](https://github.com/bonoj/Sanctum/blob/main/README.md) · [Contract](https://github.com/bonoj/Sanctum/blob/main/CONTRACT.md) · [Gate](https://github.com/bonoj/Gate/blob/main/README.md)
 
+[Abiotic Laboratories — company site](company/index.html)
+
 ## Current handoff
 
 **E004 closed; E005 continuous-energy calibration pending.** [Laboratory](index.html) · [synthesis](experiments/REPORT-003.md) · [matched-drive evidence](experiments/e004/drive.json). Even fixed chain failed far-core criterion at matched per-node drive. Execute independent E005 calibration in [Chronicle 0018](CHRONICLE.md). Original page checkpoint f6058815 preserved; live deployment/runtime unverified.
