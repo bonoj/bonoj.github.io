@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**E004 endpoint-funded growth comparison complete; drive calibration pending.** [Laboratory](index.html) · [growth evidence](experiments/e004/growth.json) · [dashboard](experiments/index.html). Dark bonds formed but no far-core energy/activity. Execute matched-drive fixed-chain calibration in [Chronicle 0017](CHRONICLE.md). Original page checkpoint f6058815 preserved; live deployment/runtime unverified.
+**E004 closed; E005 continuous-energy calibration pending.** [Laboratory](index.html) · [synthesis](experiments/REPORT-003.md) · [matched-drive evidence](experiments/e004/drive.json). Even fixed chain failed far-core criterion at matched per-node drive. Execute independent E005 calibration in [Chronicle 0018](CHRONICLE.md). Original page checkpoint f6058815 preserved; live deployment/runtime unverified.
 
 ## Invariants
 
