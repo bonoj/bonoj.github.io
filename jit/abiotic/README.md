@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**First campaign complete. E003 sustainable turnover, step 3 of 4.** [Functional economics](experiments/e003/economics.json) failed the 12/15 criterion (1/15). Execute diagnostic matched ablation on eligible live identities as specified in [Chronicle 0012](CHRONICLE.md); confirmatory threshold unattainable at fixed snapshot. Preserve earlier evidence. [Evidence dashboard source](experiments/index.html) remains live-unverified.
+**First campaign complete. E003 sustainable turnover, step 4 of 4.** [Diagnostic ablation](experiments/e003/ablation.json) complete; targeted and random removal equal in aggregate, context disable negligible overall. Execute synthesis and evidence dashboard update in [Chronicle 0013](CHRONICLE.md). Preserve earlier evidence; functional dependence not established.
 
 ## Invariants
 
