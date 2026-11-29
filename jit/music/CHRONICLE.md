@@ -68,3 +68,7 @@ Source writes are committed. GitHub readback and syntax/integration inspection a
 ### Next
 
 Listen for actual causal conversation: a call, a recognizable answer, and a different ensemble as the descent crosses strata. Adjust density, pacing, timbre, and organism behavior from listening evidence, not arbitrary note-count increases.
+
+## Experience 013 — 2026-11-29T17:35:59.323Z — The Iron Tide instrumental proof
+
+User ➡️ authorized original sixteen-bar instrumental study after preserving the turn pair in IRON-TIDE.md. Implemented five live synthesized roles, 142 BPM, D Dorian, six folk subdivisions against four quarter beats, acoustic breaks every fourth bar, no vocals. 614 scheduled events; score bounds and industrial silence in bars 4/8/12/16 checked. Source `26decec7`, integration `41e110d0`; exact readback verified. Public deployment and listening remain unverified; paired device connected: false. Next: evaluate actual timbre and melody, revise before expanding to a song.
