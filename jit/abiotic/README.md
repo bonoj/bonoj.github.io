@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**Five-turn campaign, step 3 of 5.** Turn 2 complete: [benchmark runner](experiments/e001b/benchmark.js) and [results](experiments/e001b/benchmark.json). Execute Turn 3 in [Chronicle 0005–0007](CHRONICLE.md): fifteen matched ablation branches across five seeds. No catalytic utilization was observed; document targeting degeneracy, preserve E001a and prior evidence.
+**Five-turn campaign, step 4 of 5.** Turn 3 complete: [ablation runner](experiments/e001b/ablation.js) and [results](experiments/e001b/ablation.json). Execute Turn 4 in [Chronicle 0005–0008](CHRONICLE.md): generalized E002 local interaction chemistry and five 50000-tick pilots. Preserve all earlier experiments; removal relieved maintenance briefly but no functional targeting was possible.
 
 ## Invariants
 
