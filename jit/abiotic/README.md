@@ -1,17 +1,27 @@
-# Abiotic
+# Abiotic — cold boot and handoff
 
-## Mandatory execution gate — read first
+**Research:** [Program](PROGRAM.md) · **History and next-turn plans:** [Chronicle](CHRONICLE.md) · **Upstream:** [JIT](../README.md) · [Sanctum](https://github.com/bonoj/Sanctum/blob/main/README.md) · [Contract](https://github.com/bonoj/Sanctum/blob/main/CONTRACT.md) · [Gate](https://github.com/bonoj/Gate/blob/main/README.md)
 
-**➡️ means execute the latest chronicle plan now, not discuss it.**
+## Current handoff
 
-For every Abiotic project turn:
-1. Fetch and read [Sanctum orientation](https://github.com/bonoj/Sanctum/blob/main/CONJOINER.md), [Contract](https://github.com/bonoj/Sanctum/blob/main/CONTRACT.md), [Sanctum index](https://github.com/bonoj/Sanctum/blob/main/README.md), [Gate](https://github.com/bonoj/Gate/blob/main/README.md), [PROGRAM.md](PROGRAM.md), and [CHRONICLE.md](CHRONICLE.md). Inspect relevant source.
-2. Execute the latest next-turn plan, or the human's explicit replacement direction. Use tools to perform and verify the work; prose alone is not execution.
-3. Recover ordinary tool failures using Gate. If a genuine blocker prevents the planned work, record attempted remedies and complete any independent feasible steps.
-4. Obtain verified UTC time, append the next numbered chronicle entry with evidence and a detailed next-turn plan, then fetch it again and verify the old byte prefix and new entry.
-5. **Do not terminate the turn before step 4 succeeds**, except when a genuine tool, permission or platform limitation prevents it after permitted recovery. In that case report the precise blocker and the unpersisted entry. A partial result, conceptual insight, or admission that work was not done is not a substitute for continuing available work.
+**E001 — economics of reuse.** No implementation or measurements yet. ➡️ resumes development: inspect the project directory, then create the first bounded symbolic chemistry in `experiments/e001/`. Begin with a concrete substrate specification and a runnable baseline, not another discussion of the continuation procedure.
 
-Completion checklist: recovered sources; executed authorized work; verified evidence; appended chronicle; verified append. Check all five before final response. The chronicle is the moving frontier. This gate is an operational procedure, not a guarantee against platform interruption.
+Use finite symbolic strings, local rewrites, stochastic variation and externally supplied potential energy. Account for all energy and storage costs. Set deterministic seeds and observer-side null criteria; compare persistence and shuffled-interaction controls. Run the baseline and verify replay and accounting. Persist the source and actual observations. If the design needs further work, preserve the concrete specification or executable partial experiment and carry the remaining step forward.
+
+## Invariants
+
+- No fitness reward for abstraction, predetermined organisms or roles.
+- Observation remains separate from dynamics. Distinguish recurrence from functional dependency and rule-imposed behavior from emergence.
+- Simulated instructions are bounded and have no external access.
+- Preserve prior experiments, negative results and the founding proposition. Keep source, execution and deployment evidence distinct.
+
+## Development and Chronicle
+
+Read current source and [Program](PROGRAM.md) → implement a bounded step → run and verify → persist evidence → append [Chronicle](CHRONICLE.md) → refresh this handoff → read back.
+
+The Chronicle is append-only, with actual UTC timestamps, evidence, limitations and a detailed next-turn plan in every new project entry. The README holds current invariants and the actionable frontier, not a diary. On write failure use Gate's established recovery route. No publication work is necessary until a public laboratory is useful.
+
+**Cold boot:** Sanctum orientation and Contract → Gate → JIT → this README → Program → Chronicle → relevant experiment source. A bare ➡️ uses the current handoff and latest Chronicle plan as authorization to work; explicit human direction takes precedence. Resume at the first incomplete step and record the result, including partial progress where appropriate.
 
 ## Founding proposition
 
