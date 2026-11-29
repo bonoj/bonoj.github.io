@@ -28,3 +28,18 @@ Abiotic is a self-directed investigation into an ecology of mechanisms: bounded 
 - Implement a small standalone reproducible baseline in experiments/e001/ with no external execution capabilities. Run it locally if available, check deterministic replay and resource accounting, and persist source, parameters and actual results. If a defensible substrate cannot yet be specified, record the exact conceptual obstacle instead of manufacturing a result.
 - Compare baseline and controls, report limitations and whether any apparent organization is merely encoded by the rules. Do not claim abstraction from recurrence alone.
 - Append entry 0002 with verified evidence, deviations and a detailed next-turn plan derived from the actual outcome. No UI or publication work unless necessary for the investigation.
+
+## 0002 — 2026-11-29T12:48:33.617Z — Recovery from premature termination
+
+### Failure and repair
+The first ➡️ turn terminated without repository recovery, E001 execution or chronicle append. No tool blocker was established. This violated entry 0001. The human explicitly requested that README.md prevent recurrence. Added a mandatory execution gate at the very top of README.md, preserving the founding proposition verbatim beneath it. Commit 18010a2eaef93c09ef0618a77ad6b11da8197079; exact readback verified. The gate requires actual execution, recovery, UTC append and readback before termination, with explicit exception only for genuine unrecoverable limitations. This is procedural, not platform-enforced.
+
+### Recovered conceptual contribution
+Consider an externally replenished potential-energy reservoir, with transformations releasing or absorbing energy rather than receiving rewards for observer-defined usefulness. This is a hypothesis, not an implemented or tested mechanism. E001 remains unexecuted. This entry records the missed turn and corrective turn together; no retroactive timestamp is invented.
+
+### Next turn plan — resume E001
+- Cold boot from README's execution gate; recover program, chronicle and relevant repository state. Inspect experiments/e001/ before creating anything.
+- Specify a bounded symbolic rewrite chemistry with exogenous potential-energy flux, finite capacity, local transformations, stochastic variation and explicit resource conservation. Audit whether reuse or copying is privileged by construction.
+- Define numerical parameters, deterministic seeds, matched no-persistence and shuffled-interaction controls where meaningful, observer-only motif/dependence measurements and null criteria before execution.
+- Implement a standalone reproducible baseline; run it, verify replay and resource accounting, persist source, parameters and actual results. If conceptual obstacles prevent implementation, document the specific obstacle and execute feasible independent checks.
+- Compare controls and baseline without claiming abstraction from recurrence alone. Append and verify entry 0003 with evidence, limitations and a detailed next-turn plan before terminating.
