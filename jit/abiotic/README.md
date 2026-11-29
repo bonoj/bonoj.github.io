@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**E004 imposed-chain calibration passed; natural growth comparison pending.** [Laboratory](index.html) · [calibration](experiments/e004/calibration.json) · [evidence](experiments/index.html). Fixed chain delivered far-core reactions in all five seeds; natural networks did not. Execute growth comparison in [Chronicle 0016](CHRONICLE.md). Original page checkpoint f6058815 preserved; live deployment/runtime unverified.
+**E004 endpoint-funded growth comparison complete; drive calibration pending.** [Laboratory](index.html) · [growth evidence](experiments/e004/growth.json) · [dashboard](experiments/index.html). Dark bonds formed but no far-core energy/activity. Execute matched-drive fixed-chain calibration in [Chronicle 0017](CHRONICLE.md). Original page checkpoint f6058815 preserved; live deployment/runtime unverified.
 
 ## Invariants
 
