@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**E003 closed; E004 spatial chemistry seed implemented.** [Laboratory](index.html) · [spec](experiments/e004/SPEC.md) · [pilot](experiments/e004/pilot.json) · [reports](experiments/index.html). Execute E004 transport experiment and publication verification in [Chronicle 0014](CHRONICLE.md). Recovery checkpoint f6058815; engine and page source verified, live browser not yet verified. Preserve earlier evidence.
+**E004 spatial transport comparison complete; calibration pending.** [Laboratory](index.html) · [transport evidence](experiments/e004/transport.json) · [spec](experiments/e004/TRANSPORT.md). No energy reached far core in either condition. Execute controlled conduction calibration in [Chronicle 0015](CHRONICLE.md). Original page checkpoint f6058815 preserved; live deployment/runtime still unverified.
 
 ## Invariants
 
