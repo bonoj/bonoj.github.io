@@ -4,9 +4,7 @@
 
 ## Current handoff
 
-**E001a executed:** [baseline](experiments/e001/baseline.js) · [results](experiments/e001/results.json). Persistence alone elevates motif recurrence without reuse. Five seeds and three modes passed deterministic replay and energy accounting in a direct JS transcription. Controls are not energetically matched; no functional reuse exists yet.
-
-**Next — E001b:** preserve E001a. Design reversible bond chemistry with high-potential feedstock, state costs and structure-dependent reaction barriers. Test matched catalyst controls and targeted removal against random removal. See latest Chronicle for the detailed plan.
+**Five-turn campaign, step 1 of 5.** Execute Turn 1 in [Chronicle 0005](CHRONICLE.md). Create `experiments/e001b/substrate.js` and `experiments/e001b/SPEC.md`, execute 10,000 ticks and verify conservation, replay and bond validity. The full fixed campaign and acceptance criteria are in Chronicle 0005. Preserve E001a unchanged.
 
 ## Invariants
 
