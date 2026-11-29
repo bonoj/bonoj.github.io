@@ -14,8 +14,9 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [`anatomy/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/anatomy) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/anatomy/README.md) · [page](https://bonoj.github.io/jit/anatomy/) — procedural humanoid geometry lab, continuous arm experiment
 
-## Experiments (79 indexed top-level folders; not a fresh exhaustive count)
+## Experiments (80 indexed top-level folders; not a fresh exhaustive count)
 
+- [`abiotic/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/abiotic) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/abiotic/README.md) — ecology of mechanisms; emergence of abstraction; founding proposition only.
 - [`air/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/air) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/air/README.md) · [page](https://bonoj.github.io/jit/air/)
 - [`acid-base/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/acid-base) · [page](https://bonoj.github.io/jit/acid-base/)
 - [`asimov/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/asimov) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/asimov/README.md) · [page](https://bonoj.github.io/jit/asimov/)
