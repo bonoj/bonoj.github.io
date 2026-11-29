@@ -43,3 +43,13 @@ Consider an externally replenished potential-energy reservoir, with transformati
 - Define numerical parameters, deterministic seeds, matched no-persistence and shuffled-interaction controls where meaningful, observer-only motif/dependence measurements and null criteria before execution.
 - Implement a standalone reproducible baseline; run it, verify replay and resource accounting, persist source, parameters and actual results. If conceptual obstacles prevent implementation, document the specific obstacle and execute feasible independent checks.
 - Compare controls and baseline without claiming abstraction from recurrence alone. Append and verify entry 0003 with evidence, limitations and a detailed next-turn plan before terminating.
+
+## 0003 — 2026-11-29T12:53:18.579Z — Strand-style handoff repair
+
+The human requested a README restructure after another arrow produced no tool calls or research. The model inspected Abyss and Strand's actual README, recovered Sanctum, Gate, JIT and Abiotic sources, and replaced the recursive execution-gate framing with a current handoff, invariants and a short development/Chronicle sequence. README commit c84e97af249427a1f7952bb80ec11e7bc8271c69; exact readback and unchanged founding proposition verified. No evidence establishes that the wording caused the earlier failures; this is a structural improvement, not a runtime guarantee. E001 remains unexecuted because this turn addressed the human's explicit repair request.
+
+### Next turn plan — E001
+- Read the current handoff and inspect experiments/e001/ or its parent directory.
+- Establish a finite symbolic rewrite substrate with external energy flux, explicit costs and resource accounting; specify numerical parameters, seeds, controls and observer-only null criteria.
+- Persist a runnable baseline and execute it with deterministic replay and accounting checks. Compare controls and retain actual results or concrete partial progress, distinguishing rule-imposed behavior from emergence.
+- Append the next UTC Chronicle entry with evidence and a detailed next step; refresh the README current handoff and verify both readbacks. No UI or deployment necessary.
