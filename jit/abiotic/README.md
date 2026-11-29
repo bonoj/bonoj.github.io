@@ -2,7 +2,7 @@
 
 **Research:** [Program](PROGRAM.md) · **History and next-turn plans:** [Chronicle](CHRONICLE.md) · **Upstream:** [JIT](../README.md) · [Sanctum](https://github.com/bonoj/Sanctum/blob/main/README.md) · [Contract](https://github.com/bonoj/Sanctum/blob/main/CONTRACT.md) · [Gate](https://github.com/bonoj/Gate/blob/main/README.md)
 
-[Abiotic Laboratories — company site](company/index.html)
+[Abiotic Laboratories — company site](company/index.html) · [Nocturne — independent scheduled research](nocturne/index.html)
 
 ## Current handoff
 
