@@ -53,3 +53,12 @@ The human requested a README restructure after another arrow produced no tool ca
 - Establish a finite symbolic rewrite substrate with external energy flux, explicit costs and resource accounting; specify numerical parameters, seeds, controls and observer-only null criteria.
 - Persist a runnable baseline and execute it with deterministic replay and accounting checks. Compare controls and retain actual results or concrete partial progress, distinguishing rule-imposed behavior from emergence.
 - Append the next UTC Chronicle entry with evidence and a detailed next step; refresh the README current handoff and verify both readbacks. No UI or deployment necessary.
+
+## 0004 — 2026-11-29T12:55:05.109Z — E001a null chemistry executed
+
+The human authorized continuation. The model implemented a conservative 64-site four-symbol ring with adjacent exchanges, 3 energy units supplied per tick, capacity 128, maintenance 1 and exchange cost 2. Five seeds, 10000 ticks each, persistent/reset/shuffle modes. Observer samples four-symbol motif overlap every 100 ticks. Source a082665e1ebf4dd1aa2e1794769eed2d39aecf32; results 1e70ba8aa671592648d0675274bb4ddf47c2cfac. Exact source and results readback passed. Direct transcription in JS tool runtime executed all 15 cases twice, deterministic replay and per-tick energy accounting passed. Mean overlap sums: persistent 1727.4, reset 1387, shuffle 1346.4. Persistence alone produces elevated recurrence without any computational reuse. Controls impose free external rearrangement; they are observer nulls, not energetically matched chemistries. No copying, composition, functional dependence or amortization exists in this baseline; E001a is a negative calibration, not a full test of E001. No deployment attempted.
+
+### Next turn plan
+- Preserve E001a unchanged. Design E001b with reversible bond formation and cleavage, externally supplied high-potential feedstock and explicit costs for bond/state maintenance and transformations.
+- Determine how a persistent structure can alter a reaction barrier without explicitly rewarding reuse; compare against a matched nonpersistent catalyst control. Predefine throughput and targeted-versus-random removal measurements, accounting for intervention costs.
+- Implement and execute a bounded pilot, verify conservation and replay, persist actual observations and update handoff and Chronicle. Avoid claiming abstraction from catalytic activity alone.
