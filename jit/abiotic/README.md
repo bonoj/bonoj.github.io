@@ -4,7 +4,7 @@
 
 ## Current handoff
 
-**E004 spatial transport comparison complete; calibration pending.** [Laboratory](index.html) · [transport evidence](experiments/e004/transport.json) · [spec](experiments/e004/TRANSPORT.md). No energy reached far core in either condition. Execute controlled conduction calibration in [Chronicle 0015](CHRONICLE.md). Original page checkpoint f6058815 preserved; live deployment/runtime still unverified.
+**E004 imposed-chain calibration passed; natural growth comparison pending.** [Laboratory](index.html) · [calibration](experiments/e004/calibration.json) · [evidence](experiments/index.html). Fixed chain delivered far-core reactions in all five seeds; natural networks did not. Execute growth comparison in [Chronicle 0016](CHRONICLE.md). Original page checkpoint f6058815 preserved; live deployment/runtime unverified.
 
 ## Invariants
 
