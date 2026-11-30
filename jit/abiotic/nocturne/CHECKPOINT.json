@@ -3,9 +3,9 @@
   "state": "in_progress",
   "owner": "N003-2026-11-30T07:57:45.797Z",
   "slot": "2026-11-30T07:00:00Z",
-  "leaseUtc": "2026-11-30T08:00:03.804Z",
+  "leaseUtc": "2026-11-30T08:01:57.550Z",
   "experiment": "N003",
-  "phase": "compute",
+  "phase": "replay_pending",
   "outputs": [
     "N003/SPEC.md",
     "N003/run.js",
@@ -15,8 +15,10 @@
     "N003/replay.json"
   ],
   "lastVerified": {
-    "batch": 2,
-    "ticks": 48000,
-    "results": "30b25986d8efa49681db920214da4160d51f4ded"
-  }
+    "batch": 3,
+    "ticks": 72000,
+    "results": "d519f6d823851156d5091b057745c5b7db004dca"
+  },
+  "invocationTicks": 96000,
+  "blocker": "Tool call limit lost computed seed 3 before persistence; rerun recovered it. Invocation budget leaves insufficient ticks for prescribed 24000-tick replay. Resume replay only on next authorized invocation."
 }
