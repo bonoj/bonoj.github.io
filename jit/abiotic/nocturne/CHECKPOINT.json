@@ -3,7 +3,7 @@
   "state": "in_progress",
   "owner": "N003-recovery-2026-11-30T09:59:08.786Z",
   "slot": "2026-11-30T09:00:00Z",
-  "leaseUtc": "2026-11-30T09:59:30.590Z",
+  "leaseUtc": "2026-11-30T09:59:51.195Z",
   "experiment": "N003",
   "phase": "replay_pending",
   "outputs": [
@@ -19,7 +19,7 @@
     "ticks": 72000,
     "results": "d519f6d823851156d5091b057745c5b7db004dca"
   },
-  "invocationTicks": 6000,
+  "invocationTicks": 12000,
   "blocker": "Tool call limit lost computed seed 3 before persistence; rerun recovered it. Invocation budget leaves insufficient ticks for prescribed 24000-tick replay. Resume replay only on next authorized invocation.",
   "recoveredOwner": "N003-2026-11-30T07:57:45.797Z",
   "recoveredSlot": "2026-11-30T07:00:00Z",
@@ -30,6 +30,13 @@
       "exact": true,
       "ticks": 6000,
       "elapsedMs": 14494
+    },
+    {
+      "springs": true,
+      "relocate": true,
+      "exact": true,
+      "ticks": 6000,
+      "elapsedMs": 14212
     }
   ]
 }
