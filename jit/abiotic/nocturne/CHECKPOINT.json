@@ -1,9 +1,9 @@
 {
   "campaign": "nocturne-001",
   "state": "in_progress",
-  "owner": "N003-2026-11-30T07:57:45.797Z",
-  "slot": "2026-11-30T07:00:00Z",
-  "leaseUtc": "2026-11-30T08:01:57.550Z",
+  "owner": "N003-recovery-2026-11-30T09:59:08.786Z",
+  "slot": "2026-11-30T09:00:00Z",
+  "leaseUtc": "2026-11-30T09:59:08.786Z",
   "experiment": "N003",
   "phase": "replay_pending",
   "outputs": [
@@ -19,6 +19,9 @@
     "ticks": 72000,
     "results": "d519f6d823851156d5091b057745c5b7db004dca"
   },
-  "invocationTicks": 96000,
-  "blocker": "Tool call limit lost computed seed 3 before persistence; rerun recovered it. Invocation budget leaves insufficient ticks for prescribed 24000-tick replay. Resume replay only on next authorized invocation."
+  "invocationTicks": 0,
+  "blocker": "Tool call limit lost computed seed 3 before persistence; rerun recovered it. Invocation budget leaves insufficient ticks for prescribed 24000-tick replay. Resume replay only on next authorized invocation.",
+  "recoveredOwner": "N003-2026-11-30T07:57:45.797Z",
+  "recoveredSlot": "2026-11-30T07:00:00Z",
+  "replayArms": []
 }
