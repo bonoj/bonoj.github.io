@@ -1,17 +1,19 @@
 {
   "id": "nocturne-001",
-  "status": "ready",
+  "status": "running",
   "maxSlots": 8,
-  "completedCycles": 0,
-  "completedSlots": [],
-  "startedAt": null,
+  "completedCycles": 1,
+  "completedSlots": [
+    "2026-11-30T05:00:00Z"
+  ],
+  "startedAt": "2026-11-30T05:03:50Z",
   "window": {
     "timezone": "America/New_York",
     "start": "2026-11-30T00:00:00-05:00",
     "endExclusive": "2026-11-30T08:00:00-05:00"
   },
-  "frontier": "N001 fixed-chain continuous energy calibration",
-  "next": "Prespecify and execute first bounded calibration batch; compare original matched drive, integer control, fractional conservative transport, no transport and leakage-off diagnostic; preserve manual E005",
+  "frontier": "N002 spatial concentration and bond-mediated trapping",
+  "next": "Prespecify paired spring-on/off free topology comparison with matched exogenous motion and source schedule; measure occupancy, residence and connectivity.",
   "budget": {
     "maxSimulationTicksPerInvocation": 100000,
     "maxComputeBatchSeconds": 30,
