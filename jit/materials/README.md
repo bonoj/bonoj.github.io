@@ -88,3 +88,8 @@ Path: `jit/materials/index.html` (GitHub Pages, `master`).
 - Separate raymarched WebGL signed-distance-field experiment: two spherical volumes, smooth-min envelope, orbital camera, assimilation scrub/play, blend radius, membrane rim glow, and interior density controls.
 - **Not a recipe in the fixed-geometry forge**: preserve the 37 original indexed materials and specimen stress test. Linked via `◎ Fusion` in forge header.
 - This is a visual membrane-fusion approximation, not physical osmosis, conserved volume, fluid dynamics, or true optical transmission. Source readback verified; phone runtime validation pending.
+
+
+## December 1, 2026 — separable subsurface diffusion (materials/05)
+
+Opt-in screen-space diffusion added to the fixed specimen forge. Four recipes: alabaster-sss, jade-sss, wax-sss, glacier-ice-sss (original ice mode retained). Beauty and diffuse-only geometry passes followed by horizontal diffusion and vertical diffusion/composite; RGB Gaussian widths, depth rejection, foreground mask, and unblurred specular/glow. Strength zero uses the original single scene render. Radius is CSS pixels at reference depth 7.3, scaled by perspective and device pixel ratio. Recipe and Eye export `sss` as [strength, red, green, blue, radius]; Eye reports aggregate draw calls and pass count. This is screen-space diffuse-radiance approximation, not thickness-based transmission, exact BSSRDF, or measured material profiles. Source verified at 57b90da5; runtime validation pending at time of entry.
