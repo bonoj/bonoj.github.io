@@ -188,7 +188,7 @@ const postMaterial=new T.ShaderMaterial({depthTest:false,depthWrite:false,unifor
  for(int i=-8;i<=8;i++){float f=float(i)/8.;vec2 uv=vUv+uAxis*f*radius/uResolution;
  vec4 sampleColor=texture2D(uInput,uv);float sz=linearDepth(texture2D(uDepth,uv).r);
  float accept=step(.5,sampleColor.a)*(1.-smoothstep(.12,.55,abs(sz-z)));
- vec3 k=exp(-.5*pow(vec3(f*2.5)/max(uSpread,vec3(.1)),vec3(2.)))*accept;
+ vec3 k=exp(-.5*pow(vec3(abs(f)*2.5)/max(uSpread,vec3(.1)),vec3(2.)))*accept;
  sum+=sampleColor.rgb*k;weights+=k;}
  vec3 scattered=sum/max(weights,vec3(.00001));
  gl_FragColor=uFinal>.5?vec4(max(beauty+(scattered-original.rgb)*uStrength,vec3(0.)),1.):vec4(scattered,1.);
