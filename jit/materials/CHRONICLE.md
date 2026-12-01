@@ -130,3 +130,8 @@
 ## October 27, 2026 — Membrane Fusion joins Material Forge
 
 User praised the in-chat 3D raymarched fusion shader and requested deployment into Materials. Chose a standalone satellite `jit/materials/fusion/index.html`, rather than replacing the fixed specimen or adding a geometry-changing recipe. Preserved orbit, scrub, autoplay, and exposed blend radius, rim glow, internal density. Linked from the existing forge header. The field creates a shared implicit boundary; internal density is illustrative rather than a conservation simulation. Await visual testing on phone.
+
+
+## December 1, 2026 — separable subsurface diffusion (materials/05)
+
+Opt-in screen-space diffusion added to the fixed specimen forge. Four recipes: alabaster-sss, jade-sss, wax-sss, glacier-ice-sss (original ice mode retained). Beauty and diffuse-only geometry passes followed by horizontal diffusion and vertical diffusion/composite; RGB Gaussian widths, depth rejection, foreground mask, and unblurred specular/glow. Strength zero uses the original single scene render. Radius is CSS pixels at reference depth 7.3, scaled by perspective and device pixel ratio. Recipe and Eye export `sss` as [strength, red, green, blue, radius]; Eye reports aggregate draw calls and pass count. This is screen-space diffuse-radiance approximation, not thickness-based transmission, exact BSSRDF, or measured material profiles. Source verified at 57b90da5; runtime validation pending at time of entry.
