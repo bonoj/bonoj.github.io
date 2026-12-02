@@ -16,7 +16,7 @@ function create(seed=1){
  else if(i<18){const j=i-12;x=-120+(j%3)*110;y=j<3?-12:12;}
  else if(i<26){const j=i-18;x=-138+(j%4)*89;y=j<4?-43:43;}
  else{x=-140+(i-26)*92;y=0;}return{x:b.x+x,y:b.y+y};}
- function travel(w,x,y,phase){w.fromX=w.x;w.fromY=w.y;w.toX=x;w.toY=y;w.start=tick;w.end=tick+Math.max(8,Math.ceil(Math.hypot(x-w.x,y-w.y)/11));w.phase=phase;}
+ function travel(w,x,y,phase){w.fromX=w.x;w.fromY=w.y;w.toX=x;w.toY=y;w.start=tick;w.end=tick+Math.max(8,Math.ceil(Math.hypot(x-w.x,y-w.y)/10.6));w.phase=phase;}
  function ceiling(n){let c=0;for(const q of QUOTAS){c+=q;if(n<c)return c;}return TOTAL;}
  const committed=()=>ships.reduce((a,s)=>a+(s.active?TOTAL-s.installed-s.reserved:0),0);
  function step(){
@@ -24,7 +24,7 @@ function create(seed=1){
  for(let i=0;i<3;i++){const s=ships[i];if(s.depart>=0&&tick-s.depart>=125){exported+=TOTAL;launched++;ships[i]=fresh(i,false);}}
  for(let i=0;i<3;i++)if(!ships[i].active&&stock-committed()>=TOTAL)ships[i]=fresh(i,true);
  for(const w of workers){
- if(w.phase!=='idle'){const t=Math.min(1,(tick-w.start)/(w.end-w.start));w.x=w.fromX+(w.toX-w.fromX)*t;w.y=w.fromY+(w.toY-w.fromY)*t;if(t>=1){if(w.phase==='deliver'){const s=ships[w.bay];if(s.id!==w.ship||w.cargo!==1||s.parts.includes(w.slot))throw Error('reservation identity');s.parts.push(w.slot);s.installed++;s.reserved--;w.cargo=0;w.ship=0;w.slot=-1;const h=home(w);travel(w,h.x,h.y,'return');}else w.phase='idle';}}
+ if(w.phase!=='idle'){const t=Math.min(1,(tick-w.start)/(w.end-w.start));const u=t*t*t*(10+t*(-15+6*t));w.x=w.fromX+(w.toX-w.fromX)*u;w.y=w.fromY+(w.toY-w.fromY)*u;if(t>=1){if(w.phase==='deliver'){const s=ships[w.bay];if(s.id!==w.ship||w.cargo!==1||s.parts.includes(w.slot))throw Error('reservation identity');s.parts.push(w.slot);s.installed++;s.reserved--;w.cargo=0;w.ship=0;w.slot=-1;const h=home(w);travel(w,h.x,h.y,'return');}else w.phase='idle';}}
  if(w.phase==='idle'){const s=ships[w.bay];if(s.active&&stock>0&&s.depart<0&&s.installed+s.reserved<ceiling(s.installed)){const i=s.installed+s.reserved,pos=slot(s,i);stock--;s.reserved++;w.cargo=1;w.ship=s.id;w.slot=i;travel(w,pos.x,pos.y,'deliver');}}
  }
  for(const s of ships)if(s.active&&s.installed===TOTAL&&s.reserved===0&&s.depart<0)s.depart=tick;
