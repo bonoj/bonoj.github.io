@@ -16,7 +16,7 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 ## Experiments (80 indexed top-level folders; not a fresh exhaustive count)
 
-- [`exordium/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/exordium) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/exordium/README.md) · [page](https://bonoj.github.io/jit/exordium/) — enterprise foundry concept and local venture-brief instrument; no monetization.
+- [`exordium/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/exordium) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/exordium/README.md) · [page](https://bonoj.github.io/jit/exordium/) — enterprise foundry with finite-material orbital shipyard simulation; no monetization.
 - [`abiotic/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/abiotic) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/abiotic/README.md) — ecology of mechanisms; emergence of abstraction; founding proposition only.
 - [`air/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/air) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/air/README.md) · [page](https://bonoj.github.io/jit/air/)
 - [`acid-base/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/acid-base) · [page](https://bonoj.github.io/jit/acid-base/)
