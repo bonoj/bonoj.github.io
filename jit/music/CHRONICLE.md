@@ -72,3 +72,7 @@ Listen for actual causal conversation: a call, a recognizable answer, and a diff
 ## Experience 013 — 2026-11-29T17:35:59.323Z — The Iron Tide instrumental proof
 
 User ➡️ authorized original sixteen-bar instrumental study after preserving the turn pair in IRON-TIDE.md. Implemented five live synthesized roles, 142 BPM, D Dorian, six folk subdivisions against four quarter beats, acoustic breaks every fourth bar, no vocals. 614 scheduled events; score bounds and industrial silence in bars 4/8/12/16 checked. Source `26decec7`, integration `41e110d0`; exact readback verified. Public deployment and listening remain unverified; paired device connected: false. Next: evaluate actual timbre and melody, revise before expanding to a song.
+
+## Experience 014 — 2026-12-03T16:50:30.885Z — Contrapunctus
+
+Human authorized combined JIT Music publication of two exported lessons. Exact source copies verified against private originals; integration commit 467e5377ce0c9cd49173ccbe417ba8ae0318a5c6, previous index blob 25b552fb309498665d783312dc373f29cba73d67. Original thirteen experiences and publisher unchanged; new panel mounts one lesson at a time, stops/removes frame on navigation. Inline scripts parse, reversing three insertions reproduces original index. Public delivery and listening verified separately; no new service or spend.
