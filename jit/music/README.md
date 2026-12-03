@@ -28,6 +28,7 @@ Canonical entrypoint: https://bonoj.github.io/jit/music/
 | 011 | The Bathyal | Seven pluckable D Dorian strings; procedural resonances and ocean descent through five depth regions |
 | 012 | Living Ocean | 56 depth-distributed creatures; six families exchanging motifs in spatially coupled call-and-response; touch to call |
 | 013 | The Iron Tide | Original sixteen-bar technoceltic instrumental; five independently mutable synthesized voices |
+| 014 | Contrapunctus | Two portable interactive lessons: imitation and invertible counterpoint |
 
 ## Experience 004 — Field Music
 
@@ -99,3 +100,7 @@ A successor to 011's contemplative descent. Fifty-six creatures are distributed 
 ### Instrumental proof
 
 142 BPM quarter-note clock, D Dorian; six equal folk eighth-note positions per four-beat industrial bar (compound pulse with two dotted accents against four quarter accents). Five synthesized roles, acoustic-only bars 4/8/12/16, 27.04-second score, no external samples or vocals. User-gesture playback, stem mutes, navigation and visibility stop. Module `iron-tide.js` commit `26decec791f892644d8b5b9e0c2bdb4fc926bd25`; integration `41e110d08818aa10a5d3a33950d73cbfbcbeef30`. Syntax, score bounds, break schedule and exact readback checked; public audio and musical quality not verified. Next: listen and revise timbres and hook before expanding arrangement.
+
+## Experience 014 — Contrapunctus
+
+[Combined experience](https://bonoj.github.io/jit/music/#contrapunctus). Original extracted HTML lessons preserved byte-for-byte in `contrapunctus-1.html` and `contrapunctus-2.html`, mounted one at a time in the existing music registry. Switching lessons or leaving the experience stops and removes the active frame; no autoplay. Source blobs 73ca27d2feee62a8a983510740c31626ef5b06cc and a24d2da9a621a17d54efacdb6ea0d0a66916efbd. Integration commit 467e5377ce0c9cd49173ccbe417ba8ae0318a5c6. Exact readback and inline script parsing passed; live browser and listening acceptance require separate verification.
