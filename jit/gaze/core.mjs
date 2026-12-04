@@ -5,7 +5,7 @@ export function features(p,w,h){
  const eye=(a,b,iris,top,bottom)=>{let A=v(a),B=v(b),I=v(iris),T=v(top),D=v(bottom),dx=B.x-A.x,dy=B.y-A.y,L=Math.hypot(dx,dy);if(L<4)return null;return {x:((I.x-A.x)*dx+(I.y-A.y)*dy)/(L*L),y:((I.y-(A.y+B.y)/2)*dx-(I.x-(A.x+B.x)/2)*dy)/(L*L),open:dist(T,D)/L}};
  let l=eye(33,133,468,159,145),r=eye(362,263,473,386,374);if(!l||!r)return null;
  let n=v(1),a=v(33),b=v(263),mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2},span=dist(a,b);if(span<20)return null;
- let out={f:[(l.x+r.x)/2,(l.y+r.y)/2,(n.x-mid.x)/span,(n.y-mid.y)/span,mid.x/w,mid.y/h],head:[mid.x/w,mid.y/h],span:span/w,open:[l.open,r.open],clear:Math.min(l.open,r.open)>=.055};
+ let out={f:[(l.x+r.x)/2,(l.y+r.y)/2,(n.x-mid.x)/span,(n.y-mid.y)/span,mid.x/w,mid.y/h],head:[mid.x/w,mid.y/h],span:span/w,open:[l.open,r.open],eye:[l.x,l.y,r.x,r.y],clear:Math.min(l.open,r.open)>=.08};
  return out.f.every(Number.isFinite)?out:null;
 }
 export function fit(rows){
@@ -22,3 +22,20 @@ export function fit(rows){
  return {mean,sd,bx:A.map(x=>x[m]),by:A.map(x=>x[m+1])};
 }
 export function predict(model,f){let a=[1,...f.map((x,i)=>(x-model.mean[i])/model.sd[i])];let dot=b=>a.reduce((s,x,i)=>s+x*b[i],0);return [clamp(dot(model.bx)),clamp(dot(model.by))];}
+
+export function eyeGate(f, categories){
+ if(!f||!f.clear||!Array.isArray(categories))return false;
+ const score=k=>categories.find(c=>c.categoryName===k)?.score;
+ const l=score('eyeBlinkLeft'),r=score('eyeBlinkRight');
+ return Number.isFinite(l)&&Number.isFinite(r)&&Math.max(l,r)<.35;
+}
+// Compare fresh withheld fixations to a constant and pose-only comparator.
+export function assess(train,test,key,W,H){
+ const rows=train.map(r=>({f:r[key],x:r.x,y:r.y}));
+ const m=fit(rows);if(!m||!test.length)return null;
+ const cx=rows.reduce((s,r)=>s+r.x,0)/rows.length,cy=rows.reduce((s,r)=>s+r.y,0)/rows.length;
+ const e=(a,b)=>Math.hypot((a[0]-b.x)*W,(a[1]-b.y)*H);
+ const error=test.reduce((s,r)=>s+e(predict(m,r[key]),r),0)/test.length;
+ const constant=test.reduce((s,r)=>s+e([cx,cy],r),0)/test.length;
+ return {m,error,constant,pass:Number.isFinite(error)&&constant>0&&error<.70*constant};
+}
