@@ -14,7 +14,9 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [`anatomy/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/anatomy) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/anatomy/README.md) · [page](https://bonoj.github.io/jit/anatomy/) — procedural humanoid geometry lab, continuous arm experiment
 
-## Experiments (81 indexed top-level folders; not a fresh exhaustive count)
+## Experiments (historical count 81; not a fresh exhaustive count)
+
+- [`storytime/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/storytime) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/storytime/README.md) — chat-driven narrative laboratory, Storyteller/Wanderer role separation and deterministic world systems; source only, no browser page yet.
 
 - [`exordium/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/exordium) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/exordium/README.md) · [page](https://bonoj.github.io/jit/exordium/) — enterprise foundry with finite-material orbital shipyard simulation; no monetization.
 - [`abiotic/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/abiotic) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/abiotic/README.md) — ecology of mechanisms; emergence of abstraction; founding proposition only.
