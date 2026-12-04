@@ -1,32 +1,45 @@
 {
   "schema": "storytime/v1",
-  "turn": 0,
-  "rng": 20261204,
+  "turn": 1,
+  "rng": 3298992550,
   "scene": {
     "title": "The Drowned Observatory",
-    "description": "A brass instrument turns beneath a glass dome, tracing a star absent from the sky. Water laps against a sealed cabinet."
+    "description": "The wax breaks, and a tiny brass astronomer tumbles out, indignantly wringing seawater from his coat. He thrusts a starless chart into your hands and whispers that the instrument has been tracking something beneath the observatory, not above it."
   },
   "locations": [
     {
       "title": "The Lantern Bridge",
-      "age": 0,
+      "age": 1,
       "visited": false
     },
     {
       "title": "The Quiet Archive",
-      "age": 0,
+      "age": 1,
       "visited": false
     }
   ],
-  "facts": [],
-  "inventory": [],
-  "presences": [],
+  "facts": [
+    "The cabinet's wax seal has been broken",
+    "The brass astronomer claims the instrument tracks something beneath the observatory"
+  ],
+  "inventory": [
+    {
+      "name": "starless chart",
+      "age": 0
+    }
+  ],
+  "presences": [
+    {
+      "name": "brass astronomer",
+      "age": 0
+    }
+  ],
   "environment": {
     "weather": "clear",
     "visibility": "clear",
     "ambientThreat": "low",
     "timeOfDay": "night",
-    "age": 0
+    "age": 1
   },
   "genre": {
     "primaryGenre": "high fantasy",
@@ -37,6 +50,120 @@
     "mode": "normal",
     "note": ""
   },
-  "history": [],
+  "history": [
+    {
+      "turn": 1,
+      "before": {
+        "scene": "The Drowned Observatory",
+        "possibleLocations": [
+          "The Lantern Bridge",
+          "The Quiet Archive"
+        ],
+        "genre": {
+          "primaryGenre": "high fantasy",
+          "tone": "comedic",
+          "realism": "surreal"
+        },
+        "environment": {
+          "weather": "clear",
+          "visibility": "clear",
+          "ambientThreat": "low",
+          "timeOfDay": "night",
+          "age": 0
+        },
+        "presences": [],
+        "inventory": [],
+        "facts": [],
+        "pressure": {
+          "mode": "normal",
+          "note": ""
+        },
+        "recentActions": []
+      },
+      "previousDescription": "A brass instrument turns beneath a glass dome, tracing a star absent from the sky. Water laps against a sealed cabinet.",
+      "affordances": [
+        {
+          "key": "choice_1",
+          "action": "Break the cabinet's wax seal",
+          "intent": "commit to discovering what was deliberately withheld"
+        },
+        {
+          "key": "choice_2",
+          "action": "Set the brass instrument to the missing star's opposite bearing",
+          "intent": "interrupt its centuries-old observation"
+        },
+        {
+          "key": "choice_3",
+          "action": "Cross to The Lantern Bridge",
+          "intent": "leave the flooded observatory behind"
+        }
+      ],
+      "chosen": {
+        "key": "choice_1",
+        "action": "Break the cabinet's wax seal",
+        "intent": "commit to discovering what was deliberately withheld"
+      },
+      "reason": "I would rather understand why someone sealed the cabinet before I interfere with the instrument. Whoever left it here expected the water to rise.",
+      "mutation": {
+        "description": "The wax breaks, and a tiny brass astronomer tumbles out, indignantly wringing seawater from his coat. He thrusts a starless chart into your hands and whispers that the instrument has been tracking something beneath the observatory, not above it.",
+        "new_facts": [
+          "The cabinet's wax seal has been broken",
+          "The brass astronomer claims the instrument tracks something beneath the observatory"
+        ],
+        "new_items": [
+          "starless chart"
+        ],
+        "new_presences": [
+          "brass astronomer"
+        ],
+        "new_locations": []
+      },
+      "events": [
+        {
+          "type": "inventory-added",
+          "name": "starless chart"
+        },
+        {
+          "type": "presences-added",
+          "name": "brass astronomer"
+        }
+      ],
+      "after": {
+        "scene": "The Drowned Observatory",
+        "possibleLocations": [
+          "The Lantern Bridge",
+          "The Quiet Archive"
+        ],
+        "genre": {
+          "primaryGenre": "high fantasy",
+          "tone": "comedic",
+          "realism": "surreal"
+        },
+        "environment": {
+          "weather": "clear",
+          "visibility": "clear",
+          "ambientThreat": "low",
+          "timeOfDay": "night",
+          "age": 1
+        },
+        "presences": [
+          "brass astronomer"
+        ],
+        "inventory": [
+          "starless chart"
+        ],
+        "facts": [
+          "The cabinet's wax seal has been broken",
+          "The brass astronomer claims the instrument tracks something beneath the observatory"
+        ],
+        "pressure": {
+          "mode": "normal",
+          "note": ""
+        },
+        "recentActions": []
+      },
+      "rng": 3298992550
+    }
+  ],
   "chapters": []
 }
