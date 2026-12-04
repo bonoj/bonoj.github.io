@@ -3,9 +3,9 @@ export function features(p,w,h){
  if(!p||p.length<478||!(w>0&&h>0))return null;
  const v=i=>({x:p[i].x*w,y:p[i].y*h}),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
  const eye=(a,b,iris,top,bottom)=>{let A=v(a),B=v(b),I=v(iris),T=v(top),D=v(bottom),dx=B.x-A.x,dy=B.y-A.y,L=Math.hypot(dx,dy);if(L<4)return null;return {x:((I.x-A.x)*dx+(I.y-A.y)*dy)/(L*L),y:((I.y-(A.y+B.y)/2)*dx-(I.x-(A.x+B.x)/2)*dy)/(L*L),open:dist(T,D)/L}};
- let l=eye(33,133,468,159,145),r=eye(362,263,473,386,374);if(!l||!r||Math.min(l.open,r.open)<.10)return null;
+ let l=eye(33,133,468,159,145),r=eye(362,263,473,386,374);if(!l||!r)return null;
  let n=v(1),a=v(33),b=v(263),mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2},span=dist(a,b);if(span<20)return null;
- let out={f:[(l.x+r.x)/2,(l.y+r.y)/2,(n.x-mid.x)/span,(n.y-mid.y)/span,mid.x/w,mid.y/h],head:[mid.x/w,mid.y/h],span:span/w};
+ let out={f:[(l.x+r.x)/2,(l.y+r.y)/2,(n.x-mid.x)/span,(n.y-mid.y)/span,mid.x/w,mid.y/h],head:[mid.x/w,mid.y/h],span:span/w,open:[l.open,r.open],clear:Math.min(l.open,r.open)>=.055};
  return out.f.every(Number.isFinite)?out:null;
 }
 export function fit(rows){
