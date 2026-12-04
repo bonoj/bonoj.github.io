@@ -1,1 +1,35 @@
-{}
+{
+  "turn": 1,
+  "affordances": [
+    {
+      "action": "Break the cabinet's wax seal",
+      "intent": "commit to discovering what was deliberately withheld"
+    },
+    {
+      "action": "Set the brass instrument to the missing star's opposite bearing",
+      "intent": "interrupt its centuries-old observation"
+    },
+    {
+      "action": "Cross to The Lantern Bridge",
+      "intent": "leave the flooded observatory behind"
+    }
+  ],
+  "decision": {
+    "key": "choice_1",
+    "reason": "I would rather understand why someone sealed the cabinet before I interfere with the instrument. Whoever left it here expected the water to rise."
+  },
+  "mutation": {
+    "description": "The wax breaks, and a tiny brass astronomer tumbles out, indignantly wringing seawater from his coat. He thrusts a starless chart into your hands and whispers that the instrument has been tracking something beneath the observatory, not above it.",
+    "new_facts": [
+      "The cabinet's wax seal has been broken",
+      "The brass astronomer claims the instrument tracks something beneath the observatory"
+    ],
+    "new_items": [
+      "starless chart"
+    ],
+    "new_presences": [
+      "brass astronomer"
+    ],
+    "new_locations": []
+  }
+}
