@@ -1,1 +1,31 @@
-{}
+{
+  "turn": 2,
+  "affordances": [
+    {
+      "action": "Lay the starless chart across the brass instrument",
+      "intent": "commit the chart to the instrument's unknown purpose"
+    },
+    {
+      "action": "Demand that the brass astronomer swear to accompany you below",
+      "intent": "bind his fate to your investigation"
+    },
+    {
+      "action": "Carry the secret to The Quiet Archive",
+      "intent": "seek corroboration away from the astronomer"
+    }
+  ],
+  "decision": {
+    "key": "choice_1",
+    "reason": "He has already given me something tangible. I trust a test of his claim more than another promise, even if it costs me the chart."
+  },
+  "mutation": {
+    "description": "The starless chart dissolves into pinpricks of blue light, which settle across the flooded floor in the outline of a spiral staircase. The brass astronomer removes his hat as a bell tolls far below, and the instrument abruptly points toward the wanderer.",
+    "new_facts": [
+      "The starless chart has dissolved into a luminous outline of a spiral staircase on the observatory floor",
+      "The brass instrument now points toward the wanderer"
+    ],
+    "new_items": [],
+    "new_presences": [],
+    "new_locations": []
+  }
+}
