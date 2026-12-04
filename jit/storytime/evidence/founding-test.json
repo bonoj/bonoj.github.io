@@ -1,1 +1,35 @@
-{}
+{
+  "runtime": "Code Mode JS; exact function declarations serialized into engine.mjs",
+  "tests": [
+    {
+      "name": "role isolation",
+      "pass": true
+    },
+    {
+      "name": "bad key leaves source untouched",
+      "pass": true
+    },
+    {
+      "name": "exact three and no duplicates",
+      "pass": true
+    },
+    {
+      "name": "travel and inventory",
+      "pass": true
+    },
+    {
+      "name": "ten turns, expiry, weather, chapter and exact replay",
+      "pass": true
+    },
+    {
+      "name": "pressure and mutation validation",
+      "pass": true
+    },
+    {
+      "name": "chapter gate",
+      "pass": true
+    }
+  ],
+  "synthetic": true,
+  "liveLLM": false
+}
