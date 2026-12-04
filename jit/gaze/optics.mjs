@@ -9,7 +9,7 @@ export function inspect(gray,w,h,bounds,thresholdOffset=0){
  }
  if(count<20)return null;
  const quant=q=>{let sum=0;for(let i=0;i<256;i++){sum+=hist[i];if(sum>=q*count)return i}return 255};
- const p10=quant(.10),p50=quant(.50),p90=quant(.90),cut=Math.max(0,Math.min(255,Math.round(p10+(p50-p10)*.38+thresholdOffset)));
+ const p02=quant(.02),p10=quant(.10),p50=quant(.50),p90=quant(.90),cut=Math.max(0,Math.min(255,Math.round(p02+(p50-p02)*.38+thresholdOffset)));
  for(let i=0;i<n;i++)if(mask[i]&&gray[i]<=cut)binary[i]=1;
  const seen=new Uint8Array(n),queue=new Int32Array(n),candidates=[];
  for(let seed=0;seed<n;seed++){
@@ -29,6 +29,6 @@ export function inspect(gray,w,h,bounds,thresholdOffset=0){
   candidates.push({cx,cy,major,minor,angle,area:tail,score,round,fill});
  }
  candidates.sort((a,b)=>b.score-a.score);
- const best=p90-p10>=15&&candidates[0]?.score>=.35?candidates[0]:null;
+ const best=p90-p02>=15&&candidates[0]?.score>=.35?candidates[0]:null;
  return {mask,binary,edges,best,candidates:candidates.length,cut,p10,p50,p90,count};
 }
