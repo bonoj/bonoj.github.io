@@ -1,20 +1,20 @@
 {
   "schema": "storytime/v1",
-  "turn": 2,
-  "rng": 3474229192,
+  "turn": 3,
+  "rng": 141143098,
   "scene": {
     "title": "The Drowned Observatory",
-    "description": "The starless chart dissolves into pinpricks of blue light, which settle across the flooded floor in the outline of a spiral staircase. The brass astronomer removes his hat as a bell tolls far below, and the instrument abruptly points toward the wanderer."
+    "description": "Drizzle freckles the glass dome as the brass astronomer confesses that the observatory has been without an appointed keeper for a century, and that he has mistaken you for the replacement. Before you can object, he produces a tiny silver badge bearing your likeness, which he presses into your palm as the bell below begins to ring a second time."
   },
   "locations": [
     {
       "title": "The Lantern Bridge",
-      "age": 2,
+      "age": 3,
       "visited": false
     },
     {
       "title": "The Quiet Archive",
-      "age": 2,
+      "age": 3,
       "visited": false
     }
   ],
@@ -22,21 +22,29 @@
     "The cabinet's wax seal has been broken",
     "The brass astronomer claims the instrument tracks something beneath the observatory",
     "The starless chart has dissolved into a luminous outline of a spiral staircase on the observatory floor",
-    "The brass instrument now points toward the wanderer"
+    "The brass instrument now points toward the wanderer",
+    "The brass astronomer claims the observatory has lacked an appointed keeper for a century",
+    "The brass astronomer identifies the wanderer as the replacement keeper",
+    "The silver badge bears the wanderer's likeness"
   ],
-  "inventory": [],
+  "inventory": [
+    {
+      "name": "silver badge",
+      "age": 0
+    }
+  ],
   "presences": [
     {
       "name": "brass astronomer",
-      "age": 1
+      "age": 2
     }
   ],
   "environment": {
-    "weather": "clear",
-    "visibility": "clear",
-    "ambientThreat": "low",
+    "weather": "drizzle",
+    "visibility": "hazy",
+    "ambientThreat": "rising",
     "timeOfDay": "night",
-    "age": 2
+    "age": 3
   },
   "genre": {
     "primaryGenre": "high fantasy",
@@ -276,6 +284,132 @@
         ]
       },
       "rng": 3474229192
+    },
+    {
+      "turn": 3,
+      "before": {
+        "scene": "The Drowned Observatory",
+        "possibleLocations": [
+          "The Lantern Bridge",
+          "The Quiet Archive"
+        ],
+        "genre": {
+          "primaryGenre": "high fantasy",
+          "tone": "comedic",
+          "realism": "surreal"
+        },
+        "environment": {
+          "weather": "clear",
+          "visibility": "clear",
+          "ambientThreat": "low",
+          "timeOfDay": "night",
+          "age": 2
+        },
+        "presences": [
+          "brass astronomer"
+        ],
+        "inventory": [],
+        "facts": [
+          "The cabinet's wax seal has been broken",
+          "The brass astronomer claims the instrument tracks something beneath the observatory",
+          "The starless chart has dissolved into a luminous outline of a spiral staircase on the observatory floor",
+          "The brass instrument now points toward the wanderer"
+        ],
+        "pressure": {
+          "mode": "normal",
+          "note": ""
+        },
+        "recentActions": [
+          "Break the cabinet's wax seal",
+          "Lay the starless chart across the brass instrument"
+        ]
+      },
+      "previousDescription": "The starless chart dissolves into pinpricks of blue light, which settle across the flooded floor in the outline of a spiral staircase. The brass astronomer removes his hat as a bell tolls far below, and the instrument abruptly points toward the wanderer.",
+      "affordances": [
+        {
+          "key": "choice_1",
+          "action": "Step into the luminous spiral on the observatory floor",
+          "intent": "accept whatever summons the instrument has revealed"
+        },
+        {
+          "key": "choice_2",
+          "action": "Tell the brass astronomer that the instrument is pointing at you and demand his account",
+          "intent": "force him to acknowledge his involvement"
+        },
+        {
+          "key": "choice_3",
+          "action": "Depart for The Quiet Archive",
+          "intent": "seek a record of the instrument before answering its summons"
+        }
+      ],
+      "chosen": {
+        "key": "choice_2",
+        "action": "Tell the brass astronomer that the instrument is pointing at you and demand his account",
+        "intent": "force him to acknowledge his involvement"
+      },
+      "reason": "He took off his hat before the bell finished ringing. I suspect he knows what this ceremony means, and I would like to know whether I am its guest or its subject.",
+      "mutation": {
+        "description": "Drizzle freckles the glass dome as the brass astronomer confesses that the observatory has been without an appointed keeper for a century, and that he has mistaken you for the replacement. Before you can object, he produces a tiny silver badge bearing your likeness, which he presses into your palm as the bell below begins to ring a second time.",
+        "new_facts": [
+          "The brass astronomer claims the observatory has lacked an appointed keeper for a century",
+          "The brass astronomer identifies the wanderer as the replacement keeper",
+          "The silver badge bears the wanderer's likeness"
+        ],
+        "new_items": [
+          "silver badge"
+        ],
+        "new_presences": [],
+        "new_locations": []
+      },
+      "events": [
+        {
+          "type": "inventory-added",
+          "name": "silver badge"
+        }
+      ],
+      "after": {
+        "scene": "The Drowned Observatory",
+        "possibleLocations": [
+          "The Lantern Bridge",
+          "The Quiet Archive"
+        ],
+        "genre": {
+          "primaryGenre": "high fantasy",
+          "tone": "comedic",
+          "realism": "surreal"
+        },
+        "environment": {
+          "weather": "drizzle",
+          "visibility": "hazy",
+          "ambientThreat": "rising",
+          "timeOfDay": "night",
+          "age": 3
+        },
+        "presences": [
+          "brass astronomer"
+        ],
+        "inventory": [
+          "silver badge"
+        ],
+        "facts": [
+          "The cabinet's wax seal has been broken",
+          "The brass astronomer claims the instrument tracks something beneath the observatory",
+          "The starless chart has dissolved into a luminous outline of a spiral staircase on the observatory floor",
+          "The brass instrument now points toward the wanderer",
+          "The brass astronomer claims the observatory has lacked an appointed keeper for a century",
+          "The brass astronomer identifies the wanderer as the replacement keeper",
+          "The silver badge bears the wanderer's likeness"
+        ],
+        "pressure": {
+          "mode": "normal",
+          "note": ""
+        },
+        "recentActions": [
+          "Break the cabinet's wax seal",
+          "Lay the starless chart across the brass instrument"
+        ]
+      },
+      "rng": 141143098
     }
   ],
   "chapters": []
