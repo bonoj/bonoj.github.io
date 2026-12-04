@@ -1,6 +1,7 @@
 // Direct intensity/connected-component pupil candidate; no gaze model.
 export function inspect(gray,w,h,bounds,thresholdOffset=0){
  if(!Number.isInteger(w)||!Number.isInteger(h)||w<8||h<8||w*h!==gray.length||w*h>65536)return null;
+ const input=gray;gray=new Uint8Array(w*h);gray.set(input);for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){let i=y*w+x;gray[i]=Math.round((input[i]*4+input[i-1]+input[i+1]+input[i-w]+input[i+w])/8)}
  const n=w*h,mask=new Uint8Array(n),binary=new Uint8Array(n),edges=new Uint8Array(n),hist=new Uint32Array(256);
  const [x0,y0,x1,y1]=bounds;let count=0;
  for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){
@@ -20,15 +21,15 @@ export function inspect(gray,w,h,bounds,thresholdOffset=0){
     if(!binary[j]){perimeter++;edges[i]=1;if(!mask[j])touch++;}else if(!seen[j]){seen[j]=1;queue[tail++]=j;}
    }
   }
-  if(tail<4||tail>count*.5||touch>perimeter*.12)continue;
+  if(tail<Math.max(12,Math.PI*((x1-x0)*.035)**2)||tail>count*.5||touch>perimeter*.12)continue;
   const cx=sx/tail,cy=sy/tail,xx=sxx/tail-cx*cx,yy=syy/tail-cy*cy,xy=sxy/tail-cx*cy;
   const root=Math.hypot(xx-yy,2*xy),major=2*Math.sqrt(Math.max(0,(xx+yy+root)/2)),minor=2*Math.sqrt(Math.max(0,(xx+yy-root)/2));
-  if(minor<.8||major>Math.max(2,(x1-x0)*.48)||minor/major<.35)continue;
+  if(minor<Math.max(2.5,(x1-x0)*.025)||major>Math.max(2,(x1-x0)*.48)||minor/major<.35)continue;
   const round=4*Math.PI*tail/(perimeter*perimeter),fill=tail/(Math.PI*major*minor),angle=.5*Math.atan2(2*xy,xx-yy);
   const score=round*.55+Math.min(1,minor/major)*.25+Math.min(1,(p50-dark/tail)/48)*.20-Math.abs(1-fill)*.15;
   candidates.push({cx,cy,major,minor,angle,area:tail,score,round,fill});
  }
  candidates.sort((a,b)=>b.score-a.score);
- const best=p90-p02>=15&&candidates[0]?.score>=.35?candidates[0]:null;
- return {mask,binary,edges,best,candidates:candidates.length,cut,p10,p50,p90,count};
+ const best=p90>=35&&p50>=16&&p90-p02>=15&&candidates[0]?.score>=.35?candidates[0]:null;
+ return {mask,binary,edges,best,candidates:candidates.length,cut,p02,p10,p50,p90,count};
 }
