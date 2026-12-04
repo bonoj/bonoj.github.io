@@ -1,1 +1,7 @@
-# Gaze
+# Gaze — JIT
+
+[Experiment](https://bonoj.github.io/jit/gaze/) · [Source](index.html) · [Calibration](core.mjs)
+
+Explicitly requested local-only front-camera exploratory experience. No native companion modifications. Open in ordinary Chrome on Android. Enable camera, hold the phone steady, observe head-coupled parallax; calibrate nine points by looking at each dot and tapping it, holding gaze for capture. Estimated gaze cursor and sustained gaze illuminate a constellation. Preview is optional; stop camera or hide page to release tracks and discard calibration. Resizing invalidates calibration. No recording, uploads, localStorage, identity recognition, health inference or automatic external action. Pinned MediaPipe Tasks Vision 0.10.21 and version-1 Face Landmarker model load from external CDN; app contains no export path, external dependencies not independently audited. Camera data remains in page processing by design. Approximate gaze and head translation, not an eye-tracker accuracy claim.
+
+2026-12-04T19:52:49.831Z — initial implementation committed: index blob 7d02231ef9afa684fe2a97beaf15c070dd877089, core 490a7e48566f2769dab0fa0428e69cc9f51c0c77. MediaPipe CPU VIDEO mode, iris/eye geometry plus head features, ridge fit, blink/face-loss suppression, smoothed cursor, dwell and parallax. Actual mobile permission, CDN initialization, tracking accuracy and user experience not yet witnessed. Next: ordinary Chrome device witness and improve calibration as needed. Scope: jit/gaze only plus JIT shelf index. No backend, native bridge or other experiments changed.
