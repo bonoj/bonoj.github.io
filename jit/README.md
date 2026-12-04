@@ -14,7 +14,7 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [`anatomy/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/anatomy) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/anatomy/README.md) · [page](https://bonoj.github.io/jit/anatomy/) — procedural humanoid geometry lab, continuous arm experiment
 
-## Experiments (80 indexed top-level folders; not a fresh exhaustive count)
+## Experiments (81 indexed top-level folders; not a fresh exhaustive count)
 
 - [`exordium/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/exordium) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/exordium/README.md) · [page](https://bonoj.github.io/jit/exordium/) — enterprise foundry with finite-material orbital shipyard simulation; no monetization.
 - [`abiotic/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/abiotic) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/abiotic/README.md) — ecology of mechanisms; emergence of abstraction; founding proposition only.
@@ -58,6 +58,7 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 - [`gel-lattice/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/gel-lattice) · [page](https://bonoj.github.io/jit/gel-lattice/)
 - [`subversion/golden-standard/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/subversion/golden-standard) · [page](https://bonoj.github.io/jit/subversion/golden-standard/) — Golden Standard corporate satire
 - [`subversion/everstead/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/subversion/everstead) · [spec](https://github.com/bonoj/bonoj.github.io/blob/master/jit/subversion/everstead/README.md) — Everstead fictional executive-continuity residence; specification only, page not yet built
+- [`gaze/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/gaze) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/gaze/README.md) · [page](https://bonoj.github.io/jit/gaze/) — explicit local front-camera gaze and head-parallax experiment; device witness pending.
 - [`genealogy/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/genealogy) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/genealogy/README.md) · [page](https://bonoj.github.io/jit/genealogy/)
 - [`genesis/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/genesis) · [page](https://bonoj.github.io/jit/genesis/)
 - [`geometry/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/geometry) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/geometry/README.md)
