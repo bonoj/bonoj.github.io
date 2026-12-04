@@ -34,6 +34,10 @@ public final class MainActivity extends Activity {
     private long revision = 0;
     private BrowserExecutor executor;
     private DeviceTransport transport;
+    private RuntimeEars ears;
+    private TextView earsStatus;
+    private boolean resumed;
+    private static final int EARS_PERMISSION=84;
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -65,6 +69,11 @@ public final class MainActivity extends Activity {
         status.setTextSize(12);
         status.setPadding(12,4,12,4);
         root.addView(status, new LinearLayout.LayoutParams(-1, -2));
+        earsStatus = new TextView(this);
+        earsStatus.setTextColor(Color.BLACK); earsStatus.setTextSize(12); earsStatus.setPadding(12,4,12,4);
+        earsStatus.setVisibility(View.GONE);
+        earsStatus.setOnClickListener(v -> stopEars("Stopped"));
+        root.addView(earsStatus,new LinearLayout.LayoutParams(-1,-2));
         browser = new WebView(this);
         browser.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
@@ -74,6 +83,7 @@ public final class MainActivity extends Activity {
                 return DeviceTransport.origin(url) == null;
             }
             @Override public void onPageStarted(WebView view, String url, android.graphics.Bitmap icon) {
+                stopEars("Navigation");
                 if (transport != null) transport.navigation(url);
                 if (executor != null) executor.invalidate();
             }
@@ -135,7 +145,7 @@ public final class MainActivity extends Activity {
             .setTitle("Allow JIT MCP to operate this website?")
             .setMessage("During this foreground session, ChatGPT may read the current HTTPS origin, follow links, navigate and change ordinary form fields without repeated prompts. Cross-origin control and consequential submissions remain blocked. Tap Stop sharing to revoke immediately.")
             .setNegativeButton("Cancel",null).setPositiveButton("Share and allow interactions",(dialog,which)->transport.start(true)).show());
-        pause.setOnClickListener(v -> transport.stop());
+        pause.setOnClickListener(v -> { stopEars("Sharing stopped"); transport.stop(); });
         root.addView(browser, new LinearLayout.LayoutParams(-1, 0, 1));
         LinearLayout bottom = new LinearLayout(this);
         bottom.setPadding(4,4,4,4);
@@ -145,7 +155,7 @@ public final class MainActivity extends Activity {
         Button forward = new Button(this); forward.setText("›"); forward.setOnClickListener(v -> { if(browser.canGoForward()) browser.goForward(); });
         Button reload = new Button(this); reload.setText("↻"); reload.setOnClickListener(v -> browser.reload());
         Button connect = new Button(this); connect.setText("Connect"); connect.setAllCaps(false);
-        connect.setOnClickListener(v -> new android.app.AlertDialog.Builder(this).setTitle("JIT MCP · Connect").setItems(new String[]{"Enroll device","Share current site","Stop sharing","Inspect locally"},(d,i) -> { if(i==0) enroll.performClick(); else if(i==1) share.performClick(); else if(i==2) pause.performClick(); else observe(); }).setNegativeButton("Cancel",null).show());
+        connect.setOnClickListener(v -> new android.app.AlertDialog.Builder(this).setTitle("JIT MCP · Connect").setItems(new String[]{"Enroll device","Share current site","Stop sharing","Inspect locally","Start / stop Runtime Ears"},(d,i) -> { if(i==0) enroll.performClick(); else if(i==1) share.performClick(); else if(i==2) pause.performClick(); else if(i==3) observe(); else toggleEars(); }).setNegativeButton("Cancel",null).show());
         for(Button b : new Button[]{back,forward,reload,connect}) bottom.addView(b,new LinearLayout.LayoutParams(0,-2,b==connect?2:1));
         root.addView(bottom);
         controls.setVisibility(View.GONE);
@@ -173,6 +183,66 @@ public final class MainActivity extends Activity {
         root.post(() -> { root.requestFocus(); root.scrollTo(0,0); });
         browser.loadUrl("https://example.com");
     }
+
+    // No WebView microphone permission grants and no remote start command.
+    private boolean earsPage() {
+        if (browser == null || browser.getUrl() == null) return false;
+        android.net.Uri u=android.net.Uri.parse(browser.getUrl());
+        return "https".equals(u.getScheme()) && "bonoj.github.io".equals(u.getHost())
+            && (u.getPort()==-1 || u.getPort()==443)
+            && ("/Abyss/shell/".equals(u.getPath()) || "/Abyss/shell/index.html".equals(u.getPath()))
+            && "kardashev".equals(u.getQueryParameter("world"));
+    }
+    private void earsMessage(String message) {
+        if (earsStatus!=null) { earsStatus.setVisibility(View.VISIBLE); earsStatus.setText(message); }
+    }
+    private void stopEars(String reason) {
+        RuntimeEars old=ears;
+        ears=null;
+        if(old==null)return;
+        old.close();
+        earsMessage("Ears off · "+reason);
+        if(earsPage())browser.evaluateJavascript("window.dispatchEvent(new CustomEvent('jit:ears',{detail:{active:false}}))",null);
+    }
+    private void toggleEars() {
+        if(ears!=null){stopEars("Stopped");return;}
+        if(!resumed || !earsPage()){earsMessage("Ears available only in foreground Kardashev");return;}
+        new android.app.AlertDialog.Builder(this).setTitle("Enable local acoustic visualization?")
+          .setMessage("The microphone hears your surroundings. Only four coarse sound levels are sent to the current Kardashev page; no audio is recorded, saved or streamed. Anyone nearby should consent. Tap the Ears status to stop. Capture stops on navigation, leaving the app, or after four minutes.")
+          .setNegativeButton("Cancel",null).setPositiveButton("Enable",(dialog,which)->{
+              if(!resumed || !earsPage())return;
+              if(checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=android.content.pm.PackageManager.PERMISSION_GRANTED){
+                  requestPermissions(new String[]{android.Manifest.permission.RECORD_AUDIO},EARS_PERMISSION);
+              }else startEars();
+          }).show();
+    }
+    @Override public void onRequestPermissionsResult(int code,String[] permissions,int[] results){
+        super.onRequestPermissionsResult(code,permissions,results);
+        if(code==EARS_PERMISSION)earsMessage(results.length>0&&results[0]==android.content.pm.PackageManager.PERMISSION_GRANTED
+            ?"Microphone permitted · use Connect → Ears to start":"Microphone permission denied");
+    }
+    private void startEars(){
+        if(ears!=null || !resumed || !earsPage() || checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=android.content.pm.PackageManager.PERMISSION_GRANTED)return;
+        final RuntimeEars[] owner=new RuntimeEars[1];
+        owner[0]=new RuntimeEars(new RuntimeEars.Listener(){
+            @Override public void sample(int rms,int low,int mid,int high){
+                runOnUiThread(()->{
+                    if(ears!=owner[0])return;
+                    if(!resumed || !earsPage()){stopEars("Scope ended");return;}
+                    earsMessage("● Ears on · "+rms+" · tap to stop");
+                    browser.evaluateJavascript("window.dispatchEvent(new CustomEvent('jit:ears',{detail:{active:true,rms:"+rms+",low:"+low+",mid:"+mid+",high:"+high+"}}))",null);
+                });
+            }
+            @Override public void ended(boolean failed){
+                runOnUiThread(()->{if(ears==owner[0])stopEars(failed?"Input unavailable":"Session ended");});
+            }
+        });
+        ears=owner[0];earsMessage("● Ears starting · tap to stop");
+        ears.start();
+        browser.postDelayed(()->{if(ears==owner[0])stopEars("Four-minute limit");},240000);
+    }
+    @Override protected void onResume(){super.onResume();resumed=true;}
+    @Override protected void onPause(){resumed=false;stopEars("App paused");super.onPause();}
 
     private void navigate(String raw) {
         String url = raw.trim();
@@ -226,11 +296,13 @@ public final class MainActivity extends Activity {
     }
 
     @Override protected void onStop() {
+        stopEars("App hidden");
         if (transport != null) transport.foreground(false);
         super.onStop();
     }
 
     @Override protected void onDestroy() {
+        stopEars("App closed");
         if (transport != null) transport.destroy();
         browser.destroy();
         super.onDestroy();
