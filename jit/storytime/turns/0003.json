@@ -1,1 +1,34 @@
-{}
+{
+  "turn": 3,
+  "affordances": [
+    {
+      "action": "Step into the luminous spiral on the observatory floor",
+      "intent": "accept whatever summons the instrument has revealed"
+    },
+    {
+      "action": "Tell the brass astronomer that the instrument is pointing at you and demand his account",
+      "intent": "force him to acknowledge his involvement"
+    },
+    {
+      "action": "Depart for The Quiet Archive",
+      "intent": "seek a record of the instrument before answering its summons"
+    }
+  ],
+  "decision": {
+    "key": "choice_2",
+    "reason": "He took off his hat before the bell finished ringing. I suspect he knows what this ceremony means, and I would like to know whether I am its guest or its subject."
+  },
+  "mutation": {
+    "description": "Drizzle freckles the glass dome as the brass astronomer confesses that the observatory has been without an appointed keeper for a century, and that he has mistaken you for the replacement. Before you can object, he produces a tiny silver badge bearing your likeness, which he presses into your palm as the bell below begins to ring a second time.",
+    "new_facts": [
+      "The brass astronomer claims the observatory has lacked an appointed keeper for a century",
+      "The brass astronomer identifies the wanderer as the replacement keeper",
+      "The silver badge bears the wanderer's likeness"
+    ],
+    "new_items": [
+      "silver badge"
+    ],
+    "new_presences": [],
+    "new_locations": []
+  }
+}
