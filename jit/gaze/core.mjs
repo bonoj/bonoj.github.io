@@ -10,7 +10,7 @@ export function features(p,w,h){
 }
 export function fit(rows){
  if(rows.length<9)return null;
- const n=6,mean=Array(n).fill(0),sd=Array(n).fill(0);
+ const n=rows[0].f.length;if(!n||rows.some(r=>r.f.length!==n||!r.f.every(Number.isFinite)))return null;const mean=Array(n).fill(0),sd=Array(n).fill(0);
  for(const r of rows)r.f.forEach((x,i)=>mean[i]+=x/rows.length);
  for(const r of rows)r.f.forEach((x,i)=>sd[i]+=(x-mean[i])**2/rows.length);
  for(let i=0;i<n;i++)sd[i]=Math.max(.004,Math.sqrt(sd[i]));
