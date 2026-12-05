@@ -13,7 +13,7 @@ function reconcileShell(doc){
   footer.insertBefore(b,doc.getElementById("fresh")||null);
  }
  for(const b of footer.querySelectorAll("button"))b.hidden=true;
- const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 15";
+ const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 16";
 }
 reconcileShell(document);
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
@@ -138,6 +138,22 @@ function macroProfile(v){const h=vesselHistories[v],final=h.decks.at(-1),active=
 function macroCell(p,profile,extent){const a=(p.z+1)*Math.PI*2/3+Math.PI/6;return{x:p.x*profile.length/(2*Math.max(1,extent)),y:Math.cos(a)*profile.radius,z:Math.sin(a)*profile.radius,angle:a}}
 function taskAt(v,phase,time){const witness=vesselHistories[v].witness[phase],events=time<5?witness.placement:witness.memory;if(!events.length)return null;const start=time<5?.8:6,ix=Math.floor((time-start)*events.length/4);if(ix<0||ix>=events.length)return null;return events[ix]}
 
+// E16: persistent macroclusters from final source adjacency, not a random silhouette.
+function clusterArchitecture(v){
+ const model=vesselHistories[v],final=model.decks.at(-1),ids=final.filter(p=>p.active).map(p=>p.id),edges=model.evidence.at(-1).edges,adj=new Map(ids.map(id=>[id,new Set()]));
+ for(const [a,b] of edges)if(adj.has(a)&&adj.has(b)){adj.get(a).add(b);adj.get(b).add(a)}
+ const remaining=new Set(ids),clusters=[];
+ while(remaining.size){const seed=[...remaining].sort((a,b)=>adj.get(b).size-adj.get(a).size||a.localeCompare(b))[0],members=[seed];remaining.delete(seed);
+ const candidates=[...adj.get(seed)].filter(x=>remaining.has(x)).sort((a,b)=>adj.get(b).size-adj.get(a).size||a.localeCompare(b));
+ for(const id of candidates.slice(0,4)){members.push(id);remaining.delete(id)}
+ const cells=final.filter(p=>members.includes(p.id)),hub=final.find(p=>p.id===seed),degree=adj.get(seed).size,internal=edges.filter(([a,b])=>members.includes(a)&&members.includes(b)).length;
+ const key=v===1?foundryRoleKeys[seed]:sources[v].functions.find(f=>f.name===seed)?.key,role=key?semanticRole(v,key):"unknown";
+ clusters.push({seed,members,degree,internal,role,x:hub.x,z:hub.z,span:Math.max(...cells.map(p=>p.x))-Math.min(...cells.map(p=>p.x))+1});
+ }return clusters
+}
+function clusterShape(c,p,extent){const q=macroCell(c,p,extent),reach=.35+Math.min(.95,c.degree*.11+c.members.length*.07),width=.28+Math.min(.65,c.span*.13),mass=.22+c.members.length*.085;return{...q,reach,width,mass}}
+const macroClusters=[0,1,2].map(clusterArchitecture);
+
 const subroles={
  archive:[["catalog",3,2],["vault",5,1],["index",2,3]],
  observe:[["aperture",2,2],["calibration",3,1],["relay",2,2]],
@@ -177,9 +193,29 @@ function macroHull(parent,profile,v){const g=new THREE.Group();parent.add(g);con
  return g;
 }
 
+// Coherent cluster bodies, exposed trusses, voids and off-axis structural assemblies.
+function clusterSuperstructure(parent,v,profile,extent){
+ const group=new THREE.Group();parent.add(group);const parts=[];
+ const strutMat=new THREE.MeshStandardMaterial({color:0x65757b,metalness:.65,roughness:.44});
+ const ribGeo=new THREE.CylinderGeometry(.5,.5,1,6),portGeo=new THREE.TorusGeometry(.5,.085,6,20),wedgeGeo=new THREE.CylinderGeometry(.12,.50,1,5);
+ function strut(g,a,b,width){const d=b.clone().sub(a),m=new THREE.Mesh(geo,strutMat);g.add(m);m.position.copy(a).addScaledVector(d,.5);m.scale.set(width,d.length(),width);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());return m}
+ for(const c of macroClusters[v]){const s=clusterShape(c,profile,extent),g=new THREE.Group();group.add(g);g.position.set(s.x,s.y*.68,s.z*.68);g.rotation.x=s.angle;
+ const col=(vocabulary[c.role]||vocabulary.unknown).color,mat=material(col),dark=col.map(x=>Math.round(x*.48)),light=col.map(x=>Math.min(255,x+30));
+ const outer=new THREE.Group();g.add(outer);outer.position.y=s.reach;
+ for(const side of [-1,1]){strut(g,new THREE.Vector3(side*s.width*.38,0,0),new THREE.Vector3(side*s.width*.65,s.reach,0),.06);strut(g,new THREE.Vector3(-side*s.width*.35,.08,.18),new THREE.Vector3(side*s.width*.65,s.reach,-.14),.035)}
+ // A shared grammar chooses architectural forms by the hub's semantic class.
+ if(c.role==="render"||c.role==="observe"||c.role==="coordinate"){const m=new THREE.Mesh(portGeo,mat);m.rotation.x=Math.PI/2;m.scale.set(s.width*1.65,s.width*1.65,s.mass);outer.add(m);for(const side of [-1,1])box(outer,side*s.width*.69,0,0,.14,s.mass*.85,.30,light);}
+ else if(c.role==="constraint"||c.role==="interface"){for(const side of [-1,1]){const plate=box(outer,side*s.width*.56,0,0,s.width*.65,s.mass,.64,col);plate.rotation.z=side*.24;box(outer,side*s.width*.56,-s.mass*.55,0,s.width*.52,.065,.42,light)}}
+ else if(c.role==="transform"||c.role==="transition"){const m=new THREE.Mesh(wedgeGeo,mat);m.rotation.z=Math.PI/2;m.scale.set(s.mass*1.7,s.width*1.5,.58);outer.add(m);box(outer,0,-s.mass*.36,0,s.width*.82,.10,.26,light)}
+ else{box(outer,0,0,0,s.width*1.3,s.mass,.51,col);for(let j=0;j<Math.min(4,c.members.length);j++)box(outer,(j-(Math.min(4,c.members.length)-1)/2)*s.width*.30,-s.mass*.65,0,s.width*.17,.18,.39,light);}
+ const lamp=box(outer,0,-s.mass*.28,.33,s.width*.65,.05,.05,[83,143,139],true);lamp.material.emissive.setHex(0x53c2bc);parts.push({g,outer,lamp,cluster:c,reach:s.reach});
+ }return{group,parts}
+}
+function updateSuperstructure(d,map,phase){for(const p of d.superstructure.parts){const present=p.cluster.members.filter(id=>map.get(id)?.active),fraction=present.length/p.cluster.members.length;p.g.visible=fraction>0;const a=present.reduce((sum,id)=>{const x=unifiedActivity(phase,id,t,d.model.witness);return sum+x.place+x.memory*.4},0);p.outer.position.y=p.reach*(.55+.45*fraction)+Math.min(.32,a*.12);p.outer.scale.setScalar(.65+.35*fraction);p.lamp.material.emissiveIntensity=.3+Math.min(2.8,a*1.4)}}
+
 function makeHistoryDeck(root,v){const model=vesselHistories[v];
  const g=new THREE.Group();root.add(g);g.visible=false;const cells=[];
- const final=model.decks.at(-1),extent=Math.max(1,...final.map(p=>Math.abs(p.x))),profile=macroProfile(v),spacing=Math.min(.73,profile.length/(2*extent));macroHull(g,profile,v);
+ const final=model.decks.at(-1),extent=Math.max(1,...final.map(p=>Math.abs(p.x))),profile=macroProfile(v),spacing=Math.min(.73,profile.length/(2*extent));macroHull(g,profile,v);const superstructure=clusterSuperstructure(g,v,profile,extent);
  for(const p of final){const node=new THREE.Group();g.add(node);const q=macroCell(p,profile,extent);node.position.set(q.x,q.y,q.z);node.rotation.x=q.angle;
  const foundation=box(node,0,0,0,spacing*.86,.14,.59,[100,117,119],true),fixture=new THREE.Group();node.add(fixture);
  const key=v===1?foundryRoleKeys[p.id]:sources[v].functions.find(f=>f.name===p.id)?.key;
@@ -192,9 +228,9 @@ function makeHistoryDeck(root,v){const model=vesselHistories[v];
  const pairs=new Set(model.evidence.flatMap(h=>h.edges.map(e=>e.join("|"))));
  const conduit=new THREE.MeshStandardMaterial({color:0x567e85,metalness:.45,roughness:.58,emissive:0x20484b,emissiveIntensity:.2});
  for(const pair of pairs){const [a,b]=pair.split("|"),A=by.get(a),B=by.get(b);if(!A||!B)continue;const mesh=new THREE.Mesh(geo,conduit);g.add(mesh);const start=A.node.position.clone(),end=B.node.position.clone(),delta=end.clone().sub(start);start.y-=.09;end.y-=.09;mesh.position.copy(start).addScaledVector(delta,.5);mesh.scale.set(.025,Math.max(.001,delta.length()),.025);mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),delta.normalize());connections.push({pair,mesh})}
- return{g,cells,connections,model,v,profile}
+ return{g,cells,connections,model,v,profile,superstructure}
 }
-function updateHistoryDeck(ship){if(!ship.historyDeck)return;const d=ship.historyDeck;d.g.visible=(historyMode&&d.v===0)||unifiedMode;if(!d.g.visible)return;const phase=phaseFor(d.v,historyPhase),map=new Map(d.model.decks[phase].map(p=>[p.id,p]));const edges=new Set(d.model.evidence[phase].edges.map(e=>e.join("|")));for(const l of d.connections)l.mesh.visible=unifiedMode&&relations&&edges.has(l.pair);for(const p of d.cells){const cell=map.get(p.id);p.node.visible=!!cell;if(!cell)continue;const m=memoryMaterial(cell,phase);p.fixture.visible=m.active;p.foundation.material.color.copy(p.base).multiplyScalar(m.brightness);p.foundation.material.roughness=m.roughness;const a=unifiedMode?unifiedActivity(phase,p.id,t,d.model.witness):{place:0,memory:0};const grow=m.active?1+.25*a.place+.10*a.memory:0.001;p.fixture.scale.set(grow,grow,grow);p.fixture.position.y=m.active?.25*a.place+.10*a.memory:0;p.lamp.material.emissiveIntensity=m.active?(m.fresh?1.5:.22)+2*a.place+1.3*a.memory:0;p.lamp.material.color.setHex(m.active?(m.fresh?0x9edcb1:0x537f76):0x524337);}}
+function updateHistoryDeck(ship){if(!ship.historyDeck)return;const d=ship.historyDeck;d.g.visible=(historyMode&&d.v===0)||unifiedMode;if(!d.g.visible)return;const phase=phaseFor(d.v,historyPhase),map=new Map(d.model.decks[phase].map(p=>[p.id,p]));const edges=new Set(d.model.evidence[phase].edges.map(e=>e.join("|")));updateSuperstructure(d,map,phase);for(const l of d.connections)l.mesh.visible=unifiedMode&&relations&&edges.has(l.pair);for(const p of d.cells){const cell=map.get(p.id);p.node.visible=!!cell;if(!cell)continue;const m=memoryMaterial(cell,phase);p.fixture.visible=m.active;p.foundation.material.color.copy(p.base).multiplyScalar(m.brightness);p.foundation.material.roughness=m.roughness;const a=unifiedMode?unifiedActivity(phase,p.id,t,d.model.witness):{place:0,memory:0};const grow=m.active?1+.25*a.place+.10*a.memory:0.001;p.fixture.scale.set(grow,grow,grow);p.fixture.position.y=m.active?.25*a.place+.10*a.memory:0;p.lamp.material.emissiveIntensity=m.active?(m.fresh?1.5:.22)+2*a.place+1.3*a.memory:0;p.lamp.material.color.setHex(m.active?(m.fresh?0x9edcb1:0x537f76):0x524337);}}
 
 const vessels=names.map((name,v)=>{
 const root=new THREE.Group();scene.add(root);const deck=v===0?makeContinuityDeck(root):null;const historyDeck=vesselHistories[v]?makeHistoryDeck(root,v):null;const legacyHull=new THREE.Group();root.add(legacyHull);box(legacyHull,0,0,0,6.5,.7,1.9,[54,67,72]);box(legacyHull,0,-.43,0,5.9,.22,1.65,[111,127,126]);
@@ -228,7 +264,7 @@ for(let i=0;i<ship.drones.length;i++){const d=ship.drones[i],p=dronePose(v,i,t);
 ship.label.firstChild.nodeValue=sourceMode?sources[v].name:names[v];ship.label.querySelector("span").textContent=unifiedMode&&!!vesselHistories[v]?(sources[v].name+" · "+vesselHistories[v].evidence[phaseFor(v,historyPhase)].edition+" · ALLOCATOR REPLAY"):historyMode&&v===0?("HISTORY · "+historyEvidence[historyPhase].edition+" · "+historyEvidence[historyPhase].records.length+" ACTIVE"):deckMode&&v===0?("PERSISTENT DECK · "+["E02","E03","RETIREMENT TEST"][deckPhase]):revisionMode&&v===0?("E02 → E03 · "+(revisionTarget?"UPDATED":"PRIOR OCCUPANCY")):traceMode?("FOUNDRY REPLAY · "+traceAt(v,t).stage+" · "+traceAt(v,t).installed+"/30"):(sourceMode?"SOURCE SHAPE · SYNTHETIC MOTION · ":"")+st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting";}
 updateFleet();controls.update();renderer.render(scene,camera);
 for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
-$("status").textContent="T "+t.toFixed(1)+" / "+(relations?"RELATIONAL":"LOCAL")+" / E15 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
+$("status").textContent="T "+t.toFixed(1)+" / "+(relations?"RELATIONAL":"LOCAL")+" / E16 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
 }
 let frameDelta=0;
 function frame(now){frameDelta=last&&!paused?Math.min(.05,(now-last)/1000):0;t+=frameDelta;last=now;if(unifiedMode)historyPhase=fleetClock(t).phase;revisionMix+=Math.max(-.035,Math.min(.035,revisionTarget-revisionMix));render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
@@ -240,5 +276,5 @@ $("semantic").onclick=()=>{semanticMode=!semanticMode;$("semantic").textContent=
 $("trace").onclick=()=>{traceMode=!traceMode;t=0;$("trace").textContent=traceMode?"Trace on":"Trace off"};
 $("source").onclick=()=>{sourceMode=!sourceMode;$("source").textContent=sourceMode?"Source on":"Source off"};
 $("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
-window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E15",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,paused,focus,relations,droneCount:9,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
+window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E16",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,paused,focus,relations,droneCount:9,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
 }catch(e){$("error").textContent="Patina runtime initialization failed: "+e.message;console.error(e)}
