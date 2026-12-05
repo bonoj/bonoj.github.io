@@ -78,6 +78,15 @@ jobs:
               door_html=site/'jit/hundred-doors/index.html'
               door_html.write_text(door_html.read_text().replace('<span id="build">pending</span>', '<span id="build">'+deployed_sha[:8]+'</span>'))
               (door/'build.json').write_text(json.dumps({'sha':deployed_sha})+'\n')
+          # Patina: immutable runtime, scoped deployment identity (Abyss pattern).
+          patina=site/'jit/patina'
+          runtime=patina/'runtime.mjs'
+          if runtime.is_file():
+              assets=patina/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(runtime,target)
+              (patina/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           for folder in ('arcana','athanor','codex'):
               shutil.copytree(source/folder,site/folder)
           for filename in ('index.html','favicon.svg'):
@@ -118,6 +127,7 @@ jobs:
           Path('/tmp/lattice-runtime.js').write_text('\n'.join(scripts))
           PY
           node --check /tmp/lattice-runtime.js
+          if test -f site/jit/patina/runtime.mjs; then node --check site/jit/patina/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -130,7 +140,7 @@ jobs:
           SOURCE_SHA: f39cda62551ad4b7fbef2f9e630cb002d0152d4b
         run: |
           python3 - <<'PY'
-          import os,time,urllib.request,json
+          import os,time,urllib.request,json,pathlib
           sha=os.environ['SOURCE_SHA']
           for i in range(36):
               try:
@@ -144,6 +154,17 @@ jobs:
                   assert lattice_build['sha']==os.environ['GITHUB_SHA'], ('Lattice stale deployment',lattice_build)
                   with urllib.request.urlopen('https://bonoj.github.io/jit/lattice/index.html?verify='+os.environ['GITHUB_SHA']+'&attempt='+str(i),timeout=15) as r: lattice_html=r.read().decode()
                   assert 'BUILD · '+os.environ['GITHUB_SHA'][:8] in lattice_html, 'Lattice HTML stamp stale'
+                  if pathlib.Path('site/jit/patina/runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/'
+                      expected=os.environ['GITHUB_SHA']
+                      with urllib.request.urlopen(base+'build.json?verify='+expected+'&attempt='+str(i),timeout=15) as r: meta=json.load(r)
+                      assert meta['sha']==expected, ('Patina stale deployment',meta)
+                      assert meta['asset']=='assets/runtime.'+expected+'.mjs'
+                      with urllib.request.urlopen(base+meta['asset'],timeout=15) as r: payload=r.read()
+                      assert payload==pathlib.Path('site/jit/patina/runtime.mjs').read_bytes(), 'Patina runtime mismatch'
+                      with urllib.request.urlopen(base+'index.html?verify='+expected+'&attempt='+str(i),timeout=15) as r: patina_html=r.read()
+                      assert patina_html==pathlib.Path('site/jit/patina/index.html').read_bytes(), 'Patina HTML mismatch'
+                      print('PATINA PUBLIC RELEASE VERIFIED',expected)
                   # Validate immutable assets as well as the entry document.
                   with urllib.request.urlopen('https://bonoj.github.io/athanor/compose.js?v='+sha,timeout=15) as r: module=r.read().decode()
                   assert len(module)>100 and 'import' in module
