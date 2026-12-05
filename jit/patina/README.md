@@ -1,1 +1,3 @@
-# Patina
+# Patina — Lighthugger terrarium
+
+E01: three fictional peaceful research vessels share four role motifs, with distinct synthetic operation schedules and relation graphs. Canvas projected cuboids, stable ID-driven details, activity-driven articulation, service-module relocation and cycle-age darkening. Relation toggle removes the visual connections and moving indicators; focus cycles vessels; drag orbits; pause/reset control logical time. No private data, external dependencies or actual spacecraft engineering. This is an artistic specimen, not a semantic compiler or market test. The graph is authored, not inferred; moving indicators denote adjacent activity, not verified transfers. Source [index.html](index.html), version E01. Next: observe actual visual experience and distinguish structural, operational and decorative expression.
