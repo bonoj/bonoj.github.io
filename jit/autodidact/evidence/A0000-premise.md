@@ -1,1 +1,16 @@
-# Autodidact
+# A0000 — premise and initial literature anchors
+
+2026-12-05T01:11:01.958Z. Human question: "when does a human have enough knowledge scaffolding to be able to learn directly from AI. For instance, when do human teachers become obsolete. When do human guided lessons and lesson plans no longer have much value." Human approved Autodidact as experimental JIT research, not another AI tutor. Preserve the strong question without treating obsolescence as an established result.
+
+## Initial evidence (bibliographic and abstract-level verification, not systematic review)
+- Kalyuga, Ayres, Chandler, Sweller (2003), The Expertise Reversal Effect, Educational Psychologist. https://doi.org/10.1207/S15326985EP3801_4 . Instructional techniques interact with existing expertise; guidance can become redundant as schemas develop. This motivates domain-dependent fading, not a universal AI readiness threshold.
+- Kestin et al. (2025), AI tutoring outperforms in-class active learning, Scientific Reports. https://doi.org/10.1038/s41598-025-97652-6 . Randomized undergraduate physics experiment (N=194) with a deliberately designed tutor and matched instructional material. Reports greater learning in less time in this context. It does not establish that the learner can select their own curriculum or that teachers are globally unnecessary.
+- Bastani et al. (2025), Generative AI without guardrails can harm learning, PNAS. https://doi.org/10.1073/pnas.2422633122 . Nearly 1,000 high-school mathematics students; unrestricted GPT help can improve practice while impairing unaided exam performance; structured support mitigates harm. Single school/domain, specific interventions, not an argument against all AI-directed inquiry.
+- AI Tutoring Enhances Student Learning Without Crowding Out Reading Effort (December 2025), IZA discussion paper 18338. https://www.iza.org/publications/dp/18338/ai-tutoring-enhances-student-learning-without-crowding-out-reading-effort . Randomized experiment with 334 university students preparing for an incentivized exam. Abstract reports larger gains for lower prior knowledge and stronger self-regulation. Working paper, not proof of causality for self-regulation itself, general readiness or curriculum independence.
+
+The critical distinction: a tutor comparison manipulates instructional medium and sometimes instructional design; our question manipulates who supplies direction and how much scaffolding the learner already possesses. These are different estimands. Existing studies are useful anchors, not sufficient answers. No claim of literature novelty or exhaustive search.
+
+## Founding insight
+A learner may need less domain knowledge than previously assumed if the model supplies adaptive explanations. But they may require greater ability to articulate inquiry, notice misunderstandings, evaluate sources and sustain motivation. The decisive test is not access to answers but whether inquiry produces durable transferable understanding without externally prescribed progression. A structured AI tutor may outperform a classroom while still supplying a curriculum. Conversely a skilled autodidact can welcome human mentorship voluntarily without being dependent on it.
+
+The initial focus is intellectual learning, not replacement of child care, social education, credentials, practical supervision or licensed expertise. Domain, developmental and accessibility differences are substantive variables, not exceptions to discard. No participant study, code, or interface implemented in A0000.
