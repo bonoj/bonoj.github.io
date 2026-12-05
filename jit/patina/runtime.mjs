@@ -13,7 +13,7 @@ function reconcileShell(doc){
   footer.insertBefore(b,doc.getElementById("fresh")||null);
  }
  for(const b of footer.querySelectorAll("button"))b.hidden=true;
- const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 20";
+ const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 21";
 }
 reconcileShell(document);
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
@@ -35,12 +35,19 @@ let t=0,paused=matchMedia("(prefers-reduced-motion: reduce)").matches,relations=
 try {
 const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:"high-performance"});
 renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.75));renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.26;
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x030609);
 const camera=new THREE.PerspectiveCamera(42,1,.1,200);
 const controls=new OrbitControls(camera,cv);controls.enableDamping=true;controls.enablePan=false;controls.minDistance=4;controls.maxDistance=75;controls.maxPolarAngle=Math.PI*.88;
 let cameraManual=false,manualUntil=0,inspectionTime=0;controls.addEventListener('start',()=>{cameraManual=true});controls.addEventListener('end',()=>{cameraManual=false;manualUntil=performance.now()+14000});
 scene.add(new THREE.HemisphereLight(0xc9e8ff,0x51453b,.24));
-for(const [x,y,z,c,i] of [[8,12,10,0xffecd2,3.8],[-8,4,-9,0x79bfff,.85],[0,-4,8,0x9acac4,.19]]){const l=new THREE.DirectionalLight(c,i);l.position.set(x,y,z);scene.add(l)}
+const keyLight=new THREE.DirectionalLight(0xffecd2,3.8);keyLight.position.set(8,12,10);scene.add(keyLight,keyLight.target);
+keyLight.castShadow=true;keyLight.shadow.mapSize.set(1024,1024);keyLight.shadow.camera.near=.5;keyLight.shadow.camera.far=50;keyLight.shadow.bias=-.00015;keyLight.shadow.normalBias=.025;
+for(const [x,y,z,c,i] of [[-8,4,-9,0x79bfff,.85],[0,-4,8,0x9acac4,.19]]){const l=new THREE.DirectionalLight(c,i);l.position.set(x,y,z);scene.add(l)}
+let shadowState={avg:0,enabled:true,changed:performance.now()},shadowStamp=-Infinity,shadowFrames=0;
+function updateShadowBounds(){const b=shadowBounds(cv.clientWidth/Math.max(1,cv.clientHeight)<1.1);Object.assign(keyLight.shadow.camera,{left:-b.x,right:b.x,top:b.y,bottom:-b.y});keyLight.shadow.camera.updateProjectionMatrix();renderer.shadowMap.needsUpdate=true;}
+function updateShadows(now,dt){if(dt>0&&dt<250)shadowState=shadowPolicy(shadowState,dt,now);if(keyLight.castShadow!==shadowState.enabled){keyLight.castShadow=shadowState.enabled;renderer.shadowMap.needsUpdate=true;}if(shadowState.enabled&&now-shadowStamp>125){shadowStamp=now;renderer.shadowMap.needsUpdate=true;shadowFrames++;}}
+
 const stars=[];for(let i=0;i<780;i++){const z=2*hash(i*17)-1,a=hash(i*71)*Math.PI*2,r=Math.sqrt(1-z*z)*65;stars.push(r*Math.cos(a),z*65,r*Math.sin(a))}
 const sg=new THREE.BufferGeometry();sg.setAttribute("position",new THREE.Float32BufferAttribute(stars,3));scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:0x839da5,size:.045,transparent:true,opacity:.55})));
 const geo=new THREE.BoxGeometry(1,1,1),materials=new Map();
@@ -191,6 +198,15 @@ function materialBiography(cell,phase){
 }
 function finishKey(b){return [Math.round(b.oxidation*5),Math.round(b.repair*5),Math.round(b.churn*5),b.finish].join(":")}
 
+// E21: one bounded shadow map, automatically throttled by measured frame cadence.
+function shadowPolicy(s,dt,now){
+ const avg=s.avg===0?dt:s.avg*.94+dt*.06;let enabled=s.enabled,changed=s.changed;
+ if(now-changed>2500&&avg>43&&enabled){enabled=false;changed=now}
+ else if(now-changed>12000&&avg<23&&!enabled){enabled=true;changed=now}
+ return{avg,enabled,changed}
+}
+function shadowBounds(vertical){return vertical?{x:8,y:10}:{x:13,y:8}}
+
 const subroles={
  archive:[["catalog",3,2],["vault",5,1],["index",2,3]],
  observe:[["aperture",2,2],["calibration",3,1],["relay",2,2]],
@@ -298,13 +314,13 @@ function applyBiography(p,b){const key=finishKey(b);if(p.finish===key)return;p.f
 
 function makeHistoryDeck(root,v){const model=vesselHistories[v];
  const g=new THREE.Group();root.add(g);g.visible=false;const cells=[];
- const final=model.decks.at(-1),extent=Math.max(1,...final.map(p=>Math.abs(p.x))),profile=macroProfile(v),spacing=Math.min(.73,profile.length/(2*extent));macroHull(g,profile,v);const superstructure=clusterSuperstructure(g,v,profile,extent);const cues=scaleCues(g,v,profile,extent);
+ const final=model.decks.at(-1),extent=Math.max(1,...final.map(p=>Math.abs(p.x))),profile=macroProfile(v),spacing=Math.min(.73,profile.length/(2*extent));const hull=macroHull(g,profile,v);hull.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});const superstructure=clusterSuperstructure(g,v,profile,extent);superstructure.group.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});const cues=scaleCues(g,v,profile,extent);
  for(const p of final){const node=new THREE.Group();g.add(node);const q=macroCell(p,profile,extent);node.position.set(q.x,q.y,q.z);node.rotation.x=q.angle;
  const foundation=box(node,0,0,0,spacing*.86,.14,.59,[100,117,119],true),fixture=new THREE.Group();node.add(fixture);
  const key=v===1?foundryRoleKeys[p.id]:sources[v].functions.find(f=>f.name===p.id)?.key;
  semanticMotif(fixture,vocabulary[historicalRole(v,p.id,key)]||vocabulary.unknown,spacing*.82,Math.min(4,2+Math.floor(p.edits/3)),2);
  const lamp=box(node,0,-.045,.25,spacing*.65,.045,.035,[88,138,122],true);lamp.material.emissive.setHex(0x479b7c);
- cells.push({id:p.id,node,foundation,base:foundation.material.color.clone(),fixture,lamp,surfaces:biographySurfaces(fixture),finish:null});
+ foundation.castShadow=true;foundation.receiveShadow=true;fixture.traverse(o=>{if(o.isMesh)o.receiveShadow=true});cells.push({id:p.id,node,foundation,base:foundation.material.color.clone(),fixture,lamp,surfaces:biographySurfaces(fixture),finish:null});
  }
 // Persistent edge inventory keyed by source identity.
  const by=new Map(cells.map(x=>[x.id,x])),connections=[];
@@ -339,7 +355,7 @@ const depA=new THREE.Vector3(),depB=new THREE.Vector3(),depD=new THREE.Vector3()
 function updateDependencies(ship,t){ship.dependencyGroup.visible=sourceMode&&relations&&!(((revisionMode||deckMode||historyMode)&&ship===vessels[0])||(unifiedMode&&!!ship.historyDeck));if(!ship.dependencyGroup.visible)return;ship.root.updateMatrixWorld(true);for(const e of ship.deps){ship.anchors.get(e.a).getWorldPosition(depA);ship.anchors.get(e.b).getWorldPosition(depB);ship.root.worldToLocal(depA);ship.root.worldToLocal(depB);depA.y+=.28+e.lane*.035;depB.y+=.28+e.lane*.035;depD.subVectors(depB,depA);e.mesh.position.copy(depA).addScaledVector(depD,.5);const a=e.observed&&traceMode?callIntensity(e.to,t):0;e.mesh.scale.set(.022+a*.02,Math.max(.001,depD.length()),.022+a*.02);if(depD.lengthSq()>1e-8)e.mesh.quaternion.setFromUnitVectors(up,depD.normalize());e.mat.emissiveIntensity=.12+a*2.6;}}
 function segment(m,x1,z1,x2,z2){a.set(x1,-.48,z1);b.set(x2,-.48,z2);dir.subVectors(b,a);m.position.copy(a).addScaledVector(dir,.5);m.scale.set(.10,Math.max(.001,dir.length()),.10);m.quaternion.setFromUnitVectors(up,dir.normalize())}
 function layout(){let aspect=cv.clientWidth/Math.max(1,cv.clientHeight),vertical=aspect<1.1;for(let i=0;i<3;i++){let v=vessels[i];v.root.visible=focus<0||focus===i;if(unifiedMode&&focus<0)v.root.position.set(...fleetPositions(vertical)[i]);else v.root.position.set(focus>=0?0:vertical?0:(i-1)*8.2,focus>=0?0:vertical?(1-i)*4.6:0,0);v.label.hidden=!v.root.visible}const size=focus>=0?9:vertical?15:25;const dist=Math.max(size/(2*Math.tan(camera.fov*Math.PI/360)*(vertical?Math.min(1,aspect):aspect)),focus>=0?11:vertical?22:19);camera.position.set(dist*.39,dist*.34,dist*.85);controls.target.set(0,0,0);controls.update()}
-function resize(){renderer.setSize(cv.clientWidth,cv.clientHeight,false);camera.aspect=cv.clientWidth/Math.max(1,cv.clientHeight);camera.updateProjectionMatrix();layout()}addEventListener("resize",resize);resize();
+function resize(){renderer.setSize(cv.clientWidth,cv.clientHeight,false);camera.aspect=cv.clientWidth/Math.max(1,cv.clientHeight);camera.updateProjectionMatrix();layout();updateShadowBounds()}addEventListener("resize",resize);resize();
 function updateInspection(){if(!unifiedMode||focus>=0||paused||cameraManual||performance.now()<manualUntil)return;inspectionTime+=frameDelta;const vertical=cv.clientWidth/Math.max(1,cv.clientHeight)<1.1,shot=inspectionShot(inspectionTime,vertical),aspect=cv.clientWidth/Math.max(1,cv.clientHeight),distance=shot.dist*Math.max(1,.82/aspect),target=new THREE.Vector3(...shot.target),position=target.clone().add(new THREE.Vector3(Math.sin(shot.az)*Math.cos(shot.el)*distance,Math.sin(shot.el)*distance,Math.cos(shot.az)*Math.cos(shot.el)*distance));const ease=1-Math.exp(-2.0*frameDelta);camera.position.lerp(position,ease);controls.target.lerp(target,ease)}
 function render(){for(let v=0;v<3;v++){let ship=vessels[v],st=traceMode?traceState(v,t):state(v,t);ship.legacyHull.visible=!unifiedMode;for(let m of st){let r=ship.modules[m.i];r.group.visible=!(((deckMode||historyMode)&&v===0)||(unifiedMode&&!!vesselHistories[v]));r.group.position.z=(m.i%2?.53:-.46)+m.shift*.85;r.body.material.color.copy(r.base).multiplyScalar(1-Math.min(.18,m.age*.013));if(traceMode)r.body.material.roughness=.58+traceAt(v,t).history*.18;else r.body.material.roughness=.58;r.lamp.material.emissiveIntensity=.12+m.a*2;r.moves.forEach(f=>f(m.a));r.sourceGroup.visible=sourceMode;r.sourceRegions.forEach(p=>{p.ordinary.visible=!semanticMode;if(p.semantic)p.semantic.visible=semanticMode;const active=revisionMode&&v===0;if(p.marker)p.marker.visible=active;const scale=active&&p.change?revisionScale(p.change,revisionMix):1;p.region.scale.setScalar(scale);p.region.visible=scale>.01;});r.regions.forEach(p=>p.region.visible=!sourceMode);(sourceMode?r.sourceRegions:r.regions).forEach((p,j)=>{p.region.position.y=p.base+m.a*.045*p.depth*(.5+.5*Math.sin(m.progress*Math.PI*2-j*.7));})}
 for(let l of ship.links){let A=st[l.a],B=st[l.b],x1=-2.4+l.a*1.6,x2=-2.4+l.b*1.6,z1=ship.modules[l.a].group.position.z,z2=ship.modules[l.b].group.position.z;l.g.visible=relations&&!sourceMode&&!(((deckMode||historyMode)&&v===0)||(unifiedMode&&!!vesselHistories[v]));segment(l.beams[0],x1,z1,x1,-.15);segment(l.beams[1],x1,-.15,x2,-.15);segment(l.beams[2],x2,-.15,x2,z2);l.dot.visible=A.a>0||B.a>0;l.dot.position.set(x1+(x2-x1)*((t*.65)%1),-.48,-.15)}
@@ -348,10 +364,10 @@ for(let i=0;i<ship.drones.length;i++){const d=ship.drones[i],p=dronePose(v,i,t);
 ship.label.firstChild.nodeValue=sourceMode?sources[v].name:names[v];ship.label.querySelector("span").textContent=unifiedMode&&!!vesselHistories[v]?(sources[v].name+" · "+vesselHistories[v].evidence[phaseFor(v,historyPhase)].edition+" · ALLOCATOR REPLAY"):historyMode&&v===0?("HISTORY · "+historyEvidence[historyPhase].edition+" · "+historyEvidence[historyPhase].records.length+" ACTIVE"):deckMode&&v===0?("PERSISTENT DECK · "+["E02","E03","RETIREMENT TEST"][deckPhase]):revisionMode&&v===0?("E02 → E03 · "+(revisionTarget?"UPDATED":"PRIOR OCCUPANCY")):traceMode?("FOUNDRY REPLAY · "+traceAt(v,t).stage+" · "+traceAt(v,t).installed+"/30"):(sourceMode?"SOURCE SHAPE · SYNTHETIC MOTION · ":"")+st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting";}
 updateFleet();updateInspection();controls.update();renderer.render(scene,camera);
 for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.hidden=anchor.z>1||anchor.x<-.95||anchor.x>.95||anchor.y<-.92||anchor.y>.92;ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
-$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E20 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
+$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E21 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
 }
 let frameDelta=0;
-function frame(now){frameDelta=last&&!paused?Math.min(.05,(now-last)/1000):0;t+=frameDelta;last=now;if(unifiedMode)historyPhase=fleetClock(t).phase;revisionMix+=Math.max(-.035,Math.min(.035,revisionTarget-revisionMix));render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
+function frame(now){updateShadows(now,last?now-last:0);frameDelta=last&&!paused?Math.min(.05,(now-last)/1000):0;t+=frameDelta;last=now;if(unifiedMode)historyPhase=fleetClock(t).phase;revisionMix+=Math.max(-.035,Math.min(.035,revisionTarget-revisionMix));render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
 $("unified").onclick=()=>{if(!unifiedMode){unifiedMode=true;historyPhase=0;historyMode=false;deckMode=false;revisionMode=false;sourceMode=true;for(const [id,label] of [["history","History off"],["deck","Deck off"],["revision","Revision off"],["source","Source on"]])$(id).textContent=label;t=0}else if(historyPhase<historyEvidence.length-1){historyPhase++;t=0}else unifiedMode=false;$("unified").textContent=unifiedMode?"Vessel "+historyEvidence[historyPhase].edition:"Vessel off";layout()};
 $("history").onclick=()=>{unifiedMode=false;layout();$("unified").textContent="Vessel off";if(!historyMode){historyMode=true;historyPhase=0;deckMode=false;$("deck").textContent="Deck off";sourceMode=true;$("source").textContent="Source on"}else if(historyPhase<historyEvidence.length-1)historyPhase++;else historyMode=false;$("history").textContent=historyMode?"History "+historyEvidence[historyPhase].edition:"History off"};
 $("deck").onclick=()=>{unifiedMode=false;layout();$("unified").textContent="Vessel off";historyMode=false;$("history").textContent="History off";if(!deckMode){deckMode=true;deckPhase=0;sourceMode=true;$("source").textContent="Source on"}else if(deckPhase<2)deckPhase++;else deckMode=false;$("deck").textContent=deckMode?["Deck E02","Deck E03","Deck retired"][deckPhase]:"Deck off"};
@@ -360,5 +376,5 @@ $("semantic").onclick=()=>{semanticMode=!semanticMode;$("semantic").textContent=
 $("trace").onclick=()=>{traceMode=!traceMode;t=0;$("trace").textContent=traceMode?"Trace on":"Trace off"};
 $("source").onclick=()=>{sourceMode=!sourceMode;$("source").textContent=sourceMode?"Source on":"Source off"};
 $("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
-window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,scaleProfile,materialBiography,finishKey,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E20",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,finishMaterials:finishMaterials.size,shaderPrograms:renderer.info.programs?.length||0,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
+window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,scaleProfile,materialBiography,finishKey,shadowPolicy,shadowBounds,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E21",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,shadowEnabled:shadowState.enabled,shadowFrameAverage:shadowState.avg,shadowFrames,finishMaterials:finishMaterials.size,shaderPrograms:renderer.info.programs?.length||0,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
 }catch(e){$("error").textContent="Patina runtime initialization failed: "+e.message;console.error(e)}
