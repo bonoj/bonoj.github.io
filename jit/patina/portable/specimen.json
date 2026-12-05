@@ -1,0 +1,88 @@
+{
+  "title": "LIBRARY OF TIDES",
+  "provenance": "Fictional knowledge circulation system; illustrative relationships only.",
+  "nodes": [
+    {
+      "id": "collection",
+      "role": "material",
+      "kind": "reservoir",
+      "capacity": 5
+    },
+    {
+      "id": "catalog",
+      "role": "observe",
+      "kind": "process",
+      "capacity": 2
+    },
+    {
+      "id": "reading",
+      "role": "transform",
+      "kind": "process",
+      "capacity": 3
+    },
+    {
+      "id": "annotation",
+      "role": "construct",
+      "kind": "process",
+      "capacity": 2
+    },
+    {
+      "id": "review",
+      "role": "constraint",
+      "kind": "process",
+      "capacity": 2
+    },
+    {
+      "id": "edition",
+      "role": "material",
+      "kind": "reservoir",
+      "capacity": 4
+    },
+    {
+      "id": "distribution",
+      "role": "interface",
+      "kind": "process",
+      "capacity": 2
+    },
+    {
+      "id": "archive",
+      "role": "material",
+      "kind": "reservoir",
+      "capacity": 5
+    }
+  ],
+  "edges": [
+    [
+      "collection",
+      "catalog"
+    ],
+    [
+      "catalog",
+      "reading"
+    ],
+    [
+      "reading",
+      "annotation"
+    ],
+    [
+      "annotation",
+      "review"
+    ],
+    [
+      "review",
+      "reading"
+    ],
+    [
+      "review",
+      "edition"
+    ],
+    [
+      "edition",
+      "distribution"
+    ],
+    [
+      "edition",
+      "archive"
+    ]
+  ]
+}
