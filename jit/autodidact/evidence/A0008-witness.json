@@ -1,1 +1,1742 @@
-{}
+{
+  "rows": [
+    {
+      "id": "F1Q1",
+      "name": "Arithmetic abstraction",
+      "question": "What is 4+7 under the verified sum contract?",
+      "fields": {
+        "algorithm": [
+          "loop",
+          "recursion"
+        ],
+        "representation": [
+          "decimal",
+          "binary"
+        ],
+        "cache": [
+          0,
+          1
+        ]
+      },
+      "actual": {
+        "algorithm": "loop",
+        "representation": "binary",
+        "cache": 1
+      },
+      "unavailable": [],
+      "globallyRelevant": [],
+      "localAtActual": [],
+      "witnesses": {},
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "resolved",
+          "answer": 11,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "resolved",
+          "answer": 11,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "resolved",
+          "answer": 11,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "resolved",
+          "answer": 11,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": 11,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": 11,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": 11,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": 11,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        }
+      ]
+    },
+    {
+      "id": "F1Q2",
+      "name": "Arithmetic abstraction",
+      "question": "Does the implementation use recursion?",
+      "fields": {
+        "algorithm": [
+          "loop",
+          "recursion"
+        ],
+        "representation": [
+          "decimal",
+          "binary"
+        ],
+        "cache": [
+          0,
+          1
+        ]
+      },
+      "actual": {
+        "algorithm": "loop",
+        "representation": "binary",
+        "cache": 1
+      },
+      "unavailable": [],
+      "globallyRelevant": [
+        "algorithm"
+      ],
+      "localAtActual": [
+        "algorithm"
+      ],
+      "witnesses": {
+        "algorithm": {
+          "a": {
+            "algorithm": "loop",
+            "representation": "decimal",
+            "cache": 0
+          },
+          "b": {
+            "algorithm": "recursion",
+            "representation": "decimal",
+            "cache": 0
+          },
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            false,
+            true
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            false,
+            true
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "algorithm"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "algorithm",
+              "outcome": "loop"
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "algorithm"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "algorithm",
+              "outcome": "loop"
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "algorithm"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "algorithm",
+              "outcome": "loop"
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "algorithm"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "algorithm",
+              "outcome": "loop"
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "algorithm"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "algorithm",
+              "outcome": "loop"
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "algorithm"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "algorithm",
+              "outcome": "loop"
+            }
+          ],
+          "remaining": 4
+        }
+      ]
+    },
+    {
+      "id": "F2Q1",
+      "name": "Document and referent",
+      "question": "Does the fictional log report a telescope shipment?",
+      "fields": {
+        "vessel": [
+          "R17",
+          "R82"
+        ],
+        "maker": [
+          "M1",
+          "M2"
+        ],
+        "edition": [
+          1,
+          2
+        ]
+      },
+      "actual": {
+        "vessel": "R17",
+        "maker": "M2",
+        "edition": 1
+      },
+      "unavailable": [
+        "vessel"
+      ],
+      "globallyRelevant": [],
+      "localAtActual": [],
+      "witnesses": {},
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        }
+      ]
+    },
+    {
+      "id": "F2Q2",
+      "name": "Document and referent",
+      "question": "Which vessel brought it, given the log's ambiguous name?",
+      "fields": {
+        "vessel": [
+          "R17",
+          "R82"
+        ],
+        "maker": [
+          "M1",
+          "M2"
+        ],
+        "edition": [
+          1,
+          2
+        ]
+      },
+      "actual": {
+        "vessel": "R17",
+        "maker": "M2",
+        "edition": 1
+      },
+      "unavailable": [
+        "vessel"
+      ],
+      "globallyRelevant": [
+        "vessel"
+      ],
+      "localAtActual": [
+        "vessel"
+      ],
+      "witnesses": {
+        "vessel": {
+          "a": {
+            "vessel": "R17",
+            "maker": "M1",
+            "edition": 1
+          },
+          "b": {
+            "vessel": "R82",
+            "maker": "M1",
+            "edition": 1
+          },
+          "answers": [
+            "R17",
+            "R82"
+          ]
+        }
+      },
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "open",
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "spent": 1,
+          "visited": [],
+          "unavailable": [
+            "vessel"
+          ],
+          "steps": [
+            {
+              "field": "vessel",
+              "outcome": "unavailable"
+            }
+          ],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "open",
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "spent": 1,
+          "visited": [],
+          "unavailable": [
+            "vessel"
+          ],
+          "steps": [
+            {
+              "field": "vessel",
+              "outcome": "unavailable"
+            }
+          ],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "open",
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "spent": 2,
+          "visited": [
+            "maker"
+          ],
+          "unavailable": [
+            "vessel"
+          ],
+          "steps": [
+            {
+              "field": "vessel",
+              "outcome": "unavailable"
+            },
+            {
+              "field": "maker",
+              "outcome": "M2"
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "open",
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "spent": 1,
+          "visited": [],
+          "unavailable": [
+            "vessel"
+          ],
+          "steps": [
+            {
+              "field": "vessel",
+              "outcome": "unavailable"
+            }
+          ],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "open",
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "spent": 3,
+          "visited": [
+            "maker",
+            "edition"
+          ],
+          "unavailable": [
+            "vessel"
+          ],
+          "steps": [
+            {
+              "field": "vessel",
+              "outcome": "unavailable"
+            },
+            {
+              "field": "maker",
+              "outcome": "M2"
+            },
+            {
+              "field": "edition",
+              "outcome": 1
+            }
+          ],
+          "remaining": 2
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "open",
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "spent": 1,
+          "visited": [],
+          "unavailable": [
+            "vessel"
+          ],
+          "steps": [
+            {
+              "field": "vessel",
+              "outcome": "unavailable"
+            }
+          ],
+          "remaining": 8
+        }
+      ]
+    },
+    {
+      "id": "F3Q1",
+      "name": "Scale and offset",
+      "question": "For stipulated calibration y=s*x+b, does increasing x increase y?",
+      "fields": {
+        "scale": [
+          1,
+          2
+        ],
+        "offset": [
+          0,
+          10
+        ],
+        "label": [
+          "A",
+          "B"
+        ]
+      },
+      "actual": {
+        "scale": 2,
+        "offset": 10,
+        "label": "A"
+      },
+      "unavailable": [],
+      "globallyRelevant": [],
+      "localAtActual": [],
+      "witnesses": {},
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        }
+      ]
+    },
+    {
+      "id": "F3Q2",
+      "name": "Scale and offset",
+      "question": "What is y at x=3?",
+      "fields": {
+        "scale": [
+          1,
+          2
+        ],
+        "offset": [
+          0,
+          10
+        ],
+        "label": [
+          "A",
+          "B"
+        ]
+      },
+      "actual": {
+        "scale": 2,
+        "offset": 10,
+        "label": "A"
+      },
+      "unavailable": [],
+      "globallyRelevant": [
+        "offset",
+        "scale"
+      ],
+      "localAtActual": [
+        "offset",
+        "scale"
+      ],
+      "witnesses": {
+        "offset": {
+          "a": {
+            "scale": 1,
+            "offset": 0,
+            "label": "A"
+          },
+          "b": {
+            "scale": 1,
+            "offset": 10,
+            "label": "A"
+          },
+          "answers": [
+            3,
+            13
+          ]
+        },
+        "scale": {
+          "a": {
+            "scale": 1,
+            "offset": 0,
+            "label": "A"
+          },
+          "b": {
+            "scale": 2,
+            "offset": 0,
+            "label": "A"
+          },
+          "answers": [
+            3,
+            6
+          ]
+        }
+      },
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            3,
+            13,
+            6,
+            16
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            3,
+            13,
+            6,
+            16
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "open",
+          "possible": [
+            6,
+            16
+          ],
+          "spent": 1,
+          "visited": [
+            "scale"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "scale",
+              "outcome": 2
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "open",
+          "possible": [
+            6,
+            16
+          ],
+          "spent": 1,
+          "visited": [
+            "scale"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "scale",
+              "outcome": 2
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": 16,
+          "spent": 2,
+          "visited": [
+            "scale",
+            "offset"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "scale",
+              "outcome": 2
+            },
+            {
+              "field": "offset",
+              "outcome": 10
+            }
+          ],
+          "remaining": 2
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": 16,
+          "spent": 2,
+          "visited": [
+            "scale",
+            "offset"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "scale",
+              "outcome": 2
+            },
+            {
+              "field": "offset",
+              "outcome": 10
+            }
+          ],
+          "remaining": 2
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": 16,
+          "spent": 2,
+          "visited": [
+            "scale",
+            "offset"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "scale",
+              "outcome": 2
+            },
+            {
+              "field": "offset",
+              "outcome": 10
+            }
+          ],
+          "remaining": 2
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": 16,
+          "spent": 2,
+          "visited": [
+            "scale",
+            "offset"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "scale",
+              "outcome": 2
+            },
+            {
+              "field": "offset",
+              "outcome": 10
+            }
+          ],
+          "remaining": 2
+        }
+      ]
+    },
+    {
+      "id": "F4Q1",
+      "name": "Conjunctive exception",
+      "question": "Is an exception possible when only A is present and B is absent?",
+      "fields": {
+        "conditionA": [
+          0,
+          1
+        ],
+        "conditionB": [
+          0,
+          1
+        ],
+        "color": [
+          "blue",
+          "green"
+        ]
+      },
+      "actual": {
+        "conditionA": 0,
+        "conditionB": 0,
+        "color": "blue"
+      },
+      "unavailable": [],
+      "globallyRelevant": [],
+      "localAtActual": [],
+      "witnesses": {},
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "resolved",
+          "answer": false,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "resolved",
+          "answer": false,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "resolved",
+          "answer": false,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "resolved",
+          "answer": false,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": false,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": false,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": false,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": false,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        }
+      ]
+    },
+    {
+      "id": "F4Q2",
+      "name": "Conjunctive exception",
+      "question": "Can an exception occur when neither condition is known? Exception requires A AND B.",
+      "fields": {
+        "conditionA": [
+          0,
+          1
+        ],
+        "conditionB": [
+          0,
+          1
+        ],
+        "color": [
+          "blue",
+          "green"
+        ]
+      },
+      "actual": {
+        "conditionA": 0,
+        "conditionB": 0,
+        "color": "blue"
+      },
+      "unavailable": [],
+      "globallyRelevant": [
+        "conditionA",
+        "conditionB"
+      ],
+      "localAtActual": [],
+      "witnesses": {
+        "conditionA": {
+          "a": {
+            "conditionA": 0,
+            "conditionB": 1,
+            "color": "blue"
+          },
+          "b": {
+            "conditionA": 1,
+            "conditionB": 1,
+            "color": "blue"
+          },
+          "answers": [
+            false,
+            true
+          ]
+        },
+        "conditionB": {
+          "a": {
+            "conditionA": 1,
+            "conditionB": 0,
+            "color": "blue"
+          },
+          "b": {
+            "conditionA": 1,
+            "conditionB": 1,
+            "color": "blue"
+          },
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            false,
+            true
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            false,
+            true
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "conditionA"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "conditionA",
+              "outcome": 0
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "conditionA"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "conditionA",
+              "outcome": 0
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "conditionA"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "conditionA",
+              "outcome": 0
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "conditionA"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "conditionA",
+              "outcome": 0
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "conditionA"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "conditionA",
+              "outcome": 0
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": false,
+          "spent": 1,
+          "visited": [
+            "conditionA"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "conditionA",
+              "outcome": 0
+            }
+          ],
+          "remaining": 4
+        }
+      ]
+    },
+    {
+      "id": "F5Q1",
+      "name": "Ambiguous category",
+      "question": "Is an interior object a member under either stipulated definition?",
+      "fields": {
+        "definition": [
+          "inclusive",
+          "exclusive"
+        ],
+        "object": [
+          "boundary",
+          "interior"
+        ],
+        "font": [
+          "serif",
+          "sans"
+        ]
+      },
+      "actual": {
+        "definition": "exclusive",
+        "object": "boundary",
+        "font": "serif"
+      },
+      "unavailable": [],
+      "globallyRelevant": [],
+      "localAtActual": [],
+      "witnesses": {},
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": true,
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        }
+      ]
+    },
+    {
+      "id": "F5Q2",
+      "name": "Ambiguous category",
+      "question": "Is the object a member under the applicable definition?",
+      "fields": {
+        "definition": [
+          "inclusive",
+          "exclusive"
+        ],
+        "object": [
+          "boundary",
+          "interior"
+        ],
+        "font": [
+          "serif",
+          "sans"
+        ]
+      },
+      "actual": {
+        "definition": "exclusive",
+        "object": "boundary",
+        "font": "serif"
+      },
+      "unavailable": [],
+      "globallyRelevant": [
+        "definition",
+        "object"
+      ],
+      "localAtActual": [
+        "definition",
+        "object"
+      ],
+      "witnesses": {
+        "definition": {
+          "a": {
+            "definition": "inclusive",
+            "object": "boundary",
+            "font": "serif"
+          },
+          "b": {
+            "definition": "exclusive",
+            "object": "boundary",
+            "font": "serif"
+          },
+          "answers": [
+            true,
+            false
+          ]
+        },
+        "object": {
+          "a": {
+            "definition": "exclusive",
+            "object": "boundary",
+            "font": "serif"
+          },
+          "b": {
+            "definition": "exclusive",
+            "object": "interior",
+            "font": "serif"
+          },
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "runs": [
+        {
+          "method": "ordered",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            true,
+            false
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "countermodel",
+          "budget": 0,
+          "status": "open",
+          "possible": [
+            true,
+            false
+          ],
+          "spent": 0,
+          "visited": [],
+          "unavailable": [],
+          "steps": [],
+          "remaining": 8
+        },
+        {
+          "method": "ordered",
+          "budget": 1,
+          "status": "open",
+          "possible": [
+            false,
+            true
+          ],
+          "spent": 1,
+          "visited": [
+            "definition"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "definition",
+              "outcome": "exclusive"
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "countermodel",
+          "budget": 1,
+          "status": "open",
+          "possible": [
+            false,
+            true
+          ],
+          "spent": 1,
+          "visited": [
+            "definition"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "definition",
+              "outcome": "exclusive"
+            }
+          ],
+          "remaining": 4
+        },
+        {
+          "method": "ordered",
+          "budget": 2,
+          "status": "resolved",
+          "answer": false,
+          "spent": 2,
+          "visited": [
+            "definition",
+            "object"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "definition",
+              "outcome": "exclusive"
+            },
+            {
+              "field": "object",
+              "outcome": "boundary"
+            }
+          ],
+          "remaining": 2
+        },
+        {
+          "method": "countermodel",
+          "budget": 2,
+          "status": "resolved",
+          "answer": false,
+          "spent": 2,
+          "visited": [
+            "definition",
+            "object"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "definition",
+              "outcome": "exclusive"
+            },
+            {
+              "field": "object",
+              "outcome": "boundary"
+            }
+          ],
+          "remaining": 2
+        },
+        {
+          "method": "ordered",
+          "budget": 3,
+          "status": "resolved",
+          "answer": false,
+          "spent": 2,
+          "visited": [
+            "definition",
+            "object"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "definition",
+              "outcome": "exclusive"
+            },
+            {
+              "field": "object",
+              "outcome": "boundary"
+            }
+          ],
+          "remaining": 2
+        },
+        {
+          "method": "countermodel",
+          "budget": 3,
+          "status": "resolved",
+          "answer": false,
+          "spent": 2,
+          "visited": [
+            "definition",
+            "object"
+          ],
+          "unavailable": [],
+          "steps": [
+            {
+              "field": "definition",
+              "outcome": "exclusive"
+            },
+            {
+              "field": "object",
+              "outcome": "boundary"
+            }
+          ],
+          "remaining": 2
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "budget": 0,
+      "method": "ordered",
+      "resolved": 5,
+      "open": 5,
+      "spent": 0
+    },
+    {
+      "budget": 0,
+      "method": "countermodel",
+      "resolved": 5,
+      "open": 5,
+      "spent": 0
+    },
+    {
+      "budget": 1,
+      "method": "ordered",
+      "resolved": 7,
+      "open": 3,
+      "spent": 5
+    },
+    {
+      "budget": 1,
+      "method": "countermodel",
+      "resolved": 7,
+      "open": 3,
+      "spent": 5
+    },
+    {
+      "budget": 2,
+      "method": "ordered",
+      "resolved": 9,
+      "open": 1,
+      "spent": 8
+    },
+    {
+      "budget": 2,
+      "method": "countermodel",
+      "resolved": 9,
+      "open": 1,
+      "spent": 7
+    },
+    {
+      "budget": 3,
+      "method": "ordered",
+      "resolved": 9,
+      "open": 1,
+      "spent": 9
+    },
+    {
+      "budget": 3,
+      "method": "countermodel",
+      "resolved": 9,
+      "open": 1,
+      "spent": 7
+    }
+  ],
+  "checks": {
+    "fiveInvariants": true,
+    "changedGoal": true,
+    "conjunctiveBlindSpot": true,
+    "unavailablePreserved": true,
+    "scopeConditional": true,
+    "countermodelsValid": true
+  },
+  "limits": "Exhaustive finite Cartesian worlds and authored answer functions; relevance is computed, not supplied as a field ordering. Requires complete modeled domains and access to evaluator; no unknown unknowns, probabilistic costs, real model trials, human learners or source reliability. Local-at-actual is an omniscient diagnostic, not a usable baseline. Ordered baseline is deliberately simple; ordinary capable assistance may reason as well or better. Inspection count excludes computation."
+}
