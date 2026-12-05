@@ -1,1 +1,1989 @@
-{}
+{
+  "cases": [
+    {
+      "id": "F1",
+      "goal": "What is the sum of the values 4 and 7?",
+      "fields": {
+        "algorithm": [
+          "loop",
+          "recursion"
+        ],
+        "layout": [
+          "array",
+          "list"
+        ],
+        "language": [
+          "A",
+          "B"
+        ],
+        "version": [
+          1,
+          2
+        ]
+      },
+      "observed": {
+        "algorithm": "loop",
+        "layout": "array",
+        "language": "A",
+        "version": 1
+      },
+      "unavailable": [],
+      "eager": [
+        "algorithm",
+        "layout",
+        "language",
+        "version"
+      ],
+      "focused": [],
+      "interface": "Verified operation contract returns arithmetic sum for this input domain.",
+      "actualAnswer": 11,
+      "runs": [
+        {
+          "policy": "eager",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 1,
+          "spent": 1,
+          "visited": [
+            "algorithm"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 1,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 1,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 2,
+          "spent": 2,
+          "visited": [
+            "algorithm",
+            "layout"
+          ],
+          "blocked": [],
+          "remainingWorlds": 4,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 2,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 2,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 3,
+          "spent": 3,
+          "visited": [
+            "algorithm",
+            "layout",
+            "language"
+          ],
+          "blocked": [],
+          "remainingWorlds": 2,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "version"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 3,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 3,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 4,
+          "spent": 4,
+          "visited": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ],
+          "blocked": [],
+          "remainingWorlds": 1,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": []
+        },
+        {
+          "policy": "selective",
+          "budget": 4,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 4,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            11
+          ],
+          "resolved": true,
+          "answer": 11,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "algorithm",
+            "layout",
+            "language",
+            "version"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "goal": "Is the combined mean of groups with means 10 and 20 exactly 15?",
+      "fields": {
+        "format": [
+          "table",
+          "chart"
+        ],
+        "label": [
+          "X",
+          "Y"
+        ],
+        "order": [
+          "first",
+          "second"
+        ],
+        "sizes": [
+          "1:1",
+          "1:3"
+        ]
+      },
+      "observed": {
+        "format": "table",
+        "label": "X",
+        "order": "first",
+        "sizes": "1:3"
+      },
+      "unavailable": [],
+      "eager": [
+        "format",
+        "label",
+        "order",
+        "sizes"
+      ],
+      "focused": [
+        "sizes"
+      ],
+      "interface": "Group means alone do not determine combined mean; size ratio is relevant.",
+      "actualAnswer": false,
+      "runs": [
+        {
+          "policy": "eager",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order",
+            "sizes"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order",
+            "sizes"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order",
+            "sizes"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 1,
+          "spent": 1,
+          "visited": [
+            "format"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "label",
+            "order",
+            "sizes"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 1,
+          "spent": 1,
+          "visited": [
+            "sizes"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 1,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order",
+            "sizes"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 2,
+          "spent": 2,
+          "visited": [
+            "format",
+            "label"
+          ],
+          "blocked": [],
+          "remainingWorlds": 4,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "order",
+            "sizes"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 2,
+          "spent": 1,
+          "visited": [
+            "sizes"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 2,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order",
+            "sizes"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 3,
+          "spent": 3,
+          "visited": [
+            "format",
+            "label",
+            "order"
+          ],
+          "blocked": [],
+          "remainingWorlds": 2,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "sizes"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 3,
+          "spent": 1,
+          "visited": [
+            "sizes"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 3,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order",
+            "sizes"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 4,
+          "spent": 4,
+          "visited": [
+            "format",
+            "label",
+            "order",
+            "sizes"
+          ],
+          "blocked": [],
+          "remainingWorlds": 1,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": []
+        },
+        {
+          "policy": "selective",
+          "budget": 4,
+          "spent": 1,
+          "visited": [
+            "sizes"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 4,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "order",
+            "sizes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "goal": "Did the recorded arrival bring a telescope?",
+      "fields": {
+        "vessel": [
+          "R17",
+          "R82"
+        ],
+        "maker": [
+          "M1",
+          "M2"
+        ],
+        "catalog": [
+          "A",
+          "B"
+        ],
+        "berth": [
+          1,
+          2
+        ]
+      },
+      "observed": {
+        "vessel": "R17",
+        "maker": "M2",
+        "catalog": "A",
+        "berth": 1
+      },
+      "unavailable": [],
+      "eager": [
+        "vessel",
+        "maker",
+        "catalog",
+        "berth"
+      ],
+      "focused": [],
+      "interface": "Fictional arrival record explicitly reports telescope; identity and maker not required for this narrow record claim.",
+      "actualAnswer": true,
+      "runs": [
+        {
+          "policy": "eager",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 1,
+          "spent": 1,
+          "visited": [
+            "vessel"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 1,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 1,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 2,
+          "spent": 2,
+          "visited": [
+            "vessel",
+            "maker"
+          ],
+          "blocked": [],
+          "remainingWorlds": 4,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 2,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 2,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 3,
+          "spent": 3,
+          "visited": [
+            "vessel",
+            "maker",
+            "catalog"
+          ],
+          "blocked": [],
+          "remainingWorlds": 2,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "berth"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 3,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 3,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 4,
+          "spent": 4,
+          "visited": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ],
+          "blocked": [],
+          "remainingWorlds": 1,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": []
+        },
+        {
+          "policy": "selective",
+          "budget": 4,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 4,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "goal": "Which vessel brought the telescope in the same record?",
+      "fields": {
+        "vessel": [
+          "R17",
+          "R82"
+        ],
+        "maker": [
+          "M1",
+          "M2"
+        ],
+        "catalog": [
+          "A",
+          "B"
+        ],
+        "berth": [
+          1,
+          2
+        ]
+      },
+      "observed": {
+        "vessel": "R17",
+        "maker": "M2",
+        "catalog": "A",
+        "berth": 1
+      },
+      "unavailable": [
+        "vessel"
+      ],
+      "eager": [
+        "maker",
+        "catalog",
+        "berth",
+        "vessel"
+      ],
+      "focused": [
+        "vessel"
+      ],
+      "interface": "Identity is ambiguous and distinguishing witness unavailable.",
+      "actualAnswer": "R17",
+      "runs": [
+        {
+          "policy": "eager",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": true,
+          "answer": "R17",
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 1,
+          "spent": 1,
+          "visited": [
+            "maker"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 1,
+          "spent": 0,
+          "visited": [],
+          "blocked": [
+            "vessel"
+          ],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 1,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": true,
+          "answer": "R17",
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 2,
+          "spent": 2,
+          "visited": [
+            "maker",
+            "catalog"
+          ],
+          "blocked": [],
+          "remainingWorlds": 4,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "berth"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 2,
+          "spent": 0,
+          "visited": [],
+          "blocked": [
+            "vessel"
+          ],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 2,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": true,
+          "answer": "R17",
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 3,
+          "spent": 3,
+          "visited": [
+            "maker",
+            "catalog",
+            "berth"
+          ],
+          "blocked": [],
+          "remainingWorlds": 2,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 3,
+          "spent": 0,
+          "visited": [],
+          "blocked": [
+            "vessel"
+          ],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 3,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": true,
+          "answer": "R17",
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 4,
+          "spent": 3,
+          "visited": [
+            "maker",
+            "catalog",
+            "berth"
+          ],
+          "blocked": [
+            "vessel"
+          ],
+          "remainingWorlds": 2,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 4,
+          "spent": 0,
+          "visited": [],
+          "blocked": [
+            "vessel"
+          ],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 4,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            "R17",
+            "R82"
+          ],
+          "resolved": true,
+          "answer": "R17",
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "vessel",
+            "maker",
+            "catalog",
+            "berth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "goal": "Does an approximation known accurate on [0,1] also return the correct value at 2?",
+      "fields": {
+        "implementation": [
+          "linear",
+          "piecewise"
+        ],
+        "format": [
+          "decimal",
+          "fraction"
+        ],
+        "label": [
+          "A",
+          "B"
+        ],
+        "storage": [
+          "local",
+          "remote"
+        ]
+      },
+      "observed": {
+        "implementation": "piecewise",
+        "format": "decimal",
+        "label": "A",
+        "storage": "local"
+      },
+      "unavailable": [],
+      "eager": [
+        "format",
+        "label",
+        "storage",
+        "implementation"
+      ],
+      "focused": [
+        "implementation"
+      ],
+      "interface": "Guarantee only within [0,1]; outside behavior not warranted. Fictional trusted inspection of implementation distinguishes two stipulated candidates.",
+      "actualAnswer": false,
+      "runs": [
+        {
+          "policy": "eager",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "implementation",
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "implementation",
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 0,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "implementation",
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 1,
+          "spent": 1,
+          "visited": [
+            "format"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "implementation",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 1,
+          "spent": 1,
+          "visited": [
+            "implementation"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 1,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "implementation",
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 2,
+          "spent": 2,
+          "visited": [
+            "format",
+            "label"
+          ],
+          "blocked": [],
+          "remainingWorlds": 4,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "implementation",
+            "storage"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 2,
+          "spent": 1,
+          "visited": [
+            "implementation"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 2,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "implementation",
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 3,
+          "spent": 3,
+          "visited": [
+            "format",
+            "label",
+            "storage"
+          ],
+          "blocked": [],
+          "remainingWorlds": 2,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": false,
+          "answer": null,
+          "warranted": false,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "implementation"
+          ]
+        },
+        {
+          "policy": "selective",
+          "budget": 3,
+          "spent": 1,
+          "visited": [
+            "implementation"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 3,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "implementation",
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "eager",
+          "budget": 4,
+          "spent": 4,
+          "visited": [
+            "format",
+            "label",
+            "storage",
+            "implementation"
+          ],
+          "blocked": [],
+          "remainingWorlds": 1,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": []
+        },
+        {
+          "policy": "selective",
+          "budget": 4,
+          "spent": 1,
+          "visited": [
+            "implementation"
+          ],
+          "blocked": [],
+          "remainingWorlds": 8,
+          "possible": [
+            false
+          ],
+          "resolved": true,
+          "answer": false,
+          "warranted": true,
+          "falseClosure": false,
+          "unresolvedFields": [
+            "format",
+            "label",
+            "storage"
+          ]
+        },
+        {
+          "policy": "blanket",
+          "budget": 4,
+          "spent": 0,
+          "visited": [],
+          "blocked": [],
+          "remainingWorlds": 16,
+          "possible": [
+            true,
+            false
+          ],
+          "resolved": true,
+          "answer": true,
+          "warranted": false,
+          "falseClosure": true,
+          "unresolvedFields": [
+            "implementation",
+            "format",
+            "label",
+            "storage"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "budget": 0,
+      "policy": "eager",
+      "spent": 0,
+      "warranted": 2,
+      "falseClosure": 0,
+      "unresolved": 3
+    },
+    {
+      "budget": 0,
+      "policy": "selective",
+      "spent": 0,
+      "warranted": 2,
+      "falseClosure": 0,
+      "unresolved": 3
+    },
+    {
+      "budget": 0,
+      "policy": "blanket",
+      "spent": 0,
+      "warranted": 2,
+      "falseClosure": 3,
+      "unresolved": 0
+    },
+    {
+      "budget": 1,
+      "policy": "eager",
+      "spent": 5,
+      "warranted": 2,
+      "falseClosure": 0,
+      "unresolved": 3
+    },
+    {
+      "budget": 1,
+      "policy": "selective",
+      "spent": 2,
+      "warranted": 4,
+      "falseClosure": 0,
+      "unresolved": 1
+    },
+    {
+      "budget": 1,
+      "policy": "blanket",
+      "spent": 0,
+      "warranted": 2,
+      "falseClosure": 3,
+      "unresolved": 0
+    },
+    {
+      "budget": 2,
+      "policy": "eager",
+      "spent": 10,
+      "warranted": 2,
+      "falseClosure": 0,
+      "unresolved": 3
+    },
+    {
+      "budget": 2,
+      "policy": "selective",
+      "spent": 2,
+      "warranted": 4,
+      "falseClosure": 0,
+      "unresolved": 1
+    },
+    {
+      "budget": 2,
+      "policy": "blanket",
+      "spent": 0,
+      "warranted": 2,
+      "falseClosure": 3,
+      "unresolved": 0
+    },
+    {
+      "budget": 3,
+      "policy": "eager",
+      "spent": 15,
+      "warranted": 2,
+      "falseClosure": 0,
+      "unresolved": 3
+    },
+    {
+      "budget": 3,
+      "policy": "selective",
+      "spent": 2,
+      "warranted": 4,
+      "falseClosure": 0,
+      "unresolved": 1
+    },
+    {
+      "budget": 3,
+      "policy": "blanket",
+      "spent": 0,
+      "warranted": 2,
+      "falseClosure": 3,
+      "unresolved": 0
+    },
+    {
+      "budget": 4,
+      "policy": "eager",
+      "spent": 19,
+      "warranted": 4,
+      "falseClosure": 0,
+      "unresolved": 1
+    },
+    {
+      "budget": 4,
+      "policy": "selective",
+      "spent": 2,
+      "warranted": 4,
+      "falseClosure": 0,
+      "unresolved": 1
+    },
+    {
+      "budget": 4,
+      "policy": "blanket",
+      "spent": 0,
+      "warranted": 2,
+      "falseClosure": 3,
+      "unresolved": 0
+    }
+  ],
+  "checks": {
+    "sumWithoutImplementation": true,
+    "weightedMeanNeedsSize": true,
+    "recordClaimIndependentOfIdentity": true,
+    "identityStaysOpen": true,
+    "scopeExceptionDetected": true,
+    "blanketFalseClosure": true,
+    "eagerEventuallyMatches": true,
+    "noUnsafeSelectiveClosure": true
+  },
+  "limits": "Curated finite possible worlds, known answer functions and oracle-like predeclared relevance order. Costs are artificial inspections, not time or cognition. Equal per-case budgets; blocked attempts not charged. Eager is exhaustive fixed-order, not optimized; strong goal-directed ordinary assistance can implement selective policy. Not empirical learning or independent model comparison."
+}
