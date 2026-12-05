@@ -13,7 +13,7 @@ function reconcileShell(doc){
   footer.insertBefore(b,doc.getElementById("fresh")||null);
  }
  for(const b of footer.querySelectorAll("button"))b.hidden=true;
- const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 16";
+ const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 17";
 }
 reconcileShell(document);
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
@@ -156,6 +156,18 @@ function clusterArchitecture(v){
 function clusterShape(c,p,extent){const q=macroCell(c,p,extent),reach=.35+Math.min(.95,c.degree*.11+c.members.length*.07),width=.28+Math.min(.65,c.span*.13),mass=.22+c.members.length*.085;return{...q,reach,width,mass}}
 const macroClusters=[0,1,2].map(clusterArchitecture);
 
+// E17: aggregate source relations between persistent clusters; only connected major masses receive long spans.
+function architecturalNetwork(v){
+ const clusters=macroClusters[v],owner=new Map(clusters.flatMap(c=>c.members.map(id=>[id,c.seed]))),model=vesselHistories[v],edges=model.evidence.at(-1).edges,links=new Map();
+ for(const [a,b] of edges){const A=owner.get(a),B=owner.get(b);if(!A||!B||A===B)continue;const pair=[A,B].sort(),key=pair.join("|");if(!links.has(key))links.set(key,{a:pair[0],b:pair[1],pairs:[]});links.get(key).pairs.push([a,b])}
+ const major=clusters.filter(c=>c.members.length>=2||c.degree>=3).map(c=>c.seed),majorSet=new Set(major);
+ const network=[...links.values()].sort((a,b)=>b.pairs.length-a.pairs.length||a.a.localeCompare(b.a)||a.b.localeCompare(b.b)),selected=[],components=new Map(major.map(id=>[id,id]));
+ function root(id){while(components.get(id)!==id)id=components.get(id);return id}
+ for(const e of network){if(!majorSet.has(e.a)||!majorSet.has(e.b))continue;const a=root(e.a),b=root(e.b);if(a!==b){components.set(a,b);selected.push(e)}}
+ return{major,network,selected}
+}
+const architectureNetworks=[0,1,2].map(architecturalNetwork);
+
 const subroles={
  archive:[["catalog",3,2],["vault",5,1],["index",2,3]],
  observe:[["aperture",2,2],["calibration",3,1],["relay",2,2]],
@@ -197,11 +209,11 @@ function macroHull(parent,profile,v){const g=new THREE.Group();parent.add(g);con
 
 // Coherent cluster bodies, exposed trusses, voids and off-axis structural assemblies.
 function clusterSuperstructure(parent,v,profile,extent){
- const group=new THREE.Group();parent.add(group);const parts=[];
+ const group=new THREE.Group();parent.add(group);const parts=[],network=architectureNetworks[v],major=new Set(network.major);
  const strutMat=new THREE.MeshStandardMaterial({color:0x65757b,metalness:.65,roughness:.44});
  const ribGeo=new THREE.CylinderGeometry(.5,.5,1,6),portGeo=new THREE.TorusGeometry(.5,.085,6,20),wedgeGeo=new THREE.CylinderGeometry(.12,.50,1,5);
  function strut(g,a,b,width){const d=b.clone().sub(a),m=new THREE.Mesh(geo,strutMat);g.add(m);m.position.copy(a).addScaledVector(d,.5);m.scale.set(width,d.length(),width);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());return m}
- for(const c of macroClusters[v]){const s=clusterShape(c,profile,extent),g=new THREE.Group();group.add(g);g.position.set(s.x,s.y*.68,s.z*.68);g.rotation.x=s.angle;
+ for(const c of macroClusters[v]){if(!major.has(c.seed))continue;const s=clusterShape(c,profile,extent),g=new THREE.Group();group.add(g);g.position.set(s.x,s.y*.68,s.z*.68);g.rotation.x=s.angle;
  const col=(vocabulary[c.role]||vocabulary.unknown).color,mat=material(col),dark=col.map(x=>Math.round(x*.48)),light=col.map(x=>Math.min(255,x+30));
  const outer=new THREE.Group();g.add(outer);outer.position.y=s.reach;
  for(const side of [-1,1]){strut(g,new THREE.Vector3(side*s.width*.38,0,0),new THREE.Vector3(side*s.width*.65,s.reach,0),.06);strut(g,new THREE.Vector3(-side*s.width*.35,.08,.18),new THREE.Vector3(side*s.width*.65,s.reach,-.14),.035)}
@@ -211,9 +223,23 @@ function clusterSuperstructure(parent,v,profile,extent){
  else if(c.role==="transform"||c.role==="transition"){const m=new THREE.Mesh(wedgeGeo,mat);m.rotation.z=Math.PI/2;m.scale.set(s.mass*1.7,s.width*1.5,.58);outer.add(m);box(outer,0,-s.mass*.36,0,s.width*.82,.10,.26,light)}
  else{box(outer,0,0,0,s.width*1.3,s.mass,.51,col);for(let j=0;j<Math.min(4,c.members.length);j++)box(outer,(j-(Math.min(4,c.members.length)-1)/2)*s.width*.30,-s.mass*.65,0,s.width*.17,.18,.39,light);}
  const lamp=box(outer,0,-s.mass*.28,.33,s.width*.65,.05,.05,[83,143,139],true);lamp.material.emissive.setHex(0x53c2bc);parts.push({g,outer,lamp,cluster:c,reach:s.reach});
- }return{group,parts}
+ }
+// Structural spans connect existing major masses; sparse spanning forest avoids turning every relation into a beam.
+ const by=new Map(parts.map(p=>[p.cluster.seed,p])),bridges=[];
+ const railMat=new THREE.MeshStandardMaterial({color:0x819697,metalness:.55,roughness:.49});
+ function rail(a,b,thickness){const m=new THREE.Mesh(geo,railMat);group.add(m);return{m,a,b,thickness}}
+ for(const e of network.selected){const A=by.get(e.a),B=by.get(e.b);if(!A||!B)continue;const rails=[rail(A,B,.065),rail(A,B,.045)],brace=rail(A,B,.035);bridges.push({e,A,B,rails,brace})}
+ return{group,parts,bridges,network}
 }
-function updateSuperstructure(d,map,phase){for(const p of d.superstructure.parts){const present=p.cluster.members.filter(id=>map.get(id)?.active),fraction=present.length/p.cluster.members.length;p.g.visible=fraction>0;const a=present.reduce((sum,id)=>{const x=unifiedActivity(phase,id,t,d.model.witness);return sum+x.place+x.memory*.4},0);p.outer.position.y=p.reach*(.55+.45*fraction)+Math.min(.32,a*.12);p.outer.scale.setScalar(.65+.35*fraction);p.lamp.material.emissiveIntensity=.3+Math.min(2.8,a*1.4)}}
+function updateSuperstructure(d,map,phase){for(const p of d.superstructure.parts){const present=p.cluster.members.filter(id=>map.get(id)?.active),fraction=present.length/p.cluster.members.length;p.g.visible=fraction>0;const a=present.reduce((sum,id)=>{const x=unifiedActivity(phase,id,t,d.model.witness);return sum+x.place+x.memory*.4},0);p.outer.position.y=p.reach*(.55+.45*fraction)+Math.min(.32,a*.12);p.outer.scale.setScalar(.65+.35*fraction);p.lamp.material.emissiveIntensity=.3+Math.min(2.8,a*1.4)}
+ const activeEdges=new Set(d.model.evidence[phase].edges.map(e=>e.join("|")));
+ const up=new THREE.Vector3(0,1,0);
+ function span(r,a,b){const delta=b.clone().sub(a);r.m.position.copy(a).addScaledVector(delta,.5);r.m.scale.set(r.thickness,Math.max(.001,delta.length()),r.thickness);if(delta.lengthSq()>1e-8)r.m.quaternion.setFromUnitVectors(up,delta.normalize())}
+ for(const l of d.superstructure.bridges){const show=l.A.g.visible&&l.B.g.visible&&l.e.pairs.some(e=>activeEdges.has(e.join("|")));for(const r of [...l.rails,l.brace])r.m.visible=show;if(!show)continue;
+ const a=l.A.outer.getWorldPosition(new THREE.Vector3()),b=l.B.outer.getWorldPosition(new THREE.Vector3());d.superstructure.group.worldToLocal(a);d.superstructure.group.worldToLocal(b);
+ const axis=b.clone().sub(a),normal=new THREE.Vector3(1,0,0).cross(axis);if(normal.lengthSq()<1e-8)normal.set(0,1,0);normal.normalize().multiplyScalar(.13);
+ span(l.rails[0],a.clone().add(normal),b.clone().add(normal));span(l.rails[1],a.clone().sub(normal),b.clone().sub(normal));span(l.brace,a.clone().add(normal),b.clone().sub(normal));
+ }}
 
 function makeHistoryDeck(root,v){const model=vesselHistories[v];
  const g=new THREE.Group();root.add(g);g.visible=false;const cells=[];
@@ -266,7 +292,7 @@ for(let i=0;i<ship.drones.length;i++){const d=ship.drones[i],p=dronePose(v,i,t);
 ship.label.firstChild.nodeValue=sourceMode?sources[v].name:names[v];ship.label.querySelector("span").textContent=unifiedMode&&!!vesselHistories[v]?(sources[v].name+" · "+vesselHistories[v].evidence[phaseFor(v,historyPhase)].edition+" · ALLOCATOR REPLAY"):historyMode&&v===0?("HISTORY · "+historyEvidence[historyPhase].edition+" · "+historyEvidence[historyPhase].records.length+" ACTIVE"):deckMode&&v===0?("PERSISTENT DECK · "+["E02","E03","RETIREMENT TEST"][deckPhase]):revisionMode&&v===0?("E02 → E03 · "+(revisionTarget?"UPDATED":"PRIOR OCCUPANCY")):traceMode?("FOUNDRY REPLAY · "+traceAt(v,t).stage+" · "+traceAt(v,t).installed+"/30"):(sourceMode?"SOURCE SHAPE · SYNTHETIC MOTION · ":"")+st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting";}
 updateFleet();controls.update();renderer.render(scene,camera);
 for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
-$("status").textContent="T "+t.toFixed(1)+" / "+(relations?"RELATIONAL":"LOCAL")+" / E16 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
+$("status").textContent="T "+t.toFixed(1)+" / "+(relations?"RELATIONAL":"LOCAL")+" / E17 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
 }
 let frameDelta=0;
 function frame(now){frameDelta=last&&!paused?Math.min(.05,(now-last)/1000):0;t+=frameDelta;last=now;if(unifiedMode)historyPhase=fleetClock(t).phase;revisionMix+=Math.max(-.035,Math.min(.035,revisionTarget-revisionMix));render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
@@ -278,5 +304,5 @@ $("semantic").onclick=()=>{semanticMode=!semanticMode;$("semantic").textContent=
 $("trace").onclick=()=>{traceMode=!traceMode;t=0;$("trace").textContent=traceMode?"Trace on":"Trace off"};
 $("source").onclick=()=>{sourceMode=!sourceMode;$("source").textContent=sourceMode?"Source on":"Source off"};
 $("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
-window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E16",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,paused,focus,relations,droneCount:9,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
+window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E17",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,paused,focus,relations,droneCount:9,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
 }catch(e){$("error").textContent="Patina runtime initialization failed: "+e.message;console.error(e)}
