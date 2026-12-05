@@ -16,6 +16,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 ## Experiments (historical count 81; not a fresh exhaustive count)
 
+- [`autodidact/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/autodidact) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/autodidact/README.md) — research into the scaffolding required for learner-directed AI education; source only, no browser page.
+
 - [`storytime/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/storytime) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/storytime/README.md) — chat-driven narrative laboratory, Storyteller/Wanderer role separation and deterministic world systems; source only, no browser page yet.
 
 - [`exordium/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/exordium) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/exordium/README.md) · [page](https://bonoj.github.io/jit/exordium/) — enterprise foundry with finite-material orbital shipyard simulation; no monetization.
