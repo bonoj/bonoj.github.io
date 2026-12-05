@@ -1,1 +1,214 @@
-{}
+{
+  "events": [
+    {
+      "id": "e1",
+      "kind": "source",
+      "text": "Fictional 1891 register: vessel R17 named Lark."
+    },
+    {
+      "id": "e2",
+      "kind": "source",
+      "text": "Fictional 1894 register: vessel R82 named Lark."
+    },
+    {
+      "id": "e3",
+      "kind": "source",
+      "text": "Fictional 1894 arrival log: Lark brought a telescope; registry ID omitted."
+    },
+    {
+      "id": "e4",
+      "kind": "source",
+      "text": "Fictional rename certificate: R17 became Petrel in 1893."
+    },
+    {
+      "id": "e5",
+      "kind": "source",
+      "text": "Fictional arrival-log amendment: telescope shipment was aboard R82."
+    },
+    {
+      "id": "e6",
+      "kind": "source",
+      "text": "Fictional independent register correction: the amendment misread the number; arrival vessel was R17, using an old name."
+    }
+  ],
+  "nodes": {
+    "R17": {
+      "kind": "entity"
+    },
+    "R82": {
+      "kind": "entity"
+    },
+    "P": {
+      "kind": "placeholder",
+      "description": "vessel in arrival log",
+      "candidates": [
+        "R17",
+        "R82"
+      ],
+      "binding": "R17"
+    },
+    "T": {
+      "kind": "entity",
+      "description": "telescope"
+    },
+    "Q": {
+      "kind": "question",
+      "description": "Who made the telescope?",
+      "state": "open"
+    }
+  },
+  "claims": {
+    "a": {
+      "text": "R17 bore name Lark in 1891",
+      "deps": [
+        "e1"
+      ],
+      "state": "supported"
+    },
+    "b": {
+      "text": "R82 bore name Lark in 1894",
+      "deps": [
+        "e2"
+      ],
+      "state": "supported"
+    },
+    "c": {
+      "text": "P brought telescope T",
+      "deps": [
+        "e3"
+      ],
+      "state": "supported"
+    },
+    "d": {
+      "text": "R17 renamed Petrel in 1893",
+      "deps": [
+        "e4"
+      ],
+      "state": "supported"
+    },
+    "e": {
+      "text": "P refers to R82",
+      "deps": [
+        "e5"
+      ],
+      "state": "withdrawn"
+    },
+    "f": {
+      "text": "R82 brought T",
+      "deps": [
+        "c",
+        "e"
+      ],
+      "state": "withdrawn"
+    },
+    "g": {
+      "text": "P refers to R17",
+      "deps": [
+        "e6"
+      ],
+      "state": "supported"
+    },
+    "h": {
+      "text": "R17 brought T",
+      "deps": [
+        "c",
+        "g"
+      ],
+      "state": "supported"
+    }
+  },
+  "snapshots": [
+    {
+      "label": "initial ambiguous arrival",
+      "binding": null,
+      "placeholder": "P",
+      "candidates": [
+        "R17",
+        "R82"
+      ],
+      "claims": {
+        "a": "supported",
+        "b": "supported",
+        "c": "supported",
+        "d": "pending",
+        "e": "pending",
+        "f": "pending",
+        "g": "pending",
+        "h": "pending"
+      },
+      "openQuestion": "open"
+    },
+    {
+      "label": "rename; identity still ambiguous because log could use old name",
+      "binding": null,
+      "placeholder": "P",
+      "candidates": [
+        "R17",
+        "R82"
+      ],
+      "claims": {
+        "a": "supported",
+        "b": "supported",
+        "c": "supported",
+        "d": "supported",
+        "e": "pending",
+        "f": "pending",
+        "g": "pending",
+        "h": "pending"
+      },
+      "openQuestion": "open"
+    },
+    {
+      "label": "provisional binding R82",
+      "binding": "R82",
+      "placeholder": "P",
+      "candidates": [
+        "R17",
+        "R82"
+      ],
+      "claims": {
+        "a": "supported",
+        "b": "supported",
+        "c": "supported",
+        "d": "supported",
+        "e": "supported",
+        "f": "supported",
+        "g": "pending",
+        "h": "pending"
+      },
+      "openQuestion": "open"
+    },
+    {
+      "label": "correction; binding R17",
+      "binding": "R17",
+      "placeholder": "P",
+      "candidates": [
+        "R17",
+        "R82"
+      ],
+      "claims": {
+        "a": "supported",
+        "b": "supported",
+        "c": "supported",
+        "d": "supported",
+        "e": "withdrawn",
+        "f": "withdrawn",
+        "g": "supported",
+        "h": "supported"
+      },
+      "openQuestion": "open"
+    }
+  ],
+  "tests": {
+    "initialUnbound": true,
+    "renameNotEnough": true,
+    "bindR82": true,
+    "correctR17": true,
+    "retractDependent": true,
+    "preserveObservation": true,
+    "preserveUnrelated": true,
+    "openQuestionPreserved": true,
+    "stablePlaceholder": true
+  },
+  "limitations": "Fictional curated facts and explicitly authored invalidation/dependencies. No automatic inference, identity matching, real evidence evaluation, comparative model run, or human outcome. Binding is provisional in the fixture, not proof. Notes can encode equivalent state."
+}
