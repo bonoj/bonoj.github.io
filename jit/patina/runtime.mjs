@@ -13,7 +13,7 @@ function reconcileShell(doc){
   footer.insertBefore(b,doc.getElementById("fresh")||null);
  }
  for(const b of footer.querySelectorAll("button"))b.hidden=true;
- const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 19";
+ const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 20";
 }
 reconcileShell(document);
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
@@ -182,6 +182,15 @@ function inspectionShot(time,vertical=false){
 // E19: scale cues follow existing architecture, rather than arbitrary surface noise.
 function scaleProfile(v){const p=macroProfile(v),n=architectureNetworks[v].major.length;return{windowWidth:.024,windowHeight:.013,droneScale:.57,bandCount:Math.max(2,Math.min(5,n)),key:3.8,fill:.19,ambient:.24,workPower:3.4,workRange:2.8}}
 
+// E20: material biography, separating substrate age from time since intervention.
+function materialBiography(cell,phase){
+ const age=Math.max(0,phase-cell.born),since=Math.max(0,phase-cell.lastEdit),churn=Math.min(1,cell.edits/5);
+ const finish=cell.active?(age===0?"new":since===0?"refurbished":since>=3?"weathered":"service"):"retired";
+ const oxidation=cell.active?Math.min(.82,since*.105+age*.035):.92,repair=finish==="refurbished"?Math.min(.85,.28+churn*.52):0;
+ return{finish,age,since,churn,oxidation,repair,roughness:Math.min(.94,.35+.53*oxidation+.08*churn),metalness:.72-.38*oxidation};
+}
+function finishKey(b){return [Math.round(b.oxidation*5),Math.round(b.repair*5),Math.round(b.churn*5),b.finish].join(":")}
+
 const subroles={
  archive:[["catalog",3,2],["vault",5,1],["index",2,3]],
  observe:[["aperture",2,2],["calibration",3,1],["relay",2,2]],
@@ -268,6 +277,25 @@ function scaleCues(parent,v,profile,extent){const g=new THREE.Group();parent.add
 }
 function updateScaleCues(d,map,phase){const s=d.scaleCues;if(s.phase===phase)return;s.phase=phase;for(const r of s.records){const show=map.get(r.id)?.active===true;for(const [mesh,range,original] of [[s.warm,r.warm,s.warmOriginal],[s.cold,r.cold,s.coldOriginal]])for(let i=range[0];i<range[1];i++){if(show)mesh.instanceMatrix.array.set(original.subarray(i*16,i*16+16),i*16);else mesh.setMatrixAt(i,s.hidden)}}s.warm.instanceMatrix.needsUpdate=s.cold.instanceMatrix.needsUpdate=true}
 
+// One compiled shader, a bounded cache of quantized per-finish materials, no added meshes.
+const finishMaterials=new Map();
+function biographyMaterial(rgb,b){
+ const key=rgb.join(",")+"|"+finishKey(b);if(finishMaterials.has(key))return finishMaterials.get(key);
+ const ox=Math.round(b.oxidation*5)/5,repair=Math.round(b.repair*5)/5,churn=Math.round(b.churn*5)/5;
+ const tint=new THREE.Color().setRGB(...rgb.map(x=>x/255),THREE.SRGBColorSpace);
+ tint.lerp(new THREE.Color(0x65594a),ox*.45).multiplyScalar(b.finish==="retired"?.43:1-.23*ox);
+ const mat=new THREE.MeshStandardMaterial({color:tint,roughness:Math.min(.94,.35+.53*ox+.08*churn),metalness:.72-.38*ox});
+ mat.onBeforeCompile=shader=>{
+ shader.uniforms.bioWear={value:ox};shader.uniforms.bioRepair={value:repair};shader.uniforms.bioChurn={value:churn};
+ shader.vertexShader=shader.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vBio;').replace('#include <begin_vertex>','#include <begin_vertex>\nvBio=position;');
+ shader.fragmentShader=shader.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vBio; uniform float bioWear; uniform float bioRepair; uniform float bioChurn;\nfloat bioHash(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}')
+ .replace('#include <color_fragment>','#include <color_fragment>\nvec3 pBio=vBio+0.5; float bioPatch=bioHash(floor(pBio*vec3(5.,9.,6.))); float bioGrain=bioHash(floor(pBio*110.)); float bioSeam=step(.94,fract(pBio.x*5.0)); float bioBrushing=sin(pBio.z*230.0)*.5+.5; float bioScuff=step(.92,bioHash(floor(pBio*vec3(70.,10.,15.)))); float bioRepairMask=step(1.0-bioRepair,bioPatch); diffuseColor.rgb*=1.0-bioWear*(.16+.20*bioPatch)+.15*bioRepairMask-.10*bioSeam+.045*bioBrushing+.035*bioGrain+.12*bioScuff*bioChurn;')
+ .replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=clamp(roughnessFactor+.13*bioWear*(bioPatch-.5)-.16*bioRepairMask+.035*bioGrain,.18,.97);');
+ };mat.customProgramCacheKey=()=>"patina-biography-v1";finishMaterials.set(key,mat);return mat
+}
+function biographySurfaces(group){const surfaces=[];group.traverse(m=>{if(m.isMesh){const color=m.material.color.clone();color.convertLinearToSRGB();surfaces.push({mesh:m,rgb:[color.r,color.g,color.b].map(x=>Math.round(Math.max(0,Math.min(1,x))*255))})}});return surfaces}
+function applyBiography(p,b){const key=finishKey(b);if(p.finish===key)return;p.finish=key;for(const s of p.surfaces)s.mesh.material=biographyMaterial(s.rgb,b)}
+
 function makeHistoryDeck(root,v){const model=vesselHistories[v];
  const g=new THREE.Group();root.add(g);g.visible=false;const cells=[];
  const final=model.decks.at(-1),extent=Math.max(1,...final.map(p=>Math.abs(p.x))),profile=macroProfile(v),spacing=Math.min(.73,profile.length/(2*extent));macroHull(g,profile,v);const superstructure=clusterSuperstructure(g,v,profile,extent);const cues=scaleCues(g,v,profile,extent);
@@ -276,7 +304,7 @@ function makeHistoryDeck(root,v){const model=vesselHistories[v];
  const key=v===1?foundryRoleKeys[p.id]:sources[v].functions.find(f=>f.name===p.id)?.key;
  semanticMotif(fixture,vocabulary[historicalRole(v,p.id,key)]||vocabulary.unknown,spacing*.82,Math.min(4,2+Math.floor(p.edits/3)),2);
  const lamp=box(node,0,-.045,.25,spacing*.65,.045,.035,[88,138,122],true);lamp.material.emissive.setHex(0x479b7c);
- cells.push({id:p.id,node,foundation,base:foundation.material.color.clone(),fixture,lamp});
+ cells.push({id:p.id,node,foundation,base:foundation.material.color.clone(),fixture,lamp,surfaces:biographySurfaces(fixture),finish:null});
  }
 // Persistent edge inventory keyed by source identity.
  const by=new Map(cells.map(x=>[x.id,x])),connections=[];
@@ -285,7 +313,7 @@ function makeHistoryDeck(root,v){const model=vesselHistories[v];
  for(const pair of pairs){const [a,b]=pair.split("|"),A=by.get(a),B=by.get(b);if(!A||!B)continue;const mesh=new THREE.Mesh(geo,conduit);g.add(mesh);const start=A.node.position.clone(),end=B.node.position.clone(),delta=end.clone().sub(start);start.y-=.09;end.y-=.09;mesh.position.copy(start).addScaledVector(delta,.5);mesh.scale.set(.025,Math.max(.001,delta.length()),.025);mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),delta.normalize());connections.push({pair,mesh})}
  return{g,cells,connections,model,v,profile,superstructure,scaleCues:cues}
 }
-function updateHistoryDeck(ship){if(!ship.historyDeck)return;const d=ship.historyDeck;d.g.visible=(historyMode&&d.v===0)||unifiedMode;if(!d.g.visible)return;const phase=phaseFor(d.v,historyPhase),map=new Map(d.model.decks[phase].map(p=>[p.id,p]));const edges=new Set(d.model.evidence[phase].edges.map(e=>e.join("|")));updateSuperstructure(d,map,phase);updateScaleCues(d,map,phase);for(const l of d.connections)l.mesh.visible=unifiedMode&&relations&&edges.has(l.pair);for(const p of d.cells){const cell=map.get(p.id);p.node.visible=!!cell;if(!cell)continue;const m=memoryMaterial(cell,phase);p.fixture.visible=m.active;p.foundation.material.color.copy(p.base).multiplyScalar(m.brightness);p.foundation.material.roughness=m.roughness;const a=unifiedMode?unifiedActivity(phase,p.id,t,d.model.witness):{place:0,memory:0};const grow=m.active?1+.25*a.place+.10*a.memory:0.001;p.fixture.scale.set(grow,grow,grow);p.fixture.position.y=m.active?.25*a.place+.10*a.memory:0;p.lamp.material.emissiveIntensity=m.active?(m.fresh?1.5:.22)+2*a.place+1.3*a.memory:0;p.lamp.material.color.setHex(m.active?(m.fresh?0x9edcb1:0x537f76):0x524337);}}
+function updateHistoryDeck(ship){if(!ship.historyDeck)return;const d=ship.historyDeck;d.g.visible=(historyMode&&d.v===0)||unifiedMode;if(!d.g.visible)return;const phase=phaseFor(d.v,historyPhase),map=new Map(d.model.decks[phase].map(p=>[p.id,p]));const edges=new Set(d.model.evidence[phase].edges.map(e=>e.join("|")));updateSuperstructure(d,map,phase);updateScaleCues(d,map,phase);for(const l of d.connections)l.mesh.visible=unifiedMode&&relations&&edges.has(l.pair);for(const p of d.cells){const cell=map.get(p.id);p.node.visible=!!cell;if(!cell)continue;const m=memoryMaterial(cell,phase),bio=materialBiography(cell,phase);applyBiography(p,bio);p.fixture.visible=m.active;p.foundation.material.color.copy(p.base).multiplyScalar(m.brightness);p.foundation.material.roughness=bio.roughness;p.foundation.material.metalness=bio.metalness;const a=unifiedMode?unifiedActivity(phase,p.id,t,d.model.witness):{place:0,memory:0};const grow=m.active?1+.25*a.place+.10*a.memory:0.001;p.fixture.scale.set(grow,grow,grow);p.fixture.position.y=m.active?.25*a.place+.10*a.memory:0;p.lamp.material.emissiveIntensity=m.active?(m.fresh?1.5:.22)+2*a.place+1.3*a.memory:0;p.lamp.material.color.setHex(m.active?(m.fresh?0x9edcb1:0x537f76):0x524337);}}
 
 const vessels=names.map((name,v)=>{
 const root=new THREE.Group();scene.add(root);const deck=v===0?makeContinuityDeck(root):null;const historyDeck=vesselHistories[v]?makeHistoryDeck(root,v):null;const legacyHull=new THREE.Group();root.add(legacyHull);box(legacyHull,0,0,0,6.5,.7,1.9,[54,67,72]);box(legacyHull,0,-.43,0,5.9,.22,1.65,[111,127,126]);
@@ -320,7 +348,7 @@ for(let i=0;i<ship.drones.length;i++){const d=ship.drones[i],p=dronePose(v,i,t);
 ship.label.firstChild.nodeValue=sourceMode?sources[v].name:names[v];ship.label.querySelector("span").textContent=unifiedMode&&!!vesselHistories[v]?(sources[v].name+" · "+vesselHistories[v].evidence[phaseFor(v,historyPhase)].edition+" · ALLOCATOR REPLAY"):historyMode&&v===0?("HISTORY · "+historyEvidence[historyPhase].edition+" · "+historyEvidence[historyPhase].records.length+" ACTIVE"):deckMode&&v===0?("PERSISTENT DECK · "+["E02","E03","RETIREMENT TEST"][deckPhase]):revisionMode&&v===0?("E02 → E03 · "+(revisionTarget?"UPDATED":"PRIOR OCCUPANCY")):traceMode?("FOUNDRY REPLAY · "+traceAt(v,t).stage+" · "+traceAt(v,t).installed+"/30"):(sourceMode?"SOURCE SHAPE · SYNTHETIC MOTION · ":"")+st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting";}
 updateFleet();updateInspection();controls.update();renderer.render(scene,camera);
 for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.hidden=anchor.z>1||anchor.x<-.95||anchor.x>.95||anchor.y<-.92||anchor.y>.92;ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
-$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E19 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
+$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E20 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
 }
 let frameDelta=0;
 function frame(now){frameDelta=last&&!paused?Math.min(.05,(now-last)/1000):0;t+=frameDelta;last=now;if(unifiedMode)historyPhase=fleetClock(t).phase;revisionMix+=Math.max(-.035,Math.min(.035,revisionTarget-revisionMix));render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
@@ -332,5 +360,5 @@ $("semantic").onclick=()=>{semanticMode=!semanticMode;$("semantic").textContent=
 $("trace").onclick=()=>{traceMode=!traceMode;t=0;$("trace").textContent=traceMode?"Trace on":"Trace off"};
 $("source").onclick=()=>{sourceMode=!sourceMode;$("source").textContent=sourceMode?"Source on":"Source off"};
 $("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
-window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,scaleProfile,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E19",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
+window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,scaleProfile,materialBiography,finishKey,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E20",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,finishMaterials:finishMaterials.size,shaderPrograms:renderer.info.programs?.length||0,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
 }catch(e){$("error").textContent="Patina runtime initialization failed: "+e.message;console.error(e)}
