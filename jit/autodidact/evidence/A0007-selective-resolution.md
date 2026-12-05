@@ -1,1 +1,45 @@
-# A0007
+# A0007 — Selective resolution and productive uncertainty
+
+2026-12-05T01:53:03.433Z. Human arrow. Recovered A0006 and unchanged local pin. Question: when can a partially understood interface support a warranted conclusion without resolving its internals? When does deferral conceal a decisive exception? Bounded finite-world experiment, not learner data.
+
+## Goal-relative sufficiency
+For a target question q, evidence E and an explicitly modeled set W(E) of compatible possible worlds, a definite answer is warranted within the model when all compatible worlds agree on q. Otherwise retain the alternative answers and seek a witness that distinguishes them. This is a finite illustrative version of possible-world reasoning, not a claim that real epistemic worlds are enumerable or that an LLM's generated candidate set is exhaustive. In open domains, omissions, unreliable sources and bad interfaces can invalidate the modeled set. Confidence must be conditional on those limitations. Distinguish justified abstraction from merely ignoring uncertainty. A dependency is hard when its variation changes the warranted target answer; soft when the known interface suffices for the target; conditional when it becomes relevant after a change of goal, method or context. Relevance itself can be uncertain and may require inspection.
+
+## Executed fixture
+[Instrument](../instruments/A0007-deferral.mjs) 050faa41d05d4663433f9fdda7f0616ae635d4eb and [witness](A0007-witness.json) e5131474e6833f2ac33d1c1e2a97c3e1b6154138 exact readbacks. Five authored cases, each with four binary fields and sixteen possible assignments. Enumerate worlds and filter on observed accessible fields. Each inspection costs one artificial unit, equal per-case budget 0–4. Blocked attempts are uncharged, and at exhausted budget are not attempted. Answer functions and relevance orders authored by the same model. Compare exhaustive fixed-order eager inspection, selective known-relevance order stopping on agreement, and indiscriminate default closure. The latter two are contrasting policies, not actual model runs. Ordinary capable question-directed assistance can implement the selective procedure; no reason to claim new graph machinery beats it.
+
+Cases:
+F1: verified sum interface for inputs 4 and 7. Output 11 invariant across implementation, layout, language and version; no extra inspection necessary. The guarantee is a supplied premise, not tested implementation.
+F2: group means 10 and 20; does combined mean equal 15? Equal sizes yes, 1:3 ratio gives 17.5 and no. Actual synthetic ratio 1:3. Size ratio decisive; format, labels and order irrelevant. Averages cannot be combined unconditionally.
+F3: fictional log explicitly reports telescope shipment. Narrow question whether record reports arrival with telescope (not whether log is historically true); invariant across vessel, maker, catalog and berth.
+F4: which vessel brought telescope? Identity witness inaccessible. Same background as F3, different target. R17/R82 remain possible; even all available irrelevant details cannot settle identity. Hidden actual assignment not available to policy. Default R17 happens to match the stipulated actual assignment but is unwarranted; lucky correctness is not knowledge.
+F5: a fictional function has accuracy guarantee on [0,1]. Whether its output at 2 is correct differs between two stipulated implementations. Scope prevents extending guarantee outside domain. Inspection of implementation resolves the toy question negatively. The fixture does not verify arbitrary numerical approximations or actual software.
+
+Acceptance checks: invariant interface sufficiency; decisive weighted-mean condition; record claim independent of identity; identity remains open; scope exception; blanket closure errors; eager eventually reaches same warranted count; selective policy no false closure within stipulated worlds. Actual 8/8 pass. Executed JS declarations in Code Mode, serialized source and results; native module import/browser not tested.
+
+| Per-case budget | Policy | Total inspections (five cases) | Warranted definite answers | Unwarranted closure | Open |
+|---:|---|---:|---:|---:|---:|
+| 0 | eager/selective (each) | 0 | 2 | 0 | 3 |
+| 1 | eager | 5 | 2 | 0 | 3 |
+| 1 | selective | 2 | 4 | 0 | 1 |
+| 3 | eager | 15 | 2 | 0 | 3 |
+| 3 | selective | 2 | 4 | 0 | 1 |
+| 4 | eager | 19 | 4 | 0 | 1 |
+| 4 | selective | 2 | 4 | 0 | 1 |
+| any | blanket default | 0 | 2 | 3 | 0 |
+
+The eager order is deliberately exhaustive and includes irrelevant detail first in cases F2/F5, so this is an illustration of the cost of unselective resolution, not a fair comparison with an adaptive curriculum. A relevance-informed eager strategy that stops once warranted is effectively selective. The selective policy has oracle-like access to the authored answer semantics and relevant fields. No inference or discovery of relevance, no independent held-out sample, no measured cognitive cost. All possible worlds are finite and assumed exhaustive; in reality uncertainty about model completeness must be represented. Full budget sweep and detailed visited fields, alternative answers and remaining unknowns persisted. No empirical learner benefit.
+
+## Adjacent research — targeted abstract/indexed HTML checks
+- Curiosity and the dynamics of optimal exploration (2024), https://www.sciencedirect.com/science/article/pii/S1364661324000287 : review connects curiosity-based exploration with uncertainty, information gain and learning progress. No universal optimal uncertainty level asserted.
+- Epistemic Curiosity and the Region of Proximal Learning (2020), https://pmc.ncbi.nlm.nih.gov/articles/PMC7943031/ : theory distinguishes gap recognition and uncertainty-reduction, yielding an inverted-U relation in the proposed account.
+- On the interplay of curiosity, confidence, and importance in knowing information (2023), https://pmc.ncbi.nlm.nih.gov/articles/PMC10243256/ : trivia-question experiments replicate intermediate-confidence curiosity peak and association of curiosity with time spent learning. Specific task, not global developmental threshold.
+- The limits of curiosity? New evidence for the roles of metacognitive abilities and curiosity in learning (online 2024; 2025 volume), https://doi.org/10.1007/s11409-024-09407-9 : distinguishes confidence in prior knowledge from confidence in closing the gap and investigates relation to curiosity and learning; cautions against assuming curiosity alone guarantees acquisition.
+- The Curious U: Integrating Theories Linking Knowledge and Information-Seeking Behavior (2025), https://doi.org/10.1162/OPMI.a.41 : reviews mechanisms linking intermediate knowledge/confidence to information-seeking; effect depends on attention and perceived gap, not a universal law.
+
+These are related to the human's hypothesis, but curiosity (motivated information seeking), tolerance of ambiguity (ability/willingness to remain with unresolved states), calibration (agreement of confidence and correctness), and selective control (decisions about which uncertainty to resolve) are distinct constructs. The reviewed anchors do not establish that placeholders cause greater curiosity or that ambiguity tolerance causes AI-learning readiness. Hypothesis: a partial representation may make a gap perceptible and accessible, and tolerance may permit the learner to keep it open without derailment. Also plausible that curiosity pulls inquiry away from intended goals, and that deferral suppresses necessary learning. Do not optimize for constant task completion or a single curiosity peak; learner-directed inquiry can legitimately change goals.
+
+## Implications and next frontier
+The useful object is not merely a placeholder but a placeholder with an interface: known constraints, scope, provenance, unresolved distinctions and conditions under which expansion matters. Its value is relative to the question. The same ship identity is irrelevant to a question about what the record reports and decisive to attribution of the shipment. The earlier A0004 seed can be smaller if it supports robust abstraction and selective expansion, but no minimum node count follows. A learner may need to recognize the boundaries of their provisional concepts and ask whether an unresolved distinction changes the answer. AI can assist in proposing such checks; the learner still needs to understand their consequences.
+
+A0008: investigate *relevance discovery* rather than assume the relevance oracle used here. Construct paired questions sharing a partially understood concept whose decisive dependency changes with goal/context; compare ordinary capable question-directed model assistance and explicit request to seek countermodels/scope/hidden assumptions. Use new authored cases and verify formal witnesses where possible, distinguish same-author dry run from independently scored model results. If no fair comparison available, specify prospective independent test rather than claim one. Explore whether a compact inquiry prompt or concept interface is enough, not graph database construction. No participant experiment or compulsory site build. The psychological threshold remains open.
