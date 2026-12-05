@@ -139,6 +139,8 @@ function macroCell(p,profile,extent){const a=(p.z+1)*Math.PI*2/3+Math.PI/6;retur
 function taskAt(v,phase,time){const witness=vesselHistories[v].witness[phase],events=time<5?witness.placement:witness.memory;if(!events.length)return null;const start=time<5?.8:6,ix=Math.floor((time-start)*events.length/4);if(ix<0||ix>=events.length)return null;return events[ix]}
 
 // E16: persistent macroclusters from final source adjacency, not a random silhouette.
+const historicalRoleSupplement={"sourceMorphology":"transform","dronePose":"transform","patinaShader":"material","makeDrone":"construct","traceAt":"observe","traceState":"transform","reconcileShell":"interface","sourceEdges":"transform","callIntensity":"transform","updateDependencies":"render","semanticRole":"observe","semanticSpec":"transform","semanticMotif":"construct","continuity":"observe","revisionScale":"transform","allocateDeck":"construct","deckCells":"observe","makeContinuityDeck":"construct","updateContinuityDeck":"render"};
+function historicalRole(v,id,key){return key?semanticRole(v,key):v===0?historicalRoleSupplement[id]||"unknown":"unknown"}
 function clusterArchitecture(v){
  const model=vesselHistories[v],final=model.decks.at(-1),ids=final.filter(p=>p.active).map(p=>p.id),edges=model.evidence.at(-1).edges,adj=new Map(ids.map(id=>[id,new Set()]));
  for(const [a,b] of edges)if(adj.has(a)&&adj.has(b)){adj.get(a).add(b);adj.get(b).add(a)}
@@ -147,7 +149,7 @@ function clusterArchitecture(v){
  const candidates=[...adj.get(seed)].filter(x=>remaining.has(x)).sort((a,b)=>adj.get(b).size-adj.get(a).size||a.localeCompare(b));
  for(const id of candidates.slice(0,4)){members.push(id);remaining.delete(id)}
  const cells=final.filter(p=>members.includes(p.id)),hub=final.find(p=>p.id===seed),degree=adj.get(seed).size,internal=edges.filter(([a,b])=>members.includes(a)&&members.includes(b)).length;
- const key=v===1?foundryRoleKeys[seed]:sources[v].functions.find(f=>f.name===seed)?.key,role=key?semanticRole(v,key):"unknown";
+ const key=v===1?foundryRoleKeys[seed]:sources[v].functions.find(f=>f.name===seed)?.key,role=historicalRole(v,seed,key);
  clusters.push({seed,members,degree,internal,role,x:hub.x,z:hub.z,span:Math.max(...cells.map(p=>p.x))-Math.min(...cells.map(p=>p.x))+1});
  }return clusters
 }
@@ -219,7 +221,7 @@ function makeHistoryDeck(root,v){const model=vesselHistories[v];
  for(const p of final){const node=new THREE.Group();g.add(node);const q=macroCell(p,profile,extent);node.position.set(q.x,q.y,q.z);node.rotation.x=q.angle;
  const foundation=box(node,0,0,0,spacing*.86,.14,.59,[100,117,119],true),fixture=new THREE.Group();node.add(fixture);
  const key=v===1?foundryRoleKeys[p.id]:sources[v].functions.find(f=>f.name===p.id)?.key;
- semanticMotif(fixture,key?semanticSpec(v,key):vocabulary.unknown,spacing*.82,Math.min(4,2+Math.floor(p.edits/3)),2);
+ semanticMotif(fixture,vocabulary[historicalRole(v,p.id,key)]||vocabulary.unknown,spacing*.82,Math.min(4,2+Math.floor(p.edits/3)),2);
  const lamp=box(node,0,-.045,.25,spacing*.65,.045,.035,[88,138,122],true);lamp.material.emissive.setHex(0x479b7c);
  cells.push({id:p.id,node,foundation,base:foundation.material.color.clone(),fixture,lamp});
  }
