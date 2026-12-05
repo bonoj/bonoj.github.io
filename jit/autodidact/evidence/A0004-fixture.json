@@ -1,1 +1,632 @@
-{}
+{
+  "fixture": "author-designed finite catalog; not human data, not an empirical knowledge model",
+  "catalogNodes": 22,
+  "full": [
+    {
+      "root": "m:goal",
+      "result": "resolved",
+      "nodes": 7,
+      "edges": 7,
+      "returns": 7,
+      "discovered": 1,
+      "witnessMissing": [],
+      "skippedLate": []
+    },
+    {
+      "root": "h:goal",
+      "result": "blocked",
+      "nodes": 7,
+      "edges": 7,
+      "returns": 7,
+      "discovered": 1,
+      "witnessMissing": [
+        "h:alternative"
+      ],
+      "skippedLate": []
+    },
+    {
+      "root": "c:goal",
+      "result": "blocked",
+      "nodes": 8,
+      "edges": 7,
+      "returns": 7,
+      "discovered": 1,
+      "witnessMissing": [
+        "c:temperature"
+      ],
+      "skippedLate": []
+    }
+  ],
+  "frozen": [
+    {
+      "root": "m:goal",
+      "result": "resolved",
+      "nodes": 6,
+      "edges": 6,
+      "returns": 6,
+      "discovered": 0,
+      "witnessMissing": [],
+      "skippedLate": [
+        "m:proof -> m:nonzero"
+      ]
+    },
+    {
+      "root": "h:goal",
+      "result": "blocked",
+      "nodes": 6,
+      "edges": 6,
+      "returns": 6,
+      "discovered": 0,
+      "witnessMissing": [
+        "h:alternative"
+      ],
+      "skippedLate": [
+        "h:sourcing -> h:provenance"
+      ]
+    },
+    {
+      "root": "c:goal",
+      "result": "resolved",
+      "nodes": 6,
+      "edges": 5,
+      "returns": 5,
+      "discovered": 0,
+      "witnessMissing": [],
+      "skippedLate": [
+        "c:measurement -> c:conditions"
+      ]
+    }
+  ],
+  "noGate": [
+    {
+      "root": "m:goal",
+      "result": "resolved",
+      "nodes": 7,
+      "edges": 7,
+      "returns": 7,
+      "discovered": 1,
+      "witnessMissing": [],
+      "skippedLate": []
+    },
+    {
+      "root": "h:goal",
+      "result": "resolved",
+      "nodes": 7,
+      "edges": 7,
+      "returns": 7,
+      "discovered": 1,
+      "witnessMissing": [
+        "h:alternative"
+      ],
+      "skippedLate": []
+    },
+    {
+      "root": "c:goal",
+      "result": "resolved",
+      "nodes": 8,
+      "edges": 7,
+      "returns": 7,
+      "discovered": 1,
+      "witnessMissing": [
+        "c:temperature"
+      ],
+      "skippedLate": []
+    }
+  ],
+  "noReturn": [
+    {
+      "root": "m:goal",
+      "result": "resolved",
+      "nodes": 7,
+      "edges": 7,
+      "returns": 0,
+      "discovered": 1,
+      "witnessMissing": [],
+      "skippedLate": []
+    },
+    {
+      "root": "h:goal",
+      "result": "blocked",
+      "nodes": 7,
+      "edges": 7,
+      "returns": 0,
+      "discovered": 1,
+      "witnessMissing": [
+        "h:alternative"
+      ],
+      "skippedLate": []
+    },
+    {
+      "root": "c:goal",
+      "result": "blocked",
+      "nodes": 8,
+      "edges": 7,
+      "returns": 0,
+      "discovered": 1,
+      "witnessMissing": [
+        "c:temperature"
+      ],
+      "skippedLate": []
+    }
+  ],
+  "fullTraces": [
+    {
+      "root": "m:goal",
+      "trace": [
+        [
+          "enter",
+          "m:goal"
+        ],
+        [
+          "enter",
+          "m:rate"
+        ],
+        [
+          "enter",
+          "m:function"
+        ],
+        [
+          "resolved",
+          "m:function"
+        ],
+        [
+          "return",
+          "m:rate",
+          "m:function"
+        ],
+        [
+          "enter",
+          "m:limit"
+        ],
+        [
+          "resolved",
+          "m:limit"
+        ],
+        [
+          "return",
+          "m:rate",
+          "m:limit"
+        ],
+        [
+          "resolved",
+          "m:rate"
+        ],
+        [
+          "return",
+          "m:goal",
+          "m:rate"
+        ],
+        [
+          "enter",
+          "m:proof"
+        ],
+        [
+          "reuse",
+          "m:rate",
+          "resolved"
+        ],
+        [
+          "return",
+          "m:proof",
+          "m:rate"
+        ],
+        [
+          "enter",
+          "m:expand"
+        ],
+        [
+          "resolved",
+          "m:expand"
+        ],
+        [
+          "return",
+          "m:proof",
+          "m:expand"
+        ],
+        [
+          "discover",
+          "m:proof",
+          "m:nonzero"
+        ],
+        [
+          "enter",
+          "m:nonzero"
+        ],
+        [
+          "resolved",
+          "m:nonzero"
+        ],
+        [
+          "return",
+          "m:proof",
+          "m:nonzero"
+        ],
+        [
+          "resolved",
+          "m:proof"
+        ],
+        [
+          "return",
+          "m:goal",
+          "m:proof"
+        ],
+        [
+          "resolved",
+          "m:goal"
+        ]
+      ]
+    },
+    {
+      "root": "h:goal",
+      "trace": [
+        [
+          "enter",
+          "h:goal"
+        ],
+        [
+          "enter",
+          "h:chronology"
+        ],
+        [
+          "resolved",
+          "h:chronology"
+        ],
+        [
+          "return",
+          "h:goal",
+          "h:chronology"
+        ],
+        [
+          "enter",
+          "h:sourcing"
+        ],
+        [
+          "enter",
+          "h:reports"
+        ],
+        [
+          "resolved",
+          "h:reports"
+        ],
+        [
+          "return",
+          "h:sourcing",
+          "h:reports"
+        ],
+        [
+          "discover",
+          "h:sourcing",
+          "h:provenance"
+        ],
+        [
+          "enter",
+          "h:provenance"
+        ],
+        [
+          "resolved",
+          "h:provenance"
+        ],
+        [
+          "return",
+          "h:sourcing",
+          "h:provenance"
+        ],
+        [
+          "resolved",
+          "h:sourcing"
+        ],
+        [
+          "return",
+          "h:goal",
+          "h:sourcing"
+        ],
+        [
+          "enter",
+          "h:causation"
+        ],
+        [
+          "reuse",
+          "h:chronology",
+          "resolved"
+        ],
+        [
+          "return",
+          "h:causation",
+          "h:chronology"
+        ],
+        [
+          "enter",
+          "h:alternative"
+        ],
+        [
+          "blocked",
+          "h:alternative"
+        ],
+        [
+          "return",
+          "h:causation",
+          "h:alternative"
+        ],
+        [
+          "blocked",
+          "h:causation"
+        ],
+        [
+          "return",
+          "h:goal",
+          "h:causation"
+        ],
+        [
+          "blocked",
+          "h:goal"
+        ]
+      ]
+    },
+    {
+      "root": "c:goal",
+      "trace": [
+        [
+          "enter",
+          "c:goal"
+        ],
+        [
+          "enter",
+          "c:compound"
+        ],
+        [
+          "enter",
+          "c:ion"
+        ],
+        [
+          "resolved",
+          "c:ion"
+        ],
+        [
+          "return",
+          "c:compound",
+          "c:ion"
+        ],
+        [
+          "resolved",
+          "c:compound"
+        ],
+        [
+          "return",
+          "c:goal",
+          "c:compound"
+        ],
+        [
+          "enter",
+          "c:measurement"
+        ],
+        [
+          "enter",
+          "c:units"
+        ],
+        [
+          "resolved",
+          "c:units"
+        ],
+        [
+          "return",
+          "c:measurement",
+          "c:units"
+        ],
+        [
+          "enter",
+          "c:values"
+        ],
+        [
+          "resolved",
+          "c:values"
+        ],
+        [
+          "return",
+          "c:measurement",
+          "c:values"
+        ],
+        [
+          "discover",
+          "c:measurement",
+          "c:conditions"
+        ],
+        [
+          "enter",
+          "c:conditions"
+        ],
+        [
+          "enter",
+          "c:temperature"
+        ],
+        [
+          "blocked",
+          "c:temperature"
+        ],
+        [
+          "return",
+          "c:conditions",
+          "c:temperature"
+        ],
+        [
+          "blocked",
+          "c:conditions"
+        ],
+        [
+          "return",
+          "c:measurement",
+          "c:conditions"
+        ],
+        [
+          "blocked",
+          "c:measurement"
+        ],
+        [
+          "return",
+          "c:goal",
+          "c:measurement"
+        ],
+        [
+          "blocked",
+          "c:goal"
+        ]
+      ]
+    }
+  ],
+  "seedCandidate": {
+    "status": "illustrative, not consumed by fixture or validated as minimal",
+    "nodeCount": 18,
+    "edgeCount": 26,
+    "nodes": [
+      "entity",
+      "identity",
+      "distinction",
+      "category",
+      "relation",
+      "composition",
+      "quantity",
+      "order",
+      "time",
+      "space",
+      "change",
+      "cause",
+      "representation",
+      "question",
+      "claim",
+      "evidence",
+      "method",
+      "uncertainty"
+    ],
+    "edges": [
+      [
+        "identity",
+        "identifies",
+        "entity"
+      ],
+      [
+        "distinction",
+        "discriminates",
+        "entity"
+      ],
+      [
+        "identity",
+        "uses",
+        "distinction"
+      ],
+      [
+        "category",
+        "classifies",
+        "entity"
+      ],
+      [
+        "relation",
+        "connects",
+        "entity"
+      ],
+      [
+        "composition",
+        "structures",
+        "entity"
+      ],
+      [
+        "composition",
+        "uses",
+        "relation"
+      ],
+      [
+        "quantity",
+        "measures",
+        "entity"
+      ],
+      [
+        "order",
+        "organizes",
+        "quantity"
+      ],
+      [
+        "time",
+        "orders",
+        "change"
+      ],
+      [
+        "space",
+        "locates",
+        "entity"
+      ],
+      [
+        "change",
+        "affects",
+        "entity"
+      ],
+      [
+        "cause",
+        "explains",
+        "change"
+      ],
+      [
+        "representation",
+        "denotes",
+        "entity"
+      ],
+      [
+        "representation",
+        "encodes",
+        "relation"
+      ],
+      [
+        "question",
+        "seeks",
+        "claim"
+      ],
+      [
+        "question",
+        "identifies",
+        "uncertainty"
+      ],
+      [
+        "claim",
+        "uses",
+        "representation"
+      ],
+      [
+        "claim",
+        "asserts",
+        "relation"
+      ],
+      [
+        "evidence",
+        "bears_on",
+        "claim"
+      ],
+      [
+        "method",
+        "produces",
+        "evidence"
+      ],
+      [
+        "method",
+        "addresses",
+        "question"
+      ],
+      [
+        "uncertainty",
+        "qualifies",
+        "claim"
+      ],
+      [
+        "evidence",
+        "can_reduce",
+        "uncertainty"
+      ],
+      [
+        "method",
+        "may_rely_on",
+        "claim"
+      ],
+      [
+        "question",
+        "motivates",
+        "method"
+      ]
+    ]
+  }
+}
