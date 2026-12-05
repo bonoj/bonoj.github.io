@@ -1123,7 +1123,7 @@
     {
       "id": "F4Q2",
       "name": "Conjunctive exception",
-      "question": "Can an exception occur when neither condition is known? Exception requires A AND B.",
+      "question": "Does the exception occur in this case, when neither condition is known? Exception requires A AND B.",
       "fields": {
         "conditionA": [
           0,
@@ -1738,5 +1738,109 @@
     "scopeConditional": true,
     "countermodelsValid": true
   },
-  "limits": "Exhaustive finite Cartesian worlds and authored answer functions; relevance is computed, not supplied as a field ordering. Requires complete modeled domains and access to evaluator; no unknown unknowns, probabilistic costs, real model trials, human learners or source reliability. Local-at-actual is an omniscient diagnostic, not a usable baseline. Ordered baseline is deliberately simple; ordinary capable assistance may reason as well or better. Inspection count excludes computation."
+  "limits": "Exhaustive finite Cartesian worlds and authored answer functions; relevance is computed, not supplied as a field ordering. Requires complete modeled domains and access to evaluator; no unknown unknowns, probabilistic costs, real model trials, human learners or source reliability. Local-at-actual is an omniscient diagnostic, not a usable baseline. Ordered baseline is deliberately simple; ordinary capable assistance may reason as well or better. Inspection count excludes computation.",
+  "correlationProbe": {
+    "worlds": [
+      {
+        "a": 0,
+        "b": 0,
+        "label": "X"
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "label": "Y"
+      },
+      {
+        "a": 1,
+        "b": 1,
+        "label": "X"
+      },
+      {
+        "a": 1,
+        "b": 1,
+        "label": "Y"
+      }
+    ],
+    "answerDefinition": "a===1; a and b are constrained equal",
+    "pairs": [
+      {
+        "a": {
+          "a": 0,
+          "b": 0,
+          "label": "X"
+        },
+        "b": {
+          "a": 1,
+          "b": 1,
+          "label": "X"
+        },
+        "diff": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "a": {
+          "a": 0,
+          "b": 0,
+          "label": "X"
+        },
+        "b": {
+          "a": 1,
+          "b": 1,
+          "label": "Y"
+        },
+        "diff": [
+          "a",
+          "b",
+          "label"
+        ]
+      },
+      {
+        "a": {
+          "a": 0,
+          "b": 0,
+          "label": "Y"
+        },
+        "b": {
+          "a": 1,
+          "b": 1,
+          "label": "X"
+        },
+        "diff": [
+          "a",
+          "b",
+          "label"
+        ]
+      },
+      {
+        "a": {
+          "a": 0,
+          "b": 0,
+          "label": "Y"
+        },
+        "b": {
+          "a": 1,
+          "b": 1,
+          "label": "Y"
+        },
+        "diff": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    "singleFieldWitnesses": [],
+    "sufficientSingleObservations": [
+      "a",
+      "b"
+    ],
+    "checks": {
+      "oneFlipFails": true,
+      "answerVaries": true,
+      "eitherObservationSuffices": true
+    }
+  },
+  "wordingCorrection": "F4Q2 changed from asking possibility (which is decidable from the premise) to asking whether an exception actually occurs in the case. Only question label changed; previously executed answer functions and run data unchanged. Separate correlation probe executed in Code Mode; not part of module."
 }
