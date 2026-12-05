@@ -2,6 +2,19 @@
 import * as THREE from 'https://esm.sh/three@0.170.0';
 import {OrbitControls} from 'https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js';
 const $=id=>document.getElementById(id),cv=$("view");
+// Runtime owns its evolving controls. Old cached E04/E05 entry shells remain compatible.
+function reconcileShell(doc){
+ const footer=doc.querySelector("footer");
+ if(!footer)throw Error("Patina shell missing footer");
+ const controls=[["source","Source off"],["trace","Trace off"],["focus","Fleet"],["mode","Relations on"],["pause","Pause"],["reset","Reset"]];
+ for(const [id,label] of controls){
+  if(doc.getElementById(id))continue;
+  const b=doc.createElement("button");b.id=id;b.type="button";b.textContent=label;
+  footer.insertBefore(b,doc.getElementById("fresh")||null);
+ }
+ const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 06";
+}
+reconcileShell(document);
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
 const graphs=[[[0,1],[1,2],[2,3]],[[0,2],[0,3],[2,1],[3,1]],[[1,0],[1,3],[3,2],[2,1]]];
 const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)},hash=n=>{n=Math.imul(n^12345,2654435761);return ((n^(n>>>16))>>>0)/4294967296};
@@ -89,4 +102,4 @@ $("trace").onclick=()=>{traceMode=!traceMode;t=0;$("trace").textContent=traceMod
 $("source").onclick=()=>{sourceMode=!sourceMode;$("source").textContent=sourceMode?"Source on":"Source off"};
 $("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
 window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,inspect:()=>({edition:"E06",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,traceMode,t,paused,focus,relations,droneCount:9,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
-}catch(e){$("error").textContent="WebGL initialization failed: "+e.message;console.error(e)}
+}catch(e){$("error").textContent="Patina runtime initialization failed: "+e.message;console.error(e)}
