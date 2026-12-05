@@ -13,7 +13,7 @@ function reconcileShell(doc){
   footer.insertBefore(b,doc.getElementById("fresh")||null);
  }
  for(const b of footer.querySelectorAll("button"))b.hidden=true;
- const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 17";
+ const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 18";
 }
 reconcileShell(document);
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
@@ -38,6 +38,7 @@ renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.75));renderer.toneMapping=
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x080e12);
 const camera=new THREE.PerspectiveCamera(42,1,.1,200);
 const controls=new OrbitControls(camera,cv);controls.enableDamping=true;controls.enablePan=false;controls.minDistance=4;controls.maxDistance=75;controls.maxPolarAngle=Math.PI*.88;
+let cameraManual=false,manualUntil=0,inspectionTime=0;controls.addEventListener('start',()=>{cameraManual=true});controls.addEventListener('end',()=>{cameraManual=false;manualUntil=performance.now()+14000});
 scene.add(new THREE.HemisphereLight(0xc9e8ff,0x51453b,.72));
 for(const [x,y,z,c,i] of [[8,12,10,0xffecd2,2.8],[-8,4,-9,0x79bfff,1.5],[0,-4,8,0x9acac4,.7]]){const l=new THREE.DirectionalLight(c,i);l.position.set(x,y,z);scene.add(l)}
 const stars=[];for(let i=0;i<420;i++){const z=2*hash(i*17)-1,a=hash(i*71)*Math.PI*2,r=Math.sqrt(1-z*z)*65;stars.push(r*Math.cos(a),z*65,r*Math.sin(a))}
@@ -168,6 +169,16 @@ function architecturalNetwork(v){
 }
 const architectureNetworks=[0,1,2].map(architecturalNetwork);
 
+// E18: continuous inspection choreography. Camera positions are aesthetic, not an operational intercept model.
+function inspectionShot(time,vertical=false){
+ const span=18,cycle=span*4,local=((time%cycle)+cycle)%cycle,stage=Math.floor(local/span),u=(local-stage*span)/span;
+ const positions=fleetPositions(vertical),center=[0,0,0],wide=vertical?22:24,close=vertical?10.5:9.2;
+ const shots=[{target:center,dist:wide,az:.48,el:.23},{target:positions[0],dist:close,az:.80,el:.28},{target:positions[1],dist:close,az:1.30,el:.15},{target:positions[2],dist:close,az:2.0,el:.32}];
+ const a=shots[stage],b=shots[(stage+1)%4],w=u<.60?0:smooth((u-.60)/.40),mix=(x,y)=>x+(y-x)*w;
+ const target=a.target.map((x,i)=>mix(x,b.target[i])),dist=mix(a.dist,b.dist),az=mix(a.az,b.az)+.19*Math.sin(Math.PI*u),el=mix(a.el,b.el);
+ return{stage,target,dist,az,el,caption:["FLEET ENCOUNTER","PATINA · INSPECTION","EXORDIUM · INSPECTION","DIFF EQ · INSPECTION"][stage]}
+}
+
 const subroles={
  archive:[["catalog",3,2],["vault",5,1],["index",2,3]],
  observe:[["aperture",2,2],["calibration",3,1],["relay",2,2]],
@@ -285,14 +296,15 @@ function updateDependencies(ship,t){ship.dependencyGroup.visible=sourceMode&&rel
 function segment(m,x1,z1,x2,z2){a.set(x1,-.48,z1);b.set(x2,-.48,z2);dir.subVectors(b,a);m.position.copy(a).addScaledVector(dir,.5);m.scale.set(.10,Math.max(.001,dir.length()),.10);m.quaternion.setFromUnitVectors(up,dir.normalize())}
 function layout(){let aspect=cv.clientWidth/Math.max(1,cv.clientHeight),vertical=aspect<1.1;for(let i=0;i<3;i++){let v=vessels[i];v.root.visible=focus<0||focus===i;if(unifiedMode&&focus<0)v.root.position.set(...fleetPositions(vertical)[i]);else v.root.position.set(focus>=0?0:vertical?0:(i-1)*8.2,focus>=0?0:vertical?(1-i)*4.6:0,0);v.label.hidden=!v.root.visible}const size=focus>=0?9:vertical?15:25;const dist=Math.max(size/(2*Math.tan(camera.fov*Math.PI/360)*(vertical?Math.min(1,aspect):aspect)),focus>=0?11:vertical?22:19);camera.position.set(dist*.39,dist*.34,dist*.85);controls.target.set(0,0,0);controls.update()}
 function resize(){renderer.setSize(cv.clientWidth,cv.clientHeight,false);camera.aspect=cv.clientWidth/Math.max(1,cv.clientHeight);camera.updateProjectionMatrix();layout()}addEventListener("resize",resize);resize();
+function updateInspection(){if(!unifiedMode||focus>=0||paused||cameraManual||performance.now()<manualUntil)return;inspectionTime+=frameDelta;const vertical=cv.clientWidth/Math.max(1,cv.clientHeight)<1.1,shot=inspectionShot(inspectionTime,vertical),aspect=cv.clientWidth/Math.max(1,cv.clientHeight),distance=shot.dist*Math.max(1,.82/aspect),target=new THREE.Vector3(...shot.target),position=target.clone().add(new THREE.Vector3(Math.sin(shot.az)*Math.cos(shot.el)*distance,Math.sin(shot.el)*distance,Math.cos(shot.az)*Math.cos(shot.el)*distance));const ease=1-Math.exp(-2.0*frameDelta);camera.position.lerp(position,ease);controls.target.lerp(target,ease)}
 function render(){for(let v=0;v<3;v++){let ship=vessels[v],st=traceMode?traceState(v,t):state(v,t);ship.legacyHull.visible=!unifiedMode;for(let m of st){let r=ship.modules[m.i];r.group.visible=!(((deckMode||historyMode)&&v===0)||(unifiedMode&&!!vesselHistories[v]));r.group.position.z=(m.i%2?.53:-.46)+m.shift*.85;r.body.material.color.copy(r.base).multiplyScalar(1-Math.min(.18,m.age*.013));if(traceMode)r.body.material.roughness=.58+traceAt(v,t).history*.18;else r.body.material.roughness=.58;r.lamp.material.emissiveIntensity=.12+m.a*2;r.moves.forEach(f=>f(m.a));r.sourceGroup.visible=sourceMode;r.sourceRegions.forEach(p=>{p.ordinary.visible=!semanticMode;if(p.semantic)p.semantic.visible=semanticMode;const active=revisionMode&&v===0;if(p.marker)p.marker.visible=active;const scale=active&&p.change?revisionScale(p.change,revisionMix):1;p.region.scale.setScalar(scale);p.region.visible=scale>.01;});r.regions.forEach(p=>p.region.visible=!sourceMode);(sourceMode?r.sourceRegions:r.regions).forEach((p,j)=>{p.region.position.y=p.base+m.a*.045*p.depth*(.5+.5*Math.sin(m.progress*Math.PI*2-j*.7));})}
 for(let l of ship.links){let A=st[l.a],B=st[l.b],x1=-2.4+l.a*1.6,x2=-2.4+l.b*1.6,z1=ship.modules[l.a].group.position.z,z2=ship.modules[l.b].group.position.z;l.g.visible=relations&&!sourceMode&&!(((deckMode||historyMode)&&v===0)||(unifiedMode&&!!vesselHistories[v]));segment(l.beams[0],x1,z1,x1,-.15);segment(l.beams[1],x1,-.15,x2,-.15);segment(l.beams[2],x2,-.15,x2,z2);l.dot.visible=A.a>0||B.a>0;l.dot.position.set(x1+(x2-x1)*((t*.65)%1),-.48,-.15)}
 updateDependencies(ship,t);updateContinuityDeck(ship);updateHistoryDeck(ship);
 for(let i=0;i<ship.drones.length;i++){const d=ship.drones[i],p=dronePose(v,i,t);if(unifiedMode){const phase=phaseFor(v,historyPhase),id=taskAt(v,phase,t%12),cell=ship.historyDeck.cells.find(q=>q.id===id);d.visible=i===0&&!!cell;if(cell&&i===0){const target=cell.node.position;const goal=new THREE.Vector3(target.x,target.y+1.15,target.z);const delta=goal.clone().sub(d.position);d.position.lerp(goal,1-Math.exp(-4*frameDelta));if(delta.lengthSq()>.00001)d.rotation.y=Math.atan2(delta.x,delta.z);}}else{d.visible=!traceMode||i<Math.ceil(traceAt(v,t).workers*3/5);d.position.set(p.x,p.y,p.z);d.rotation.y=[0,-Math.PI/2,Math.PI,Math.PI/2][p.leg];}}ship.workLight.position.copy(ship.drones[0].position);ship.workLight.intensity=unifiedMode?(ship.drones[0].visible?2.3:0):traceMode?3.5*traceAt(v,t).activity:3.5;
 ship.label.firstChild.nodeValue=sourceMode?sources[v].name:names[v];ship.label.querySelector("span").textContent=unifiedMode&&!!vesselHistories[v]?(sources[v].name+" · "+vesselHistories[v].evidence[phaseFor(v,historyPhase)].edition+" · ALLOCATOR REPLAY"):historyMode&&v===0?("HISTORY · "+historyEvidence[historyPhase].edition+" · "+historyEvidence[historyPhase].records.length+" ACTIVE"):deckMode&&v===0?("PERSISTENT DECK · "+["E02","E03","RETIREMENT TEST"][deckPhase]):revisionMode&&v===0?("E02 → E03 · "+(revisionTarget?"UPDATED":"PRIOR OCCUPANCY")):traceMode?("FOUNDRY REPLAY · "+traceAt(v,t).stage+" · "+traceAt(v,t).installed+"/30"):(sourceMode?"SOURCE SHAPE · SYNTHETIC MOTION · ":"")+st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting";}
-updateFleet();controls.update();renderer.render(scene,camera);
-for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
-$("status").textContent="T "+t.toFixed(1)+" / "+(relations?"RELATIONAL":"LOCAL")+" / E17 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
+updateFleet();updateInspection();controls.update();renderer.render(scene,camera);
+for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.hidden=anchor.z>1||anchor.x<-.95||anchor.x>.95||anchor.y<-.92||anchor.y>.92;ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
+$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E18 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
 }
 let frameDelta=0;
 function frame(now){frameDelta=last&&!paused?Math.min(.05,(now-last)/1000):0;t+=frameDelta;last=now;if(unifiedMode)historyPhase=fleetClock(t).phase;revisionMix+=Math.max(-.035,Math.min(.035,revisionTarget-revisionMix));render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
@@ -304,5 +316,5 @@ $("semantic").onclick=()=>{semanticMode=!semanticMode;$("semantic").textContent=
 $("trace").onclick=()=>{traceMode=!traceMode;t=0;$("trace").textContent=traceMode?"Trace on":"Trace off"};
 $("source").onclick=()=>{sourceMode=!sourceMode;$("source").textContent=sourceMode?"Source on":"Source off"};
 $("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
-window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E17",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,paused,focus,relations,droneCount:9,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
+window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E18",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
 }catch(e){$("error").textContent="Patina runtime initialization failed: "+e.message;console.error(e)}
