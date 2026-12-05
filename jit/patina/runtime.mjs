@@ -13,7 +13,7 @@ function reconcileShell(doc){
   footer.insertBefore(b,doc.getElementById("fresh")||null);
  }
  for(const b of footer.querySelectorAll("button"))b.hidden=true;
- const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 27";
+ const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 28";
 }
 reconcileShell(document);
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
@@ -138,7 +138,7 @@ const foundryEvidence=[{"edition":"X01","ref":"6c7b722a38f061bccef9dab9fa679fccc
 const foundryDecks=compileHistory(foundryEvidence);
 vesselHistories[1]={source:1,evidence:foundryEvidence,decks:foundryDecks,witness:foundryWitness};
 const fleetRelations=[{from:0,to:1,kind:"source ingestion",path:sources[1].path,blob:sources[1].sha},{from:0,to:2,kind:"source ingestion",path:sources[2].path,blob:sources[2].sha}];
-function fleetPositions(vertical){return vertical?[[0,9.6,0],[-1.3,4.8,0],[1.3,0,0],[-1.3,-4.8,0],[1.3,-9.6,0]]:[[0,5,0],[-7,0,0],[7,0,0],[-4,-5.5,0],[4,-5.5,0]]}
+function fleetPositions(vertical){return vertical?[[-3.4,6,0],[3.4,6,0],[-3.4,0,0],[3.4,0,0],[-3.4,-6,0],[3.4,-6,0]]:[[-7,3.6,0],[0,3.6,0],[7,3.6,0],[-7,-3.6,0],[0,-3.6,0],[7,-3.6,0]]}
 
 // E15: one autonomous expression; prior experiments remain callable through hidden controls/API.
 function fleetClock(time){const tick=Math.floor(Math.max(0,time)/12)%11;const phase=tick===0?9:tick-1;return{phase,local:Math.max(0,time)%12}}
@@ -178,12 +178,12 @@ const architectureNetworks=[0,1,2].map(architecturalNetwork);
 
 // E18: continuous inspection choreography. Camera positions are aesthetic, not an operational intercept model.
 function inspectionShot(time,vertical=false){
- const span=18,cycle=span*6,local=((time%cycle)+cycle)%cycle,stage=Math.floor(local/span),u=(local-stage*span)/span;
- const positions=fleetPositions(vertical),center=[0,0,0],wide=vertical?36:30,close=vertical?10.5:9.2;
- const shots=[{target:center,dist:wide,az:.48,el:.23},{target:positions[0],dist:close,az:.80,el:.28},{target:positions[1],dist:close,az:1.30,el:.15},{target:positions[2],dist:close,az:2.0,el:.32},{target:positions[3],dist:close,az:2.6,el:.27},{target:positions[4],dist:close,az:3.15,el:.22}];
- const a=shots[stage],b=shots[(stage+1)%6],w=u<.60?0:smooth((u-.60)/.40),mix=(x,y)=>x+(y-x)*w;
+ const span=18,cycle=span*7,local=((time%cycle)+cycle)%cycle,stage=Math.floor(local/span),u=(local-stage*span)/span;
+ const positions=fleetPositions(vertical),center=[0,0,0],wide=vertical?31:31,close=vertical?10.5:9.2;
+ const shots=[{target:center,dist:wide,az:.48,el:.23},{target:positions[0],dist:close,az:.80,el:.28},{target:positions[1],dist:close,az:1.30,el:.15},{target:positions[2],dist:close,az:2.0,el:.32},{target:positions[3],dist:close,az:2.6,el:.27},{target:positions[4],dist:close,az:3.15,el:.22},{target:positions[5],dist:close,az:3.65,el:.32}];
+ const a=shots[stage],b=shots[(stage+1)%7],w=u<.60?0:smooth((u-.60)/.40),mix=(x,y)=>x+(y-x)*w;
  const target=a.target.map((x,i)=>mix(x,b.target[i])),dist=mix(a.dist,b.dist),az=mix(a.az,b.az)+.19*Math.sin(Math.PI*u),el=mix(a.el,b.el);
- return{stage,target,dist,az,el,caption:["FLEET ENCOUNTER","PATINA · INSPECTION","EXORDIUM · INSPECTION","DIFF EQ · INSPECTION","CARBON CYCLE · INSPECTION","RESONANCE · INSPECTION"][stage]}
+ return{stage,target,dist,az,el,caption:["FLEET ENCOUNTER","PATINA · INSPECTION","EXORDIUM · INSPECTION","DIFF EQ · INSPECTION","CARBON CYCLE · INSPECTION","RESONANCE · INSPECTION","LINEAGE · INSPECTION"][stage]}
 }
 
 // E19: scale cues follow existing architecture, rather than arbitrary surface noise.
@@ -284,6 +284,13 @@ function compileRegions(spec){
  }}
  return{...topology,kind:regions.length===1&&regions[0].kind==="ring"?"recurrent":regions.some(r=>r.kind==="ring")?"composite":"layered",regions,nodes,centers:groups.map((_,i)=>regions.find(r=>r.id===i).center),scale}
 }
+
+// E28: third qualitative specimen, a branching developmental lineage with convergent tissue organization.
+// Abstract developmental hierarchy, not a literal embryological lineage or quantitative biological model.
+const lineageSpec={title:"LINEAGE",provenance:"Illustrative developmental differentiation and tissue organization; not a measured or complete cell lineage.",nodes:[
+{id:"progenitor",role:"construct",kind:"reservoir",capacity:3},{id:"ectoderm",role:"transition",kind:"process",capacity:2},{id:"mesoderm",role:"transition",kind:"process",capacity:2},{id:"endoderm",role:"transition",kind:"process",capacity:2},{id:"neural progenitor",role:"construct",kind:"process",capacity:2},{id:"epithelial progenitor",role:"construct",kind:"process",capacity:2},{id:"muscle progenitor",role:"construct",kind:"process",capacity:2},{id:"vascular progenitor",role:"construct",kind:"process",capacity:2},{id:"gut progenitor",role:"construct",kind:"process",capacity:2},{id:"neural tissue",role:"observe",kind:"reservoir",capacity:3},{id:"surface epithelium",role:"interface",kind:"reservoir",capacity:3},{id:"muscle tissue",role:"transform",kind:"reservoir",capacity:3},{id:"vascular tissue",role:"coordinate",kind:"reservoir",capacity:4},{id:"gut epithelium",role:"interface",kind:"reservoir",capacity:3}],
+edges:[["progenitor","ectoderm"],["progenitor","mesoderm"],["progenitor","endoderm"],["ectoderm","neural progenitor"],["ectoderm","epithelial progenitor"],["mesoderm","muscle progenitor"],["mesoderm","vascular progenitor"],["endoderm","gut progenitor"],["neural progenitor","neural tissue"],["epithelial progenitor","surface epithelium"],["muscle progenitor","muscle tissue"],["vascular progenitor","vascular tissue"],["gut progenitor","gut epithelium"]]};
+const lineageDeck=compileSpec(lineageSpec);
 
 const subroles={
  archive:[["catalog",3,2],["vault",5,1],["index",2,3]],
@@ -449,7 +456,7 @@ const anchors=new Map();modules.forEach(m=>m.sourceRegions.forEach(p=>anchors.se
 const deps=sourceEdges(v).filter(e=>anchors.has(e.a)&&anchors.has(e.b)).map((e,i)=>{const mat=new THREE.MeshStandardMaterial({color:e.observed?0xc4a773:0x47747d,metalness:.3,roughness:.5,emissive:e.observed?0xca8944:0x153a40,emissiveIntensity:.1});const mesh=new THREE.Mesh(geo,mat);dependencyGroup.add(mesh);return{...e,mesh,mat,lane:i%7}});
 const drones=Array.from({length:droneCount},(_,i)=>makeDrone(root,i));const workLight=new THREE.PointLight(0xc4e8ec,3.4,2.8,2);root.add(workLight);const label=document.createElement("div");label.className="label";label.innerHTML=name+"<span></span>";$("labels").append(label);return{root,modules,links,label,drones,workLight,dependencyGroup,anchors,deps,deck,historyDeck,legacyHull}
 });
-const carbonVessel=buildSpecimen(carbonSpec,carbonDeck),musicVessel=buildSpecimen(musicSpec,musicDeck),specimens=[carbonVessel,musicVessel];
+const carbonVessel=buildSpecimen(carbonSpec,carbonDeck),musicVessel=buildSpecimen(musicSpec,musicDeck),lineageVessel=buildSpecimen(lineageSpec,lineageDeck),specimens=[carbonVessel,musicVessel,lineageVessel];
 const fleetGroup=new THREE.Group();scene.add(fleetGroup);const fleetLinks=fleetRelations.map(e=>{const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:0x6d9b9b,emissive:0x326969,emissiveIntensity:.5,roughness:.6}));fleetGroup.add(m);return{...e,mesh:m}});
 function updateFleet(){fleetGroup.visible=unifiedMode&&relations&&focus<0;if(!fleetGroup.visible)return;for(const l of fleetLinks){const a=vessels[l.from].root.position,b=vessels[l.to].root.position,d=b.clone().sub(a);l.mesh.position.copy(a).addScaledVector(d,.5);l.mesh.scale.set(.045,d.length(),.045);l.mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize())}}
 const a=new THREE.Vector3(),b=new THREE.Vector3(),dir=new THREE.Vector3(),up=new THREE.Vector3(0,1,0),anchor=new THREE.Vector3();
@@ -466,7 +473,7 @@ for(let i=0;i<ship.drones.length;i++){const d=ship.drones[i],p=dronePose(v,i,t);
 ship.label.firstChild.nodeValue=sourceMode?sources[v].name:names[v];ship.label.querySelector("span").textContent=unifiedMode&&!!vesselHistories[v]?(sources[v].name+" · "+vesselHistories[v].evidence[phaseFor(v,historyPhase)].edition+" · ALLOCATOR REPLAY"):historyMode&&v===0?("HISTORY · "+historyEvidence[historyPhase].edition+" · "+historyEvidence[historyPhase].records.length+" ACTIVE"):deckMode&&v===0?("PERSISTENT DECK · "+["E02","E03","RETIREMENT TEST"][deckPhase]):revisionMode&&v===0?("E02 → E03 · "+(revisionTarget?"UPDATED":"PRIOR OCCUPANCY")):traceMode?("FOUNDRY REPLAY · "+traceAt(v,t).stage+" · "+traceAt(v,t).installed+"/30"):(sourceMode?"SOURCE SHAPE · SYNTHETIC MOTION · ":"")+st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting";}
 updateFleet();updateInspection();controls.update();updateSpecimens(t);renderer.render(scene,camera);
 for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.hidden=anchor.z>1||anchor.x<-.95||anchor.x>.95||anchor.y<-.92||anchor.y>.92;ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
-$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E27 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
+$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E28 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
 }
 let frameDelta=0;
 function frame(now){updateShadows(now,last?now-last:0);frameDelta=last&&!paused?Math.min(.05,(now-last)/1000):0;t+=frameDelta;last=now;if(unifiedMode)historyPhase=fleetClock(t).phase;revisionMix+=Math.max(-.035,Math.min(.035,revisionTarget-revisionMix));render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
@@ -478,5 +485,5 @@ $("semantic").onclick=()=>{semanticMode=!semanticMode;$("semantic").textContent=
 $("trace").onclick=()=>{traceMode=!traceMode;t=0;$("trace").textContent=traceMode?"Trace on":"Trace off"};
 $("source").onclick=()=>{sourceMode=!sourceMode;$("source").textContent=sourceMode?"Source on":"Source off"};
 $("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
-window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,scaleProfile,materialBiography,finishKey,shadowPolicy,shadowBounds,morphologyTransition,morphologyJobs,morphProgress,morphClock,serviceJob,assemblyStage,assemblyState,connectionProgress,carbonSpec,carbonDeck,compileSpec,carbonFlux,musicSpec,musicDeck,specimenFlux,compileTopology,compileRegions,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E27",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,specimenShadows:specimens.map(s=>{let cast=0,receive=0;s.root.traverse(o=>{if(o.isMesh){cast+=o.castShadow?1:0;receive+=o.receiveShadow?1:0}});return{title:s.spec.title,topology:s.topology.kind,regions:s.topology.regions.map(r=>({kind:r.kind,members:r.members.length})),cast,receive}}),shadowEnabled:shadowState.enabled,shadowFrameAverage:shadowState.avg,shadowFrames,finishMaterials:finishMaterials.size,shaderPrograms:renderer.info.programs?.length||0,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
+window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,scaleProfile,materialBiography,finishKey,shadowPolicy,shadowBounds,morphologyTransition,morphologyJobs,morphProgress,morphClock,serviceJob,assemblyStage,assemblyState,connectionProgress,carbonSpec,carbonDeck,compileSpec,carbonFlux,musicSpec,musicDeck,specimenFlux,compileTopology,compileRegions,lineageSpec,lineageDeck,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E28",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,specimenShadows:specimens.map(s=>{let cast=0,receive=0;s.root.traverse(o=>{if(o.isMesh){cast+=o.castShadow?1:0;receive+=o.receiveShadow?1:0}});return{title:s.spec.title,topology:s.topology.kind,regions:s.topology.regions.map(r=>({kind:r.kind,members:r.members.length})),cast,receive}}),shadowEnabled:shadowState.enabled,shadowFrameAverage:shadowState.avg,shadowFrames,finishMaterials:finishMaterials.size,shaderPrograms:renderer.info.programs?.length||0,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
 }catch(e){$("error").textContent="Patina runtime initialization failed: "+e.message;console.error(e)}
