@@ -1,1 +1,158 @@
-{}
+{
+  "fixture": "closed invented worlds, not participant data",
+  "identity": {
+    "records": [
+      {
+        "id": "R17",
+        "name": "Lark",
+        "year": 1891
+      },
+      {
+        "id": "R17",
+        "name": "Petrel",
+        "year": 1894
+      },
+      {
+        "id": "R82",
+        "name": "Lark",
+        "year": 1894
+      }
+    ],
+    "distinct": [
+      "R17",
+      "R82"
+    ],
+    "lark": [
+      "R17",
+      "R82"
+    ]
+  },
+  "quantification": {
+    "facts": {
+      "a": true,
+      "b": true,
+      "c": false
+    },
+    "query": "d",
+    "allRed": false,
+    "d": "unknown"
+  },
+  "missingWitness": {
+    "worlds": [
+      {
+        "token": "blue",
+        "observed": "sealed box; catalog blue or green"
+      },
+      {
+        "token": "green",
+        "observed": "sealed box; catalog blue or green"
+      }
+    ],
+    "sameObservation": true
+  },
+  "routes": {
+    "first": [
+      [
+        "A",
+        "B",
+        2
+      ],
+      [
+        "B",
+        "C",
+        3
+      ],
+      [
+        "A",
+        "C",
+        8
+      ],
+      [
+        "C",
+        "D",
+        1
+      ],
+      [
+        "B",
+        "D",
+        9
+      ]
+    ],
+    "second": [
+      [
+        "A",
+        "B",
+        1
+      ],
+      [
+        "B",
+        "D",
+        100
+      ],
+      [
+        "A",
+        "C",
+        2
+      ],
+      [
+        "C",
+        "D",
+        2
+      ]
+    ],
+    "firstPaths": [
+      {
+        "path": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "cost": 6
+      },
+      {
+        "path": [
+          "A",
+          "C",
+          "D"
+        ],
+        "cost": 9
+      },
+      {
+        "path": [
+          "A",
+          "B",
+          "D"
+        ],
+        "cost": 11
+      },
+      {
+        "path": [
+          "A",
+          "C",
+          "B",
+          "D"
+        ],
+        "cost": 20
+      }
+    ],
+    "secondPaths": [
+      {
+        "path": [
+          "A",
+          "C",
+          "D"
+        ],
+        "cost": 4
+      },
+      {
+        "path": [
+          "A",
+          "B",
+          "D"
+        ],
+        "cost": 101
+      }
+    ]
+  }
+}
