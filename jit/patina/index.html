@@ -1,28 +1,56 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Patina — Lighthugger terrarium</title><style>
 *{box-sizing:border-box}body{margin:0;background:#080e12;color:#e5e3d8;font:14px system-ui,sans-serif;overflow:hidden}canvas{display:block;width:100vw;height:100dvh;touch-action:none}header,footer{position:fixed;left:0;right:0;padding:14px 20px;pointer-events:none;background:linear-gradient(#080e12e8,transparent)}header{top:0}h1{font:24px Georgia,serif;letter-spacing:.24em;margin:0}small{color:#9cb5b6;letter-spacing:.08em}footer{bottom:0;background:linear-gradient(transparent,#080e12e8);display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-bottom:max(14px,env(safe-area-inset-bottom))}button{pointer-events:auto;background:#122229;color:#e5e3d8;border:1px solid #50676a;border-radius:4px;padding:10px;min-height:42px;font:inherit}button:focus-visible{outline:2px solid #e5c493}#status{flex:1;min-width:125px;font:11px monospace;color:#d6b482}#note{position:fixed;right:16px;top:18px;font:10px monospace;color:#a3b9b9;text-align:right;pointer-events:none}@media(max-width:500px){header{padding:12px}footer{padding:10px}#note{top:55px;font-size:9px}}
-</style></head><body><canvas id="view" aria-label="Three animated fictional research vessels"></canvas><header><h1>PATINA</h1><small>LIGHTHUGGER TERRARIUM / 01</small></header><div id="note">SYNTHETIC ECOLOGY<br>DRAG TO ORBIT</div><footer><span id="status"></span><button id="focus">Fleet</button><button id="mode">Relations on</button><button id="pause">Pause</button><button id="reset">Reset</button></footer><script>
-"use strict";
-const cv=document.querySelector("#view"),ctx=cv.getContext("2d"),$=id=>document.getElementById(id);
+ #labels{position:fixed;inset:0;pointer-events:none} .label{position:absolute;transform:translate(-50%,-50%);text-align:center;color:#d5bc91;font:11px monospace;white-space:nowrap}.label span{display:block;color:#9cb5b6;font-size:10px;margin-top:4px}#error{position:fixed;top:32%;left:10%;right:10%;color:#ffc0a0;text-align:center}</style></head><body><canvas id="view" aria-label="Three animated fictional research vessels"></canvas><header><h1>PATINA</h1><small>LIGHTHUGGER TERRARIUM / 02</small></header><div id="note">SYNTHETIC ECOLOGY<br>DRAG / PINCH TO ORBIT</div><footer><span id="status"></span><button id="focus">Fleet</button><button id="mode">Relations on</button><button id="pause">Pause</button><button id="reset">Reset</button></footer><div id="labels"></div><div id="error" role="alert"></div><script type="module">
+import * as THREE from 'https://esm.sh/three@0.170.0';
+import {OrbitControls} from 'https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js';
+const $=id=>document.getElementById(id),cv=$("view");
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
 const graphs=[[[0,1],[1,2],[2,3]],[[0,2],[0,3],[2,1],[3,1]],[[1,0],[1,3],[3,2],[2,1]]];
 const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)},hash=n=>{n=Math.imul(n^12345,2654435761);return ((n^(n>>>16))>>>0)/4294967296};
 function state(v,t){const cycle=16+v*3,phase=((t+v*2)%cycle+cycle)%cycle,age=Math.floor((t+v*2)/cycle);return roles.map((role,i)=>{let start=(v===0?i*3.4:v===1?[0,9,4,4][i]:[5,0,11,5][i]),d=phase-start,a=d>=0&&d<4?smooth(d/.65)*smooth((4-d)/.8):0;return{id:v*10+i,role,i,a,age:Math.max(0,age),progress:Math.max(0,Math.min(1,d/4)),shift:i===3?smooth((phase-cycle+4)/2)*smooth((cycle-phase)/.8):0}})}
-let t=0,paused=matchMedia("(prefers-reduced-motion: reduce)").matches,relations=true,focus=-1,yaw=.62,pitch=.34,w=1,h=1,scale=1,ox=0,oy=0,faces=[],drag=null,last=0;
-function resize(){let d=Math.min(devicePixelRatio||1,2);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*d;cv.height=h*d;ctx.setTransform(d,0,0,d,0,0)}
-addEventListener("resize",resize);resize();
-function proj(x,y,z){const c=Math.cos(yaw),s=Math.sin(yaw),a=x*c-z*s,b=x*s+z*c,q=Math.cos(pitch),r=Math.sin(pitch);return[ox+a*scale,oy+(y*q-b*r)*scale,b*q+y*r]}
-function box(x,y,z,dx,dy,dz,col,glow=0){let p=[];for(let i=0;i<8;i++)p.push(proj(x+(i&1?dx:-dx)/2,y+(i&2?dy:-dy)/2,z+(i&4?dz:-dz)/2));for(let [ids,k] of [[[0,1,3,2],.66],[[4,6,7,5],.85],[[0,4,5,1],1.24],[[2,3,7,6],.44],[[0,2,6,4],.73],[[1,5,7,3],1.03]]){let a=ids.map(i=>p[i]);let cross=(a[1][0]-a[0][0])*(a[2][1]-a[0][1])-(a[1][1]-a[0][1])*(a[2][0]-a[0][0]);if(cross<0)continue;faces.push({a,z:a.reduce((s,p)=>s+p[2],0)/4,col:col.map(n=>Math.round(Math.min(255,n*k+glow*50)))})}}
-function vessel(v,st){box(0,0,0,6.5,.7,1.9,[54,67,72]);box(0,-.43,0,5.9,.22,1.65,[111,127,126]);for(let m of st){let i=m.i,x=-2.4+i*1.6,z=(i%2?.53:-.46)+m.shift*.85,y=-.5;let col=pal[i].map(n=>n*(1-Math.min(.18,m.age*.013)));let wide=[1.35,.96,1.5,1.05][i],high=[.6,.42,.83,.52][i];box(x,y-high/2,z,wide,high,1.05,col);for(let j=0;j<9+i*3;j++){let r=hash(m.id*100+j),q=hash(m.id*321+j),a=hash(m.id*83+j);box(x+(r-.5)*wide,y-high-.07-a*.09,z+(q-.5)*.87,.11+a*.17,.12+a*.17,.11+q*.19,col.map(n=>n*(.65+.32*q)),m.a*.2)}
-if(i===0){for(let j=0;j<4;j++)box(x-.46+j*.3,y-high-.19-m.a*.27,z,.18,.23,.83,col,m.a*.25)}
-if(i===1){for(let s of [-1,1]){box(x,y-.26,z+s*(.7+m.a*.65),.28,.12,.78,col);box(x,y-.31,z+s*(1.02+m.a*.8),.72,.08,.47,col,m.a*.2)}}
-if(i===2){for(let s of [-1,1]){box(x+s*(.34+m.a*.23),y-high-.24,z,.15,.48,.25,col);box(x+s*(.34+m.a*.23),y-high-.49-m.a*.22,z,.34,.15,.32,col,m.a*.4)}}
-if(i===3){box(x,y-high-.25,z,.32,.32,.32,col);box(x,y-high-.38,z-.36-m.a*.55,.23,.13,.64+m.a*.35,col,m.a*.35)}
-box(x,y-.05,z+.59,.54,.12,.08,[65,106,108],m.a*1.5);}
-if(relations)for(let [a,b] of graphs[v]){let A=st[a],B=st[b],x1=-2.4+a*1.6,x2=-2.4+b*1.6,z1=(a%2?.53:-.46)+A.shift*.85,z2=(b%2?.53:-.46)+B.shift*.85;let bright=A.a>0||B.a>0;box((x1+x2)/2,.48,-.15,Math.abs(x2-x1),.11,.12,[61,96,103]);for(let [x,z] of [[x1,z1],[x2,z2]])box(x,.48,(z-.15)/2,.11,.11,Math.abs(z+.15),[61,96,103]);if(bright){let u=(t*.65)%1;box(x1+(x2-x1)*u,.48,-.15,.21,.18,.19,[100,174,179],.8)}}
+
+let t=0,paused=matchMedia("(prefers-reduced-motion: reduce)").matches,relations=true,focus=-1,last=0;
+try {
+const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:"high-performance"});
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.75));renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.45;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x080e12);
+const camera=new THREE.PerspectiveCamera(42,1,.1,200);
+const controls=new OrbitControls(camera,cv);controls.enableDamping=true;controls.enablePan=false;controls.minDistance=4;controls.maxDistance=75;controls.maxPolarAngle=Math.PI*.88;
+scene.add(new THREE.HemisphereLight(0xc9e8ff,0x51453b,2.4));
+for(const [x,y,z,c,i] of [[8,12,10,0xffecd2,3.2],[-8,4,-9,0x79bfff,2.6],[0,-4,8,0x9acac4,.7]]){const l=new THREE.DirectionalLight(c,i);l.position.set(x,y,z);scene.add(l)}
+const stars=[];for(let i=0;i<420;i++){const z=2*hash(i*17)-1,a=hash(i*71)*Math.PI*2,r=Math.sqrt(1-z*z)*65;stars.push(r*Math.cos(a),z*65,r*Math.sin(a))}
+const sg=new THREE.BufferGeometry();sg.setAttribute("position",new THREE.Float32BufferAttribute(stars,3));scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:0x839da5,size:.095,transparent:true,opacity:.65})));
+const geo=new THREE.BoxGeometry(1,1,1),materials=new Map();
+function material(rgb){const k=rgb.join(",");if(!materials.has(k))materials.set(k,new THREE.MeshStandardMaterial({color:new THREE.Color().setRGB(...rgb.map(v=>Math.max(0,Math.min(255,v))/255),THREE.SRGBColorSpace),metalness:.45,roughness:.58}));return materials.get(k)}
+function box(parent,x,y,z,dx,dy,dz,col,unique=false){const mat=material(col),m=new THREE.Mesh(geo,unique?mat.clone():mat);m.position.set(x,-y,z);m.scale.set(dx,dy,dz);parent.add(m);return m}
+const beamMat=new THREE.MeshStandardMaterial({color:0x46717a,metalness:.35,roughness:.5}),lightMat=new THREE.MeshStandardMaterial({color:0x91e4e0,emissive:0x39bfbf,emissiveIntensity:1.8,roughness:.35});
+const vessels=names.map((name,v)=>{
+const root=new THREE.Group();scene.add(root);box(root,0,0,0,6.5,.7,1.9,[54,67,72]);box(root,0,-.43,0,5.9,.22,1.65,[111,127,126]);
+const modules=roles.map((role,i)=>{const group=new THREE.Group();root.add(group);group.position.set(-2.4+i*1.6,.5,i%2?.53:-.46);const id=v*10+i,wide=[1.35,.96,1.5,1.05][i],high=[.6,.42,.83,.52][i],col=pal[i],body=box(group,0,-high/2,0,wide,high,1.05,col,true),moves=[];
+for(let j=0;j<9+i*3;j++){let r=hash(id*100+j),q=hash(id*321+j),a=hash(id*83+j);box(group,(r-.5)*wide,-high-.07-a*.09,(q-.5)*.87,.11+a*.17,.12+a*.17,.11+q*.19,col.map(n=>Math.round(n*(.65+.32*q))))}
+function moving(x,y,z,dx,dy,dz,fn){const m=box(group,x,y,z,dx,dy,dz,col);moves.push(a=>fn(m,a))}
+if(i===0)for(let j=0;j<4;j++)moving(-.46+j*.3,-high-.19,0,.18,.23,.83,(m,a)=>m.position.y=high+.19+a*.27);
+if(i===1)for(let s of [-1,1]){moving(0,-.26,s*.7,.28,.12,.78,(m,a)=>m.position.z=s*(.7+a*.65));moving(0,-.31,s*1.02,.72,.08,.47,(m,a)=>m.position.z=s*(1.02+a*.8))}
+if(i===2)for(let s of [-1,1]){moving(s*.34,-high-.24,0,.15,.48,.25,(m,a)=>m.position.x=s*(.34+a*.23));moving(s*.34,-high-.49,0,.34,.15,.32,(m,a)=>{m.position.x=s*(.34+a*.23);m.position.y=high+.49+a*.22})}
+if(i===3){box(group,0,-high-.25,0,.32,.32,.32,col);moving(0,-high-.38,-.36,.23,.13,.64,(m,a)=>{m.position.z=-.36-a*.55;m.scale.z=.64+a*.35})}
+const lamp=box(group,0,-.05,.59,.54,.12,.08,[65,106,108],true);lamp.material.emissive.setHex(0x52b9b9);return{group,body,base:body.material.color.clone(),moves,lamp}
+});
+const links=graphs[v].map(([a,b])=>{const g=new THREE.Group();root.add(g);const beams=Array.from({length:3},()=>{const m=new THREE.Mesh(geo,beamMat);g.add(m);return m});const dot=new THREE.Mesh(geo,lightMat);dot.scale.set(.21,.16,.19);g.add(dot);return{a,b,g,beams,dot}});
+const label=document.createElement("div");label.className="label";label.innerHTML=name+"<span></span>";$("labels").append(label);return{root,modules,links,label}
+});
+const a=new THREE.Vector3(),b=new THREE.Vector3(),dir=new THREE.Vector3(),up=new THREE.Vector3(0,1,0),anchor=new THREE.Vector3();
+function segment(m,x1,z1,x2,z2){a.set(x1,-.48,z1);b.set(x2,-.48,z2);dir.subVectors(b,a);m.position.copy(a).addScaledVector(dir,.5);m.scale.set(.10,Math.max(.001,dir.length()),.10);m.quaternion.setFromUnitVectors(up,dir.normalize())}
+function layout(){let aspect=cv.clientWidth/Math.max(1,cv.clientHeight),vertical=aspect<1.1;for(let i=0;i<3;i++){let v=vessels[i];v.root.visible=focus<0||focus===i;v.root.position.set(focus>=0?0:vertical?0:(i-1)*8.2,focus>=0?0:vertical?(1-i)*4.6:0,0);v.label.hidden=!v.root.visible}const size=focus>=0?9:vertical?15:25;const dist=Math.max(size/(2*Math.tan(camera.fov*Math.PI/360)*(vertical?Math.min(1,aspect):aspect)),focus>=0?11:vertical?22:19);camera.position.set(dist*.39,dist*.34,dist*.85);controls.target.set(0,0,0);controls.update()}
+function resize(){renderer.setSize(cv.clientWidth,cv.clientHeight,false);camera.aspect=cv.clientWidth/Math.max(1,cv.clientHeight);camera.updateProjectionMatrix();layout()}addEventListener("resize",resize);resize();
+function render(){for(let v=0;v<3;v++){let ship=vessels[v],st=state(v,t);for(let m of st){let r=ship.modules[m.i];r.group.position.z=(m.i%2?.53:-.46)+m.shift*.85;r.body.material.color.copy(r.base).multiplyScalar(1-Math.min(.18,m.age*.013));r.lamp.material.emissiveIntensity=.12+m.a*2;r.moves.forEach(f=>f(m.a))}
+for(let l of ship.links){let A=st[l.a],B=st[l.b],x1=-2.4+l.a*1.6,x2=-2.4+l.b*1.6,z1=ship.modules[l.a].group.position.z,z2=ship.modules[l.b].group.position.z;l.g.visible=relations;segment(l.beams[0],x1,z1,x1,-.15);segment(l.beams[1],x1,-.15,x2,-.15);segment(l.beams[2],x2,-.15,x2,z2);l.dot.visible=A.a>0||B.a>0;l.dot.position.set(x1+(x2-x1)*((t*.65)%1),-.48,-.15)}
+ship.label.querySelector("span").textContent=st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting";}
+controls.update();renderer.render(scene,camera);
+for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
+$("status").textContent="T "+t.toFixed(1)+" / "+(relations?"RELATIONAL":"LOCAL")+" / E02";
 }
-function render(){ctx.fillStyle="#080e12";ctx.fillRect(0,0,w,h);for(let i=0;i<110;i++){let x=hash(i*17)*w,y=hash(i*71)*h;ctx.fillStyle="rgba(169,198,201,"+(.06+hash(i*53)*.35)+")";ctx.fillRect(x,y,1,1)}let list=focus<0?[0,1,2]:[focus],vertical=w<h;for(let j=0;j<list.length;j++){let v=list[j],st=state(v,t);scale=focus>=0?Math.min(w/8,h/6):vertical?Math.min(w/8,h/13):Math.min(w/22,h/5.7);ox=focus>=0||vertical?w/2:w*(j+.5)/3;oy=focus>=0?h*.48:vertical?h*(.22+j*.26):h*.48;faces=[];vessel(v,st);faces.sort((a,b)=>a.z-b.z);for(let f of faces){ctx.beginPath();f.a.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.closePath();ctx.fillStyle="rgb("+f.col.join(",")+")";ctx.fill();ctx.strokeStyle="#101c21";ctx.lineWidth=.48;ctx.stroke()}ctx.font="11px monospace";ctx.textAlign="center";ctx.fillStyle="#d5bc91";ctx.fillText(names[v],ox,oy+scale*2.15);ctx.fillStyle="#7f9d9f";ctx.font="10px monospace";ctx.fillText(st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting",ox,oy+scale*2.15+14)}$("status").textContent="T "+t.toFixed(1)+"  /  "+(relations?"RELATIONAL":"LOCAL")+"  /  E01";}
 function frame(now){if(last&&!paused)t+=Math.min(.05,(now-last)/1000);last=now;render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
-$("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus]};
-cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(drag){yaw+=(e.clientX-drag[0])*.009;pitch=Math.max(-.7,Math.min(.8,pitch+(e.clientY-drag[1])*.007));drag=[e.clientX,e.clientY]}};cv.onpointerup=cv.onpointercancel=()=>{drag=null};
-window.Patina={state,graphs,inspect:()=>({t,paused,focus,relations,vessels:names.map((_,i)=>state(i,t))})};
+$("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
+window.Patina={state,graphs,inspect:()=>({edition:"E02",renderer:"three-webgl",t,paused,focus,relations,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
+}catch(e){$("error").textContent="WebGL initialization failed: "+e.message;console.error(e)}
 </script></body></html>
