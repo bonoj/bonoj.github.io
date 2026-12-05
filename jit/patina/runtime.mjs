@@ -13,7 +13,7 @@ function reconcileShell(doc){
   footer.insertBefore(b,doc.getElementById("fresh")||null);
  }
  for(const b of footer.querySelectorAll("button"))b.hidden=true;
- const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 25";
+ const title=doc.querySelector("header small");if(title)title.textContent="LIGHTHUGGER TERRARIUM / 26";
 }
 reconcileShell(document);
 const names=["VESPER","LACUNA","PALIMPSEST"],roles=["archive","observe","fabricate","service"],pal=[[109,143,151],[179,155,107],[133,156,137],[153,121,103]];
@@ -251,6 +251,24 @@ edges:[["exciter","resonator"],["resonator","filter"],["filter","amplifier"],["e
 const musicDeck=compileSpec(musicSpec);
 function specimenFlux(spec,time){return spec.edges.map(([a,b],i)=>({a,b,phase:((time*.19+i*.173)%1+1)%1}))}
 
+// E26: topology determines macro envelope. SCC condensation preserves recurrent subsystems and directed ordering.
+function compileTopology(spec){
+ const ids=spec.nodes.map(n=>n.id),adj=new Map(ids.map(id=>[id,[]]));for(const [a,b] of spec.edges)adj.get(a).push(b);
+ function reachable(id){const seen=new Set([id]),q=[id];for(let i=0;i<q.length;i++)for(const b of adj.get(q[i]))if(!seen.has(b)){seen.add(b);q.push(b)}return seen}
+ const reach=new Map(ids.map(id=>[id,reachable(id)])),remaining=new Set(ids),groups=[];
+ for(const id of ids){if(!remaining.has(id))continue;const members=ids.filter(b=>remaining.has(b)&&reach.get(id).has(b)&&reach.get(b).has(id));members.forEach(b=>remaining.delete(b));groups.push(members)}
+ const owner=new Map(groups.flatMap((g,i)=>g.map(id=>[id,i]))),links=[...new Set(spec.edges.map(([a,b])=>owner.get(a)+":"+owner.get(b)))].map(s=>s.split(":").map(Number)).filter(([a,b])=>a!==b);
+ const depth=groups.map(()=>0);for(let i=0;i<groups.length;i++)for(const [a,b] of links)depth[b]=Math.max(depth[b],depth[a]+1);
+ const largest=Math.max(...groups.map(g=>g.length)),recurrence=largest/ids.length,maxDepth=Math.max(...depth),radial=recurrence>=.5;
+ const nodes=[],centers=[];
+ for(let i=0;i<groups.length;i++){const members=groups[i],same=groups.map((_,j)=>j).filter(j=>depth[j]===depth[i]),lane=same.indexOf(i)-(same.length-1)/2;
+ const center=radial?[0,0,0]:[(depth[i]/Math.max(1,maxDepth)-.5)*5.5,lane*1.05,0];centers.push(center);
+ for(let j=0;j<members.length;j++){const n=spec.nodes.find(x=>x.id===members[j]),angle=2*Math.PI*j/members.length+Math.PI/7,r=radial?2.05:members.length>1?.64:0;
+ const x=center[0]+(radial?Math.cos(angle)*r:0),y=center[1]+(radial?Math.sin(angle)*r:Math.cos(angle)*r),z=center[2]+(radial?.22*Math.sin(angle*2):Math.sin(angle)*r);
+ nodes.push({...n,x,y,z,angle,group:i})}}
+ return{kind:radial?"recurrent":"layered",recurrence,groups,links,depth,centers,nodes}
+}
+
 const subroles={
  archive:[["catalog",3,2],["vault",5,1],["index",2,3]],
  observe:[["aperture",2,2],["calibration",3,1],["relay",2,2]],
@@ -377,17 +395,19 @@ function updateHistoryDeck(ship){if(!ship.historyDeck)return;const d=ship.histor
 
 // Non-software specimen: the same allocator and semantic motif vocabulary, with reservoir/process differentiation.
 function buildSpecimen(spec,deck){const root=new THREE.Group();scene.add(root);const g=new THREE.Group();root.add(g);const by=new Map(),arcs=[];
- const profile={length:4.5+Math.sqrt(spec.nodes.length)*.45,radius:.58+Math.min(.30,spec.edges.length/spec.nodes.length*.15),density:spec.edges.length/spec.nodes.length};macroHull(g,profile,2);
+ const topology=compileTopology(spec),profile={length:4.5+Math.sqrt(spec.nodes.length)*.45,radius:.58+Math.min(.30,spec.edges.length/spec.nodes.length*.15),density:spec.edges.length/spec.nodes.length};
+ const frameMat=material([75,94,98]);function frame(a,b,w){const d=b.clone().sub(a),m=new THREE.Mesh(geo,frameMat);g.add(m);m.position.copy(a).addScaledVector(d,.5);m.scale.set(w,Math.max(.001,d.length()),w);if(d.lengthSq()>1e-8)m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize())}
+ if(topology.kind==='recurrent'){const ring=new THREE.Mesh(new THREE.TorusGeometry(1.77,.14,8,48),frameMat);g.add(ring);const inner=new THREE.Mesh(new THREE.TorusGeometry(1.31,.07,6,36),frameMat);g.add(inner);for(const p of topology.nodes){const a=new THREE.Vector3(p.x,p.y,0),b=a.clone().multiplyScalar(.65);frame(a,b,.105)}}else{for(const [a,b] of topology.links){const A=new THREE.Vector3(...topology.centers[a]),B=new THREE.Vector3(...topology.centers[b]);for(const z of [-.18,.18]){const x=A.clone(),y=B.clone();x.z+=z;y.z+=z;frame(x,y,.09)} }for(const p of topology.nodes){const a=new THREE.Vector3(...topology.centers[p.group]),b=new THREE.Vector3(p.x,p.y,p.z);if(a.distanceTo(b)>.02)frame(a,b,.12)}}
  const basinGeo=new THREE.SphereGeometry(1,16,10),hoopGeo=new THREE.TorusGeometry(1,.08,6,24);
- for(const p of deck){const node=new THREE.Group();g.add(node);const radius=p.kind==="reservoir"?1.04:.78;node.position.set(p.x,Math.cos(p.angle)*radius,Math.sin(p.angle)*radius);node.rotation.x=p.angle;const motif=vocabulary[p.role];const base=box(node,0,0,0,.45,.16,.48,[84,108,112],true);base.castShadow=base.receiveShadow=true;
+ for(const p of topology.nodes){const node=new THREE.Group();g.add(node);node.position.set(p.x,p.y,p.z);if(topology.kind==='recurrent')node.rotation.z=p.angle-Math.PI/2;else node.rotation.x=p.angle;const motif=vocabulary[p.role];const base=box(node,0,0,0,.45,.16,.48,[84,108,112],true);base.castShadow=base.receiveShadow=true;
  if(p.kind==="reservoir"){const tank=new THREE.Mesh(basinGeo,material(motif.color));tank.position.y=.30;const size=.18+p.capacity*.078;tank.scale.set(size*1.3,size,size*.9);tank.castShadow=tank.receiveShadow=true;node.add(tank);const ring=new THREE.Mesh(hoopGeo,material([123,151,149]));ring.rotation.x=Math.PI/2;ring.position.y=.30;ring.scale.setScalar(size*1.18);node.add(ring);}
  else semanticMotif(node,motif,.48,3,2);
  by.set(p.id,node)}
  const flowMat=new THREE.MeshStandardMaterial({color:0x6b9698,metalness:.55,roughness:.42});const dotMat=new THREE.MeshBasicMaterial({color:0x9bdfc1,toneMapped:false});const up=new THREE.Vector3(0,1,0);
- for(const [a,b] of spec.edges){const A=by.get(a).position.clone(),B=by.get(b).position.clone(),M=A.clone().add(B).multiplyScalar(.5);M.y*=1.35;M.z*=1.35;M.x+=.10;const curve=new THREE.QuadraticBezierCurve3(A,M,B),line=new THREE.Mesh(new THREE.TubeGeometry(curve,10,.025,5,false),flowMat);g.add(line);const dot=new THREE.Mesh(geo,dotMat);dot.scale.set(.055,.055,.055);g.add(dot);arcs.push({curve,dot})}
+ for(const [a,b] of spec.edges){const A=by.get(a).position.clone(),B=by.get(b).position.clone(),M=A.clone().add(B).multiplyScalar(.5);if(topology.kind==='recurrent'){M.x*=1.12;M.y*=1.12;M.z+=.28}else{M.z+=.32;M.y+=.12}const curve=new THREE.QuadraticBezierCurve3(A,M,B),line=new THREE.Mesh(new THREE.TubeGeometry(curve,10,.025,5,false),flowMat);g.add(line);const dot=new THREE.Mesh(geo,dotMat);dot.scale.set(.055,.055,.055);g.add(dot);arcs.push({curve,dot})}
  g.traverse(o=>{if(o.isMesh&&!o.material.isMeshBasicMaterial){o.castShadow=true;o.receiveShadow=true}});
- const label=document.createElement("div");label.className="label";label.textContent=spec.title;const sub=document.createElement('span');sub.textContent='QUALITATIVE FLOW · ILLUSTRATIVE';label.append(sub);$("labels").append(label);
- return{root,label,arcs,by,spec}
+ const label=document.createElement("div");label.className="label";label.textContent=spec.title;const sub=document.createElement('span');sub.textContent=topology.kind.toUpperCase()+' · QUALITATIVE FLOW';label.append(sub);$("labels").append(label);
+ return{root,label,arcs,by,spec,topology}
 }
 function updateSpecimens(time){for(const vessel of specimens){const show=unifiedMode&&focus<0;vessel.root.visible=show;vessel.label.hidden=!show;if(!show)continue;const f=specimenFlux(vessel.spec,time);vessel.arcs.forEach((a,i)=>a.dot.position.copy(a.curve.getPoint(f[i].phase)));const p=vessel.root.position.clone();p.y-=1.65;p.project(camera);vessel.label.hidden=p.z>1||Math.abs(p.x)>.95||Math.abs(p.y)>.92;vessel.label.style.left=((p.x*.5+.5)*cv.clientWidth)+"px";vessel.label.style.top=((.5-p.y*.5)*cv.clientHeight)+"px"}}
 
@@ -426,7 +446,7 @@ for(let i=0;i<ship.drones.length;i++){const d=ship.drones[i],p=dronePose(v,i,t);
 ship.label.firstChild.nodeValue=sourceMode?sources[v].name:names[v];ship.label.querySelector("span").textContent=unifiedMode&&!!vesselHistories[v]?(sources[v].name+" · "+vesselHistories[v].evidence[phaseFor(v,historyPhase)].edition+" · ALLOCATOR REPLAY"):historyMode&&v===0?("HISTORY · "+historyEvidence[historyPhase].edition+" · "+historyEvidence[historyPhase].records.length+" ACTIVE"):deckMode&&v===0?("PERSISTENT DECK · "+["E02","E03","RETIREMENT TEST"][deckPhase]):revisionMode&&v===0?("E02 → E03 · "+(revisionTarget?"UPDATED":"PRIOR OCCUPANCY")):traceMode?("FOUNDRY REPLAY · "+traceAt(v,t).stage+" · "+traceAt(v,t).installed+"/30"):(sourceMode?"SOURCE SHAPE · SYNTHETIC MOTION · ":"")+st.filter(m=>m.a>.05).map(m=>m.role).join(" · ")||"resting";}
 updateFleet();updateInspection();controls.update();updateSpecimens(t);renderer.render(scene,camera);
 for(let ship of vessels){if(!ship.root.visible)continue;anchor.copy(ship.root.position);anchor.y-=1.6;anchor.project(camera);ship.label.hidden=anchor.z>1||anchor.x<-.95||anchor.x>.95||anchor.y<-.92||anchor.y>.92;ship.label.style.left=((anchor.x*.5+.5)*cv.clientWidth)+"px";ship.label.style.top=((.5-anchor.y*.5)*cv.clientHeight)+"px";}
-$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E25 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
+$("status").textContent=(unifiedMode?inspectionShot(inspectionTime).caption:"LOCAL")+" / T "+t.toFixed(1)+" / E26 / "+(window.PATINA_BUILD||"unverified").slice(0,8);
 }
 let frameDelta=0;
 function frame(now){updateShadows(now,last?now-last:0);frameDelta=last&&!paused?Math.min(.05,(now-last)/1000):0;t+=frameDelta;last=now;if(unifiedMode)historyPhase=fleetClock(t).phase;revisionMix+=Math.max(-.035,Math.min(.035,revisionTarget-revisionMix));render();requestAnimationFrame(frame)}requestAnimationFrame(frame);
@@ -438,5 +458,5 @@ $("semantic").onclick=()=>{semanticMode=!semanticMode;$("semantic").textContent=
 $("trace").onclick=()=>{traceMode=!traceMode;t=0;$("trace").textContent=traceMode?"Trace on":"Trace off"};
 $("source").onclick=()=>{sourceMode=!sourceMode;$("source").textContent=sourceMode?"Source on":"Source off"};
 $("pause").textContent=paused?"Play":"Pause";$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"Play":"Pause"};$("reset").onclick=()=>{t=0};$("mode").onclick=()=>{relations=!relations;$("mode").textContent=relations?"Relations on":"Relations off"};$("focus").onclick=()=>{focus=focus===2?-1:focus+1;$("focus").textContent=focus<0?"Fleet":names[focus];layout()};
-window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,scaleProfile,materialBiography,finishKey,shadowPolicy,shadowBounds,morphologyTransition,morphologyJobs,morphProgress,morphClock,serviceJob,assemblyStage,assemblyState,connectionProgress,carbonSpec,carbonDeck,compileSpec,carbonFlux,musicSpec,musicDeck,specimenFlux,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E25",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,specimenShadows:specimens.map(s=>{let cast=0,receive=0;s.root.traverse(o=>{if(o.isMesh){cast+=o.castShadow?1:0;receive+=o.receiveShadow?1:0}});return{title:s.spec.title,cast,receive}}),shadowEnabled:shadowState.enabled,shadowFrameAverage:shadowState.avg,shadowFrames,finishMaterials:finishMaterials.size,shaderPrograms:renderer.info.programs?.length||0,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
+window.Patina={state,graphs,morphology,sourceMorphology,sources,dronePose,trace,traceAt,sourceEdges,observedCalls,semanticRole,semanticSpec,continuity,revisionEvidence,allocateDeck,firstDeck,secondDeck,retiredDeck,historyEvidence,historyDecks,memoryMaterial,allocationWitness,unifiedActivity,transferEvidence,transferDecks,transferWitness,phaseFor,foundryEvidence,foundryDecks,foundryWitness,fleetRelations,fleetPositions,fleetClock,macroProfile,macroCell,taskAt,macroClusters,clusterArchitecture,clusterShape,architecturalNetwork,architectureNetworks,inspectionShot,scaleProfile,materialBiography,finishKey,shadowPolicy,shadowBounds,morphologyTransition,morphologyJobs,morphProgress,morphClock,serviceJob,assemblyStage,assemblyState,connectionProgress,carbonSpec,carbonDeck,compileSpec,carbonFlux,musicSpec,musicDeck,specimenFlux,compileTopology,setPaused:value=>{paused=!!value},inspect:()=>({edition:"E26",renderer:"three-webgl",build:window.PATINA_BUILD||"unverified",sourceMode,semanticMode,revisionMode,revisionTarget,revisionMix,deckMode,deckPhase,historyMode,historyPhase,unifiedMode,traceMode,t,inspectionTime,cameraManual,paused,focus,relations,droneCount:9,specimenShadows:specimens.map(s=>{let cast=0,receive=0;s.root.traverse(o=>{if(o.isMesh){cast+=o.castShadow?1:0;receive+=o.receiveShadow?1:0}});return{title:s.spec.title,topology:s.topology.kind,cast,receive}}),shadowEnabled:shadowState.enabled,shadowFrameAverage:shadowState.avg,shadowFrames,finishMaterials:finishMaterials.size,shaderPrograms:renderer.info.programs?.length||0,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,vessels:names.map((_,i)=>state(i,t))})};
 }catch(e){$("error").textContent="Patina runtime initialization failed: "+e.message;console.error(e)}
