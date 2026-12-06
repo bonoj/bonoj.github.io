@@ -1,15 +1,21 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Patina · Exordium Material Foundry</title><style>
-*{box-sizing:border-box}body{margin:0;background:#070e13;color:#d7e2e0;font:14px system-ui}header{position:absolute;top:0;left:0;padding:20px;z-index:1;pointer-events:none}h1{font-size:clamp(22px,4vw,36px);font-weight:400;letter-spacing:.08em;margin:0 0 6px}small{color:#91abae;letter-spacing:.16em}canvas{display:block;width:100vw;height:100dvh;touch-action:none}footer{position:absolute;bottom:0;left:0;right:0;padding:14px 20px;color:#91abae;pointer-events:none;font-size:11px;letter-spacing:.09em;white-space:pre-line;line-height:1.65}
-</style></head><body><header><small>EXORDIUM / PATINA P04</small><h1 id="title">Material Foundry</h1><div id="meta">Loading scene…</div></header><canvas id="view"></canvas><footer id="status">DRAG TO ORBIT · PINCH TO ZOOM</footer><script type="module">
-import * as THREE from 'https://esm.sh/three@0.170.0';
-import {OrbitControls} from 'https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js';
-import {compileArtifact} from '../../patina/portable/compiler.mjs';
-const status=document.getElementById('status');
+*{box-sizing:border-box}body{margin:0;background:#070e13;color:#d7e2e0;font:14px system-ui}header{position:absolute;top:0;left:0;padding:20px;z-index:1;pointer-events:none}h1{font-size:clamp(22px,4vw,36px);font-weight:400;letter-spacing:.08em;margin:0 0 6px}small{color:#91abae;letter-spacing:.16em}canvas{display:block;width:100vw;height:100vh;height:100dvh;touch-action:none}footer{position:absolute;bottom:0;left:0;right:0;padding:14px 20px;color:#91abae;pointer-events:none;font-size:11px;letter-spacing:.09em;white-space:pre-line;line-height:1.65}
+</style></head><body><header><small>EXORDIUM / PATINA P04R1</small><h1 id="title">Material Foundry</h1><div id="meta">Loading scene…</div></header><canvas id="view"></canvas><footer id="status">DRAG TO ORBIT · PINCH TO ZOOM</footer><script type="module">
+const status=document.getElementById('status'),meta=document.getElementById('meta');
+let phase='module imports',failed=false,firstFrame=false;
+const fail=e=>{failed=true;meta.textContent='P04R1 · '+phase+' FAILED';status.textContent=String(e?.message||e);console.error(e)};
+window.addEventListener('error',e=>fail(e.error||e.message));
+window.addEventListener('unhandledrejection',e=>fail(e.reason));
 try{
+const [THREE,{OrbitControls},{compileArtifact}]=await Promise.all([import('https://esm.sh/three@0.170.0'),import('https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js'),import('../../patina/portable/compiler.mjs')]);
+phase='specimen and replay';meta.textContent=phase;
 const spec=await fetch('./specimen.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('specimen '+r.status);return r.json()});const ir=compileArtifact(spec);const replay=await fetch('./embodied.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('replay '+r.status);return r.json()});
 document.getElementById('title').textContent=ir.title;document.getElementById('meta').textContent=ir.kind.toUpperCase()+' · '+ir.nodes.length+' ENTITIES · '+ir.edges.length+' RELATIONS';
-const cv=document.getElementById('view'),renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+if(!Array.isArray(replay.frames)||replay.frames.length!==426||!replay.frames.every((f,i)=>f.tick===2*i&&f.ships?.length===3&&f.workers?.length===15&&f.workers.every((w,j)=>w.id===j&&Number.isFinite(w.x)&&Number.isFinite(w.y))))throw Error('Invalid replay contract');
+phase='WebGL renderer';meta.textContent=phase;
+const cv=document.getElementById('view');cv.addEventListener('webglcontextlost',e=>{e.preventDefault();phase='WebGL context';fail('context lost')});const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+phase='scene construction';meta.textContent=phase;
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x070e13);const camera=new THREE.PerspectiveCamera(42,1,.1,100);camera.position.set(10,9,15);
 const controls=new OrbitControls(camera,cv);controls.enableDamping=true;controls.enablePan=false;controls.autoRotate=!matchMedia('(prefers-reduced-motion: reduce)').matches;controls.autoRotateSpeed=.45;controls.minDistance=4;controls.maxDistance=38;
 scene.add(new THREE.HemisphereLight(0xbce5ff,0x4d392e,.35));const key=new THREE.DirectionalLight(0xffe5bb,3.4);key.position.set(5,8,7);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-11,right:11,top:11,bottom:-11,near:.1,far:30});key.shadow.normalBias=.02;scene.add(key,key.target);const rim=new THREE.DirectionalLight(0x87cfff,.8);rim.position.set(-5,-1,-6);scene.add(rim);
@@ -38,10 +44,10 @@ for(let bay=0;bay<3;bay++){const z=(210+190*bay-400)*scale;const station=new THR
 for(let i=0;i<15;i++){const g=new THREE.Group();group.add(g);part(g,boxGeo,steel,0,0,0,.20,.075,.13);part(g,boxGeo,gold,0,.055,0,.12,.055,.11);part(g,boxGeo,lamp,.09,0,0,.035,.035,.07);const cargo=part(g,boxGeo,cargoMat,-.14,0,0,.115,.10,.11);craft.push({g,cargo})}
 for(let i=0;i<72;i++){const x=-4.8+(i%6)*.29,z=-2.5+Math.floor(i/6)*.41;const m=part(group,boxGeo,steel,x,-.17,z,.23,.25,.32);bank.push(m)}
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;controls.autoRotate=!reduced;let start=performance.now();const frames=replay.frames;
-function resize(){const w=cv.clientWidth,h=cv.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/Math.max(1,h);camera.updateProjectionMatrix()}addEventListener('resize',resize);resize();
-function frame(now){const t=reduced?140:((now-start)/1000*22)%850,index=Math.min(frames.length-1,Math.floor(t/2)),f=frames[index],next=frames[Math.min(index+1,frames.length-1)],mix=t/2-index;for(let bay=0;bay<3;bay++){const s=f.ships[bay],p=bayParts[bay];p.ship.visible=s.active;p.ship.position.x=s.depart>=0?Math.max(0,(t-s.depart)/125)*6:0;const occupied=new Set(s.parts);p.modules.forEach((m,i)=>m.visible=occupied.has(i))}
+function resize(){const w=Math.max(1,cv.clientWidth||innerWidth),h=Math.max(1,cv.clientHeight||innerHeight);renderer.setSize(w,h,false);camera.aspect=w/Math.max(1,h);camera.updateProjectionMatrix()}addEventListener('resize',resize);resize();
+function frame(now){if(failed)return;try{phase='frame rendering';const t=reduced?140:((now-start)/1000*22)%850,index=Math.min(frames.length-1,Math.floor(t/2)),f=frames[index],next=frames[Math.min(index+1,frames.length-1)],mix=t/2-index;for(let bay=0;bay<3;bay++){const s=f.ships[bay],p=bayParts[bay];p.ship.visible=s.active;p.ship.position.x=s.depart>=0?Math.max(0,(t-s.depart)/125)*6:0;const occupied=new Set(s.parts);p.modules.forEach((m,i)=>m.visible=occupied.has(i))}
  for(const w of f.workers){const p=craft[w.id],n=next.workers[w.id],pos=world(w.x+(n.x-w.x)*mix,w.y+(n.y-w.y)*mix);pos.y=.24;const d=world(n.x,n.y).sub(world(w.x,w.y));p.g.position.copy(pos);if(d.lengthSq()>1e-8)p.g.rotation.y=-Math.atan2(d.z,d.x);p.cargo.visible=!!w.cargo}
- bank.forEach((m,i)=>m.visible=i<Math.ceil(f.stock/10));status.textContent='RECORDED SEED 1 · TICK '+f.tick+' / 850 · STOCK '+f.stock+' · TRANSIT '+f.carried+' · INSTALLED '+f.installed+' · EXPORTED '+f.exported+' · 1 MODULE = 1 INSTALLED PART';controls.update();renderer.render(scene,camera);requestAnimationFrame(frame)}requestAnimationFrame(frame);
+ bank.forEach((m,i)=>m.visible=i<Math.ceil(f.stock/10));status.textContent='RECORDED SEED 1 · TICK '+f.tick+' / 850 · STOCK '+f.stock+' · TRANSIT '+f.carried+' · INSTALLED '+f.installed+' · EXPORTED '+f.exported+' · 1 MODULE = 1 INSTALLED PART';controls.update();renderer.render(scene,camera);if(!firstFrame){firstFrame=true;meta.textContent='P04R1 · RENDERED · '+ir.nodes.length+' ENTITIES · '+ir.edges.length+' RELATIONS';window.PatinaRuntime={build:'P04R1',firstFrame:true,drawCalls:renderer.info.render.calls,width:cv.width,height:cv.height}}requestAnimationFrame(frame)}catch(e){fail(e)}}frame(performance.now());
 window.PatinaPortable={ir,spec,replay};
-}catch(e){status.textContent='INITIALIZATION FAILED: '+e.message;console.error(e)}
+}catch(e){fail(e)}
 </script></body></html>
