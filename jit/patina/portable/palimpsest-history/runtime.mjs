@@ -1,0 +1,41 @@
+const plans=[
+{name:'ACCRETION',events:[{id:'core',at:0,kind:'birth'},{id:'left',at:5,kind:'attach'},{id:'right',at:12,kind:'attach'},{id:'bridge',at:19,kind:'attach'},{id:'jacket',at:26,kind:'repair'},{id:'crown',at:33,kind:'attach'}],service:['core','left','right'],history:['bridge','jacket','crown']},
+{name:'SUBTRACTION',events:[{id:'core',at:0,kind:'birth'},{id:'left',at:0,kind:'attach'},{id:'right',at:0,kind:'attach'},{id:'outer',at:0,kind:'attach'},{id:'outer',at:7,kind:'retire'},{id:'fold',at:13,kind:'repose'},{id:'seal',at:21,kind:'repair'},{id:'bypass',at:29,kind:'attach'}],service:['core','left','right'],history:['outer','fold','seal','bypass']}];
+function ease(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)}
+function phase(t,at,d=5){return ease((t-at)/d)}
+function state(t){return {growL:phase(t,5),growR:phase(t,12),bridge:phase(t,19),jacket:phase(t,26),crown:phase(t,33),retire:phase(t,7),fold:phase(t,13,8),seal:phase(t,21),bypass:phase(t,29),age:phase(t,38,10)}}
+const status=document.querySelector('#status');
+try{
+const [T,{OrbitControls}]=await Promise.all([import('https://esm.sh/three@0.170.0'),import('https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js')]);
+const cv=document.querySelector('canvas'),r=new T.WebGLRenderer({canvas:cv,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,1.5));r.toneMapping=T.ACESFilmicToneMapping;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
+const scene=new T.Scene();scene.background=new T.Color(0x081116);const cam=new T.PerspectiveCamera(40,1,.1,100),ctrl=new OrbitControls(cam,cv);ctrl.enableDamping=true;ctrl.minDistance=2;ctrl.maxDistance=18;
+scene.add(new T.HemisphereLight(0xc0dfed,0x493326,1));const key=new T.DirectionalLight(0xffdfb3,3.6);key.position.set(4,8,12);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-3,right:3,top:3,bottom:-3,far:25});scene.add(key);const rim=new T.DirectionalLight(0x83c3de,2);rim.position.set(-7,2,-6);scene.add(rim);
+const metal=(c,rough=.45)=>new T.MeshStandardMaterial({color:c,metalness:.72,roughness:rough});
+const steel=metal(0x52686d),brass=metal(0xb6a47d),dark=metal(0x223139,.7),ceramic=metal(0xbfc4b1,.38),lamp=new T.MeshBasicMaterial({color:0x8fe5c8});
+const box=new T.BoxGeometry(1,1,1),sphere=new T.SphereGeometry(1,24,16),torus=new T.TorusGeometry(1,.055,8,40),cyl=new T.CylinderGeometry(1,1,1,12);
+const oxide=metal(0x80533a,.83),old=metal(0x6f6850,.68),newer=metal(0xc4c9b8,.42),glass=metal(0x3a7774,.27);
+const worlds=[new T.Group(),new T.Group()];worlds.forEach(g=>scene.add(g));const animated=[];
+function mesh(g,geo,mat,p,s){const o=new T.Mesh(geo,mat);o.position.set(...p);o.scale.set(...s);o.castShadow=o.receiveShadow=!mat.isMeshBasicMaterial;g.add(o);return o}
+function ring(g,p,rad,mat=brass){const o=mesh(g,torus,mat,p,[rad,rad,rad]);o.rotation.y=Math.PI/2;return o}
+function group(g,id,p=[0,0,0]){const o=new T.Group();o.name=id;o.position.set(...p);g.add(o);return o}
+function bar(g,p,q,width,mat){const a=new T.Vector3(...p),b=new T.Vector3(...q),d=b.clone().sub(a);const o=mesh(g,cyl,mat,a.clone().add(b).multiplyScalar(.5).toArray(),[width,d.length(),width]);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());return o}
+function pipe(g,p,q,arch,mat,flow=true){const a=new T.Vector3(...p),b=new T.Vector3(...q),m=a.clone().lerp(b,.5);m.y+=arch;m.z+=.28;const path=new T.QuadraticBezierCurve3(a,m,b);mesh(g,new T.TubeGeometry(path,24,.065,8,false),mat,[0,0,0],[1,1,1]);if(flow){for(let i=0;i<3;i++){const bead=mesh(g,sphere,lamp,[0,0,0],[.045,.045,.045]);animated.push({bead,path,offset:i/3});}}return path}
+function core(g,style){const c=group(g,'core');mesh(c,sphere,style?old:dark,[0,0,0],[.58,.62,.56]);for(let j=0;j<7;j++){const x=(j-3)*.15,rad=.63*Math.sqrt(1-((j-3)/4)**2);ring(c,[x,0,0],rad,brass);for(let k=0;k<6;k++){const a=k*Math.PI/3+j*.22,o=mesh(c,box,k%2?steel:ceramic,[x,Math.cos(a)*rad,Math.sin(a)*rad],[.10,.07,.12]);o.rotation.x=a;}}mesh(c,sphere,lamp,[0,0,.64],[.10,.10,.10]);return c}
+function exchange(g,id,side,mat){const a=group(g,id);mesh(a,sphere,mat,[0,0,0],[.34,.45,.36]);ring(a,[0,0,0],.46);ring(a,[side*.24,0,0],.28);for(let j=0;j<8;j++){const q=j*Math.PI/4,o=mesh(a,box,j%2?brass:ceramic,[0,Math.cos(q)*.41,Math.sin(q)*.41],[.43,.09,.10]);o.rotation.x=q;}mesh(a,cyl,steel,[side*.43,0,0],[.18,.27,.18]).rotation.z=Math.PI/2;return a}
+function grow(o,x){o.visible=x>.001;o.scale.setScalar(Math.max(.001,x))}
+const A=worlds[0],B=worlds[1];core(A,0);core(B,1);
+const al=exchange(A,'left',-1,old),ar=exchange(A,'right',1,newer),bl=exchange(B,'left',-1,old),br=exchange(B,'right',1,old);bl.position.x=-1.12;br.position.x=1.12;
+const aroute=group(A,'left-link'),broute=group(A,'right-link');pipe(aroute,[0,0,0],[-1.1,0,0],.68,brass);pipe(broute,[0,0,0],[1.1,0,0],-.68,brass);
+const bridge=group(A,'inherited-bridge');for(let i=0;i<5;i++){const x=-.9+i*.45;bar(bridge,[x,.5,-.5],[x,.92,.35],.045,brass);}bar(bridge,[-1.1,.82,0],[1.1,.82,0],.09,steel);
+const jacket=group(A,'repair-jacket');for(let i=0;i<7;i++){const q=-1.5+i*.42,o=mesh(jacket,box,newer,[-.57,Math.cos(q)*.72,Math.sin(q)*.72],[.58,.13,.25]);o.rotation.x=q;}
+const crown=group(A,'late-crown');for(let i=0;i<5;i++){const x=(i-2)*.2;ring(crown,[x,.97,0],.24-i*.018,brass);mesh(crown,sphere,glass,[x,.97,0],[.10,.16,.16]);}bar(crown,[-.5,.97,0],[.5,.97,0],.06,steel);
+const outer=group(B,'former-frame');for(const sign of [-1,1]){bar(outer,[sign*1.1,0,0],[sign*1.95,0,0],.11,old);ring(outer,[sign*1.95,0,0],.61,old);for(let j=0;j<8;j++){const q=j*Math.PI/4;bar(outer,[sign*1.13,Math.cos(q)*.38,Math.sin(q)*.38],[sign*1.95,Math.cos(q)*.61,Math.sin(q)*.61],.065,brass);}}
+const arms=[];for(const sign of [-1,1]){const g=group(B,'folded-frame-'+sign,[sign*1.12,0,0]);bar(g,[0,0,0],[sign*.83,0,0],.085,oxide);ring(g,[sign*.83,0,0],.38,oxide);for(let j=0;j<4;j++){const q=j*Math.PI/2;bar(g,[0,Math.cos(q)*.2,Math.sin(q)*.2],[sign*.83,Math.cos(q)*.38,Math.sin(q)*.38],.05,old);}arms.push({g,sign});}
+const seals=group(B,'sealed-sockets');for(const sign of [-1,1]){ring(seals,[sign*1.52,0,0],.28,oxide);mesh(seals,cyl,newer,[sign*1.52,0,0],[.22,.10,.22]).rotation.z=Math.PI/2;}
+const bypass=group(B,'adapted-bypass');pipe(bypass,[-1.12,0,0],[1.12,0,0],-1.0,brass);for(let j=0;j<7;j++){const x=(j-3)*.25;mesh(bypass,box,j%2?old:ceramic,[x,-.77,.20],[.15,.12,.22]);}
+pipe(B,[0,0,0],[-1.12,0,0],.68,old);pipe(B,[0,0,0],[1.12,0,0],-.68,old);
+function pose(t){const s=state(t);grow(al,s.growL);al.position.set(-1.12-(1-s.growL)*.75,(1-s.growL)*.45,0);grow(ar,s.growR);ar.position.set(1.12+(1-s.growR)*.75,-(1-s.growR)*.45,0);grow(aroute,s.growL);grow(broute,s.growR);grow(bridge,s.bridge);grow(jacket,s.jacket);grow(crown,s.crown);grow(outer,1-s.retire);for(const {g,sign} of arms){grow(g,s.retire);g.rotation.z=-sign*s.fold*1.9;g.rotation.y=sign*s.fold*.45;}grow(seals,s.seal);grow(bypass,s.bypass);return s;}
+function layout(){const w=Math.max(1,cv.clientWidth),h=Math.max(1,cv.clientHeight),wide=w>=h;worlds[0].position.set(wide?-2.35:0,wide?0:1.65,0);worlds[1].position.set(wide?2.35:0,wide?0:-1.65,0);r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();cam.position.set(0,.9,Math.max(wide?8:10,wide?13/cam.aspect:6/cam.aspect));ctrl.target.set(0,0,0);ctrl.update();}layout();addEventListener('resize',layout);Object.assign(key.shadow.camera,{left:-7,right:7,top:7,bottom:-7});key.shadow.camera.updateProjectionMatrix();
+const start=performance.now(),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let first=true,current;
+function frame(now){const t=reduced?60:(now-start)/1000;current=pose(t);for(const x of animated)x.bead.position.copy(x.path.getPoint((t*.24+x.offset)%1));worlds.forEach(g=>{g.rotation.y=.45*Math.sin(t*.15);g.rotation.x=.12;});ctrl.update();r.render(scene,cam);status.textContent='A01b · '+window.PATINA_PALIMPSEST_HISTORY_BUILD.slice(0,8)+' · '+(t<38?'HISTORIES UNFOLDING': 'CONVERGENT SERVICE');if(first){first=false;window.PatinaPalimpsestHistory={build:window.PATINA_PALIMPSEST_HISTORY_BUILD,firstFrame:true,inspect:()=>({current,plans,drawCalls:r.info.render.calls})};}requestAnimationFrame(frame);}frame(performance.now());
+}catch(e){status.textContent='BOOT FAILED: '+e.message;console.error(e);}
