@@ -1,0 +1,84 @@
+{
+  "title": "EXORDIUM · MATERIAL FOUNDRY",
+  "provenance": "Public JIT Exordium foundry.js blob b3623795d76952c8983fec4df4412caa88202ec7; authored abstraction of its finite-material ledger and actual stage quotas, with independently captured seed 1 replay.",
+  "nodes": [
+    {
+      "id": "stock",
+      "role": "material",
+      "kind": "reservoir",
+      "capacity": 5
+    },
+    {
+      "id": "courier",
+      "role": "coordinate",
+      "kind": "process",
+      "capacity": 2
+    },
+    {
+      "id": "keel",
+      "role": "construct",
+      "kind": "process",
+      "capacity": 2
+    },
+    {
+      "id": "frame",
+      "role": "construct",
+      "kind": "process",
+      "capacity": 4
+    },
+    {
+      "id": "systems",
+      "role": "transform",
+      "kind": "process",
+      "capacity": 3
+    },
+    {
+      "id": "hull",
+      "role": "construct",
+      "kind": "process",
+      "capacity": 4
+    },
+    {
+      "id": "integration",
+      "role": "constraint",
+      "kind": "process",
+      "capacity": 2
+    },
+    {
+      "id": "exported",
+      "role": "material",
+      "kind": "reservoir",
+      "capacity": 5
+    }
+  ],
+  "edges": [
+    [
+      "stock",
+      "courier"
+    ],
+    [
+      "courier",
+      "keel"
+    ],
+    [
+      "keel",
+      "frame"
+    ],
+    [
+      "frame",
+      "systems"
+    ],
+    [
+      "systems",
+      "hull"
+    ],
+    [
+      "hull",
+      "integration"
+    ],
+    [
+      "integration",
+      "exported"
+    ]
+  ]
+}
