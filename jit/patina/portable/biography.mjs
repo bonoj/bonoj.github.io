@@ -1,1 +1,1 @@
-// cumulative biography
+export function accumulateBiography(frames,observe){const totals=new Map(),out=[];let last=null;for(const f of frames){const events=observe(last,f);for(const [id,channel,amount] of events){if(!Number.isFinite(amount)||amount<0)throw Error("invalid history increment");const record=totals.get(id)||{};record[channel]=(record[channel]||0)+amount;totals.set(id,record)}out.push(Object.fromEntries([...totals].map(([id,v])=>[id,{...v}])));last=f}return out}
