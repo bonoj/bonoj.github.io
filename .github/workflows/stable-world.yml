@@ -115,6 +115,13 @@ jobs:
               target=assets/('runtime.'+deployed_sha+'.mjs')
               shutil.copyfile(vestigial/'runtime.mjs',target)
               (vestigial/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
+          palimpsest=patina/'portable/palimpsest'
+          if (palimpsest/'runtime.mjs').is_file():
+              assets=palimpsest/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(palimpsest/'runtime.mjs',target)
+              (palimpsest/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           for folder in ('arcana','athanor','codex'):
               shutil.copytree(source/folder,site/folder)
           for filename in ('index.html','favicon.svg'):
@@ -160,6 +167,7 @@ jobs:
           if test -f site/jit/patina/portable/reliquaries/runtime.mjs; then node --check site/jit/patina/portable/reliquaries/runtime.mjs; fi
           if test -f site/jit/patina/portable/metamorphosis/runtime.mjs; then node --check site/jit/patina/portable/metamorphosis/runtime.mjs; fi
           if test -f site/jit/patina/portable/vestigial/runtime.mjs; then node --check site/jit/patina/portable/vestigial/runtime.mjs; fi
+          if test -f site/jit/patina/portable/palimpsest/runtime.mjs; then node --check site/jit/patina/portable/palimpsest/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -247,6 +255,18 @@ jobs:
                       assert fetch(meta['asset'])==(vestigial/'runtime.mjs').read_bytes()
                       assert fetch('index.html')==(vestigial/'index.html').read_bytes()
                       print('VESTIGIAL PUBLIC RELEASE VERIFIED',expected)
+                  palimpsest=pathlib.Path('site/jit/patina/portable/palimpsest')
+                  if (palimpsest/'runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/portable/palimpsest/'
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch(path):
+                          req=urllib.request.Request(base+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as r:return r.read()
+                      meta=json.loads(fetch('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/runtime.'+expected+'.mjs'}
+                      assert fetch(meta['asset'])==(palimpsest/'runtime.mjs').read_bytes()
+                      assert fetch('index.html')==(palimpsest/'index.html').read_bytes()
+                      print('PALIMPSEST PUBLIC RELEASE VERIFIED',expected)
                   # Validate immutable assets as well as the entry document.
                   with urllib.request.urlopen('https://bonoj.github.io/athanor/compose.js?v='+sha,timeout=15) as r: module=r.read().decode()
                   assert len(module)>100 and 'import' in module
