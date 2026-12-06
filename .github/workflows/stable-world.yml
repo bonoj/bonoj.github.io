@@ -255,6 +255,13 @@ jobs:
               target=assets/('runtime.'+deployed_sha+'.mjs')
               shutil.copyfile(hexaptych/'runtime.mjs',target)
               (hexaptych/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
+          exordium_vessel=patina/'portable/exordium-vessel'
+          if (exordium_vessel/'runtime.mjs').is_file():
+              assets=exordium_vessel/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(exordium_vessel/'runtime.mjs',target)
+              (exordium_vessel/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           fossils=patina/'portable/fossils'
           if (fossils/'runtime.mjs').is_file():
               assets=fossils/'assets'
@@ -328,6 +335,7 @@ jobs:
           if test -f site/jit/patina/portable/reborn/runtime.mjs; then node --check site/jit/patina/portable/reborn/runtime.mjs; fi
           if test -f site/jit/patina/portable/shrine/runtime.mjs; then node --check site/jit/patina/portable/shrine/runtime.mjs; fi
           if test -f site/jit/patina/portable/hexaptych/runtime.mjs; then node --check site/jit/patina/portable/hexaptych/runtime.mjs; fi
+          if test -f site/jit/patina/portable/exordium-vessel/runtime.mjs; then node --check site/jit/patina/portable/exordium-vessel/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -655,6 +663,18 @@ jobs:
                       assert fetch(meta['asset'])==(hexaptych/'runtime.mjs').read_bytes()
                       assert fetch('index.html')==(hexaptych/'index.html').read_bytes()
                       print('HEXAPTYCH PUBLIC RELEASE VERIFIED',expected)
+                  exordium_vessel=pathlib.Path('site/jit/patina/portable/exordium-vessel')
+                  if (exordium_vessel/'runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/portable/exordium-vessel/'
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch(path):
+                          req=urllib.request.Request(base+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as r:return r.read()
+                      meta=json.loads(fetch('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/runtime.'+expected+'.mjs'}
+                      assert fetch(meta['asset'])==(exordium_vessel/'runtime.mjs').read_bytes()
+                      assert fetch('index.html')==(exordium_vessel/'index.html').read_bytes()
+                      print('EXORDIUM_VESSEL PUBLIC RELEASE VERIFIED',expected)
                   fossils=pathlib.Path('site/jit/patina/portable/fossils')
                   if (fossils/'runtime.mjs').is_file():
                       base='https://bonoj.github.io/jit/patina/portable/fossils/'
