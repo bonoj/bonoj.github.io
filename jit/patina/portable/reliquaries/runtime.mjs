@@ -8,7 +8,7 @@ scene.add(new T.HemisphereLight(0xc0dfed,0x493326,1.0));const key=new T.Directio
 const metal=(c,rough=.45)=>new T.MeshStandardMaterial({color:c,metalness:.72,roughness:rough});
 const steel=metal(0x52686d),brass=metal(0xb6a47d),dark=metal(0x223139,.7),scar=metal(0x8b4d33,.78),ceramic=metal(0xbfc4b1,.38);
 const box=new T.BoxGeometry(1,1,1),sphere=new T.SphereGeometry(1,20,12),torus=new T.TorusGeometry(1,.055,6,32),cyl=new T.CylinderGeometry(1,1,1,12);
-const anim=[],groups=[],counts=[];
+const anim=[],groups=[],counts=[];const TARGET=84;
 function mesh(g,geo,mat,p,s){const o=new T.Mesh(geo,mat);o.position.set(...p);o.scale.set(...s);o.castShadow=o.receiveShadow=!mat.isMeshBasicMaterial;g.add(o);return o;}
 function ring(g,p,a,b,mat=brass){const o=mesh(g,torus,mat,p,[a,b,a]);o.rotation.y=Math.PI/2;return o;}
 function build(s){
@@ -19,14 +19,19 @@ for(const n of s.nodes){const p=n.p,ret=history.get(n.id),m=ret==='retired'?scar
 if(n.role==='chamber'){const size=s.nodes.filter(x=>x.role==='chamber').length>1?.64:1;add(sphere,dark,p,[.63*size,.62,.55]);for(let j=0;j<5;j++){const x=p[0]+(j-2)*.21*size,rad=.61*Math.sqrt(1-((j-2)/3)**2);ring(g,[x,0,0],rad,rad,brass);budget++;} }
 if(n.role==='exchange'){add(sphere,m,p,[.32,.43,.36]);ring(g,p,.46,.46);budget++;for(let j=0;j<4;j++){const a=j*Math.PI/2;add(box,brass,[p[0],Math.cos(a)*.38,Math.sin(a)*.38],[.43,.09,.09]);}}
 if(n.role==='port'){add(cyl,m,p,[.16,.25,.16]).rotation.z=Math.PI/2;ring(g,p,.23,.23,ret?scar:brass);budget++;}
-if(n.role==='reserve'){const lamp=new T.MeshBasicMaterial({color:0x8fe5c8});add(sphere,lamp,p,[.14,.14,.14]);anim.push({lamp,rate:.6,phase:p[0]});}
+if(n.role==='reserve'){const lamp=new T.MeshBasicMaterial({color:0x8fe5c8});add(sphere,lamp,[p[0],p[1],p[2]+(n.id==='reserve'?.61:.29)],[.095,.095,.095]);anim.push({lamp,rate:.6,phase:p[0]});}
 if(n.role==='spine'||n.role==='keel'){add(box,m,p,[1.9,.12,.14]);for(let j=0;j<5;j++)add(box,brass,[(j-2)*.32,p[1],0],[.09,.2,.26]);}
 }
-for(let j=0;j<8;j++){const a=j*Math.PI/4;const o=add(box,j%2?steel:ceramic,[0,Math.cos(a)*.64,Math.sin(a)*.64],[.6+s.enclosure*.75,.045+s.enclosure*.12,.13+s.enclosure*.28]);o.rotation.x=a;}
+for(let j=0;j<8;j++){const a=j*Math.PI/4;const radius=.65+s.enclosure*.12;const o=add(box,j%2?steel:ceramic,[0,Math.cos(a)*radius,Math.sin(a)*radius],[.55+s.enclosure*1.05,.045+s.enclosure*.12,.08+s.enclosure*.49]);o.rotation.x=a;}
 for(const [a,b,w] of s.edges){const p=new T.Vector3(...by.get(a).p),q=new T.Vector3(...by.get(b).p);if(p.distanceTo(q)<.05)continue;const mid=p.clone().lerp(q,.5);mid.z+=.22+w*.09;mid.y+=.12*w;const path=new T.QuadraticBezierCurve3(p,mid,q);add(new T.TubeGeometry(path,12,.022+w*.012,6,false),brass,[0,0,0],[1,1,1]);const lamp=new T.MeshBasicMaterial({color:0x9be9cd}),dot=add(sphere,lamp,[0,0,0],[.035,.035,.035]);anim.push({dot,path,rate:.15+w*.1,phase:anim.length*.17});}
 if(s.nested){for(const side of [-1,1])for(let j=0;j<3;j++){ring(g,[side*(1.05+(j-1)*.13),0,0],.27,.27);budget++;}}
 if(s.history.length){for(const h of s.history){const p=by.get(h.id).p;add(box,scar,[p[0],p[1]+.18,p[2]+.12],[.23,.05,.28]);}}
-counts.push(budget);return g;}
+// Allocate the same visible mesh budget across inherited sites, favoring the active exchange with greatest weighted degree.
+const degree=id=>s.edges.reduce((v,e)=>v+(e[0]===id||e[1]===id?e[2]:0),0);
+const sites=s.nodes.filter(n=>n.role==='exchange'||n.role==='chamber').sort((a,b)=>degree(b.id)-degree(a.id)||a.id.localeCompare(b.id));
+const remaining=TARGET-budget;if(remaining<0)throw Error('expressive budget exceeded');
+for(let j=0;j<remaining;j++){const n=sites[j%sites.length],k=Math.floor(j/sites.length),angle=k*2.399963229728653,rad=n.role==='chamber'?.68:.48;const p=[n.p[0]+((k%3)-1)*.16,n.p[1]+Math.cos(angle)*rad,n.p[2]+Math.sin(angle)*rad];const o=add(box,k%3===0?ceramic:brass,p,[.13,.05,.10]);o.rotation.x=angle;}
+if(budget!==TARGET)throw Error('budget mismatch');counts.push(budget);return g;}
 for(const s of specimens)groups.push(build(s));
 const labels=document.querySelector('#labels');function layout(){const w=Math.max(1,cv.clientWidth),h=Math.max(1,cv.clientHeight),wide=w>=h,cols=wide?3:2,rows=wide?2:3;groups.forEach((g,i)=>g.position.set((i%cols-(cols-1)/2)*3.8,((rows-1)/2-Math.floor(i/cols))*2.8,0));r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();const v=Math.tan(T.MathUtils.degToRad(cam.fov/2));cam.position.set(0,1.2,Math.max((rows*2.8+1.6)/(2*v),(cols*3.8+1)/(2*v*cam.aspect)));ctrl.target.set(0,0,0);ctrl.update();}
 layout();addEventListener('resize',layout);const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,start=performance.now();let first=true;const tmp=new T.Vector3();
