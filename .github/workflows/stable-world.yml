@@ -164,6 +164,13 @@ jobs:
               target=assets/('runtime.'+deployed_sha+'.mjs')
               shutil.copyfile(abiogenesis/'runtime.mjs',target)
               (abiogenesis/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
+          speciation=patina/'portable/speciation'
+          if (speciation/'runtime.mjs').is_file():
+              assets=speciation/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(speciation/'runtime.mjs',target)
+              (speciation/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           fossils=patina/'portable/fossils'
           if (fossils/'runtime.mjs').is_file():
               assets=fossils/'assets'
@@ -224,6 +231,7 @@ jobs:
           if test -f site/jit/patina/portable/terrarium/runtime.mjs; then node --check site/jit/patina/portable/terrarium/runtime.mjs; fi
           if test -f site/jit/patina/portable/fossils/runtime.mjs; then node --check site/jit/patina/portable/fossils/runtime.mjs; fi
           if test -f site/jit/patina/portable/abiogenesis/runtime.mjs; then node --check site/jit/patina/portable/abiogenesis/runtime.mjs; fi
+          if test -f site/jit/patina/portable/speciation/runtime.mjs; then node --check site/jit/patina/portable/speciation/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -395,6 +403,18 @@ jobs:
                       assert fetch(meta['asset'])==(abiogenesis/'runtime.mjs').read_bytes()
                       assert fetch('index.html')==(abiogenesis/'index.html').read_bytes()
                       print('ABIOGENESIS PUBLIC RELEASE VERIFIED',expected)
+                  speciation=pathlib.Path('site/jit/patina/portable/speciation')
+                  if (speciation/'runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/portable/speciation/'
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch(path):
+                          req=urllib.request.Request(base+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as r:return r.read()
+                      meta=json.loads(fetch('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/runtime.'+expected+'.mjs'}
+                      assert fetch(meta['asset'])==(speciation/'runtime.mjs').read_bytes()
+                      assert fetch('index.html')==(speciation/'index.html').read_bytes()
+                      print('SPECIATION PUBLIC RELEASE VERIFIED',expected)
                   fossils=pathlib.Path('site/jit/patina/portable/fossils')
                   if (fossils/'runtime.mjs').is_file():
                       base='https://bonoj.github.io/jit/patina/portable/fossils/'
