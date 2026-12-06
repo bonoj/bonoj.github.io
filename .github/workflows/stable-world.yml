@@ -147,10 +147,12 @@ jobs:
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          name: github-pages
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify public root
         env:
           SOURCE_SHA: f39cda62551ad4b7fbef2f9e630cb002d0152d4b
