@@ -241,6 +241,13 @@ jobs:
               target=assets/('runtime.'+deployed_sha+'.mjs')
               shutil.copyfile(reborn/'runtime.mjs',target)
               (reborn/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
+          shrine=patina/'portable/shrine'
+          if (shrine/'runtime.mjs').is_file():
+              assets=shrine/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(shrine/'runtime.mjs',target)
+              (shrine/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           fossils=patina/'portable/fossils'
           if (fossils/'runtime.mjs').is_file():
               assets=fossils/'assets'
@@ -312,6 +319,7 @@ jobs:
           if test -f site/jit/patina/portable/encystment/runtime.mjs; then node --check site/jit/patina/portable/encystment/runtime.mjs; fi
           if test -f site/jit/patina/portable/choir/runtime.mjs; then node --check site/jit/patina/portable/choir/runtime.mjs; fi
           if test -f site/jit/patina/portable/reborn/runtime.mjs; then node --check site/jit/patina/portable/reborn/runtime.mjs; fi
+          if test -f site/jit/patina/portable/shrine/runtime.mjs; then node --check site/jit/patina/portable/shrine/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -615,6 +623,18 @@ jobs:
                       assert fetch(meta['asset'])==(reborn/'runtime.mjs').read_bytes()
                       assert fetch('index.html')==(reborn/'index.html').read_bytes()
                       print('REBORN PUBLIC RELEASE VERIFIED',expected)
+                  shrine=pathlib.Path('site/jit/patina/portable/shrine')
+                  if (shrine/'runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/portable/shrine/'
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch(path):
+                          req=urllib.request.Request(base+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as r:return r.read()
+                      meta=json.loads(fetch('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/runtime.'+expected+'.mjs'}
+                      assert fetch(meta['asset'])==(shrine/'runtime.mjs').read_bytes()
+                      assert fetch('index.html')==(shrine/'index.html').read_bytes()
+                      print('SHRINE PUBLIC RELEASE VERIFIED',expected)
                   fossils=pathlib.Path('site/jit/patina/portable/fossils')
                   if (fossils/'runtime.mjs').is_file():
                       base='https://bonoj.github.io/jit/patina/portable/fossils/'
