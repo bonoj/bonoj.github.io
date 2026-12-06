@@ -199,6 +199,13 @@ jobs:
               target=assets/('runtime.'+deployed_sha+'.mjs')
               shutil.copyfile(differentiation/'runtime.mjs',target)
               (differentiation/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
+          endoskeleton=patina/'portable/endoskeleton'
+          if (endoskeleton/'runtime.mjs').is_file():
+              assets=endoskeleton/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(endoskeleton/'runtime.mjs',target)
+              (endoskeleton/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           fossils=patina/'portable/fossils'
           if (fossils/'runtime.mjs').is_file():
               assets=fossils/'assets'
@@ -264,6 +271,7 @@ jobs:
           if test -f site/jit/patina/portable/organica/runtime.mjs; then node --check site/jit/patina/portable/organica/runtime.mjs; fi
           if test -f site/jit/patina/portable/ontogenesis/runtime.mjs; then node --check site/jit/patina/portable/ontogenesis/runtime.mjs; fi
           if test -f site/jit/patina/portable/differentiation/runtime.mjs; then node --check site/jit/patina/portable/differentiation/runtime.mjs; fi
+          if test -f site/jit/patina/portable/endoskeleton/runtime.mjs; then node --check site/jit/patina/portable/endoskeleton/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -495,6 +503,18 @@ jobs:
                       assert fetch(meta['asset'])==(differentiation/'runtime.mjs').read_bytes()
                       assert fetch('index.html')==(differentiation/'index.html').read_bytes()
                       print('DIFFERENTIATION PUBLIC RELEASE VERIFIED',expected)
+                  endoskeleton=pathlib.Path('site/jit/patina/portable/endoskeleton')
+                  if (endoskeleton/'runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/portable/endoskeleton/'
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch(path):
+                          req=urllib.request.Request(base+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as r:return r.read()
+                      meta=json.loads(fetch('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/runtime.'+expected+'.mjs'}
+                      assert fetch(meta['asset'])==(endoskeleton/'runtime.mjs').read_bytes()
+                      assert fetch('index.html')==(endoskeleton/'index.html').read_bytes()
+                      print('ENDOSKELETON PUBLIC RELEASE VERIFIED',expected)
                   fossils=pathlib.Path('site/jit/patina/portable/fossils')
                   if (fossils/'runtime.mjs').is_file():
                       base='https://bonoj.github.io/jit/patina/portable/fossils/'
