@@ -1,1 +1,1 @@
-// topology history
+export function topologyMorphology(zones){const links=[];for(let i=0;i<zones.length;i++)for(let j=i+1;j<zones.length;j++){const a=zones[i],b=zones[j],sumA=a.reduce((x,y)=>x+y,0),sumB=b.reduce((x,y)=>x+y,0);if(!sumA||!sumB)continue;const overlap=a.reduce((x,v,k)=>x+Math.min(v/sumA,b[k]/sumB),0);links.push({a:i,b:j,overlap})}return links.sort((a,b)=>b.overlap-a.overlap||a.a-b.a||a.b-b.b).slice(0,4)}
