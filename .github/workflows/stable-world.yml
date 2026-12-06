@@ -129,6 +129,13 @@ jobs:
               target=assets/('runtime.'+deployed_sha+'.mjs')
               shutil.copyfile(palimpsest_history/'runtime.mjs',target)
               (palimpsest_history/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
+          inheritance=patina/'portable/inheritance'
+          if (inheritance/'runtime.mjs').is_file():
+              assets=inheritance/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(inheritance/'runtime.mjs',target)
+              (inheritance/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           for folder in ('arcana','athanor','codex'):
               shutil.copytree(source/folder,site/folder)
           for filename in ('index.html','favicon.svg'):
@@ -176,6 +183,7 @@ jobs:
           if test -f site/jit/patina/portable/vestigial/runtime.mjs; then node --check site/jit/patina/portable/vestigial/runtime.mjs; fi
           if test -f site/jit/patina/portable/palimpsest/runtime.mjs; then node --check site/jit/patina/portable/palimpsest/runtime.mjs; fi
           if test -f site/jit/patina/portable/palimpsest-history/runtime.mjs; then node --check site/jit/patina/portable/palimpsest-history/runtime.mjs; fi
+          if test -f site/jit/patina/portable/inheritance/runtime.mjs; then node --check site/jit/patina/portable/inheritance/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -287,6 +295,18 @@ jobs:
                       assert fetch(meta['asset'])==(palimpsest_history/'runtime.mjs').read_bytes()
                       assert fetch('index.html')==(palimpsest_history/'index.html').read_bytes()
                       print('PALIMPSEST HISTORY PUBLIC RELEASE VERIFIED',expected)
+                  inheritance=pathlib.Path('site/jit/patina/portable/inheritance')
+                  if (inheritance/'runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/portable/inheritance/'
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch(path):
+                          req=urllib.request.Request(base+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as r:return r.read()
+                      meta=json.loads(fetch('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/runtime.'+expected+'.mjs'}
+                      assert fetch(meta['asset'])==(inheritance/'runtime.mjs').read_bytes()
+                      assert fetch('index.html')==(inheritance/'index.html').read_bytes()
+                      print('INHERITANCE PUBLIC RELEASE VERIFIED',expected)
                   # Validate immutable assets as well as the entry document.
                   with urllib.request.urlopen('https://bonoj.github.io/athanor/compose.js?v='+sha,timeout=15) as r: module=r.read().decode()
                   assert len(module)>100 and 'import' in module
