@@ -1,0 +1,877 @@
+[
+  {
+    "name": "Root",
+    "nodes": [
+      {
+        "id": "reserve",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "reserve"
+      },
+      {
+        "id": "chamber",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "chamber"
+      },
+      {
+        "id": "left",
+        "p": [
+          -1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "right",
+        "p": [
+          1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "spine",
+        "p": [
+          0,
+          0.8,
+          0
+        ],
+        "role": "spine"
+      },
+      {
+        "id": "keel",
+        "p": [
+          0,
+          -0.8,
+          0
+        ],
+        "role": "keel"
+      },
+      {
+        "id": "a",
+        "p": [
+          -1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "b",
+        "p": [
+          1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "c",
+        "p": [
+          0,
+          0,
+          0.85
+        ],
+        "role": "port"
+      }
+    ],
+    "edges": [
+      [
+        "reserve",
+        "chamber",
+        2
+      ],
+      [
+        "chamber",
+        "left",
+        2
+      ],
+      [
+        "chamber",
+        "right",
+        2
+      ],
+      [
+        "left",
+        "a",
+        1
+      ],
+      [
+        "right",
+        "b",
+        1
+      ],
+      [
+        "spine",
+        "left",
+        1
+      ],
+      [
+        "spine",
+        "right",
+        1
+      ],
+      [
+        "chamber",
+        "c",
+        1
+      ],
+      [
+        "keel",
+        "chamber",
+        1
+      ]
+    ],
+    "enclosure": 0.55,
+    "history": [],
+    "nested": false
+  },
+  {
+    "name": "Circulatory",
+    "nodes": [
+      {
+        "id": "reserve",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "reserve"
+      },
+      {
+        "id": "chamber",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "chamber"
+      },
+      {
+        "id": "left",
+        "p": [
+          -1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "right",
+        "p": [
+          1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "spine",
+        "p": [
+          0,
+          0.8,
+          0
+        ],
+        "role": "spine"
+      },
+      {
+        "id": "keel",
+        "p": [
+          0,
+          -0.8,
+          0
+        ],
+        "role": "keel"
+      },
+      {
+        "id": "a",
+        "p": [
+          -1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "b",
+        "p": [
+          1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "c",
+        "p": [
+          0,
+          0,
+          0.85
+        ],
+        "role": "port"
+      }
+    ],
+    "edges": [
+      [
+        "reserve",
+        "chamber",
+        2
+      ],
+      [
+        "chamber",
+        "left",
+        3
+      ],
+      [
+        "chamber",
+        "right",
+        3
+      ],
+      [
+        "left",
+        "a",
+        1
+      ],
+      [
+        "right",
+        "b",
+        1
+      ],
+      [
+        "spine",
+        "left",
+        1
+      ],
+      [
+        "spine",
+        "right",
+        1
+      ],
+      [
+        "chamber",
+        "c",
+        3
+      ],
+      [
+        "keel",
+        "chamber",
+        1
+      ],
+      [
+        "left",
+        "right",
+        3
+      ],
+      [
+        "right",
+        "spine",
+        3
+      ]
+    ],
+    "enclosure": 0.15,
+    "history": [],
+    "nested": false
+  },
+  {
+    "name": "Cloistered",
+    "nodes": [
+      {
+        "id": "reserve",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "reserve"
+      },
+      {
+        "id": "chamber",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "chamber"
+      },
+      {
+        "id": "left",
+        "p": [
+          -1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "right",
+        "p": [
+          1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "spine",
+        "p": [
+          0,
+          0.8,
+          0
+        ],
+        "role": "spine"
+      },
+      {
+        "id": "keel",
+        "p": [
+          0,
+          -0.8,
+          0
+        ],
+        "role": "keel"
+      },
+      {
+        "id": "a",
+        "p": [
+          -1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "b",
+        "p": [
+          1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "c",
+        "p": [
+          0,
+          0,
+          0.85
+        ],
+        "role": "port"
+      }
+    ],
+    "edges": [
+      [
+        "reserve",
+        "chamber",
+        2
+      ],
+      [
+        "chamber",
+        "left",
+        2
+      ],
+      [
+        "chamber",
+        "right",
+        2
+      ],
+      [
+        "left",
+        "a",
+        1
+      ],
+      [
+        "right",
+        "b",
+        1
+      ],
+      [
+        "spine",
+        "left",
+        1
+      ],
+      [
+        "spine",
+        "right",
+        1
+      ],
+      [
+        "keel",
+        "chamber",
+        1
+      ]
+    ],
+    "enclosure": 0.95,
+    "history": [
+      {
+        "id": "c",
+        "kind": "sealed"
+      }
+    ],
+    "nested": false
+  },
+  {
+    "name": "Vestigial",
+    "nodes": [
+      {
+        "id": "reserve",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "reserve"
+      },
+      {
+        "id": "chamber",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "chamber"
+      },
+      {
+        "id": "left",
+        "p": [
+          -1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "right",
+        "p": [
+          1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "spine",
+        "p": [
+          0,
+          0.8,
+          0
+        ],
+        "role": "spine"
+      },
+      {
+        "id": "keel",
+        "p": [
+          0,
+          -0.8,
+          0
+        ],
+        "role": "keel"
+      },
+      {
+        "id": "a",
+        "p": [
+          -1.16,
+          -0.62,
+          0.12
+        ],
+        "role": "port"
+      },
+      {
+        "id": "b",
+        "p": [
+          1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "c",
+        "p": [
+          0,
+          0,
+          0.85
+        ],
+        "role": "port"
+      }
+    ],
+    "edges": [
+      [
+        "reserve",
+        "chamber",
+        2
+      ],
+      [
+        "chamber",
+        "left",
+        2
+      ],
+      [
+        "chamber",
+        "right",
+        2
+      ],
+      [
+        "right",
+        "b",
+        1
+      ],
+      [
+        "spine",
+        "left",
+        1
+      ],
+      [
+        "spine",
+        "right",
+        1
+      ],
+      [
+        "chamber",
+        "c",
+        1
+      ],
+      [
+        "keel",
+        "chamber",
+        1
+      ]
+    ],
+    "enclosure": 0.4,
+    "history": [
+      {
+        "id": "a",
+        "kind": "retired"
+      },
+      {
+        "id": "left",
+        "kind": "repair"
+      }
+    ],
+    "nested": false
+  },
+  {
+    "name": "Bifurcated",
+    "nodes": [
+      {
+        "id": "reserve",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "reserve"
+      },
+      {
+        "id": "chamber",
+        "p": [
+          -0.43,
+          0,
+          0
+        ],
+        "role": "chamber"
+      },
+      {
+        "id": "left",
+        "p": [
+          -1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "right",
+        "p": [
+          1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "spine",
+        "p": [
+          0,
+          0.8,
+          0
+        ],
+        "role": "spine"
+      },
+      {
+        "id": "keel",
+        "p": [
+          0,
+          -0.8,
+          0
+        ],
+        "role": "keel"
+      },
+      {
+        "id": "a",
+        "p": [
+          -1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "b",
+        "p": [
+          1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "c",
+        "p": [
+          0,
+          0,
+          0.85
+        ],
+        "role": "port"
+      },
+      {
+        "id": "chamber-b",
+        "p": [
+          0.43,
+          0,
+          0
+        ],
+        "role": "chamber",
+        "parent": "chamber"
+      }
+    ],
+    "edges": [
+      [
+        "reserve",
+        "chamber",
+        2
+      ],
+      [
+        "chamber",
+        "left",
+        2
+      ],
+      [
+        "chamber-b",
+        "right",
+        2
+      ],
+      [
+        "left",
+        "a",
+        1
+      ],
+      [
+        "right",
+        "b",
+        1
+      ],
+      [
+        "spine",
+        "left",
+        1
+      ],
+      [
+        "spine",
+        "right",
+        1
+      ],
+      [
+        "chamber-b",
+        "c",
+        1
+      ],
+      [
+        "keel",
+        "chamber",
+        1
+      ],
+      [
+        "chamber",
+        "chamber-b",
+        2
+      ]
+    ],
+    "enclosure": 0.55,
+    "history": [],
+    "nested": false
+  },
+  {
+    "name": "Recursive",
+    "nodes": [
+      {
+        "id": "reserve",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "reserve"
+      },
+      {
+        "id": "chamber",
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "role": "chamber"
+      },
+      {
+        "id": "left",
+        "p": [
+          -1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "right",
+        "p": [
+          1.05,
+          0,
+          0
+        ],
+        "role": "exchange"
+      },
+      {
+        "id": "spine",
+        "p": [
+          0,
+          0.8,
+          0
+        ],
+        "role": "spine"
+      },
+      {
+        "id": "keel",
+        "p": [
+          0,
+          -0.8,
+          0
+        ],
+        "role": "keel"
+      },
+      {
+        "id": "a",
+        "p": [
+          -1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "b",
+        "p": [
+          1.48,
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "c",
+        "p": [
+          0,
+          0,
+          0.85
+        ],
+        "role": "port"
+      },
+      {
+        "id": "left-reserve",
+        "role": "reserve",
+        "parent": "left",
+        "p": [
+          -1.05,
+          0.34,
+          0
+        ]
+      },
+      {
+        "id": "right-reserve",
+        "role": "reserve",
+        "parent": "right",
+        "p": [
+          1.05,
+          0.34,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      [
+        "reserve",
+        "chamber",
+        2
+      ],
+      [
+        "chamber",
+        "left",
+        2
+      ],
+      [
+        "chamber",
+        "right",
+        2
+      ],
+      [
+        "left",
+        "a",
+        1
+      ],
+      [
+        "right",
+        "b",
+        1
+      ],
+      [
+        "spine",
+        "left",
+        1
+      ],
+      [
+        "spine",
+        "right",
+        1
+      ],
+      [
+        "chamber",
+        "c",
+        1
+      ],
+      [
+        "keel",
+        "chamber",
+        1
+      ],
+      [
+        "left-reserve",
+        "left",
+        1
+      ],
+      [
+        "right-reserve",
+        "right",
+        1
+      ]
+    ],
+    "enclosure": 0.55,
+    "history": [],
+    "nested": true
+  }
+]
