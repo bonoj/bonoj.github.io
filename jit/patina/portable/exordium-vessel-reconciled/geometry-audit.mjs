@@ -8,7 +8,7 @@ function geometryAudit(P,fixture,cfg){
   const rec=nodes.filter(n=>n.group===3),minSkin=cfg.skinRadius*(1-cfg.warpA-cfg.warpB)*(1-cfg.breath)*Math.cos(Math.PI/48),maxSkin=cfg.skinRadius*(1+cfg.warpA+cfg.warpB)*(1+cfg.breath),center=[rec.reduce((a,n)=>a+n.y,0)/3,rec.reduce((a,n)=>a+n.z,0)/3];
   const margins={rotorSkin:minSkin-Math.max(...rec.map(n=>n.R)),plateau:cfg.plateau-2*cfg.skinHalfLength/40-Math.max(...rec.map(n=>n.X)),skinSkin:Math.min(...rec.flatMap((a,i)=>rec.slice(i+1).map(b=>Math.hypot(a.y-b.y,a.z-b.z)-2*maxSkin))),cageSkin:cfg.cageRadius-cfg.cageTube-Math.max(...rec.map(n=>Math.hypot(n.y-center[0],n.z-center[1])+maxSkin)),capRotor:Math.min(...nodes.map(n=>n.cap-cfg.capHalfWidth-n.X)),railCap:Math.min(...nodes.map(n=>n.capRadius-cfg.railOffset-cfg.railRadius)),capSkin:cfg.recurrentCap-cfg.capHalfWidth-cfg.skinHalfLength};
   const edges=P.spec.edges.map(([a,b])=>{const A=nodes.find(n=>n.id===a),B=nodes.find(n=>n.id===b),same=Math.abs(A.x-B.x)<.001,sg=same?1:Math.sign(B.x-A.x),ax=A.x+sg*A.cap,bx=B.x+(same?1:-sg)*B.cap;return {a,b,ax,bx,length:Math.hypot(ax-bx,A.y-B.y,A.z-B.z),axialGap:same?null:Math.abs(ax-bx)};});
-  const result={nodes:nodes.length,edges:edges.length,rotors:nodes.length*2,sockets:nodes.length*2,skinTriangles:3*40*48*2,margins,edges};
+  const result={nodes:nodes.length,edgeCount:edges.length,rotors:nodes.length*2,sockets:nodes.length*2,skinTriangles:3*40*48*2,margins,edges};
   if(Object.values(margins).some(v=>!(v>0))||edges.some(e=>!(e.length>0)||e.axialGap!==null&&e.axialGap<=.1)||nodes.length!==9||edges.length!==10)throw Error('Envelope regression');
   return result;
 }
