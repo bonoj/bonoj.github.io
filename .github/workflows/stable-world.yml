@@ -87,6 +87,13 @@ jobs:
               target=assets/('runtime.'+deployed_sha+'.mjs')
               shutil.copyfile(runtime,target)
               (patina/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
+          contrast=patina/'portable/contrast'
+          if (contrast/'runtime.mjs').is_file():
+              assets=contrast/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(contrast/'runtime.mjs',target)
+              (contrast/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           for folder in ('arcana','athanor','codex'):
               shutil.copytree(source/folder,site/folder)
           for filename in ('index.html','favicon.svg'):
@@ -128,6 +135,7 @@ jobs:
           PY
           node --check /tmp/lattice-runtime.js
           if test -f site/jit/patina/runtime.mjs; then node --check site/jit/patina/runtime.mjs; fi
+          if test -f site/jit/patina/portable/contrast/runtime.mjs; then node --check site/jit/patina/portable/contrast/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -165,6 +173,18 @@ jobs:
                       with urllib.request.urlopen(base+'index.html?verify='+expected+'&attempt='+str(i),timeout=15) as r: patina_html=r.read()
                       assert patina_html==pathlib.Path('site/jit/patina/index.html').read_bytes(), 'Patina HTML mismatch'
                       print('PATINA PUBLIC RELEASE VERIFIED',expected)
+                  contrast=pathlib.Path('site/jit/patina/portable/contrast')
+                  if (contrast/'runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/portable/contrast/'
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch(path):
+                          req=urllib.request.Request(base+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as r:return r.read()
+                      meta=json.loads(fetch('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/runtime.'+expected+'.mjs'}
+                      assert fetch(meta['asset'])==(contrast/'runtime.mjs').read_bytes()
+                      assert fetch('index.html')==(contrast/'index.html').read_bytes()
+                      print('DIPTYCH PUBLIC RELEASE VERIFIED',expected)
                   # Validate immutable assets as well as the entry document.
                   with urllib.request.urlopen('https://bonoj.github.io/athanor/compose.js?v='+sha,timeout=15) as r: module=r.read().decode()
                   assert len(module)>100 and 'import' in module
