@@ -178,6 +178,13 @@ jobs:
               target=assets/('runtime.'+deployed_sha+'.mjs')
               shutil.copyfile(transfiguration/'runtime.mjs',target)
               (transfiguration/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
+          organica=patina/'portable/organica'
+          if (organica/'runtime.mjs').is_file():
+              assets=organica/'assets'
+              assets.mkdir(exist_ok=True)
+              target=assets/('runtime.'+deployed_sha+'.mjs')
+              shutil.copyfile(organica/'runtime.mjs',target)
+              (organica/'build.json').write_text(json.dumps({'sha':deployed_sha,'asset':'assets/'+target.name})+'\n')
           fossils=patina/'portable/fossils'
           if (fossils/'runtime.mjs').is_file():
               assets=fossils/'assets'
@@ -240,6 +247,7 @@ jobs:
           if test -f site/jit/patina/portable/abiogenesis/runtime.mjs; then node --check site/jit/patina/portable/abiogenesis/runtime.mjs; fi
           if test -f site/jit/patina/portable/speciation/runtime.mjs; then node --check site/jit/patina/portable/speciation/runtime.mjs; fi
           if test -f site/jit/patina/portable/transfiguration/runtime.mjs; then node --check site/jit/patina/portable/transfiguration/runtime.mjs; fi
+          if test -f site/jit/patina/portable/organica/runtime.mjs; then node --check site/jit/patina/portable/organica/runtime.mjs; fi
       - name: Upload github-pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -435,6 +443,18 @@ jobs:
                       assert fetch(meta['asset'])==(transfiguration/'runtime.mjs').read_bytes()
                       assert fetch('index.html')==(transfiguration/'index.html').read_bytes()
                       print('TRANSFIGURATION PUBLIC RELEASE VERIFIED',expected)
+                  organica=pathlib.Path('site/jit/patina/portable/organica')
+                  if (organica/'runtime.mjs').is_file():
+                      base='https://bonoj.github.io/jit/patina/portable/organica/'
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch(path):
+                          req=urllib.request.Request(base+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as r:return r.read()
+                      meta=json.loads(fetch('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/runtime.'+expected+'.mjs'}
+                      assert fetch(meta['asset'])==(organica/'runtime.mjs').read_bytes()
+                      assert fetch('index.html')==(organica/'index.html').read_bytes()
+                      print('ORGANICA PUBLIC RELEASE VERIFIED',expected)
                   fossils=pathlib.Path('site/jit/patina/portable/fossils')
                   if (fossils/'runtime.mjs').is_file():
                       base='https://bonoj.github.io/jit/patina/portable/fossils/'
