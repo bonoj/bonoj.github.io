@@ -16,6 +16,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 ## Experiments (historical count 81; not a fresh exhaustive count)
 
+- [`uxe/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/uxe) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/uxe/README.md) · [page](https://bonoj.github.io/jit/uxe/) — four-city US map with weather, local news and Lattice transport/eye scaffolding; browser witness pending.
+
 - [`patina/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/patina) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/patina/README.md) · [page](https://bonoj.github.io/jit/patina/) — lighthugger terrarium, synthetic operational morphology E01; runtime acceptance pending.
 
 - [`autodidact/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/autodidact) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/autodidact/README.md) — research into the scaffolding required for learner-directed AI education; source only, no browser page.
