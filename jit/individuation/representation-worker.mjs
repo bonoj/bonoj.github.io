@@ -1,6 +1,6 @@
-// B047.0009 manifest compatibility R2. Only imported by an explicitly started disposable worker.
+// B047.0009 representation GPU recovery R3. Only imported by an explicitly started disposable worker.
 const id="SmolLM2-360M-Instruct-q4f16_1-MLC";
-const appConfig={cacheBackend:"indexeddb",model_list:[{model_id:id,model:"https://huggingface.co/mlc-ai/SmolLM2-360M-Instruct-q4f16_1-MLC/resolve/e4b2015e6034c4a8cb16c1da440cd4d03b569850/",model_lib:"https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/SmolLM2-360M-Instruct-q4f16_1_cs1k-webgpu.wasm",required_features:["shader-f16"],overrides:{context_window_size:4096}}]};
+const appConfig={cacheBackend:"indexeddb",model_list:[{model_id:id,model:"https://huggingface.co/mlc-ai/SmolLM2-360M-Instruct-q4f16_1-MLC/resolve/e4b2015e6034c4a8cb16c1da440cd4d03b569850/",model_lib:"https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/5b7251f3bdce957be2a7bf73a6f6c560d9874df4/web-llm-models/v0_2_87/base/SmolLM2-360M-Instruct-q4f16_1_cs1k-webgpu.wasm",required_features:["shader-f16"],overrides:{context_window_size:1024}}]};
 let engine=null,busy=false,count=0,stage="idle",lastFailure="";
 const realFetch=globalThis.fetch.bind(globalThis);
 function resourceName(input){
