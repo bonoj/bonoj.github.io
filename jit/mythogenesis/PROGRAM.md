@@ -1,5 +1,7 @@
 # Mythogenesis — two intertwined ideas
 
+[Founding mythos](MYTHOS.md) establishes the entity-in-relation as the unit of creation. M0001 selects semantic engine first: unnamed entities, relationships and histories, controlled causal interventions, then downstream realization. Battle Wars remains preserved independently. No JIT-wide changes.
+
 ## Battle Wars
 An extravagantly self-serious generic space-opera franchise, with exceptionally high production values and banal, arbitrary surface content. Sand Place (also Sand Planet) and Cold Planet are funny as recognizably generic franchise destinations, not claims of original parody. Entity 01, Entity 02, Faction 03, Object 07, Battle 04 and similarly literal labels are the actual canonical names, not missing UI copy. Keep the joke intact: no compulsory renaming, no in-universe wink. Relationships, history and consequences can be internally rigorous even when the names are comically indistinguishable. Cold Planet might have space worms; Sand Place might not, or might have sand worms after all. These are exploratory musings, not settled canon. Arbitrary facts can become causally consequential once canonized. Games, films, encyclopedia and other franchise expressions are possibilities, not a production backlog. Avoid copying existing franchise-specific characters, plots or assets.
 
