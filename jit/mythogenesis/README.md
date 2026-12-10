@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0014: [engine v0.9.0](src/engine.mjs) closes cultural-political feedback through individual petitions, institutional reviews and temporary access charters; [evidence](evidence/M0014.json) 76 petitions, 68 reviews, seven reopenings, 24/24 worlds/controls validated; 58 additional food exchanges and 147 fewer denial events versus matched controls. Exact v0.8.0 archived. Next M0015 when authorized: consolidate the engine into a reusable semantic substrate; separate domain packs from the interpreter, establish composable constraint/decision/event definitions and test semantic portability without adding more specialized plot mechanisms. Preserve all existing specimens and compare exact deterministic output. No UI required.
+M0015: [semantic substrate](src/substrate.mjs), [six domain packs](src/packs.mjs), [engine](src/engine.mjs) retain canonical v0.9.0 semantics. 24 final worlds exactly match the intermediate dispatch extraction; 12 enabled worlds and six-place specimen also matched M0014 directly. Ten prior checks pass; non-civilization two-pack portability demonstrated. [Evidence](evidence/M0015.json). M0016: make constraints and scheduling contributions independently composable, with dependency declarations and explicit ordering, then repeat exact-history regression and test a second independently generated domain. No new plot mechanisms or UI.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -30,3 +30,5 @@ M0012: query `{"type":"encounters","id":"S:P1:P2"}` or `{"type":"heard","holder"
 M0013: query `{"type":"stances","holder":"A1.1@12"}` or `{"type":"testimony","holder":"A1.1@12"}`; `node test/perspectives.mjs 0 12`. Set `perspectives:false` for compulsory exchange control. Native Node wrapper untested.
 
 M0014: query `{"type":"petitions","site":"S:P1:P2"}`, `{"type":"charters"}` or `{"type":"reviews"}`; `node test/politics.mjs 0 12`. Set `politics:false` for matched control. Native Node wrapper untested.
+
+M0015: `node test/substrate.mjs` for cross-domain composition fixture; native module invocation not tested.
