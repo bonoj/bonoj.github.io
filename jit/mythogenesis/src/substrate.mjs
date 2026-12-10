@@ -23,3 +23,8 @@ export function createInterpreter({rules,assertState,prepare=x=>x,clone=x=>JSON.
   assertState(s);return {state:s,event:{id,tick,rule:proposal.rule,args:proposal.args,reads,effects,causes:[...causes].sort(),...(decision?{decision}: {})}};
  };
 }
+
+// Explicit dependency graph; ties resolved by stable identifier, never registration order.
+export function orderContributions(items){const map=new Map();for(const x of items){if(!x.id||map.has(x.id)||typeof x.run!=="function")throw Error("invalid or duplicate contribution "+x.id);map.set(x.id,x);}for(const x of items)for(const d of x.after??[])if(!map.has(d))throw Error("missing dependency "+d);const done=new Set(),out=[];while(out.length<items.length){const ready=[...map.values()].filter(x=>!done.has(x.id)&&(x.after??[]).every(d=>done.has(d))).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);if(!ready.length)throw Error("cyclic contributions");const x=ready[0];out.push(x);done.add(x.id);}return Object.freeze(out);}
+export function composeConstraints(items){const ordered=orderContributions(items);return state=>{for(const x of ordered)x.run(state);return true;};}
+export function composeSchedule(items){const ordered=orderContributions(items);return context=>{for(const x of ordered)x.run(context);};}
