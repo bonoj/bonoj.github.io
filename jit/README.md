@@ -14,6 +14,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [`anatomy/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/anatomy) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/anatomy/README.md) · [page](https://bonoj.github.io/jit/anatomy/) — procedural humanoid geometry lab, continuous arm experiment
 
+- [`brickborne/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/brickborne) · [page](https://bonoj.github.io/jit/brickborne/) — Three.js articulated spacecraft hangar; public runtime acceptance pending.
+
 ## Experiments (historical count 81; not a fresh exhaustive count)
 
 - [`individuation/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/individuation) · [page](https://bonoj.github.io/jit/individuation/) — First encounter, opt-in local inference trial with synthetic histories; device inference untested.
