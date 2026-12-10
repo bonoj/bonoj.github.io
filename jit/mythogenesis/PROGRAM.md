@@ -22,3 +22,6 @@ Generate seeded historical timelines with multiple institutions and generations,
 
 ## M0003 — headless engine-first architecture
 [ENGINE.md](ENGINE.md) specifies the canonical data bundle, transition semantics, model-facing API, intervention modes and first integrated acceptance gate. Model-forward; no UI or human specification burden. Supersedes the optional first-experiment wording as the selected next frontier, not prior conceptual history. Implementation pending.
+
+## M0004 — first executable baseline
+100 worlds over 100 ticks each (four settlements); 110,105 transitions, 100/100 validated replay, 100 distinct coarse fingerprints, 180 councils formed. Matched typed random-edge baseline had 503 flagged edges of 2,701 versus 0 of 2,924 engine edges under four selected checks; duplicate placement yielded unequal counts, not a full validity or artistry comparison. Six-settlement seed 7 council C:I3:I4 formed at tick 4 from pact, founders rival at tick 6; council persists because lifecycle unmodeled, potentially interesting contradiction to explore explicitly. Increasing P2 food capacity from 7 to 60 changes councils, relationships and unrest; historical fork tick 40 preserves 721 events exactly. [Evidence](evidence/M0004.json). Next: make institutional persistence/decisions and beliefs consequential; avoid cosmetic expansion. No front end.
