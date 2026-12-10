@@ -18,6 +18,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 ## Experiments (historical count 81; not a fresh exhaustive count)
 
+- [`mythogenesis/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/mythogenesis) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/mythogenesis/README.md) — procedural lore compiler and Battle Wars satire; concept and pinned Conjoiner only, no browser application.
+
 - [`individuation/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/individuation) · [page](https://bonoj.github.io/jit/individuation/) — First encounter, opt-in local inference trial with synthetic histories; device inference untested.
 
 - [`uxe/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/uxe) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/uxe/README.md) · [page](https://bonoj.github.io/jit/uxe/) — five-city US map with weather, local news and Lattice transport/eye scaffolding; browser witness pending.
