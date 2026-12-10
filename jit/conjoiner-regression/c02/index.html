@@ -1,1 +1,55 @@
-<!doctype html><title>C02 initializing</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Capillary Cathedral · C02</title><style>
+*{box-sizing:border-box}body{margin:0;background:#071015;color:#e0e7dc;font:13px system-ui;overflow:hidden}#view{position:absolute;inset:0}header{position:absolute;top:0;left:0;right:0;padding:18px 20px;pointer-events:none;background:linear-gradient(#071015e8,transparent)}h1{font:300 24px Georgia;letter-spacing:.13em;margin:0 0 5px}small{color:#8da9a6;letter-spacing:.11em}#panel{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,#071015f5 35%);padding:35px 16px 16px}#status{font-variant-numeric:tabular-nums;margin:0 0 10px;color:#b4c6bd}button,select{background:#13252c;color:#e0e7dc;border:1px solid #476269;border-radius:5px;padding:9px;margin:3px}#error{color:#ffad93}canvas{display:block;touch-action:none}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/"}}</script></head><body><div id="view"></div><header><h1>CAPILLARY CATHEDRAL</h1><small>C02 / FINITE MATTER · RADIAL ACCRETION</small><div id="error">Loading Three.js…</div></header><div id="panel"><div id="status"></div><button id="pause">Pause</button><button id="reset">Reset</button><select id="branch" aria-label="Supply branch"><option value="0">Branch 1</option><option value="1">Branch 2</option><option value="2">Branch 3</option><option value="3">Branch 4</option><option value="4">Branch 5</option><option value="5">Branch 6</option><option value="6">Branch 7</option><option value="7">Branch 8</option></select><button id="cut">Sever selected</button><small>Drag / pinch to orbit · gold = matter in transit</small></div>
+<script type="module">
+import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+function model(){
+ const N=8,L=15,T=24,total=1200;
+ let tick=0,reserve=total,cut=-1,packets=[],mass=Array(N).fill(0),arrivals=0;
+ function step(){
+  tick++;
+  for(let p of packets)p.age++;
+  let rest=[];for(let p of packets){if(p.age>=T){mass[p.b]++;arrivals++}else rest.push(p)}packets=rest;
+  if(tick%4===0)for(let b=0;b<N;b++)if(b!==cut&&reserve&&mass[b]+packets.filter(p=>p.b===b).length<L*10){reserve--;packets.push({b,age:0})}
+ }
+ return {step,setCut:b=>cut=b,get state(){return {tick,reserve,cut,packets,mass,arrivals,total,N,L,T}}};
+}
+const el=id=>document.getElementById(id);let sim=model(),paused=false;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x081217);scene.fog=new THREE.FogExp2(0x081217,.035);
+const camera=new THREE.PerspectiveCamera(43,innerWidth/innerHeight,.1,160);camera.position.set(19,13,23);
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.35;el('view').appendChild(renderer.domElement);
+const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,5,0);controls.enableDamping=true;controls.minDistance=9;controls.maxDistance=60;
+scene.add(new THREE.HemisphereLight(0xc0f2f5,0x3b3028,2.1));const key=new THREE.DirectionalLight(0xffe1ac,3);key.position.set(8,15,6);scene.add(key);const rim=new THREE.DirectionalLight(0x65b8dc,2);rim.position.set(-10,8,-6);scene.add(rim);
+const floor=new THREE.Mesh(new THREE.CylinderGeometry(11,11,.35,96),new THREE.MeshStandardMaterial({color:0x142a2d,metalness:.55,roughness:.65}));floor.position.y=-.25;scene.add(floor);
+const ring=new THREE.Mesh(new THREE.TorusGeometry(9.5,.04,8,96),new THREE.MeshStandardMaterial({color:0x76b0b2,emissive:0x244a49}));ring.rotation.x=Math.PI/2;scene.add(ring);
+const base=new THREE.Mesh(new THREE.CylinderGeometry(1.3,2.0,1.0,32),new THREE.MeshStandardMaterial({color:0x7b6951,metalness:.8,roughness:.32}));base.position.y=.5;scene.add(base);
+const path=[],units=[],lights=[];const packetGeo=new THREE.SphereGeometry(.095,10,8),packetMat=new THREE.MeshBasicMaterial({color:0xffd17a});const particles=[];
+function point(b,u){const a=b*Math.PI/4+.22*u;const r=1.4+6.7*Math.sin(u*Math.PI*.68);return new THREE.Vector3(r*Math.cos(a),.7+10.4*u,r*Math.sin(a))}
+function beam(a,b,r,mat){const d=new THREE.Vector3().subVectors(b,a);const o=new THREE.Mesh(new THREE.CylinderGeometry(r*.75,r,d.length(),8),mat);o.position.copy(a).add(b).multiplyScalar(.5);o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());return o}
+for(let b=0;b<8;b++){
+ const g=new THREE.Group();scene.add(g);
+ const curve=new THREE.CatmullRomCurve3(Array.from({length:21},(_,i)=>point(b,i/20)));path.push(curve);
+ const conduitMat=new THREE.MeshStandardMaterial({color:0x385b5e,metalness:.6,roughness:.4,emissive:0x123331});lights.push(conduitMat);g.add(new THREE.Mesh(new THREE.TubeGeometry(curve,60,.085,8,false),conduitMat));
+ const sector=[];units.push(sector);
+ for(let j=0;j<15;j++){
+  let u=(j+.5)/15,p=point(b,u),q=point(b,Math.min(1,u+.065)),angle=b*Math.PI/4+.22*u;
+  let tangent=new THREE.Vector3(-Math.sin(angle),0,Math.cos(angle)),out=new THREE.Vector3(Math.cos(angle),.36,Math.sin(angle));
+  let part=new THREE.Group();part.position.copy(p);g.add(part);part.visible=false;sector.push(part);
+  const ceramic=new THREE.MeshStandardMaterial({color:new THREE.Color().setHSL(.105+.035*j/15,.28,.47+.15*j/15),metalness:.46,roughness:.36});
+  const end=out.clone().multiplyScalar(.6+1.15*Math.sin(Math.PI*u));const left=end.clone().addScaledVector(tangent,-.55),right=end.clone().addScaledVector(tangent,.55);left.y+=.35;right.y+=.35;
+  part.add(beam(new THREE.Vector3(),left,.055,ceramic),beam(new THREE.Vector3(),right,.055,ceramic),beam(left,right,.065,ceramic),beam(left,q.clone().sub(p),.04,ceramic),beam(right,q.clone().sub(p),.04,ceramic));
+  const tip=new THREE.Mesh(new THREE.OctahedronGeometry(.22),ceramic);tip.position.copy(end);tip.scale.set(1,1.65,.7);part.add(tip);
+ }
+}
+function paint(){const s=sim.state;for(let b=0;b<8;b++){lights[b].color.setHex(s.cut===b?0x754139:0x385b5e);lights[b].emissive.setHex(s.cut===b?0x441510:0x123331);units[b].forEach((g,j)=>{let f=Math.min(1,Math.max(0,(s.mass[b]-j*10)/10));g.visible=f>0;g.scale.setScalar(Math.max(.02,f));})}
+ while(particles.length<s.packets.length){let o=new THREE.Mesh(packetGeo,packetMat);scene.add(o);particles.push(o)}particles.forEach((o,i)=>{let p=s.packets[i];o.visible=!!p;if(p){let u=Math.min(.99,(s.mass[p.b]/150+.1)*p.age/s.T);o.position.copy(path[p.b].getPoint(u));}});
+ el('status').textContent='Reservoir '+s.reserve+'  ·  Transit '+s.packets.length+'  ·  Accreted '+s.arrivals+' / '+s.total+'  ·  '+(s.cut<0?'All arteries open':'Branch '+(s.cut+1)+' severed');
+ base.scale.y=.45+.55*s.reserve/s.total;
+}
+el('pause').onclick=()=>{paused=!paused;el('pause').textContent=paused?'Resume':'Pause'};
+el('reset').onclick=()=>{sim=model();el('cut').textContent='Sever selected';paint()};
+el('cut').onclick=()=>{let s=sim.state;sim.setCut(s.cut<0?Number(el('branch').value):-1);el('cut').textContent=sim.state.cut<0?'Sever selected':'Restore branch';paint()};
+window.addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+let last=performance.now(),acc=0;paint();el('error').textContent='';window.cathedral={get state(){return sim.state},step:()=>{sim.step();paint()},renderer:'Three.js WebGL'};
+renderer.setAnimationLoop(now=>{acc+=Math.min(100,now-last);last=now;if(paused)acc=0;while(acc>=50){sim.step();acc-=50;paint()}controls.update();renderer.render(scene,camera)});
+</script></body></html>
