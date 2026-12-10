@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0011: [scene proposals](src/scenes.mjs) validate structured actor assertions and first memorial visits on sandbox state; [evidence](evidence/M0011.json) five accepted pairs in two of twelve terminal worlds, 25 rejected mutations, ten denied terminal actions, positive earlier-tick action witness. [Creative reading](evidence/M0011-reading.md). Engine and projection unchanged; no physical meeting or free-text validation claimed. Next M0012 when authorized: discover encounters across time, explicit contact and communication transitions, witnessed exchanges changing actor knowledge without requiring agreement; maintain noncanonical proposals separate from accepted interventions. No UI required.
+M0012: [engine v0.7.0](src/engine.mjs) introduces historical contact and attributed account exchange, preserving independent beliefs; [evidence](evidence/M0012.json) 120 encounters, 240 heard reports, 156 temporal opposing-account pairs vs five terminal pairs, 24/24 worlds/controls validated. Earlier v0.6.0 archived. Next M0013 when authorized: make learned perspectives consequential through attributed multigenerational transmission and independent actor decisions, including whether to share, withhold or revise an account; test causal effects and preserve separation of fact, own interpretation and reported testimony. No UI required.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -24,3 +24,5 @@ M0009: `node test/culture.mjs 0 12`; query `{"type":"memory","site":"S:P1:P2"}`.
 M0010: `node cli.mjs project world.json selector.json` (e.g. `{"id":"S:P1:P2","genre":"space","limit":24}`), `node cli.mjs verifyProjection world.json dossier.json`, `node test/projection.mjs`. Actor mode uses `{"id":"A1.1@12@38@87","mode":"actor"}`. Native Node wrapper not independently executed.
 
 M0011: `node cli.mjs sceneContext world.json selector.json`, `node cli.mjs proposeScene world.json selector.json`, `node cli.mjs checkScene world.json proposal.json`; selector contains `site`, two `actors`, optional `genre`. `node test/scenes.mjs`. Native Node wrapper untested.
+
+M0012: query `{"type":"encounters","id":"S:P1:P2"}` or `{"type":"heard","holder":"A1.1@12"}`; `node test/encounters.mjs 0 12`. Set `encounters:false` for matched control. Native Node wrapper untested.
