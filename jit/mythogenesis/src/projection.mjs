@@ -27,9 +27,9 @@ function projection(){
   const memories=Object.entries(s.memories).filter(([k,m])=>mode==="actor"?m.holder===root.id:m.holder===root.id||s.occurrences[m.occurrence]?.site===root.id);
   for(const [k,m] of memories){add("account","memory:"+k,m,{origin:s.origins["memory:"+k]});ids.add(m.holder);if(m.teacher)ids.add(m.teacher);if(mode==="omniscient"){const o=s.occurrences[m.occurrence];fact("occurrence:"+o.id,o);ids.add(o.keeper);ids.add(o.excluded);ids.add(o.site)}}
   if(mode==="actor")for(const [k,b] of Object.entries(s.beliefs))if(b.holder===root.id)add("belief","belief:"+k,b,{origin:s.origins["belief:"+k]});
-  const history=mode==="omniscient"?w.events.filter(e=>important.has(e.rule)&&(Object.values(e.args).includes(root.id)||e.effects.some(x=>x.entity?.id===root.id||x.entity===root.id||x.value?.site===root.id))):[];
+  const history=mode==="omniscient"?w.events.filter(e=>(important.has(e.rule)||s.occurrences[e.id])&&(Object.values(e.args).includes(root.id)||e.effects.some(x=>x.entity?.id===root.id||x.entity===root.id||x.value?.site===root.id))):[];
   // Preserve oldest and newest salient events if budget is exceeded.
-  const selected=history.length<=limit?history:history.slice(0,Math.ceil(limit/2)).concat(history.slice(-Math.floor(limit/2)||history.length));
+  const selected=history.length<=limit?history:history.slice(0,Math.ceil(limit/2)).concat(Math.floor(limit/2)?history.slice(-Math.floor(limit/2)):[]);
   for(const ev of selected)add("event",ev.id,{id:ev.id,tick:ev.tick,rule:ev.rule,args:ev.args,causes:ev.causes},{origin:ev.id});
   const roles=Object.fromEntries([...ids].sort().filter(id=>s.entities[id]).map(id=>[id,{type:s.entities[id].type,label:g[s.entities[id].type]+" "+id}]));
   return {schema:"mythogenesis-dossier/v0",world:w.digest,version:w.manifest.version,query:{id:q.id,mode,genre,limit},roles,claims,coverage:{salientEvents:history.length,includedEvents:selected.length,omittedEvents:history.length-selected.length},interpretationBoundary:"Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."};
