@@ -8,4 +8,6 @@ Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bono
 ## Frontier
 M0001: [founding mythos](MYTHOS.md) preserved; human selects engine first. No engine or playable page yet. Next bounded increment, when authorized: compare a seeded world-history/relationship generator against an authored graph and simple random graph; produce an inspectable coherent canon with consequential counterfactuals, not just labels or random lore. Battle Wars remains a playful expression in its own right. No Exordium bay or commercial claim. Do not mutate UNIVERSAL; inspect it as an ancestor when relevant.
 
+Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
+
 [UNIVERSAL](../universal/README.md) · [Program](PROGRAM.md) · [Chronicle](CHRONICLE.md)
