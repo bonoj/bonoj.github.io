@@ -1,7 +1,8 @@
-import {composePacks,createInterpreter} from "./substrate.mjs";
-import {politics,culture,sites,economy,institutions,population,assertState,prepareCivilization} from "./packs.mjs";
+import {composePacks,createInterpreter,composeConstraints,composeSchedule} from "./substrate.mjs";
+import {politics,culture,sites,economy,institutions,population,civilizationConstraints,civilizationPhases,prepareCivilization} from "./packs.mjs";
 // Mythogenesis M0012 — dependency-free headless engine
 function engine(){
+ const assertState=composeConstraints(civilizationConstraints), schedule=composeSchedule(civilizationPhases);
  const rules=composePacks(politics,culture,sites,economy,institutions,population);
  const VERSION="0.9.0", clone=x=>JSON.parse(JSON.stringify(x)), canon=x=>JSON.stringify(x, function(k,v){return v&&typeof v==="object"&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v});
  function hash(x){let h=2166136261;for(const c of typeof x==="string"?x:canon(x)){h=Math.imul(h^c.charCodeAt(0),16777619)}return (h>>>0).toString(16).padStart(8,"0")}
@@ -32,40 +33,7 @@ function engine(){
   const run=(rule,args,tick)=>{const p={id:`E${events.length+1}`,tick,rule,args};try{const r=transition(state,p);state=r.state;events.push(r.event);return true}catch(e){if(e.name!=="Inapplicable")throw e;rejected[rule]=(rejected[rule]??0)+1;return false}};
   const places=Object.keys(state.entities).filter(k=>state.entities[k].type==="place").sort();
   for(let t=start;t<=end;t++){
-   for(const c of Object.values(state.commitments).filter(c=>c.status==="open"&&c.due<=t).sort((x,y)=>x.id.localeCompare(y.id)))run("commitmentReview",{key:c.id},t);
-   for(const r of Object.values(state.relations))if(r.type==="dependence")run("dependenceDecay",{a:r.a,b:r.b},t);
-   for(const a of places){run("materialProduce",{a},t);if(t%4===0)run("wear",{a},t);run("produce",{a},t);}
-   for(const key of ["material"]){const r=resource(key);for(const b of places)for(const a of places){if(a===b)continue;const av=state.entities[a].attrs,bv=state.entities[b].attrs,n=Math.min(r.lot,av[r.stock]-amount(av,r.reserve),amount(bv,r.target)-bv[r.stock]);if(n>0&&(state.relations[rid("route",a,b)]||state.relations[rid("route",b,a)]))run("materialTrade",{a,b,n},t)}}
-   if(t%3===0)for(const b of places)run("investment",{a:b.replace("P","I"),b},t);
-   for(const key of ["food"]){const r=resource(key);for(const b of places){const buyers=places.filter(a=>a!==b&&state.entities[a].attrs[r.stock]>amount(state.entities[a].attrs,r.reserve)&&(state.relations[rid("route",a,b)]||state.relations[rid("route",b,a)])).sort((a,c)=>rand(seed,t,b,a)-rand(seed,t,b,c));for(const a of buyers){const av=state.entities[a].attrs,bv=state.entities[b].attrs,n=Math.min(av[r.stock]-amount(av,r.reserve),Math.max(0,amount(bv,r.target)-bv[r.stock]),r.lot);if(n>0)run("exchange",{a,b,n},t)}}}
-   for(const c of Object.values(state.entities).filter(e=>e.id.startsWith("C:")&&e.attrs.active).sort((a,b)=>a.id.localeCompare(b.id))){const ps=Object.values(state.relations).filter(r=>r.type==="protects"&&r.a===c.id).map(r=>r.b).sort();for(const b of ps)for(const donor of ps)if(donor!==b)run("relief",{a:c.id,b,donor},t);}
-   for(const a of places)run("consume",{a},t);
-   for(const r of Object.values(state.relations).sort((a,b)=>a.id.localeCompare(b.id))){if(r.type==="debt"&&rand(seed,t,r.id,"pay")<.4)run("repay",{a:r.a,b:r.b,n:Math.min(3,r.value)},t);if(r.type==="dependence"){const a=r.a.replace("P","I"),b=r.b.replace("P","I"),pair=[a,b].sort();if(rand(seed,t,r.id,"pact")<.25)run("pact",{a:pair[0],b:pair[1]},t);if(rand(seed,t,r.id,"council")<.18)run("council",{a:pair[0],b:pair[1]},t);if(rand(seed,t,r.id,"rupture")<.25)run("rupture",{a:pair[0],b:pair[1]},t)}}
-   for(const a of places){const b=places[Math.floor(rand(seed,t,a,"migration")*places.length)];if(a!==b)run("migration",{a,b},t)}
-   for(const a of Object.keys(state.entities).filter(k=>state.entities[k].type==="person").sort()){const e=state.entities[a];if(!e.attrs.alive)continue;if(t-e.attrs.born>=65){run("death",{a},t);continue}if(rand(seed,t,a,"birth")<.006)run("birth",{a,b:`${a}@${t}`},t);if(rand(seed,t,a,"observe")<.12){const r=Object.values(state.relations).find(r=>r.type==="resides"&&r.a===a);if(r)run("observe",{a,b:r.b},t)}}
-   const reports=Object.values(state.beliefs).filter(b=>state.entities[b.holder].type==="person"&&state.entities[b.holder].attrs.alive).sort((a,b)=>a.holder.localeCompare(b.holder)||a.subject.localeCompare(b.subject));const living=Object.values(state.entities).filter(e=>e.type==="person"&&e.attrs.alive).map(e=>e.id).sort();for(const r of reports){if(living.length&&rand(seed,t,r.holder,r.subject,"share")<.08)run("communicate",{a:r.holder,b:living[Math.floor(rand(seed,t,r.holder,r.subject,"recipient")*living.length)],subject:r.subject},t)}
-   for(const c of Object.values(state.entities).filter(e=>e.id.startsWith("C:")&&e.attrs.active).sort((a,b)=>a.id.localeCompare(b.id))){
-    const ps=Object.values(state.relations).filter(r=>r.type==="protects"&&r.a===c.id).map(r=>r.b).sort();
-    for(const ob of reports)if(ps.includes(ob.subject))run("brief",{a:ob.holder,b:c.id,subject:ob.subject},t);
-    if(run("assessment",{a:c.id},t)){if(run("dissolve",{a:c.id},t))continue;}
-    for(const b of ps)run("levy",{a:c.id,b},t);
-
-   }
-   if(t%10===0)for(const c of Object.values(state.entities).filter(e=>e.id.startsWith("C:")&&!e.attrs.active&&e.id.split(":").length===3)){const founders=c.id.split(":").slice(1);if(!state.relations[rid("successor",c.id,c.id+":S")])run("succession",{a:c.id,b:c.id+":S",founders},t);}
-   if(config.sites!==false)for(const site of Object.values(state.entities).filter(e=>e.type==="site").sort((a,b)=>a.id.localeCompare(b.id))){
-    const k=site.id,ends=Object.values(state.relations).filter(r=>r.type==="bounds"&&r.a===k).map(r=>r.b).sort(),parties=ends.map(p=>p.replace("P","I"));
-    for(const p of ends){const i=p.replace("P","I");if(!run("siteTransit",{a:k,b:p},t))run("siteDenial",{a:k,b:i},t);}
-    if(t%3===0){for(const i of parties)run("siteClaim",{a:i,b:k},t);const ordered=parties.slice().sort((a,b)=>rand(seed,k,a,"custody")-rand(seed,k,b,"custody"));for(const i of ordered)run("siteCustody",{a:i,b:k},t);}
-    let keeper=Object.values(state.relations).find(r=>r.type==="custody"&&r.b===k)?.a;if(keeper&&config.culture!==false&&t%10===0){const other=parties.find(i=>i!==keeper);if(run("transferCustody",{a:keeper,b:other,site:k},t))keeper=other;}if(keeper){if(t%3===0)run("sitePolicy",{a:keeper,b:k},t);if(t%5===0)run("sitePermit",{a:keeper,b:k},t);run("siteMemorial",{a:keeper,b:k},t);}
-    if(state.entities["O:"+k])for(const r of Object.values(state.relations).filter(r=>r.type==="resides"&&ends.includes(r.b)))if(rand(seed,t,r.a,k,"visit")<(state.relations[rid("inheritedVow",r.a,k)]?.value? .65:.15))run("siteVisit",{a:r.a,b:k},t);
-   }
-   if(config.culture!==false){
-    for(const o of Object.values(state.occurrences).filter(x=>x.tick===t))for(const r of Object.values(state.relations).filter(r=>r.type==="resides"&&siteEndsFor(state,o.site).includes(r.b)))run("witness",{a:r.a,occurrence:o.id},t);
-    if(t%3===0){const accounts=Object.values(state.memories).sort((a,b)=>(a.holder+"|"+a.occurrence).localeCompare(b.holder+"|"+b.occurrence));for(const m of accounts){const h=state.entities[m.holder];if(h.type==="person"&&h.attrs.alive){for(const r of Object.values(state.relations).filter(r=>r.type==="parent"&&r.a===h.id))if(!state.memories[r.b+"|"+m.occurrence])run("inheritMemory",{a:h.id,b:r.b,occurrence:m.occurrence},t);const home=Object.values(state.relations).find(r=>r.type==="resides"&&r.a===h.id)?.b;if(home&&!state.memories[home.replace("P","I")+"|"+m.occurrence])run("archiveMemory",{a:h.id,b:home.replace("P","I"),occurrence:m.occurrence},t);}else if(h.type==="institution"){const home=Object.values(state.relations).find(r=>r.type==="jurisdiction"&&r.a===h.id)?.b;if(home)for(const r of Object.values(state.relations).filter(r=>r.type==="resides"&&r.b===home))if(!state.memories[r.a+"|"+m.occurrence])run("learnArchive",{a:h.id,b:r.a,occurrence:m.occurrence},t);}}}
-   }
-   if(config.culture!==false&&config.encounters!==false){for(const o of Object.values(state.occurrences)){const m=Object.values(state.memories).filter(m=>m.occurrence===o.id&&state.entities[m.holder]?.type==="person"&&state.entities[m.holder].attrs.alive).sort((a,b)=>a.holder.localeCompare(b.holder));for(let i=0;i<m.length;i++)for(let j=i+1;j<m.length;j++){const [a,b]=[m[i].holder,m[j].holder].sort();if(m[i].interpretation===m[j].interpretation||state.heard[a+"|"+b+"|"+o.id]||rand(seed,t,a,b,o.site,"contact")>=.08)continue;const contact="E"+(events.length+1);if(run("contact",{a,b,site:o.site,occurrence:o.id},t))run("exchangeAccounts",{a,b,contact,voluntary:config.perspectives!==false},t);}}}
-   if(config.culture!==false&&config.perspectives!==false&&t%3===0){const reports=[...Object.entries(state.heard).map(([k,v])=>["heard",k,v]),...Object.entries(state.testimony).map(([k,v])=>["testimony",k,v])];for(const [source,k,h] of reports){for(const r of Object.values(state.relations).filter(r=>r.type==="parent"&&r.a===h.holder))if(!state.testimony[r.b+"|"+(h.originalSpeaker??h.speaker)+"|"+h.occurrence])run("transmitTestimony",{a:h.holder,b:r.b,source,report:k},t);}for(const m of Object.values(state.memories))if(state.entities[m.holder]?.type==="person"&&!state.stances[m.holder+"|"+m.occurrence])run("reconsider",{a:m.holder,occurrence:m.occurrence},t);}
-   if(config.culture!==false&&config.perspectives!==false&&config.politics!==false&&t%3===0){for(const v of Object.values(state.stances)){const o=state.occurrences[v.occurrence];if(!state.petitions[v.holder+"|"+o.site])run("petition",{a:v.holder,b:o.site,occurrence:o.id},t);}for(const site of Object.values(state.entities).filter(x=>x.type==="site")){const keeper=Object.values(state.relations).find(x=>x.type==="custody"&&x.b===site.id);if(keeper)run("charterReview",{a:keeper.a,b:site.id},t);}}
+   schedule({config,seed,t,places,resource,amount,rid,rand,siteEndsFor,state:()=>state,events:()=>events,run});
   }
   return {state,events,rejected};
  }
