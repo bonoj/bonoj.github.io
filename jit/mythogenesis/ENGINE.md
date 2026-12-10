@@ -89,3 +89,6 @@ v0.7.0 adds contact and exchangeAccounts transitions; local or permitted-route c
 
 ## M0013 actual implementation boundary
 v0.8.0 adds deterministic disposition-based disclosure (share/withhold), parent-child propagation of attributed heard testimony with source event and hop count, and separate one-shot mixed/reversed stance based on distinct contrary sources. Mixed stance can increase subsequent disclosure propensity. Original memories and canonical occurrences remain unchanged. Dossiers and scene assertions expose stance and testimony as separate records. Disclosure relays original account, not revised stance. Authored thresholds, no general deliberation or material policy consequences yet. [Evidence](evidence/M0013.json).
+
+## M0014 actual implementation boundary
+v0.9.0 records petitions sourced to revised stances, living collective support and local representation in institutional reviews, including refusals. Accepted review opens a site and imposes a twelve-tick charter obligation on issuing custodian; custody changes can change authority. Reviews retain historical decision events; snapshot holds latest per site. Actor dossiers expose own petitions, omniscient dossiers charters/reviews. No formal coalition or democratic institution, no universal welfare inference. [Evidence](evidence/M0014.json).
