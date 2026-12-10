@@ -1,1 +1,4 @@
-// culture tests
+import * as e from "../src/engine.mjs";
+function audit(e,start,count){const rows=[];for(let seed=start;seed<start+count;seed++){const cfg={seed,places:4,ticks:100},w=e.generate(cfg),off=e.generate({...cfg,culture:false}),m=Object.values(w.snapshot.memories),o=Object.values(w.snapshot.occurrences);rows.push({seed,digest:w.digest,valid:e.validate(w).ok,controlValid:e.validate(off).ok,controlMemories:Object.keys(off.snapshot.memories).length,events:w.events.length,occurrences:o.length,memories:m.length,inherited:m.filter(x=>x.generation>0).length,divergent:o.filter(x=>new Set(m.filter(y=>y.occurrence===x.id).map(y=>y.interpretation)).size>1).length,transfers:w.events.filter(x=>x.rule==="transferCustody").length,vows:Object.values(w.snapshot.relations).filter(x=>x.type==="inheritedVow").length});}return rows}
+export {audit};
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("culture.mjs"))console.log(JSON.stringify(audit(e,Number(process.argv[2]??0),Number(process.argv[3]??12)),null,2));
