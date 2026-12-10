@@ -1,1 +1,3841 @@
-{}
+{
+  "timestampUTC": "2026-12-10T22:36:02.022Z",
+  "world": "61095a32",
+  "config": {
+    "seed": 4,
+    "places": 4,
+    "ticks": 100
+  },
+  "neutral": {
+    "schema": "mythogenesis-dossier/v0",
+    "world": "61095a32",
+    "version": "0.6.0",
+    "query": {
+      "id": "S:P1:P2",
+      "mode": "omniscient",
+      "genre": "neutral",
+      "limit": 24
+    },
+    "roles": {
+      "A1.0": {
+        "type": "person",
+        "label": "person A1.0"
+      },
+      "A1.0@15": {
+        "type": "person",
+        "label": "person A1.0@15"
+      },
+      "A1.0@15@61": {
+        "type": "person",
+        "label": "person A1.0@15@61"
+      },
+      "A1.0@15@63": {
+        "type": "person",
+        "label": "person A1.0@15@63"
+      },
+      "A1.1": {
+        "type": "person",
+        "label": "person A1.1"
+      },
+      "A1.1@12": {
+        "type": "person",
+        "label": "person A1.1@12"
+      },
+      "A1.1@12@38": {
+        "type": "person",
+        "label": "person A1.1@12@38"
+      },
+      "A1.1@12@38@87": {
+        "type": "person",
+        "label": "person A1.1@12@38@87"
+      },
+      "A1.1@16": {
+        "type": "person",
+        "label": "person A1.1@16"
+      },
+      "A2.0": {
+        "type": "person",
+        "label": "person A2.0"
+      },
+      "A2.0@33": {
+        "type": "person",
+        "label": "person A2.0@33"
+      },
+      "A2.0@33@54": {
+        "type": "person",
+        "label": "person A2.0@33@54"
+      },
+      "A2.1": {
+        "type": "person",
+        "label": "person A2.1"
+      },
+      "I1": {
+        "type": "institution",
+        "label": "institution I1"
+      },
+      "I2": {
+        "type": "institution",
+        "label": "institution I2"
+      },
+      "O:S:P1:P2": {
+        "type": "object",
+        "label": "marker O:S:P1:P2"
+      },
+      "P1": {
+        "type": "place",
+        "label": "settlement P1"
+      },
+      "P2": {
+        "type": "place",
+        "label": "settlement P2"
+      },
+      "S:P1:P2": {
+        "type": "site",
+        "label": "passage S:P1:P2"
+      }
+    },
+    "claims": [
+      {
+        "id": "fact|entity:S:P1:P2",
+        "kind": "fact",
+        "key": "entity:S:P1:P2",
+        "value": {
+          "id": "S:P1:P2",
+          "type": "site"
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:mode",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:mode",
+        "value": "restricted",
+        "ref": {
+          "origin": "E287"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:traffic",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:traffic",
+        "value": 22,
+        "ref": {
+          "origin": "E340"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:incidents",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:incidents",
+        "value": 88,
+        "ref": {
+          "origin": "E2061"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:rites",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:rites",
+        "value": 9,
+        "ref": {
+          "origin": "E1919"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:lastTransfer",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:lastTransfer",
+        "value": -100,
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:bounds:S:P1:P2:P1",
+        "kind": "fact",
+        "key": "rel:bounds:S:P1:P2:P1",
+        "value": {
+          "id": "bounds:S:P1:P2:P1",
+          "type": "bounds",
+          "a": "S:P1:P2",
+          "b": "P1",
+          "value": 1,
+          "since": 0
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:bounds:S:P1:P2:P2",
+        "kind": "fact",
+        "key": "rel:bounds:S:P1:P2:P2",
+        "value": {
+          "id": "bounds:S:P1:P2:P2",
+          "type": "bounds",
+          "a": "S:P1:P2",
+          "b": "P2",
+          "value": 1,
+          "since": 0
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:claim:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:claim:I1:S:P1:P2",
+        "value": {
+          "id": "claim:I1:S:P1:P2",
+          "type": "claim",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E109"
+        }
+      },
+      {
+        "id": "fact|rel:claim:I2:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:claim:I2:S:P1:P2",
+        "value": {
+          "id": "claim:I2:S:P1:P2",
+          "type": "claim",
+          "a": "I2",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E110"
+        }
+      },
+      {
+        "id": "fact|rel:custody:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:custody:I1:S:P1:P2",
+        "value": {
+          "id": "custody:I1:S:P1:P2",
+          "type": "custody",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E111"
+        }
+      },
+      {
+        "id": "fact|rel:located:O:S:P1:P2:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:located:O:S:P1:P2:S:P1:P2",
+        "value": {
+          "id": "located:O:S:P1:P2:S:P1:P2",
+          "type": "located",
+          "a": "O:S:P1:P2",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:commemorates:S:P1:P2:O:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:commemorates:S:P1:P2:O:S:P1:P2",
+        "value": {
+          "id": "commemorates:S:P1:P2:O:S:P1:P2",
+          "type": "commemorates",
+          "a": "S:P1:P2",
+          "b": "O:S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:vow:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:vow:I1:S:P1:P2",
+        "value": {
+          "id": "vow:I1:S:P1:P2",
+          "type": "vow",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E374"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@16:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@16:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@16:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@16",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 16
+        },
+        "ref": {
+          "origin": "E407"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 18
+        },
+        "ref": {
+          "origin": "E460"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 18
+        },
+        "ref": {
+          "origin": "E463"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 20
+        },
+        "ref": {
+          "origin": "E517"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 21
+        },
+        "ref": {
+          "origin": "E551"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@16:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@16:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@16:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@16",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 21
+        },
+        "ref": {
+          "origin": "E552"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 22
+        },
+        "ref": {
+          "origin": "E573"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12@38:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12@38:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12@38:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12@38",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 45
+        },
+        "ref": {
+          "origin": "E1076"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12@38:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12@38:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12@38:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12@38",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 46
+        },
+        "ref": {
+          "origin": "E1091"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15@61:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15@61:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15@61:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15@61",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 61
+        },
+        "ref": {
+          "origin": "E1363"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15@63:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15@63:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15@63:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15@63",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 63
+        },
+        "ref": {
+          "origin": "E1400"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15@61:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15@61:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15@61:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15@61",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 66
+        },
+        "ref": {
+          "origin": "E1455"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15@63:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15@63:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15@63:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15@63",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 69
+        },
+        "ref": {
+          "origin": "E1510"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12@38@87:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12@38@87:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12@38@87:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12@38@87",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 92
+        },
+        "ref": {
+          "origin": "E1919"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12@38@87:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12@38@87",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 93
+        },
+        "ref": {
+          "origin": "E1940"
+        }
+      },
+      {
+        "id": "fact|rel:owns:I1:O:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:owns:I1:O:S:P1:P2",
+        "value": {
+          "id": "owns:I1:O:S:P1:P2",
+          "type": "owns",
+          "a": "I1",
+          "b": "O:S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "account|memory:A1.0|E313",
+        "kind": "account",
+        "key": "memory:A1.0|E313",
+        "value": {
+          "holder": "A1.0",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E316"
+        }
+      },
+      {
+        "id": "fact|occurrence:E313",
+        "kind": "fact",
+        "key": "occurrence:E313",
+        "value": {
+          "id": "E313",
+          "site": "S:P1:P2",
+          "tick": 13,
+          "keeper": "I1",
+          "excluded": "I2"
+        },
+        "ref": {
+          "origin": "E313"
+        }
+      },
+      {
+        "id": "account|memory:A1.1|E313",
+        "kind": "account",
+        "key": "memory:A1.1|E313",
+        "value": {
+          "holder": "A1.1",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E317"
+        }
+      },
+      {
+        "id": "account|memory:A2.0|E313",
+        "kind": "account",
+        "key": "memory:A2.0|E313",
+        "value": {
+          "holder": "A2.0",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E318"
+        }
+      },
+      {
+        "id": "account|memory:A2.1|E313",
+        "kind": "account",
+        "key": "memory:A2.1|E313",
+        "value": {
+          "holder": "A2.1",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E319"
+        }
+      },
+      {
+        "id": "account|memory:I1|E313",
+        "kind": "account",
+        "key": "memory:I1|E313",
+        "value": {
+          "holder": "I1",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E316",
+          "learnedAt": 15,
+          "teacher": "A1.0"
+        },
+        "ref": {
+          "origin": "E377"
+        }
+      },
+      {
+        "id": "account|memory:I2|E313",
+        "kind": "account",
+        "key": "memory:I2|E313",
+        "value": {
+          "holder": "I2",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E318",
+          "learnedAt": 15,
+          "teacher": "A2.0"
+        },
+        "ref": {
+          "origin": "E378"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12|E313",
+        "value": {
+          "holder": "A1.1@12",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E317",
+          "learnedAt": 18,
+          "teacher": "A1.1"
+        },
+        "ref": {
+          "origin": "E463"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15|E313",
+        "value": {
+          "holder": "A1.0@15",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E316",
+          "learnedAt": 21,
+          "teacher": "A1.0"
+        },
+        "ref": {
+          "origin": "E551"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@16|E313",
+        "kind": "account",
+        "key": "memory:A1.1@16|E313",
+        "value": {
+          "holder": "A1.1@16",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E317",
+          "learnedAt": 21,
+          "teacher": "A1.1"
+        },
+        "ref": {
+          "origin": "E552"
+        }
+      },
+      {
+        "id": "account|memory:A2.0@33|E313",
+        "kind": "account",
+        "key": "memory:A2.0@33|E313",
+        "value": {
+          "holder": "A2.0@33",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 1,
+          "source": "E318",
+          "learnedAt": 39,
+          "teacher": "A2.0"
+        },
+        "ref": {
+          "origin": "E960"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12@38|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12@38|E313",
+        "value": {
+          "holder": "A1.1@12@38",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E463",
+          "learnedAt": 45,
+          "teacher": "A1.1@12"
+        },
+        "ref": {
+          "origin": "E1076"
+        }
+      },
+      {
+        "id": "account|memory:A2.0@33@54|E313",
+        "kind": "account",
+        "key": "memory:A2.0@33@54|E313",
+        "value": {
+          "holder": "A2.0@33@54",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 2,
+          "source": "E960",
+          "learnedAt": 60,
+          "teacher": "A2.0@33"
+        },
+        "ref": {
+          "origin": "E1344"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15@61|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15@61|E313",
+        "value": {
+          "holder": "A1.0@15@61",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E551",
+          "learnedAt": 66,
+          "teacher": "A1.0@15"
+        },
+        "ref": {
+          "origin": "E1455"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15@63|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15@63|E313",
+        "value": {
+          "holder": "A1.0@15@63",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E551",
+          "learnedAt": 69,
+          "teacher": "A1.0@15"
+        },
+        "ref": {
+          "origin": "E1510"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12@38@87|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12@38@87|E313",
+        "value": {
+          "holder": "A1.1@12@38@87",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 3,
+          "source": "E1076",
+          "learnedAt": 93,
+          "teacher": "A1.1@12@38"
+        },
+        "ref": {
+          "origin": "E1940"
+        }
+      },
+      {
+        "id": "event|E109",
+        "kind": "event",
+        "key": "E109",
+        "value": {
+          "id": "E109",
+          "tick": 6,
+          "rule": "siteClaim",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E108"
+          ]
+        },
+        "ref": {
+          "origin": "E109"
+        }
+      },
+      {
+        "id": "event|E110",
+        "kind": "event",
+        "key": "E110",
+        "value": {
+          "id": "E110",
+          "tick": 6,
+          "rule": "siteClaim",
+          "args": {
+            "a": "I2",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E108"
+          ]
+        },
+        "ref": {
+          "origin": "E110"
+        }
+      },
+      {
+        "id": "event|E111",
+        "kind": "event",
+        "key": "E111",
+        "value": {
+          "id": "E111",
+          "tick": 6,
+          "rule": "siteCustody",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E104",
+            "E109"
+          ]
+        },
+        "ref": {
+          "origin": "E111"
+        }
+      },
+      {
+        "id": "event|E287",
+        "kind": "event",
+        "key": "E287",
+        "value": {
+          "id": "E287",
+          "tick": 12,
+          "rule": "sitePolicy",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E110",
+            "E111",
+            "E217"
+          ]
+        },
+        "ref": {
+          "origin": "E287"
+        }
+      },
+      {
+        "id": "event|E313",
+        "kind": "event",
+        "key": "E313",
+        "value": {
+          "id": "E313",
+          "tick": 13,
+          "rule": "siteDenial",
+          "args": {
+            "a": "S:P1:P2",
+            "b": "I2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E291"
+          ]
+        },
+        "ref": {
+          "origin": "E313"
+        }
+      },
+      {
+        "id": "event|E373",
+        "kind": "event",
+        "key": "E373",
+        "value": {
+          "id": "E373",
+          "tick": 15,
+          "rule": "siteMemorial",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E194",
+            "E372"
+          ]
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "event|E374",
+        "kind": "event",
+        "key": "E374",
+        "value": {
+          "id": "E374",
+          "tick": 15,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E280",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E374"
+        }
+      },
+      {
+        "id": "event|E407",
+        "kind": "event",
+        "key": "E407",
+        "value": {
+          "id": "E407",
+          "tick": 16,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@16",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E374",
+            "E400"
+          ]
+        },
+        "ref": {
+          "origin": "E407"
+        }
+      },
+      {
+        "id": "event|E460",
+        "kind": "event",
+        "key": "E460",
+        "value": {
+          "id": "E460",
+          "tick": 18,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E407"
+          ]
+        },
+        "ref": {
+          "origin": "E460"
+        }
+      },
+      {
+        "id": "event|E517",
+        "kind": "event",
+        "key": "E517",
+        "value": {
+          "id": "E517",
+          "tick": 20,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E460"
+          ]
+        },
+        "ref": {
+          "origin": "E517"
+        }
+      },
+      {
+        "id": "event|E573",
+        "kind": "event",
+        "key": "E573",
+        "value": {
+          "id": "E573",
+          "tick": 22,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E365",
+            "E373",
+            "E517",
+            "E551"
+          ]
+        },
+        "ref": {
+          "origin": "E573"
+        }
+      },
+      {
+        "id": "event|E1091",
+        "kind": "event",
+        "key": "E1091",
+        "value": {
+          "id": "E1091",
+          "tick": 46,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12@38",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E1076",
+            "E111",
+            "E287",
+            "E373",
+            "E573",
+            "E936"
+          ]
+        },
+        "ref": {
+          "origin": "E1091"
+        }
+      },
+      {
+        "id": "event|E1363",
+        "kind": "event",
+        "key": "E1363",
+        "value": {
+          "id": "E1363",
+          "tick": 61,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15@61",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E1091",
+            "E111",
+            "E1358",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1363"
+        }
+      },
+      {
+        "id": "event|E1400",
+        "kind": "event",
+        "key": "E1400",
+        "value": {
+          "id": "E1400",
+          "tick": 63,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15@63",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E1363",
+            "E1397",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1400"
+        }
+      },
+      {
+        "id": "event|E1919",
+        "kind": "event",
+        "key": "E1919",
+        "value": {
+          "id": "E1919",
+          "tick": 92,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12@38@87",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E1400",
+            "E1826",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1919"
+        }
+      }
+    ],
+    "coverage": {
+      "salientEvents": 15,
+      "includedEvents": 15,
+      "omittedEvents": 0
+    },
+    "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+  },
+  "fantasy": {
+    "schema": "mythogenesis-dossier/v0",
+    "world": "61095a32",
+    "version": "0.6.0",
+    "query": {
+      "id": "S:P1:P2",
+      "mode": "omniscient",
+      "genre": "fantasy",
+      "limit": 24
+    },
+    "roles": {
+      "A1.0": {
+        "type": "person",
+        "label": "inhabitant A1.0"
+      },
+      "A1.0@15": {
+        "type": "person",
+        "label": "inhabitant A1.0@15"
+      },
+      "A1.0@15@61": {
+        "type": "person",
+        "label": "inhabitant A1.0@15@61"
+      },
+      "A1.0@15@63": {
+        "type": "person",
+        "label": "inhabitant A1.0@15@63"
+      },
+      "A1.1": {
+        "type": "person",
+        "label": "inhabitant A1.1"
+      },
+      "A1.1@12": {
+        "type": "person",
+        "label": "inhabitant A1.1@12"
+      },
+      "A1.1@12@38": {
+        "type": "person",
+        "label": "inhabitant A1.1@12@38"
+      },
+      "A1.1@12@38@87": {
+        "type": "person",
+        "label": "inhabitant A1.1@12@38@87"
+      },
+      "A1.1@16": {
+        "type": "person",
+        "label": "inhabitant A1.1@16"
+      },
+      "A2.0": {
+        "type": "person",
+        "label": "inhabitant A2.0"
+      },
+      "A2.0@33": {
+        "type": "person",
+        "label": "inhabitant A2.0@33"
+      },
+      "A2.0@33@54": {
+        "type": "person",
+        "label": "inhabitant A2.0@33@54"
+      },
+      "A2.1": {
+        "type": "person",
+        "label": "inhabitant A2.1"
+      },
+      "I1": {
+        "type": "institution",
+        "label": "ruling house I1"
+      },
+      "I2": {
+        "type": "institution",
+        "label": "ruling house I2"
+      },
+      "O:S:P1:P2": {
+        "type": "object",
+        "label": "commemorative stone O:S:P1:P2"
+      },
+      "P1": {
+        "type": "place",
+        "label": "domain P1"
+      },
+      "P2": {
+        "type": "place",
+        "label": "domain P2"
+      },
+      "S:P1:P2": {
+        "type": "site",
+        "label": "border crossing S:P1:P2"
+      }
+    },
+    "claims": [
+      {
+        "id": "fact|entity:S:P1:P2",
+        "kind": "fact",
+        "key": "entity:S:P1:P2",
+        "value": {
+          "id": "S:P1:P2",
+          "type": "site"
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:mode",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:mode",
+        "value": "restricted",
+        "ref": {
+          "origin": "E287"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:traffic",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:traffic",
+        "value": 22,
+        "ref": {
+          "origin": "E340"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:incidents",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:incidents",
+        "value": 88,
+        "ref": {
+          "origin": "E2061"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:rites",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:rites",
+        "value": 9,
+        "ref": {
+          "origin": "E1919"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:lastTransfer",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:lastTransfer",
+        "value": -100,
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:bounds:S:P1:P2:P1",
+        "kind": "fact",
+        "key": "rel:bounds:S:P1:P2:P1",
+        "value": {
+          "id": "bounds:S:P1:P2:P1",
+          "type": "bounds",
+          "a": "S:P1:P2",
+          "b": "P1",
+          "value": 1,
+          "since": 0
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:bounds:S:P1:P2:P2",
+        "kind": "fact",
+        "key": "rel:bounds:S:P1:P2:P2",
+        "value": {
+          "id": "bounds:S:P1:P2:P2",
+          "type": "bounds",
+          "a": "S:P1:P2",
+          "b": "P2",
+          "value": 1,
+          "since": 0
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:claim:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:claim:I1:S:P1:P2",
+        "value": {
+          "id": "claim:I1:S:P1:P2",
+          "type": "claim",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E109"
+        }
+      },
+      {
+        "id": "fact|rel:claim:I2:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:claim:I2:S:P1:P2",
+        "value": {
+          "id": "claim:I2:S:P1:P2",
+          "type": "claim",
+          "a": "I2",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E110"
+        }
+      },
+      {
+        "id": "fact|rel:custody:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:custody:I1:S:P1:P2",
+        "value": {
+          "id": "custody:I1:S:P1:P2",
+          "type": "custody",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E111"
+        }
+      },
+      {
+        "id": "fact|rel:located:O:S:P1:P2:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:located:O:S:P1:P2:S:P1:P2",
+        "value": {
+          "id": "located:O:S:P1:P2:S:P1:P2",
+          "type": "located",
+          "a": "O:S:P1:P2",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:commemorates:S:P1:P2:O:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:commemorates:S:P1:P2:O:S:P1:P2",
+        "value": {
+          "id": "commemorates:S:P1:P2:O:S:P1:P2",
+          "type": "commemorates",
+          "a": "S:P1:P2",
+          "b": "O:S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:vow:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:vow:I1:S:P1:P2",
+        "value": {
+          "id": "vow:I1:S:P1:P2",
+          "type": "vow",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E374"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@16:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@16:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@16:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@16",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 16
+        },
+        "ref": {
+          "origin": "E407"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 18
+        },
+        "ref": {
+          "origin": "E460"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 18
+        },
+        "ref": {
+          "origin": "E463"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 20
+        },
+        "ref": {
+          "origin": "E517"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 21
+        },
+        "ref": {
+          "origin": "E551"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@16:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@16:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@16:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@16",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 21
+        },
+        "ref": {
+          "origin": "E552"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 22
+        },
+        "ref": {
+          "origin": "E573"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12@38:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12@38:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12@38:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12@38",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 45
+        },
+        "ref": {
+          "origin": "E1076"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12@38:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12@38:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12@38:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12@38",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 46
+        },
+        "ref": {
+          "origin": "E1091"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15@61:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15@61:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15@61:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15@61",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 61
+        },
+        "ref": {
+          "origin": "E1363"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15@63:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15@63:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15@63:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15@63",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 63
+        },
+        "ref": {
+          "origin": "E1400"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15@61:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15@61:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15@61:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15@61",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 66
+        },
+        "ref": {
+          "origin": "E1455"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15@63:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15@63:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15@63:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15@63",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 69
+        },
+        "ref": {
+          "origin": "E1510"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12@38@87:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12@38@87:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12@38@87:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12@38@87",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 92
+        },
+        "ref": {
+          "origin": "E1919"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12@38@87:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12@38@87",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 93
+        },
+        "ref": {
+          "origin": "E1940"
+        }
+      },
+      {
+        "id": "fact|rel:owns:I1:O:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:owns:I1:O:S:P1:P2",
+        "value": {
+          "id": "owns:I1:O:S:P1:P2",
+          "type": "owns",
+          "a": "I1",
+          "b": "O:S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "account|memory:A1.0|E313",
+        "kind": "account",
+        "key": "memory:A1.0|E313",
+        "value": {
+          "holder": "A1.0",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E316"
+        }
+      },
+      {
+        "id": "fact|occurrence:E313",
+        "kind": "fact",
+        "key": "occurrence:E313",
+        "value": {
+          "id": "E313",
+          "site": "S:P1:P2",
+          "tick": 13,
+          "keeper": "I1",
+          "excluded": "I2"
+        },
+        "ref": {
+          "origin": "E313"
+        }
+      },
+      {
+        "id": "account|memory:A1.1|E313",
+        "kind": "account",
+        "key": "memory:A1.1|E313",
+        "value": {
+          "holder": "A1.1",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E317"
+        }
+      },
+      {
+        "id": "account|memory:A2.0|E313",
+        "kind": "account",
+        "key": "memory:A2.0|E313",
+        "value": {
+          "holder": "A2.0",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E318"
+        }
+      },
+      {
+        "id": "account|memory:A2.1|E313",
+        "kind": "account",
+        "key": "memory:A2.1|E313",
+        "value": {
+          "holder": "A2.1",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E319"
+        }
+      },
+      {
+        "id": "account|memory:I1|E313",
+        "kind": "account",
+        "key": "memory:I1|E313",
+        "value": {
+          "holder": "I1",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E316",
+          "learnedAt": 15,
+          "teacher": "A1.0"
+        },
+        "ref": {
+          "origin": "E377"
+        }
+      },
+      {
+        "id": "account|memory:I2|E313",
+        "kind": "account",
+        "key": "memory:I2|E313",
+        "value": {
+          "holder": "I2",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E318",
+          "learnedAt": 15,
+          "teacher": "A2.0"
+        },
+        "ref": {
+          "origin": "E378"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12|E313",
+        "value": {
+          "holder": "A1.1@12",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E317",
+          "learnedAt": 18,
+          "teacher": "A1.1"
+        },
+        "ref": {
+          "origin": "E463"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15|E313",
+        "value": {
+          "holder": "A1.0@15",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E316",
+          "learnedAt": 21,
+          "teacher": "A1.0"
+        },
+        "ref": {
+          "origin": "E551"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@16|E313",
+        "kind": "account",
+        "key": "memory:A1.1@16|E313",
+        "value": {
+          "holder": "A1.1@16",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E317",
+          "learnedAt": 21,
+          "teacher": "A1.1"
+        },
+        "ref": {
+          "origin": "E552"
+        }
+      },
+      {
+        "id": "account|memory:A2.0@33|E313",
+        "kind": "account",
+        "key": "memory:A2.0@33|E313",
+        "value": {
+          "holder": "A2.0@33",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 1,
+          "source": "E318",
+          "learnedAt": 39,
+          "teacher": "A2.0"
+        },
+        "ref": {
+          "origin": "E960"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12@38|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12@38|E313",
+        "value": {
+          "holder": "A1.1@12@38",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E463",
+          "learnedAt": 45,
+          "teacher": "A1.1@12"
+        },
+        "ref": {
+          "origin": "E1076"
+        }
+      },
+      {
+        "id": "account|memory:A2.0@33@54|E313",
+        "kind": "account",
+        "key": "memory:A2.0@33@54|E313",
+        "value": {
+          "holder": "A2.0@33@54",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 2,
+          "source": "E960",
+          "learnedAt": 60,
+          "teacher": "A2.0@33"
+        },
+        "ref": {
+          "origin": "E1344"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15@61|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15@61|E313",
+        "value": {
+          "holder": "A1.0@15@61",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E551",
+          "learnedAt": 66,
+          "teacher": "A1.0@15"
+        },
+        "ref": {
+          "origin": "E1455"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15@63|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15@63|E313",
+        "value": {
+          "holder": "A1.0@15@63",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E551",
+          "learnedAt": 69,
+          "teacher": "A1.0@15"
+        },
+        "ref": {
+          "origin": "E1510"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12@38@87|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12@38@87|E313",
+        "value": {
+          "holder": "A1.1@12@38@87",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 3,
+          "source": "E1076",
+          "learnedAt": 93,
+          "teacher": "A1.1@12@38"
+        },
+        "ref": {
+          "origin": "E1940"
+        }
+      },
+      {
+        "id": "event|E109",
+        "kind": "event",
+        "key": "E109",
+        "value": {
+          "id": "E109",
+          "tick": 6,
+          "rule": "siteClaim",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E108"
+          ]
+        },
+        "ref": {
+          "origin": "E109"
+        }
+      },
+      {
+        "id": "event|E110",
+        "kind": "event",
+        "key": "E110",
+        "value": {
+          "id": "E110",
+          "tick": 6,
+          "rule": "siteClaim",
+          "args": {
+            "a": "I2",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E108"
+          ]
+        },
+        "ref": {
+          "origin": "E110"
+        }
+      },
+      {
+        "id": "event|E111",
+        "kind": "event",
+        "key": "E111",
+        "value": {
+          "id": "E111",
+          "tick": 6,
+          "rule": "siteCustody",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E104",
+            "E109"
+          ]
+        },
+        "ref": {
+          "origin": "E111"
+        }
+      },
+      {
+        "id": "event|E287",
+        "kind": "event",
+        "key": "E287",
+        "value": {
+          "id": "E287",
+          "tick": 12,
+          "rule": "sitePolicy",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E110",
+            "E111",
+            "E217"
+          ]
+        },
+        "ref": {
+          "origin": "E287"
+        }
+      },
+      {
+        "id": "event|E313",
+        "kind": "event",
+        "key": "E313",
+        "value": {
+          "id": "E313",
+          "tick": 13,
+          "rule": "siteDenial",
+          "args": {
+            "a": "S:P1:P2",
+            "b": "I2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E291"
+          ]
+        },
+        "ref": {
+          "origin": "E313"
+        }
+      },
+      {
+        "id": "event|E373",
+        "kind": "event",
+        "key": "E373",
+        "value": {
+          "id": "E373",
+          "tick": 15,
+          "rule": "siteMemorial",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E194",
+            "E372"
+          ]
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "event|E374",
+        "kind": "event",
+        "key": "E374",
+        "value": {
+          "id": "E374",
+          "tick": 15,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E280",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E374"
+        }
+      },
+      {
+        "id": "event|E407",
+        "kind": "event",
+        "key": "E407",
+        "value": {
+          "id": "E407",
+          "tick": 16,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@16",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E374",
+            "E400"
+          ]
+        },
+        "ref": {
+          "origin": "E407"
+        }
+      },
+      {
+        "id": "event|E460",
+        "kind": "event",
+        "key": "E460",
+        "value": {
+          "id": "E460",
+          "tick": 18,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E407"
+          ]
+        },
+        "ref": {
+          "origin": "E460"
+        }
+      },
+      {
+        "id": "event|E517",
+        "kind": "event",
+        "key": "E517",
+        "value": {
+          "id": "E517",
+          "tick": 20,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E460"
+          ]
+        },
+        "ref": {
+          "origin": "E517"
+        }
+      },
+      {
+        "id": "event|E573",
+        "kind": "event",
+        "key": "E573",
+        "value": {
+          "id": "E573",
+          "tick": 22,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E365",
+            "E373",
+            "E517",
+            "E551"
+          ]
+        },
+        "ref": {
+          "origin": "E573"
+        }
+      },
+      {
+        "id": "event|E1091",
+        "kind": "event",
+        "key": "E1091",
+        "value": {
+          "id": "E1091",
+          "tick": 46,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12@38",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E1076",
+            "E111",
+            "E287",
+            "E373",
+            "E573",
+            "E936"
+          ]
+        },
+        "ref": {
+          "origin": "E1091"
+        }
+      },
+      {
+        "id": "event|E1363",
+        "kind": "event",
+        "key": "E1363",
+        "value": {
+          "id": "E1363",
+          "tick": 61,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15@61",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E1091",
+            "E111",
+            "E1358",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1363"
+        }
+      },
+      {
+        "id": "event|E1400",
+        "kind": "event",
+        "key": "E1400",
+        "value": {
+          "id": "E1400",
+          "tick": 63,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15@63",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E1363",
+            "E1397",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1400"
+        }
+      },
+      {
+        "id": "event|E1919",
+        "kind": "event",
+        "key": "E1919",
+        "value": {
+          "id": "E1919",
+          "tick": 92,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12@38@87",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E1400",
+            "E1826",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1919"
+        }
+      }
+    ],
+    "coverage": {
+      "salientEvents": 15,
+      "includedEvents": 15,
+      "omittedEvents": 0
+    },
+    "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+  },
+  "space": {
+    "schema": "mythogenesis-dossier/v0",
+    "world": "61095a32",
+    "version": "0.6.0",
+    "query": {
+      "id": "S:P1:P2",
+      "mode": "omniscient",
+      "genre": "space",
+      "limit": 24
+    },
+    "roles": {
+      "A1.0": {
+        "type": "person",
+        "label": "resident A1.0"
+      },
+      "A1.0@15": {
+        "type": "person",
+        "label": "resident A1.0@15"
+      },
+      "A1.0@15@61": {
+        "type": "person",
+        "label": "resident A1.0@15@61"
+      },
+      "A1.0@15@63": {
+        "type": "person",
+        "label": "resident A1.0@15@63"
+      },
+      "A1.1": {
+        "type": "person",
+        "label": "resident A1.1"
+      },
+      "A1.1@12": {
+        "type": "person",
+        "label": "resident A1.1@12"
+      },
+      "A1.1@12@38": {
+        "type": "person",
+        "label": "resident A1.1@12@38"
+      },
+      "A1.1@12@38@87": {
+        "type": "person",
+        "label": "resident A1.1@12@38@87"
+      },
+      "A1.1@16": {
+        "type": "person",
+        "label": "resident A1.1@16"
+      },
+      "A2.0": {
+        "type": "person",
+        "label": "resident A2.0"
+      },
+      "A2.0@33": {
+        "type": "person",
+        "label": "resident A2.0@33"
+      },
+      "A2.0@33@54": {
+        "type": "person",
+        "label": "resident A2.0@33@54"
+      },
+      "A2.1": {
+        "type": "person",
+        "label": "resident A2.1"
+      },
+      "I1": {
+        "type": "institution",
+        "label": "governing authority I1"
+      },
+      "I2": {
+        "type": "institution",
+        "label": "governing authority I2"
+      },
+      "O:S:P1:P2": {
+        "type": "object",
+        "label": "commemorative beacon O:S:P1:P2"
+      },
+      "P1": {
+        "type": "place",
+        "label": "habitat P1"
+      },
+      "P2": {
+        "type": "place",
+        "label": "habitat P2"
+      },
+      "S:P1:P2": {
+        "type": "site",
+        "label": "transit checkpoint S:P1:P2"
+      }
+    },
+    "claims": [
+      {
+        "id": "fact|entity:S:P1:P2",
+        "kind": "fact",
+        "key": "entity:S:P1:P2",
+        "value": {
+          "id": "S:P1:P2",
+          "type": "site"
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:mode",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:mode",
+        "value": "restricted",
+        "ref": {
+          "origin": "E287"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:traffic",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:traffic",
+        "value": 22,
+        "ref": {
+          "origin": "E340"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:incidents",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:incidents",
+        "value": 88,
+        "ref": {
+          "origin": "E2061"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:rites",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:rites",
+        "value": 9,
+        "ref": {
+          "origin": "E1919"
+        }
+      },
+      {
+        "id": "fact|attr:S:P1:P2:lastTransfer",
+        "kind": "fact",
+        "key": "attr:S:P1:P2:lastTransfer",
+        "value": -100,
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:bounds:S:P1:P2:P1",
+        "kind": "fact",
+        "key": "rel:bounds:S:P1:P2:P1",
+        "value": {
+          "id": "bounds:S:P1:P2:P1",
+          "type": "bounds",
+          "a": "S:P1:P2",
+          "b": "P1",
+          "value": 1,
+          "since": 0
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:bounds:S:P1:P2:P2",
+        "kind": "fact",
+        "key": "rel:bounds:S:P1:P2:P2",
+        "value": {
+          "id": "bounds:S:P1:P2:P2",
+          "type": "bounds",
+          "a": "S:P1:P2",
+          "b": "P2",
+          "value": 1,
+          "since": 0
+        },
+        "ref": {
+          "origin": "genesis"
+        }
+      },
+      {
+        "id": "fact|rel:claim:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:claim:I1:S:P1:P2",
+        "value": {
+          "id": "claim:I1:S:P1:P2",
+          "type": "claim",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E109"
+        }
+      },
+      {
+        "id": "fact|rel:claim:I2:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:claim:I2:S:P1:P2",
+        "value": {
+          "id": "claim:I2:S:P1:P2",
+          "type": "claim",
+          "a": "I2",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E110"
+        }
+      },
+      {
+        "id": "fact|rel:custody:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:custody:I1:S:P1:P2",
+        "value": {
+          "id": "custody:I1:S:P1:P2",
+          "type": "custody",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 6
+        },
+        "ref": {
+          "origin": "E111"
+        }
+      },
+      {
+        "id": "fact|rel:located:O:S:P1:P2:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:located:O:S:P1:P2:S:P1:P2",
+        "value": {
+          "id": "located:O:S:P1:P2:S:P1:P2",
+          "type": "located",
+          "a": "O:S:P1:P2",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:commemorates:S:P1:P2:O:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:commemorates:S:P1:P2:O:S:P1:P2",
+        "value": {
+          "id": "commemorates:S:P1:P2:O:S:P1:P2",
+          "type": "commemorates",
+          "a": "S:P1:P2",
+          "b": "O:S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:vow:I1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:vow:I1:S:P1:P2",
+        "value": {
+          "id": "vow:I1:S:P1:P2",
+          "type": "vow",
+          "a": "I1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E374"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@16:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@16:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@16:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@16",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 16
+        },
+        "ref": {
+          "origin": "E407"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 18
+        },
+        "ref": {
+          "origin": "E460"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 18
+        },
+        "ref": {
+          "origin": "E463"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 20
+        },
+        "ref": {
+          "origin": "E517"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 21
+        },
+        "ref": {
+          "origin": "E551"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@16:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@16:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@16:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@16",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 21
+        },
+        "ref": {
+          "origin": "E552"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 22
+        },
+        "ref": {
+          "origin": "E573"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12@38:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12@38:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12@38:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12@38",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 45
+        },
+        "ref": {
+          "origin": "E1076"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12@38:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12@38:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12@38:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12@38",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 46
+        },
+        "ref": {
+          "origin": "E1091"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15@61:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15@61:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15@61:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15@61",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 61
+        },
+        "ref": {
+          "origin": "E1363"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.0@15@63:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.0@15@63:S:P1:P2",
+        "value": {
+          "id": "visit:A1.0@15@63:S:P1:P2",
+          "type": "visit",
+          "a": "A1.0@15@63",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 63
+        },
+        "ref": {
+          "origin": "E1400"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15@61:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15@61:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15@61:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15@61",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 66
+        },
+        "ref": {
+          "origin": "E1455"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.0@15@63:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.0@15@63:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.0@15@63:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.0@15@63",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 69
+        },
+        "ref": {
+          "origin": "E1510"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12@38@87:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12@38@87:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12@38@87:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12@38@87",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 92
+        },
+        "ref": {
+          "origin": "E1919"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12@38@87:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12@38@87",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 93
+        },
+        "ref": {
+          "origin": "E1940"
+        }
+      },
+      {
+        "id": "fact|rel:owns:I1:O:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:owns:I1:O:S:P1:P2",
+        "value": {
+          "id": "owns:I1:O:S:P1:P2",
+          "type": "owns",
+          "a": "I1",
+          "b": "O:S:P1:P2",
+          "value": 1,
+          "since": 15
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "account|memory:A1.0|E313",
+        "kind": "account",
+        "key": "memory:A1.0|E313",
+        "value": {
+          "holder": "A1.0",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E316"
+        }
+      },
+      {
+        "id": "fact|occurrence:E313",
+        "kind": "fact",
+        "key": "occurrence:E313",
+        "value": {
+          "id": "E313",
+          "site": "S:P1:P2",
+          "tick": 13,
+          "keeper": "I1",
+          "excluded": "I2"
+        },
+        "ref": {
+          "origin": "E313"
+        }
+      },
+      {
+        "id": "account|memory:A1.1|E313",
+        "kind": "account",
+        "key": "memory:A1.1|E313",
+        "value": {
+          "holder": "A1.1",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E317"
+        }
+      },
+      {
+        "id": "account|memory:A2.0|E313",
+        "kind": "account",
+        "key": "memory:A2.0|E313",
+        "value": {
+          "holder": "A2.0",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E318"
+        }
+      },
+      {
+        "id": "account|memory:A2.1|E313",
+        "kind": "account",
+        "key": "memory:A2.1|E313",
+        "value": {
+          "holder": "A2.1",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E313",
+          "learnedAt": 13
+        },
+        "ref": {
+          "origin": "E319"
+        }
+      },
+      {
+        "id": "account|memory:I1|E313",
+        "kind": "account",
+        "key": "memory:I1|E313",
+        "value": {
+          "holder": "I1",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 0,
+          "source": "E316",
+          "learnedAt": 15,
+          "teacher": "A1.0"
+        },
+        "ref": {
+          "origin": "E377"
+        }
+      },
+      {
+        "id": "account|memory:I2|E313",
+        "kind": "account",
+        "key": "memory:I2|E313",
+        "value": {
+          "holder": "I2",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 0,
+          "source": "E318",
+          "learnedAt": 15,
+          "teacher": "A2.0"
+        },
+        "ref": {
+          "origin": "E378"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12|E313",
+        "value": {
+          "holder": "A1.1@12",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E317",
+          "learnedAt": 18,
+          "teacher": "A1.1"
+        },
+        "ref": {
+          "origin": "E463"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15|E313",
+        "value": {
+          "holder": "A1.0@15",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E316",
+          "learnedAt": 21,
+          "teacher": "A1.0"
+        },
+        "ref": {
+          "origin": "E551"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@16|E313",
+        "kind": "account",
+        "key": "memory:A1.1@16|E313",
+        "value": {
+          "holder": "A1.1@16",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 1,
+          "source": "E317",
+          "learnedAt": 21,
+          "teacher": "A1.1"
+        },
+        "ref": {
+          "origin": "E552"
+        }
+      },
+      {
+        "id": "account|memory:A2.0@33|E313",
+        "kind": "account",
+        "key": "memory:A2.0@33|E313",
+        "value": {
+          "holder": "A2.0@33",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 1,
+          "source": "E318",
+          "learnedAt": 39,
+          "teacher": "A2.0"
+        },
+        "ref": {
+          "origin": "E960"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12@38|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12@38|E313",
+        "value": {
+          "holder": "A1.1@12@38",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E463",
+          "learnedAt": 45,
+          "teacher": "A1.1@12"
+        },
+        "ref": {
+          "origin": "E1076"
+        }
+      },
+      {
+        "id": "account|memory:A2.0@33@54|E313",
+        "kind": "account",
+        "key": "memory:A2.0@33@54|E313",
+        "value": {
+          "holder": "A2.0@33@54",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 2,
+          "source": "E960",
+          "learnedAt": 60,
+          "teacher": "A2.0@33"
+        },
+        "ref": {
+          "origin": "E1344"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15@61|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15@61|E313",
+        "value": {
+          "holder": "A1.0@15@61",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E551",
+          "learnedAt": 66,
+          "teacher": "A1.0@15"
+        },
+        "ref": {
+          "origin": "E1455"
+        }
+      },
+      {
+        "id": "account|memory:A1.0@15@63|E313",
+        "kind": "account",
+        "key": "memory:A1.0@15@63|E313",
+        "value": {
+          "holder": "A1.0@15@63",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E551",
+          "learnedAt": 69,
+          "teacher": "A1.0@15"
+        },
+        "ref": {
+          "origin": "E1510"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12@38@87|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12@38@87|E313",
+        "value": {
+          "holder": "A1.1@12@38@87",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 3,
+          "source": "E1076",
+          "learnedAt": 93,
+          "teacher": "A1.1@12@38"
+        },
+        "ref": {
+          "origin": "E1940"
+        }
+      },
+      {
+        "id": "event|E109",
+        "kind": "event",
+        "key": "E109",
+        "value": {
+          "id": "E109",
+          "tick": 6,
+          "rule": "siteClaim",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E108"
+          ]
+        },
+        "ref": {
+          "origin": "E109"
+        }
+      },
+      {
+        "id": "event|E110",
+        "kind": "event",
+        "key": "E110",
+        "value": {
+          "id": "E110",
+          "tick": 6,
+          "rule": "siteClaim",
+          "args": {
+            "a": "I2",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E108"
+          ]
+        },
+        "ref": {
+          "origin": "E110"
+        }
+      },
+      {
+        "id": "event|E111",
+        "kind": "event",
+        "key": "E111",
+        "value": {
+          "id": "E111",
+          "tick": 6,
+          "rule": "siteCustody",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E104",
+            "E109"
+          ]
+        },
+        "ref": {
+          "origin": "E111"
+        }
+      },
+      {
+        "id": "event|E287",
+        "kind": "event",
+        "key": "E287",
+        "value": {
+          "id": "E287",
+          "tick": 12,
+          "rule": "sitePolicy",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E110",
+            "E111",
+            "E217"
+          ]
+        },
+        "ref": {
+          "origin": "E287"
+        }
+      },
+      {
+        "id": "event|E313",
+        "kind": "event",
+        "key": "E313",
+        "value": {
+          "id": "E313",
+          "tick": 13,
+          "rule": "siteDenial",
+          "args": {
+            "a": "S:P1:P2",
+            "b": "I2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E291"
+          ]
+        },
+        "ref": {
+          "origin": "E313"
+        }
+      },
+      {
+        "id": "event|E373",
+        "kind": "event",
+        "key": "E373",
+        "value": {
+          "id": "E373",
+          "tick": 15,
+          "rule": "siteMemorial",
+          "args": {
+            "a": "I1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E194",
+            "E372"
+          ]
+        },
+        "ref": {
+          "origin": "E373"
+        }
+      },
+      {
+        "id": "event|E374",
+        "kind": "event",
+        "key": "E374",
+        "value": {
+          "id": "E374",
+          "tick": 15,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E280",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E374"
+        }
+      },
+      {
+        "id": "event|E407",
+        "kind": "event",
+        "key": "E407",
+        "value": {
+          "id": "E407",
+          "tick": 16,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@16",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E374",
+            "E400"
+          ]
+        },
+        "ref": {
+          "origin": "E407"
+        }
+      },
+      {
+        "id": "event|E460",
+        "kind": "event",
+        "key": "E460",
+        "value": {
+          "id": "E460",
+          "tick": 18,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E407"
+          ]
+        },
+        "ref": {
+          "origin": "E460"
+        }
+      },
+      {
+        "id": "event|E517",
+        "kind": "event",
+        "key": "E517",
+        "value": {
+          "id": "E517",
+          "tick": 20,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E373",
+            "E460"
+          ]
+        },
+        "ref": {
+          "origin": "E517"
+        }
+      },
+      {
+        "id": "event|E573",
+        "kind": "event",
+        "key": "E573",
+        "value": {
+          "id": "E573",
+          "tick": 22,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E287",
+            "E365",
+            "E373",
+            "E517",
+            "E551"
+          ]
+        },
+        "ref": {
+          "origin": "E573"
+        }
+      },
+      {
+        "id": "event|E1091",
+        "kind": "event",
+        "key": "E1091",
+        "value": {
+          "id": "E1091",
+          "tick": 46,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12@38",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E1076",
+            "E111",
+            "E287",
+            "E373",
+            "E573",
+            "E936"
+          ]
+        },
+        "ref": {
+          "origin": "E1091"
+        }
+      },
+      {
+        "id": "event|E1363",
+        "kind": "event",
+        "key": "E1363",
+        "value": {
+          "id": "E1363",
+          "tick": 61,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15@61",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E1091",
+            "E111",
+            "E1358",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1363"
+        }
+      },
+      {
+        "id": "event|E1400",
+        "kind": "event",
+        "key": "E1400",
+        "value": {
+          "id": "E1400",
+          "tick": 63,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.0@15@63",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E1363",
+            "E1397",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1400"
+        }
+      },
+      {
+        "id": "event|E1919",
+        "kind": "event",
+        "key": "E1919",
+        "value": {
+          "id": "E1919",
+          "tick": 92,
+          "rule": "siteVisit",
+          "args": {
+            "a": "A1.1@12@38@87",
+            "b": "S:P1:P2"
+          },
+          "causes": [
+            "E111",
+            "E1400",
+            "E1826",
+            "E287",
+            "E373"
+          ]
+        },
+        "ref": {
+          "origin": "E1919"
+        }
+      }
+    ],
+    "coverage": {
+      "salientEvents": 15,
+      "includedEvents": 15,
+      "omittedEvents": 0
+    },
+    "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+  },
+  "actor": {
+    "schema": "mythogenesis-dossier/v0",
+    "world": "61095a32",
+    "version": "0.6.0",
+    "query": {
+      "id": "A1.1@12@38@87",
+      "mode": "actor",
+      "genre": "neutral",
+      "limit": 24
+    },
+    "roles": {
+      "A1.1@12@38": {
+        "type": "person",
+        "label": "person A1.1@12@38"
+      },
+      "A1.1@12@38@87": {
+        "type": "person",
+        "label": "person A1.1@12@38@87"
+      },
+      "P1": {
+        "type": "place",
+        "label": "settlement P1"
+      },
+      "S:P1:P2": {
+        "type": "site",
+        "label": "passage S:P1:P2"
+      }
+    },
+    "claims": [
+      {
+        "id": "fact|entity:A1.1@12@38@87",
+        "kind": "fact",
+        "key": "entity:A1.1@12@38@87",
+        "value": {
+          "id": "A1.1@12@38@87",
+          "type": "person"
+        },
+        "ref": {
+          "origin": "E1826"
+        }
+      },
+      {
+        "id": "fact|attr:A1.1@12@38@87:born",
+        "kind": "fact",
+        "key": "attr:A1.1@12@38@87:born",
+        "value": 87,
+        "ref": {
+          "origin": "E1826"
+        }
+      },
+      {
+        "id": "fact|attr:A1.1@12@38@87:alive",
+        "kind": "fact",
+        "key": "attr:A1.1@12@38@87:alive",
+        "value": true,
+        "ref": {
+          "origin": "E1826"
+        }
+      },
+      {
+        "id": "fact|attr:A1.1@12@38@87:goal",
+        "kind": "fact",
+        "key": "attr:A1.1@12@38@87:goal",
+        "value": "security",
+        "ref": {
+          "origin": "E1826"
+        }
+      },
+      {
+        "id": "fact|rel:parent:A1.1@12@38:A1.1@12@38@87",
+        "kind": "fact",
+        "key": "rel:parent:A1.1@12@38:A1.1@12@38@87",
+        "value": {
+          "id": "parent:A1.1@12@38:A1.1@12@38@87",
+          "type": "parent",
+          "a": "A1.1@12@38",
+          "b": "A1.1@12@38@87",
+          "value": 1,
+          "since": 87
+        },
+        "ref": {
+          "origin": "E1826"
+        }
+      },
+      {
+        "id": "fact|rel:resides:A1.1@12@38@87:P1",
+        "kind": "fact",
+        "key": "rel:resides:A1.1@12@38@87:P1",
+        "value": {
+          "id": "resides:A1.1@12@38@87:P1",
+          "type": "resides",
+          "a": "A1.1@12@38@87",
+          "b": "P1",
+          "value": 1,
+          "since": 87
+        },
+        "ref": {
+          "origin": "E1826"
+        }
+      },
+      {
+        "id": "fact|rel:visit:A1.1@12@38@87:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:visit:A1.1@12@38@87:S:P1:P2",
+        "value": {
+          "id": "visit:A1.1@12@38@87:S:P1:P2",
+          "type": "visit",
+          "a": "A1.1@12@38@87",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 92
+        },
+        "ref": {
+          "origin": "E1919"
+        }
+      },
+      {
+        "id": "fact|rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+        "kind": "fact",
+        "key": "rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+        "value": {
+          "id": "inheritedVow:A1.1@12@38@87:S:P1:P2",
+          "type": "inheritedVow",
+          "a": "A1.1@12@38@87",
+          "b": "S:P1:P2",
+          "value": 1,
+          "since": 93
+        },
+        "ref": {
+          "origin": "E1940"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12@38@87|E313",
+        "kind": "account",
+        "key": "memory:A1.1@12@38@87|E313",
+        "value": {
+          "holder": "A1.1@12@38@87",
+          "occurrence": "E313",
+          "interpretation": "protection",
+          "generation": 3,
+          "source": "E1076",
+          "learnedAt": 93,
+          "teacher": "A1.1@12@38"
+        },
+        "ref": {
+          "origin": "E1940"
+        }
+      },
+      {
+        "id": "account|memory:A1.1@12@38@87|E570",
+        "kind": "account",
+        "key": "memory:A1.1@12@38@87|E570",
+        "value": {
+          "holder": "A1.1@12@38@87",
+          "occurrence": "E570",
+          "interpretation": "protection",
+          "generation": 2,
+          "source": "E1077",
+          "learnedAt": 93,
+          "teacher": "A1.1@12@38"
+        },
+        "ref": {
+          "origin": "E1941"
+        }
+      },
+      {
+        "id": "belief|belief:A1.1@12@38@87:P1:unrest",
+        "kind": "belief",
+        "key": "belief:A1.1@12@38@87:P1:unrest",
+        "value": {
+          "holder": "A1.1@12@38@87",
+          "subject": "P1",
+          "key": "unrest",
+          "value": 0,
+          "tick": 100,
+          "observedAt": 100,
+          "source": "E2060"
+        },
+        "ref": {
+          "origin": "E2060"
+        }
+      }
+    ],
+    "coverage": {
+      "salientEvents": 0,
+      "includedEvents": 0,
+      "omittedEvents": 0
+    },
+    "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+  },
+  "opposite": {
+    "schema": "mythogenesis-dossier/v0",
+    "world": "61095a32",
+    "version": "0.6.0",
+    "query": {
+      "id": "A2.0@33@54",
+      "mode": "actor",
+      "genre": "neutral",
+      "limit": 24
+    },
+    "roles": {
+      "A2.0@33": {
+        "type": "person",
+        "label": "person A2.0@33"
+      },
+      "A2.0@33@54": {
+        "type": "person",
+        "label": "person A2.0@33@54"
+      },
+      "P2": {
+        "type": "place",
+        "label": "settlement P2"
+      }
+    },
+    "claims": [
+      {
+        "id": "fact|entity:A2.0@33@54",
+        "kind": "fact",
+        "key": "entity:A2.0@33@54",
+        "value": {
+          "id": "A2.0@33@54",
+          "type": "person"
+        },
+        "ref": {
+          "origin": "E1236"
+        }
+      },
+      {
+        "id": "fact|attr:A2.0@33@54:born",
+        "kind": "fact",
+        "key": "attr:A2.0@33@54:born",
+        "value": 54,
+        "ref": {
+          "origin": "E1236"
+        }
+      },
+      {
+        "id": "fact|attr:A2.0@33@54:alive",
+        "kind": "fact",
+        "key": "attr:A2.0@33@54:alive",
+        "value": true,
+        "ref": {
+          "origin": "E1236"
+        }
+      },
+      {
+        "id": "fact|attr:A2.0@33@54:goal",
+        "kind": "fact",
+        "key": "attr:A2.0@33@54:goal",
+        "value": "security",
+        "ref": {
+          "origin": "E1236"
+        }
+      },
+      {
+        "id": "fact|rel:parent:A2.0@33:A2.0@33@54",
+        "kind": "fact",
+        "key": "rel:parent:A2.0@33:A2.0@33@54",
+        "value": {
+          "id": "parent:A2.0@33:A2.0@33@54",
+          "type": "parent",
+          "a": "A2.0@33",
+          "b": "A2.0@33@54",
+          "value": 1,
+          "since": 54
+        },
+        "ref": {
+          "origin": "E1236"
+        }
+      },
+      {
+        "id": "fact|rel:resides:A2.0@33@54:P2",
+        "kind": "fact",
+        "key": "rel:resides:A2.0@33@54:P2",
+        "value": {
+          "id": "resides:A2.0@33@54:P2",
+          "type": "resides",
+          "a": "A2.0@33@54",
+          "b": "P2",
+          "value": 1,
+          "since": 54
+        },
+        "ref": {
+          "origin": "E1236"
+        }
+      },
+      {
+        "id": "account|memory:A2.0@33@54|E313",
+        "kind": "account",
+        "key": "memory:A2.0@33@54|E313",
+        "value": {
+          "holder": "A2.0@33@54",
+          "occurrence": "E313",
+          "interpretation": "exclusion",
+          "generation": 2,
+          "source": "E960",
+          "learnedAt": 60,
+          "teacher": "A2.0@33"
+        },
+        "ref": {
+          "origin": "E1344"
+        }
+      },
+      {
+        "id": "account|memory:A2.0@33@54|E657",
+        "kind": "account",
+        "key": "memory:A2.0@33@54|E657",
+        "value": {
+          "holder": "A2.0@33@54",
+          "occurrence": "E657",
+          "interpretation": "exclusion",
+          "generation": 2,
+          "source": "E961",
+          "learnedAt": 60,
+          "teacher": "A2.0@33"
+        },
+        "ref": {
+          "origin": "E1345"
+        }
+      },
+      {
+        "id": "belief|belief:A2.0@33@54:P2:unrest",
+        "kind": "belief",
+        "key": "belief:A2.0@33@54:P2:unrest",
+        "value": {
+          "holder": "A2.0@33@54",
+          "subject": "P2",
+          "key": "unrest",
+          "value": 359,
+          "tick": 98,
+          "observedAt": 98,
+          "source": "E2023"
+        },
+        "ref": {
+          "origin": "E2023"
+        }
+      }
+    ],
+    "coverage": {
+      "salientEvents": 0,
+      "includedEvents": 0,
+      "omittedEvents": 0
+    },
+    "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+  }
+}
