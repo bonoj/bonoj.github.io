@@ -1,1 +1,5 @@
-// Agency comparison
+import * as e from "../src/engine.mjs";
+import * as old from "../src/v0.1.0.mjs";
+function compare(e,old,start,count,ticks=100){const rows=[];for(let seed=start;seed<start+count;seed++){const cfg={seed,places:4,ticks};const a=old.generate(cfg),b=e.generate(cfg);const summary=w=>{const cs=Object.values(w.snapshot.entities).filter(x=>x.id.startsWith("C:"));const r=w.events.reduce((a,x)=>(a[x.rule]=(a[x.rule]??0)+1,a),{});const unrest=Object.values(w.snapshot.entities).filter(x=>x.type==="place").reduce((a,x)=>a+x.attrs.unrest,0);return {digest:w.digest,fingerprint:w.diagnostics.fingerprint,events:w.events.length,councils:cs.length,active:cs.filter(x=>x.attrs.active!==false).length,unrest,rules:r}};const v=e.validate(b);rows.push({seed,valid:v.ok,error:v.error,old:summary(a),new:summary(b)})}return rows}
+export {compare};
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("agency.mjs"))console.log(JSON.stringify(compare(e,old,Number(process.argv[2]??0),Number(process.argv[3]??12)),null,2));
