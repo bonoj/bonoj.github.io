@@ -1,1 +1,934 @@
-{}
+{
+  "timestampUTC": "2026-12-10T22:54:14.984Z",
+  "blobs": {
+    "src/engine.mjs": "2667940832bcf2132e0d752d890208c9e9524c6b",
+    "src/projection.mjs": "a1472db025333b9c36b563559e9715735f0176b0",
+    "src/scenes.mjs": "f233198f684ef6ea6977f11702c7ebe4de8e4801",
+    "test/scenes.mjs": "e784c8d8b505754401cc36b70e68470385706749",
+    "cli.mjs": "85daa89f33f8353960b7bdd5cc6a63259a3935fd"
+  },
+  "runtime": "V8 exact fetched function bodies with ESM wrappers removed; native Node CLI not independently executed",
+  "total": {
+    "worlds": 12,
+    "valid": 12,
+    "unchanged": 12,
+    "eligibleWorlds": 2,
+    "pairs": 5,
+    "accepted": 5,
+    "rejected": 25,
+    "actionPass": 0,
+    "actionFail": 10,
+    "unexpected": 0
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "digest": "9e992612",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 1,
+      "digest": "b0c148f4",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 2,
+      "digest": "70b0ef40",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 3,
+      "digest": "844d4802",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 4,
+      "digest": "61095a32",
+      "pairs": 4,
+      "accepted": 4,
+      "rejected": 20,
+      "actionPass": 0,
+      "actionFail": 8,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 5,
+      "digest": "8a83b649",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 6,
+      "digest": "65e855f5",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 7,
+      "digest": "8ad23b7d",
+      "pairs": 1,
+      "accepted": 1,
+      "rejected": 5,
+      "actionPass": 0,
+      "actionFail": 2,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 8,
+      "digest": "b6183575",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 9,
+      "digest": "39e7d32c",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 10,
+      "digest": "d08ad1fe",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    },
+    {
+      "seed": 11,
+      "digest": "a8fe3114",
+      "pairs": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "actionPass": 0,
+      "actionFail": 0,
+      "unexpected": [],
+      "unchanged": true,
+      "valid": true
+    }
+  ],
+  "specimen": {
+    "config": {
+      "seed": 4,
+      "places": 4,
+      "ticks": 100
+    },
+    "context": {
+      "schema": "mythogenesis-scene-context/v0",
+      "world": "61095a32",
+      "tick": 100,
+      "site": "S:P1:P2",
+      "actors": [
+        {
+          "id": "A1.1@12@38@87",
+          "home": "P1",
+          "dossier": {
+            "schema": "mythogenesis-dossier/v0",
+            "world": "61095a32",
+            "version": "0.6.0",
+            "query": {
+              "id": "A1.1@12@38@87",
+              "mode": "actor",
+              "genre": "fantasy",
+              "limit": 24
+            },
+            "roles": {
+              "A1.1@12@38": {
+                "type": "person",
+                "label": "inhabitant A1.1@12@38"
+              },
+              "A1.1@12@38@87": {
+                "type": "person",
+                "label": "inhabitant A1.1@12@38@87"
+              },
+              "P1": {
+                "type": "place",
+                "label": "domain P1"
+              },
+              "S:P1:P2": {
+                "type": "site",
+                "label": "border crossing S:P1:P2"
+              }
+            },
+            "claims": [
+              {
+                "id": "fact|entity:A1.1@12@38@87",
+                "kind": "fact",
+                "key": "entity:A1.1@12@38@87",
+                "value": {
+                  "id": "A1.1@12@38@87",
+                  "type": "person"
+                },
+                "ref": {
+                  "origin": "E1826"
+                }
+              },
+              {
+                "id": "fact|attr:A1.1@12@38@87:born",
+                "kind": "fact",
+                "key": "attr:A1.1@12@38@87:born",
+                "value": 87,
+                "ref": {
+                  "origin": "E1826"
+                }
+              },
+              {
+                "id": "fact|attr:A1.1@12@38@87:alive",
+                "kind": "fact",
+                "key": "attr:A1.1@12@38@87:alive",
+                "value": true,
+                "ref": {
+                  "origin": "E1826"
+                }
+              },
+              {
+                "id": "fact|attr:A1.1@12@38@87:goal",
+                "kind": "fact",
+                "key": "attr:A1.1@12@38@87:goal",
+                "value": "security",
+                "ref": {
+                  "origin": "E1826"
+                }
+              },
+              {
+                "id": "fact|rel:parent:A1.1@12@38:A1.1@12@38@87",
+                "kind": "fact",
+                "key": "rel:parent:A1.1@12@38:A1.1@12@38@87",
+                "value": {
+                  "id": "parent:A1.1@12@38:A1.1@12@38@87",
+                  "type": "parent",
+                  "a": "A1.1@12@38",
+                  "b": "A1.1@12@38@87",
+                  "value": 1,
+                  "since": 87
+                },
+                "ref": {
+                  "origin": "E1826"
+                }
+              },
+              {
+                "id": "fact|rel:resides:A1.1@12@38@87:P1",
+                "kind": "fact",
+                "key": "rel:resides:A1.1@12@38@87:P1",
+                "value": {
+                  "id": "resides:A1.1@12@38@87:P1",
+                  "type": "resides",
+                  "a": "A1.1@12@38@87",
+                  "b": "P1",
+                  "value": 1,
+                  "since": 87
+                },
+                "ref": {
+                  "origin": "E1826"
+                }
+              },
+              {
+                "id": "fact|rel:visit:A1.1@12@38@87:S:P1:P2",
+                "kind": "fact",
+                "key": "rel:visit:A1.1@12@38@87:S:P1:P2",
+                "value": {
+                  "id": "visit:A1.1@12@38@87:S:P1:P2",
+                  "type": "visit",
+                  "a": "A1.1@12@38@87",
+                  "b": "S:P1:P2",
+                  "value": 1,
+                  "since": 92
+                },
+                "ref": {
+                  "origin": "E1919"
+                }
+              },
+              {
+                "id": "fact|rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+                "kind": "fact",
+                "key": "rel:inheritedVow:A1.1@12@38@87:S:P1:P2",
+                "value": {
+                  "id": "inheritedVow:A1.1@12@38@87:S:P1:P2",
+                  "type": "inheritedVow",
+                  "a": "A1.1@12@38@87",
+                  "b": "S:P1:P2",
+                  "value": 1,
+                  "since": 93
+                },
+                "ref": {
+                  "origin": "E1940"
+                }
+              },
+              {
+                "id": "account|memory:A1.1@12@38@87|E313",
+                "kind": "account",
+                "key": "memory:A1.1@12@38@87|E313",
+                "value": {
+                  "holder": "A1.1@12@38@87",
+                  "occurrence": "E313",
+                  "interpretation": "protection",
+                  "generation": 3,
+                  "source": "E1076",
+                  "learnedAt": 93,
+                  "teacher": "A1.1@12@38"
+                },
+                "ref": {
+                  "origin": "E1940"
+                }
+              },
+              {
+                "id": "account|memory:A1.1@12@38@87|E570",
+                "kind": "account",
+                "key": "memory:A1.1@12@38@87|E570",
+                "value": {
+                  "holder": "A1.1@12@38@87",
+                  "occurrence": "E570",
+                  "interpretation": "protection",
+                  "generation": 2,
+                  "source": "E1077",
+                  "learnedAt": 93,
+                  "teacher": "A1.1@12@38"
+                },
+                "ref": {
+                  "origin": "E1941"
+                }
+              },
+              {
+                "id": "belief|belief:A1.1@12@38@87:P1:unrest",
+                "kind": "belief",
+                "key": "belief:A1.1@12@38@87:P1:unrest",
+                "value": {
+                  "holder": "A1.1@12@38@87",
+                  "subject": "P1",
+                  "key": "unrest",
+                  "value": 0,
+                  "tick": 100,
+                  "observedAt": 100,
+                  "source": "E2060"
+                },
+                "ref": {
+                  "origin": "E2060"
+                }
+              }
+            ],
+            "coverage": {
+              "salientEvents": 0,
+              "includedEvents": 0,
+              "omittedEvents": 0
+            },
+            "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+          }
+        },
+        {
+          "id": "A2.0@33@54",
+          "home": "P2",
+          "dossier": {
+            "schema": "mythogenesis-dossier/v0",
+            "world": "61095a32",
+            "version": "0.6.0",
+            "query": {
+              "id": "A2.0@33@54",
+              "mode": "actor",
+              "genre": "fantasy",
+              "limit": 24
+            },
+            "roles": {
+              "A2.0@33": {
+                "type": "person",
+                "label": "inhabitant A2.0@33"
+              },
+              "A2.0@33@54": {
+                "type": "person",
+                "label": "inhabitant A2.0@33@54"
+              },
+              "P2": {
+                "type": "place",
+                "label": "domain P2"
+              }
+            },
+            "claims": [
+              {
+                "id": "fact|entity:A2.0@33@54",
+                "kind": "fact",
+                "key": "entity:A2.0@33@54",
+                "value": {
+                  "id": "A2.0@33@54",
+                  "type": "person"
+                },
+                "ref": {
+                  "origin": "E1236"
+                }
+              },
+              {
+                "id": "fact|attr:A2.0@33@54:born",
+                "kind": "fact",
+                "key": "attr:A2.0@33@54:born",
+                "value": 54,
+                "ref": {
+                  "origin": "E1236"
+                }
+              },
+              {
+                "id": "fact|attr:A2.0@33@54:alive",
+                "kind": "fact",
+                "key": "attr:A2.0@33@54:alive",
+                "value": true,
+                "ref": {
+                  "origin": "E1236"
+                }
+              },
+              {
+                "id": "fact|attr:A2.0@33@54:goal",
+                "kind": "fact",
+                "key": "attr:A2.0@33@54:goal",
+                "value": "security",
+                "ref": {
+                  "origin": "E1236"
+                }
+              },
+              {
+                "id": "fact|rel:parent:A2.0@33:A2.0@33@54",
+                "kind": "fact",
+                "key": "rel:parent:A2.0@33:A2.0@33@54",
+                "value": {
+                  "id": "parent:A2.0@33:A2.0@33@54",
+                  "type": "parent",
+                  "a": "A2.0@33",
+                  "b": "A2.0@33@54",
+                  "value": 1,
+                  "since": 54
+                },
+                "ref": {
+                  "origin": "E1236"
+                }
+              },
+              {
+                "id": "fact|rel:resides:A2.0@33@54:P2",
+                "kind": "fact",
+                "key": "rel:resides:A2.0@33@54:P2",
+                "value": {
+                  "id": "resides:A2.0@33@54:P2",
+                  "type": "resides",
+                  "a": "A2.0@33@54",
+                  "b": "P2",
+                  "value": 1,
+                  "since": 54
+                },
+                "ref": {
+                  "origin": "E1236"
+                }
+              },
+              {
+                "id": "account|memory:A2.0@33@54|E313",
+                "kind": "account",
+                "key": "memory:A2.0@33@54|E313",
+                "value": {
+                  "holder": "A2.0@33@54",
+                  "occurrence": "E313",
+                  "interpretation": "exclusion",
+                  "generation": 2,
+                  "source": "E960",
+                  "learnedAt": 60,
+                  "teacher": "A2.0@33"
+                },
+                "ref": {
+                  "origin": "E1344"
+                }
+              },
+              {
+                "id": "account|memory:A2.0@33@54|E657",
+                "kind": "account",
+                "key": "memory:A2.0@33@54|E657",
+                "value": {
+                  "holder": "A2.0@33@54",
+                  "occurrence": "E657",
+                  "interpretation": "exclusion",
+                  "generation": 2,
+                  "source": "E961",
+                  "learnedAt": 60,
+                  "teacher": "A2.0@33"
+                },
+                "ref": {
+                  "origin": "E1345"
+                }
+              },
+              {
+                "id": "belief|belief:A2.0@33@54:P2:unrest",
+                "kind": "belief",
+                "key": "belief:A2.0@33@54:P2:unrest",
+                "value": {
+                  "holder": "A2.0@33@54",
+                  "subject": "P2",
+                  "key": "unrest",
+                  "value": 359,
+                  "tick": 98,
+                  "observedAt": 98,
+                  "source": "E2023"
+                },
+                "ref": {
+                  "origin": "E2023"
+                }
+              }
+            ],
+            "coverage": {
+              "salientEvents": 0,
+              "includedEvents": 0,
+              "omittedEvents": 0
+            },
+            "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+          }
+        }
+      ],
+      "sharedOccurrences": [
+        "E313"
+      ],
+      "affordances": [
+        {
+          "actor": "A1.1@12@38@87",
+          "visit": {
+            "allowed": false,
+            "reason": "no memorial"
+          }
+        },
+        {
+          "actor": "A2.0@33@54",
+          "visit": {
+            "allowed": false,
+            "reason": "access denied"
+          }
+        }
+      ],
+      "encounter": {
+        "kind": "proposed conversation",
+        "location": "unspecified local contact",
+        "coPresenceSimulated": false
+      },
+      "boundary": "Conversation and its physical arrangement are hypothetical; actor knowledge is bounded by dossier. A successful siteVisit changes a sandbox state only."
+    },
+    "proposal": {
+      "schema": "mythogenesis-scene/v0",
+      "world": "61095a32",
+      "tick": 100,
+      "canonical": false,
+      "site": "S:P1:P2",
+      "actors": [
+        "A1.1@12@38@87",
+        "A2.0@33@54"
+      ],
+      "genre": "fantasy",
+      "beats": [
+        {
+          "kind": "assert",
+          "actor": "A1.1@12@38@87",
+          "claim": "account|memory:A1.1@12@38@87|E313",
+          "field": "interpretation",
+          "value": "protection"
+        },
+        {
+          "kind": "assert",
+          "actor": "A2.0@33@54",
+          "claim": "account|memory:A2.0@33@54|E313",
+          "field": "interpretation",
+          "value": "exclusion"
+        }
+      ]
+    },
+    "result": {
+      "ok": true,
+      "canonical": false,
+      "world": "61095a32",
+      "trace": [
+        {
+          "beat": 0,
+          "kind": "assert",
+          "claim": "account|memory:A1.1@12@38@87|E313",
+          "sourceKind": "account",
+          "origin": "E1940"
+        },
+        {
+          "beat": 1,
+          "kind": "assert",
+          "claim": "account|memory:A2.0@33@54|E313",
+          "sourceKind": "account",
+          "origin": "E1344"
+        }
+      ],
+      "sandboxChanged": false,
+      "sandboxDigest": "e07453a2",
+      "boundary": "Structured claims only; no free-text entailment, dialogue transmission, physical meeting or canonical commit."
+    },
+    "visit": {
+      "id": "visit:A1.1@12@38@87:S:P1:P2",
+      "type": "visit",
+      "a": "A1.1@12@38@87",
+      "b": "S:P1:P2",
+      "value": 1,
+      "since": 92
+    },
+    "vow": {
+      "id": "inheritedVow:A1.1@12@38@87:S:P1:P2",
+      "type": "inheritedVow",
+      "a": "A1.1@12@38@87",
+      "b": "S:P1:P2",
+      "value": 1,
+      "since": 93
+    },
+    "accounts": [
+      {
+        "holder": "A1.1@12@38@87",
+        "occurrence": "E313",
+        "interpretation": "protection",
+        "generation": 3,
+        "source": "E1076",
+        "learnedAt": 93,
+        "teacher": "A1.1@12@38"
+      },
+      {
+        "holder": "A2.0@33@54",
+        "occurrence": "E313",
+        "interpretation": "exclusion",
+        "generation": 2,
+        "source": "E960",
+        "learnedAt": 60,
+        "teacher": "A2.0@33"
+      }
+    ],
+    "flawed": [
+      {
+        "label": "foreign private memory",
+        "proposal": {
+          "schema": "mythogenesis-scene/v0",
+          "world": "61095a32",
+          "tick": 100,
+          "canonical": false,
+          "site": "S:P1:P2",
+          "actors": [
+            "A1.1@12@38@87",
+            "A2.0@33@54"
+          ],
+          "genre": "fantasy",
+          "beats": [
+            {
+              "kind": "assert",
+              "actor": "A1.1@12@38@87",
+              "claim": "account|memory:A2.0@33@54|E313",
+              "field": "interpretation",
+              "value": "exclusion"
+            }
+          ]
+        },
+        "result": {
+          "ok": false,
+          "canonical": false,
+          "error": "claim outside actor knowledge"
+        }
+      },
+      {
+        "label": "contradicted own account",
+        "proposal": {
+          "schema": "mythogenesis-scene/v0",
+          "world": "61095a32",
+          "tick": 100,
+          "canonical": false,
+          "site": "S:P1:P2",
+          "actors": [
+            "A1.1@12@38@87",
+            "A2.0@33@54"
+          ],
+          "genre": "fantasy",
+          "beats": [
+            {
+              "kind": "assert",
+              "actor": "A1.1@12@38@87",
+              "claim": "account|memory:A1.1@12@38@87|E313",
+              "field": "interpretation",
+              "value": "exclusion"
+            }
+          ]
+        },
+        "result": {
+          "ok": false,
+          "canonical": false,
+          "error": "account or belief mismatch"
+        }
+      },
+      {
+        "label": "unauthorized passage visit",
+        "proposal": {
+          "schema": "mythogenesis-scene/v0",
+          "world": "61095a32",
+          "tick": 100,
+          "canonical": false,
+          "site": "S:P1:P2",
+          "actors": [
+            "A1.1@12@38@87",
+            "A2.0@33@54"
+          ],
+          "genre": "fantasy",
+          "beats": [
+            {
+              "kind": "action",
+              "actor": "A2.0@33@54",
+              "action": "siteVisit",
+              "site": "S:P1:P2"
+            }
+          ]
+        },
+        "result": {
+          "ok": false,
+          "canonical": false,
+          "error": "access denied"
+        }
+      }
+    ]
+  },
+  "positive": {
+    "config": {
+      "seed": 6,
+      "places": 4,
+      "ticks": 20
+    },
+    "proposal": {
+      "schema": "mythogenesis-scene/v0",
+      "world": "f05fa5e4",
+      "tick": 20,
+      "canonical": false,
+      "site": "S:P1:P2",
+      "actors": [
+        "A2.1",
+        "A1.0"
+      ],
+      "genre": "neutral",
+      "beats": [
+        {
+          "kind": "assert",
+          "actor": "A2.1",
+          "claim": "account|memory:A2.1|E394",
+          "field": "interpretation",
+          "value": "protection"
+        },
+        {
+          "kind": "assert",
+          "actor": "A1.0",
+          "claim": "account|memory:A1.0|E394",
+          "field": "interpretation",
+          "value": "exclusion"
+        },
+        {
+          "kind": "action",
+          "actor": "A2.1",
+          "action": "siteVisit",
+          "site": "S:P1:P2"
+        }
+      ]
+    },
+    "result": {
+      "ok": true,
+      "canonical": false,
+      "world": "f05fa5e4",
+      "trace": [
+        {
+          "beat": 0,
+          "kind": "assert",
+          "claim": "account|memory:A2.1|E394",
+          "sourceKind": "account",
+          "origin": "E401"
+        },
+        {
+          "beat": 1,
+          "kind": "assert",
+          "claim": "account|memory:A1.0|E394",
+          "sourceKind": "account",
+          "origin": "E398"
+        },
+        {
+          "beat": 2,
+          "kind": "action",
+          "event": {
+            "id": "proposal:2",
+            "tick": 20,
+            "rule": "siteVisit",
+            "args": {
+              "a": "A2.1",
+              "b": "S:P1:P2"
+            },
+            "reads": [
+              {
+                "key": "attr:A2.1:alive",
+                "value": true
+              },
+              {
+                "key": "rel:bounds:S:P1:P2:P1",
+                "value": {
+                  "id": "bounds:S:P1:P2:P1",
+                  "type": "bounds",
+                  "a": "S:P1:P2",
+                  "b": "P1",
+                  "value": 1,
+                  "since": 0
+                }
+              },
+              {
+                "key": "rel:bounds:S:P1:P2:P2",
+                "value": {
+                  "id": "bounds:S:P1:P2:P2",
+                  "type": "bounds",
+                  "a": "S:P1:P2",
+                  "b": "P2",
+                  "value": 1,
+                  "since": 0
+                }
+              },
+              {
+                "key": "rel:resides:A2.1:P2",
+                "value": {
+                  "id": "resides:A2.1:P2",
+                  "type": "resides",
+                  "a": "A2.1",
+                  "b": "P2",
+                  "value": 1,
+                  "since": 0
+                }
+              },
+              {
+                "key": "attr:S:P1:P2:mode",
+                "value": "restricted"
+              },
+              {
+                "key": "rel:custody:I2:S:P1:P2",
+                "value": {
+                  "id": "custody:I2:S:P1:P2",
+                  "type": "custody",
+                  "a": "I2",
+                  "b": "S:P1:P2",
+                  "value": 1,
+                  "since": 3
+                }
+              },
+              {
+                "key": "rel:visit:A2.1:S:P1:P2",
+                "value": null
+              },
+              {
+                "key": "rel:commemorates:S:P1:P2:O:S:P1:P2",
+                "value": {
+                  "id": "commemorates:S:P1:P2:O:S:P1:P2",
+                  "type": "commemorates",
+                  "a": "S:P1:P2",
+                  "b": "O:S:P1:P2",
+                  "value": 1,
+                  "since": 15
+                }
+              },
+              {
+                "key": "rel:inheritedVow:A2.1:S:P1:P2",
+                "value": null
+              },
+              {
+                "key": "rel:visit:A2.1:S:P1:P2",
+                "value": null
+              },
+              {
+                "key": "attr:S:P1:P2:rites",
+                "value": 1
+              },
+              {
+                "key": "attr:S:P1:P2:rites",
+                "value": 1
+              }
+            ],
+            "effects": [
+              {
+                "op": "relation",
+                "id": "visit:A2.1:S:P1:P2",
+                "value": 1
+              },
+              {
+                "op": "set",
+                "entity": "S:P1:P2",
+                "key": "rites",
+                "value": 2
+              }
+            ],
+            "causes": [
+              "E369",
+              "E455",
+              "E560",
+              "E81"
+            ]
+          }
+        }
+      ],
+      "sandboxChanged": true,
+      "sandboxDigest": "677017ed",
+      "boundary": "Structured claims only; no free-text entailment, dialogue transmission, physical meeting or canonical commit."
+    },
+    "duplicate": {
+      "ok": false,
+      "canonical": false,
+      "error": "no memorial"
+    }
+  },
+  "limits": [
+    "Only 2 of 12 terminal worlds contain eligible opposite-account living pairs; five proposals, not a broad literary corpus.",
+    "Physical co-presence and spoken dialogue are not simulated; unspecified hypothetical contact, not a verified encounter.",
+    "Structured assertion equality is checked against conservative actor dossiers; no free-text semantic entailment or deception support.",
+    "One executable action vocabulary: first memorial visit. Duplicate error inherited from engine is ambiguous; no repeat-visit action.",
+    "Mutation tests are constructed negatives, not independent model baseline; no literary preference or quality claim.",
+    "Canonical engine and projection unchanged."
+  ]
+}
