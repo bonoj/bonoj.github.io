@@ -1,1 +1,5 @@
-// Negotiation test
+import * as e from "../src/engine.mjs";
+import * as old from "../src/v0.3.0.mjs";
+function audit(e,old,start,count,ticks=100){const rows=[];for(let seed=start;seed<start+count;seed++){const cfg={seed,places:4,ticks},a=old.generate(cfg),b=e.generate(cfg),v=e.validate(b);const r={},choices={};let faults=[];for(const ev of b.events){r[ev.rule]=(r[ev.rule]??0)+1;if(ev.decision){const k=ev.rule+":"+ev.decision.selected.action;choices[k]=(choices[k]??0)+1}if(ev.rule==="pact"&&ev.decision.selected.action==="pact"){const q=ev.decision.selected;if(!q.feasible||Object.values(q.utility).some(n=>n<0))faults.push(ev.id);if(q.q>0)choices.concessions=(choices.concessions??0)+1}}const commitments=Object.values(b.snapshot.commitments).reduce((x,c)=>(x[c.status]=(x[c.status]??0)+1,x),{});rows.push({seed,valid:v.ok,error:v.error,baseline:a.digest,digest:b.digest,oldEvents:a.events.length,events:b.events.length,rules:r,choices,commitments,faults})}return rows}
+export {audit};
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("negotiation.mjs"))console.log(JSON.stringify(audit(e,old,Number(process.argv[2]??0),Number(process.argv[3]??12)),null,2));
