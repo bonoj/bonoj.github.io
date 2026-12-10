@@ -89,5 +89,278 @@
     "exact canonical ruleset version retained"
   ],
   "ruleCount": 46,
-  "packCount": 6
+  "packCount": 6,
+  "final": {
+    "utc": "2026-12-10T23:40:25.575Z",
+    "identities": {
+      "substrate": "8b71e8f62d460410d5fe2cdb2b5fe319cd9eacaf",
+      "packs": "7d93e10d2d176bd6cd0c48c5bf435b72bfd528c4",
+      "engine": "368afc30f09a44668ed2ef26b327516ceb5dee03",
+      "test": "a6913b464fdf467af30f6eee3fbd0c8e028a93c7"
+    },
+    "results": [
+      {
+        "seed": 0,
+        "politics": true,
+        "digest": "58925272",
+        "events": 2447
+      },
+      {
+        "seed": 0,
+        "politics": false,
+        "digest": "19648754",
+        "events": 2437
+      },
+      {
+        "seed": 1,
+        "politics": true,
+        "digest": "5bf6b211",
+        "events": 1529
+      },
+      {
+        "seed": 1,
+        "politics": false,
+        "digest": "1ff5298b",
+        "events": 1529
+      },
+      {
+        "seed": 2,
+        "politics": true,
+        "digest": "f96080c7",
+        "events": 1989
+      },
+      {
+        "seed": 2,
+        "politics": false,
+        "digest": "9d9fb1ec",
+        "events": 1890
+      },
+      {
+        "seed": 3,
+        "politics": true,
+        "digest": "4b81d008",
+        "events": 2318
+      },
+      {
+        "seed": 3,
+        "politics": false,
+        "digest": "36139173",
+        "events": 2311
+      },
+      {
+        "seed": 4,
+        "politics": true,
+        "digest": "2fd5fcc2",
+        "events": 2314
+      },
+      {
+        "seed": 4,
+        "politics": false,
+        "digest": "f41ea67b",
+        "events": 2165
+      },
+      {
+        "seed": 5,
+        "politics": true,
+        "digest": "a0a0de60",
+        "events": 2055
+      },
+      {
+        "seed": 5,
+        "politics": false,
+        "digest": "4490a34b",
+        "events": 2037
+      },
+      {
+        "seed": 6,
+        "politics": true,
+        "digest": "f4abaa21",
+        "events": 2210
+      },
+      {
+        "seed": 6,
+        "politics": false,
+        "digest": "2fecf2ef",
+        "events": 2191
+      },
+      {
+        "seed": 7,
+        "politics": true,
+        "digest": "1f9bf7b0",
+        "events": 2407
+      },
+      {
+        "seed": 7,
+        "politics": false,
+        "digest": "ac3b264a",
+        "events": 2402
+      },
+      {
+        "seed": 8,
+        "politics": true,
+        "digest": "9ab34a8a",
+        "events": 2888
+      },
+      {
+        "seed": 8,
+        "politics": false,
+        "digest": "dc82efeb",
+        "events": 2882
+      },
+      {
+        "seed": 9,
+        "politics": true,
+        "digest": "1813980a",
+        "events": 2552
+      },
+      {
+        "seed": 9,
+        "politics": false,
+        "digest": "ef3e5634",
+        "events": 2530
+      },
+      {
+        "seed": 10,
+        "politics": true,
+        "digest": "c40be411",
+        "events": 1556
+      },
+      {
+        "seed": 10,
+        "politics": false,
+        "digest": "7605256b",
+        "events": 1556
+      },
+      {
+        "seed": 11,
+        "politics": true,
+        "digest": "96272e5a",
+        "events": 1799
+      },
+      {
+        "seed": 11,
+        "politics": false,
+        "digest": "cc4d8efc",
+        "events": 1799
+      }
+    ],
+    "six": "2fc9849a",
+    "checks": [
+      "exact repeat",
+      "atomic rejection",
+      "tampered ledger rejected",
+      "naming independent",
+      "causal council ancestry",
+      "genesis branch replay",
+      "historical branch replay",
+      "shared historical prefix",
+      "branch delta",
+      "authored fixture replay"
+    ],
+    "prefix": 1810,
+    "portability": {
+      "events": [
+        {
+          "id": "E1",
+          "tick": 1,
+          "rule": "connect",
+          "args": {
+            "a": "X",
+            "b": "Y"
+          },
+          "reads": [
+            {
+              "key": "rel:cable:X:Y",
+              "value": null
+            }
+          ],
+          "effects": [
+            {
+              "op": "relation",
+              "id": "cable:X:Y",
+              "value": 1
+            }
+          ],
+          "causes": []
+        },
+        {
+          "id": "E2",
+          "tick": 2,
+          "rule": "transmit",
+          "args": {
+            "a": "X",
+            "b": "Y",
+            "n": 3
+          },
+          "reads": [
+            {
+              "key": "rel:cable:X:Y",
+              "value": {
+                "id": "cable:X:Y",
+                "type": "cable",
+                "a": "X",
+                "b": "Y",
+                "value": 1,
+                "since": 1
+              }
+            },
+            {
+              "key": "attr:X:charge",
+              "value": 5
+            },
+            {
+              "key": "attr:X:charge",
+              "value": 5
+            },
+            {
+              "key": "attr:X:charge",
+              "value": 5
+            },
+            {
+              "key": "attr:Y:charge",
+              "value": 0
+            },
+            {
+              "key": "attr:Y:charge",
+              "value": 0
+            }
+          ],
+          "effects": [
+            {
+              "op": "set",
+              "entity": "X",
+              "key": "charge",
+              "value": 2
+            },
+            {
+              "op": "set",
+              "entity": "Y",
+              "key": "charge",
+              "value": 3
+            }
+          ],
+          "causes": [
+            "E1"
+          ],
+          "decision": {
+            "selected": {
+              "action": "transmit",
+              "n": 3
+            }
+          }
+        }
+      ],
+      "charge": [
+        2,
+        3
+      ],
+      "rejects": 3,
+      "duplicate": true
+    },
+    "limitations": [
+      "Native ES module imports not executed; V8 bodies only",
+      "Civilization genesis and scheduler remain specialized; shared civilization constraint function, not per-pack constraints",
+      "Executable JS rule functions use trusted mutable transaction context; no untrusted sandbox or declarative DSL"
+    ]
+  }
 }
