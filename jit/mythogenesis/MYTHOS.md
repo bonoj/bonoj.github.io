@@ -43,3 +43,6 @@ Anyone might become capable of constructing the structural substrate of a world 
 The human explicitly chooses the engine first. Start with unnamed entities and relationships, not prose, dialogue, names, quest templates or a Battle Wars game. Generate inspectable civilizations and histories; allow controlled interventions and compare divergent outcomes. The first work should demonstrate meaningful, internally consistent consequences, deterministic replay and structural variation against simple controls, rather than random graphs with decorative prose. The program owns evolving experiments and acceptance conditions. This mythos preserves why the work exists, including the joke, even if we never pursue it further.
 
 No new JIT-wide protocols, migration, or re-engineering: the existing deployment and Conjoiner adoption machinery is working as intended. Mythogenesis owns only its local scope.
+
+## The mythos becomes a movement
+[M0002 — The Mythogenic Method](METHOD.md) preserves the subsequent idea of Mythogenesis as an earnest, potentially self-fulfilling creative school that mythogenizes itself. Optional sideload, not the engine's governing dogma.
