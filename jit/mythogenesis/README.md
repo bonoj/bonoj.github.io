@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0012: [engine v0.7.0](src/engine.mjs) introduces historical contact and attributed account exchange, preserving independent beliefs; [evidence](evidence/M0012.json) 120 encounters, 240 heard reports, 156 temporal opposing-account pairs vs five terminal pairs, 24/24 worlds/controls validated. Earlier v0.6.0 archived. Next M0013 when authorized: make learned perspectives consequential through attributed multigenerational transmission and independent actor decisions, including whether to share, withhold or revise an account; test causal effects and preserve separation of fact, own interpretation and reported testimony. No UI required.
+M0013: [engine v0.8.0](src/engine.mjs) adds voluntary disclosure, attributed inherited testimony and independently reconsidered stances; [evidence](evidence/M0013.json) 133 shared, 107 withheld, 20 inherited reports, 75 mixed and two reversed stances, 18 stance-dependent disclosures, 24/24 worlds/controls validated. Exact v0.7.0 archived. Next M0014 when authorized: move beyond interpersonal testimony into collective cultural and institutional consequences; let individuals' revised stances and attributed reports influence petitions, access policies and obligations, with controlled causal comparisons. Preserve independent accounts and avoid compulsory consensus. No UI required.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -26,3 +26,5 @@ M0010: `node cli.mjs project world.json selector.json` (e.g. `{"id":"S:P1:P2","g
 M0011: `node cli.mjs sceneContext world.json selector.json`, `node cli.mjs proposeScene world.json selector.json`, `node cli.mjs checkScene world.json proposal.json`; selector contains `site`, two `actors`, optional `genre`. `node test/scenes.mjs`. Native Node wrapper untested.
 
 M0012: query `{"type":"encounters","id":"S:P1:P2"}` or `{"type":"heard","holder":"A1.1@12"}`; `node test/encounters.mjs 0 12`. Set `encounters:false` for matched control. Native Node wrapper untested.
+
+M0013: query `{"type":"stances","holder":"A1.1@12"}` or `{"type":"testimony","holder":"A1.1@12"}`; `node test/perspectives.mjs 0 12`. Set `perspectives:false` for compulsory exchange control. Native Node wrapper untested.
