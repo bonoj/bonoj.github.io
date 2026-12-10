@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0015: [semantic substrate](src/substrate.mjs), [six domain packs](src/packs.mjs), [engine](src/engine.mjs) retain canonical v0.9.0 semantics. 24 final worlds exactly match the intermediate dispatch extraction; 12 enabled worlds and six-place specimen also matched M0014 directly. Ten prior checks pass; non-civilization two-pack portability demonstrated. [Evidence](evidence/M0015.json). M0016: make constraints and scheduling contributions independently composable, with dependency declarations and explicit ordering, then repeat exact-history regression and test a second independently generated domain. No new plot mechanisms or UI.
+M0016: [substrate](src/substrate.mjs), [civilization contributions](src/packs.mjs), [engine](src/engine.mjs). 14 constraint contributions, 18 ordered scheduling phases, 24/24 exact matched histories; second independent seeded domain demonstrates replay and registration-order independence. [Evidence](evidence/M0016.json). Next: M0017 — extract generic world generation, replay and branching orchestration from civilization-specific genesis, scheduler inputs and query projections; exercise a full independently generated non-civilization world bundle through the same API with exact baseline regression.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -32,3 +32,5 @@ M0013: query `{"type":"stances","holder":"A1.1@12"}` or `{"type":"testimony","ho
 M0014: query `{"type":"petitions","site":"S:P1:P2"}`, `{"type":"charters"}` or `{"type":"reviews"}`; `node test/politics.mjs 0 12`. Set `politics:false` for matched control. Native Node wrapper untested.
 
 M0015: `node test/substrate.mjs` for cross-domain composition fixture; native module invocation not tested.
+
+M0016: `node test/composition.mjs` exercises dependency composition and independent generated archive histories; native Node invocation not verified.
