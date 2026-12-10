@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0009: [engine v0.6.0](src/engine.mjs) adds event-linked cultural accounts, family and archive transmission, inherited vows affecting visits, and bilateral custody transfers; [evidence](evidence/M0009.json) 24/24 worlds/controls validated, 21 remembered occurrences, 170 accounts, 36 inherited accounts, three custody transfers. Exact earlier versions v0.1.0 through v0.5.0 preserved. Next M0010 when authorized: establish a model-facing semantic world compiler/projection with grounded significance, actor-perspective dossiers, generational histories and genre-independent archetype mapping; test actual model-readable packets and trace every claim to canonical IDs. Avoid adding mechanisms solely for event counts. No UI required.
+M0010: [semantic projection](src/projection.mjs) over unchanged engine v0.6.0; [audit](evidence/M0010.json) 1,159 verified dossiers, 15,883 grounded records, 12 unchanged worlds. [Specimen](evidence/M0010-specimen.json) and [model reading](evidence/M0010-reading.md) preserve neutral/fantasy/space and opposing actor perspectives. Next M0011 when authorized: constrained scene proposals with grounded actor knowledge, affordances and structured action/claim validation; compare unconstrained narrative baseline without making proposed events canon. No UI required.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -20,3 +20,5 @@ M0007 queries include `{"type":"commitments","id":"I2"}`. Run `node test/negotia
 M0008: `node test/sites.mjs 0 12`; query `{"type":"significance","id":"S:P3:P4","limit":100}`. Genesis `sites:false` disables the new layer; historical branch `{mode:"historical",action:"reopen",a:"S:P3:P4",tick:40}` temporarily opens a restricted site. Native Node invocation untested.
 
 M0009: `node test/culture.mjs 0 12`; query `{"type":"memory","site":"S:P1:P2"}`. `culture:false` disables teaching, witnesses and custody transfer together. Native Node wrapper untested.
+
+M0010: `node cli.mjs project world.json selector.json` (e.g. `{"id":"S:P1:P2","genre":"space","limit":24}`), `node cli.mjs verifyProjection world.json dossier.json`, `node test/projection.mjs`. Actor mode uses `{"id":"A1.1@12@38@87","mode":"actor"}`. Native Node wrapper not independently executed.
