@@ -1,1 +1,993 @@
-{}
+{
+  "timestampUTC": "2026-12-10T21:56:03.192Z",
+  "sourceBlob": "ad86ad26a982119f5c3f57f60d7427f94c3aff8a",
+  "baselineBlob": "c6dcce821f454291a5a3b7047bd22688fe548da2",
+  "testBlob": "f64af2a3eb1558c7823fc95a12af6b7b6b1785fb",
+  "runtime": "V8 exact fetched function bodies with ESM wrappers removed; native Node CLI not independently executed",
+  "total": {
+    "worlds": 12,
+    "valid": 12,
+    "controlValid": 12,
+    "events": 24754,
+    "sites": 42,
+    "restricted": 26,
+    "memorials": 17,
+    "incidents": 1026,
+    "visits": 59,
+    "trade": 980,
+    "controlTrade": 2491
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "valid": true,
+      "controlValid": true,
+      "digest": "1f8feaad",
+      "controlDigest": "6d7a624c",
+      "baseline": "0ab7974c",
+      "events": 2031,
+      "sites": 3,
+      "restricted": 3,
+      "memorials": 0,
+      "incidents": 13,
+      "visits": 0,
+      "trade": 98,
+      "controlTrade": 284,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "observe": 58,
+        "investment": 132,
+        "exchange": 98,
+        "birth": 4,
+        "siteTransit": 179,
+        "dependenceDecay": 132,
+        "wear": 100,
+        "materialTrade": 24,
+        "pact": 3,
+        "siteClaim": 6,
+        "siteCustody": 3,
+        "rupture": 7,
+        "council": 2,
+        "brief": 23,
+        "communicate": 11,
+        "assessment": 8,
+        "sitePolicy": 3,
+        "siteDenial": 13,
+        "migration": 12,
+        "dissolve": 2,
+        "death": 11
+      }
+    },
+    {
+      "seed": 1,
+      "valid": true,
+      "controlValid": true,
+      "digest": "5d139a29",
+      "controlDigest": "9dc9b367",
+      "baseline": "230a0697",
+      "events": 1529,
+      "sites": 5,
+      "restricted": 0,
+      "memorials": 0,
+      "incidents": 0,
+      "visits": 0,
+      "trade": 5,
+      "controlTrade": 5,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "observe": 37,
+        "investment": 132,
+        "wear": 100,
+        "communicate": 24,
+        "exchange": 5,
+        "siteTransit": 10,
+        "dependenceDecay": 5,
+        "siteClaim": 2,
+        "siteCustody": 1,
+        "birth": 1,
+        "death": 9,
+        "repay": 3
+      }
+    },
+    {
+      "seed": 2,
+      "valid": true,
+      "controlValid": true,
+      "digest": "ba01de67",
+      "controlDigest": "4106ff21",
+      "baseline": "3c8c2a41",
+      "events": 1844,
+      "sites": 3,
+      "restricted": 2,
+      "memorials": 2,
+      "incidents": 99,
+      "visits": 6,
+      "trade": 26,
+      "controlTrade": 226,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "exchange": 26,
+        "siteTransit": 65,
+        "dependenceDecay": 49,
+        "investment": 132,
+        "siteClaim": 6,
+        "siteCustody": 3,
+        "wear": 100,
+        "materialTrade": 36,
+        "pact": 3,
+        "observe": 48,
+        "birth": 2,
+        "council": 2,
+        "rupture": 2,
+        "sitePolicy": 2,
+        "siteDenial": 99,
+        "brief": 22,
+        "siteMemorial": 2,
+        "assessment": 20,
+        "siteVisit": 6,
+        "dissolve": 1,
+        "communicate": 1,
+        "death": 10,
+        "repay": 7
+      }
+    },
+    {
+      "seed": 3,
+      "valid": true,
+      "controlValid": true,
+      "digest": "1c7557bd",
+      "controlDigest": "8fbd6d6c",
+      "baseline": "59dd0064",
+      "events": 2279,
+      "sites": 4,
+      "restricted": 3,
+      "memorials": 2,
+      "incidents": 13,
+      "visits": 4,
+      "trade": 152,
+      "controlTrade": 346,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "observe": 40,
+        "exchange": 152,
+        "siteTransit": 351,
+        "dependenceDecay": 181,
+        "investment": 132,
+        "siteClaim": 8,
+        "siteCustody": 4,
+        "wear": 100,
+        "materialTrade": 35,
+        "communicate": 14,
+        "pact": 4,
+        "rupture": 4,
+        "council": 1,
+        "brief": 9,
+        "sitePolicy": 3,
+        "siteDenial": 13,
+        "siteMemorial": 2,
+        "sitePermit": 1,
+        "assessment": 3,
+        "relief": 6,
+        "siteVisit": 4,
+        "birth": 2,
+        "dissolve": 1,
+        "death": 9
+      }
+    },
+    {
+      "seed": 4,
+      "valid": true,
+      "controlValid": true,
+      "digest": "16a93a86",
+      "controlDigest": "f062645b",
+      "baseline": "62a45f6f",
+      "events": 2024,
+      "sites": 3,
+      "restricted": 3,
+      "memorials": 2,
+      "incidents": 166,
+      "visits": 13,
+      "trade": 35,
+      "controlTrade": 117,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "investment": 132,
+        "exchange": 35,
+        "birth": 11,
+        "siteTransit": 99,
+        "dependenceDecay": 55,
+        "wear": 100,
+        "materialTrade": 8,
+        "pact": 3,
+        "council": 2,
+        "observe": 106,
+        "brief": 18,
+        "siteClaim": 6,
+        "siteCustody": 3,
+        "rupture": 3,
+        "assessment": 5,
+        "levy": 15,
+        "sitePolicy": 3,
+        "siteDenial": 166,
+        "siteMemorial": 2,
+        "siteVisit": 13,
+        "dissolve": 2,
+        "communicate": 12,
+        "death": 14,
+        "repay": 11
+      }
+    },
+    {
+      "seed": 5,
+      "valid": true,
+      "controlValid": true,
+      "digest": "4fe18d15",
+      "controlDigest": "c82cdc5a",
+      "baseline": "c2d3e592",
+      "events": 1981,
+      "sites": 3,
+      "restricted": 3,
+      "memorials": 3,
+      "incidents": 180,
+      "visits": 9,
+      "trade": 44,
+      "controlTrade": 361,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "exchange": 44,
+        "siteTransit": 89,
+        "dependenceDecay": 71,
+        "investment": 132,
+        "observe": 46,
+        "wear": 100,
+        "siteClaim": 6,
+        "siteCustody": 3,
+        "pact": 3,
+        "rupture": 11,
+        "materialTrade": 1,
+        "communicate": 8,
+        "council": 2,
+        "brief": 31,
+        "sitePolicy": 3,
+        "siteDenial": 180,
+        "siteMemorial": 3,
+        "assessment": 19,
+        "levy": 5,
+        "siteVisit": 9,
+        "dissolve": 1,
+        "birth": 2,
+        "sitePermit": 1,
+        "repay": 1,
+        "death": 10
+      }
+    },
+    {
+      "seed": 6,
+      "valid": true,
+      "controlValid": true,
+      "digest": "03feefbc",
+      "controlDigest": "6ef8e2ff",
+      "baseline": "e0d51f87",
+      "events": 2024,
+      "sites": 4,
+      "restricted": 3,
+      "memorials": 3,
+      "incidents": 267,
+      "visits": 9,
+      "trade": 34,
+      "controlTrade": 292,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "observe": 44,
+        "exchange": 34,
+        "siteTransit": 93,
+        "dependenceDecay": 59,
+        "investment": 132,
+        "pact": 4,
+        "siteClaim": 8,
+        "siteCustody": 4,
+        "wear": 100,
+        "rupture": 4,
+        "council": 1,
+        "brief": 16,
+        "sitePolicy": 3,
+        "siteDenial": 267,
+        "communicate": 8,
+        "migration": 5,
+        "siteMemorial": 3,
+        "assessment": 19,
+        "materialTrade": 1,
+        "siteVisit": 9,
+        "birth": 1,
+        "death": 9
+      }
+    },
+    {
+      "seed": 7,
+      "valid": true,
+      "controlValid": true,
+      "digest": "d7c30aa3",
+      "controlDigest": "1e7cf88d",
+      "baseline": "c5725785",
+      "events": 2376,
+      "sites": 3,
+      "restricted": 3,
+      "memorials": 1,
+      "incidents": 7,
+      "visits": 4,
+      "trade": 126,
+      "controlTrade": 207,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "observe": 88,
+        "exchange": 126,
+        "siteTransit": 291,
+        "dependenceDecay": 168,
+        "investment": 132,
+        "siteClaim": 6,
+        "siteCustody": 3,
+        "wear": 100,
+        "materialTrade": 24,
+        "pact": 3,
+        "rupture": 5,
+        "council": 2,
+        "communicate": 23,
+        "brief": 42,
+        "commitmentReview": 1,
+        "migration": 11,
+        "assessment": 18,
+        "levy": 60,
+        "relief": 23,
+        "birth": 7,
+        "sitePolicy": 7,
+        "siteDenial": 7,
+        "siteMemorial": 1,
+        "sitePermit": 2,
+        "siteVisit": 4,
+        "dissolve": 2,
+        "death": 11,
+        "repay": 9
+      }
+    },
+    {
+      "seed": 8,
+      "valid": true,
+      "controlValid": true,
+      "digest": "f34e2eb9",
+      "controlDigest": "865f05a5",
+      "baseline": "4008943d",
+      "events": 2853,
+      "sites": 4,
+      "restricted": 1,
+      "memorials": 1,
+      "incidents": 85,
+      "visits": 5,
+      "trade": 213,
+      "controlTrade": 318,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "observe": 93,
+        "exchange": 213,
+        "siteTransit": 433,
+        "dependenceDecay": 218,
+        "investment": 132,
+        "pact": 3,
+        "siteClaim": 6,
+        "siteCustody": 3,
+        "wear": 100,
+        "rupture": 4,
+        "communicate": 39,
+        "council": 2,
+        "brief": 82,
+        "migration": 5,
+        "birth": 8,
+        "assessment": 36,
+        "levy": 166,
+        "relief": 3,
+        "sitePolicy": 1,
+        "siteDenial": 85,
+        "siteMemorial": 1,
+        "siteVisit": 5,
+        "repay": 1,
+        "death": 14
+      }
+    },
+    {
+      "seed": 9,
+      "valid": true,
+      "controlValid": true,
+      "digest": "f3aafa77",
+      "controlDigest": "0207529f",
+      "baseline": "fc742d1b",
+      "events": 2471,
+      "sites": 4,
+      "restricted": 3,
+      "memorials": 2,
+      "incidents": 183,
+      "visits": 6,
+      "trade": 212,
+      "controlTrade": 138,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "observe": 49,
+        "investment": 132,
+        "exchange": 212,
+        "siteTransit": 258,
+        "dependenceDecay": 232,
+        "wear": 100,
+        "pact": 4,
+        "rupture": 8,
+        "siteClaim": 8,
+        "siteCustody": 4,
+        "sitePolicy": 3,
+        "siteDenial": 183,
+        "council": 1,
+        "brief": 20,
+        "siteMemorial": 2,
+        "sitePermit": 1,
+        "materialTrade": 11,
+        "assessment": 18,
+        "siteVisit": 6,
+        "communicate": 8,
+        "birth": 2,
+        "death": 9
+      }
+    },
+    {
+      "seed": 10,
+      "valid": true,
+      "controlValid": true,
+      "digest": "1e6c61ff",
+      "controlDigest": "c10c0ed4",
+      "baseline": "e7fae174",
+      "events": 1556,
+      "sites": 3,
+      "restricted": 0,
+      "memorials": 0,
+      "incidents": 0,
+      "visits": 0,
+      "trade": 0,
+      "controlTrade": 0,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "investment": 132,
+        "observe": 59,
+        "wear": 100,
+        "communicate": 24,
+        "birth": 3,
+        "materialTrade": 28,
+        "death": 10
+      }
+    },
+    {
+      "seed": 11,
+      "valid": true,
+      "controlValid": true,
+      "digest": "afbaac28",
+      "controlDigest": "936d0543",
+      "baseline": "f1a0e5cf",
+      "events": 1786,
+      "sites": 3,
+      "restricted": 2,
+      "memorials": 1,
+      "incidents": 13,
+      "visits": 3,
+      "trade": 35,
+      "controlTrade": 197,
+      "rules": {
+        "materialProduce": 400,
+        "produce": 400,
+        "consume": 400,
+        "exchange": 35,
+        "observe": 77,
+        "siteTransit": 87,
+        "dependenceDecay": 47,
+        "investment": 132,
+        "siteClaim": 4,
+        "siteCustody": 2,
+        "wear": 100,
+        "materialTrade": 13,
+        "pact": 2,
+        "migration": 15,
+        "council": 1,
+        "brief": 10,
+        "rupture": 2,
+        "sitePolicy": 2,
+        "siteDenial": 13,
+        "communicate": 9,
+        "assessment": 3,
+        "levy": 10,
+        "siteMemorial": 1,
+        "siteVisit": 3,
+        "birth": 4,
+        "dissolve": 1,
+        "death": 12,
+        "repay": 1
+      }
+    }
+  ],
+  "regressions": {
+    "passed": 10,
+    "prefix": 1704
+  },
+  "specimen": {
+    "config": {
+      "seed": 7,
+      "places": 6,
+      "ticks": 100
+    },
+    "digest": "b804f3c2",
+    "site": {
+      "id": "S:P3:P4",
+      "type": "site",
+      "attrs": {
+        "mode": "restricted",
+        "traffic": 47,
+        "incidents": 79,
+        "rites": 2
+      }
+    },
+    "relations": [
+      {
+        "id": "bounds:S:P3:P4:P3",
+        "type": "bounds",
+        "a": "S:P3:P4",
+        "b": "P3",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P3:P4:P4",
+        "type": "bounds",
+        "a": "S:P3:P4",
+        "b": "P4",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "claim:I3:S:P3:P4",
+        "type": "claim",
+        "a": "I3",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 3
+      },
+      {
+        "id": "claim:I4:S:P3:P4",
+        "type": "claim",
+        "a": "I4",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 3
+      },
+      {
+        "id": "custody:I3:S:P3:P4",
+        "type": "custody",
+        "a": "I3",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 3
+      },
+      {
+        "id": "located:O:S:P3:P4:S:P3:P4",
+        "type": "located",
+        "a": "O:S:P3:P4",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 24
+      },
+      {
+        "id": "commemorates:S:P3:P4:O:S:P3:P4",
+        "type": "commemorates",
+        "a": "S:P3:P4",
+        "b": "O:S:P3:P4",
+        "value": 1,
+        "since": 24
+      },
+      {
+        "id": "vow:I3:S:P3:P4",
+        "type": "vow",
+        "a": "I3",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 24
+      },
+      {
+        "id": "visit:A3.1:S:P3:P4",
+        "type": "visit",
+        "a": "A3.1",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 26
+      },
+      {
+        "id": "visit:A3.0:S:P3:P4",
+        "type": "visit",
+        "a": "A3.0",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 35
+      }
+    ],
+    "history": [
+      {
+        "id": "E102",
+        "tick": 3,
+        "rule": "siteClaim",
+        "args": {
+          "a": "I3",
+          "b": "S:P3:P4"
+        },
+        "causes": [
+          "E101"
+        ],
+        "effects": [
+          {
+            "op": "relation",
+            "id": "claim:I3:S:P3:P4",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "E103",
+        "tick": 3,
+        "rule": "siteClaim",
+        "args": {
+          "a": "I4",
+          "b": "S:P3:P4"
+        },
+        "causes": [
+          "E101"
+        ],
+        "effects": [
+          {
+            "op": "relation",
+            "id": "claim:I4:S:P3:P4",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "E104",
+        "tick": 3,
+        "rule": "siteCustody",
+        "args": {
+          "a": "I3",
+          "b": "S:P3:P4"
+        },
+        "causes": [
+          "E102",
+          "E67"
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "I3",
+            "key": "treasury",
+            "value": 10
+          },
+          {
+            "op": "relation",
+            "id": "custody:I3:S:P3:P4",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "E980",
+        "tick": 21,
+        "rule": "sitePolicy",
+        "args": {
+          "a": "I3",
+          "b": "S:P3:P4"
+        },
+        "causes": [
+          "E103",
+          "E104",
+          "E969"
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "S:P3:P4",
+            "key": "mode",
+            "value": "restricted"
+          }
+        ]
+      },
+      {
+        "id": "E1096",
+        "tick": 24,
+        "rule": "siteMemorial",
+        "args": {
+          "a": "I3",
+          "b": "S:P3:P4"
+        },
+        "causes": [
+          "E104",
+          "E1095",
+          "E714"
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "I3",
+            "key": "treasury",
+            "value": 0
+          },
+          {
+            "op": "create",
+            "entity": {
+              "id": "O:S:P3:P4",
+              "type": "object",
+              "attrs": {
+                "kind": "marker",
+                "createdAt": 24
+              }
+            }
+          },
+          {
+            "op": "relation",
+            "id": "located:O:S:P3:P4:S:P3:P4",
+            "value": 1
+          },
+          {
+            "op": "relation",
+            "id": "owns:I3:O:S:P3:P4",
+            "value": 1
+          },
+          {
+            "op": "relation",
+            "id": "commemorates:S:P3:P4:O:S:P3:P4",
+            "value": 1
+          },
+          {
+            "op": "relation",
+            "id": "vow:I3:S:P3:P4",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "E1172",
+        "tick": 26,
+        "rule": "siteVisit",
+        "args": {
+          "a": "A3.1",
+          "b": "S:P3:P4"
+        },
+        "causes": [
+          "E104",
+          "E1096",
+          "E980"
+        ],
+        "effects": [
+          {
+            "op": "relation",
+            "id": "visit:A3.1:S:P3:P4",
+            "value": 1
+          },
+          {
+            "op": "set",
+            "entity": "S:P3:P4",
+            "key": "rites",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "E1513",
+        "tick": 35,
+        "rule": "siteVisit",
+        "args": {
+          "a": "A3.0",
+          "b": "S:P3:P4"
+        },
+        "causes": [
+          "E104",
+          "E1096",
+          "E1172",
+          "E980"
+        ],
+        "effects": [
+          {
+            "op": "relation",
+            "id": "visit:A3.0:S:P3:P4",
+            "value": 1
+          },
+          {
+            "op": "set",
+            "entity": "S:P3:P4",
+            "key": "rites",
+            "value": 2
+          }
+        ]
+      }
+    ],
+    "firstDenial": {
+      "id": "E1015",
+      "tick": 22,
+      "rule": "siteDenial",
+      "args": {
+        "a": "S:P3:P4",
+        "b": "I4"
+      },
+      "reads": [
+        {
+          "key": "rel:bounds:S:P3:P4:P3",
+          "value": {
+            "id": "bounds:S:P3:P4:P3",
+            "type": "bounds",
+            "a": "S:P3:P4",
+            "b": "P3",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "rel:bounds:S:P3:P4:P4",
+          "value": {
+            "id": "bounds:S:P3:P4:P4",
+            "type": "bounds",
+            "a": "S:P3:P4",
+            "b": "P4",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P3:P4:mode",
+          "value": "restricted"
+        },
+        {
+          "key": "rel:custody:I3:S:P3:P4",
+          "value": {
+            "id": "custody:I3:S:P3:P4",
+            "type": "custody",
+            "a": "I3",
+            "b": "S:P3:P4",
+            "value": 1,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:access:I4:S:P3:P4",
+          "value": null
+        },
+        {
+          "key": "rel:bounds:S:P3:P4:P3",
+          "value": {
+            "id": "bounds:S:P3:P4:P3",
+            "type": "bounds",
+            "a": "S:P3:P4",
+            "b": "P3",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "rel:bounds:S:P3:P4:P4",
+          "value": {
+            "id": "bounds:S:P3:P4:P4",
+            "type": "bounds",
+            "a": "S:P3:P4",
+            "b": "P4",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "rel:dependence:P4:P3",
+          "value": {
+            "id": "dependence:P4:P3",
+            "type": "dependence",
+            "a": "P4",
+            "b": "P3",
+            "value": 13,
+            "since": 2
+          }
+        },
+        {
+          "key": "attr:S:P3:P4:incidents",
+          "value": 0
+        },
+        {
+          "key": "attr:S:P3:P4:incidents",
+          "value": 0
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "S:P3:P4",
+          "key": "incidents",
+          "value": 1
+        }
+      ],
+      "causes": [
+        "E104",
+        "E980",
+        "E983"
+      ]
+    },
+    "control": {
+      "valid": {
+        "ok": true
+      },
+      "prefix": 1704,
+      "prefixExact": true,
+      "before": {
+        "id": "S:P3:P4",
+        "type": "site",
+        "attrs": {
+          "mode": "restricted",
+          "traffic": 47,
+          "incidents": 79,
+          "rites": 2
+        }
+      },
+      "after": {
+        "id": "S:P3:P4",
+        "type": "site",
+        "attrs": {
+          "mode": "restricted",
+          "traffic": 54,
+          "incidents": 77,
+          "rites": 2
+        }
+      },
+      "tradeBefore": 291,
+      "tradeAfter": 293,
+      "tradeDisabled": 395,
+      "blockedTrade": true,
+      "delta": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "P3",
+          "P4",
+          "S:P3:P4"
+        ]
+      }
+    },
+    "marker": {
+      "id": "O:S:P3:P4",
+      "type": "object",
+      "attrs": {
+        "kind": "marker",
+        "createdAt": 24
+      }
+    }
+  },
+  "limits": [
+    "Sites instantiated on direct route edges only; no generalized topology, physical barrier geometry or pathfinding.",
+    "Transit is demand-conditioned proxy per endpoint, not actual movement; denials count eligible scheduled attempts, not unique people or attacks.",
+    "Custody acquired by first feasible claim under seeded ordering, not transferable yet; object ownership remains fixed; vows and visits have no inherited consequences yet.",
+    "Memorial creation follows authored threshold and costs treasury; no inferred belief, religion, symbolic meaning or spontaneous ritual doctrine.",
+    "Reopening intervention may be reversed by later policy; sites-disabled controls test whole mechanism, not isolated restriction effect. Prior food repayment route constraints unchanged; not a universal movement/access model.",
+    "No claims about aesthetic or literary quality."
+  ]
+}
