@@ -1,1 +1,545 @@
-{}
+{
+  "timestampUTC": "2026-12-10T23:13:18.277Z",
+  "blobs": {
+    "src/engine.mjs": "dc38c105282c7fb36834051537b7a81cfa8c40ce",
+    "src/v0.7.0.mjs": "60cef9ed1891bf2a3356bbc2c0c35fba227b89e0",
+    "src/projection.mjs": "cbc10ccba22e6c915835287f0f6691cb714de4bd",
+    "src/scenes.mjs": "d97fe6cd28508e780ab44ca4371288e6d98f4201",
+    "test/perspectives.mjs": "03fca3947a1f5d2868209965eca9fb0a50fec92f"
+  },
+  "runtime": "V8 fetched function bodies; ESM wrappers removed; native Node not tested",
+  "rowProvenance": "Transcribed from two executed audit batches; totals computed",
+  "total": {
+    "worlds": 12,
+    "valid": 12,
+    "controlsValid": 12,
+    "events": 25729,
+    "contacts": 120,
+    "shared": 133,
+    "withheld": 107,
+    "heard": 133,
+    "testimony": 20,
+    "multiHop": 6,
+    "mixed": 75,
+    "reversed": 2,
+    "consequential": 18,
+    "controlHeard": 240,
+    "controlStances": 0,
+    "controlTestimony": 0
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "digest": "f47442db",
+      "events": 2437,
+      "contacts": 9,
+      "shared": 10,
+      "withheld": 8,
+      "heard": 10,
+      "testimony": 1,
+      "multiHop": 0,
+      "mixed": 6,
+      "reversed": 0,
+      "consequential": 1,
+      "controlHeard": 18,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 1,
+      "digest": "72c48148",
+      "events": 1529,
+      "contacts": 0,
+      "shared": 0,
+      "withheld": 0,
+      "heard": 0,
+      "testimony": 0,
+      "multiHop": 0,
+      "mixed": 0,
+      "reversed": 0,
+      "consequential": 0,
+      "controlHeard": 0,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 2,
+      "digest": "6bbd8af5",
+      "events": 1890,
+      "contacts": 11,
+      "shared": 15,
+      "withheld": 7,
+      "heard": 15,
+      "testimony": 1,
+      "multiHop": 0,
+      "mixed": 8,
+      "reversed": 1,
+      "consequential": 3,
+      "controlHeard": 22,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 3,
+      "digest": "b58395e2",
+      "events": 2311,
+      "contacts": 7,
+      "shared": 7,
+      "withheld": 7,
+      "heard": 7,
+      "testimony": 0,
+      "multiHop": 0,
+      "mixed": 4,
+      "reversed": 0,
+      "consequential": 0,
+      "controlHeard": 14,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 4,
+      "digest": "c67113b4",
+      "events": 2165,
+      "contacts": 33,
+      "shared": 43,
+      "withheld": 23,
+      "heard": 43,
+      "testimony": 15,
+      "multiHop": 6,
+      "mixed": 21,
+      "reversed": 1,
+      "consequential": 13,
+      "controlHeard": 66,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 5,
+      "digest": "e564dcac",
+      "events": 2037,
+      "contacts": 13,
+      "shared": 11,
+      "withheld": 15,
+      "heard": 11,
+      "testimony": 0,
+      "multiHop": 0,
+      "mixed": 8,
+      "reversed": 0,
+      "consequential": 0,
+      "controlHeard": 26,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 6,
+      "digest": "25241fef",
+      "events": 2191,
+      "contacts": 15,
+      "shared": 16,
+      "withheld": 14,
+      "heard": 16,
+      "testimony": 2,
+      "multiHop": 0,
+      "mixed": 12,
+      "reversed": 0,
+      "consequential": 1,
+      "controlHeard": 30,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 7,
+      "digest": "58110193",
+      "events": 2402,
+      "contacts": 7,
+      "shared": 7,
+      "withheld": 7,
+      "heard": 7,
+      "testimony": 0,
+      "multiHop": 0,
+      "mixed": 3,
+      "reversed": 0,
+      "consequential": 0,
+      "controlHeard": 14,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 8,
+      "digest": "ad8bc9f0",
+      "events": 2882,
+      "contacts": 8,
+      "shared": 8,
+      "withheld": 8,
+      "heard": 8,
+      "testimony": 0,
+      "multiHop": 0,
+      "mixed": 3,
+      "reversed": 0,
+      "consequential": 0,
+      "controlHeard": 16,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 9,
+      "digest": "7b981562",
+      "events": 2530,
+      "contacts": 14,
+      "shared": 15,
+      "withheld": 13,
+      "heard": 15,
+      "testimony": 1,
+      "multiHop": 0,
+      "mixed": 10,
+      "reversed": 0,
+      "consequential": 0,
+      "controlHeard": 28,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 10,
+      "digest": "375bd90c",
+      "events": 1556,
+      "contacts": 0,
+      "shared": 0,
+      "withheld": 0,
+      "heard": 0,
+      "testimony": 0,
+      "multiHop": 0,
+      "mixed": 0,
+      "reversed": 0,
+      "consequential": 0,
+      "controlHeard": 0,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    },
+    {
+      "seed": 11,
+      "digest": "099e87bb",
+      "events": 1799,
+      "contacts": 3,
+      "shared": 1,
+      "withheld": 5,
+      "heard": 1,
+      "testimony": 0,
+      "multiHop": 0,
+      "mixed": 0,
+      "reversed": 0,
+      "consequential": 0,
+      "controlHeard": 6,
+      "valid": true,
+      "controlValid": true,
+      "controlStances": 0,
+      "controlTestimony": 0,
+      "failures": []
+    }
+  ],
+  "regression": {
+    "passed": 10,
+    "sharedPrefix": 1783
+  },
+  "specimen": {
+    "world": "c67113b4",
+    "config": {
+      "seed": 4,
+      "places": 4,
+      "ticks": 100
+    },
+    "deepestTestimony": {
+      "holder": "A1.1@12@38@87",
+      "originalSpeaker": "A2.0",
+      "teacher": "A1.1@12@38",
+      "occurrence": "E313",
+      "interpretation": "exclusion",
+      "hops": 3,
+      "learnedAt": 93,
+      "source": "E1147"
+    },
+    "chain": [
+      {
+        "holder": "A1.1@12@38@87",
+        "originalSpeaker": "A2.0",
+        "teacher": "A1.1@12@38",
+        "occurrence": "E313",
+        "interpretation": "exclusion",
+        "hops": 3,
+        "learnedAt": 93,
+        "source": "E1147"
+      },
+      {
+        "holder": "A1.1@12@38",
+        "originalSpeaker": "A2.0",
+        "teacher": "A1.1@12",
+        "occurrence": "E313",
+        "interpretation": "exclusion",
+        "hops": 2,
+        "learnedAt": 45,
+        "source": "E560"
+      },
+      {
+        "holder": "A1.1@12",
+        "originalSpeaker": "A2.0",
+        "teacher": "A1.1",
+        "occurrence": "E313",
+        "interpretation": "exclusion",
+        "hops": 1,
+        "learnedAt": 21,
+        "source": "E526"
+      },
+      {
+        "holder": "A1.1",
+        "speaker": "A2.0",
+        "occurrence": "E313",
+        "interpretation": "exclusion",
+        "encounter": "E525",
+        "learnedAt": 20,
+        "source": "E318"
+      }
+    ],
+    "reversed": {
+      "holder": "A1.1@16",
+      "occurrence": "E313",
+      "position": "exclusion",
+      "tick": 30,
+      "original": "protection",
+      "sourceCount": 2,
+      "score": 6
+    },
+    "disclosure": {
+      "contact": "E523",
+      "speaker": "A2.0",
+      "holder": "A1.0",
+      "choice": "share",
+      "tick": 20,
+      "openness": 2,
+      "privacy": 4
+    },
+    "causalEvent": {
+      "id": "E524",
+      "tick": 20,
+      "rule": "exchangeAccounts",
+      "args": {
+        "a": "A1.0",
+        "b": "A2.0",
+        "contact": "E523",
+        "voluntary": true
+      },
+      "reads": [
+        {
+          "key": "encounter:E523",
+          "value": {
+            "id": "E523",
+            "a": "A1.0",
+            "b": "A2.0",
+            "site": "S:P1:P2",
+            "occurrence": "E313",
+            "tick": 20,
+            "medium": "across boundary"
+          }
+        },
+        {
+          "key": "attr:A1.0:alive",
+          "value": true
+        },
+        {
+          "key": "attr:A2.0:alive",
+          "value": true
+        },
+        {
+          "key": "memory:A2.0|E313",
+          "value": {
+            "holder": "A2.0",
+            "occurrence": "E313",
+            "interpretation": "exclusion",
+            "generation": 0,
+            "source": "E313",
+            "learnedAt": 13
+          }
+        },
+        {
+          "key": "memory:A1.0|E313",
+          "value": {
+            "holder": "A1.0",
+            "occurrence": "E313",
+            "interpretation": "protection",
+            "generation": 0,
+            "source": "E313",
+            "learnedAt": 13
+          }
+        },
+        {
+          "key": "disclosure:E523|A2.0",
+          "value": null
+        },
+        {
+          "key": "stance:A2.0|E313",
+          "value": {
+            "holder": "A2.0",
+            "occurrence": "E313",
+            "position": "mixed",
+            "tick": 18,
+            "original": "exclusion",
+            "sourceCount": 1,
+            "score": 3
+          }
+        },
+        {
+          "key": "heard:A1.0|A2.0|E313",
+          "value": null
+        },
+        {
+          "key": "memory:A1.0|E313",
+          "value": {
+            "holder": "A1.0",
+            "occurrence": "E313",
+            "interpretation": "protection",
+            "generation": 0,
+            "source": "E313",
+            "learnedAt": 13
+          }
+        },
+        {
+          "key": "memory:A2.0|E313",
+          "value": {
+            "holder": "A2.0",
+            "occurrence": "E313",
+            "interpretation": "exclusion",
+            "generation": 0,
+            "source": "E313",
+            "learnedAt": 13
+          }
+        },
+        {
+          "key": "disclosure:E523|A1.0",
+          "value": null
+        },
+        {
+          "key": "stance:A1.0|E313",
+          "value": null
+        }
+      ],
+      "effects": [
+        {
+          "op": "disclosure",
+          "id": "E523|A2.0",
+          "value": {
+            "contact": "E523",
+            "speaker": "A2.0",
+            "holder": "A1.0",
+            "choice": "share",
+            "tick": 20,
+            "openness": 2,
+            "privacy": 4
+          }
+        },
+        {
+          "op": "heard",
+          "id": "A1.0|A2.0|E313",
+          "value": {
+            "holder": "A1.0",
+            "speaker": "A2.0",
+            "occurrence": "E313",
+            "interpretation": "exclusion",
+            "encounter": "E523",
+            "learnedAt": 20,
+            "source": "E318"
+          }
+        },
+        {
+          "op": "disclosure",
+          "id": "E523|A1.0",
+          "value": {
+            "contact": "E523",
+            "speaker": "A1.0",
+            "holder": "A2.0",
+            "choice": "withhold",
+            "tick": 20,
+            "openness": 1,
+            "privacy": 2
+          }
+        }
+      ],
+      "causes": [
+        "E316",
+        "E318",
+        "E466",
+        "E523"
+      ]
+    },
+    "stanceRead": {
+      "key": "stance:A2.0|E313",
+      "value": {
+        "holder": "A2.0",
+        "occurrence": "E313",
+        "position": "mixed",
+        "tick": 18,
+        "original": "exclusion",
+        "sourceCount": 1,
+        "score": 3
+      }
+    },
+    "ablation": {
+      "actual": {
+        "contact": "E523",
+        "speaker": "A2.0",
+        "holder": "A1.0",
+        "choice": "share",
+        "tick": 20,
+        "openness": 2,
+        "privacy": 4
+      },
+      "withoutStance": {
+        "contact": "E523",
+        "speaker": "A2.0",
+        "holder": "A1.0",
+        "choice": "withhold",
+        "tick": 20,
+        "openness": 2,
+        "privacy": 4
+      }
+    },
+    "dossierVerified": true
+  },
+  "limits": [
+    "Voluntary choice is deterministic authored trait/threshold logic, not free agency; disclosure relays original account rather than revised stance.",
+    "Reconsideration is one-shot, based on attributed contrary sources and deterministic disposition, not general Bayesian or deliberative belief revision.",
+    "Testimony inheritance restricted to living colocated parent-child pairs; no population-wide diffusion or independent cultural institutions.",
+    "Local ablation removes a stance from a cloned replay state and reruns one transition; not a full alternate history.",
+    "No claim that stance changes affect material politics yet."
+  ]
+}
