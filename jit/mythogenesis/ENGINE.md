@@ -83,3 +83,6 @@ Read-only `src/projection.mjs` emits facts, accounts, beliefs and salient events
 
 ## M0011 actual implementation boundary
 Read-only scene context selects two living local persons, shared remembered occurrences and sandbox-tested first memorial visit affordances. Proposal checker validates structured assertions against actor dossier and applies only whitelisted siteVisit in cloned state. No co-presence simulation, free-text entailment, speech transmission, deception or canonical commit. Earlier-tick positive action and duplicate rejection demonstrated. Engine and projection unchanged. [Evidence](evidence/M0011.json) · [Reading](evidence/M0011-reading.md).
+
+## M0012 actual implementation boundary
+v0.7.0 adds contact and exchangeAccounts transitions; local or permitted-route contact and abstract cross-boundary communication do not grant passage. Contact requires living eligible local people with opposing accounts. Exchange records two attributed heard reports, leaves original memories intact, and rejects repeat exchange. Actor projection exposes only own received reports; scene assertions support heard fields. Temporal pair scan counts distinct event/actor pairs at tick ends, not necessarily executable contacts. No physical geometry, dialogue content, voluntary sharing, revision or inherited secondhand reports yet. [Evidence](evidence/M0012.json).
