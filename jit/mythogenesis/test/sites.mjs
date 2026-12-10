@@ -1,1 +1,5 @@
-// site corpus
+import * as e from "../src/engine.mjs";
+import * as old from "../src/v0.4.0.mjs";
+function audit(e,old,start,count){const rows=[];for(let seed=start;seed<start+count;seed++){const cfg={seed,places:4,ticks:100},w=e.generate(cfg),off=e.generate({...cfg,sites:false}),v=e.validate(w),sites=Object.values(w.snapshot.entities).filter(x=>x.type==="site"),objects=Object.values(w.snapshot.entities).filter(x=>x.type==="object");const rules=w.events.reduce((a,x)=>(a[x.rule]=(a[x.rule]??0)+1,a),{});rows.push({seed,valid:v.ok,controlValid:e.validate(off).ok,digest:w.digest,controlDigest:off.digest,baseline:old.generate(cfg).digest,events:w.events.length,sites:sites.length,restricted:sites.filter(x=>x.attrs.mode==="restricted").length,memorials:objects.length,incidents:sites.reduce((a,x)=>a+x.attrs.incidents,0),visits:sites.reduce((a,x)=>a+x.attrs.rites,0),trade:rules.exchange??0,controlTrade:off.events.filter(x=>x.rule==="exchange").length,rules})}return rows}
+export {audit};
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("sites.mjs"))console.log(JSON.stringify(audit(e,old,Number(process.argv[2]??0),Number(process.argv[3]??12)),null,2));
