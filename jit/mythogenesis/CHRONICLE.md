@@ -5,3 +5,6 @@ Human names Mythogenesis and authorizes a dedicated JIT with both the Battle War
 
 ## 2026-12-10T20:48:12.009Z — M0001 — founding mythos and engine-first direction (UTC clock witness)
 Preserved the intellectual lineage in MYTHOS.md: Battle Wars, UNIVERSAL ancestry, relational significance, genre archetypes, Wall/City World/Belt examples, knowledge and history, counterfactual City World food independence, and the conjecture/limits of reducing lore authoring labor. Human selects engine first and requests preservation. README and program reconciled. Documentation only; no implementation, runtime, deployment or JIT-wide protocol change.
+
+## 2026-12-10T20:52:31.934Z — M0002 — the Mythogenic Method (UTC clock witness)
+Human requests preservation of the optional creative school/movement satire: prescribed frameworks, earnest self-referential adoption, five provisional principles, terminology and recursive institutional mythogenesis. METHOD.md created; README, program and mythos linked. Parked for enjoyment on future direction; M0001 engine-first frontier unchanged. Documentation only; no implementation or deployment.
