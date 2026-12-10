@@ -1,1 +1,1324 @@
-{}
+{
+  "timestampUTC": "2026-12-10T23:26:38.936Z",
+  "blobs": {
+    "src/engine.mjs": "4cbe60b228ebb55328e5a36b1c063db64e5c5d6b",
+    "src/v0.8.0.mjs": "dc38c105282c7fb36834051537b7a81cfa8c40ce",
+    "test/politics.mjs": "09761879e079476eee9a4701ec0edcb3f3c3dcd6",
+    "src/projection.mjs": "cbc10ccba22e6c915835287f0f6691cb714de4bd"
+  },
+  "runtime": "Fetched function bodies executed in V8; native Node not independently run",
+  "rowProvenance": "Transcribed from two executed audit batches; totals computed",
+  "total": {
+    "worlds": 12,
+    "valid": 12,
+    "controlsValid": 12,
+    "events": 26064,
+    "petitions": 76,
+    "reviews": 68,
+    "opened": 7,
+    "denied": 61,
+    "trade": 1160,
+    "controlTrade": 1102,
+    "denials": 804,
+    "controlDenials": 951
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "digest": "58925272",
+      "events": 2447,
+      "petitions": 6,
+      "reviews": 4,
+      "opened": 0,
+      "denied": 4,
+      "trade": 184,
+      "controlTrade": 184,
+      "denials": 18,
+      "controlDenials": 18,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 1,
+      "digest": "5bf6b211",
+      "events": 1529,
+      "petitions": 0,
+      "reviews": 0,
+      "opened": 0,
+      "denied": 0,
+      "trade": 5,
+      "controlTrade": 5,
+      "denials": 0,
+      "controlDenials": 0,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 2,
+      "digest": "f96080c7",
+      "events": 1989,
+      "petitions": 9,
+      "reviews": 7,
+      "opened": 3,
+      "denied": 4,
+      "trade": 47,
+      "controlTrade": 26,
+      "denials": 69,
+      "controlDenials": 99,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 3,
+      "digest": "4b81d008",
+      "events": 2318,
+      "petitions": 4,
+      "reviews": 3,
+      "opened": 0,
+      "denied": 3,
+      "trade": 152,
+      "controlTrade": 152,
+      "denials": 13,
+      "controlDenials": 13,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 4,
+      "digest": "2fd5fcc2",
+      "events": 2314,
+      "petitions": 22,
+      "reviews": 19,
+      "opened": 4,
+      "denied": 15,
+      "trade": 72,
+      "controlTrade": 35,
+      "denials": 49,
+      "controlDenials": 166,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 5,
+      "digest": "a0a0de60",
+      "events": 2055,
+      "petitions": 8,
+      "reviews": 10,
+      "opened": 0,
+      "denied": 10,
+      "trade": 44,
+      "controlTrade": 44,
+      "denials": 180,
+      "controlDenials": 180,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 6,
+      "digest": "f4abaa21",
+      "events": 2210,
+      "petitions": 11,
+      "reviews": 8,
+      "opened": 0,
+      "denied": 8,
+      "trade": 70,
+      "controlTrade": 70,
+      "denials": 187,
+      "controlDenials": 187,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 7,
+      "digest": "1f9bf7b0",
+      "events": 2407,
+      "petitions": 3,
+      "reviews": 2,
+      "opened": 0,
+      "denied": 2,
+      "trade": 126,
+      "controlTrade": 126,
+      "denials": 7,
+      "controlDenials": 7,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 8,
+      "digest": "9ab34a8a",
+      "events": 2888,
+      "petitions": 3,
+      "reviews": 3,
+      "opened": 0,
+      "denied": 3,
+      "trade": 213,
+      "controlTrade": 213,
+      "denials": 85,
+      "controlDenials": 85,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 9,
+      "digest": "1813980a",
+      "events": 2552,
+      "petitions": 10,
+      "reviews": 12,
+      "opened": 0,
+      "denied": 12,
+      "trade": 212,
+      "controlTrade": 212,
+      "denials": 183,
+      "controlDenials": 183,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 10,
+      "digest": "c40be411",
+      "events": 1556,
+      "petitions": 0,
+      "reviews": 0,
+      "opened": 0,
+      "denied": 0,
+      "trade": 0,
+      "controlTrade": 0,
+      "denials": 0,
+      "controlDenials": 0,
+      "valid": true,
+      "controlValid": true
+    },
+    {
+      "seed": 11,
+      "digest": "96272e5a",
+      "events": 1799,
+      "petitions": 0,
+      "reviews": 0,
+      "opened": 0,
+      "denied": 0,
+      "trade": 35,
+      "controlTrade": 35,
+      "denials": 13,
+      "controlDenials": 13,
+      "valid": true,
+      "controlValid": true
+    }
+  ],
+  "regression": {
+    "passed": 10,
+    "sharedPrefix": 1810
+  },
+  "specimen": {
+    "world": "2fd5fcc2",
+    "control": "f41ea67b",
+    "config": {
+      "seed": 4,
+      "places": 4,
+      "ticks": 100
+    },
+    "opening": {
+      "id": "E928",
+      "tick": 33,
+      "rule": "charterReview",
+      "args": {
+        "a": "I1",
+        "b": "S:P1:P2"
+      },
+      "reads": [
+        {
+          "key": "rel:custody:I1:S:P1:P2",
+          "value": {
+            "id": "custody:I1:S:P1:P2",
+            "type": "custody",
+            "a": "I1",
+            "b": "S:P1:P2",
+            "value": 1,
+            "since": 6
+          }
+        },
+        {
+          "key": "attr:S:P1:P2:mode",
+          "value": "restricted"
+        },
+        {
+          "key": "charter:S:P1:P2",
+          "value": null
+        },
+        {
+          "key": "rel:bounds:S:P1:P2:P1",
+          "value": {
+            "id": "bounds:S:P1:P2:P1",
+            "type": "bounds",
+            "a": "S:P1:P2",
+            "b": "P1",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "rel:bounds:S:P1:P2:P2",
+          "value": {
+            "id": "bounds:S:P1:P2:P2",
+            "type": "bounds",
+            "a": "S:P1:P2",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "review:S:P1:P2",
+          "value": {
+            "site": "S:P1:P2",
+            "issuer": "I1",
+            "tick": 27,
+            "support": 3,
+            "local": 2,
+            "outcome": "restricted",
+            "petitioners": [
+              "A1.1",
+              "A1.1@12",
+              "A2.0"
+            ]
+          }
+        },
+        {
+          "key": "petition:A2.0|S:P1:P2",
+          "value": {
+            "holder": "A2.0",
+            "site": "S:P1:P2",
+            "occurrence": "E313",
+            "home": "P2",
+            "position": "mixed",
+            "tick": 18,
+            "request": "open"
+          }
+        },
+        {
+          "key": "attr:A2.0:alive",
+          "value": true
+        },
+        {
+          "key": "petition:A1.1|S:P1:P2",
+          "value": {
+            "holder": "A1.1",
+            "site": "S:P1:P2",
+            "occurrence": "E313",
+            "home": "P1",
+            "position": "mixed",
+            "tick": 21,
+            "request": "open"
+          }
+        },
+        {
+          "key": "attr:A1.1:alive",
+          "value": true
+        },
+        {
+          "key": "petition:A1.1@12|S:P1:P2",
+          "value": {
+            "holder": "A1.1@12",
+            "site": "S:P1:P2",
+            "occurrence": "E313",
+            "home": "P1",
+            "position": "mixed",
+            "tick": 24,
+            "request": "open"
+          }
+        },
+        {
+          "key": "attr:A1.1@12:alive",
+          "value": true
+        },
+        {
+          "key": "petition:A2.1|S:P1:P2",
+          "value": {
+            "holder": "A2.1",
+            "site": "S:P1:P2",
+            "occurrence": "E313",
+            "home": "P2",
+            "position": "mixed",
+            "tick": 30,
+            "request": "open"
+          }
+        },
+        {
+          "key": "attr:A2.1:alive",
+          "value": true
+        },
+        {
+          "key": "petition:A1.1@16|S:P1:P2",
+          "value": {
+            "holder": "A1.1@16",
+            "site": "S:P1:P2",
+            "occurrence": "E313",
+            "home": "P1",
+            "position": "exclusion",
+            "tick": 30,
+            "request": "open"
+          }
+        },
+        {
+          "key": "attr:A1.1@16:alive",
+          "value": true
+        },
+        {
+          "key": "attr:I1:priorities",
+          "value": {
+            "security": 2,
+            "growth": 2,
+            "autonomy": 3
+          }
+        },
+        {
+          "key": "rel:rivalry:I1:I2",
+          "value": {
+            "id": "rivalry:I1:I2",
+            "type": "rivalry",
+            "a": "I1",
+            "b": "I2",
+            "value": 1,
+            "since": 10
+          }
+        },
+        {
+          "key": "rel:dependence:P1:P2",
+          "value": null
+        },
+        {
+          "key": "attr:S:P1:P2:mode",
+          "value": "restricted"
+        }
+      ],
+      "effects": [
+        {
+          "op": "review",
+          "id": "S:P1:P2",
+          "value": {
+            "site": "S:P1:P2",
+            "issuer": "I1",
+            "tick": 33,
+            "support": 5,
+            "local": 3,
+            "outcome": "open",
+            "petitioners": [
+              "A1.1",
+              "A1.1@12",
+              "A1.1@16",
+              "A2.0",
+              "A2.1"
+            ]
+          }
+        },
+        {
+          "op": "charter",
+          "id": "S:P1:P2",
+          "value": {
+            "site": "S:P1:P2",
+            "issuer": "I1",
+            "tick": 33,
+            "until": 45,
+            "support": 5,
+            "local": 3,
+            "petitioners": [
+              "A1.1",
+              "A1.1@12",
+              "A1.1@16",
+              "A2.0",
+              "A2.1"
+            ]
+          }
+        },
+        {
+          "op": "set",
+          "entity": "S:P1:P2",
+          "key": "mode",
+          "value": "open"
+        }
+      ],
+      "causes": [
+        "E111",
+        "E217",
+        "E280",
+        "E287",
+        "E400",
+        "E467",
+        "E564",
+        "E660",
+        "E742",
+        "E828",
+        "E829"
+      ],
+      "decision": {
+        "selected": {
+          "action": "open",
+          "score": 29,
+          "feasible": true
+        },
+        "options": [
+          {
+            "action": "open",
+            "score": 29,
+            "feasible": true
+          },
+          {
+            "action": "restricted",
+            "score": 25,
+            "feasible": true
+          }
+        ]
+      }
+    },
+    "petitions": [
+      {
+        "record": {
+          "holder": "A2.0",
+          "site": "S:P1:P2",
+          "occurrence": "E313",
+          "home": "P2",
+          "position": "mixed",
+          "tick": 18,
+          "request": "open"
+        },
+        "event": {
+          "id": "E467",
+          "tick": 18,
+          "rule": "petition",
+          "args": {
+            "a": "A2.0",
+            "b": "S:P1:P2",
+            "occurrence": "E313"
+          },
+          "reads": [
+            {
+              "key": "occurrence:E313",
+              "value": {
+                "id": "E313",
+                "site": "S:P1:P2",
+                "tick": 13,
+                "keeper": "I1",
+                "excluded": "I2"
+              }
+            },
+            {
+              "key": "stance:A2.0|E313",
+              "value": {
+                "holder": "A2.0",
+                "occurrence": "E313",
+                "position": "mixed",
+                "tick": 18,
+                "original": "exclusion",
+                "sourceCount": 1,
+                "score": 3
+              }
+            },
+            {
+              "key": "rel:resides:A2.0:P2",
+              "value": {
+                "id": "resides:A2.0:P2",
+                "type": "resides",
+                "a": "A2.0",
+                "b": "P2",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "attr:A2.0:alive",
+              "value": true
+            },
+            {
+              "key": "attr:A2.0:born",
+              "value": -20
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P1",
+              "value": {
+                "id": "bounds:S:P1:P2:P1",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P1",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P2",
+              "value": {
+                "id": "bounds:S:P1:P2:P2",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P2",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "attr:S:P1:P2:mode",
+              "value": "restricted"
+            },
+            {
+              "key": "rel:custody:I1:S:P1:P2",
+              "value": {
+                "id": "custody:I1:S:P1:P2",
+                "type": "custody",
+                "a": "I1",
+                "b": "S:P1:P2",
+                "value": 1,
+                "since": 6
+              }
+            },
+            {
+              "key": "petition:A2.0|S:P1:P2",
+              "value": null
+            }
+          ],
+          "effects": [
+            {
+              "op": "petition",
+              "id": "A2.0|S:P1:P2",
+              "value": {
+                "holder": "A2.0",
+                "site": "S:P1:P2",
+                "occurrence": "E313",
+                "home": "P2",
+                "position": "mixed",
+                "tick": 18,
+                "request": "open"
+              }
+            }
+          ],
+          "causes": [
+            "E111",
+            "E287",
+            "E313",
+            "E466"
+          ]
+        }
+      },
+      {
+        "record": {
+          "holder": "A1.1",
+          "site": "S:P1:P2",
+          "occurrence": "E313",
+          "home": "P1",
+          "position": "mixed",
+          "tick": 21,
+          "request": "open"
+        },
+        "event": {
+          "id": "E564",
+          "tick": 21,
+          "rule": "petition",
+          "args": {
+            "a": "A1.1",
+            "b": "S:P1:P2",
+            "occurrence": "E313"
+          },
+          "reads": [
+            {
+              "key": "occurrence:E313",
+              "value": {
+                "id": "E313",
+                "site": "S:P1:P2",
+                "tick": 13,
+                "keeper": "I1",
+                "excluded": "I2"
+              }
+            },
+            {
+              "key": "stance:A1.1|E313",
+              "value": {
+                "holder": "A1.1",
+                "occurrence": "E313",
+                "position": "mixed",
+                "tick": 21,
+                "original": "protection",
+                "sourceCount": 1,
+                "score": 5
+              }
+            },
+            {
+              "key": "rel:resides:A1.1:P1",
+              "value": {
+                "id": "resides:A1.1:P1",
+                "type": "resides",
+                "a": "A1.1",
+                "b": "P1",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "attr:A1.1:alive",
+              "value": true
+            },
+            {
+              "key": "attr:A1.1:born",
+              "value": -29
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P1",
+              "value": {
+                "id": "bounds:S:P1:P2:P1",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P1",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P2",
+              "value": {
+                "id": "bounds:S:P1:P2:P2",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P2",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "attr:S:P1:P2:mode",
+              "value": "restricted"
+            },
+            {
+              "key": "rel:custody:I1:S:P1:P2",
+              "value": {
+                "id": "custody:I1:S:P1:P2",
+                "type": "custody",
+                "a": "I1",
+                "b": "S:P1:P2",
+                "value": 1,
+                "since": 6
+              }
+            },
+            {
+              "key": "petition:A1.1|S:P1:P2",
+              "value": null
+            }
+          ],
+          "effects": [
+            {
+              "op": "petition",
+              "id": "A1.1|S:P1:P2",
+              "value": {
+                "holder": "A1.1",
+                "site": "S:P1:P2",
+                "occurrence": "E313",
+                "home": "P1",
+                "position": "mixed",
+                "tick": 21,
+                "request": "open"
+              }
+            }
+          ],
+          "causes": [
+            "E111",
+            "E287",
+            "E313",
+            "E563"
+          ]
+        }
+      },
+      {
+        "record": {
+          "holder": "A1.1@12",
+          "site": "S:P1:P2",
+          "occurrence": "E313",
+          "home": "P1",
+          "position": "mixed",
+          "tick": 24,
+          "request": "open"
+        },
+        "event": {
+          "id": "E660",
+          "tick": 24,
+          "rule": "petition",
+          "args": {
+            "a": "A1.1@12",
+            "b": "S:P1:P2",
+            "occurrence": "E313"
+          },
+          "reads": [
+            {
+              "key": "occurrence:E313",
+              "value": {
+                "id": "E313",
+                "site": "S:P1:P2",
+                "tick": 13,
+                "keeper": "I1",
+                "excluded": "I2"
+              }
+            },
+            {
+              "key": "stance:A1.1@12|E313",
+              "value": {
+                "holder": "A1.1@12",
+                "occurrence": "E313",
+                "position": "mixed",
+                "tick": 24,
+                "original": "protection",
+                "sourceCount": 1,
+                "score": 4
+              }
+            },
+            {
+              "key": "rel:resides:A1.1@12:P1",
+              "value": {
+                "id": "resides:A1.1@12:P1",
+                "type": "resides",
+                "a": "A1.1@12",
+                "b": "P1",
+                "value": 1,
+                "since": 12
+              }
+            },
+            {
+              "key": "attr:A1.1@12:alive",
+              "value": true
+            },
+            {
+              "key": "attr:A1.1@12:born",
+              "value": 12
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P1",
+              "value": {
+                "id": "bounds:S:P1:P2:P1",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P1",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P2",
+              "value": {
+                "id": "bounds:S:P1:P2:P2",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P2",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "attr:S:P1:P2:mode",
+              "value": "restricted"
+            },
+            {
+              "key": "rel:custody:I1:S:P1:P2",
+              "value": {
+                "id": "custody:I1:S:P1:P2",
+                "type": "custody",
+                "a": "I1",
+                "b": "S:P1:P2",
+                "value": 1,
+                "since": 6
+              }
+            },
+            {
+              "key": "petition:A1.1@12|S:P1:P2",
+              "value": null
+            }
+          ],
+          "effects": [
+            {
+              "op": "petition",
+              "id": "A1.1@12|S:P1:P2",
+              "value": {
+                "holder": "A1.1@12",
+                "site": "S:P1:P2",
+                "occurrence": "E313",
+                "home": "P1",
+                "position": "mixed",
+                "tick": 24,
+                "request": "open"
+              }
+            }
+          ],
+          "causes": [
+            "E111",
+            "E280",
+            "E287",
+            "E313",
+            "E656"
+          ]
+        }
+      },
+      {
+        "record": {
+          "holder": "A2.1",
+          "site": "S:P1:P2",
+          "occurrence": "E313",
+          "home": "P2",
+          "position": "mixed",
+          "tick": 30,
+          "request": "open"
+        },
+        "event": {
+          "id": "E828",
+          "tick": 30,
+          "rule": "petition",
+          "args": {
+            "a": "A2.1",
+            "b": "S:P1:P2",
+            "occurrence": "E313"
+          },
+          "reads": [
+            {
+              "key": "occurrence:E313",
+              "value": {
+                "id": "E313",
+                "site": "S:P1:P2",
+                "tick": 13,
+                "keeper": "I1",
+                "excluded": "I2"
+              }
+            },
+            {
+              "key": "stance:A2.1|E313",
+              "value": {
+                "holder": "A2.1",
+                "occurrence": "E313",
+                "position": "mixed",
+                "tick": 30,
+                "original": "exclusion",
+                "sourceCount": 1,
+                "score": 5
+              }
+            },
+            {
+              "key": "rel:resides:A2.1:P2",
+              "value": {
+                "id": "resides:A2.1:P2",
+                "type": "resides",
+                "a": "A2.1",
+                "b": "P2",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "attr:A2.1:alive",
+              "value": true
+            },
+            {
+              "key": "attr:A2.1:born",
+              "value": -29
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P1",
+              "value": {
+                "id": "bounds:S:P1:P2:P1",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P1",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P2",
+              "value": {
+                "id": "bounds:S:P1:P2:P2",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P2",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "attr:S:P1:P2:mode",
+              "value": "restricted"
+            },
+            {
+              "key": "rel:custody:I1:S:P1:P2",
+              "value": {
+                "id": "custody:I1:S:P1:P2",
+                "type": "custody",
+                "a": "I1",
+                "b": "S:P1:P2",
+                "value": 1,
+                "since": 6
+              }
+            },
+            {
+              "key": "petition:A2.1|S:P1:P2",
+              "value": null
+            }
+          ],
+          "effects": [
+            {
+              "op": "petition",
+              "id": "A2.1|S:P1:P2",
+              "value": {
+                "holder": "A2.1",
+                "site": "S:P1:P2",
+                "occurrence": "E313",
+                "home": "P2",
+                "position": "mixed",
+                "tick": 30,
+                "request": "open"
+              }
+            }
+          ],
+          "causes": [
+            "E111",
+            "E287",
+            "E313",
+            "E824"
+          ]
+        }
+      },
+      {
+        "record": {
+          "holder": "A1.1@16",
+          "site": "S:P1:P2",
+          "occurrence": "E313",
+          "home": "P1",
+          "position": "exclusion",
+          "tick": 30,
+          "request": "open"
+        },
+        "event": {
+          "id": "E829",
+          "tick": 30,
+          "rule": "petition",
+          "args": {
+            "a": "A1.1@16",
+            "b": "S:P1:P2",
+            "occurrence": "E313"
+          },
+          "reads": [
+            {
+              "key": "occurrence:E313",
+              "value": {
+                "id": "E313",
+                "site": "S:P1:P2",
+                "tick": 13,
+                "keeper": "I1",
+                "excluded": "I2"
+              }
+            },
+            {
+              "key": "stance:A1.1@16|E313",
+              "value": {
+                "holder": "A1.1@16",
+                "occurrence": "E313",
+                "position": "exclusion",
+                "tick": 30,
+                "original": "protection",
+                "sourceCount": 2,
+                "score": 6
+              }
+            },
+            {
+              "key": "rel:resides:A1.1@16:P1",
+              "value": {
+                "id": "resides:A1.1@16:P1",
+                "type": "resides",
+                "a": "A1.1@16",
+                "b": "P1",
+                "value": 1,
+                "since": 16
+              }
+            },
+            {
+              "key": "attr:A1.1@16:alive",
+              "value": true
+            },
+            {
+              "key": "attr:A1.1@16:born",
+              "value": 16
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P1",
+              "value": {
+                "id": "bounds:S:P1:P2:P1",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P1",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "rel:bounds:S:P1:P2:P2",
+              "value": {
+                "id": "bounds:S:P1:P2:P2",
+                "type": "bounds",
+                "a": "S:P1:P2",
+                "b": "P2",
+                "value": 1,
+                "since": 0
+              }
+            },
+            {
+              "key": "attr:S:P1:P2:mode",
+              "value": "restricted"
+            },
+            {
+              "key": "rel:custody:I1:S:P1:P2",
+              "value": {
+                "id": "custody:I1:S:P1:P2",
+                "type": "custody",
+                "a": "I1",
+                "b": "S:P1:P2",
+                "value": 1,
+                "since": 6
+              }
+            },
+            {
+              "key": "petition:A1.1@16|S:P1:P2",
+              "value": null
+            }
+          ],
+          "effects": [
+            {
+              "op": "petition",
+              "id": "A1.1@16|S:P1:P2",
+              "value": {
+                "holder": "A1.1@16",
+                "site": "S:P1:P2",
+                "occurrence": "E313",
+                "home": "P1",
+                "position": "exclusion",
+                "tick": 30,
+                "request": "open"
+              }
+            }
+          ],
+          "causes": [
+            "E111",
+            "E287",
+            "E313",
+            "E400",
+            "E825"
+          ]
+        }
+      }
+    ],
+    "postMode": "open",
+    "charter": {
+      "site": "S:P1:P2",
+      "issuer": "I1",
+      "tick": 33,
+      "until": 45,
+      "support": 5,
+      "local": 3,
+      "petitioners": [
+        "A1.1",
+        "A1.1@12",
+        "A1.1@16",
+        "A2.0",
+        "A2.1"
+      ]
+    },
+    "policy": [
+      {
+        "id": "E287",
+        "tick": 12,
+        "rule": "sitePolicy",
+        "decision": "restricted"
+      },
+      {
+        "id": "E565",
+        "tick": 21,
+        "rule": "charterReview",
+        "decision": "restricted"
+      },
+      {
+        "id": "E742",
+        "tick": 27,
+        "rule": "charterReview",
+        "decision": "restricted"
+      },
+      {
+        "id": "E928",
+        "tick": 33,
+        "rule": "charterReview",
+        "decision": "open"
+      },
+      {
+        "id": "E1302",
+        "tick": 48,
+        "rule": "sitePolicy",
+        "decision": "restricted"
+      },
+      {
+        "id": "E1304",
+        "tick": 48,
+        "rule": "charterReview",
+        "decision": "restricted"
+      },
+      {
+        "id": "E1425",
+        "tick": 54,
+        "rule": "charterReview",
+        "decision": "open"
+      },
+      {
+        "id": "E1754",
+        "tick": 69,
+        "rule": "sitePolicy",
+        "decision": "restricted"
+      },
+      {
+        "id": "E1758",
+        "tick": 69,
+        "rule": "charterReview",
+        "decision": "restricted"
+      },
+      {
+        "id": "E1861",
+        "tick": 75,
+        "rule": "charterReview",
+        "decision": "restricted"
+      },
+      {
+        "id": "E1971",
+        "tick": 81,
+        "rule": "charterReview",
+        "decision": "open"
+      },
+      {
+        "id": "E2247",
+        "tick": 96,
+        "rule": "sitePolicy",
+        "decision": "restricted"
+      },
+      {
+        "id": "E2248",
+        "tick": 96,
+        "rule": "charterReview",
+        "decision": "restricted"
+      }
+    ],
+    "subsequentTrade": [
+      {
+        "id": "E939",
+        "tick": 34,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E967",
+        "tick": 35,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E998",
+        "tick": 36,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E1028",
+        "tick": 37,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E1048",
+        "tick": 38,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E1072",
+        "tick": 39,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E1099",
+        "tick": 40,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E1120",
+        "tick": 41,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E1145",
+        "tick": 42,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 5
+        }
+      },
+      {
+        "id": "E1168",
+        "tick": 43,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 3
+        }
+      },
+      {
+        "id": "E1189",
+        "tick": 44,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 1
+        }
+      },
+      {
+        "id": "E1214",
+        "tick": 45,
+        "args": {
+          "a": "P1",
+          "b": "P2",
+          "n": 2
+        }
+      }
+    ],
+    "ablation": {
+      "removedSitePetitions": true,
+      "rejected": true
+    }
+  },
+  "limits": [
+    "Petitions are individual threshold actions, not formal group formation or representative democracy.",
+    "Charter holds for 12 ticks under issuing custodian; transfer may change authority; historical reviews preserved in ledger.",
+    "Policy utility authored; disabled control isolates bundled petition and charter mechanism, not individual scoring weights.",
+    "Material effects heterogeneous; only two seeds opened charters, no general welfare inference.",
+    "Local petition ablation is not complete alternate history."
+  ]
+}
