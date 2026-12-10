@@ -2,7 +2,7 @@
 function projection(){
  const copy=x=>JSON.parse(JSON.stringify(x));const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
  const key=(t,a,b)=>`${t}:${a}:${b}`;
- const important=new Set(["siteClaim","siteCustody","sitePolicy","sitePermit","siteMemorial","siteVisit","transferCustody","siteReopen","witness","inheritMemory","archiveMemory","learnArchive","birth","death","pact","rupture","council","dissolve","succession","commitmentReview"]);
+ const important=new Set(["siteClaim","siteCustody","sitePolicy","sitePermit","siteMemorial","siteVisit","transferCustody","siteReopen","witness","inheritMemory","archiveMemory","learnArchive","birth","death","pact","rupture","council","dissolve","succession","commitmentReview","contact","exchangeAccounts"]);
  const genres={neutral:{site:"passage",place:"settlement",institution:"institution",person:"person",object:"marker",custody:"custody",bounds:"connects"},fantasy:{site:"border crossing",place:"domain",institution:"ruling house",person:"inhabitant",object:"commemorative stone",custody:"wardenship",bounds:"connects"},space:{site:"transit checkpoint",place:"habitat",institution:"governing authority",person:"resident",object:"commemorative beacon",custody:"operational control",bounds:"connects"}};
  function project(w,q){
   const s=w.snapshot,root=s.entities[q.id];if(!root)throw Error("unknown entity");
@@ -26,6 +26,7 @@ function projection(){
   }
   const memories=Object.entries(s.memories).filter(([k,m])=>mode==="actor"?m.holder===root.id:m.holder===root.id||s.occurrences[m.occurrence]?.site===root.id);
   for(const [k,m] of memories){add("account","memory:"+k,m,{origin:s.origins["memory:"+k]});ids.add(m.holder);if(m.teacher)ids.add(m.teacher);if(mode==="omniscient"){const o=s.occurrences[m.occurrence];fact("occurrence:"+o.id,o);ids.add(o.keeper);ids.add(o.excluded);ids.add(o.site)}}
+  for(const [k,h] of Object.entries(s.heard??{}))if(mode==="actor"?h.holder===root.id:h.holder===root.id||s.occurrences[h.occurrence]?.site===root.id){add("heard","heard:"+k,h,{origin:s.origins["heard:"+k]});ids.add(h.speaker);ids.add(h.holder);}
   if(mode==="actor")for(const [k,b] of Object.entries(s.beliefs))if(b.holder===root.id)add("belief","belief:"+k,b,{origin:s.origins["belief:"+k]});
   const history=mode==="omniscient"?w.events.filter(e=>(important.has(e.rule)||s.occurrences[e.id])&&(Object.values(e.args).includes(root.id)||e.effects.some(x=>x.entity?.id===root.id||x.entity===root.id||x.value?.site===root.id))):[];
   // Preserve oldest and newest salient events if budget is exceeded.
