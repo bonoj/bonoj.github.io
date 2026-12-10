@@ -1,1 +1,1523 @@
-{}
+{
+  "timestampUTC": "2026-12-10T21:18:47.455Z",
+  "sourceBlob": "661ec6c328a81ad3daaa17e24bcf7d24a7a42eb0",
+  "baselineBlob": "fed0d95e3367ea5b046c38e65b605d87493049d9",
+  "testBlob": "956bdd94e63b2564120ac8fc1c4406dc3008a5fe",
+  "regressionTestBlob": "1cb2f10587ffd9eefb75e57a43a15617b570121a",
+  "runtime": "V8 exact fetched function bodies with module wrapper removed; native Node CLI untested",
+  "durationMs": 19644,
+  "total": {
+    "worlds": 12,
+    "valid": 12,
+    "oldEvents": 13849,
+    "newEvents": 18178,
+    "oldCouncils": 25,
+    "newCouncils": 22,
+    "newActive": 16,
+    "relief": 45,
+    "dissolved": 6,
+    "levies": 696,
+    "unrestLower": 2,
+    "unrestHigher": 2,
+    "unrestEqual": 8
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "valid": true,
+      "old": {
+        "digest": "4e39a103",
+        "fingerprint": "093cb3e9",
+        "events": 1273,
+        "councils": 2,
+        "active": 2,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 58,
+          "exchange": 371,
+          "birth": 4,
+          "pact": 3,
+          "council": 2,
+          "rupture": 3,
+          "communicate": 16,
+          "migration": 5,
+          "death": 11
+        }
+      },
+      "new": {
+        "digest": "7e164e16",
+        "fingerprint": "cb1bdc0c",
+        "events": 1683,
+        "councils": 3,
+        "active": 2,
+        "unrest": 8,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 58,
+          "exchange": 289,
+          "birth": 4,
+          "dependenceDecay": 311,
+          "pact": 3,
+          "council": 3,
+          "brief": 65,
+          "rupture": 3,
+          "communicate": 16,
+          "assessment": 36,
+          "levy": 78,
+          "dissolve": 1,
+          "relief": 2,
+          "migration": 3,
+          "death": 11
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "valid": true,
+      "old": {
+        "digest": "3a73f239",
+        "fingerprint": "99120b5a",
+        "events": 964,
+        "councils": 2,
+        "active": 2,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 37,
+          "communicate": 24,
+          "exchange": 87,
+          "pact": 2,
+          "birth": 1,
+          "council": 2,
+          "death": 9,
+          "rupture": 2
+        }
+      },
+      "new": {
+        "digest": "9ab7fbe9",
+        "fingerprint": "a83ac78e",
+        "events": 1143,
+        "councils": 2,
+        "active": 0,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 37,
+          "communicate": 24,
+          "exchange": 87,
+          "dependenceDecay": 86,
+          "pact": 2,
+          "council": 2,
+          "brief": 11,
+          "birth": 1,
+          "assessment": 15,
+          "levy": 65,
+          "death": 9,
+          "rupture": 2,
+          "dissolve": 2
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "valid": true,
+      "old": {
+        "digest": "92a7ef0f",
+        "fingerprint": "f7f6ba19",
+        "events": 1184,
+        "councils": 2,
+        "active": 2,
+        "unrest": 902,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "exchange": 312,
+          "pact": 3,
+          "observe": 48,
+          "birth": 2,
+          "rupture": 3,
+          "council": 2,
+          "communicate": 4,
+          "death": 10
+        }
+      },
+      "new": {
+        "digest": "fcc50967",
+        "fingerprint": "2c2c3cdb",
+        "events": 1585,
+        "councils": 2,
+        "active": 2,
+        "unrest": 902,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "exchange": 312,
+          "dependenceDecay": 321,
+          "pact": 3,
+          "observe": 48,
+          "birth": 2,
+          "council": 2,
+          "rupture": 3,
+          "brief": 44,
+          "assessment": 36,
+          "communicate": 4,
+          "death": 10
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "valid": true,
+      "old": {
+        "digest": "18d5ecb3",
+        "fingerprint": "da3d8042",
+        "events": 1247,
+        "councils": 2,
+        "active": 2,
+        "unrest": 186,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 40,
+          "exchange": 368,
+          "pact": 4,
+          "communicate": 16,
+          "rupture": 4,
+          "council": 2,
+          "migration": 2,
+          "birth": 2,
+          "death": 9
+        }
+      },
+      "new": {
+        "digest": "86f3e2b3",
+        "fingerprint": "b2d6a213",
+        "events": 1641,
+        "councils": 1,
+        "active": 0,
+        "unrest": 150,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 40,
+          "exchange": 374,
+          "dependenceDecay": 370,
+          "communicate": 16,
+          "pact": 4,
+          "rupture": 4,
+          "council": 1,
+          "brief": 9,
+          "migration": 2,
+          "assessment": 3,
+          "relief": 6,
+          "birth": 2,
+          "dissolve": 1,
+          "death": 9
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "valid": true,
+      "old": {
+        "digest": "a3106b00",
+        "fingerprint": "aa887960",
+        "events": 1172,
+        "councils": 3,
+        "active": 3,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "exchange": 189,
+          "birth": 11,
+          "observe": 106,
+          "pact": 3,
+          "council": 3,
+          "rupture": 3,
+          "communicate": 43,
+          "death": 14
+        }
+      },
+      "new": {
+        "digest": "aaf96bdd",
+        "fingerprint": "f496441e",
+        "events": 1758,
+        "councils": 2,
+        "active": 2,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "exchange": 189,
+          "birth": 11,
+          "dependenceDecay": 271,
+          "pact": 3,
+          "council": 2,
+          "observe": 106,
+          "brief": 115,
+          "assessment": 34,
+          "levy": 167,
+          "rupture": 3,
+          "communicate": 43,
+          "death": 14
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "valid": true,
+      "old": {
+        "digest": "906f6558",
+        "fingerprint": "dc5a80a5",
+        "events": 1190,
+        "councils": 2,
+        "active": 2,
+        "unrest": 154,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "exchange": 311,
+          "observe": 46,
+          "pact": 3,
+          "council": 2,
+          "rupture": 3,
+          "communicate": 13,
+          "birth": 2,
+          "death": 10
+        }
+      },
+      "new": {
+        "digest": "ec767be1",
+        "fingerprint": "3777db47",
+        "events": 1628,
+        "councils": 1,
+        "active": 1,
+        "unrest": 154,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "exchange": 311,
+          "dependenceDecay": 315,
+          "observe": 46,
+          "pact": 3,
+          "rupture": 3,
+          "communicate": 13,
+          "council": 1,
+          "brief": 22,
+          "assessment": 17,
+          "levy": 85,
+          "birth": 2,
+          "death": 10
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "valid": true,
+      "old": {
+        "digest": "0bbdea29",
+        "fingerprint": "4f8a67d8",
+        "events": 1122,
+        "councils": 3,
+        "active": 3,
+        "unrest": 1455,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 44,
+          "exchange": 223,
+          "pact": 4,
+          "council": 3,
+          "rupture": 3,
+          "communicate": 25,
+          "migration": 10,
+          "birth": 1,
+          "death": 9
+        }
+      },
+      "new": {
+        "digest": "7aaca29d",
+        "fingerprint": "9ea90673",
+        "events": 1425,
+        "councils": 2,
+        "active": 2,
+        "unrest": 1455,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 44,
+          "exchange": 223,
+          "dependenceDecay": 231,
+          "pact": 4,
+          "council": 2,
+          "brief": 36,
+          "rupture": 3,
+          "communicate": 25,
+          "migration": 10,
+          "assessment": 36,
+          "birth": 1,
+          "relief": 1,
+          "death": 9
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "valid": true,
+      "old": {
+        "digest": "f7c9838e",
+        "fingerprint": "b19b1e33",
+        "events": 1279,
+        "councils": 3,
+        "active": 3,
+        "unrest": 468,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 88,
+          "exchange": 307,
+          "pact": 3,
+          "communicate": 44,
+          "council": 3,
+          "migration": 13,
+          "rupture": 3,
+          "birth": 7,
+          "death": 11
+        }
+      },
+      "new": {
+        "digest": "8693bb3e",
+        "fingerprint": "3c07484a",
+        "events": 1557,
+        "councils": 2,
+        "active": 2,
+        "unrest": 555,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 88,
+          "exchange": 205,
+          "dependenceDecay": 212,
+          "pact": 3,
+          "council": 2,
+          "communicate": 44,
+          "brief": 78,
+          "rupture": 2,
+          "migration": 7,
+          "assessment": 37,
+          "levy": 33,
+          "relief": 28,
+          "birth": 7,
+          "death": 11
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "valid": true,
+      "old": {
+        "digest": "7966ecc7",
+        "fingerprint": "ae202042",
+        "events": 1362,
+        "councils": 2,
+        "active": 2,
+        "unrest": 966,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 93,
+          "exchange": 382,
+          "migration": 6,
+          "communicate": 49,
+          "pact": 4,
+          "rupture": 4,
+          "birth": 8,
+          "council": 2,
+          "death": 14
+        }
+      },
+      "new": {
+        "digest": "a6a38470",
+        "fingerprint": "affd9d75",
+        "events": 1908,
+        "councils": 2,
+        "active": 1,
+        "unrest": 948,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 93,
+          "exchange": 383,
+          "dependenceDecay": 379,
+          "pact": 4,
+          "migration": 5,
+          "communicate": 49,
+          "council": 2,
+          "brief": 48,
+          "rupture": 4,
+          "birth": 8,
+          "assessment": 21,
+          "levy": 90,
+          "relief": 7,
+          "dissolve": 1,
+          "death": 14
+        }
+      }
+    },
+    {
+      "seed": 9,
+      "valid": true,
+      "old": {
+        "digest": "f5df5139",
+        "fingerprint": "cfaa1a62",
+        "events": 1114,
+        "councils": 2,
+        "active": 2,
+        "unrest": 1142,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 49,
+          "exchange": 224,
+          "pact": 4,
+          "council": 2,
+          "rupture": 3,
+          "communicate": 21,
+          "birth": 2,
+          "death": 9
+        }
+      },
+      "new": {
+        "digest": "4c229203",
+        "fingerprint": "ae82c13b",
+        "events": 1439,
+        "councils": 3,
+        "active": 2,
+        "unrest": 1142,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 49,
+          "exchange": 224,
+          "dependenceDecay": 246,
+          "pact": 4,
+          "council": 3,
+          "rupture": 3,
+          "brief": 41,
+          "assessment": 36,
+          "communicate": 21,
+          "birth": 2,
+          "dissolve": 1,
+          "death": 9
+        }
+      }
+    },
+    {
+      "seed": 10,
+      "valid": true,
+      "old": {
+        "digest": "837429bc",
+        "fingerprint": "b1882461",
+        "events": 896,
+        "councils": 0,
+        "active": 0,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 59,
+          "communicate": 24,
+          "birth": 3,
+          "death": 10
+        }
+      },
+      "new": {
+        "digest": "e997ee79",
+        "fingerprint": "b1882461",
+        "events": 896,
+        "councils": 0,
+        "active": 0,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "observe": 59,
+          "communicate": 24,
+          "birth": 3,
+          "death": 10
+        }
+      }
+    },
+    {
+      "seed": 11,
+      "valid": true,
+      "old": {
+        "digest": "25d89806",
+        "fingerprint": "0eaada74",
+        "events": 1046,
+        "councils": 2,
+        "active": 2,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "exchange": 118,
+          "observe": 77,
+          "pact": 2,
+          "council": 2,
+          "migration": 12,
+          "rupture": 2,
+          "communicate": 17,
+          "birth": 4,
+          "death": 12
+        }
+      },
+      "new": {
+        "digest": "92d39d5d",
+        "fingerprint": "0c4198b0",
+        "events": 1515,
+        "councils": 2,
+        "active": 2,
+        "unrest": 0,
+        "rules": {
+          "produce": 400,
+          "consume": 400,
+          "exchange": 118,
+          "observe": 77,
+          "dependenceDecay": 195,
+          "pact": 2,
+          "migration": 11,
+          "council": 2,
+          "brief": 60,
+          "rupture": 2,
+          "communicate": 17,
+          "assessment": 36,
+          "levy": 178,
+          "relief": 1,
+          "birth": 4,
+          "death": 12
+        }
+      }
+    }
+  ],
+  "seed7": {
+    "oldDigest": "3f8b7e4e",
+    "newDigest": "37186b6b",
+    "events": [
+      {
+        "id": "E383",
+        "tick": 14,
+        "rule": "pact",
+        "args": {
+          "a": "I3",
+          "b": "I4"
+        },
+        "reads": [
+          {
+            "key": "rel:jurisdiction:I3:P3",
+            "value": {
+              "id": "jurisdiction:I3:P3",
+              "type": "jurisdiction",
+              "a": "I3",
+              "b": "P3",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "rel:jurisdiction:I4:P4",
+            "value": {
+              "id": "jurisdiction:I4:P4",
+              "type": "jurisdiction",
+              "a": "I4",
+              "b": "P4",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "rel:supply:P3:P4",
+            "value": null
+          },
+          {
+            "key": "rel:supply:P4:P3",
+            "value": {
+              "id": "supply:P4:P3",
+              "type": "supply",
+              "a": "P4",
+              "b": "P3",
+              "value": 65,
+              "since": 2
+            }
+          },
+          {
+            "key": "rel:alliance:I3:I4",
+            "value": null
+          },
+          {
+            "key": "rel:rivalry:I3:I4",
+            "value": null
+          },
+          {
+            "key": "attr:I3:treasury",
+            "value": 7
+          },
+          {
+            "key": "attr:I4:treasury",
+            "value": 5
+          },
+          {
+            "key": "attr:I3:treasury",
+            "value": 7
+          },
+          {
+            "key": "attr:I3:treasury",
+            "value": 7
+          },
+          {
+            "key": "attr:I4:treasury",
+            "value": 5
+          },
+          {
+            "key": "attr:I4:treasury",
+            "value": 5
+          },
+          {
+            "key": "rel:alliance:I3:I4",
+            "value": null
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "I3",
+            "key": "treasury",
+            "value": 5
+          },
+          {
+            "op": "set",
+            "entity": "I4",
+            "key": "treasury",
+            "value": 3
+          },
+          {
+            "op": "relation",
+            "id": "alliance:I3:I4",
+            "value": 1
+          }
+        ],
+        "causes": [
+          "E117",
+          "E153",
+          "E376"
+        ]
+      },
+      {
+        "id": "E428",
+        "tick": 16,
+        "rule": "council",
+        "args": {
+          "a": "I3",
+          "b": "I4"
+        },
+        "reads": [
+          {
+            "key": "rel:alliance:I3:I4",
+            "value": {
+              "id": "alliance:I3:I4",
+              "type": "alliance",
+              "a": "I3",
+              "b": "I4",
+              "value": 1,
+              "since": 14
+            }
+          },
+          {
+            "key": "attr:I3:treasury",
+            "value": 5
+          },
+          {
+            "key": "attr:I4:treasury",
+            "value": 3
+          },
+          {
+            "key": "attr:I3:treasury",
+            "value": 5
+          },
+          {
+            "key": "attr:I3:treasury",
+            "value": 5
+          },
+          {
+            "key": "attr:I4:treasury",
+            "value": 3
+          },
+          {
+            "key": "attr:I4:treasury",
+            "value": 3
+          },
+          {
+            "key": "rel:affiliate:I3:C:I3:I4",
+            "value": null
+          },
+          {
+            "key": "rel:affiliate:I4:C:I3:I4",
+            "value": null
+          },
+          {
+            "key": "rel:protects:C:I3:I4:P3",
+            "value": null
+          },
+          {
+            "key": "rel:protects:C:I3:I4:P4",
+            "value": null
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "I3",
+            "key": "treasury",
+            "value": 2
+          },
+          {
+            "op": "set",
+            "entity": "I4",
+            "key": "treasury",
+            "value": 0
+          },
+          {
+            "op": "create",
+            "entity": {
+              "id": "C:I3:I4",
+              "type": "institution",
+              "attrs": {
+                "treasury": 6,
+                "goal": "trade security",
+                "active": true,
+                "lastReview": 16,
+                "mandate": 0
+              }
+            }
+          },
+          {
+            "op": "relation",
+            "id": "affiliate:I3:C:I3:I4",
+            "value": 1
+          },
+          {
+            "op": "relation",
+            "id": "affiliate:I4:C:I3:I4",
+            "value": 1
+          },
+          {
+            "op": "relation",
+            "id": "protects:C:I3:I4:P3",
+            "value": 1
+          },
+          {
+            "op": "relation",
+            "id": "protects:C:I3:I4:P4",
+            "value": 1
+          }
+        ],
+        "causes": [
+          "E383"
+        ]
+      },
+      {
+        "id": "E554",
+        "tick": 21,
+        "rule": "rupture",
+        "args": {
+          "a": "I3",
+          "b": "I4"
+        },
+        "reads": [
+          {
+            "key": "rel:alliance:I3:I4",
+            "value": {
+              "id": "alliance:I3:I4",
+              "type": "alliance",
+              "a": "I3",
+              "b": "I4",
+              "value": 1,
+              "since": 14
+            }
+          },
+          {
+            "key": "rel:debt:P3:P4",
+            "value": null
+          },
+          {
+            "key": "rel:debt:P4:P3",
+            "value": {
+              "id": "debt:P4:P3",
+              "type": "debt",
+              "a": "P4",
+              "b": "P3",
+              "value": 100,
+              "since": 2
+            }
+          },
+          {
+            "key": "rel:alliance:I3:I4",
+            "value": {
+              "id": "alliance:I3:I4",
+              "type": "alliance",
+              "a": "I3",
+              "b": "I4",
+              "value": 1,
+              "since": 14
+            }
+          },
+          {
+            "key": "rel:rivalry:I3:I4",
+            "value": null
+          }
+        ],
+        "effects": [
+          {
+            "op": "removeRelation",
+            "id": "alliance:I3:I4"
+          },
+          {
+            "op": "relation",
+            "id": "rivalry:I3:I4",
+            "value": 1
+          }
+        ],
+        "causes": [
+          "E383",
+          "E546"
+        ]
+      },
+      {
+        "id": "E561",
+        "tick": 21,
+        "rule": "assessment",
+        "args": {
+          "a": "C:I3:I4"
+        },
+        "reads": [
+          {
+            "key": "attr:C:I3:I4:active",
+            "value": true
+          },
+          {
+            "key": "rel:protects:C:I3:I4:P3",
+            "value": {
+              "id": "protects:C:I3:I4:P3",
+              "type": "protects",
+              "a": "C:I3:I4",
+              "b": "P3",
+              "value": 1,
+              "since": 16
+            }
+          },
+          {
+            "key": "rel:protects:C:I3:I4:P4",
+            "value": {
+              "id": "protects:C:I3:I4:P4",
+              "type": "protects",
+              "a": "C:I3:I4",
+              "b": "P4",
+              "value": 1,
+              "since": 16
+            }
+          },
+          {
+            "key": "attr:C:I3:I4:lastReview",
+            "value": 16
+          },
+          {
+            "key": "attr:P3:capacity",
+            "value": 24
+          },
+          {
+            "key": "attr:P3:pop",
+            "value": 15
+          },
+          {
+            "key": "rel:dependence:P3:P4",
+            "value": null
+          },
+          {
+            "key": "attr:P4:capacity",
+            "value": 5
+          },
+          {
+            "key": "attr:P4:pop",
+            "value": 18
+          },
+          {
+            "key": "rel:dependence:P4:P3",
+            "value": {
+              "id": "dependence:P4:P3",
+              "type": "dependence",
+              "a": "P4",
+              "b": "P3",
+              "value": 15,
+              "since": 2
+            }
+          },
+          {
+            "key": "rel:affiliate:I3:C:I3:I4",
+            "value": {
+              "id": "affiliate:I3:C:I3:I4",
+              "type": "affiliate",
+              "a": "I3",
+              "b": "C:I3:I4",
+              "value": 1,
+              "since": 16
+            }
+          },
+          {
+            "key": "rel:affiliate:I4:C:I3:I4",
+            "value": {
+              "id": "affiliate:I4:C:I3:I4",
+              "type": "affiliate",
+              "a": "I4",
+              "b": "C:I3:I4",
+              "value": 1,
+              "since": 16
+            }
+          },
+          {
+            "key": "rel:rivalry:I3:I4",
+            "value": {
+              "id": "rivalry:I3:I4",
+              "type": "rivalry",
+              "a": "I3",
+              "b": "I4",
+              "value": 1,
+              "since": 21
+            }
+          },
+          {
+            "key": "attr:C:I3:I4:lastReview",
+            "value": 16
+          },
+          {
+            "key": "attr:C:I3:I4:mandate",
+            "value": 0
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "C:I3:I4",
+            "key": "lastReview",
+            "value": 21
+          },
+          {
+            "op": "set",
+            "entity": "C:I3:I4",
+            "key": "mandate",
+            "value": 26
+          }
+        ],
+        "causes": [
+          "E221",
+          "E428",
+          "E546",
+          "E554"
+        ]
+      },
+      {
+        "id": "E575",
+        "tick": 22,
+        "rule": "relief",
+        "args": {
+          "a": "C:I3:I4",
+          "b": "P4",
+          "donor": "P3"
+        },
+        "reads": [
+          {
+            "key": "attr:C:I3:I4:active",
+            "value": true
+          },
+          {
+            "key": "rel:protects:C:I3:I4:P3",
+            "value": {
+              "id": "protects:C:I3:I4:P3",
+              "type": "protects",
+              "a": "C:I3:I4",
+              "b": "P3",
+              "value": 1,
+              "since": 16
+            }
+          },
+          {
+            "key": "rel:protects:C:I3:I4:P4",
+            "value": {
+              "id": "protects:C:I3:I4:P4",
+              "type": "protects",
+              "a": "C:I3:I4",
+              "b": "P4",
+              "value": 1,
+              "since": 16
+            }
+          },
+          {
+            "key": "attr:C:I3:I4:mandate",
+            "value": 26
+          },
+          {
+            "key": "belief:C:I3:I4:P4:unrest",
+            "value": {
+              "holder": "C:I3:I4",
+              "subject": "P4",
+              "key": "unrest",
+              "value": 86,
+              "tick": 17,
+              "observedAt": 17,
+              "source": "E462",
+              "reportedBy": "A4.1@14"
+            }
+          },
+          {
+            "key": "attr:P4:food",
+            "value": 10
+          },
+          {
+            "key": "attr:P4:pop",
+            "value": 18
+          },
+          {
+            "key": "attr:C:I3:I4:treasury",
+            "value": 6
+          },
+          {
+            "key": "rel:route:P3:P4",
+            "value": {
+              "id": "route:P3:P4",
+              "type": "route",
+              "a": "P3",
+              "b": "P4",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:P3:food",
+            "value": 27
+          },
+          {
+            "key": "attr:P3:pop",
+            "value": 15
+          },
+          {
+            "key": "attr:C:I3:I4:treasury",
+            "value": 6
+          },
+          {
+            "key": "attr:C:I3:I4:treasury",
+            "value": 6
+          },
+          {
+            "key": "attr:P3:food",
+            "value": 27
+          },
+          {
+            "key": "attr:P3:food",
+            "value": 27
+          },
+          {
+            "key": "attr:P4:food",
+            "value": 10
+          },
+          {
+            "key": "attr:P4:food",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "C:I3:I4",
+            "key": "treasury",
+            "value": 5
+          },
+          {
+            "op": "set",
+            "entity": "P3",
+            "key": "food",
+            "value": 24
+          },
+          {
+            "op": "set",
+            "entity": "P4",
+            "key": "food",
+            "value": 13
+          }
+        ],
+        "causes": [
+          "E221",
+          "E428",
+          "E462",
+          "E561",
+          "E573",
+          "E574"
+        ]
+      },
+      {
+        "id": "E596",
+        "tick": 23,
+        "rule": "relief",
+        "args": {
+          "a": "C:I3:I4",
+          "b": "P4",
+          "donor": "P3"
+        },
+        "reads": [
+          {
+            "key": "attr:C:I3:I4:active",
+            "value": true
+          },
+          {
+            "key": "rel:protects:C:I3:I4:P3",
+            "value": {
+              "id": "protects:C:I3:I4:P3",
+              "type": "protects",
+              "a": "C:I3:I4",
+              "b": "P3",
+              "value": 1,
+              "since": 16
+            }
+          },
+          {
+            "key": "rel:protects:C:I3:I4:P4",
+            "value": {
+              "id": "protects:C:I3:I4:P4",
+              "type": "protects",
+              "a": "C:I3:I4",
+              "b": "P4",
+              "value": 1,
+              "since": 16
+            }
+          },
+          {
+            "key": "attr:C:I3:I4:mandate",
+            "value": 26
+          },
+          {
+            "key": "belief:C:I3:I4:P4:unrest",
+            "value": {
+              "holder": "C:I3:I4",
+              "subject": "P4",
+              "key": "unrest",
+              "value": 86,
+              "tick": 17,
+              "observedAt": 17,
+              "source": "E462",
+              "reportedBy": "A4.1@14"
+            }
+          },
+          {
+            "key": "attr:P4:food",
+            "value": 10
+          },
+          {
+            "key": "attr:P4:pop",
+            "value": 18
+          },
+          {
+            "key": "attr:C:I3:I4:treasury",
+            "value": 5
+          },
+          {
+            "key": "rel:route:P3:P4",
+            "value": {
+              "id": "route:P3:P4",
+              "type": "route",
+              "a": "P3",
+              "b": "P4",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:P3:food",
+            "value": 20
+          },
+          {
+            "key": "attr:P3:pop",
+            "value": 15
+          },
+          {
+            "key": "attr:C:I3:I4:treasury",
+            "value": 5
+          },
+          {
+            "key": "attr:C:I3:I4:treasury",
+            "value": 5
+          },
+          {
+            "key": "attr:P3:food",
+            "value": 20
+          },
+          {
+            "key": "attr:P3:food",
+            "value": 20
+          },
+          {
+            "key": "attr:P4:food",
+            "value": 10
+          },
+          {
+            "key": "attr:P4:food",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "C:I3:I4",
+            "key": "treasury",
+            "value": 4
+          },
+          {
+            "op": "set",
+            "entity": "P3",
+            "key": "food",
+            "value": 17
+          },
+          {
+            "op": "set",
+            "entity": "P4",
+            "key": "food",
+            "value": 13
+          }
+        ],
+        "causes": [
+          "E221",
+          "E428",
+          "E462",
+          "E561",
+          "E575",
+          "E594",
+          "E595"
+        ]
+      }
+    ],
+    "council": {
+      "id": "C:I3:I4",
+      "type": "institution",
+      "attrs": {
+        "treasury": 4,
+        "goal": "trade security",
+        "active": true,
+        "lastReview": 96,
+        "mandate": 26
+      }
+    },
+    "firstRelief": {
+      "id": "E526",
+      "tick": 20,
+      "rule": "relief",
+      "args": {
+        "a": "C:I2:I3",
+        "b": "P2",
+        "donor": "P3"
+      },
+      "reads": [
+        {
+          "key": "attr:C:I2:I3:active",
+          "value": true
+        },
+        {
+          "key": "rel:protects:C:I2:I3:P2",
+          "value": {
+            "id": "protects:C:I2:I3:P2",
+            "type": "protects",
+            "a": "C:I2:I3",
+            "b": "P2",
+            "value": 1,
+            "since": 5
+          }
+        },
+        {
+          "key": "rel:protects:C:I2:I3:P3",
+          "value": {
+            "id": "protects:C:I2:I3:P3",
+            "type": "protects",
+            "a": "C:I2:I3",
+            "b": "P3",
+            "value": 1,
+            "since": 5
+          }
+        },
+        {
+          "key": "attr:C:I2:I3:mandate",
+          "value": 25
+        },
+        {
+          "key": "belief:C:I2:I3:P2:unrest",
+          "value": {
+            "holder": "C:I2:I3",
+            "subject": "P2",
+            "key": "unrest",
+            "value": 77,
+            "tick": 19,
+            "observedAt": 19,
+            "source": "E509",
+            "reportedBy": "A2.1@15"
+          }
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 12
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 19
+        },
+        {
+          "key": "attr:C:I2:I3:treasury",
+          "value": 9
+        },
+        {
+          "key": "rel:route:P3:P2",
+          "value": null
+        },
+        {
+          "key": "rel:route:P2:P3",
+          "value": {
+            "id": "route:P2:P3",
+            "type": "route",
+            "a": "P2",
+            "b": "P3",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:P3:food",
+          "value": 38
+        },
+        {
+          "key": "attr:P3:pop",
+          "value": 15
+        },
+        {
+          "key": "attr:C:I2:I3:treasury",
+          "value": 9
+        },
+        {
+          "key": "attr:C:I2:I3:treasury",
+          "value": 9
+        },
+        {
+          "key": "attr:P3:food",
+          "value": 38
+        },
+        {
+          "key": "attr:P3:food",
+          "value": 38
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 12
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 12
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "C:I2:I3",
+          "key": "treasury",
+          "value": 8
+        },
+        {
+          "op": "set",
+          "entity": "P3",
+          "key": "food",
+          "value": 35
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 15
+        }
+      ],
+      "causes": [
+        "E117",
+        "E221",
+        "E336",
+        "E408",
+        "E509",
+        "E524",
+        "E525"
+      ]
+    },
+    "checks": {
+      "foodTransfers": 330,
+      "levies": 3,
+      "reliefWithReport": 6,
+      "failures": []
+    },
+    "controls": {
+      "reportAblationBlocked": true,
+      "reportEvent": "E526",
+      "note": "Single-transition ablation, not full-world randomized comparison."
+    },
+    "places": [
+      {
+        "id": "P0",
+        "old": 472,
+        "new": 472
+      },
+      {
+        "id": "P1",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "id": "P2",
+        "old": 644,
+        "new": 632
+      },
+      {
+        "id": "P3",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "id": "P4",
+        "old": 804,
+        "new": 819
+      },
+      {
+        "id": "P5",
+        "old": 0,
+        "new": 0
+      }
+    ]
+  },
+  "regression": {
+    "checks": 10,
+    "passed": 10,
+    "sharedPrefix": 1006
+  },
+  "limits": [
+    "Recent dependence is capped decaying proxy, not empirically calibrated dependency",
+    "Council policy is threshold-based, not general autonomous planning; relief requires both reported distress and direct shortage state",
+    "Levy converts food into abstract treasury units, not a currency-conserving economy",
+    "Dissolution retains treasury without modeled liquidation",
+    "Belief ablation is local, not a full-world causal intervention",
+    "12 matched seeds, not replication of entire 100-seed corpus; effects confound policy changes",
+    "No artistic quality or novelty claim"
+  ]
+}
