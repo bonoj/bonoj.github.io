@@ -8,3 +8,6 @@ Preserved the intellectual lineage in MYTHOS.md: Battle Wars, UNIVERSAL ancestry
 
 ## 2026-12-10T20:52:31.934Z — M0002 — the Mythogenic Method (UTC clock witness)
 Human requests preservation of the optional creative school/movement satire: prescribed frameworks, earnest self-referential adoption, five provisional principles, terminology and recursive institutional mythogenesis. METHOD.md created; README, program and mythos linked. Parked for enjoyment on future direction; M0001 engine-first frontier unchanged. Documentation only; no implementation or deployment.
+
+## 2026-12-10T20:58:04.567Z — M0003 — headless engine design (UTC clock witness)
+Human requests engine architecture and output design, model-forward and model-mediated; no front end required. ENGINE.md records proposed seven primitives, deterministic transition engine, canonical JSON bundle, bounded model queries, counterfactual branching, controls and M0004 integrated acceptance. README/program reconciled. Technical choices model-selected, provisional; documentation only, illustrative fragment not generated output. No implementation, tests, deployment or JIT-wide change.
