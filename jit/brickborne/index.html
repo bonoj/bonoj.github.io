@@ -51,11 +51,11 @@ function floorStep(p,v,lowest,dt){v[1]-=9.8*dt;for(let i=0;i<3;i++)p[i]+=v[i]*dt
 function smooth(t){t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)}
 
 const ship=groups.get('ship'), debris=[], groundY=-.35;
-const ground=new THREE.Mesh(new THREE.PlaneGeometry(420,420),new THREE.MeshStandardMaterial({color:0x182737,roughness:.92,metalness:.1}));ground.rotation.x=-Math.PI/2;ground.position.y=groundY-.42;scene.add(ground);
-const grid=new THREE.GridHelper(160,40,0x3b5265,0x243749);grid.position.y=groundY-.40;scene.add(grid);
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(420,420),new THREE.MeshStandardMaterial({color:0x182737,roughness:.92,metalness:.1}));ground.rotation.x=-Math.PI/2;ground.position.y=groundY-.015;scene.add(ground);
+const grid=new THREE.GridHelper(160,40,0x3b5265,0x243749);grid.position.y=groundY-.008;scene.add(grid);
 renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-42,right:42,top:42,bottom:-42,near:1,far:110});key.shadow.bias=-.0005;ground.receiveShadow=true;platform.receiveShadow=true;for(const m of meshes)m.castShadow=true;for(const m of studs.children)m.castShadow=true;
 let flying=false,flightTime=0,landing=null,mode='intact',recallTime=0,acc=0,last=0,cycle=0;
-const temp=new THREE.Vector3(), inv=new THREE.Matrix4();
+const temp=new THREE.Vector3();
 const originalMeshes=[...meshes,...studs.children];
 function makeDebris(m,i){
  m.updateWorldMatrix(true,false);
