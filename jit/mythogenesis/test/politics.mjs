@@ -1,1 +1,4 @@
-// politics audit
+import * as e from "../src/engine.mjs";
+function audit(e,start,count){const rows=[];for(let seed=start;seed<start+count;seed++){const cfg={seed,places:4,ticks:100},w=e.generate(cfg),off=e.generate({...cfg,politics:false});const countRule=(w,k)=>w.events.filter(x=>x.rule===k).length;const reviews=w.events.filter(x=>x.rule==="charterReview"),opens=reviews.filter(x=>x.decision.selected.action==="open");rows.push({seed,digest:w.digest,valid:e.validate(w).ok,controlValid:e.validate(off).ok,events:w.events.length,petitions:countRule(w,"petition"),reviews:reviews.length,opened:opens.length,denied:reviews.length-opens.length,trade:countRule(w,"exchange"),controlTrade:countRule(off,"exchange"),denials:countRule(w,"siteDenial"),controlDenials:countRule(off,"siteDenial"),controlPetitions:countRule(off,"petition")})}return rows}
+export {audit};
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("politics.mjs"))console.log(JSON.stringify(audit(e,Number(process.argv[2]??0),Number(process.argv[3]??12)),null,2));
