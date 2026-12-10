@@ -1,1 +1,507 @@
-{}
+{
+  "timestampUTC": "2026-12-10T21:46:10.366Z",
+  "sourceBlob": "c6dcce821f454291a5a3b7047bd22688fe548da2",
+  "baselineBlob": "af684bc56137d66c61978ccef7fb1f867bd46800",
+  "testBlob": "9a8d7c611b79151d0025a03a0e1becdd9d1d9dff",
+  "executed": "V8 exact fetched engine function bodies; probe function executed before persisting identical bytes",
+  "config": {
+    "seed": 7,
+    "places": 6,
+    "ticks": 100
+  },
+  "digest": "8b2a082b",
+  "baseline": "621b6172",
+  "pact": {
+    "id": "E122",
+    "tick": 4,
+    "rule": "pact",
+    "args": {
+      "a": "I2",
+      "b": "I3"
+    },
+    "reads": [
+      {
+        "key": "rel:jurisdiction:I2:P2",
+        "value": {
+          "id": "jurisdiction:I2:P2",
+          "type": "jurisdiction",
+          "a": "I2",
+          "b": "P2",
+          "value": 1,
+          "since": 0
+        }
+      },
+      {
+        "key": "rel:jurisdiction:I3:P3",
+        "value": {
+          "id": "jurisdiction:I3:P3",
+          "type": "jurisdiction",
+          "a": "I3",
+          "b": "P3",
+          "value": 1,
+          "since": 0
+        }
+      },
+      {
+        "key": "attr:I2:active",
+        "value": true
+      },
+      {
+        "key": "attr:I3:active",
+        "value": true
+      },
+      {
+        "key": "attr:I2:priorities",
+        "value": {
+          "security": 1,
+          "growth": 4,
+          "autonomy": 3
+        }
+      },
+      {
+        "key": "attr:I3:priorities",
+        "value": {
+          "security": 3,
+          "growth": 4,
+          "autonomy": 1
+        }
+      },
+      {
+        "key": "rel:dependence:P2:P3",
+        "value": {
+          "id": "dependence:P2:P3",
+          "type": "dependence",
+          "a": "P2",
+          "b": "P3",
+          "value": 11,
+          "since": 2
+        }
+      },
+      {
+        "key": "rel:dependence:P3:P2",
+        "value": null
+      },
+      {
+        "key": "rel:debt:P2:P3",
+        "value": {
+          "id": "debt:P2:P3",
+          "type": "debt",
+          "a": "P2",
+          "b": "P3",
+          "value": 15,
+          "since": 2
+        }
+      },
+      {
+        "key": "rel:materialDebt:P2:P3",
+        "value": null
+      },
+      {
+        "key": "rel:debt:P3:P2",
+        "value": null
+      },
+      {
+        "key": "rel:materialDebt:P3:P2",
+        "value": null
+      },
+      {
+        "key": "rel:alliance:I2:I3",
+        "value": null
+      },
+      {
+        "key": "rel:rivalry:I2:I3",
+        "value": null
+      },
+      {
+        "key": "rel:supply:P2:P3",
+        "value": {
+          "id": "supply:P2:P3",
+          "type": "supply",
+          "a": "P2",
+          "b": "P3",
+          "value": 15,
+          "since": 2
+        }
+      },
+      {
+        "key": "attr:I2:treasury",
+        "value": 11
+      },
+      {
+        "key": "attr:I3:treasury",
+        "value": 11
+      },
+      {
+        "key": "attr:I2:treasury",
+        "value": 11
+      },
+      {
+        "key": "attr:I3:treasury",
+        "value": 11
+      },
+      {
+        "key": "rel:alliance:I2:I3",
+        "value": null
+      },
+      {
+        "key": "commitment:K:I3:I2",
+        "value": null
+      },
+      {
+        "key": "rel:commitment:I3:I2",
+        "value": null
+      },
+      {
+        "key": "commitment:K:I3:I2",
+        "value": null
+      }
+    ],
+    "effects": [
+      {
+        "op": "set",
+        "entity": "I2",
+        "key": "treasury",
+        "value": 9
+      },
+      {
+        "op": "set",
+        "entity": "I3",
+        "key": "treasury",
+        "value": 9
+      },
+      {
+        "op": "relation",
+        "id": "alliance:I2:I3",
+        "value": 1
+      },
+      {
+        "op": "relation",
+        "id": "commitment:I3:I2",
+        "value": 1
+      },
+      {
+        "op": "commitment",
+        "id": "K:I3:I2",
+        "value": {
+          "id": "K:I3:I2",
+          "debtor": "I3",
+          "creditor": "I2",
+          "quantity": 1,
+          "resource": "treasury",
+          "due": 9,
+          "status": "open",
+          "created": "E122"
+        }
+      }
+    ],
+    "causes": [
+      "E108",
+      "E60",
+      "E61"
+    ],
+    "decision": {
+      "selected": {
+        "action": "pact",
+        "payer": "I3",
+        "q": 1,
+        "utility": {
+          "I2": 3,
+          "I3": 27
+        },
+        "feasible": true
+      },
+      "options": [
+        {
+          "action": "pact",
+          "payer": null,
+          "q": 0,
+          "utility": {
+            "I2": -1,
+            "I3": 28
+          },
+          "feasible": false
+        },
+        {
+          "action": "pact",
+          "payer": "I2",
+          "q": 1,
+          "utility": {
+            "I2": -4,
+            "I3": 32
+          },
+          "feasible": false
+        },
+        {
+          "action": "pact",
+          "payer": "I3",
+          "q": 1,
+          "utility": {
+            "I2": 3,
+            "I3": 27
+          },
+          "feasible": true
+        },
+        {
+          "action": "pact",
+          "payer": "I2",
+          "q": 2,
+          "utility": {
+            "I2": -7,
+            "I3": 36
+          },
+          "feasible": false
+        },
+        {
+          "action": "pact",
+          "payer": "I3",
+          "q": 2,
+          "utility": {
+            "I2": 7,
+            "I3": 26
+          },
+          "feasible": true
+        },
+        {
+          "action": "pact",
+          "payer": "I2",
+          "q": 3,
+          "utility": {
+            "I2": -10,
+            "I3": 40
+          },
+          "feasible": false
+        },
+        {
+          "action": "pact",
+          "payer": "I3",
+          "q": 3,
+          "utility": {
+            "I2": 11,
+            "I3": 25
+          },
+          "feasible": true
+        }
+      ],
+      "independent": true,
+      "outsideOption": 0
+    }
+  },
+  "review": {
+    "id": "E302",
+    "tick": 9,
+    "rule": "commitmentReview",
+    "args": {
+      "key": "K:I3:I2"
+    },
+    "reads": [
+      {
+        "key": "commitment:K:I3:I2",
+        "value": {
+          "id": "K:I3:I2",
+          "debtor": "I3",
+          "creditor": "I2",
+          "quantity": 1,
+          "resource": "treasury",
+          "due": 9,
+          "status": "open",
+          "created": "E122"
+        }
+      },
+      {
+        "key": "attr:I3:treasury",
+        "value": 6
+      },
+      {
+        "key": "attr:I3:priorities",
+        "value": {
+          "security": 3,
+          "growth": 4,
+          "autonomy": 1
+        }
+      },
+      {
+        "key": "attr:I2:priorities",
+        "value": {
+          "security": 1,
+          "growth": 4,
+          "autonomy": 3
+        }
+      },
+      {
+        "key": "rel:commitment:I3:I2",
+        "value": {
+          "id": "commitment:I3:I2",
+          "type": "commitment",
+          "a": "I3",
+          "b": "I2",
+          "value": 1,
+          "since": 4
+        }
+      },
+      {
+        "key": "attr:I3:treasury",
+        "value": 6
+      },
+      {
+        "key": "attr:I2:treasury",
+        "value": 0
+      },
+      {
+        "key": "attr:I2:treasury",
+        "value": 0
+      },
+      {
+        "key": "rel:trust:I2:I3",
+        "value": null
+      },
+      {
+        "key": "rel:trust:I2:I3",
+        "value": null
+      },
+      {
+        "key": "commitment:K:I3:I2",
+        "value": {
+          "id": "K:I3:I2",
+          "debtor": "I3",
+          "creditor": "I2",
+          "quantity": 1,
+          "resource": "treasury",
+          "due": 9,
+          "status": "open",
+          "created": "E122"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "op": "removeRelation",
+        "id": "commitment:I3:I2"
+      },
+      {
+        "op": "set",
+        "entity": "I3",
+        "key": "treasury",
+        "value": 5
+      },
+      {
+        "op": "set",
+        "entity": "I2",
+        "key": "treasury",
+        "value": 1
+      },
+      {
+        "op": "relation",
+        "id": "trust:I2:I3",
+        "value": 1
+      },
+      {
+        "op": "commitment",
+        "id": "K:I3:I2",
+        "value": {
+          "id": "K:I3:I2",
+          "debtor": "I3",
+          "creditor": "I2",
+          "quantity": 1,
+          "resource": "treasury",
+          "due": 9,
+          "status": "fulfilled",
+          "created": "E122",
+          "resolved": "E302",
+          "resolvedAt": 9
+        }
+      }
+    ],
+    "causes": [
+      "E122",
+      "E163",
+      "E297"
+    ],
+    "decision": {
+      "selected": {
+        "action": "honor",
+        "feasible": true,
+        "score": 15
+      },
+      "options": [
+        {
+          "action": "honor",
+          "feasible": true,
+          "score": 15
+        },
+        {
+          "action": "default",
+          "feasible": true,
+          "score": 1
+        }
+      ]
+    }
+  },
+  "commitment": {
+    "id": "K:I3:I2",
+    "debtor": "I3",
+    "creditor": "I2",
+    "quantity": 1,
+    "resource": "treasury",
+    "due": 9,
+    "status": "fulfilled",
+    "created": "E122",
+    "resolved": "E302",
+    "resolvedAt": 9
+  },
+  "breachControl": {
+    "stateManipulation": "set debtor treasury to zero immediately before review; local transition not full branch",
+    "decision": {
+      "selected": {
+        "action": "default",
+        "feasible": true,
+        "score": 3
+      },
+      "options": [
+        {
+          "action": "honor",
+          "feasible": false,
+          "score": 15
+        },
+        {
+          "action": "default",
+          "feasible": true,
+          "score": 3
+        }
+      ]
+    },
+    "commitment": {
+      "id": "K:I3:I2",
+      "debtor": "I3",
+      "creditor": "I2",
+      "quantity": 1,
+      "resource": "treasury",
+      "due": 9,
+      "status": "breached",
+      "created": "E122",
+      "resolved": "E302",
+      "resolvedAt": 9
+    },
+    "breachEdge": {
+      "id": "breach:I2:I3",
+      "type": "breach",
+      "a": "I2",
+      "b": "I3",
+      "value": 1,
+      "since": 9
+    }
+  },
+  "earlyRejected": true,
+  "branch": {
+    "prefix": 1359,
+    "historical": "76a31c5c",
+    "genesis": "3f256e05",
+    "valid": true
+  },
+  "conservation": {
+    "transfers": 509,
+    "treasuryReviews": 1,
+    "failures": []
+  },
+  "tamperRejected": true,
+  "repeat": true
+}
