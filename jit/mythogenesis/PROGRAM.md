@@ -16,3 +16,6 @@ Hypothesis: models plus deterministic semantic machinery sharply reduce the labo
 
 ## Discriminating first experiment (optional)
 Generate seeded historical timelines with multiple institutions and generations, independent actor goals, changes in allegiance/ownership, disputed knowledge and causal provenance. Compare against naive random relationships and an authored compact graph. Test deterministic replay, temporal/identity constraints, meaningful structural differences across seeds, counterfactual changes that propagate through dependent facts, and coherent encounter/quest affordances grounded in state. Sample actual outputs for human intelligibility and interest; measure model authoring/correction effort separately. Naming projection must not change canonical identity. Stop if the result is merely a random graph with decorative text or the inquiry no longer delights. Do not force incremental toy demos or claim artistic/commercial validation from invariant tests. No build required merely because this document exists.
+
+## Optional creative sideload — the movement
+[M0002: The Mythogenic Method](METHOD.md) preserves the self-serious school-of-creation satire and recursive institutional mythology. Parked independently; engine-first priority unchanged.
