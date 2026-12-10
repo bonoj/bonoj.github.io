@@ -80,3 +80,6 @@ v0.6.0 records first denial occurrence as canonical fact; eligible local residen
 
 ## M0010 actual implementation boundary
 Read-only `src/projection.mjs` emits facts, accounts, beliefs and salient events with origin references, role labels, event coverage and conservative actor mode; verifier recomputes exact packet and resolves origins. Neutral/fantasy/space glosses preserve identical claims. No engine mutation; actor projection is not access-control enforcement, event budget does not bound all records, genre gloss is not a full causal translation. CLI dispatch tested in V8; native Node invocation untested. [Audit](evidence/M0010.json), [specimen](evidence/M0010-specimen.json), [model reading](evidence/M0010-reading.md).
+
+## M0011 actual implementation boundary
+Read-only scene context selects two living local persons, shared remembered occurrences and sandbox-tested first memorial visit affordances. Proposal checker validates structured assertions against actor dossier and applies only whitelisted siteVisit in cloned state. No co-presence simulation, free-text entailment, speech transmission, deception or canonical commit. Earlier-tick positive action and duplicate rejection demonstrated. Engine and projection unchanged. [Evidence](evidence/M0011.json) · [Reading](evidence/M0011-reading.md).
