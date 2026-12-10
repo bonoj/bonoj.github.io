@@ -19,3 +19,6 @@ Generate seeded historical timelines with multiple institutions and generations,
 
 ## Optional creative sideload — the movement
 [M0002: The Mythogenic Method](METHOD.md) preserves the self-serious school-of-creation satire and recursive institutional mythology. Parked independently; engine-first priority unchanged.
+
+## M0003 — headless engine-first architecture
+[ENGINE.md](ENGINE.md) specifies the canonical data bundle, transition semantics, model-facing API, intervention modes and first integrated acceptance gate. Model-forward; no UI or human specification burden. Supersedes the optional first-experiment wording as the selected next frontier, not prior conceptual history. Implementation pending.
