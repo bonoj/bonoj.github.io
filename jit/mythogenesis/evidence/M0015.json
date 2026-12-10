@@ -1,1 +1,93 @@
-// M0015 staging
+{
+  "turn": "M0015",
+  "utc": "2026-12-10T23:35:07.506Z",
+  "baseline": "4cbe60b228ebb55328e5a36b1c063db64e5c5d6b",
+  "identities": {
+    "src/substrate.mjs": "b5af77509e15a3a4b57f2b990fdd2e94113dbfb5",
+    "src/packs.mjs": "05ead76255b459d131e5cf70af3e6238b32dec65",
+    "engine": "1d1f79a63a3b39037e40ce5abb7b40defc822a3a"
+  },
+  "results": [
+    {
+      "seed": 0,
+      "digest": "58925272",
+      "events": 2447
+    },
+    {
+      "seed": 1,
+      "digest": "5bf6b211",
+      "events": 1529
+    },
+    {
+      "seed": 2,
+      "digest": "f96080c7",
+      "events": 1989
+    },
+    {
+      "seed": 3,
+      "digest": "4b81d008",
+      "events": 2318
+    },
+    {
+      "seed": 4,
+      "digest": "2fd5fcc2",
+      "events": 2314
+    },
+    {
+      "seed": 5,
+      "digest": "a0a0de60",
+      "events": 2055
+    },
+    {
+      "seed": 6,
+      "digest": "f4abaa21",
+      "events": 2210
+    },
+    {
+      "seed": 7,
+      "digest": "1f9bf7b0",
+      "events": 2407
+    },
+    {
+      "seed": 8,
+      "digest": "9ab34a8a",
+      "events": 2888
+    },
+    {
+      "seed": 9,
+      "digest": "1813980a",
+      "events": 2552
+    },
+    {
+      "seed": 10,
+      "digest": "c40be411",
+      "events": 1556
+    },
+    {
+      "seed": 11,
+      "digest": "96272e5a",
+      "events": 1799
+    }
+  ],
+  "six": "2fc9849a",
+  "checks": [
+    "exact repeat",
+    "atomic rejection",
+    "tampered ledger rejected",
+    "naming independent",
+    "causal council ancestry",
+    "genesis branch replay",
+    "historical branch replay",
+    "shared historical prefix",
+    "branch delta",
+    "authored fixture replay"
+  ],
+  "prefix": 1810,
+  "limitations": [
+    "V8 evaluated module bodies, not native Node imports",
+    "scheduler, helper functions and state invariants still civilization-specific",
+    "exact canonical ruleset version retained"
+  ],
+  "ruleCount": 46,
+  "packCount": 6
+}
