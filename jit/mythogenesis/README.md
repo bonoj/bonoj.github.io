@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0019: [checked manifest binding](src/substrate.mjs), [Signal Archipelago](domains/signal-archipelago.json), [trusted implementations](src/archipelago.mjs), [evidence](evidence/M0019.json). 12 new worlds, 24 valid branches, 300 directly power-dependent replication events, 11 rejected invalid cases; 24 legacy worlds exactly preserved. Next: M0020 — model-mediated composition beyond one bespoke registry: factor reusable parameterized mechanisms and explicit cross-pack bindings, then author a second manifest reusing the same implementations with changed ontology and test consequential differences. Do not add a frontend or new governance.
+M0020: [transferable mechanisms](src/mechanisms.mjs), [network template](src/network.mjs), [Lichen Caravan](domains/lichen-caravan.json), [evidence](evidence/M0020.json). 36 exact legacy bundles; 12 new worlds, 24 branches, 12 parameter variants, 395 coupled events and six rejected bindings. Next: M0021 — generalize mechanism instances and topology: compose independently parameterized instances of stock, transfer, propagation and decay over explicit or generated graphs, with namespaced rule/phase identities and checked shared-port ownership; demonstrate a genuinely heterogeneous coupled universe, exact legacy compatibility and structural intervention evidence.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -40,3 +40,5 @@ M0017: `node test/compiler.mjs` exercises the shared world compiler in an indepe
 M0018: `node cli.mjs inspect world.json selector.json` (e.g. `{"id":"P2","limit":8}`), `node cli.mjs verifyInspection world.json packet.json`, `node test/inspection.mjs`. Native Node invocation not verified.
 
 M0019: `node test/manifest.mjs` executes the manifest audit; library entry is `bindUniverse(manifest,registry)`. Native Node invocation not verified.
+
+M0020: `node test/transfer.mjs` exercises manifest-bound reusable mechanisms; native Node invocation not verified.
