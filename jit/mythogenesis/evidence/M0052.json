@@ -1,1 +1,2816 @@
-{}
+{
+  "turn": "M0052",
+  "utc": "2026-12-11T22:53:17.743Z",
+  "execution": "Exact fetched JS bodies linked by named exports in isolated V8; no native Node invocation. No engine changes.",
+  "sourceIdentities": {
+    "src/substrate.mjs": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "src/packs.mjs": "fb685ad935d3e64306142d3535572fd4aa3a3471",
+    "src/engine.mjs": "868b009eaeb6dd8023cd02cb62f52737470e3437",
+    "src/projection.mjs": "1b5445a1e1ae386dc3f76e867c4f1def7a81f32c"
+  },
+  "config": {
+    "seed": 52,
+    "places": 8,
+    "ticks": 160
+  },
+  "worlds": {
+    "primary": {
+      "digest": "a2ff6897",
+      "events": 7870,
+      "entities": 54,
+      "relations": 171,
+      "occurrences": 5,
+      "petitions": 6,
+      "charters": 0,
+      "restricted": 5,
+      "living": 0
+    },
+    "second": {
+      "digest": "dea9d841",
+      "events": 11413,
+      "entities": 54,
+      "relations": 194,
+      "occurrences": 7,
+      "petitions": 12,
+      "charters": 1,
+      "restricted": 6,
+      "living": 0
+    },
+    "early": {
+      "digest": "c0ffa45b",
+      "events": 1157,
+      "entities": 50,
+      "relations": 156,
+      "occurrences": 3,
+      "petitions": 6,
+      "charters": 0,
+      "restricted": 4,
+      "living": 19
+    },
+    "mid": {
+      "digest": "c2cd2239",
+      "events": 3056,
+      "entities": 54,
+      "relations": 166,
+      "occurrences": 5,
+      "petitions": 6,
+      "charters": 0,
+      "restricted": 5,
+      "living": 5
+    },
+    "branch": {
+      "digest": "957067ac",
+      "events": 7898,
+      "entities": 54,
+      "relations": 171,
+      "occurrences": 5,
+      "petitions": 6,
+      "charters": 0,
+      "restricted": 5,
+      "living": 0
+    }
+  },
+  "checks": {
+    "validateAndReplay": 5,
+    "exactRepeat": true,
+    "earlyPrefix": true,
+    "midPrefix": true,
+    "historicalPrefix": true,
+    "verifiedPackets": 4
+  },
+  "atlas": {
+    "places": [
+      {
+        "id": "P0",
+        "type": "place",
+        "attrs": {
+          "pop": 18,
+          "capacity": 12,
+          "food": 0,
+          "unrest": 1029,
+          "hunger": 8,
+          "material": 235,
+          "materialCapacity": 2,
+          "infrastructure": 3
+        }
+      },
+      {
+        "id": "P1",
+        "type": "place",
+        "attrs": {
+          "pop": 17,
+          "capacity": 19,
+          "food": 0,
+          "unrest": 231,
+          "hunger": 5,
+          "material": 4,
+          "materialCapacity": 0,
+          "infrastructure": 0
+        }
+      },
+      {
+        "id": "P2",
+        "type": "place",
+        "attrs": {
+          "pop": 17,
+          "capacity": 31,
+          "food": 0,
+          "unrest": 2,
+          "hunger": 2,
+          "material": 4,
+          "materialCapacity": 0,
+          "infrastructure": 0
+        }
+      },
+      {
+        "id": "P3",
+        "type": "place",
+        "attrs": {
+          "pop": 23,
+          "capacity": 28,
+          "food": 0,
+          "unrest": 729,
+          "hunger": 9,
+          "material": 6,
+          "materialCapacity": 1,
+          "infrastructure": 0
+        }
+      },
+      {
+        "id": "P4",
+        "type": "place",
+        "attrs": {
+          "pop": 14,
+          "capacity": 25,
+          "food": 5,
+          "unrest": 0,
+          "hunger": 0,
+          "material": 1,
+          "materialCapacity": 0,
+          "infrastructure": 0
+        }
+      },
+      {
+        "id": "P5",
+        "type": "place",
+        "attrs": {
+          "pop": 10,
+          "capacity": 21,
+          "food": 92,
+          "unrest": 0,
+          "hunger": 0,
+          "material": 2,
+          "materialCapacity": 0,
+          "infrastructure": 0
+        }
+      },
+      {
+        "id": "P6",
+        "type": "place",
+        "attrs": {
+          "pop": 17,
+          "capacity": 30,
+          "food": 1606,
+          "unrest": 0,
+          "hunger": 0,
+          "material": 4,
+          "materialCapacity": 1,
+          "infrastructure": 3
+        }
+      },
+      {
+        "id": "P7",
+        "type": "place",
+        "attrs": {
+          "pop": 12,
+          "capacity": 26,
+          "food": 698,
+          "unrest": 0,
+          "hunger": 0,
+          "material": 0,
+          "materialCapacity": 0,
+          "infrastructure": 0
+        }
+      }
+    ],
+    "institutions": [
+      {
+        "id": "I0",
+        "type": "institution",
+        "attrs": {
+          "treasury": 0,
+          "goal": "stability",
+          "active": true,
+          "priorities": {
+            "security": 2,
+            "growth": 4,
+            "autonomy": 1
+          }
+        }
+      },
+      {
+        "id": "I1",
+        "type": "institution",
+        "attrs": {
+          "treasury": 0,
+          "goal": "stability",
+          "active": true,
+          "priorities": {
+            "security": 4,
+            "growth": 3,
+            "autonomy": 3
+          }
+        }
+      },
+      {
+        "id": "I2",
+        "type": "institution",
+        "attrs": {
+          "treasury": 11,
+          "goal": "stability",
+          "active": true,
+          "priorities": {
+            "security": 4,
+            "growth": 1,
+            "autonomy": 3
+          }
+        }
+      },
+      {
+        "id": "I3",
+        "type": "institution",
+        "attrs": {
+          "treasury": 7,
+          "goal": "stability",
+          "active": true,
+          "priorities": {
+            "security": 4,
+            "growth": 2,
+            "autonomy": 4
+          }
+        }
+      },
+      {
+        "id": "I4",
+        "type": "institution",
+        "attrs": {
+          "treasury": 1,
+          "goal": "stability",
+          "active": true,
+          "priorities": {
+            "security": 2,
+            "growth": 2,
+            "autonomy": 4
+          }
+        }
+      },
+      {
+        "id": "I5",
+        "type": "institution",
+        "attrs": {
+          "treasury": 4,
+          "goal": "stability",
+          "active": true,
+          "priorities": {
+            "security": 4,
+            "growth": 4,
+            "autonomy": 1
+          }
+        }
+      },
+      {
+        "id": "I6",
+        "type": "institution",
+        "attrs": {
+          "treasury": 9,
+          "goal": "stability",
+          "active": true,
+          "priorities": {
+            "security": 1,
+            "growth": 3,
+            "autonomy": 2
+          }
+        }
+      },
+      {
+        "id": "I7",
+        "type": "institution",
+        "attrs": {
+          "treasury": 12,
+          "goal": "stability",
+          "active": true,
+          "priorities": {
+            "security": 4,
+            "growth": 2,
+            "autonomy": 2
+          }
+        }
+      },
+      {
+        "id": "C:I0:I5",
+        "type": "institution",
+        "attrs": {
+          "treasury": 157,
+          "goal": "trade security",
+          "active": true,
+          "lastReview": 160,
+          "mandate": 4,
+          "priorities": {
+            "security": 3,
+            "growth": 2,
+            "autonomy": 1
+          }
+        }
+      },
+      {
+        "id": "C:I1:I4",
+        "type": "institution",
+        "attrs": {
+          "treasury": 19,
+          "goal": "trade security",
+          "active": true,
+          "lastReview": 156,
+          "mandate": 13,
+          "priorities": {
+            "security": 3,
+            "growth": 2,
+            "autonomy": 1
+          }
+        }
+      }
+    ],
+    "sites": [
+      {
+        "id": "S:P0:P1",
+        "type": "site",
+        "attrs": {
+          "mode": "restricted",
+          "traffic": 12,
+          "incidents": 154,
+          "rites": 2,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P0:P4",
+        "type": "site",
+        "attrs": {
+          "mode": "restricted",
+          "traffic": 27,
+          "incidents": 148,
+          "rites": 2,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P0:P5",
+        "type": "site",
+        "attrs": {
+          "mode": "restricted",
+          "traffic": 31,
+          "incidents": 145,
+          "rites": 4,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P1:P2",
+        "type": "site",
+        "attrs": {
+          "mode": "open",
+          "traffic": 218,
+          "incidents": 0,
+          "rites": 0,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P1:P4",
+        "type": "site",
+        "attrs": {
+          "mode": "open",
+          "traffic": 282,
+          "incidents": 0,
+          "rites": 0,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P1:P6",
+        "type": "site",
+        "attrs": {
+          "mode": "restricted",
+          "traffic": 15,
+          "incidents": 1,
+          "rites": 0,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P2:P3",
+        "type": "site",
+        "attrs": {
+          "mode": "open",
+          "traffic": 26,
+          "incidents": 0,
+          "rites": 0,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P3:P4",
+        "type": "site",
+        "attrs": {
+          "mode": "restricted",
+          "traffic": 19,
+          "incidents": 3,
+          "rites": 3,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P4:P5",
+        "type": "site",
+        "attrs": {
+          "mode": "open",
+          "traffic": 222,
+          "incidents": 0,
+          "rites": 0,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P5:P6",
+        "type": "site",
+        "attrs": {
+          "mode": "open",
+          "traffic": 0,
+          "incidents": 0,
+          "rites": 0,
+          "lastTransfer": -100
+        }
+      },
+      {
+        "id": "S:P6:P7",
+        "type": "site",
+        "attrs": {
+          "mode": "open",
+          "traffic": 0,
+          "incidents": 0,
+          "rites": 0,
+          "lastTransfer": -100
+        }
+      }
+    ],
+    "objects": [
+      {
+        "id": "O:S:P0:P1",
+        "type": "object",
+        "attrs": {
+          "kind": "marker",
+          "createdAt": 9
+        }
+      },
+      {
+        "id": "O:S:P0:P4",
+        "type": "object",
+        "attrs": {
+          "kind": "marker",
+          "createdAt": 15
+        }
+      },
+      {
+        "id": "O:S:P0:P5",
+        "type": "object",
+        "attrs": {
+          "kind": "marker",
+          "createdAt": 18
+        }
+      },
+      {
+        "id": "O:S:P3:P4",
+        "type": "object",
+        "attrs": {
+          "kind": "marker",
+          "createdAt": 57
+        }
+      }
+    ],
+    "relations": [
+      {
+        "id": "jurisdiction:I0:P0",
+        "type": "jurisdiction",
+        "a": "I0",
+        "b": "P0",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "jurisdiction:I1:P1",
+        "type": "jurisdiction",
+        "a": "I1",
+        "b": "P1",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "jurisdiction:I2:P2",
+        "type": "jurisdiction",
+        "a": "I2",
+        "b": "P2",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "jurisdiction:I3:P3",
+        "type": "jurisdiction",
+        "a": "I3",
+        "b": "P3",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "jurisdiction:I4:P4",
+        "type": "jurisdiction",
+        "a": "I4",
+        "b": "P4",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "jurisdiction:I5:P5",
+        "type": "jurisdiction",
+        "a": "I5",
+        "b": "P5",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "jurisdiction:I6:P6",
+        "type": "jurisdiction",
+        "a": "I6",
+        "b": "P6",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "jurisdiction:I7:P7",
+        "type": "jurisdiction",
+        "a": "I7",
+        "b": "P7",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P0:P1:P0",
+        "type": "bounds",
+        "a": "S:P0:P1",
+        "b": "P0",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P0:P1:P1",
+        "type": "bounds",
+        "a": "S:P0:P1",
+        "b": "P1",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P0:P4:P0",
+        "type": "bounds",
+        "a": "S:P0:P4",
+        "b": "P0",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P0:P4:P4",
+        "type": "bounds",
+        "a": "S:P0:P4",
+        "b": "P4",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P0:P5:P0",
+        "type": "bounds",
+        "a": "S:P0:P5",
+        "b": "P0",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P0:P5:P5",
+        "type": "bounds",
+        "a": "S:P0:P5",
+        "b": "P5",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P1:P2:P1",
+        "type": "bounds",
+        "a": "S:P1:P2",
+        "b": "P1",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P1:P2:P2",
+        "type": "bounds",
+        "a": "S:P1:P2",
+        "b": "P2",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P1:P4:P1",
+        "type": "bounds",
+        "a": "S:P1:P4",
+        "b": "P1",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P1:P4:P4",
+        "type": "bounds",
+        "a": "S:P1:P4",
+        "b": "P4",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P1:P6:P1",
+        "type": "bounds",
+        "a": "S:P1:P6",
+        "b": "P1",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P1:P6:P6",
+        "type": "bounds",
+        "a": "S:P1:P6",
+        "b": "P6",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P2:P3:P2",
+        "type": "bounds",
+        "a": "S:P2:P3",
+        "b": "P2",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P2:P3:P3",
+        "type": "bounds",
+        "a": "S:P2:P3",
+        "b": "P3",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P3:P4:P3",
+        "type": "bounds",
+        "a": "S:P3:P4",
+        "b": "P3",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P3:P4:P4",
+        "type": "bounds",
+        "a": "S:P3:P4",
+        "b": "P4",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P4:P5:P4",
+        "type": "bounds",
+        "a": "S:P4:P5",
+        "b": "P4",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P4:P5:P5",
+        "type": "bounds",
+        "a": "S:P4:P5",
+        "b": "P5",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P5:P6:P5",
+        "type": "bounds",
+        "a": "S:P5:P6",
+        "b": "P5",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P5:P6:P6",
+        "type": "bounds",
+        "a": "S:P5:P6",
+        "b": "P6",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P6:P7:P6",
+        "type": "bounds",
+        "a": "S:P6:P7",
+        "b": "P6",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "bounds:S:P6:P7:P7",
+        "type": "bounds",
+        "a": "S:P6:P7",
+        "b": "P7",
+        "value": 1,
+        "since": 0
+      },
+      {
+        "id": "claim:I0:S:P0:P1",
+        "type": "claim",
+        "a": "I0",
+        "b": "S:P0:P1",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "claim:I1:S:P0:P1",
+        "type": "claim",
+        "a": "I1",
+        "b": "S:P0:P1",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "custody:I1:S:P0:P1",
+        "type": "custody",
+        "a": "I1",
+        "b": "S:P0:P1",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "claim:I0:S:P0:P4",
+        "type": "claim",
+        "a": "I0",
+        "b": "S:P0:P4",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "claim:I4:S:P0:P4",
+        "type": "claim",
+        "a": "I4",
+        "b": "S:P0:P4",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "custody:I4:S:P0:P4",
+        "type": "custody",
+        "a": "I4",
+        "b": "S:P0:P4",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "claim:I0:S:P0:P5",
+        "type": "claim",
+        "a": "I0",
+        "b": "S:P0:P5",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "claim:I5:S:P0:P5",
+        "type": "claim",
+        "a": "I5",
+        "b": "S:P0:P5",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "custody:I5:S:P0:P5",
+        "type": "custody",
+        "a": "I5",
+        "b": "S:P0:P5",
+        "value": 1,
+        "since": 6
+      },
+      {
+        "id": "owns:I1:O:S:P0:P1",
+        "type": "owns",
+        "a": "I1",
+        "b": "O:S:P0:P1",
+        "value": 1,
+        "since": 9
+      },
+      {
+        "id": "vow:I1:S:P0:P1",
+        "type": "vow",
+        "a": "I1",
+        "b": "S:P0:P1",
+        "value": 1,
+        "since": 9
+      },
+      {
+        "id": "owns:I4:O:S:P0:P4",
+        "type": "owns",
+        "a": "I4",
+        "b": "O:S:P0:P4",
+        "value": 1,
+        "since": 15
+      },
+      {
+        "id": "vow:I4:S:P0:P4",
+        "type": "vow",
+        "a": "I4",
+        "b": "S:P0:P4",
+        "value": 1,
+        "since": 15
+      },
+      {
+        "id": "owns:I5:O:S:P0:P5",
+        "type": "owns",
+        "a": "I5",
+        "b": "O:S:P0:P5",
+        "value": 1,
+        "since": 18
+      },
+      {
+        "id": "vow:I5:S:P0:P5",
+        "type": "vow",
+        "a": "I5",
+        "b": "S:P0:P5",
+        "value": 1,
+        "since": 18
+      },
+      {
+        "id": "dependence:P1:P4",
+        "type": "dependence",
+        "a": "P1",
+        "b": "P4",
+        "value": 15,
+        "since": 21
+      },
+      {
+        "id": "claim:I1:S:P1:P2",
+        "type": "claim",
+        "a": "I1",
+        "b": "S:P1:P2",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "claim:I2:S:P1:P2",
+        "type": "claim",
+        "a": "I2",
+        "b": "S:P1:P2",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "custody:I2:S:P1:P2",
+        "type": "custody",
+        "a": "I2",
+        "b": "S:P1:P2",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "claim:I1:S:P1:P4",
+        "type": "claim",
+        "a": "I1",
+        "b": "S:P1:P4",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "claim:I4:S:P1:P4",
+        "type": "claim",
+        "a": "I4",
+        "b": "S:P1:P4",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "custody:I1:S:P1:P4",
+        "type": "custody",
+        "a": "I1",
+        "b": "S:P1:P4",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "claim:I1:S:P1:P6",
+        "type": "claim",
+        "a": "I1",
+        "b": "S:P1:P6",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "claim:I6:S:P1:P6",
+        "type": "claim",
+        "a": "I6",
+        "b": "S:P1:P6",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "custody:I6:S:P1:P6",
+        "type": "custody",
+        "a": "I6",
+        "b": "S:P1:P6",
+        "value": 1,
+        "since": 21
+      },
+      {
+        "id": "claim:I3:S:P3:P4",
+        "type": "claim",
+        "a": "I3",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 48
+      },
+      {
+        "id": "claim:I4:S:P3:P4",
+        "type": "claim",
+        "a": "I4",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 48
+      },
+      {
+        "id": "custody:I3:S:P3:P4",
+        "type": "custody",
+        "a": "I3",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 48
+      },
+      {
+        "id": "claim:I4:S:P4:P5",
+        "type": "claim",
+        "a": "I4",
+        "b": "S:P4:P5",
+        "value": 1,
+        "since": 51
+      },
+      {
+        "id": "claim:I5:S:P4:P5",
+        "type": "claim",
+        "a": "I5",
+        "b": "S:P4:P5",
+        "value": 1,
+        "since": 51
+      },
+      {
+        "id": "custody:I5:S:P4:P5",
+        "type": "custody",
+        "a": "I5",
+        "b": "S:P4:P5",
+        "value": 1,
+        "since": 51
+      },
+      {
+        "id": "dependence:P4:P5",
+        "type": "dependence",
+        "a": "P4",
+        "b": "P5",
+        "value": 15,
+        "since": 53
+      },
+      {
+        "id": "owns:I3:O:S:P3:P4",
+        "type": "owns",
+        "a": "I3",
+        "b": "O:S:P3:P4",
+        "value": 1,
+        "since": 57
+      },
+      {
+        "id": "vow:I3:S:P3:P4",
+        "type": "vow",
+        "a": "I3",
+        "b": "S:P3:P4",
+        "value": 1,
+        "since": 57
+      },
+      {
+        "id": "claim:I2:S:P2:P3",
+        "type": "claim",
+        "a": "I2",
+        "b": "S:P2:P3",
+        "value": 1,
+        "since": 75
+      },
+      {
+        "id": "claim:I3:S:P2:P3",
+        "type": "claim",
+        "a": "I3",
+        "b": "S:P2:P3",
+        "value": 1,
+        "since": 75
+      },
+      {
+        "id": "custody:I3:S:P2:P3",
+        "type": "custody",
+        "a": "I3",
+        "b": "S:P2:P3",
+        "value": 1,
+        "since": 75
+      }
+    ],
+    "occurrences": {
+      "E272": {
+        "id": "E272",
+        "site": "S:P0:P1",
+        "tick": 7,
+        "keeper": "I1",
+        "excluded": "I0"
+      },
+      "E558": {
+        "id": "E558",
+        "site": "S:P0:P4",
+        "tick": 13,
+        "keeper": "I4",
+        "excluded": "I0"
+      },
+      "E705": {
+        "id": "E705",
+        "site": "S:P0:P5",
+        "tick": 16,
+        "keeper": "I5",
+        "excluded": "I0"
+      },
+      "E1204": {
+        "id": "E1204",
+        "site": "S:P1:P6",
+        "tick": 25,
+        "keeper": "I6",
+        "excluded": "I1"
+      },
+      "E2762": {
+        "id": "E2762",
+        "site": "S:P3:P4",
+        "tick": 55,
+        "keeper": "I3",
+        "excluded": "I4"
+      }
+    },
+    "reviews": {
+      "S:P0:P5": {
+        "site": "S:P0:P5",
+        "issuer": "I5",
+        "tick": 33,
+        "support": 3,
+        "local": 2,
+        "outcome": "restricted",
+        "petitioners": [
+          "A0.1",
+          "A5.0",
+          "A5.1"
+        ]
+      },
+      "S:P0:P1": {
+        "site": "S:P0:P1",
+        "issuer": "I1",
+        "tick": 30,
+        "support": 2,
+        "local": 1,
+        "outcome": "restricted",
+        "petitioners": [
+          "A0.1",
+          "A1.1"
+        ]
+      }
+    }
+  },
+  "history": [
+    {
+      "id": "E169",
+      "tick": 5,
+      "rule": "council",
+      "args": {
+        "a": "I0",
+        "b": "I5"
+      },
+      "causes": [
+        "E168"
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "I0",
+          "key": "treasury",
+          "value": 6
+        },
+        {
+          "op": "set",
+          "entity": "I5",
+          "key": "treasury",
+          "value": 7
+        },
+        {
+          "op": "create",
+          "entity": {
+            "id": "C:I0:I5",
+            "type": "institution",
+            "attrs": {
+              "treasury": 6,
+              "goal": "trade security",
+              "active": true,
+              "lastReview": 5,
+              "mandate": 0,
+              "priorities": {
+                "security": 3,
+                "growth": 2,
+                "autonomy": 1
+              }
+            }
+          }
+        },
+        {
+          "op": "relation",
+          "id": "affiliate:I0:C:I0:I5",
+          "value": 1
+        },
+        {
+          "op": "relation",
+          "id": "affiliate:I5:C:I0:I5",
+          "value": 1
+        },
+        {
+          "op": "relation",
+          "id": "protects:C:I0:I5:P0",
+          "value": 1
+        },
+        {
+          "op": "relation",
+          "id": "protects:C:I0:I5:P5",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "E657",
+      "tick": 15,
+      "rule": "sitePolicy",
+      "args": {
+        "a": "I5",
+        "b": "S:P0:P5"
+      },
+      "causes": [
+        "E235",
+        "E237",
+        "E644"
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "S:P0:P5",
+          "key": "mode",
+          "value": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "E705",
+      "tick": 16,
+      "rule": "siteDenial",
+      "args": {
+        "a": "S:P0:P5",
+        "b": "I0"
+      },
+      "causes": [
+        "E237",
+        "E657",
+        "E661"
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "S:P0:P5",
+          "key": "incidents",
+          "value": 1
+        },
+        {
+          "op": "occurrence",
+          "id": "E705",
+          "value": {
+            "id": "E705",
+            "site": "S:P0:P5",
+            "tick": 16,
+            "keeper": "I5",
+            "excluded": "I0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E800",
+      "tick": 18,
+      "rule": "siteMemorial",
+      "args": {
+        "a": "I5",
+        "b": "S:P0:P5"
+      },
+      "causes": [
+        "E237",
+        "E798"
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "I5",
+          "key": "treasury",
+          "value": 5
+        },
+        {
+          "op": "create",
+          "entity": {
+            "id": "O:S:P0:P5",
+            "type": "object",
+            "attrs": {
+              "kind": "marker",
+              "createdAt": 18
+            }
+          }
+        },
+        {
+          "op": "relation",
+          "id": "located:O:S:P0:P5:S:P0:P5",
+          "value": 1
+        },
+        {
+          "op": "relation",
+          "id": "owns:I5:O:S:P0:P5",
+          "value": 1
+        },
+        {
+          "op": "relation",
+          "id": "commemorates:S:P0:P5:O:S:P0:P5",
+          "value": 1
+        },
+        {
+          "op": "relation",
+          "id": "vow:I5:S:P0:P5",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "E981",
+      "tick": 21,
+      "rule": "exchangeAccounts",
+      "args": {
+        "a": "A0.1",
+        "b": "A5.1",
+        "contact": "E980",
+        "voluntary": true
+      },
+      "causes": [
+        "E708",
+        "E710",
+        "E980"
+      ],
+      "effects": [
+        {
+          "op": "disclosure",
+          "id": "E980|A5.1",
+          "value": {
+            "contact": "E980",
+            "speaker": "A5.1",
+            "holder": "A0.1",
+            "choice": "share",
+            "tick": 21,
+            "openness": 2,
+            "privacy": 0
+          }
+        },
+        {
+          "op": "heard",
+          "id": "A0.1|A5.1|E705",
+          "value": {
+            "holder": "A0.1",
+            "speaker": "A5.1",
+            "occurrence": "E705",
+            "interpretation": "protection",
+            "encounter": "E980",
+            "learnedAt": 21,
+            "source": "E710"
+          }
+        },
+        {
+          "op": "disclosure",
+          "id": "E980|A0.1",
+          "value": {
+            "contact": "E980",
+            "speaker": "A0.1",
+            "holder": "A5.1",
+            "choice": "share",
+            "tick": 21,
+            "openness": 3,
+            "privacy": 3
+          }
+        },
+        {
+          "op": "heard",
+          "id": "A5.1|A0.1|E705",
+          "value": {
+            "holder": "A5.1",
+            "speaker": "A0.1",
+            "occurrence": "E705",
+            "interpretation": "exclusion",
+            "encounter": "E980",
+            "learnedAt": 21,
+            "source": "E708"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E982",
+      "tick": 21,
+      "rule": "reconsider",
+      "args": {
+        "a": "A0.1",
+        "occurrence": "E705"
+      },
+      "causes": [
+        "E708",
+        "E981"
+      ],
+      "effects": [
+        {
+          "op": "stance",
+          "id": "A0.1|E705",
+          "value": {
+            "holder": "A0.1",
+            "occurrence": "E705",
+            "position": "mixed",
+            "tick": 21,
+            "original": "exclusion",
+            "sourceCount": 1,
+            "score": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "E983",
+      "tick": 21,
+      "rule": "reconsider",
+      "args": {
+        "a": "A5.1",
+        "occurrence": "E705"
+      },
+      "causes": [
+        "E710",
+        "E981"
+      ],
+      "effects": [
+        {
+          "op": "stance",
+          "id": "A5.1|E705",
+          "value": {
+            "holder": "A5.1",
+            "occurrence": "E705",
+            "position": "mixed",
+            "tick": 21,
+            "original": "protection",
+            "sourceCount": 1,
+            "score": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "E984",
+      "tick": 21,
+      "rule": "petition",
+      "args": {
+        "a": "A0.1",
+        "b": "S:P0:P5",
+        "occurrence": "E705"
+      },
+      "causes": [
+        "E237",
+        "E657",
+        "E705",
+        "E982"
+      ],
+      "effects": [
+        {
+          "op": "petition",
+          "id": "A0.1|S:P0:P5",
+          "value": {
+            "holder": "A0.1",
+            "site": "S:P0:P5",
+            "occurrence": "E705",
+            "home": "P0",
+            "position": "mixed",
+            "tick": 21,
+            "request": "open"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E985",
+      "tick": 21,
+      "rule": "petition",
+      "args": {
+        "a": "A5.1",
+        "b": "S:P0:P5",
+        "occurrence": "E705"
+      },
+      "causes": [
+        "E237",
+        "E657",
+        "E705",
+        "E983"
+      ],
+      "effects": [
+        {
+          "op": "petition",
+          "id": "A5.1|S:P0:P5",
+          "value": {
+            "holder": "A5.1",
+            "site": "S:P0:P5",
+            "occurrence": "E705",
+            "home": "P5",
+            "position": "mixed",
+            "tick": 21,
+            "request": "open"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E986",
+      "tick": 21,
+      "rule": "charterReview",
+      "args": {
+        "a": "I5",
+        "b": "S:P0:P5"
+      },
+      "causes": [
+        "E237",
+        "E644",
+        "E657",
+        "E984",
+        "E985"
+      ],
+      "effects": [
+        {
+          "op": "review",
+          "id": "S:P0:P5",
+          "value": {
+            "site": "S:P0:P5",
+            "issuer": "I5",
+            "tick": 21,
+            "support": 2,
+            "local": 1,
+            "outcome": "restricted",
+            "petitioners": [
+              "A0.1",
+              "A5.1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "E1145",
+      "tick": 24,
+      "rule": "inheritMemory",
+      "args": {
+        "a": "A5.0",
+        "b": "A5.0@18",
+        "occurrence": "E705"
+      },
+      "causes": [
+        "E705",
+        "E709",
+        "E792",
+        "E800"
+      ],
+      "effects": [
+        {
+          "op": "memory",
+          "id": "A5.0@18|E705",
+          "value": {
+            "holder": "A5.0@18",
+            "occurrence": "E705",
+            "interpretation": "protection",
+            "generation": 1,
+            "source": "E709",
+            "learnedAt": 24,
+            "teacher": "A5.0"
+          }
+        },
+        {
+          "op": "relation",
+          "id": "inheritedVow:A5.0@18:S:P0:P5",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "E1150",
+      "tick": 24,
+      "rule": "transmitTestimony",
+      "args": {
+        "a": "A5.0",
+        "b": "A5.0@18",
+        "source": "heard",
+        "report": "A5.0|A0.1|E705"
+      },
+      "causes": [
+        "E1149",
+        "E792"
+      ],
+      "effects": [
+        {
+          "op": "testimony",
+          "id": "A5.0@18|A0.1|E705",
+          "value": {
+            "holder": "A5.0@18",
+            "originalSpeaker": "A0.1",
+            "teacher": "A5.0",
+            "occurrence": "E705",
+            "interpretation": "exclusion",
+            "hops": 1,
+            "learnedAt": 24,
+            "source": "E1149"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E1153",
+      "tick": 24,
+      "rule": "reconsider",
+      "args": {
+        "a": "A5.0",
+        "occurrence": "E705"
+      },
+      "causes": [
+        "E1149",
+        "E709"
+      ],
+      "effects": [
+        {
+          "op": "stance",
+          "id": "A5.0|E705",
+          "value": {
+            "holder": "A5.0",
+            "occurrence": "E705",
+            "position": "mixed",
+            "tick": 24,
+            "original": "protection",
+            "sourceCount": 1,
+            "score": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "E1156",
+      "tick": 24,
+      "rule": "petition",
+      "args": {
+        "a": "A5.0",
+        "b": "S:P0:P5",
+        "occurrence": "E705"
+      },
+      "causes": [
+        "E1153",
+        "E237",
+        "E657",
+        "E705"
+      ],
+      "effects": [
+        {
+          "op": "petition",
+          "id": "A5.0|S:P0:P5",
+          "value": {
+            "holder": "A5.0",
+            "site": "S:P0:P5",
+            "occurrence": "E705",
+            "home": "P5",
+            "position": "mixed",
+            "tick": 24,
+            "request": "open"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E1620",
+      "tick": 33,
+      "rule": "charterReview",
+      "args": {
+        "a": "I5",
+        "b": "S:P0:P5"
+      },
+      "causes": [
+        "E1156",
+        "E1311",
+        "E237",
+        "E644",
+        "E657",
+        "E984",
+        "E985"
+      ],
+      "effects": [
+        {
+          "op": "review",
+          "id": "S:P0:P5",
+          "value": {
+            "site": "S:P0:P5",
+            "issuer": "I5",
+            "tick": 33,
+            "support": 3,
+            "local": 2,
+            "outcome": "restricted",
+            "petitioners": [
+              "A0.1",
+              "A5.0",
+              "A5.1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "E3056",
+      "tick": 60,
+      "rule": "inheritMemory",
+      "args": {
+        "a": "A5.0@18",
+        "b": "A5.0@18@54",
+        "occurrence": "E705"
+      },
+      "causes": [
+        "E1145",
+        "E2697",
+        "E705",
+        "E792"
+      ],
+      "effects": [
+        {
+          "op": "memory",
+          "id": "A5.0@18@54|E705",
+          "value": {
+            "holder": "A5.0@18@54",
+            "occurrence": "E705",
+            "interpretation": "protection",
+            "generation": 2,
+            "source": "E1145",
+            "learnedAt": 60,
+            "teacher": "A5.0@18"
+          }
+        },
+        {
+          "op": "relation",
+          "id": "inheritedVow:A5.0@18@54:S:P0:P5",
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "packets": [
+    {
+      "tick": 24,
+      "packet": {
+        "schema": "mythogenesis-dossier/v0",
+        "world": "c0ffa45b",
+        "version": "0.9.0",
+        "query": {
+          "id": "A0.1",
+          "mode": "actor",
+          "genre": "neutral",
+          "limit": 12
+        },
+        "roles": {
+          "A0.1": {
+            "type": "person",
+            "label": "person A0.1"
+          },
+          "A1.1": {
+            "type": "person",
+            "label": "person A1.1"
+          },
+          "A4.0": {
+            "type": "person",
+            "label": "person A4.0"
+          },
+          "A5.0": {
+            "type": "person",
+            "label": "person A5.0"
+          },
+          "A5.1": {
+            "type": "person",
+            "label": "person A5.1"
+          },
+          "I0": {
+            "type": "institution",
+            "label": "institution I0"
+          },
+          "P0": {
+            "type": "place",
+            "label": "settlement P0"
+          },
+          "S:P0:P1": {
+            "type": "site",
+            "label": "passage S:P0:P1"
+          },
+          "S:P0:P4": {
+            "type": "site",
+            "label": "passage S:P0:P4"
+          },
+          "S:P0:P5": {
+            "type": "site",
+            "label": "passage S:P0:P5"
+          }
+        },
+        "claims": [
+          {
+            "id": "fact|entity:A0.1",
+            "kind": "fact",
+            "key": "entity:A0.1",
+            "value": {
+              "id": "A0.1",
+              "type": "person"
+            },
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|attr:A0.1:born",
+            "kind": "fact",
+            "key": "attr:A0.1:born",
+            "value": -29,
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|attr:A0.1:alive",
+            "kind": "fact",
+            "key": "attr:A0.1:alive",
+            "value": true,
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|attr:A0.1:goal",
+            "kind": "fact",
+            "key": "attr:A0.1:goal",
+            "value": "security",
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|rel:resides:A0.1:P0",
+            "kind": "fact",
+            "key": "rel:resides:A0.1:P0",
+            "value": {
+              "id": "resides:A0.1:P0",
+              "type": "resides",
+              "a": "A0.1",
+              "b": "P0",
+              "value": 1,
+              "since": 0
+            },
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|rel:member:A0.1:I0",
+            "kind": "fact",
+            "key": "rel:member:A0.1:I0",
+            "value": {
+              "id": "member:A0.1:I0",
+              "type": "member",
+              "a": "A0.1",
+              "b": "I0",
+              "value": 1,
+              "since": 0
+            },
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "account|memory:A0.1|E272",
+            "kind": "account",
+            "key": "memory:A0.1|E272",
+            "value": {
+              "holder": "A0.1",
+              "occurrence": "E272",
+              "interpretation": "exclusion",
+              "generation": 0,
+              "source": "E272",
+              "learnedAt": 7
+            },
+            "ref": {
+              "origin": "E279"
+            }
+          },
+          {
+            "id": "account|memory:A0.1|E558",
+            "kind": "account",
+            "key": "memory:A0.1|E558",
+            "value": {
+              "holder": "A0.1",
+              "occurrence": "E558",
+              "interpretation": "exclusion",
+              "generation": 0,
+              "source": "E558",
+              "learnedAt": 13
+            },
+            "ref": {
+              "origin": "E563"
+            }
+          },
+          {
+            "id": "account|memory:A0.1|E705",
+            "kind": "account",
+            "key": "memory:A0.1|E705",
+            "value": {
+              "holder": "A0.1",
+              "occurrence": "E705",
+              "interpretation": "exclusion",
+              "generation": 0,
+              "source": "E705",
+              "learnedAt": 16
+            },
+            "ref": {
+              "origin": "E708"
+            }
+          },
+          {
+            "id": "heard|heard:A0.1|A4.0|E558",
+            "kind": "heard",
+            "key": "heard:A0.1|A4.0|E558",
+            "value": {
+              "holder": "A0.1",
+              "speaker": "A4.0",
+              "occurrence": "E558",
+              "interpretation": "protection",
+              "encounter": "E711",
+              "learnedAt": 16,
+              "source": "E564"
+            },
+            "ref": {
+              "origin": "E712"
+            }
+          },
+          {
+            "id": "heard|heard:A0.1|A5.1|E705",
+            "kind": "heard",
+            "key": "heard:A0.1|A5.1|E705",
+            "value": {
+              "holder": "A0.1",
+              "speaker": "A5.1",
+              "occurrence": "E705",
+              "interpretation": "protection",
+              "encounter": "E980",
+              "learnedAt": 21,
+              "source": "E710"
+            },
+            "ref": {
+              "origin": "E981"
+            }
+          },
+          {
+            "id": "heard|heard:A0.1|A1.1|E272",
+            "kind": "heard",
+            "key": "heard:A0.1|A1.1|E272",
+            "value": {
+              "holder": "A0.1",
+              "speaker": "A1.1",
+              "occurrence": "E272",
+              "interpretation": "protection",
+              "encounter": "E1082",
+              "learnedAt": 23,
+              "source": "E281"
+            },
+            "ref": {
+              "origin": "E1083"
+            }
+          },
+          {
+            "id": "heard|heard:A0.1|A5.0|E705",
+            "kind": "heard",
+            "key": "heard:A0.1|A5.0|E705",
+            "value": {
+              "holder": "A0.1",
+              "speaker": "A5.0",
+              "occurrence": "E705",
+              "interpretation": "protection",
+              "encounter": "E1148",
+              "learnedAt": 24,
+              "source": "E709"
+            },
+            "ref": {
+              "origin": "E1149"
+            }
+          },
+          {
+            "id": "stance|stance:A0.1|E558",
+            "kind": "stance",
+            "key": "stance:A0.1|E558",
+            "value": {
+              "holder": "A0.1",
+              "occurrence": "E558",
+              "position": "mixed",
+              "tick": 18,
+              "original": "exclusion",
+              "sourceCount": 1,
+              "score": 4
+            },
+            "ref": {
+              "origin": "E805"
+            }
+          },
+          {
+            "id": "stance|stance:A0.1|E705",
+            "kind": "stance",
+            "key": "stance:A0.1|E705",
+            "value": {
+              "holder": "A0.1",
+              "occurrence": "E705",
+              "position": "mixed",
+              "tick": 21,
+              "original": "exclusion",
+              "sourceCount": 1,
+              "score": 4
+            },
+            "ref": {
+              "origin": "E982"
+            }
+          },
+          {
+            "id": "stance|stance:A0.1|E272",
+            "kind": "stance",
+            "key": "stance:A0.1|E272",
+            "value": {
+              "holder": "A0.1",
+              "occurrence": "E272",
+              "position": "mixed",
+              "tick": 24,
+              "original": "exclusion",
+              "sourceCount": 1,
+              "score": 4
+            },
+            "ref": {
+              "origin": "E1151"
+            }
+          },
+          {
+            "id": "petition|petition:A0.1|S:P0:P4",
+            "kind": "petition",
+            "key": "petition:A0.1|S:P0:P4",
+            "value": {
+              "holder": "A0.1",
+              "site": "S:P0:P4",
+              "occurrence": "E558",
+              "home": "P0",
+              "position": "mixed",
+              "tick": 18,
+              "request": "open"
+            },
+            "ref": {
+              "origin": "E806"
+            }
+          },
+          {
+            "id": "petition|petition:A0.1|S:P0:P5",
+            "kind": "petition",
+            "key": "petition:A0.1|S:P0:P5",
+            "value": {
+              "holder": "A0.1",
+              "site": "S:P0:P5",
+              "occurrence": "E705",
+              "home": "P0",
+              "position": "mixed",
+              "tick": 21,
+              "request": "open"
+            },
+            "ref": {
+              "origin": "E984"
+            }
+          },
+          {
+            "id": "petition|petition:A0.1|S:P0:P1",
+            "kind": "petition",
+            "key": "petition:A0.1|S:P0:P1",
+            "value": {
+              "holder": "A0.1",
+              "site": "S:P0:P1",
+              "occurrence": "E272",
+              "home": "P0",
+              "position": "mixed",
+              "tick": 24,
+              "request": "open"
+            },
+            "ref": {
+              "origin": "E1154"
+            }
+          },
+          {
+            "id": "belief|belief:A0.1:P0:unrest",
+            "kind": "belief",
+            "key": "belief:A0.1:P0:unrest",
+            "value": {
+              "holder": "A0.1",
+              "subject": "P0",
+              "key": "unrest",
+              "value": 0,
+              "tick": 13,
+              "observedAt": 13,
+              "source": "E554"
+            },
+            "ref": {
+              "origin": "E554"
+            }
+          }
+        ],
+        "coverage": {
+          "salientEvents": 0,
+          "includedEvents": 0,
+          "omittedEvents": 0
+        },
+        "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+      },
+      "verification": {
+        "ok": true,
+        "claims": 20
+      }
+    },
+    {
+      "tick": 24,
+      "packet": {
+        "schema": "mythogenesis-dossier/v0",
+        "world": "c0ffa45b",
+        "version": "0.9.0",
+        "query": {
+          "id": "A5.0",
+          "mode": "actor",
+          "genre": "neutral",
+          "limit": 12
+        },
+        "roles": {
+          "A0.1": {
+            "type": "person",
+            "label": "person A0.1"
+          },
+          "A5.0": {
+            "type": "person",
+            "label": "person A5.0"
+          },
+          "A5.0@18": {
+            "type": "person",
+            "label": "person A5.0@18"
+          },
+          "I5": {
+            "type": "institution",
+            "label": "institution I5"
+          },
+          "P5": {
+            "type": "place",
+            "label": "settlement P5"
+          },
+          "S:P0:P5": {
+            "type": "site",
+            "label": "passage S:P0:P5"
+          }
+        },
+        "claims": [
+          {
+            "id": "fact|entity:A5.0",
+            "kind": "fact",
+            "key": "entity:A5.0",
+            "value": {
+              "id": "A5.0",
+              "type": "person"
+            },
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0:born",
+            "kind": "fact",
+            "key": "attr:A5.0:born",
+            "value": -20,
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0:alive",
+            "kind": "fact",
+            "key": "attr:A5.0:alive",
+            "value": true,
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0:goal",
+            "kind": "fact",
+            "key": "attr:A5.0:goal",
+            "value": "influence",
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|rel:resides:A5.0:P5",
+            "kind": "fact",
+            "key": "rel:resides:A5.0:P5",
+            "value": {
+              "id": "resides:A5.0:P5",
+              "type": "resides",
+              "a": "A5.0",
+              "b": "P5",
+              "value": 1,
+              "since": 0
+            },
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|rel:member:A5.0:I5",
+            "kind": "fact",
+            "key": "rel:member:A5.0:I5",
+            "value": {
+              "id": "member:A5.0:I5",
+              "type": "member",
+              "a": "A5.0",
+              "b": "I5",
+              "value": 1,
+              "since": 0
+            },
+            "ref": {
+              "origin": "genesis"
+            }
+          },
+          {
+            "id": "fact|rel:parent:A5.0:A5.0@18",
+            "kind": "fact",
+            "key": "rel:parent:A5.0:A5.0@18",
+            "value": {
+              "id": "parent:A5.0:A5.0@18",
+              "type": "parent",
+              "a": "A5.0",
+              "b": "A5.0@18",
+              "value": 1,
+              "since": 18
+            },
+            "ref": {
+              "origin": "E792"
+            }
+          },
+          {
+            "id": "account|memory:A5.0|E705",
+            "kind": "account",
+            "key": "memory:A5.0|E705",
+            "value": {
+              "holder": "A5.0",
+              "occurrence": "E705",
+              "interpretation": "protection",
+              "generation": 0,
+              "source": "E705",
+              "learnedAt": 16
+            },
+            "ref": {
+              "origin": "E709"
+            }
+          },
+          {
+            "id": "heard|heard:A5.0|A0.1|E705",
+            "kind": "heard",
+            "key": "heard:A5.0|A0.1|E705",
+            "value": {
+              "holder": "A5.0",
+              "speaker": "A0.1",
+              "occurrence": "E705",
+              "interpretation": "exclusion",
+              "encounter": "E1148",
+              "learnedAt": 24,
+              "source": "E708"
+            },
+            "ref": {
+              "origin": "E1149"
+            }
+          },
+          {
+            "id": "stance|stance:A5.0|E705",
+            "kind": "stance",
+            "key": "stance:A5.0|E705",
+            "value": {
+              "holder": "A5.0",
+              "occurrence": "E705",
+              "position": "mixed",
+              "tick": 24,
+              "original": "protection",
+              "sourceCount": 1,
+              "score": 5
+            },
+            "ref": {
+              "origin": "E1153"
+            }
+          },
+          {
+            "id": "petition|petition:A5.0|S:P0:P5",
+            "kind": "petition",
+            "key": "petition:A5.0|S:P0:P5",
+            "value": {
+              "holder": "A5.0",
+              "site": "S:P0:P5",
+              "occurrence": "E705",
+              "home": "P5",
+              "position": "mixed",
+              "tick": 24,
+              "request": "open"
+            },
+            "ref": {
+              "origin": "E1156"
+            }
+          },
+          {
+            "id": "belief|belief:A5.0:P5:unrest",
+            "kind": "belief",
+            "key": "belief:A5.0:P5:unrest",
+            "value": {
+              "holder": "A5.0",
+              "subject": "P5",
+              "key": "unrest",
+              "value": 0,
+              "tick": 3,
+              "observedAt": 3,
+              "source": "E90"
+            },
+            "ref": {
+              "origin": "E90"
+            }
+          },
+          {
+            "id": "belief|belief:A5.0:P0:unrest",
+            "kind": "belief",
+            "key": "belief:A5.0:P0:unrest",
+            "value": {
+              "holder": "A5.0",
+              "subject": "P0",
+              "key": "unrest",
+              "value": 0,
+              "tick": 14,
+              "observedAt": 13,
+              "source": "E599",
+              "reportedBy": "A0.1"
+            },
+            "ref": {
+              "origin": "E599"
+            }
+          }
+        ],
+        "coverage": {
+          "salientEvents": 0,
+          "includedEvents": 0,
+          "omittedEvents": 0
+        },
+        "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+      },
+      "verification": {
+        "ok": true,
+        "claims": 13
+      }
+    },
+    {
+      "tick": 24,
+      "packet": {
+        "schema": "mythogenesis-dossier/v0",
+        "world": "c0ffa45b",
+        "version": "0.9.0",
+        "query": {
+          "id": "A5.0@18",
+          "mode": "actor",
+          "genre": "neutral",
+          "limit": 12
+        },
+        "roles": {
+          "A0.1": {
+            "type": "person",
+            "label": "person A0.1"
+          },
+          "A5.0": {
+            "type": "person",
+            "label": "person A5.0"
+          },
+          "A5.0@18": {
+            "type": "person",
+            "label": "person A5.0@18"
+          },
+          "P5": {
+            "type": "place",
+            "label": "settlement P5"
+          },
+          "S:P0:P5": {
+            "type": "site",
+            "label": "passage S:P0:P5"
+          }
+        },
+        "claims": [
+          {
+            "id": "fact|entity:A5.0@18",
+            "kind": "fact",
+            "key": "entity:A5.0@18",
+            "value": {
+              "id": "A5.0@18",
+              "type": "person"
+            },
+            "ref": {
+              "origin": "E792"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0@18:born",
+            "kind": "fact",
+            "key": "attr:A5.0@18:born",
+            "value": 18,
+            "ref": {
+              "origin": "E792"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0@18:alive",
+            "kind": "fact",
+            "key": "attr:A5.0@18:alive",
+            "value": true,
+            "ref": {
+              "origin": "E792"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0@18:goal",
+            "kind": "fact",
+            "key": "attr:A5.0@18:goal",
+            "value": "security",
+            "ref": {
+              "origin": "E792"
+            }
+          },
+          {
+            "id": "fact|rel:parent:A5.0:A5.0@18",
+            "kind": "fact",
+            "key": "rel:parent:A5.0:A5.0@18",
+            "value": {
+              "id": "parent:A5.0:A5.0@18",
+              "type": "parent",
+              "a": "A5.0",
+              "b": "A5.0@18",
+              "value": 1,
+              "since": 18
+            },
+            "ref": {
+              "origin": "E792"
+            }
+          },
+          {
+            "id": "fact|rel:resides:A5.0@18:P5",
+            "kind": "fact",
+            "key": "rel:resides:A5.0@18:P5",
+            "value": {
+              "id": "resides:A5.0@18:P5",
+              "type": "resides",
+              "a": "A5.0@18",
+              "b": "P5",
+              "value": 1,
+              "since": 18
+            },
+            "ref": {
+              "origin": "E792"
+            }
+          },
+          {
+            "id": "fact|rel:visit:A5.0@18:S:P0:P5",
+            "kind": "fact",
+            "key": "rel:visit:A5.0@18:S:P0:P5",
+            "value": {
+              "id": "visit:A5.0@18:S:P0:P5",
+              "type": "visit",
+              "a": "A5.0@18",
+              "b": "S:P0:P5",
+              "value": 1,
+              "since": 19
+            },
+            "ref": {
+              "origin": "E848"
+            }
+          },
+          {
+            "id": "fact|rel:inheritedVow:A5.0@18:S:P0:P5",
+            "kind": "fact",
+            "key": "rel:inheritedVow:A5.0@18:S:P0:P5",
+            "value": {
+              "id": "inheritedVow:A5.0@18:S:P0:P5",
+              "type": "inheritedVow",
+              "a": "A5.0@18",
+              "b": "S:P0:P5",
+              "value": 1,
+              "since": 24
+            },
+            "ref": {
+              "origin": "E1145"
+            }
+          },
+          {
+            "id": "account|memory:A5.0@18|E705",
+            "kind": "account",
+            "key": "memory:A5.0@18|E705",
+            "value": {
+              "holder": "A5.0@18",
+              "occurrence": "E705",
+              "interpretation": "protection",
+              "generation": 1,
+              "source": "E709",
+              "learnedAt": 24,
+              "teacher": "A5.0"
+            },
+            "ref": {
+              "origin": "E1145"
+            }
+          },
+          {
+            "id": "testimony|testimony:A5.0@18|A0.1|E705",
+            "kind": "testimony",
+            "key": "testimony:A5.0@18|A0.1|E705",
+            "value": {
+              "holder": "A5.0@18",
+              "originalSpeaker": "A0.1",
+              "teacher": "A5.0",
+              "occurrence": "E705",
+              "interpretation": "exclusion",
+              "hops": 1,
+              "learnedAt": 24,
+              "source": "E1149"
+            },
+            "ref": {
+              "origin": "E1150"
+            }
+          }
+        ],
+        "coverage": {
+          "salientEvents": 0,
+          "includedEvents": 0,
+          "omittedEvents": 0
+        },
+        "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+      },
+      "verification": {
+        "ok": true,
+        "claims": 10
+      }
+    },
+    {
+      "tick": 60,
+      "packet": {
+        "schema": "mythogenesis-dossier/v0",
+        "world": "c2cd2239",
+        "version": "0.9.0",
+        "query": {
+          "id": "A5.0@18@54",
+          "mode": "actor",
+          "genre": "neutral",
+          "limit": 12
+        },
+        "roles": {
+          "A5.0@18": {
+            "type": "person",
+            "label": "person A5.0@18"
+          },
+          "A5.0@18@54": {
+            "type": "person",
+            "label": "person A5.0@18@54"
+          },
+          "P5": {
+            "type": "place",
+            "label": "settlement P5"
+          },
+          "S:P0:P5": {
+            "type": "site",
+            "label": "passage S:P0:P5"
+          }
+        },
+        "claims": [
+          {
+            "id": "fact|entity:A5.0@18@54",
+            "kind": "fact",
+            "key": "entity:A5.0@18@54",
+            "value": {
+              "id": "A5.0@18@54",
+              "type": "person"
+            },
+            "ref": {
+              "origin": "E2697"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0@18@54:born",
+            "kind": "fact",
+            "key": "attr:A5.0@18@54:born",
+            "value": 54,
+            "ref": {
+              "origin": "E2697"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0@18@54:alive",
+            "kind": "fact",
+            "key": "attr:A5.0@18@54:alive",
+            "value": true,
+            "ref": {
+              "origin": "E2697"
+            }
+          },
+          {
+            "id": "fact|attr:A5.0@18@54:goal",
+            "kind": "fact",
+            "key": "attr:A5.0@18@54:goal",
+            "value": "security",
+            "ref": {
+              "origin": "E2697"
+            }
+          },
+          {
+            "id": "fact|rel:parent:A5.0@18:A5.0@18@54",
+            "kind": "fact",
+            "key": "rel:parent:A5.0@18:A5.0@18@54",
+            "value": {
+              "id": "parent:A5.0@18:A5.0@18@54",
+              "type": "parent",
+              "a": "A5.0@18",
+              "b": "A5.0@18@54",
+              "value": 1,
+              "since": 54
+            },
+            "ref": {
+              "origin": "E2697"
+            }
+          },
+          {
+            "id": "fact|rel:resides:A5.0@18@54:P5",
+            "kind": "fact",
+            "key": "rel:resides:A5.0@18@54:P5",
+            "value": {
+              "id": "resides:A5.0@18@54:P5",
+              "type": "resides",
+              "a": "A5.0@18@54",
+              "b": "P5",
+              "value": 1,
+              "since": 54
+            },
+            "ref": {
+              "origin": "E2697"
+            }
+          },
+          {
+            "id": "fact|rel:inheritedVow:A5.0@18@54:S:P0:P5",
+            "kind": "fact",
+            "key": "rel:inheritedVow:A5.0@18@54:S:P0:P5",
+            "value": {
+              "id": "inheritedVow:A5.0@18@54:S:P0:P5",
+              "type": "inheritedVow",
+              "a": "A5.0@18@54",
+              "b": "S:P0:P5",
+              "value": 1,
+              "since": 60
+            },
+            "ref": {
+              "origin": "E3056"
+            }
+          },
+          {
+            "id": "account|memory:A5.0@18@54|E705",
+            "kind": "account",
+            "key": "memory:A5.0@18@54|E705",
+            "value": {
+              "holder": "A5.0@18@54",
+              "occurrence": "E705",
+              "interpretation": "protection",
+              "generation": 2,
+              "source": "E1145",
+              "learnedAt": 60,
+              "teacher": "A5.0@18"
+            },
+            "ref": {
+              "origin": "E3056"
+            }
+          },
+          {
+            "id": "belief|belief:A5.0@18@54:P1:unrest",
+            "kind": "belief",
+            "key": "belief:A5.0@18@54:P1:unrest",
+            "value": {
+              "holder": "A5.0@18@54",
+              "subject": "P1",
+              "key": "unrest",
+              "value": 0,
+              "tick": 56,
+              "observedAt": 1,
+              "source": "E2816",
+              "reportedBy": "A5.0@18"
+            },
+            "ref": {
+              "origin": "E2816"
+            }
+          }
+        ],
+        "coverage": {
+          "salientEvents": 0,
+          "includedEvents": 0,
+          "omittedEvents": 0
+        },
+        "interpretationBoundary": "Accounts are recorded perspectives, not facts. Genre labels are noncanonical glosses; physical design and invented narrative are outside this packet."
+      },
+      "verification": {
+        "ok": true,
+        "claims": 9
+      }
+    }
+  ],
+  "intervention": {
+    "i": {
+      "mode": "historical",
+      "action": "reopen",
+      "a": "S:P0:P5",
+      "tick": 24
+    },
+    "manifest": {
+      "schema": "mythogenesis-world/v0",
+      "version": "0.9.0",
+      "config": {
+        "seed": 52,
+        "places": 8,
+        "ticks": 160
+      },
+      "parent": {
+        "digest": "a2ff6897",
+        "tick": 24,
+        "intervention": {
+          "mode": "historical",
+          "action": "reopen",
+          "a": "S:P0:P5",
+          "tick": 24
+        }
+      }
+    },
+    "baseSite": {
+      "id": "S:P0:P5",
+      "type": "site",
+      "attrs": {
+        "mode": "restricted",
+        "traffic": 31,
+        "incidents": 145,
+        "rites": 4,
+        "lastTransfer": -100
+      }
+    },
+    "branchSite": {
+      "id": "S:P0:P5",
+      "type": "site",
+      "attrs": {
+        "mode": "restricted",
+        "traffic": 42,
+        "incidents": 142,
+        "rites": 4,
+        "lastTransfer": -100
+      }
+    },
+    "baseP0": {
+      "id": "P0",
+      "type": "place",
+      "attrs": {
+        "pop": 18,
+        "capacity": 12,
+        "food": 0,
+        "unrest": 1029,
+        "hunger": 8,
+        "material": 235,
+        "materialCapacity": 2,
+        "infrastructure": 3
+      }
+    },
+    "branchP0": {
+      "id": "P0",
+      "type": "place",
+      "attrs": {
+        "pop": 18,
+        "capacity": 12,
+        "food": 0,
+        "unrest": 999,
+        "hunger": 8,
+        "material": 233,
+        "materialCapacity": 2,
+        "infrastructure": 3
+      }
+    },
+    "policyEvents": [
+      {
+        "id": "E657",
+        "tick": 15,
+        "rule": "sitePolicy",
+        "args": {
+          "a": "I5",
+          "b": "S:P0:P5"
+        },
+        "causes": [
+          "E235",
+          "E237",
+          "E644"
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "S:P0:P5",
+            "key": "mode",
+            "value": "restricted"
+          }
+        ]
+      },
+      {
+        "id": "E1158",
+        "tick": 24,
+        "rule": "siteReopen",
+        "args": {
+          "a": "S:P0:P5"
+        },
+        "causes": [
+          "E657"
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "S:P0:P5",
+            "key": "mode",
+            "value": "open"
+          }
+        ]
+      },
+      {
+        "id": "E1318",
+        "tick": 27,
+        "rule": "sitePolicy",
+        "args": {
+          "a": "I5",
+          "b": "S:P0:P5"
+        },
+        "causes": [
+          "E1158",
+          "E235",
+          "E237",
+          "E644"
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "S:P0:P5",
+            "key": "mode",
+            "value": "restricted"
+          }
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "No full semantic integration of Commons lineage yet.",
+    "At tick 160 all 21 sampled person entities are dead; aggregate population persists. Person demographic continuity missing.",
+    "No causal claim that restriction alone causes scarcity; branch descriptive.",
+    "Actor packets are scoped projections, not security enforcement.",
+    "No new encounter or narrative declared canonical."
+  ]
+}
