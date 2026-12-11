@@ -18,7 +18,7 @@ export function resolveTrust(accounts,t,ttl,prior,lookup,exclude){
 }
 export function trustRegistry(input){
  const m=JSON.parse(JSON.stringify(input)),p=m.epistemic,u=m.trust,policy=m.adjudication.policy,fail=x=>{throw Error("trust "+x)};
- if(!["lineage","trust"].includes(policy))fail("policy");for(const k of ["prior","calibrationLag","correlationWindow","campaignPeriod"])if(!Number.isSafeInteger(u[k])||u[k]<1)fail(k);if(u.calibrationLag>p.ttl||u.campaignPeriod%p.period!==0)fail("window");
+ if(!["lineage","frozen","trust"].includes(policy))fail("policy");for(const k of ["prior","calibrationLag","correlationWindow","campaignPeriod"])if(!Number.isSafeInteger(u[k])||u[k]<1)fail(k);if(u.calibrationLag>p.ttl||u.campaignPeriod%p.period!==0)fail("window");
  const r=lineageRegistry({...m,adjudication:{...m.adjudication,policy:"lineage"}});
  const g=r.genesis.graph;r.genesis.graph=cfg=>({...g(cfg),reliabilities:{},calibrations:{},calibrationWindows:{},campaigns:{}});
  const incoming=(s,a)=>Object.values(s.relations).find(x=>x.type==="conduit"&&x.b===a),accounts=(s,a)=>Object.entries(s.accounts).filter(([id,k])=>k.holder===a&&!k.forgotten);
@@ -31,7 +31,7 @@ export function trustRegistry(input){
  save(c,{holder:a,supplier:b,kind:"reported",source:a,observed:tick,learned:tick,status:actual?"unavailable":"known"});return {status:"false-at-emission"};};
  r.rules["know.decide"]=c=>{const {s,a,tick,attr,require,get,set,put,del}=c;require(s.entities[a]?.type==="habitat"&&attr(a,"active")===1,"inactive");const old=incoming(s,a);if(old){get("conduit",old.a,a);require(tick-old.since>=m.economics.minTenure&&attr(old.a,"energy")===0,"current supply");}
  const rows=accounts(s,a).map(([id,k])=>[id,c.read("account:"+id,k)]),lookup=source=>c.read("reliability:"+a+":"+source,s.reliabilities[a+":"+source]??null);
- const decision=policy==="trust"?resolveTrust(rows,tick,p.ttl,u.prior,lookup,old?.a):resolveLineage(rows,tick,p.ttl,"lineage",old?.a),b=decision.selected;require(b,"no available claim");
+ const decision=policy!=="lineage"?resolveTrust(rows,tick,p.ttl,u.prior,policy==="frozen"?()=>null:lookup,old?.a):resolveLineage(rows,tick,p.ttl,"lineage",old?.a),b=decision.selected;require(b,"no available claim");
  // Only after selection is the candidate's actual stock inspected.
  const stock=attr(b,"energy"),cost=m.morphogenesis.rewireCost,ok=stock>=cost;
  const feedback=[];for(const [id,k] of evidenceRepresentatives(rows,tick,u.calibrationLag,old?.a).filter(x=>x[1].supplier===b)){
