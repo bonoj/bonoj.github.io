@@ -28,3 +28,34 @@ export function createInterpreter({rules,assertState,prepare=x=>x,clone=x=>JSON.
 export function orderContributions(items){const map=new Map();for(const x of items){if(!x.id||map.has(x.id)||typeof x.run!=="function")throw Error("invalid or duplicate contribution "+x.id);map.set(x.id,x);}for(const x of items)for(const d of x.after??[])if(!map.has(d))throw Error("missing dependency "+d);const done=new Set(),out=[];while(out.length<items.length){const ready=[...map.values()].filter(x=>!done.has(x.id)&&(x.after??[]).every(d=>done.has(d))).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);if(!ready.length)throw Error("cyclic contributions");const x=ready[0];out.push(x);done.add(x.id);}return Object.freeze(out);}
 export function composeConstraints(items){const ordered=orderContributions(items);return state=>{for(const x of ordered)x.run(state);return true;};}
 export function composeSchedule(items){const ordered=orderContributions(items);return context=>{for(const x of ordered)x.run(context);};}
+
+// World lifecycle: domain supplies genesis, scheduler context, fingerprint and intervention translation.
+export function createWorldCompiler({version:VERSION,schema="mythogenesis-world/v0",genesis:makeGenesis,transition,assertState,schedule,prepareSchedule=()=>({}),fingerprint,genesisIntervention,historicalIntervention,defaultTicks=100,maxTicks=300}){
+ const clone=x=>JSON.parse(JSON.stringify(x)),canon=x=>JSON.stringify(x,function(k,v){return v&&typeof v==="object"&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v});
+  function hash(x){let h=2166136261;for(const c of typeof x==="string"?x:canon(x)){h=Math.imul(h^c.charCodeAt(0),16777619)}return (h>>>0).toString(16).padStart(8,"0")}
+ const horizon=config=>config.ticks??defaultTicks;
+ const genesis=config=>{const g=makeGenesis(config);assertState(g);return g;};
+ function simulate(config,initial,prior=[],start=1){
+  let state=clone(initial),events=clone(prior),rejected={};const seed=config.seed??1,end=horizon(config);if(!Number.isInteger(end)||end<1||end>maxTicks)throw Error("ticks");
+   const run=(rule,args,tick)=>{const p={id:`E${events.length+1}`,tick,rule,args};try{const r=transition(state,p);state=r.state;events.push(r.event);return true}catch(e){if(e.name!=="Inapplicable")throw e;rejected[rule]=(rejected[rule]??0)+1;return false}};
+  const extra=prepareSchedule(config,state);
+  for(let t=start;t<=end;t++)schedule({...extra,config,seed,t,state:()=>state,events:()=>events,run:(rule,args,tick=t)=>run(rule,args,tick)});
+  return {state,events,rejected};
+ }
+  const counts=s=>Object.values(s.relations).reduce((a,r)=>(a[r.type]=(a[r.type]??0)+1,a),{});
+ function bundle(config,g,state,events,parent=null,rejected={}){const manifest={schema,version:VERSION,config,parent};const core={manifest,genesis:g,events,snapshot:state};const relations=counts(state),rules=events.reduce((a,e)=>(a[e.rule]=(a[e.rule]??0)+1,a),{});return {...core,digest:hash(core),diagnostics:{rejected,entities:Object.keys(state.entities).length,relations,events:events.length,fingerprint:hash(fingerprint?fingerprint(state,events,{relations,rules}):{relations,rules})}}}
+  function generate(config={}){const g=genesis(config),r=simulate(config,g);return bundle(config,g,r.state,r.events,null,r.rejected)}
+  function replay(w){let s=clone(w.genesis);assertState(s);for(let i=0;i<w.events.length;i++){const e=w.events[i];if(e.id!==`E${i+1}`)throw Error("event identity");const r=transition(s,e);if(canon(r.event)!==canon(e))throw Error("ledger mismatch "+e.id);s=r.state}return s}
+  function validate(w){try{if(w.manifest.version!==VERSION)throw Error("ruleset version mismatch");const s=replay(w);if(canon(s)!==canon(w.snapshot))throw Error("snapshot mismatch");const {manifest,genesis,events,snapshot}=w;if(hash({manifest,genesis,events,snapshot})!==w.digest)throw Error("digest mismatch");return {ok:true}}catch(e){return {ok:false,error:e.message}}}
+ function branch(w,i){
+  if(w.manifest.version!==VERSION)throw Error("ruleset version mismatch");
+  if(i.mode==="genesis"){if(!genesisIntervention)throw Error("genesis intervention unsupported");const cfg=genesisIntervention(w,i),g=genesis(cfg),r=simulate(cfg,g);return bundle(cfg,g,r.state,r.events,{digest:w.digest,intervention:i},r.rejected);}
+  if(i.mode!=="historical")throw Error("mode");
+  if(!Number.isInteger(i.tick)||i.tick<1||i.tick>=horizon(w.manifest.config))throw Error("fork tick");
+  if(!historicalIntervention)throw Error("historical intervention unsupported");
+  const prefix=w.events.filter(e=>e.tick<=i.tick),s=replay({...w,events:prefix}),proposal=historicalIntervention(w,i,s);
+  const r=transition(s,{id:`E${prefix.length+1}`,tick:i.tick,rule:proposal.rule,args:proposal.args}),z=simulate(w.manifest.config,r.state,[...prefix,r.event],i.tick+1);
+  return bundle(w.manifest.config,w.genesis,z.state,z.events,{digest:w.digest,tick:i.tick,intervention:i},z.rejected);
+ }
+ return {generate,replay,validate,branch,genesis,canon,hash,transition};
+}
