@@ -59,3 +59,27 @@ export function createWorldCompiler({version:VERSION,schema="mythogenesis-world/
  }
  return {generate,replay,validate,branch,genesis,canon,hash,transition};
 }
+
+// Read-only inspection of the binary relational substrate. Domain selectors return record arrays.
+export function createInspection({canon=x=>JSON.stringify(x,function(k,v){return v&&typeof v==="object"&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v}),queryPacks=[],tables}={}){
+ const copy=x=>JSON.parse(JSON.stringify(x));
+ const selectors=composePacks(...queryPacks),reserved=new Set(["why","neighbors","timeline","significance"]);
+ for(const k of Object.keys(selectors))if(reserved.has(k))throw Error("reserved selector "+k);
+  function query(w,q){const s=w.snapshot,limit=Math.min(200,Math.max(1,q.limit??30));let records=[];if(q.type==="why"){const by=new Map(w.events.map(e=>[e.id,e]));let todo=[s.origins[q.key]??q.key],seen=new Set();while(todo.length&&records.length<limit){const id=todo.shift();if(seen.has(id))continue;seen.add(id);const e=by.get(id);if(e){records.push(e);todo.push(...e.causes)}}return {records,truncated:todo.length>0}}if(q.type==="neighbors")records=Object.values(s.relations).filter(r=>r.a===q.id||r.b===q.id);else if(q.type==="timeline")records=w.events.filter(e=>Object.values(e.args).includes(q.id));else if(q.type==="significance"){const entity=s.entities[q.id];if(!entity)throw Error("unknown entity");const relations=Object.values(s.relations).filter(r=>r.a===q.id||r.b===q.id),history=w.events.filter(e=>Object.values(e.args).includes(q.id)||e.effects.some(x=>x.entity?.id===q.id));return {entity,relations,history:history.slice(q.offset??0,(q.offset??0)+limit).map(e=>({id:e.id,tick:e.tick,rule:e.rule,args:e.args,causes:e.causes,effects:e.effects})),total:history.length};}else if(Object.hasOwn(selectors,q.type))records=selectors[q.type](w,q);else throw Error("selector");return {records:records.slice(q.offset??0,(q.offset??0)+limit),total:records.length}}
+ function diff(a,b){const delta=(x,y)=>({added:Object.keys(y).filter(k=>!(k in x)),removed:Object.keys(x).filter(k=>!(k in y)),changed:Object.keys(x).filter(k=>k in y&&canon(x[k])!==canon(y[k]))});const keys=tables??[...new Set([...Object.keys(a.snapshot),...Object.keys(b.snapshot)])].filter(k=>k!=="origins"&&[a.snapshot[k],b.snapshot[k]].every(v=>v===undefined||v!==null&&typeof v==="object"&&!Array.isArray(v))).sort();return Object.fromEntries(keys.map(k=>[k,delta(a.snapshot[k]??{},b.snapshot[k]??{})]));}
+ // Richer evidence packet is separate from legacy selectors. Exact identity matching, not text entailment.
+ function packet(w,{id,limit=24}){
+  if(!Number.isInteger(limit)||limit<1||limit>100)throw Error("limit");
+  const s=w.snapshot,root=s.entities[id];if(!root)throw Error("unknown entity");
+  const allLinks=Object.values(s.relations).filter(r=>r.a===id||r.b===id),links=allLinks.slice(0,limit),relIds=new Set(allLinks.map(r=>r.id)),attrs=Object.entries(root.attrs),claims=[];
+  const fact=(key,value)=>claims.push({key,value:copy(value),origin:s.origins[key]??null});
+  fact("entity:"+id,{id,type:root.type});for(const [k,v] of attrs.slice(0,limit))fact("attr:"+id+":"+k,v);for(const r of links)fact("rel:"+r.id,r);
+  const relevant=e=>Object.values(e.args).includes(id)||e.effects.some(x=>x.entity===id||x.entity?.id===id||(["relation","removeRelation"].includes(x.op)&&relIds.has(x.id)));
+  const history=w.events.filter(relevant),selected=history.slice(-limit);
+  const eventMap=new Map(w.events.map(e=>[e.id,e])),refs=[...new Set([...claims.map(c=>c.origin),...selected.map(e=>e.id)].filter(x=>x&&x!=="genesis"))];
+  const ancestry=[],seen=new Set();let todo=refs.slice();while(todo.length&&ancestry.length<limit){const k=todo.shift();if(seen.has(k))continue;seen.add(k);const e=eventMap.get(k);if(e){ancestry.push(copy(e));todo.push(...e.causes);}}
+  return {schema:"mythogenesis-inspection/v0",world:w.digest,version:w.manifest.version,query:{id,limit},claims,history:copy(selected),ancestry,coverage:{attributes:attrs.length,relations:allLinks.length,history:history.length,includedAttributes:Math.min(attrs.length,limit),includedRelations:links.length,includedHistory:selected.length,ancestryTruncated:todo.length>0},boundary:"Canonical omniscient facts; no actor knowledge, genre realization or textual entailment. Ancestry is bounded; origin references may be outside included events."};
+ }
+ function verifyPacket(w,p){try{if(canon(packet(w,p.query))!==canon(p))throw Error("packet mismatch");const ids=new Set(w.events.map(e=>e.id));for(const c of p.claims)if(c.origin!=="genesis"&&!ids.has(c.origin))throw Error("unresolved origin "+c.key);return {ok:true,claims:p.claims.length};}catch(e){return {ok:false,error:e.message};}}
+ return {query,diff,packet,verifyPacket};
+}
