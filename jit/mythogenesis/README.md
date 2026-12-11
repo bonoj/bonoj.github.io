@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0016: [substrate](src/substrate.mjs), [civilization contributions](src/packs.mjs), [engine](src/engine.mjs). 14 constraint contributions, 18 ordered scheduling phases, 24/24 exact matched histories; second independent seeded domain demonstrates replay and registration-order independence. [Evidence](evidence/M0016.json). Next: M0017 — extract generic world generation, replay and branching orchestration from civilization-specific genesis, scheduler inputs and query projections; exercise a full independently generated non-civilization world bundle through the same API with exact baseline regression.
+M0017: [world compiler](src/substrate.mjs), [civilization adapter](src/engine.mjs). Generic generation, replay, validation and branching; 24/24 exact civilization histories and five exact branch comparisons; independent watershed domain 12 base worlds and 24 valid branches. [Evidence](evidence/M0017.json). Next: M0018 — extract vocabulary-independent inspection and comparison (entity neighborhoods, provenance, history and snapshot deltas), compose domain-specific query contributions, and test model-facing packets across domains; preserve exact canonical output and existing selector contracts.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -34,3 +34,5 @@ M0014: query `{"type":"petitions","site":"S:P1:P2"}`, `{"type":"charters"}` or `
 M0015: `node test/substrate.mjs` for cross-domain composition fixture; native module invocation not tested.
 
 M0016: `node test/composition.mjs` exercises dependency composition and independent generated archive histories; native Node invocation not verified.
+
+M0017: `node test/compiler.mjs` exercises the shared world compiler in an independent domain; native Node invocation not verified.
