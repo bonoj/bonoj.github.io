@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0037: [endogenous epistemic contracts](src/contracts.mjs), [Contract Commons](domains/contract-commons.json), [evidence](evidence/M0037.json). 45 validated histories, 1,583 checks, 114 actor packets. Heterogeneous quotes, reverse-service credit cancellation and partial expiry refunds observed; controlled displacement/full-refund fixtures remain outstanding. Next: M0038 — persistence of obligation: complete controlled full-refund and positive foregone-action fixtures, introduce contract-specific closure and default semantics for retired or disconnected actors, distinguish fulfilled reciprocal obligations from stranded credit, and compare debt settlement, forgiveness and succession under matched disruptions. Preserve actor-local provenance, conservation, deterministic replay and prior specimens.
+M0038: [persistence of obligation](src/obligations.mjs), [Obligation Commons](domains/obligation-commons.json), [evidence](evidence/M0038.json). 48 validated histories, 198 checks, 356 actor packets, seven atomic fixtures. Settlement and forgiveness clear disconnected credit; succession verified in controlled fixtures only. Next: M0039 — relational institutions: separate durable obligations from individual holders through explicit institutional identity, membership, authorized representation, and a conserved common estate. Compare bilateral closure with pooled settlement under matched participant loss; implement estate succession and voluntary accession/exit with auditable authorization. Avoid assuming institutional permanence or collective benefit; preserve actor-local provenance, deterministic replay and prior specimens.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -76,3 +76,5 @@ M0035: `node test/labor.mjs` audits paid requests, service provenance, recipient
 M0036: `node test/reciprocal.mjs` audits utility, escrow and local responsiveness. Native Node invocation not verified.
 
 M0037: `node test/contracts.mjs` audits offers, acceptance, bilateral credits and escrow. Native Node invocation not verified.
+
+M0038: `node test/obligations.mjs` audits closure, estate redemption and obligation resolution. Native Node invocation not verified.
