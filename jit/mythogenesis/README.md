@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0023: [relationship economics](src/relationship-policy.mjs), [Enduring Commons](domains/enduring-commons.json), [evidence](evidence/M0023.json). 38 vs 201 rewires, longer-lived surviving links, but weaker post-cut connectivity; four-tick maintenance collapses. 12 matched seeds, 24 branches, prior audit exact. Next: M0024 — distinguish relationship persistence from robustness: factorially isolate maintenance cadence, switching hysteresis and visibility; add bounded repair/discovery that can restore connectivity after information loss, with explicit costs and provenance, matched perturbations and held-out seeds. Measure survival, recovery, propagation and energy budgets rather than optimizing churn alone. Preserve headless boundary and earlier worlds.
+M0024: [paid discovery](src/discovery.mjs), [Rediscovery Commons](domains/rediscovery-commons.json), [evidence](evidence/M0024.json). 108 base worlds and 108 matched branches; post-cut 83 vs 48 surviving links with discovery; exact energy balance, prior audit exact. Next: M0025 — epistemic topology: separate actual relationships from remembered, reported and discoverable relationships; factor search from retirement grace, charge bounded failed exploration, and test incomplete/stale knowledge and information loss with genuinely diversified graph ensembles. Preserve deterministic replay and explicit provenance; no frontend or new governance.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -48,3 +48,5 @@ M0021: `node test/graph.mjs` exercises graph composition; native Node invocation
 M0022: `node test/morphogenesis.mjs` exercises adaptive topology and stress controls; native Node invocation not verified.
 
 M0023: `node test/economics.mjs` exercises the matched policy audit; native Node invocation not verified.
+
+M0024: `node test/discovery.mjs` executes the factorial, provenance and energy audit; native Node invocation not verified.
