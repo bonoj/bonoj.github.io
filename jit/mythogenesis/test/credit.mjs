@@ -42,7 +42,7 @@ export function creditAudit(bindUniverse,creditRegistry,creditPacket,verifyCredi
  if(!e){contrasts.push({seed,policy,censored:true,reason:"no complete post-shift inquiry window"});continue;}
  const a=e.decision.actor,target=e.decision.selected,due=e.tick+2*v.delayHorizon,arms={observed:shift};
  for(const treatment of ["blind","skip"]){const x=c.branch(shift,{mode:"historical",action:"credit",tick:e.tick-1,a,target,treatment});assert(c.validate(x).ok,"counterfactual replay");branches++;
- const z=x.events.find(z=>z.tick===e.tick&&z.decision?.actor===a&&z.decision?.action);assert(z?.decision.outcome==="withheld"&&c.canon(z.decision.actionPlan)===c.canon(e.decision.actionPlan),"same intended action");
+ const z=x.events.find(z=>z.tick===e.tick&&z.decision?.actor===a&&["inquiry.sample","know.decide","inquiry.abstain"].includes(z.rule));assert(z?.decision.outcome==="withheld"&&c.canon(z.decision.actionPlan)===c.canon(e.decision.actionPlan),"same intended action");
  const before=c.replay({...shift,events:shift.events.slice(0,shift.events.indexOf(e))}),alt=c.replay({...x,events:x.events.slice(0,x.events.indexOf(z))});assert(c.canon(physical(before))===c.canon(physical(alt)),"matched pre-action physical state");
  assert(z.decision.cost===(treatment==="blind"?v.cost:0)&&!z.effects.some(y=>["account","verification","valuation","feedbackHistory","pendingValue"].includes(y.op)),"withhold observation and calibration");
  const after=c.replay({...shift,events:shift.events.slice(0,shift.events.indexOf(e)+1)}),altAfter=c.replay({...x,events:x.events.slice(0,x.events.indexOf(z)+1)});if(treatment==="skip")altAfter.entities[a].attrs.energy-=v.cost;assert(c.canon(physical(after))===c.canon(physical(altAfter)),"isolated immediate cost");
