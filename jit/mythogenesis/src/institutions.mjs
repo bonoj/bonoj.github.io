@@ -1,1 +1,30 @@
-export {};
+export function institutionRegistry(m){
+ const r={identity:m.implementationSet,genesis:{},rules:{},constraints:{},phases:{},interventions:{}};
+ const alive=(c,a)=>c.s.entities[a]?.type==="person"&&c.attr(a,"active")===1;
+ const org=(c,i)=>c.s.entities[i]?.type==="institution"&&c.attr(i,"open")===1;
+ const member=(c,a,i)=>c.get("member",a,i);
+ const auth=(c,a,i)=>alive(c,a)&&org(c,i)&&member(c,a,i)&&c.get("represents",a,i);
+ const positive=(c,n)=>c.require(Number.isInteger(n)&&n>0,"positive units");
+ const transfer=(c,a,b,n)=>{positive(c,n);const x=c.attr(a,"energy"),y=c.attr(b,"energy");c.require(a!==b&&x>=n&&y+n<=c.attr(b,"capacity"),"funding/capacity");c.set(a,"energy",x-n);c.set(b,"energy",y+n);};
+ const claim=(c,id)=>c.read("claim:"+id,c.s.claims[id]??null);
+ r.genesis.graph=cfg=>{const entities={},origins={};for(const [id,energy] of [["A",6+(cfg.seed??0)%3],["B",4],["C",1],["D",2]]){entities[id]={id,type:"person",attrs:{active:1,energy,capacity:20}};origins["entity:"+id]="genesis";for(const k of Object.keys(entities[id].attrs))origins["attr:"+id+":"+k]="genesis";}return {tick:0,entities,relations:{},origins,claims:{},offers:{},inheritance:{}};};
+ const rules={
+ found:c=>{c.require(alive(c,c.a)&&!c.s.entities[c.b],"found");c.create(c.b,"institution",{open:1,energy:0,capacity:40});c.put("member",c.a,c.b);c.put("represents",c.a,c.b);},
+ offer:c=>{const {a,b}=c,i=c.proposal.args.institution;c.require(auth(c,a,i)&&alive(c,b)&&!member(c,b,i),"invite");c.record("offers","offer",i+":"+b,{institution:i,invitee:b,issuer:a,status:"open"});},
+ join:c=>{const {a,b}=c,k=b+":"+a,o=c.read("offer:"+k,c.s.offers[k]??null);c.require(alive(c,a)&&org(c,b)&&o?.status==="open"&&auth(c,o.issuer,b)&&!member(c,a,b),"no valid offer");c.put("member",a,b);c.record("offers","offer",k,{...o,status:"accepted"});},
+ delegate:c=>{const {a,b}=c,i=c.proposal.args.institution;c.require(auth(c,a,i)&&alive(c,b)&&member(c,b,i)&&!c.get("represents",b,i),"no delegation");c.put("represents",b,i);},
+ exit:c=>{c.require(alive(c,c.a)&&member(c,c.a,c.b),"not member");if(c.get("represents",c.a,c.b))c.del("represents",c.a,c.b);c.del("member",c.a,c.b);},
+ contribute:c=>{c.require(alive(c,c.a)&&org(c,c.b)&&member(c,c.a,c.b),"not member");transfer(c,c.a,c.b,c.n);},
+ assume:c=>{const {a,b,n}=c,i=c.proposal.args.institution;positive(c,n);c.require(alive(c,a)&&alive(c,b)&&a!==b,"parties");if(i)c.require(auth(c,a,i)&&c.attr(i,"energy")>=n,"unfunded authorization");c.record("claims","claim",c.id,{debtor:i??a,creditor:b,signer:a,amount:n,remaining:n,accepted:false,origin:c.id});},
+ accept:c=>{const q=claim(c,c.proposal.args.claim);c.require(q&&!q.accepted&&q.creditor===c.a&&alive(c,c.a),"acceptance");c.record("claims","claim",q.origin,{...q,accepted:true});},
+ settle:c=>{const q=claim(c,c.proposal.args.claim);c.require(q?.accepted&&q.remaining>0&&alive(c,q.creditor),"not payable");const d=q.debtor;c.require(c.s.entities[d]?.type==="institution"?auth(c,c.a,d):c.a===d&&alive(c,d),"unauthorized payment");const n=Math.min(q.remaining,c.attr(d,"energy"),c.attr(q.creditor,"capacity")-c.attr(q.creditor,"energy"));transfer(c,d,q.creditor,n);c.record("claims","claim",q.origin,{...q,remaining:q.remaining-n});return {claim:q.origin,amount:n,debtor:d,creditor:q.creditor,representative:c.a};},
+ designate:c=>{c.require(alive(c,c.a)&&org(c,c.b)&&member(c,c.a,c.b),"not member");c.record("inheritance","inheritance",c.a,{beneficiary:c.b,origin:c.id});},
+ loss:c=>{c.require(alive(c,c.a),"already lost");const a=c.a;for(const x of Object.values(c.s.relations).filter(x=>x.a===a))c.del(x.type,x.a,x.b);c.set(a,"active",0);const i=c.read("inheritance:"+a,c.s.inheritance[a]??null);if(i&&org(c,i.beneficiary)){const n=Math.min(c.attr(a,"energy"),c.attr(i.beneficiary,"capacity")-c.attr(i.beneficiary,"energy"));if(n)transfer(c,a,i.beneficiary,n);}return {lost:a,beneficiary:i?.beneficiary??null};},
+ close:c=>{c.require(auth(c,c.a,c.b)&&c.attr(c.b,"energy")===0&&!Object.values(c.s.claims).some(q=>q.debtor===c.b&&q.remaining>0),"estate or obligations remain");for(const x of Object.values(c.s.relations).filter(x=>x.b===c.b))c.del(x.type,x.a,x.b);c.set(c.b,"open",0);}
+ };for(const [k,v] of Object.entries(rules))r.rules["institution."+k]=v;
+ r.constraints.bounds=s=>{for(const e of Object.values(s.entities)){const a=e.attrs;if(!Number.isInteger(a.energy)||a.energy<0||a.energy>a.capacity||![0,1].includes(a.active??a.open))throw Error("estate bounds");}for(const x of Object.values(s.relations)){if(!s.entities[x.a].attrs.active||!s.entities[x.b].attrs.open)throw Error("inactive relation");if(x.type==="represents"&&!s.relations["member:"+x.a+":"+x.b])throw Error("authority without membership");}for(const q of Object.values(s.claims))if(!s.entities[q.debtor]||!s.entities[q.creditor]||!Number.isInteger(q.remaining)||q.remaining<0||q.remaining>q.amount)throw Error("claim bounds");};
+ r.phases.history=c=>{const run=(k,args)=>c.run("institution."+k,args),t=c.t;if(t===1){run("found",{a:"A",b:"I"});run("offer",{a:"A",b:"B",institution:"I"});run("join",{a:"B",b:"I"});run("delegate",{a:"A",b:"B",institution:"I"});run("contribute",{a:"A",b:"I",n:3});run("contribute",{a:"B",b:"I",n:1});}if(t===2){run("assume",{a:"A",b:"C",n:3,...(c.config.pooled?{institution:"I"}:{})});const q=Object.values(c.state().claims)[0];if(q)run("accept",{a:"C",claim:q.origin});}if(t===3)run("designate",{a:"A",b:"I"});if(t===5){const q=Object.values(c.state().claims)[0];if(q){const a=c.config.pooled?"B":"A";if(!run("settle",{a,claim:q.origin})&&c.config.fallback&&c.config.pooled)run("settle",{a:"A",claim:q.origin});}}if(t===6)run("exit",{a:"B",b:"I"});};
+ r.interventions.loss=(w,i)=>({a:i.a});return r;
+}
+export function institutionPacket(w,a){const s=w.snapshot;return {actor:a,claims:Object.values(s.claims).filter(q=>q.creditor===a||q.debtor===a||q.signer===a),relations:Object.values(s.relations).filter(x=>x.a===a||x.b===a),inheritance:s.inheritance[a]??null};}
+export function verifyInstitutionPacket(w,p){return JSON.stringify(institutionPacket(w,p.actor))===JSON.stringify(p);}
