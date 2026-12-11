@@ -1,1 +1,642 @@
-{}
+{
+  "schema": "mythogenesis-domain/v0",
+  "id": "credence-commons",
+  "version": "1",
+  "implementationSet": "contact-calibrated-trust/1",
+  "description": "Actor-local predictive reliability, origin and time-correlated evidence discount, and persistent false-at-emission testimony.",
+  "types": [
+    {
+      "id": "generator",
+      "attributes": {
+        "energy": "integer",
+        "rate": "integer",
+        "capacity": "integer"
+      }
+    },
+    {
+      "id": "relay",
+      "attributes": {
+        "energy": "integer",
+        "capacity": "integer",
+        "records": "integer",
+        "rate": "integer"
+      }
+    },
+    {
+      "id": "habitat",
+      "attributes": {
+        "energy": "integer",
+        "capacity": "integer",
+        "cultures": "integer",
+        "active": "integer"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "feed",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "generator"
+        },
+        {
+          "name": "receiver",
+          "type": "relay"
+        }
+      ]
+    },
+    {
+      "id": "sync",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "relay"
+        },
+        {
+          "name": "receiver",
+          "type": "relay"
+        }
+      ]
+    },
+    {
+      "id": "conduit",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "relay"
+        },
+        {
+          "name": "receiver",
+          "type": "habitat"
+        }
+      ]
+    },
+    {
+      "id": "exchange",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "habitat"
+        },
+        {
+          "name": "receiver",
+          "type": "habitat"
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "grid",
+      "mechanisms": {
+        "supply": {
+          "sourceType": "generator",
+          "targetType": "relay",
+          "sourceStock": "energy",
+          "targetStock": "energy",
+          "sourceCapacity": "capacity",
+          "targetCapacity": "capacity",
+          "rate": "rate",
+          "relation": "feed",
+          "lot": 2
+        },
+        "propagation": {
+          "consumerType": "relay",
+          "relation": "sync",
+          "quantity": "records",
+          "costStock": "energy",
+          "cost": 1,
+          "limit": 4
+        },
+        "decay": {
+          "offsetPrefix": "R",
+          "period": 4
+        }
+      }
+    },
+    {
+      "id": "habitat",
+      "mechanisms": {
+        "supply": {
+          "sourceType": "relay",
+          "targetType": "habitat",
+          "sourceStock": "energy",
+          "targetStock": "energy",
+          "sourceCapacity": "capacity",
+          "targetCapacity": "capacity",
+          "rate": "rate",
+          "relation": "conduit",
+          "lot": 1
+        },
+        "propagation": {
+          "consumerType": "habitat",
+          "relation": "exchange",
+          "quantity": "cultures",
+          "costStock": "energy",
+          "cost": 1,
+          "limit": 3
+        },
+        "decay": {
+          "offsetPrefix": "H",
+          "period": 3
+        }
+      }
+    }
+  ],
+  "sharedPorts": [
+    {
+      "port": "relay.energy",
+      "instances": [
+        "grid",
+        "habitat"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "grid.energize",
+      "impl": "grid.energize"
+    },
+    {
+      "id": "grid.deliver",
+      "impl": "grid.deliver"
+    },
+    {
+      "id": "grid.replicate",
+      "impl": "grid.replicate"
+    },
+    {
+      "id": "grid.decay",
+      "impl": "grid.decay"
+    },
+    {
+      "id": "grid.sever",
+      "impl": "grid.sever"
+    },
+    {
+      "id": "habitat.energize",
+      "impl": "habitat.energize"
+    },
+    {
+      "id": "habitat.deliver",
+      "impl": "habitat.deliver"
+    },
+    {
+      "id": "habitat.replicate",
+      "impl": "habitat.replicate"
+    },
+    {
+      "id": "habitat.decay",
+      "impl": "habitat.decay"
+    },
+    {
+      "id": "habitat.sever",
+      "impl": "habitat.sever"
+    },
+    {
+      "id": "morph.spawn",
+      "impl": "morph.spawn"
+    },
+    {
+      "id": "morph.rewire",
+      "impl": "morph.rewire"
+    },
+    {
+      "id": "morph.retire",
+      "impl": "morph.retire"
+    },
+    {
+      "id": "morph.abandon",
+      "impl": "morph.abandon"
+    },
+    {
+      "id": "economy.maintain",
+      "impl": "economy.maintain"
+    },
+    {
+      "id": "know.observe",
+      "impl": "know.observe"
+    },
+    {
+      "id": "know.report",
+      "impl": "know.report"
+    },
+    {
+      "id": "know.probe",
+      "impl": "know.probe"
+    },
+    {
+      "id": "know.connect",
+      "impl": "know.connect"
+    },
+    {
+      "id": "know.forget",
+      "impl": "know.forget"
+    },
+    {
+      "id": "know.quarantine",
+      "impl": "know.quarantine"
+    },
+    {
+      "id": "know.conflict",
+      "impl": "know.conflict"
+    },
+    {
+      "id": "know.interrupt",
+      "impl": "know.interrupt"
+    },
+    {
+      "id": "know.decide",
+      "impl": "know.decide"
+    },
+    {
+      "id": "know.echo",
+      "impl": "know.echo"
+    },
+    {
+      "id": "know.seedReport",
+      "impl": "know.seedReport"
+    },
+    {
+      "id": "trust.campaign",
+      "impl": "trust.campaign"
+    },
+    {
+      "id": "trust.broadcast",
+      "impl": "trust.broadcast"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "grid.bounds",
+      "impl": "grid.bounds"
+    },
+    {
+      "id": "habitat.bounds",
+      "impl": "habitat.bounds"
+    },
+    {
+      "id": "morph.topology",
+      "impl": "morph.topology"
+    }
+  ],
+  "phases": [
+    {
+      "id": "grid.energize",
+      "impl": "grid.energize",
+      "rules": [
+        "grid.energize"
+      ],
+      "after": []
+    },
+    {
+      "id": "grid.deliver",
+      "impl": "grid.deliver",
+      "rules": [
+        "grid.deliver"
+      ],
+      "after": [
+        "grid.energize"
+      ]
+    },
+    {
+      "id": "grid.replicate",
+      "impl": "grid.replicate",
+      "rules": [
+        "grid.replicate"
+      ],
+      "after": [
+        "grid.deliver"
+      ]
+    },
+    {
+      "id": "grid.decay",
+      "impl": "grid.decay",
+      "rules": [
+        "grid.decay"
+      ],
+      "after": [
+        "grid.replicate"
+      ]
+    },
+    {
+      "id": "habitat.energize",
+      "impl": "habitat.energize",
+      "rules": [
+        "habitat.energize"
+      ],
+      "after": [
+        "grid.decay"
+      ]
+    },
+    {
+      "id": "habitat.deliver",
+      "impl": "habitat.deliver",
+      "rules": [
+        "habitat.deliver"
+      ],
+      "after": [
+        "habitat.energize"
+      ]
+    },
+    {
+      "id": "habitat.replicate",
+      "impl": "habitat.replicate",
+      "rules": [
+        "habitat.replicate"
+      ],
+      "after": [
+        "habitat.deliver"
+      ]
+    },
+    {
+      "id": "habitat.decay",
+      "impl": "habitat.decay",
+      "rules": [
+        "habitat.decay"
+      ],
+      "after": [
+        "habitat.replicate"
+      ]
+    },
+    {
+      "id": "morph.adapt",
+      "impl": "morph.adapt",
+      "after": [
+        "habitat.decay"
+      ],
+      "rules": [
+        "morph.spawn",
+        "morph.rewire",
+        "morph.retire",
+        "morph.abandon",
+        "economy.maintain",
+        "know.observe",
+        "know.report",
+        "know.probe",
+        "know.connect",
+        "know.decide",
+        "know.echo",
+        "trust.broadcast"
+      ]
+    }
+  ],
+  "genesis": "graph",
+  "graph": {
+    "entities": [
+      {
+        "id": "G0",
+        "type": "generator",
+        "attrs": {
+          "energy": 0,
+          "rate": {
+            "base": 4,
+            "mod": 5
+          },
+          "capacity": 16
+        }
+      },
+      {
+        "id": "R0",
+        "type": "relay",
+        "attrs": {
+          "energy": 0,
+          "capacity": 6,
+          "records": 4,
+          "rate": 0
+        }
+      },
+      {
+        "id": "R1",
+        "type": "relay",
+        "attrs": {
+          "energy": 0,
+          "capacity": 6,
+          "records": 0,
+          "rate": 0
+        }
+      },
+      {
+        "id": "R2",
+        "type": "relay",
+        "attrs": {
+          "energy": 0,
+          "capacity": 6,
+          "records": 0,
+          "rate": 0
+        }
+      },
+      {
+        "id": "H0",
+        "type": "habitat",
+        "attrs": {
+          "energy": 0,
+          "capacity": 4,
+          "cultures": 3,
+          "active": 1
+        }
+      },
+      {
+        "id": "H1",
+        "type": "habitat",
+        "attrs": {
+          "energy": 0,
+          "capacity": 4,
+          "cultures": 0,
+          "active": 1
+        }
+      },
+      {
+        "id": "H2",
+        "type": "habitat",
+        "attrs": {
+          "energy": 0,
+          "capacity": 4,
+          "cultures": 0,
+          "active": 1
+        }
+      },
+      {
+        "id": "H3",
+        "type": "habitat",
+        "attrs": {
+          "energy": 0,
+          "capacity": 4,
+          "cultures": 0,
+          "active": 1
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "feed",
+        "a": "G0",
+        "b": "R0"
+      },
+      {
+        "type": "feed",
+        "a": "G0",
+        "b": "R1"
+      },
+      {
+        "type": "feed",
+        "a": "G0",
+        "b": "R2"
+      },
+      {
+        "type": "sync",
+        "a": "R0",
+        "b": "R1"
+      },
+      {
+        "type": "sync",
+        "a": "R1",
+        "b": "R2"
+      },
+      {
+        "type": "conduit",
+        "a": "R0",
+        "b": "H0"
+      },
+      {
+        "type": "conduit",
+        "a": "R1",
+        "b": "H1"
+      },
+      {
+        "type": "conduit",
+        "a": "R2",
+        "b": "H2"
+      },
+      {
+        "type": "conduit",
+        "a": "R2",
+        "b": "H3"
+      },
+      {
+        "type": "exchange",
+        "a": "H0",
+        "b": "H1"
+      },
+      {
+        "type": "exchange",
+        "a": "H1",
+        "b": "H2"
+      },
+      {
+        "type": "exchange",
+        "a": "H2",
+        "b": "H3"
+      },
+      {
+        "type": "exchange",
+        "a": "H0",
+        "b": "H3",
+        "when": {
+          "mod": 2,
+          "equals": 1
+        }
+      }
+    ]
+  },
+  "interventions": [
+    {
+      "id": "disconnect",
+      "mode": "historical",
+      "rule": "grid.sever",
+      "impl": "sever"
+    },
+    {
+      "id": "isolate",
+      "mode": "historical",
+      "rule": "habitat.sever",
+      "impl": "sever"
+    },
+    {
+      "id": "forget",
+      "mode": "historical",
+      "rule": "know.forget",
+      "impl": "forget"
+    },
+    {
+      "id": "quarantine",
+      "mode": "historical",
+      "rule": "know.quarantine",
+      "impl": "quarantine"
+    },
+    {
+      "id": "conflict",
+      "mode": "historical",
+      "rule": "know.conflict",
+      "impl": "conflict"
+    },
+    {
+      "id": "interrupt",
+      "mode": "historical",
+      "rule": "know.interrupt",
+      "impl": "interrupt"
+    },
+    {
+      "id": "seedReport",
+      "mode": "historical",
+      "rule": "know.seedReport",
+      "impl": "seedReport"
+    },
+    {
+      "id": "campaign",
+      "mode": "historical",
+      "rule": "trust.campaign",
+      "impl": "campaign"
+    }
+  ],
+  "morphogenesis": {
+    "birthCost": 2,
+    "birthThreshold": 2,
+    "maxEntities": 8,
+    "rewireCost": 1,
+    "retirementAge": 6,
+    "period": 4,
+    "newCapacity": 4
+  },
+  "economics": {
+    "supplierType": "relay",
+    "consumerType": "habitat",
+    "relation": "conduit",
+    "peerRelation": "exchange",
+    "stock": "energy",
+    "active": "active",
+    "maintenanceCost": 1,
+    "maintenancePeriod": 8,
+    "minTenure": 8,
+    "improvement": 2,
+    "maxCandidates": 2
+  },
+  "discovery": {
+    "cost": 1,
+    "period": 4,
+    "reach": 2
+  },
+  "epistemic": {
+    "ttl": 12,
+    "grace": 20,
+    "searchCost": 1,
+    "searchReserve": 2,
+    "period": 4,
+    "relayCount": 5,
+    "habitatCount": 5,
+    "maxPeers": 2,
+    "quarantine": 12
+  },
+  "search": false,
+  "adjudication": {
+    "policy": "trust",
+    "receiptLimit": 24
+  },
+  "trust": {
+    "prior": 2,
+    "calibrationLag": 4,
+    "correlationWindow": 4,
+    "campaignPeriod": 4
+  }
+}
