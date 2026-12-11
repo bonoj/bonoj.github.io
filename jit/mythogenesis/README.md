@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0017: [world compiler](src/substrate.mjs), [civilization adapter](src/engine.mjs). Generic generation, replay, validation and branching; 24/24 exact civilization histories and five exact branch comparisons; independent watershed domain 12 base worlds and 24 valid branches. [Evidence](evidence/M0017.json). Next: M0018 — extract vocabulary-independent inspection and comparison (entity neighborhoods, provenance, history and snapshot deltas), compose domain-specific query contributions, and test model-facing packets across domains; preserve exact canonical output and existing selector contracts.
+M0018: [generic inspection](src/substrate.mjs), [evidence](evidence/M0018.json), [sample packet](evidence/M0018-packet.json). 24/24 exact civilization histories, 360 matched legacy selectors, 634 verified civilization packets and 12 independent watershed packet tests. Next: M0019 — model-authored universe composition: expose a portable, inspectable domain manifest describing types, relation roles, rules, constraints, phase dependencies and intervention surfaces, with a checked compiler binding to trusted implementations; use it to construct and interrogate a new cross-domain universe without a bespoke core.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -36,3 +36,5 @@ M0015: `node test/substrate.mjs` for cross-domain composition fixture; native mo
 M0016: `node test/composition.mjs` exercises dependency composition and independent generated archive histories; native Node invocation not verified.
 
 M0017: `node test/compiler.mjs` exercises the shared world compiler in an independent domain; native Node invocation not verified.
+
+M0018: `node cli.mjs inspect world.json selector.json` (e.g. `{"id":"P2","limit":8}`), `node cli.mjs verifyInspection world.json packet.json`, `node test/inspection.mjs`. Native Node invocation not verified.
