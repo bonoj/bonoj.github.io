@@ -1,1 +1,56 @@
-export {};
+import {successionRegistry,successionPacket} from "./succession.mjs";
+export function collectiveRegistry(m){
+ const r=successionRegistry(m),g=r.genesis.graph,P=m.collective;
+ r.genesis.graph=cfg=>({...g(cfg),collectiveChoices:{},invitations:{},contributions:{},poolFounders:{},collectiveReceipts:{}});
+ const live=(c,a)=>c.s.entities[a]?.type==="habitat"&&c.attr(a,"active")===1;
+ const open=(c,i)=>c.s.entities[i]?.type==="institution"&&c.attr(i,"open")===1;
+ const member=(c,a,i)=>c.get("member",a,i);
+ const auth=(c,a,i)=>live(c,a)&&open(c,i)&&member(c,a,i)&&c.get("represents",a,i);
+ const peer=(c,a,b)=>a===b||c.get("exchange",a,b)||c.get("exchange",b,a);
+ const localClaims=(c,i)=>Object.entries(c.s.institutionClaims).filter(([k,q])=>q.institution===i).map(([k,q])=>c.read("institutionClaim:"+k,q));
+ const terms=(c,i)=>{const e=c.attr(i,"energy"),qs=localClaims(c,i),due=qs.reduce((n,q)=>n+q.remaining,0);return {estate:e,due,free:Math.max(0,e-due),shortfall:Math.max(0,due-e)};};
+ const choose=(c,kind,options)=>{const sorted=options.filter(x=>x.feasible).sort((a,b)=>b.score-a.score||a.action.localeCompare(b.action)||String(a.target??"").localeCompare(String(b.target??"")));const selected=sorted[0];c.require(selected,"no choice");const row={actor:c.a,kind,tick:c.tick,options,selected,mode:c.proposal.args.mode};c.record("collectiveChoices","collectiveChoice",c.id,row);return row;};
+ const idle=()=>({action:"abstain",score:0,feasible:true});
+ const price=e=>Math.ceil(100/Math.max(1,e));
+ const mode=c=>c.proposal.args.mode;
+ const forced=c=>mode(c)==="prescribed";
+ const receipt=(c,kind,action,target)=>{const k=c.proposal.args.choice,q=c.read("collectiveChoice:"+k,c.s.collectiveChoices[k]??null);c.require(q&&q.actor===c.a&&q.kind===kind&&q.selected.action===action&&q.selected.target===target&&q.tick===c.tick&&!c.s.collectiveReceipts[k],"choice required");c.record("collectiveReceipts","collectiveReceipt",k,{action,target,event:c.id});return q;};
+ const credit=(c,k)=>c.read("creditEvent:"+k,c.s.creditEvents[k]??null);
+ const service=(c,k)=>c.read("service:"+k,c.s.services[k]??null);
+ const balance=(c,a,b)=>c.read("creditBalance:"+a+":"+b,c.s.creditBalances[a+":"+b]??0);
+ const currentPools=c=>Object.values(c.s.entities).filter(e=>e.type==="institution"&&e.attrs.open).map(e=>e.id).sort();
+ const members=(c,a)=>currentPools(c).filter(i=>member(c,a,i));
+ const rules={
+ decideForm:c=>{const a=c.a,k=c.proposal.args.service,z=credit(c,k),sv=service(c,k);c.require(live(c,a)&&z?.debtor===a&&sv?.tick===c.tick&&balance(c,a,z.creditor)>0,"no current liability");const e=c.attr(a,"energy"),own=members(c,a),n=Object.keys(c.s.poolFounders).length,i="I"+n;const can=!own.length&&n<P.maxPools&&e>=1;return choose(c,"form",[idle(),{action:"found",target:i,score:forced(c)?1000:P.continuityValue-price(e)-P.formationCost,feasible:can,energy:e,service:k}]);},
+ decideJoin:c=>{const a=c.a;c.require(live(c,a)&&!members(c,a).length,"already member");const e=c.attr(a,"energy"),options=[idle()];for(const [k,o] of Object.entries(c.s.invitations).sort()){if(o.invitee!==a||o.status!=="open")continue;c.read("invitation:"+k,o);if(!auth(c,o.issuer,o.institution)||!peer(c,a,o.issuer))continue;const t=terms(c,o.institution);options.push({action:"join",target:o.institution,score:forced(c)?1000:P.accessValue+Math.min(2,t.free)*P.coverageValue-t.shortfall*P.riskCost-P.membershipCost-price(e),feasible:e>=1,terms:t,issuer:o.issuer});}return choose(c,"join",options);},
+ decideFund:c=>{const a=c.a,i=c.b;c.require(live(c,a)&&member(c,a,i)&&open(c,i),"member");const e=c.attr(a,"energy"),t=terms(c,i),own=localClaims(c,i).filter(q=>q.debtor===a).reduce((n,q)=>n+q.remaining,0);return choose(c,"fund",[idle(),{action:"fund",target:i,score:forced(c)?1000:P.reserveValue+Math.min(own,1)*P.coverageValue-price(e)-P.fundingCost,feasible:e>=1&&t.estate<t.due+1,terms:t,own}]);},
+ decideRepresent:c=>{const a=c.a,i=c.b;c.require(live(c,a)&&member(c,a,i)&&!auth(c,a,i),"not candidate");const e=c.attr(a,"energy"),t=terms(c,i);return choose(c,"represent",[idle(),{action:"represent",target:i,score:forced(c)?1000:P.continuityValue-P.representationCost-price(e)-t.shortfall*P.riskCost,feasible:true,terms:t}]);},
+ decideAssume:c=>{const a=c.a,k=c.proposal.args.service,z=credit(c,k),sv=service(c,k);c.require(live(c,a)&&z?.debtor===a&&sv?.tick===c.tick&&balance(c,a,z.creditor)>0&&!c.s.novations[k],"no current liability");const options=[{action:"retain",score:0,feasible:true}];for(const i of members(c,a)){if(!auth(c,a,i))continue;const t=terms(c,i);options.push({action:"assume",target:i,score:forced(c)?1000:P.continuityValue+P.coverageValue-price(c.attr(a,"energy"))-P.assumptionCost-t.shortfall*P.riskCost,feasible:forced(c)||t.free>=1,terms:t,service:k});}return choose(c,"assume",options);},
+ decideCreditor:c=>{const k=c.proposal.args.service,o=c.read("novation:"+k,c.s.novations[k]??null);c.require(o?.creditor===c.a&&o.status==="offered"&&live(c,c.a),"creditor");const t=terms(c,o.institution),prior=c.read("responsiveness:"+c.a+":"+o.debtor,c.s.responsiveness[c.a+":"+o.debtor]??null);const score=(t.free>=1?P.coverageValue:-P.riskCost)+P.continuityValue-P.creditorCost-(prior?.answered??0)*P.reliabilityCost;return choose(c,"creditor",[{action:"retain",score:0,feasible:true},{action:"accept",target:o.institution,score:forced(c)?1000:score,feasible:true,terms:t,service:k}]);},
+ decideExit:c=>{const a=c.a,i=c.b;c.require(live(c,a)&&member(c,a,i)&&open(c,i),"member");const t=terms(c,i),e=c.attr(a,"energy"),own=localClaims(c,i).some(q=>q.debtor===a&&q.remaining);const score=P.membershipCost+price(e)+t.shortfall*P.riskCost-P.accessValue-(own?P.coverageValue:0);return choose(c,"exit",[{action:"stay",score:0,feasible:true},{action:"exit",target:i,score:forced(c)?-1:score,feasible:true,terms:t}]);},
+ invite:c=>{const i=c.proposal.args.institution;c.require(auth(c,c.a,i)&&live(c,c.b)&&peer(c,c.a,c.b)&&!member(c,c.b,i),"invite");const k=i+":"+c.b;c.require(!c.s.invitations[k],"already invited");c.record("invitations","invitation",k,{institution:i,issuer:c.a,invitee:c.b,status:"open"});},
+ join:c=>{const a=c.a,i=c.b,k=i+":"+a,o=c.read("invitation:"+k,c.s.invitations[k]??null);receipt(c,"join","join",i);c.require(live(c,a)&&open(c,i)&&!members(c,a).length&&o?.status==="open"&&auth(c,o.issuer,i)&&peer(c,a,o.issuer),"no valid invitation");c.put("member",a,i);c.record("invitations","invitation",k,{...o,status:"accepted"});},
+ represent:c=>{const a=c.a,i=c.b,issuer=c.proposal.args.issuer;receipt(c,"represent","represent",i);c.require(live(c,a)&&member(c,a,i)&&auth(c,issuer,i)&&peer(c,a,issuer)&&!auth(c,a,i),"no grant");c.put("represents",a,i);},
+ decline:c=>{const k=c.proposal.args.service,o=c.read("novation:"+k,c.s.novations[k]??null);c.require(o?.creditor===c.a&&o.status==="offered","no offer");const q=c.read("collectiveChoice:"+c.proposal.args.choice,c.s.collectiveChoices[c.proposal.args.choice]??null);c.require(q?.actor===c.a&&q.kind==="creditor"&&q.selected.action==="retain"&&q.tick===c.tick&&q.options.some(x=>x.service===k)&&!c.s.collectiveReceipts[c.proposal.args.choice],"decline decision");c.record("collectiveReceipts","collectiveReceipt",c.proposal.args.choice,{action:"retain",event:c.id});c.record("novations","novation",k,{...o,status:"declined"});}
+ };
+ for(const [k,v] of Object.entries(rules))r.rules["collective."+k]=v;
+ const wrap=(k,kind,action,target)=>{const f=r.rules["institution."+k];r.rules["institution."+k]=c=>{receipt(c,kind,action,target(c));return f(c);};};
+ const found=r.rules["institution.found"];r.rules["institution.found"]=c=>{receipt(c,"form","found",c.b);const d=found(c);c.record("poolFounders","poolFounder",c.b,{actor:c.a,tick:c.tick});return d;};
+ r.rules["institution.fund"]=c=>{receipt(c,"fund","fund",c.b);c.require(live(c,c.a)&&open(c,c.b)&&member(c,c.a,c.b)&&c.n===1,"member unit");const e=c.attr(c.a,"energy"),f=c.attr(c.b,"energy");c.require(e>=1&&f<c.attr(c.b,"capacity"),"funding");c.set(c.a,"energy",e-1);c.set(c.b,"energy",f+1);c.record("contributions","contribution",c.id,{actor:c.a,institution:c.b,amount:1});return {actor:c.a,institution:c.b,amount:1};};
+ wrap("propose","assume","assume",c=>c.proposal.args.institution);
+ wrap("accept","creditor","accept",c=>c.s.novations[c.proposal.args.service]?.institution);
+ wrap("exit","exit","exit",c=>c.b);
+ r.phases["institution.adapt"]=c=>{const mode=c.config.pool??"none";if(mode==="none")return;const run=(k,args)=>c.run(k,{...args,mode}),choose=(k,args)=>{if(!run("collective."+k,args))return null;const s=c.state(),id=Object.keys(s.collectiveChoices).at(-1);return {id,...s.collectiveChoices[id]};},act=(k,args,q)=>q&&run(k,{...args,choice:q.id});
+ const s=c.state(),fresh=Object.entries(s.creditEvents).filter(([k,z])=>s.services[k]?.tick===c.t).sort((a,b)=>a[0].localeCompare(b[0]));
+ for(const [k,z] of fresh){const a=z.debtor,q=choose("decideForm",{a,service:k});if(q?.selected.action==="found")act("institution.found",{a,b:q.selected.target},q);}
+ for(const i of Object.values(c.state().entities).filter(x=>x.type==="institution"&&x.attrs.open).map(x=>x.id).sort()){const rep=Object.values(c.state().relations).find(x=>x.type==="represents"&&x.b===i)?.a;if(!rep)continue;for(const h of Object.values(c.state().entities).filter(x=>x.type==="habitat"&&x.attrs.active).map(x=>x.id).sort())if(h!==rep)run("collective.invite",{a:rep,b:h,institution:i});}
+ for(const a of Object.values(c.state().entities).filter(x=>x.type==="habitat"&&x.attrs.active).map(x=>x.id).sort()){const q=choose("decideJoin",{a});if(q?.selected.action==="join")act("collective.join",{a,b:q.selected.target},q);}
+ for(const x of Object.values(c.state().relations).filter(x=>x.type==="member")){const a=x.a,i=x.b;if(!c.state().relations["represents:"+a+":"+i]){const rep=Object.values(c.state().relations).find(x=>x.type==="represents"&&x.b===i)?.a,q=choose("decideRepresent",{a,b:i});if(rep&&q?.selected.action==="represent")act("collective.represent",{a,b:i,issuer:rep},q);}const q=choose("decideFund",{a,b:i});if(q?.selected.action==="fund")act("institution.fund",{a,b:i,n:1},q);}
+ for(const [k,z] of fresh){const a=z.debtor,q=choose("decideAssume",{a,service:k});if(q?.selected.action==="assume"&&act("institution.propose",{a,b:z.creditor,institution:q.selected.target,service:k},q)){const p=choose("decideCreditor",{a:z.creditor,service:k});if(p?.selected.action==="accept")act("institution.accept",{a:z.creditor,service:k},p);else if(p)act("collective.decline",{a:z.creditor,service:k},p);}}
+ for(const q of Object.values(c.state().institutionClaims).filter(x=>x.remaining>0)){const rep=Object.values(c.state().relations).find(x=>x.type==="represents"&&x.b===q.institution)?.a;if(rep)run("institution.pay",{a:rep,claim:q.service});}
+ if(c.t%P.exitPeriod===0)for(const x of Object.values(c.state().relations).filter(x=>x.type==="member")){const q=choose("decideExit",{a:x.a,b:x.b});if(q?.selected.action==="exit")act("institution.exit",{a:x.a,b:x.b},q);}
+ };
+ return r;
+}
+export function collectivePacket(w,a,prior=2){const p=successionPacket(w,a,prior),s=w.snapshot;return {...p,choices:Object.values(s.collectiveChoices).filter(q=>q.actor===a),invitations:Object.values(s.invitations).filter(q=>q.issuer===a||q.invitee===a),contributions:Object.values(s.contributions).filter(q=>q.actor===a)};}
+export function verifyCollectivePacket(w,p,prior=2){return JSON.stringify(collectivePacket(w,p.actor,prior))===JSON.stringify(p);}
