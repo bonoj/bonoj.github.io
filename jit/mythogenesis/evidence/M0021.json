@@ -1,1 +1,1163 @@
-{}
+{
+  "turn": "M0021",
+  "utc": "2026-12-11T00:38:56.178Z",
+  "identities": {
+    "substrate": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "mechanisms": "ff9526ec20978decaac598d78ea37b9953c6f9e4",
+    "graph": "c9ad5fef16e2cd1032bea91167a6aaa6e01d714e",
+    "manifest": "28d7f56e851a8097f80616971aff23588c41be22",
+    "test": "de010ddef248690b12a2b85a914b795b1c24bef5"
+  },
+  "legacy": {
+    "archipelagoAuditExact": 12,
+    "lichenAuditExact": 12
+  },
+  "results": [
+    {
+      "seed": 0,
+      "digest": "882a52ff",
+      "events": 239,
+      "coupled": 20,
+      "prefix": 53,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": false,
+      "cutDigest": "86d71cc4",
+      "localDigest": "a3f625bd"
+    },
+    {
+      "seed": 1,
+      "digest": "7ad92a00",
+      "events": 245,
+      "coupled": 21,
+      "prefix": 63,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": true,
+      "cutDigest": "c354921e",
+      "localDigest": "31019e45"
+    },
+    {
+      "seed": 2,
+      "digest": "ae563f1a",
+      "events": 256,
+      "coupled": 24,
+      "prefix": 76,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": false,
+      "cutDigest": "e0bbb823",
+      "localDigest": "65a370b6"
+    },
+    {
+      "seed": 3,
+      "digest": "cfa1be86",
+      "events": 256,
+      "coupled": 24,
+      "prefix": 76,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": true,
+      "cutDigest": "b506e03b",
+      "localDigest": "83ecb383"
+    },
+    {
+      "seed": 4,
+      "digest": "23ae8085",
+      "events": 256,
+      "coupled": 24,
+      "prefix": 76,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": false,
+      "cutDigest": "91eaf1ea",
+      "localDigest": "85e2890c"
+    },
+    {
+      "seed": 5,
+      "digest": "abde0996",
+      "events": 239,
+      "coupled": 20,
+      "prefix": 53,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": true,
+      "cutDigest": "ded10171",
+      "localDigest": "fc89cdb6"
+    },
+    {
+      "seed": 6,
+      "digest": "681ace77",
+      "events": 245,
+      "coupled": 21,
+      "prefix": 63,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": false,
+      "cutDigest": "08f00d6d",
+      "localDigest": "2b890d06"
+    },
+    {
+      "seed": 7,
+      "digest": "5f393feb",
+      "events": 256,
+      "coupled": 24,
+      "prefix": 76,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": true,
+      "cutDigest": "33f07fa7",
+      "localDigest": "19ced40e"
+    },
+    {
+      "seed": 8,
+      "digest": "727b2625",
+      "events": 256,
+      "coupled": 24,
+      "prefix": 76,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": false,
+      "cutDigest": "1ccfd7df",
+      "localDigest": "3c9c0fef"
+    },
+    {
+      "seed": 9,
+      "digest": "7bd696a4",
+      "events": 256,
+      "coupled": 24,
+      "prefix": 76,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": true,
+      "cutDigest": "681d39a2",
+      "localDigest": "67380888"
+    },
+    {
+      "seed": 10,
+      "digest": "08b11af2",
+      "events": 239,
+      "coupled": 20,
+      "prefix": 53,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": false,
+      "cutDigest": "ac80ff16",
+      "localDigest": "9d77caaf"
+    },
+    {
+      "seed": 11,
+      "digest": "c9939cfd",
+      "events": 245,
+      "coupled": 21,
+      "prefix": 63,
+      "base": 6,
+      "upstreamCut": 5,
+      "localCut": 5,
+      "shortcut": true,
+      "cutDigest": "d6d35733",
+      "localDigest": "5c6f1a1a"
+    }
+  ],
+  "invalid": [
+    "undeclared shared stock",
+    "wrong shared owners",
+    "unused shared port",
+    "duplicate instance",
+    "duplicate edge",
+    "wrong endpoint",
+    "bad seed condition",
+    "unknown phase dependency"
+  ],
+  "manifestDigest": "a8a35a96",
+  "packet": {
+    "schema": "mythogenesis-inspection/v0",
+    "world": "cfa1be86",
+    "version": "relay-commons/1+a8a35a96",
+    "query": {
+      "id": "H1",
+      "limit": 8
+    },
+    "claims": [
+      {
+        "key": "entity:H1",
+        "value": {
+          "id": "H1",
+          "type": "habitat"
+        },
+        "origin": "genesis"
+      },
+      {
+        "key": "attr:H1:energy",
+        "value": 4,
+        "origin": "E136"
+      },
+      {
+        "key": "attr:H1:capacity",
+        "value": 4,
+        "origin": "genesis"
+      },
+      {
+        "key": "attr:H1:cultures",
+        "value": 0,
+        "origin": "E208"
+      },
+      {
+        "key": "rel:conduit:R1:H1",
+        "value": {
+          "id": "conduit:R1:H1",
+          "type": "conduit",
+          "a": "R1",
+          "b": "H1",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      },
+      {
+        "key": "rel:exchange:H0:H1",
+        "value": {
+          "id": "exchange:H0:H1",
+          "type": "exchange",
+          "a": "H0",
+          "b": "H1",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      },
+      {
+        "key": "rel:exchange:H1:H2",
+        "value": {
+          "id": "exchange:H1:H2",
+          "type": "exchange",
+          "a": "H1",
+          "b": "H2",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      }
+    ],
+    "history": [
+      {
+        "id": "E125",
+        "tick": 9,
+        "rule": "habitat.replicate",
+        "args": {
+          "a": "H0",
+          "b": "H1"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": {
+              "id": "exchange:H0:H1",
+              "type": "exchange",
+              "a": "H0",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H0:cultures",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "cultures",
+            "value": 3
+          }
+        ],
+        "causes": [
+          "E115",
+          "E122",
+          "E89"
+        ]
+      },
+      {
+        "id": "E136",
+        "tick": 10,
+        "rule": "habitat.deliver",
+        "args": {
+          "a": "R1",
+          "b": "H1"
+        },
+        "reads": [
+          {
+            "key": "rel:conduit:R1:H1",
+            "value": {
+              "id": "conduit:R1:H1",
+              "type": "conduit",
+              "a": "R1",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:R1:energy",
+            "value": 5
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:capacity",
+            "value": 4
+          },
+          {
+            "key": "attr:R1:energy",
+            "value": 5
+          },
+          {
+            "key": "attr:R1:energy",
+            "value": 5
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "R1",
+            "key": "energy",
+            "value": 4
+          },
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "energy",
+            "value": 4
+          }
+        ],
+        "causes": [
+          "E125",
+          "E134"
+        ]
+      },
+      {
+        "id": "E150",
+        "tick": 11,
+        "rule": "habitat.replicate",
+        "args": {
+          "a": "H1",
+          "b": "H2"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H1:H2",
+            "value": {
+              "id": "exchange:H1:H2",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H2",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 3
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "cultures",
+            "value": 3
+          }
+        ],
+        "causes": [
+          "E125",
+          "E137",
+          "E140"
+        ]
+      },
+      {
+        "id": "E152",
+        "tick": 11,
+        "rule": "habitat.decay",
+        "args": {
+          "a": "H1"
+        },
+        "reads": [
+          {
+            "key": "attr:H1:cultures",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 3
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "cultures",
+            "value": 2
+          }
+        ],
+        "causes": [
+          "E125"
+        ]
+      },
+      {
+        "id": "E178",
+        "tick": 14,
+        "rule": "habitat.replicate",
+        "args": {
+          "a": "H1",
+          "b": "H2"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H1:H2",
+            "value": {
+              "id": "exchange:H1:H2",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H2",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "cultures",
+            "value": 3
+          }
+        ],
+        "causes": [
+          "E152",
+          "E160",
+          "E170"
+        ]
+      },
+      {
+        "id": "E179",
+        "tick": 14,
+        "rule": "habitat.decay",
+        "args": {
+          "a": "H1"
+        },
+        "reads": [
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "cultures",
+            "value": 1
+          }
+        ],
+        "causes": [
+          "E152"
+        ]
+      },
+      {
+        "id": "E207",
+        "tick": 17,
+        "rule": "habitat.replicate",
+        "args": {
+          "a": "H1",
+          "b": "H2"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H1:H2",
+            "value": {
+              "id": "exchange:H1:H2",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H2",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 1
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "cultures",
+            "value": 3
+          }
+        ],
+        "causes": [
+          "E179",
+          "E187",
+          "E199"
+        ]
+      },
+      {
+        "id": "E208",
+        "tick": 17,
+        "rule": "habitat.decay",
+        "args": {
+          "a": "H1"
+        },
+        "reads": [
+          {
+            "key": "attr:H1:cultures",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "cultures",
+            "value": 0
+          }
+        ],
+        "causes": [
+          "E179"
+        ]
+      }
+    ],
+    "ancestry": [
+      {
+        "id": "E136",
+        "tick": 10,
+        "rule": "habitat.deliver",
+        "args": {
+          "a": "R1",
+          "b": "H1"
+        },
+        "reads": [
+          {
+            "key": "rel:conduit:R1:H1",
+            "value": {
+              "id": "conduit:R1:H1",
+              "type": "conduit",
+              "a": "R1",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:R1:energy",
+            "value": 5
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:capacity",
+            "value": 4
+          },
+          {
+            "key": "attr:R1:energy",
+            "value": 5
+          },
+          {
+            "key": "attr:R1:energy",
+            "value": 5
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "R1",
+            "key": "energy",
+            "value": 4
+          },
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "energy",
+            "value": 4
+          }
+        ],
+        "causes": [
+          "E125",
+          "E134"
+        ]
+      },
+      {
+        "id": "E208",
+        "tick": 17,
+        "rule": "habitat.decay",
+        "args": {
+          "a": "H1"
+        },
+        "reads": [
+          {
+            "key": "attr:H1:cultures",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "cultures",
+            "value": 0
+          }
+        ],
+        "causes": [
+          "E179"
+        ]
+      },
+      {
+        "id": "E125",
+        "tick": 9,
+        "rule": "habitat.replicate",
+        "args": {
+          "a": "H0",
+          "b": "H1"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": {
+              "id": "exchange:H0:H1",
+              "type": "exchange",
+              "a": "H0",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H0:cultures",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "cultures",
+            "value": 3
+          }
+        ],
+        "causes": [
+          "E115",
+          "E122",
+          "E89"
+        ]
+      },
+      {
+        "id": "E150",
+        "tick": 11,
+        "rule": "habitat.replicate",
+        "args": {
+          "a": "H1",
+          "b": "H2"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H1:H2",
+            "value": {
+              "id": "exchange:H1:H2",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H2",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 3
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "cultures",
+            "value": 3
+          }
+        ],
+        "causes": [
+          "E125",
+          "E137",
+          "E140"
+        ]
+      },
+      {
+        "id": "E152",
+        "tick": 11,
+        "rule": "habitat.decay",
+        "args": {
+          "a": "H1"
+        },
+        "reads": [
+          {
+            "key": "attr:H1:cultures",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 3
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "cultures",
+            "value": 2
+          }
+        ],
+        "causes": [
+          "E125"
+        ]
+      },
+      {
+        "id": "E178",
+        "tick": 14,
+        "rule": "habitat.replicate",
+        "args": {
+          "a": "H1",
+          "b": "H2"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H1:H2",
+            "value": {
+              "id": "exchange:H1:H2",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H2",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "cultures",
+            "value": 3
+          }
+        ],
+        "causes": [
+          "E152",
+          "E160",
+          "E170"
+        ]
+      },
+      {
+        "id": "E179",
+        "tick": 14,
+        "rule": "habitat.decay",
+        "args": {
+          "a": "H1"
+        },
+        "reads": [
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "cultures",
+            "value": 1
+          }
+        ],
+        "causes": [
+          "E152"
+        ]
+      },
+      {
+        "id": "E207",
+        "tick": 17,
+        "rule": "habitat.replicate",
+        "args": {
+          "a": "H1",
+          "b": "H2"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H1:H2",
+            "value": {
+              "id": "exchange:H1:H2",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H2",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 1
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          },
+          {
+            "key": "attr:H2:cultures",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "set",
+            "entity": "H2",
+            "key": "cultures",
+            "value": 3
+          }
+        ],
+        "causes": [
+          "E179",
+          "E187",
+          "E199"
+        ]
+      }
+    ],
+    "coverage": {
+      "attributes": 3,
+      "relations": 3,
+      "history": 31,
+      "includedAttributes": 3,
+      "includedRelations": 3,
+      "includedHistory": 8,
+      "ancestryTruncated": true
+    },
+    "boundary": "Canonical omniscient facts; no actor knowledge, genre realization or textual entailment. Ancestry is bounded; origin references may be outside included events."
+  },
+  "limitations": [
+    "Explicit finite graph with optional seed-conditioned edges; not general procedural topology",
+    "Shared stock ports require matching capacity attribute and declared owners; ownership is checked structurally, not a general runtime effect permission system",
+    "Trusted implementation set; no arbitrary executable manifest content",
+    "Historical interventions remove edges; autonomous topology evolution is not implemented",
+    "Native Node imports untested; fetched source bodies executed in V8",
+    "Civilization source unchanged and corpus not rerun this turn",
+    "Causal ancestry records reads and writes, not independent proof of counterfactual necessity; separate edge-removal branches provide intervention evidence"
+  ]
+}
