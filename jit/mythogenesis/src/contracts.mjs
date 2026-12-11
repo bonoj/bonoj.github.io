@@ -23,7 +23,6 @@ export function contractRegistry(input){
  const m=copy(input),p=m.epistemic,u=m.trust,v=m.inquiry,policy=m.adjudication.policy,flags=creditFlags(policy),L=m.labor;
  if(!["private","market","credit"].includes(L.mode)||![L.requestCost,L.responseCost,L.requestTTL].every(x=>Number.isInteger(x)&&x>0))throw Error("labor config");
  if(![L.fee,L.latencyPrior,L.serviceBenefit,L.opportunityCost,L.parallelValue,L.maxFee,L.creditLimit,L.offerTTL,L.creditUnit].every(x=>Number.isInteger(x)&&x>=0))throw Error("exchange config");
- if(L.diversification!==undefined&&(!Number.isSafeInteger(L.diversification)||L.diversification<0||L.diversification>80))throw Error("diversification bounds");
  if(!Number.isInteger(v.recencyWindow)||v.recencyWindow<1)throw Error("recency window");
  for(const k of ["priorWeight","delayHorizon","deliveryValue","priorDelivery","shiftRate","cost","period","budget","rateCap","benefit","failureCost","delayCost","discount","verificationTTL"])if(!Number.isSafeInteger(v[k])||v[k]<1)throw Error("valuation "+k);
  if(v.discount>10000||v.delayHorizon!==p.period||v.period!==p.period||v.shiftRate>v.rateCap)throw Error("valuation bounds");
@@ -48,25 +47,6 @@ export function contractRegistry(input){
  if(L.mode!=="private"){const pending=Object.values(s.requests).filter(x=>x.requester===a&&["open","accepted"].includes(x.status));for(const x of pending)c.read("request:"+x.id,x);
  const candidates=[...plan.candidates];for(const peer of peers(s,a)){channel(c,a,peer);const stat=c.read("responsiveness:"+a+":"+peer,s.responsiveness[a+":"+peer]??null),answered=stat?.answered??0,expired=stat?.expired??0,probability=Math.floor(10000*(4+answered)/(5+answered+expired)),latency=Math.ceil((L.latencyPrior+(stat?.latency??0))/(1+answered));
  for(const row of plan.candidates.filter(x=>x.action==="investigate")){const cap=L.mode==="market"?Math.min(fee,Math.max(0,plan.energy-L.requestCost)):0;const balance=c.read("creditBalance:"+a+":"+peer,s.creditBalances[a+":"+peer]??0);const immediate=-Math.ceil((L.requestCost+cap)*100/Math.max(1,plan.energy))-(L.mode==="credit"?L.creditUnit:0),delayed=Math.floor(Math.max(0,row.delayed+v.delayCost)*probability/10000)-v.delayCost-latency*5+Math.floor(L.parallelValue*probability/10000); candidates.push({action:"request",target:row.target,peer,cap,probability,latency,immediate,delayed,score:immediate+delayed,feasible:!pending.length&&tick%v.period===0&&tick>=(s.quarantines[a]??0)&&plan.energy>=L.requestCost+cap&&(L.mode!=="credit"||balance<L.creditLimit)});}}
- // M0051: a bounded preference between genuine, independently valuable credit services.
- // Zero is byte-for-byte behavior-compatible: no additional reads or receipt fields.
- if(L.mode==="credit"&&L.diversification>0){
- const eligibleRequests=candidates.filter(x=>x.action==="request"&&x.feasible&&x.score>0);
- if(eligibleRequests.length){
- const best=eligibleRequests.reduce((n,x)=>Math.max(n,x.score),-Infinity);
- const otherBest=candidates.filter(x=>x.action!=="request"&&x.feasible).reduce((n,x)=>Math.max(n,x.score),-Infinity);
- // Do not create service demand by making a previously losing request beat a non-request action.
- if(best>otherBest){
- for(const row of eligibleRequests){
- const key=a+":"+row.peer,oldCredit=c.read("creditBalance:"+key,s.creditBalances[key]??0);
- const prior=Object.values(s.creditEvents).filter(e=>e.debtor===a&&e.creditor===row.peer);
- for(const e of prior)c.read("creditEvent:"+e.request,e);
- const bonus=prior.length===0&&oldCredit<=0?L.diversification:0;
- if(bonus&&row.score>=otherBest){row.baseScore=row.score;row.diversification=bonus;row.score+=bonus;}
- }
- }
- }
- }
  plan={...plan,candidates,selected:candidates.filter(x=>x.feasible).sort((a,b)=>b.score-a.score||a.action.localeCompare(b.action)||String(a.target).localeCompare(String(b.target))||String(a.peer??"").localeCompare(String(b.peer??"")))[0]};}
  const fixedPlan=creditActions(options,{...v,...creditFlags("fixed-cumulative"),energy:plan.energy,used:v.budget-plan.budgetRemaining,quarantine:s.quarantines[a]??0,tick},()=>null);
  return {old,options,plan,fixedSelection:fixedPlan.selected};};
