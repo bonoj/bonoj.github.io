@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0044: [institutional memory and adaptive terms](src/institution-memory.mjs), [Memory Commons](domains/memory-commons.json), [evidence](evidence/M0044.json). 36 validated histories; adaptive terms substantially reduce accumulated estate while improving paid coverage under scarcity, with slightly fewer deliveries. Next: M0045 — institutional epistemic reliability: distinguish observed demand, reported demand, inferred need and strategic misrepresentation. Give institutions bounded, provenance-bearing forecasts and members incentives to disclose or withhold information; compare truthful, noisy and strategic signals under matched scarcity. Test calibration, selective coverage, auditability and the effects of institutional belief on membership and resource allocation. Preserve prior specimens and deterministic histories.
+M0045: [institutional epistemic reliability](src/institution-reliability.mjs), [Reliability Commons](domains/reliability-commons.json), [evidence](evidence/M0045.json). 36 validated histories; strategic withholding and misreporting impair demand estimates, while bounded audits partially mitigate disclosed-report error. Next: M0046 — institutional inquiry and costly verification: distinguish passive retrospective auditing from active investigation, allow institutions to choose which claims to verify against material and opportunity costs, expose partial or conflicting evidence and reason about uncertain reports without privileged witness access. Compare no audit, bounded routine audit and adaptive inquiry under matched scarcity; measure calibration, coverage, privacy and allocation costs. Preserve prior specimens and deterministic histories.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -90,3 +90,5 @@ M0042: `node test/institution-reciprocity.mjs` audits contributions, negotiated 
 M0043: `node test/temporal.mjs` audits service lots, netting, reservations, expiry and delayed novation. Native Node invocation not verified.
 
 M0044: `node test/institution-memory.mjs` audits bounded memory, demand signals, adaptive terms, and protected surplus returns. Native Node invocation not verified.
+
+M0045: `node test/institution-reliability.mjs` audits disclosure, bounded audit throughput, estimate provenance and actor packet scope. Native Node invocation not verified.
