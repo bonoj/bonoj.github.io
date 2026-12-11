@@ -1,1 +1,37 @@
-export {};
+import {bindUniverse} from "../src/substrate.mjs";
+import {successionRegistry,successionPacket,verifySuccessionPacket} from "../src/succession.mjs";
+import {readFileSync} from "node:fs";
+export function successionAudit(bindUniverse,successionRegistry,successionPacket,verifySuccessionPacket,m){
+ const c=bindUniverse(m,successionRegistry(m)),assert=(v,k)=>{if(!v)throw Error(k)},copy=x=>JSON.parse(JSON.stringify(x)),rows=[],fixtures={};let packets=0,checks=0;
+ const total=s=>Object.values(s.entities).reduce((n,e)=>n+e.attrs.energy,0)+Object.values(s.escrow).reduce((n,x)=>n+x,0)+Object.values(s.estate).reduce((n,x)=>n+x.amount,0);
+ function metric(w){let generated=0,spent=0,paid=0,discharged=0,novated=0;const balances={};for(const e of w.events){const d=e.decision;if(e.rule.endsWith(".energize")){const x=e.effects.find(x=>x.op==="set"&&x.key==="energy"),r=e.reads.find(y=>y.key==="attr:"+x.entity+":energy");generated+=x.value-r.value;}else if(e.rule.endsWith(".replicate"))spent++;else if(e.rule==="morph.spawn")spent+=m.morphogenesis.birthCost;else if(["economy.maintain","inquiry.sample","labor.request","labor.respond"].includes(e.rule))spent+=d.cost;else if(e.rule==="know.decide"&&d.outcome==="connected")spent+=d.cost;
+ const set=(a,b,n)=>{balances[a+":"+b]=n;balances[b+":"+a]=-n;};if(e.rule==="labor.respond"){const x=e.effects.find(x=>x.op==="creditEvent");if(x){const z=x.value;set(z.debtor,z.creditor,(balances[z.debtor+":"+z.creditor]??0)+1);}}
+ if(e.rule==="institution.accept"){const q=e.effects.find(x=>x.op==="institutionClaim").value;assert(w.events.some(x=>x.id===q.service&&x.rule==="labor.respond"),"actual service witness");const z=w.snapshot.creditEvents[q.service],n=balances[z.debtor+":"+z.creditor];assert(n>0,"unpaid bilateral credit");set(z.debtor,z.creditor,n-1);novated++;checks++;}
+ if(e.rule==="institution.pay")paid+=d.amount;if(e.rule==="institution.liquidate"){paid+=d.paid;discharged+=d.unpaid;}
+ }
+ assert(total(w.genesis)+generated-spent===total(w.snapshot),"material conservation");assert(c.canon(balances)===c.canon(w.snapshot.creditBalances),"bilateral reconstruction");
+ const due=Object.values(w.snapshot.institutionClaims).reduce((n,q)=>n+q.remaining,0);assert(novated===paid+discharged+due,"claim conservation");
+ for(const a of Object.values(w.snapshot.entities).filter(x=>x.type==="habitat")){const p=successionPacket(w,a.id,m.trust.prior);assert(verifySuccessionPacket(w,p,m.trust.prior)&&!verifySuccessionPacket(w,{...p,institutionClaims:[...p.institutionClaims,{foreign:true}]},m.trust.prior),"packet scope");packets++;}
+ const estate=w.snapshot.entities.I0?.attrs.energy??0;return {due,paid,discharged,novated,estate,reserved:Math.min(estate,due),shortfall:Math.max(0,due-estate),open:w.snapshot.entities.I0?.attrs.open??null,authority:Object.values(w.snapshot.relations).filter(x=>x.type==="represents").map(x=>x.a),retained:total(w.snapshot),spent};}
+ let fixtureWorld=null;
+ for(const seed of [1500,1501,1502,1503]){let ref=null;for(const recovery of ["retain","recover","liquidate"]){const w=c.generate({seed,ticks:36,recovery});assert(c.validate(w).ok&&c.canon(w)===c.canon(c.generate(w.manifest.config)),"base deterministic");const found=w.events.find(e=>e.rule==="institution.found");if(!ref)ref=w;assert(c.canon(ref.events)===c.canon(w.events),"base matched");const row={seed,recovery,base:metric(w),baseDigest:w.digest};if(found&&found.tick<36){const b=c.branch(w,{mode:"historical",action:"orphanInstitution",tick:found.tick,a:"I0"}),prefix=w.events.filter(e=>e.tick<=found.tick);assert(c.validate(b).ok&&c.canon(prefix)===c.canon(b.events.slice(0,prefix.length)),"branch prefix");row.loss=metric(b);row.lossDigest=b.digest;row.fork=found.tick;if(seed===1501&&recovery==="retain")fixtureWorld={w,found};}rows.push(row);}}
+ assert(fixtureWorld,"funded witness");const {w,found}=fixtureWorld,s=c.replay({...w,events:w.events.filter(e=>e.tick<=found.tick)}),q=Object.values(s.institutionClaims)[0],a=q.debtor,b=q.creditor,i=q.institution,t=found.tick+1;
+ const step=(s,k,args,id="F1")=>c.transition(s,{id,tick:t,rule:"institution."+k,args});
+ const reject=(fn,k)=>{let ok=false;try{fn()}catch(e){if(e.name!=="Inapplicable")throw e;ok=true;}assert(ok,k);checks++;};
+ const trustee=Object.values(s.mandates)[0].nominee;
+ reject(()=>step(s,"recover",{a:trustee,b:i}),"premature dormant authority");
+ const orphan=step(s,"orphan",{a:i}), recovered=step(orphan.state,"recover",{a:trustee,b:i},"F2");reject(()=>step(orphan.state,"pay",{a:trustee,claim:q.service}),"unappointed trustee");reject(()=>step(recovered.state,"recover",{a:trustee,b:i},"F3"),"mandate replay");
+ const d=step(recovered.state,"dispute",{a:trustee,claim:q.service},"F4");reject(()=>step(d.state,"pay",{a:trustee,claim:q.service},"F5"),"disputed payment");const release=step(d.state,"release",{a:b,claim:q.service},"F6");const paid=step(release.state,"pay",{a:trustee,claim:q.service},"F7");assert(paid.state.institutionClaims[q.service].remaining===0&&total(paid.state)===total(s),"released settlement");
+ fixtures.recovery=[orphan.event,recovered.event,d.event,release.event,paid.event];
+ const z=copy(recovered.state),other=Object.values(z.entities).find(e=>e.type==="habitat"&&e.attrs.active&&![a,b,trustee].includes(e.id)).id;
+ // Explicit synthetic second delivered credit, not a generated historical event.
+ z.creditEvents.FS={debtor:trustee,creditor:other,amount:1,request:"fixture"};z.services.FS={actor:other,recipient:trustee,tick:t-1};z.creditBalances[trustee+":"+other]=1;z.creditBalances[other+":"+trustee]=-1;
+ const offer=step(z,"propose",{a:trustee,b:other,institution:i,service:"FS"},"F8"),accepted=step(offer.state,"accept",{a:other,service:"FS"},"F9");assert(accepted.event.decision.shortfall===1&&accepted.event.decision.reserved===1&&accepted.event.decision.available===0,"competing reserve");
+ reject(()=>step(accepted.state,"pay",{a:trustee,claim:q.service},"F10"),"first creditor preference");const disputed=step(accepted.state,"dispute",{a:trustee,claim:"FS"},"F11");reject(()=>step(disputed.state,"liquidate",{a:trustee,b:i},"F12"),"disputed liquidation");
+ const liquidation=step(accepted.state,"liquidate",{a:trustee,b:i},"F13");assert(liquidation.event.decision.paid===1&&liquidation.event.decision.unpaid===1&&liquidation.state.entities[i].attrs.open===0&&total(liquidation.state)===total(z),"pro rata integer liquidation");
+ fixtures.competing=[offer.event,accepted.event,liquidation.event];
+ const h=step(recovered.state,"heir",{a:b,b:other,claim:q.service},"F14"),ha=step(h.state,"heirAssent",{a:other,claim:q.service},"F15");reject(()=>step(ha.state,"inherit",{a:other,claim:q.service},"F16"),"living creditor succession");
+ const pre=copy(ha.state);pre.entities[b].attrs.energy=0;pre.entities[b].attrs.cultures=0;for(const [k,r] of Object.entries(pre.relations))if(r.a===b||r.b===b)delete pre.relations[k];const retired=c.transition(pre,{id:"F17",tick:t+20,rule:"morph.retire",args:{a:b}}),inherited=c.transition(retired.state,{id:"F18",tick:t+20,rule:"institution.inherit",args:{a:other,claim:q.service}});assert(inherited.state.institutionClaims[q.service].creditor===other&&total(inherited.state)===total(pre),"creditor succession");fixtures.heir=[h.event,ha.event,retired.event,inherited.event];
+ return {rows,checks,packets,fixtures};
+}
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("succession.mjs"))console.log(JSON.stringify(successionAudit(bindUniverse,successionRegistry,successionPacket,verifySuccessionPacket,JSON.parse(readFileSync(new URL("../domains/succession-commons.json",import.meta.url),"utf8"))),null,2));
