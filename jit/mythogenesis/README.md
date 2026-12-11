@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0041: [institutional formation and collective choice](src/collective.mjs), [Collective Commons](domains/collective-commons.json), [evidence](evidence/M0041.json). 36 validated histories; voluntary pools settle claims with fewer contributions and substantial exits; prescribed pools settle more, with greater burden. Next: M0042 — institutional reciprocity and distributed burden: distinguish private benefit from common benefit through explicit contribution rights, patronage and service eligibility; let members negotiate contribution and coverage terms, measure free riding and distribution of net costs, and compare enforceable reciprocal commitments with voluntary donation. Preserve actor-local choice and deterministic histories.
+M0042: [institutional reciprocity and distributed burden](src/institution-reciprocity.mjs), [Reciprocity Commons](domains/reciprocity-commons.json), [evidence](evidence/M0042.json). 36 validated histories; deferred reciprocal commitments accumulate estate while covering fewer liabilities, exposing temporal mismatch. Next: M0043 — temporal institutional coordination: reconcile service acquisition and coverage across time; allow outstanding bilateral service claims to remain eligible for subsequent authorized novation with explicit expiry, reserved rights and delayed settlement. Compare pre-funded, deferred and opportunistic coverage under matched scarcity; test delayed demand, exit, default and rights utilization without retrospective double assignment. Preserve prior specimens and deterministic histories.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -84,3 +84,5 @@ M0039: `node test/institutions.mjs` audits institutional identity, voluntary mem
 M0040: `node test/succession.mjs` audits service-credit novation, reserves, orphan recovery, creditor succession and insolvency. Native Node invocation not verified.
 
 M0041: `node test/collective.mjs` audits formation, membership, funding, representation assent, competing offers and service liability novation. Native Node invocation not verified.
+
+M0042: `node test/institution-reciprocity.mjs` audits contributions, negotiated coverage, commitment closure, patronage and distributed burden. Native Node invocation not verified.
