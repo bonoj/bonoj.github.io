@@ -1,0 +1,129 @@
+{
+  "utc": "2026-12-11T14:40:31.319Z",
+  "seed": 1304,
+  "mode": "market",
+  "digest": "6d8115ab",
+  "valid": {
+    "ok": true
+  },
+  "refund": {
+    "id": "E733",
+    "tick": 35,
+    "rule": "labor.expire",
+    "args": {
+      "a": "H3",
+      "request": "E627"
+    },
+    "reads": [
+      {
+        "key": "request:E627",
+        "value": {
+          "id": "E627",
+          "requester": "H3",
+          "investigator": "H1",
+          "target": "R0",
+          "tick": 28,
+          "expires": 36,
+          "fee": 2,
+          "cap": 3,
+          "status": "accepted",
+          "credit": 0,
+          "accepted": 30,
+          "deadline": 34
+        }
+      },
+      {
+        "key": "escrow:E627",
+        "value": 2
+      },
+      {
+        "key": "attr:H3:energy",
+        "value": 5
+      },
+      {
+        "key": "attr:H3:capacity",
+        "value": 6
+      },
+      {
+        "key": "attr:H3:energy",
+        "value": 5
+      },
+      {
+        "key": "responsiveness:H3:H1",
+        "value": null
+      }
+    ],
+    "effects": [
+      {
+        "op": "set",
+        "entity": "H3",
+        "key": "energy",
+        "value": 6
+      },
+      {
+        "op": "escrow",
+        "id": "E627",
+        "value": 1
+      },
+      {
+        "op": "transfer",
+        "id": "E733",
+        "value": {
+          "from": "escrow",
+          "to": "H3",
+          "amount": 1,
+          "request": "E627",
+          "kind": "refund"
+        }
+      },
+      {
+        "op": "responsiveness",
+        "id": "H3:H1",
+        "value": {
+          "actor": "H3",
+          "peer": "H1",
+          "answered": 0,
+          "expired": 1,
+          "latency": 0
+        }
+      },
+      {
+        "op": "request",
+        "id": "E627",
+        "value": {
+          "id": "E627",
+          "requester": "H3",
+          "investigator": "H1",
+          "target": "R0",
+          "tick": 28,
+          "expires": 36,
+          "fee": 2,
+          "cap": 3,
+          "status": "expired",
+          "credit": 0,
+          "accepted": 30,
+          "deadline": 34
+        }
+      }
+    ],
+    "causes": [
+      "E653",
+      "E732"
+    ]
+  },
+  "request": {
+    "id": "E627",
+    "requester": "H3",
+    "investigator": "H1",
+    "target": "R0",
+    "tick": 28,
+    "expires": 36,
+    "fee": 2,
+    "cap": 3,
+    "status": "expired",
+    "credit": 0,
+    "accepted": 30,
+    "deadline": 34
+  },
+  "remainingEscrow": 1
+}
