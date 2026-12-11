@@ -1,1 +1,196 @@
-{}
+{
+  "turn": "M0053",
+  "utc": "2026-12-11T23:15:17.484Z",
+  "execution": "Exact fetched source bodies linked in isolated V8 scopes. Native Node wrapper not invoked. Matched smaller world validated and repeated; long world generated only.",
+  "sourceIdentities": {
+    "src/substrate.mjs": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "src/packs.mjs": "fb685ad935d3e64306142d3535572fd4aa3a3471",
+    "src/engine.mjs": "868b009eaeb6dd8023cd02cb62f52737470e3437",
+    "src/continuity.mjs": "80eb7bc63e9dac0d26f8cad512af196d8422e425",
+    "src/engine-continuity.mjs": "b202ac10dfc6f5fc118ece22696dd072003777e8",
+    "src/projection.mjs": "1b5445a1e1ae386dc3f76e867c4f1def7a81f32c",
+    "test/continuity.mjs": "95de8dae062d3f90abc47210ee2998db7641bdd6"
+  },
+  "design": {
+    "representation": "bounded subset of aggregate population; represented birth/death changes subset, not aggregate count; recognition establishes previously unmodeled adult, not a birth. Recognition age is prescribed, not recovered past.",
+    "birth": "ages 18–49, probability .10 per eligible tick, max three children, 12-tick interval, local cap min(6,pop)",
+    "recognition": "one per place per tick when fewer than min(3,pop), age 18, security goal",
+    "death": "age 65, retain tombstones and genealogy, remove live residence/membership",
+    "migration": "aggregate migration preferentially unrepresented; if all source population represented, move first eligible adult and reassign local membership atomically; no eligible adult rejects migration",
+    "membership": "automatic local institutional affiliation, not voluntary assent; distinct from later Commons semantics"
+  },
+  "long": {
+    "config": {
+      "seed": 52,
+      "places": 8,
+      "ticks": 160
+    },
+    "baseline": {
+      "digest": "a2ff6897",
+      "events": 7870,
+      "living": 0,
+      "births": 5,
+      "deaths": 21,
+      "encounters": 11,
+      "memories": 30,
+      "petitions": 6,
+      "charters": 0,
+      "maxGeneration": 2
+    },
+    "candidate": {
+      "digest": "85307b5a",
+      "events": 12468,
+      "living": 43,
+      "persons": 135,
+      "births": 111,
+      "recognitions": 8,
+      "deaths": 92,
+      "encounters": 511,
+      "lateEncounters": 349,
+      "memories": 180,
+      "livingMemories": 58,
+      "maxGeneration": 6,
+      "petitions": 120,
+      "charters": 5,
+      "places": [
+        [
+          "P0",
+          8,
+          6
+        ],
+        [
+          "P1",
+          17,
+          6
+        ],
+        [
+          "P2",
+          17,
+          4
+        ],
+        [
+          "P3",
+          23,
+          4
+        ],
+        [
+          "P4",
+          16,
+          5
+        ],
+        [
+          "P5",
+          18,
+          6
+        ],
+        [
+          "P6",
+          17,
+          6
+        ],
+        [
+          "P7",
+          12,
+          6
+        ]
+      ],
+      "lastEncounter": {
+        "id": "E12467",
+        "tick": 160,
+        "args": {
+          "a": "A2.1@17@39@87@133",
+          "b": "A3.1@5@49@67@88@122@143",
+          "site": "S:P2:P3",
+          "occurrence": "E10579"
+        },
+        "causes": [
+          "E10481",
+          "E10579",
+          "E10595",
+          "E10934",
+          "E11576",
+          "E7622",
+          "E9982"
+        ]
+      }
+    },
+    "generationElapsedMs": 277036,
+    "validation": "all per-transition constraints passed; standalone full replay and repeat NOT TESTED. Combined attempt timed out."
+  },
+  "matched": {
+    "config": {
+      "seed": 53,
+      "places": 3,
+      "ticks": 120
+    },
+    "baseline": {
+      "digest": "578d401e",
+      "events": 2001,
+      "living": 0,
+      "births": 1,
+      "recognitions": 0,
+      "deaths": 7,
+      "encounters": 11,
+      "lateEncounters": 0,
+      "livingMemories": 0,
+      "maxGeneration": 1,
+      "petitions": 9,
+      "charters": 2
+    },
+    "candidate": {
+      "digest": "70c02d7e",
+      "events": 3231,
+      "living": 17,
+      "births": 35,
+      "recognitions": 3,
+      "deaths": 27,
+      "encounters": 175,
+      "lateEncounters": 76,
+      "livingMemories": 20,
+      "maxGeneration": 4,
+      "petitions": 39,
+      "charters": 2
+    },
+    "checks": {
+      "baselineValidate": true,
+      "candidateValidate": true,
+      "exactRepeat": true,
+      "packets": [
+        [
+          "A1.0@2@39@67",
+          30
+        ],
+        [
+          "A2.1@3@40@70",
+          43
+        ],
+        [
+          "A0.1@18@37@75",
+          29
+        ],
+        [
+          "R:P2:1@11@48@78",
+          33
+        ]
+      ],
+      "branch": {
+        "digest": "c19e49a5",
+        "valid": true,
+        "prefix": true,
+        "site": "S:P0:P1",
+        "tick": 110
+      },
+      "invalidChildRejectedAtomically": true,
+      "earlyDeathRejectedAtomically": true,
+      "invalidRecognitionRejectedAtomically": true
+    }
+  },
+  "limits": [
+    "Combined 160-tick generate/replay/repeat call timed out; separate generation completed. Long candidate replay not claimed.",
+    "60-tick exploratory candidate seed52 digest 9952eff7 validated before persistence; 44 living.",
+    "First source readback exact string comparison failed; remote blob inspected, derivative engine created and exact fetched bytes used for final executions. Subsequent source identity checks passed.",
+    "Prescribed sampling floor and fertility policy guarantee neither unbiased demography nor realism. More encounters are partly mechanical from more living actors; no normalized creative quality claim.",
+    "Recognition supplies initial age without past history; aggregate birth/death accounting remains outside scope. No new Commons coupling or voluntary membership.",
+    "Test driver persisted after component checks, native Node driver not independently executed. Prior engine unchanged."
+  ]
+}
