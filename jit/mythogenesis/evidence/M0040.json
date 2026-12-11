@@ -1,1 +1,1497 @@
-{}
+{
+  "turn": "M0040",
+  "utc": "2026-12-11T15:37:00.506Z",
+  "execution": "Readback source bodies executed in isolated V8 module scopes; native Node imports not tested",
+  "rows": [
+    {
+      "seed": 1500,
+      "recovery": "retain",
+      "base": {
+        "due": 0,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 0,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 0,
+        "open": null,
+        "authority": [],
+        "retained": 93,
+        "spent": 121
+      },
+      "baseDigest": "1d68d067"
+    },
+    {
+      "seed": 1500,
+      "recovery": "recover",
+      "base": {
+        "due": 0,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 0,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 0,
+        "open": null,
+        "authority": [],
+        "retained": 93,
+        "spent": 121
+      },
+      "baseDigest": "3d5fcc4c"
+    },
+    {
+      "seed": 1500,
+      "recovery": "liquidate",
+      "base": {
+        "due": 0,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 0,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 0,
+        "open": null,
+        "authority": [],
+        "retained": 93,
+        "spent": 121
+      },
+      "baseDigest": "8756c2d0"
+    },
+    {
+      "seed": 1501,
+      "recovery": "retain",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 1,
+        "reserved": 1,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [
+          "H4"
+        ],
+        "retained": 93,
+        "spent": 123
+      },
+      "baseDigest": "9997cbf4",
+      "loss": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 1,
+        "reserved": 1,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [],
+        "retained": 93,
+        "spent": 123
+      },
+      "lossDigest": "f77e7b6b",
+      "fork": 14
+    },
+    {
+      "seed": 1501,
+      "recovery": "recover",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 1,
+        "reserved": 1,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [
+          "H4"
+        ],
+        "retained": 93,
+        "spent": 123
+      },
+      "baseDigest": "c85bb3fd",
+      "loss": {
+        "due": 0,
+        "paid": 1,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [
+          "H0"
+        ],
+        "retained": 91,
+        "spent": 123
+      },
+      "lossDigest": "08597217",
+      "fork": 14
+    },
+    {
+      "seed": 1501,
+      "recovery": "liquidate",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 1,
+        "reserved": 1,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [
+          "H4"
+        ],
+        "retained": 93,
+        "spent": 123
+      },
+      "baseDigest": "e2dd7ea5",
+      "loss": {
+        "due": 0,
+        "paid": 1,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 0,
+        "open": 0,
+        "authority": [],
+        "retained": 91,
+        "spent": 123
+      },
+      "lossDigest": "066b29b1",
+      "fork": 14
+    },
+    {
+      "seed": 1502,
+      "recovery": "retain",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 1,
+        "open": 1,
+        "authority": [
+          "H6"
+        ],
+        "retained": 74,
+        "spent": 148
+      },
+      "baseDigest": "ef08be67",
+      "loss": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 1,
+        "open": 1,
+        "authority": [],
+        "retained": 74,
+        "spent": 148
+      },
+      "lossDigest": "2b20c09d",
+      "fork": 19
+    },
+    {
+      "seed": 1502,
+      "recovery": "recover",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 1,
+        "open": 1,
+        "authority": [
+          "H6"
+        ],
+        "retained": 74,
+        "spent": 148
+      },
+      "baseDigest": "df0440a2",
+      "loss": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 1,
+        "open": 1,
+        "authority": [
+          "H0"
+        ],
+        "retained": 74,
+        "spent": 148
+      },
+      "lossDigest": "306f9147",
+      "fork": 19
+    },
+    {
+      "seed": 1502,
+      "recovery": "liquidate",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 1,
+        "open": 1,
+        "authority": [
+          "H6"
+        ],
+        "retained": 74,
+        "spent": 148
+      },
+      "baseDigest": "c3fd162a",
+      "loss": {
+        "due": 0,
+        "paid": 0,
+        "discharged": 1,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 0,
+        "open": 0,
+        "authority": [],
+        "retained": 74,
+        "spent": 148
+      },
+      "lossDigest": "012a2c23",
+      "fork": 19
+    },
+    {
+      "seed": 1503,
+      "recovery": "retain",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 1,
+        "reserved": 1,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [
+          "H0"
+        ],
+        "retained": 71,
+        "spent": 123
+      },
+      "baseDigest": "d3c49d66",
+      "loss": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 1,
+        "reserved": 1,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [],
+        "retained": 71,
+        "spent": 123
+      },
+      "lossDigest": "581c1aa4",
+      "fork": 23
+    },
+    {
+      "seed": 1503,
+      "recovery": "recover",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 1,
+        "reserved": 1,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [
+          "H0"
+        ],
+        "retained": 71,
+        "spent": 123
+      },
+      "baseDigest": "3e78aeaf",
+      "loss": {
+        "due": 0,
+        "paid": 1,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [
+          "H2"
+        ],
+        "retained": 67,
+        "spent": 129
+      },
+      "lossDigest": "a3bf5bc1",
+      "fork": 23
+    },
+    {
+      "seed": 1503,
+      "recovery": "liquidate",
+      "base": {
+        "due": 1,
+        "paid": 0,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 1,
+        "reserved": 1,
+        "shortfall": 0,
+        "open": 1,
+        "authority": [
+          "H0"
+        ],
+        "retained": 71,
+        "spent": 123
+      },
+      "baseDigest": "09a0a61f",
+      "loss": {
+        "due": 0,
+        "paid": 1,
+        "discharged": 0,
+        "novated": 1,
+        "estate": 0,
+        "reserved": 0,
+        "shortfall": 0,
+        "open": 0,
+        "authority": [],
+        "retained": 67,
+        "spent": 129
+      },
+      "lossDigest": "2dcf0b9f",
+      "fork": 23
+    }
+  ],
+  "checks": 25,
+  "packets": 158,
+  "fixtures": {
+    "recovery": [
+      {
+        "id": "F1",
+        "tick": 15,
+        "rule": "institution.orphan",
+        "args": {
+          "a": "I0"
+        },
+        "reads": [
+          {
+            "key": "attr:I0:open",
+            "value": 1
+          },
+          {
+            "key": "rel:represents:H4:I0",
+            "value": {
+              "id": "represents:H4:I0",
+              "type": "represents",
+              "a": "H4",
+              "b": "I0",
+              "value": 1,
+              "since": 14
+            }
+          },
+          {
+            "key": "rel:represents:H4:I0",
+            "value": {
+              "id": "represents:H4:I0",
+              "type": "represents",
+              "a": "H4",
+              "b": "I0",
+              "value": 1,
+              "since": 14
+            }
+          },
+          {
+            "key": "rel:member:H4:I0",
+            "value": {
+              "id": "member:H4:I0",
+              "type": "member",
+              "a": "H4",
+              "b": "I0",
+              "value": 1,
+              "since": 14
+            }
+          }
+        ],
+        "effects": [
+          {
+            "op": "removeRelation",
+            "id": "represents:H4:I0"
+          },
+          {
+            "op": "removeRelation",
+            "id": "member:H4:I0"
+          }
+        ],
+        "causes": [
+          "E334"
+        ],
+        "decision": {
+          "lostMemberships": [
+            "H4"
+          ]
+        }
+      },
+      {
+        "id": "F2",
+        "tick": 15,
+        "rule": "institution.recover",
+        "args": {
+          "a": "H0",
+          "b": "I0"
+        },
+        "reads": [
+          {
+            "key": "mandate:I0:H0",
+            "value": {
+              "institution": "I0",
+              "nominee": "H0",
+              "issuer": "H4",
+              "accepted": true,
+              "used": false
+            }
+          },
+          {
+            "key": "attr:H0:active",
+            "value": 1
+          },
+          {
+            "key": "attr:I0:open",
+            "value": 1
+          },
+          {
+            "key": "rel:member:H0:I0",
+            "value": null
+          },
+          {
+            "key": "rel:member:H0:I0",
+            "value": null
+          },
+          {
+            "key": "rel:represents:H0:I0",
+            "value": null
+          }
+        ],
+        "effects": [
+          {
+            "op": "relation",
+            "id": "member:H0:I0",
+            "value": 1
+          },
+          {
+            "op": "relation",
+            "id": "represents:H0:I0",
+            "value": 1
+          },
+          {
+            "op": "mandate",
+            "id": "I0:H0",
+            "value": {
+              "institution": "I0",
+              "nominee": "H0",
+              "issuer": "H4",
+              "accepted": true,
+              "used": true
+            }
+          }
+        ],
+        "causes": [
+          "E334",
+          "E337"
+        ]
+      },
+      {
+        "id": "F4",
+        "tick": 15,
+        "rule": "institution.dispute",
+        "args": {
+          "a": "H0",
+          "claim": "E333"
+        },
+        "reads": [
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "attr:H0:active",
+            "value": 1
+          },
+          {
+            "key": "attr:I0:open",
+            "value": 1
+          },
+          {
+            "key": "rel:member:H0:I0",
+            "value": {
+              "id": "member:H0:I0",
+              "type": "member",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "rel:represents:H0:I0",
+            "value": {
+              "id": "represents:H0:I0",
+              "type": "represents",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          }
+        ],
+        "effects": [
+          {
+            "op": "institutionClaim",
+            "id": "E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": true
+            }
+          }
+        ],
+        "causes": [
+          "E334",
+          "E339",
+          "F2"
+        ]
+      },
+      {
+        "id": "F6",
+        "tick": 15,
+        "rule": "institution.release",
+        "args": {
+          "a": "H1",
+          "claim": "E333"
+        },
+        "reads": [
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": true
+            }
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "institutionClaim",
+            "id": "E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          }
+        ],
+        "causes": [
+          "F4"
+        ]
+      },
+      {
+        "id": "F7",
+        "tick": 15,
+        "rule": "institution.pay",
+        "args": {
+          "a": "H0",
+          "claim": "E333"
+        },
+        "reads": [
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "attr:H0:active",
+            "value": 1
+          },
+          {
+            "key": "attr:I0:open",
+            "value": 1
+          },
+          {
+            "key": "rel:member:H0:I0",
+            "value": {
+              "id": "member:H0:I0",
+              "type": "member",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "rel:represents:H0:I0",
+            "value": {
+              "id": "represents:H0:I0",
+              "type": "represents",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          },
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "attr:I0:energy",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:capacity",
+            "value": 5
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 2
+          },
+          {
+            "key": "attr:I0:energy",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:capacity",
+            "value": 5
+          },
+          {
+            "key": "attr:I0:energy",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "I0",
+            "key": "energy",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "institutionClaim",
+            "id": "E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 0,
+              "disputed": false
+            }
+          },
+          {
+            "op": "institutionTransfer",
+            "id": "F7",
+            "value": {
+              "claim": "E333",
+              "from": "I0",
+              "to": "H1",
+              "amount": 1
+            }
+          }
+        ],
+        "causes": [
+          "E333",
+          "E334",
+          "E335",
+          "F2",
+          "F6"
+        ],
+        "decision": {
+          "claim": "E333",
+          "amount": 1
+        }
+      }
+    ],
+    "competing": [
+      {
+        "id": "F8",
+        "tick": 15,
+        "rule": "institution.propose",
+        "args": {
+          "a": "H0",
+          "b": "H2",
+          "institution": "I0",
+          "service": "FS"
+        },
+        "reads": [
+          {
+            "key": "creditEvent:FS",
+            "value": {
+              "debtor": "H0",
+              "creditor": "H2",
+              "amount": 1,
+              "request": "fixture"
+            }
+          },
+          {
+            "key": "service:FS",
+            "value": {
+              "actor": "H2",
+              "recipient": "H0",
+              "tick": 14
+            }
+          },
+          {
+            "key": "attr:H0:active",
+            "value": 1
+          },
+          {
+            "key": "attr:I0:open",
+            "value": 1
+          },
+          {
+            "key": "rel:member:H0:I0",
+            "value": {
+              "id": "member:H0:I0",
+              "type": "member",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "rel:represents:H0:I0",
+            "value": {
+              "id": "represents:H0:I0",
+              "type": "represents",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "attr:H2:active",
+            "value": 1
+          },
+          {
+            "key": "creditBalance:H0:H2",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "novation",
+            "id": "FS",
+            "value": {
+              "institution": "I0",
+              "debtor": "H0",
+              "creditor": "H2",
+              "service": "FS",
+              "status": "offered",
+              "origin": "F8"
+            }
+          }
+        ],
+        "causes": [
+          "E334",
+          "F2"
+        ]
+      },
+      {
+        "id": "F9",
+        "tick": 15,
+        "rule": "institution.accept",
+        "args": {
+          "a": "H2",
+          "service": "FS"
+        },
+        "reads": [
+          {
+            "key": "novation:FS",
+            "value": {
+              "institution": "I0",
+              "debtor": "H0",
+              "creditor": "H2",
+              "service": "FS",
+              "status": "offered",
+              "origin": "F8"
+            }
+          },
+          {
+            "key": "attr:H2:active",
+            "value": 1
+          },
+          {
+            "key": "attr:H0:active",
+            "value": 1
+          },
+          {
+            "key": "attr:I0:open",
+            "value": 1
+          },
+          {
+            "key": "rel:member:H0:I0",
+            "value": {
+              "id": "member:H0:I0",
+              "type": "member",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "rel:represents:H0:I0",
+            "value": {
+              "id": "represents:H0:I0",
+              "type": "represents",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "creditBalance:H0:H2",
+            "value": 1
+          },
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "institutionClaim:FS",
+            "value": {
+              "institution": "I0",
+              "creditor": "H2",
+              "originalCreditor": "H2",
+              "debtor": "H0",
+              "service": "FS",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "attr:I0:energy",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "creditBalance",
+            "id": "H0:H2",
+            "value": 0
+          },
+          {
+            "op": "creditBalance",
+            "id": "H2:H0",
+            "value": 0
+          },
+          {
+            "op": "institutionClaim",
+            "id": "FS",
+            "value": {
+              "institution": "I0",
+              "creditor": "H2",
+              "originalCreditor": "H2",
+              "debtor": "H0",
+              "service": "FS",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "op": "novation",
+            "id": "FS",
+            "value": {
+              "institution": "I0",
+              "debtor": "H0",
+              "creditor": "H2",
+              "service": "FS",
+              "status": "accepted",
+              "origin": "F8"
+            }
+          }
+        ],
+        "causes": [
+          "E334",
+          "E335",
+          "E339",
+          "F2",
+          "F8",
+          "F9"
+        ],
+        "decision": {
+          "service": "FS",
+          "due": 2,
+          "estate": 1,
+          "reserved": 1,
+          "available": 0,
+          "shortfall": 1
+        }
+      },
+      {
+        "id": "F13",
+        "tick": 15,
+        "rule": "institution.liquidate",
+        "args": {
+          "a": "H0",
+          "b": "I0"
+        },
+        "reads": [
+          {
+            "key": "attr:H0:active",
+            "value": 1
+          },
+          {
+            "key": "attr:I0:open",
+            "value": 1
+          },
+          {
+            "key": "rel:member:H0:I0",
+            "value": {
+              "id": "member:H0:I0",
+              "type": "member",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "rel:represents:H0:I0",
+            "value": {
+              "id": "represents:H0:I0",
+              "type": "represents",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "institutionClaim:FS",
+            "value": {
+              "institution": "I0",
+              "creditor": "H2",
+              "originalCreditor": "H2",
+              "debtor": "H0",
+              "service": "FS",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "institutionClaim:FS",
+            "value": {
+              "institution": "I0",
+              "creditor": "H2",
+              "originalCreditor": "H2",
+              "debtor": "H0",
+              "service": "FS",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "attr:I0:energy",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          },
+          {
+            "key": "attr:H2:active",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:capacity",
+            "value": 5
+          },
+          {
+            "key": "attr:H2:energy",
+            "value": 4
+          },
+          {
+            "key": "attr:H2:capacity",
+            "value": 5
+          },
+          {
+            "key": "attr:I0:energy",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 2
+          },
+          {
+            "key": "attr:H1:capacity",
+            "value": 5
+          },
+          {
+            "key": "attr:I0:energy",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 2
+          },
+          {
+            "key": "rel:member:H0:I0",
+            "value": {
+              "id": "member:H0:I0",
+              "type": "member",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "rel:represents:H0:I0",
+            "value": {
+              "id": "represents:H0:I0",
+              "type": "represents",
+              "a": "H0",
+              "b": "I0",
+              "value": 1,
+              "since": 15
+            }
+          },
+          {
+            "key": "attr:I0:open",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "I0",
+            "key": "energy",
+            "value": 0
+          },
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "energy",
+            "value": 3
+          },
+          {
+            "op": "institutionClaim",
+            "id": "E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 0,
+              "disputed": false
+            }
+          },
+          {
+            "op": "discharge",
+            "id": "E333",
+            "value": {
+              "claim": "E333",
+              "paid": 1,
+              "unpaid": 0,
+              "origin": "F13"
+            }
+          },
+          {
+            "op": "institutionClaim",
+            "id": "FS",
+            "value": {
+              "institution": "I0",
+              "creditor": "H2",
+              "originalCreditor": "H2",
+              "debtor": "H0",
+              "service": "FS",
+              "amount": 1,
+              "remaining": 0,
+              "disputed": false
+            }
+          },
+          {
+            "op": "discharge",
+            "id": "FS",
+            "value": {
+              "claim": "FS",
+              "paid": 0,
+              "unpaid": 1,
+              "origin": "F13"
+            }
+          },
+          {
+            "op": "removeRelation",
+            "id": "member:H0:I0"
+          },
+          {
+            "op": "removeRelation",
+            "id": "represents:H0:I0"
+          },
+          {
+            "op": "set",
+            "entity": "I0",
+            "key": "open",
+            "value": 0
+          }
+        ],
+        "causes": [
+          "E329",
+          "E333",
+          "E334",
+          "E335",
+          "E339",
+          "F2",
+          "F9"
+        ],
+        "decision": {
+          "estate": 1,
+          "liabilities": 2,
+          "paid": 1,
+          "unpaid": 1
+        }
+      }
+    ],
+    "heir": [
+      {
+        "id": "F14",
+        "tick": 15,
+        "rule": "institution.heir",
+        "args": {
+          "a": "H1",
+          "b": "H2",
+          "claim": "E333"
+        },
+        "reads": [
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          },
+          {
+            "key": "attr:H2:active",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "creditHeir",
+            "id": "E333",
+            "value": {
+              "from": "H1",
+              "to": "H2",
+              "accepted": false
+            }
+          }
+        ],
+        "causes": [
+          "E339"
+        ]
+      },
+      {
+        "id": "F15",
+        "tick": 15,
+        "rule": "institution.heirAssent",
+        "args": {
+          "a": "H2",
+          "claim": "E333"
+        },
+        "reads": [
+          {
+            "key": "creditHeir:E333",
+            "value": {
+              "from": "H1",
+              "to": "H2",
+              "accepted": false
+            }
+          },
+          {
+            "key": "attr:H2:active",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "creditHeir",
+            "id": "E333",
+            "value": {
+              "from": "H1",
+              "to": "H2",
+              "accepted": true
+            }
+          }
+        ],
+        "causes": [
+          "F14"
+        ]
+      },
+      {
+        "id": "F17",
+        "tick": 35,
+        "rule": "morph.retire",
+        "args": {
+          "a": "H1"
+        },
+        "reads": [
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:cultures",
+            "value": 0
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 0
+          },
+          {
+            "key": "birthTick:H1",
+            "value": 0
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "active",
+            "value": 0
+          },
+          {
+            "op": "succession",
+            "id": "H1",
+            "value": {
+              "actor": "H1",
+              "peers": [],
+              "tick": 35,
+              "origin": "F17"
+            }
+          }
+        ],
+        "causes": [
+          "E331",
+          "E333"
+        ]
+      },
+      {
+        "id": "F18",
+        "tick": 35,
+        "rule": "institution.inherit",
+        "args": {
+          "a": "H2",
+          "claim": "E333"
+        },
+        "reads": [
+          {
+            "key": "institutionClaim:E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H1",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          },
+          {
+            "key": "creditHeir:E333",
+            "value": {
+              "from": "H1",
+              "to": "H2",
+              "accepted": true
+            }
+          },
+          {
+            "key": "attr:H2:active",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 0
+          }
+        ],
+        "effects": [
+          {
+            "op": "institutionClaim",
+            "id": "E333",
+            "value": {
+              "institution": "I0",
+              "creditor": "H2",
+              "originalCreditor": "H1",
+              "debtor": "H4",
+              "service": "E333",
+              "amount": 1,
+              "remaining": 1,
+              "disputed": false
+            }
+          }
+        ],
+        "causes": [
+          "E339",
+          "F15",
+          "F17"
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Four seeds explored, one no institution, three eligible; not held out",
+    "Scripted assent, trustee selection and liquidation policy, no endogenous adoption",
+    "Historical loss removes memberships and authority, not biological habitat retirement; actual creditor retirement on constructed prestate",
+    "One naturally novated service per history; competing credit fixture uses explicitly synthetic second service",
+    "Proportional integer liquidation uses deterministic remainder tie-break; legitimacy not established",
+    "No residual estate distribution or contested succession adjudication; capacity may block settlement",
+    "Synthetic fixtures not generated full histories"
+  ]
+}
