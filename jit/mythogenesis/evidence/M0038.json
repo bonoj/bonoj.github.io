@@ -1,0 +1,1769 @@
+{
+  "turn": "M0038",
+  "utc": "2026-12-11T14:56:11.202Z",
+  "identities": {
+    "src/substrate.mjs": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "src/mechanisms.mjs": "ff9526ec20978decaac598d78ea37b9953c6f9e4",
+    "src/graph.mjs": "c9ad5fef16e2cd1032bea91167a6aaa6e01d714e",
+    "src/morphogenesis.mjs": "5f2500ed3836f88910e6c4e0af1745c144dfd9e6",
+    "src/relationship-policy.mjs": "73469c4ead5d692f1aeb34487694fa01d739fac4",
+    "src/epistemic.mjs": "17780446e7a491f6a465b581f63cd46a7c883dfd",
+    "src/consequences.mjs": "959e84d39f1c2f1558d67dfed4f9f41007243254",
+    "src/adjudication.mjs": "99c6b58e96c43a7cacc46be6db4782b205e56ce5",
+    "src/lineage.mjs": "b22bf52ff0d320a1ba2200a3183780f594be4696",
+    "src/trust.mjs": "5679587fe324e44e4105f2485483f721fb653a6e",
+    "src/agency.mjs": "6b2caac209aaab2720168bfa124fc2354269ad12",
+    "test/epistemic-agency.mjs": "e8577e59508d25e5ed27e771e91f8276c4ae2c07",
+    "domains/agency-commons.json": "941faf5eab1cf5c0f3db31c5b2b25fe88d2e84c4",
+    "src/situated.mjs": "c73fbc260507ac6d275a4e24fba9b5f00dac9e29",
+    "test/situated-choice.mjs": "726f60a4d1523bb8764d512a3fdc0663b860ed65",
+    "domains/situated-commons.json": "8d99b70cf45500ddc8a8349c3e8ec2280b0298dc",
+    "src/valuation.mjs": "3f2112b70005a5a2c66ee1f87a7f462953b62feb",
+    "test/valuation.mjs": "11923d15ebcd1bce8e73938f131e534b78af0d13",
+    "domains/valuation-commons.json": "46d70aa14db0279e51b5a903b8585b32e6ab388d",
+    "src/credit.mjs": "a410e6ab496d9ac7cfd01b6d751b49aa3dea6ad5",
+    "test/credit.mjs": "65a1d389f5a94ce421915d6bb9ff4d5d5ecec7d2",
+    "domains/credit-commons.json": "0117c337c9a4ac4ccfd595d597b412d3a4d15fc4",
+    "src/labor.mjs": "743efdd09f167a60a1b382424c8d45f239ffd3b3",
+    "test/labor.mjs": "b262b4703f7f6b194982ef41714284714144f39c",
+    "domains/labor-commons.json": "a0a117ac3eb06f54366c8b03bb88bcb7df1f1439",
+    "src/reciprocal.mjs": "2efb7f6a8227bb7e46320772146d412412548f60",
+    "test/reciprocal.mjs": "040ac5f8b6e3f85f11fcaf40ecec02cb505d7c16",
+    "domains/reciprocal-commons.json": "a2d4b2d27d580f99220e7b4fb3fba7111207cf8f",
+    "src/contracts.mjs": "30aee621661646619545dc092f9fde267ed3f928",
+    "test/contracts.mjs": "08d1e7c5939ba7b190af9520bf3a5a2ef4bcad73",
+    "domains/contract-commons.json": "d1f6e07439e7081e90bca4abf17618c31bbcd22b",
+    "src/obligations.mjs": "e99cb74e7578badeab0b2dfa2d5fc189ee982fed",
+    "test/obligations.mjs": "80d2c4ef0559a833582c2b41a1e8a0f82a991207",
+    "domains/obligation-commons.json": "e654847230217c588d9aa5a80892345f0e00034f"
+  },
+  "segments": {
+    "evidence/M0038-1400.json": "4488d9fd93f7640c346666f6f93dd2d679ddcbfd",
+    "evidence/M0038-1401.json": "8c95fe9f1f44fc652335835cefd5a425a125931d",
+    "evidence/M0038-1402.json": "6895b7a9e9a26047e06d2626a78b2f39c179cbb7",
+    "evidence/M0038-1403.json": "dc6720cd8f49e776e2535514e801116a45b364c4",
+    "evidence/M0038-prior.json": "71ec019af685eba288b06a367dd7c8e3e858b5e8",
+    "evidence/M0038-fixtures.json": "ed0e5ae20a0a65f0eb72ad06deeab6762a0ad2cc"
+  },
+  "priorIdentityExact": true,
+  "priorAuditExact": 3,
+  "results": [
+    {
+      "seed": 1400,
+      "mode": "retain",
+      "genesis": "8afcd284",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 11,
+          "a": "H1",
+          "b": "H2",
+          "origin": "E287"
+        },
+        "request": {
+          "tick": 8,
+          "a": "H2",
+          "b": "H1",
+          "origin": "E226"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 8,
+          "delivered": 88,
+          "connected": 9,
+          "mistaken": 3,
+          "issued": 1,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 93,
+          "spent": 129
+        },
+        "service": {
+          "links": 8,
+          "delivered": 84,
+          "connected": 12,
+          "mistaken": 3,
+          "issued": 2,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 1,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 92,
+          "spent": 126
+        },
+        "request": {
+          "links": 8,
+          "delivered": 89,
+          "connected": 9,
+          "mistaken": 2,
+          "issued": 3,
+          "cancelled": 1,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 91,
+          "spent": 131
+        }
+      },
+      "digests": {
+        "base": "24ac46a1",
+        "service": "acfbdede",
+        "request": "25c506f6"
+      }
+    },
+    {
+      "seed": 1400,
+      "mode": "settle",
+      "genesis": "8afcd284",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 11,
+          "a": "H1",
+          "b": "H2",
+          "origin": "E287"
+        },
+        "request": {
+          "tick": 8,
+          "a": "H2",
+          "b": "H1",
+          "origin": "E226"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 8,
+          "delivered": 88,
+          "connected": 9,
+          "mistaken": 3,
+          "issued": 1,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 93,
+          "spent": 129
+        },
+        "service": {
+          "links": 8,
+          "delivered": 83,
+          "connected": 12,
+          "mistaken": 3,
+          "issued": 2,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 1,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 93,
+          "spent": 125
+        },
+        "request": {
+          "links": 8,
+          "delivered": 89,
+          "connected": 9,
+          "mistaken": 2,
+          "issued": 3,
+          "cancelled": 1,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 91,
+          "spent": 131
+        }
+      },
+      "digests": {
+        "base": "7e77677f",
+        "service": "d29bbe95",
+        "request": "cd5ab37a"
+      }
+    },
+    {
+      "seed": 1400,
+      "mode": "forgive",
+      "genesis": "8afcd284",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 11,
+          "a": "H1",
+          "b": "H2",
+          "origin": "E287"
+        },
+        "request": {
+          "tick": 8,
+          "a": "H2",
+          "b": "H1",
+          "origin": "E226"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 8,
+          "delivered": 88,
+          "connected": 9,
+          "mistaken": 3,
+          "issued": 1,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 93,
+          "spent": 129
+        },
+        "service": {
+          "links": 8,
+          "delivered": 84,
+          "connected": 12,
+          "mistaken": 3,
+          "issued": 2,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 1,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 92,
+          "spent": 126
+        },
+        "request": {
+          "links": 8,
+          "delivered": 89,
+          "connected": 9,
+          "mistaken": 2,
+          "issued": 3,
+          "cancelled": 1,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 91,
+          "spent": 131
+        }
+      },
+      "digests": {
+        "base": "76b1c462",
+        "service": "1e617dff",
+        "request": "6515c50c"
+      }
+    },
+    {
+      "seed": 1400,
+      "mode": "succeed",
+      "genesis": "8afcd284",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 11,
+          "a": "H1",
+          "b": "H2",
+          "origin": "E287"
+        },
+        "request": {
+          "tick": 8,
+          "a": "H2",
+          "b": "H1",
+          "origin": "E226"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 8,
+          "delivered": 88,
+          "connected": 9,
+          "mistaken": 3,
+          "issued": 1,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 93,
+          "spent": 129
+        },
+        "service": {
+          "links": 8,
+          "delivered": 84,
+          "connected": 12,
+          "mistaken": 3,
+          "issued": 2,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 1,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 92,
+          "spent": 126
+        },
+        "request": {
+          "links": 8,
+          "delivered": 89,
+          "connected": 9,
+          "mistaken": 2,
+          "issued": 3,
+          "cancelled": 1,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 91,
+          "spent": 131
+        }
+      },
+      "digests": {
+        "base": "b3efa92a",
+        "service": "70e51e5c",
+        "request": "e5ae367c"
+      }
+    },
+    {
+      "seed": 1401,
+      "mode": "retain",
+      "genesis": "f1866829",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 35,
+          "a": "H1",
+          "b": "H0",
+          "origin": "E884"
+        },
+        "request": {
+          "tick": 32,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E836"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 4,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 4,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 76,
+          "spent": 140
+        },
+        "service": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 4,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 4,
+          "stranded": 1,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 76,
+          "spent": 140
+        },
+        "request": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 3,
+          "cancelled": 0,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 77,
+          "spent": 139
+        }
+      },
+      "digests": {
+        "base": "200cf99f",
+        "service": "523b0bc9",
+        "request": "64172a90"
+      }
+    },
+    {
+      "seed": 1401,
+      "mode": "settle",
+      "genesis": "f1866829",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 35,
+          "a": "H1",
+          "b": "H0",
+          "origin": "E884"
+        },
+        "request": {
+          "tick": 32,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E836"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 4,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 4,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 76,
+          "spent": 140
+        },
+        "service": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 4,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 1,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 76,
+          "spent": 140
+        },
+        "request": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 3,
+          "cancelled": 0,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 77,
+          "spent": 139
+        }
+      },
+      "digests": {
+        "base": "988e3c41",
+        "service": "8d2e5aa1",
+        "request": "0955edb0"
+      }
+    },
+    {
+      "seed": 1401,
+      "mode": "forgive",
+      "genesis": "f1866829",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 35,
+          "a": "H1",
+          "b": "H0",
+          "origin": "E884"
+        },
+        "request": {
+          "tick": 32,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E836"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 4,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 4,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 76,
+          "spent": 140
+        },
+        "service": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 4,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 1,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 76,
+          "spent": 140
+        },
+        "request": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 3,
+          "cancelled": 0,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 77,
+          "spent": 139
+        }
+      },
+      "digests": {
+        "base": "dfa0bb78",
+        "service": "db54aa61",
+        "request": "1c213552"
+      }
+    },
+    {
+      "seed": 1401,
+      "mode": "succeed",
+      "genesis": "f1866829",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 35,
+          "a": "H1",
+          "b": "H0",
+          "origin": "E884"
+        },
+        "request": {
+          "tick": 32,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E836"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 4,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 4,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 76,
+          "spent": 140
+        },
+        "service": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 4,
+          "cancelled": 0,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 4,
+          "stranded": 1,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 76,
+          "spent": 140
+        },
+        "request": {
+          "links": 7,
+          "delivered": 94,
+          "connected": 13,
+          "mistaken": 10,
+          "issued": 3,
+          "cancelled": 0,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 77,
+          "spent": 139
+        }
+      },
+      "digests": {
+        "base": "419cfd8c",
+        "service": "ce33aa0f",
+        "request": "7f444f1a"
+      }
+    },
+    {
+      "seed": 1402,
+      "mode": "retain",
+      "genesis": "50d371a1",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 11,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E214"
+        },
+        "request": {
+          "tick": 8,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E172"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 4,
+          "delivered": 42,
+          "connected": 15,
+          "mistaken": 10,
+          "issued": 6,
+          "cancelled": 2,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 2,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 66,
+          "spent": 84
+        },
+        "service": {
+          "links": 4,
+          "delivered": 36,
+          "connected": 9,
+          "mistaken": 6,
+          "issued": 2,
+          "cancelled": 0,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 2,
+          "outstanding": 2,
+          "stranded": 1,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 77,
+          "spent": 75
+        },
+        "request": {
+          "links": 5,
+          "delivered": 39,
+          "connected": 10,
+          "mistaken": 5,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 2,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 68,
+          "spent": 72
+        }
+      },
+      "digests": {
+        "base": "ee105ac5",
+        "service": "0273dbce",
+        "request": "ac5674e5"
+      }
+    },
+    {
+      "seed": 1402,
+      "mode": "settle",
+      "genesis": "50d371a1",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 11,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E214"
+        },
+        "request": {
+          "tick": 8,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E172"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 4,
+          "delivered": 42,
+          "connected": 15,
+          "mistaken": 10,
+          "issued": 6,
+          "cancelled": 2,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 2,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 66,
+          "spent": 84
+        },
+        "service": {
+          "links": 4,
+          "delivered": 36,
+          "connected": 9,
+          "mistaken": 6,
+          "issued": 2,
+          "cancelled": 0,
+          "closed": 1,
+          "settled": 1,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 2,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 77,
+          "spent": 75
+        },
+        "request": {
+          "links": 5,
+          "delivered": 39,
+          "connected": 10,
+          "mistaken": 5,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 2,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 68,
+          "spent": 72
+        }
+      },
+      "digests": {
+        "base": "21447bb7",
+        "service": "22c1c096",
+        "request": "a17be971"
+      }
+    },
+    {
+      "seed": 1402,
+      "mode": "forgive",
+      "genesis": "50d371a1",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 11,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E214"
+        },
+        "request": {
+          "tick": 8,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E172"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 4,
+          "delivered": 42,
+          "connected": 15,
+          "mistaken": 10,
+          "issued": 6,
+          "cancelled": 2,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 2,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 66,
+          "spent": 84
+        },
+        "service": {
+          "links": 4,
+          "delivered": 36,
+          "connected": 9,
+          "mistaken": 6,
+          "issued": 2,
+          "cancelled": 0,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 1,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 2,
+          "outstanding": 1,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 77,
+          "spent": 75
+        },
+        "request": {
+          "links": 5,
+          "delivered": 39,
+          "connected": 10,
+          "mistaken": 5,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 2,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 68,
+          "spent": 72
+        }
+      },
+      "digests": {
+        "base": "1b9bfe6a",
+        "service": "e0d1ebae",
+        "request": "960c95e7"
+      }
+    },
+    {
+      "seed": 1402,
+      "mode": "succeed",
+      "genesis": "50d371a1",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 11,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E214"
+        },
+        "request": {
+          "tick": 8,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E172"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 4,
+          "delivered": 42,
+          "connected": 15,
+          "mistaken": 10,
+          "issued": 6,
+          "cancelled": 2,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 2,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 66,
+          "spent": 84
+        },
+        "service": {
+          "links": 4,
+          "delivered": 36,
+          "connected": 9,
+          "mistaken": 6,
+          "issued": 2,
+          "cancelled": 0,
+          "closed": 1,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 2,
+          "outstanding": 2,
+          "stranded": 1,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 77,
+          "spent": 75
+        },
+        "request": {
+          "links": 5,
+          "delivered": 39,
+          "connected": 10,
+          "mistaken": 5,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 2,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 68,
+          "spent": 72
+        }
+      },
+      "digests": {
+        "base": "c5fe6752",
+        "service": "d376e3b3",
+        "request": "26c57386"
+      }
+    },
+    {
+      "seed": 1403,
+      "mode": "retain",
+      "genesis": "872f6388",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 19,
+          "a": "H1",
+          "b": "H0",
+          "origin": "E468"
+        },
+        "request": {
+          "tick": 16,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E410"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 8,
+          "delivered": 86,
+          "connected": 6,
+          "mistaken": 2,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 128
+        },
+        "service": {
+          "links": 8,
+          "delivered": 86,
+          "connected": 6,
+          "mistaken": 2,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 128
+        },
+        "request": {
+          "links": 8,
+          "delivered": 88,
+          "connected": 8,
+          "mistaken": 2,
+          "issued": 3,
+          "cancelled": 0,
+          "closed": 2,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 132
+        }
+      },
+      "digests": {
+        "base": "20e18970",
+        "service": "e1b42e87",
+        "request": "98a52c1e"
+      }
+    },
+    {
+      "seed": 1403,
+      "mode": "settle",
+      "genesis": "872f6388",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 19,
+          "a": "H1",
+          "b": "H0",
+          "origin": "E468"
+        },
+        "request": {
+          "tick": 16,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E410"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 8,
+          "delivered": 86,
+          "connected": 6,
+          "mistaken": 2,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 128
+        },
+        "service": {
+          "links": 8,
+          "delivered": 86,
+          "connected": 6,
+          "mistaken": 2,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 128
+        },
+        "request": {
+          "links": 8,
+          "delivered": 88,
+          "connected": 8,
+          "mistaken": 2,
+          "issued": 3,
+          "cancelled": 0,
+          "closed": 2,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 132
+        }
+      },
+      "digests": {
+        "base": "2bde8fd6",
+        "service": "02184c62",
+        "request": "6dd5254f"
+      }
+    },
+    {
+      "seed": 1403,
+      "mode": "forgive",
+      "genesis": "872f6388",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 19,
+          "a": "H1",
+          "b": "H0",
+          "origin": "E468"
+        },
+        "request": {
+          "tick": 16,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E410"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 8,
+          "delivered": 86,
+          "connected": 6,
+          "mistaken": 2,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 128
+        },
+        "service": {
+          "links": 8,
+          "delivered": 86,
+          "connected": 6,
+          "mistaken": 2,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 128
+        },
+        "request": {
+          "links": 8,
+          "delivered": 88,
+          "connected": 8,
+          "mistaken": 2,
+          "issued": 3,
+          "cancelled": 0,
+          "closed": 2,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 132
+        }
+      },
+      "digests": {
+        "base": "71dc6349",
+        "service": "2b89a411",
+        "request": "0f893508"
+      }
+    },
+    {
+      "seed": 1403,
+      "mode": "succeed",
+      "genesis": "872f6388",
+      "matching": {
+        "service": "matched",
+        "request": "matched"
+      },
+      "targets": {
+        "service": {
+          "tick": 19,
+          "a": "H1",
+          "b": "H0",
+          "origin": "E468"
+        },
+        "request": {
+          "tick": 16,
+          "a": "H0",
+          "b": "H1",
+          "origin": "E410"
+        }
+      },
+      "metrics": {
+        "base": {
+          "links": 8,
+          "delivered": 86,
+          "connected": 6,
+          "mistaken": 2,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 128
+        },
+        "service": {
+          "links": 8,
+          "delivered": 86,
+          "connected": 6,
+          "mistaken": 2,
+          "issued": 4,
+          "cancelled": 1,
+          "closed": 0,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 2,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 128
+        },
+        "request": {
+          "links": 8,
+          "delivered": 88,
+          "connected": 8,
+          "mistaken": 2,
+          "issued": 3,
+          "cancelled": 0,
+          "closed": 2,
+          "settled": 0,
+          "forgiven": 0,
+          "succeeded": 0,
+          "refunded": 0,
+          "retired": 0,
+          "outstanding": 3,
+          "stranded": 0,
+          "retiredCredit": 0,
+          "estate": 0,
+          "retained": 84,
+          "spent": 132
+        }
+      },
+      "digests": {
+        "base": "5ca0dda1",
+        "service": "f25ee67f",
+        "request": "7cad99ba"
+      }
+    }
+  ],
+  "sums": [
+    {
+      "mode": "retain",
+      "base": {
+        "histories": 4,
+        "links": 27,
+        "delivered": 310,
+        "connected": 43,
+        "mistaken": 25,
+        "issued": 15,
+        "cancelled": 3,
+        "closed": 1,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 2,
+        "outstanding": 9,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 319,
+        "spent": 481
+      },
+      "service": {
+        "histories": 4,
+        "links": 27,
+        "delivered": 300,
+        "connected": 40,
+        "mistaken": 21,
+        "issued": 12,
+        "cancelled": 1,
+        "closed": 1,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 2,
+        "outstanding": 10,
+        "stranded": 3,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 329,
+        "spent": 469
+      },
+      "request": {
+        "histories": 4,
+        "links": 28,
+        "delivered": 310,
+        "connected": 40,
+        "mistaken": 19,
+        "issued": 13,
+        "cancelled": 2,
+        "closed": 6,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 0,
+        "outstanding": 9,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 320,
+        "spent": 474
+      }
+    },
+    {
+      "mode": "settle",
+      "base": {
+        "histories": 4,
+        "links": 27,
+        "delivered": 310,
+        "connected": 43,
+        "mistaken": 25,
+        "issued": 15,
+        "cancelled": 3,
+        "closed": 1,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 2,
+        "outstanding": 9,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 319,
+        "spent": 481
+      },
+      "service": {
+        "histories": 4,
+        "links": 27,
+        "delivered": 299,
+        "connected": 40,
+        "mistaken": 21,
+        "issued": 12,
+        "cancelled": 1,
+        "closed": 1,
+        "settled": 3,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 2,
+        "outstanding": 7,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 330,
+        "spent": 468
+      },
+      "request": {
+        "histories": 4,
+        "links": 28,
+        "delivered": 310,
+        "connected": 40,
+        "mistaken": 19,
+        "issued": 13,
+        "cancelled": 2,
+        "closed": 6,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 0,
+        "outstanding": 9,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 320,
+        "spent": 474
+      }
+    },
+    {
+      "mode": "forgive",
+      "base": {
+        "histories": 4,
+        "links": 27,
+        "delivered": 310,
+        "connected": 43,
+        "mistaken": 25,
+        "issued": 15,
+        "cancelled": 3,
+        "closed": 1,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 2,
+        "outstanding": 9,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 319,
+        "spent": 481
+      },
+      "service": {
+        "histories": 4,
+        "links": 27,
+        "delivered": 300,
+        "connected": 40,
+        "mistaken": 21,
+        "issued": 12,
+        "cancelled": 1,
+        "closed": 1,
+        "settled": 0,
+        "forgiven": 3,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 2,
+        "outstanding": 7,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 329,
+        "spent": 469
+      },
+      "request": {
+        "histories": 4,
+        "links": 28,
+        "delivered": 310,
+        "connected": 40,
+        "mistaken": 19,
+        "issued": 13,
+        "cancelled": 2,
+        "closed": 6,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 0,
+        "outstanding": 9,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 320,
+        "spent": 474
+      }
+    },
+    {
+      "mode": "succeed",
+      "base": {
+        "histories": 4,
+        "links": 27,
+        "delivered": 310,
+        "connected": 43,
+        "mistaken": 25,
+        "issued": 15,
+        "cancelled": 3,
+        "closed": 1,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 2,
+        "outstanding": 9,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 319,
+        "spent": 481
+      },
+      "service": {
+        "histories": 4,
+        "links": 27,
+        "delivered": 300,
+        "connected": 40,
+        "mistaken": 21,
+        "issued": 12,
+        "cancelled": 1,
+        "closed": 1,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 2,
+        "outstanding": 10,
+        "stranded": 3,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 329,
+        "spent": 469
+      },
+      "request": {
+        "histories": 4,
+        "links": 28,
+        "delivered": 310,
+        "connected": 40,
+        "mistaken": 19,
+        "issued": 13,
+        "cancelled": 2,
+        "closed": 6,
+        "settled": 0,
+        "forgiven": 0,
+        "succeeded": 0,
+        "refunded": 0,
+        "retired": 0,
+        "outstanding": 9,
+        "stranded": 0,
+        "retiredCredit": 0,
+        "estate": 0,
+        "retained": 320,
+        "spent": 474
+      }
+    }
+  ],
+  "checks": 198,
+  "packets": 356,
+  "fixtures": 7,
+  "limitations": [
+    "Native Node imports untested; fetched module bodies executed in V8.",
+    "Four seeds, first observed request and first completed service selected retrospectively; exact event prefixes matched across policy arms. No scarcity-rate or misinformation branch in this turn. Natural experiment uses credit mode only; funded closure/full refund exercised in synthetic atomic fixtures.",
+    "Succession eligibility uses policy-prescribed assent and prior adjacency at retirement, not explicit independently negotiated consent; debtor replacement requires prior debt to retiring debtor. No natural succession or retired-credit exposure in accepted post-service branches. Retain/succeed may leave disconnected credit stranded; settlement requires two active actors and sufficient capacity.",
+    "Closure moves refundable escrow into an owner-specific estate; redemption requires active owner, so estate can remain stranded after retirement. No estate inheritance, enforcement or general transferable credit.",
+    "Positive foregone action verified by two atomic transitions on same constructed state with elevated service benefit; not a natural full-history causal estimate. Controlled fixtures not generated or replay-validated worlds; actual interpreter constraints apply after transition. Packet reconstruction is not security boundary.",
+    "Three M0037 rows reproduced exactly; not full ensemble."
+  ]
+}
