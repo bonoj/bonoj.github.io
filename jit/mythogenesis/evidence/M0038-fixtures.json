@@ -1,0 +1,2332 @@
+{
+  "utc": "2026-12-11T14:51:33.537Z",
+  "fixtures": {
+    "fullRefund": {
+      "id": "F1",
+      "tick": 4,
+      "rule": "labor.expire",
+      "args": {
+        "a": "H0",
+        "request": "Q"
+      },
+      "reads": [
+        {
+          "key": "request:Q",
+          "value": {
+            "id": "Q",
+            "requester": "H0",
+            "investigator": "H1",
+            "target": "R0",
+            "tick": 1,
+            "expires": 3,
+            "status": "accepted",
+            "accepted": 2,
+            "deadline": 3,
+            "fee": 2,
+            "cap": 2
+          }
+        },
+        {
+          "key": "escrow:Q",
+          "value": 2
+        },
+        {
+          "key": "attr:H0:energy",
+          "value": 0
+        },
+        {
+          "key": "attr:H0:capacity",
+          "value": 4
+        },
+        {
+          "key": "attr:H0:energy",
+          "value": 0
+        },
+        {
+          "key": "responsiveness:H0:H1",
+          "value": null
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "H0",
+          "key": "energy",
+          "value": 2
+        },
+        {
+          "op": "escrow",
+          "id": "Q",
+          "value": 0
+        },
+        {
+          "op": "transfer",
+          "id": "F1",
+          "value": {
+            "from": "escrow",
+            "to": "H0",
+            "amount": 2,
+            "request": "Q",
+            "kind": "refund"
+          }
+        },
+        {
+          "op": "responsiveness",
+          "id": "H0:H1",
+          "value": {
+            "actor": "H0",
+            "peer": "H1",
+            "answered": 0,
+            "expired": 1,
+            "latency": 0
+          }
+        },
+        {
+          "op": "request",
+          "id": "Q",
+          "value": {
+            "id": "Q",
+            "requester": "H0",
+            "investigator": "H1",
+            "target": "R0",
+            "tick": 1,
+            "expires": 3,
+            "status": "expired",
+            "accepted": 2,
+            "deadline": 3,
+            "fee": 2,
+            "cap": 2
+          }
+        }
+      ],
+      "causes": []
+    },
+    "closure": [
+      {
+        "id": "F1",
+        "tick": 2,
+        "rule": "obligation.sever",
+        "args": {
+          "a": "H0",
+          "b": "H1"
+        },
+        "reads": [
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": {
+              "id": "exchange:H0:H1",
+              "type": "exchange",
+              "a": "H0",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": {
+              "id": "exchange:H0:H1",
+              "type": "exchange",
+              "a": "H0",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          }
+        ],
+        "effects": [
+          {
+            "op": "removeRelation",
+            "id": "exchange:H0:H1"
+          }
+        ],
+        "causes": [],
+        "decision": {
+          "a": "H0",
+          "b": "H1"
+        }
+      },
+      {
+        "id": "F2",
+        "tick": 3,
+        "rule": "obligation.close",
+        "args": {
+          "a": "H0",
+          "request": "Q"
+        },
+        "reads": [
+          {
+            "key": "request:Q",
+            "value": {
+              "id": "Q",
+              "requester": "H0",
+              "investigator": "H1",
+              "target": "R0",
+              "tick": 1,
+              "expires": 3,
+              "status": "accepted",
+              "accepted": 2,
+              "deadline": 3,
+              "fee": 2,
+              "cap": 2
+            }
+          },
+          {
+            "key": "attr:H0:active",
+            "value": 1
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          },
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": null
+          },
+          {
+            "key": "rel:exchange:H1:H0",
+            "value": null
+          },
+          {
+            "key": "escrow:Q",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "escrow",
+            "id": "Q",
+            "value": 0
+          },
+          {
+            "op": "estate",
+            "id": "Q",
+            "value": {
+              "owner": "H0",
+              "amount": 2,
+              "request": "Q"
+            }
+          },
+          {
+            "op": "closure",
+            "id": "Q",
+            "value": {
+              "request": "Q",
+              "requester": "H0",
+              "investigator": "H1",
+              "tick": 3,
+              "reason": "channel-lost",
+              "accepted": true,
+              "refundable": 2
+            }
+          },
+          {
+            "op": "request",
+            "id": "Q",
+            "value": {
+              "id": "Q",
+              "requester": "H0",
+              "investigator": "H1",
+              "target": "R0",
+              "tick": 1,
+              "expires": 3,
+              "status": "closed",
+              "accepted": 2,
+              "deadline": 3,
+              "fee": 2,
+              "cap": 2,
+              "closure": "F2"
+            }
+          }
+        ],
+        "causes": [
+          "F1"
+        ],
+        "decision": {
+          "request": "Q",
+          "requester": "H0",
+          "investigator": "H1",
+          "tick": 3,
+          "reason": "channel-lost",
+          "accepted": true,
+          "refundable": 2
+        }
+      },
+      {
+        "id": "F3",
+        "tick": 4,
+        "rule": "obligation.redeem",
+        "args": {
+          "a": "H0",
+          "request": "Q"
+        },
+        "reads": [
+          {
+            "key": "estate:Q",
+            "value": {
+              "owner": "H0",
+              "amount": 2,
+              "request": "Q"
+            }
+          },
+          {
+            "key": "attr:H0:energy",
+            "value": 0
+          },
+          {
+            "key": "attr:H0:capacity",
+            "value": 4
+          },
+          {
+            "key": "attr:H0:energy",
+            "value": 0
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H0",
+            "key": "energy",
+            "value": 2
+          },
+          {
+            "op": "estate",
+            "id": "Q",
+            "value": {
+              "owner": "H0",
+              "amount": 0,
+              "request": "Q"
+            }
+          },
+          {
+            "op": "obligationTransfer",
+            "id": "F3",
+            "value": {
+              "from": "estate",
+              "to": "H0",
+              "amount": 2,
+              "request": "Q",
+              "kind": "closure-refund"
+            }
+          }
+        ],
+        "causes": [
+          "F2"
+        ],
+        "decision": {
+          "from": "estate",
+          "to": "H0",
+          "amount": 2,
+          "request": "Q",
+          "kind": "closure-refund"
+        }
+      }
+    ],
+    "settlement": {
+      "id": "F1",
+      "tick": 4,
+      "rule": "obligation.resolve",
+      "args": {
+        "a": "H0",
+        "b": "H1"
+      },
+      "reads": [
+        {
+          "key": "creditBalance:H0:H1",
+          "value": 2
+        },
+        {
+          "key": "creditBalance:H1:H0",
+          "value": -2
+        },
+        {
+          "key": "attr:H0:active",
+          "value": 1
+        },
+        {
+          "key": "attr:H1:active",
+          "value": 1
+        },
+        {
+          "key": "rel:exchange:H0:H1",
+          "value": null
+        },
+        {
+          "key": "rel:exchange:H1:H0",
+          "value": null
+        },
+        {
+          "key": "attr:H0:energy",
+          "value": 2
+        },
+        {
+          "key": "attr:H1:energy",
+          "value": 0
+        },
+        {
+          "key": "attr:H1:capacity",
+          "value": 6
+        },
+        {
+          "key": "attr:H0:energy",
+          "value": 2
+        },
+        {
+          "key": "attr:H1:energy",
+          "value": 0
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "H0",
+          "key": "energy",
+          "value": 0
+        },
+        {
+          "op": "set",
+          "entity": "H1",
+          "key": "energy",
+          "value": 2
+        },
+        {
+          "op": "obligationTransfer",
+          "id": "F1",
+          "value": {
+            "from": "H0",
+            "to": "H1",
+            "amount": 2,
+            "kind": "debt-settlement"
+          }
+        },
+        {
+          "op": "creditBalance",
+          "id": "H0:H1",
+          "value": 0
+        },
+        {
+          "op": "creditBalance",
+          "id": "H1:H0",
+          "value": 0
+        },
+        {
+          "op": "obligationEvent",
+          "id": "F1",
+          "value": {
+            "debtor": "H0",
+            "creditor": "H1",
+            "amount": 2,
+            "mode": "settle",
+            "successor": null,
+            "side": null,
+            "tick": 4,
+            "reason": "channel-lost"
+          }
+        }
+      ],
+      "causes": [],
+      "decision": {
+        "debtor": "H0",
+        "creditor": "H1",
+        "amount": 2,
+        "mode": "settle",
+        "successor": null,
+        "side": null,
+        "tick": 4,
+        "reason": "channel-lost"
+      }
+    },
+    "forgiveness": {
+      "id": "F1",
+      "tick": 4,
+      "rule": "obligation.resolve",
+      "args": {
+        "a": "H0",
+        "b": "H1"
+      },
+      "reads": [
+        {
+          "key": "creditBalance:H0:H1",
+          "value": 2
+        },
+        {
+          "key": "creditBalance:H1:H0",
+          "value": -2
+        },
+        {
+          "key": "attr:H0:active",
+          "value": 1
+        },
+        {
+          "key": "attr:H1:active",
+          "value": 0
+        },
+        {
+          "key": "rel:exchange:H0:H1",
+          "value": null
+        },
+        {
+          "key": "rel:exchange:H1:H0",
+          "value": null
+        }
+      ],
+      "effects": [
+        {
+          "op": "creditBalance",
+          "id": "H0:H1",
+          "value": 0
+        },
+        {
+          "op": "creditBalance",
+          "id": "H1:H0",
+          "value": 0
+        },
+        {
+          "op": "obligationEvent",
+          "id": "F1",
+          "value": {
+            "debtor": "H0",
+            "creditor": "H1",
+            "amount": 2,
+            "mode": "forgive",
+            "successor": null,
+            "side": null,
+            "tick": 4,
+            "reason": "creditor-retired"
+          }
+        }
+      ],
+      "causes": [],
+      "decision": {
+        "debtor": "H0",
+        "creditor": "H1",
+        "amount": 2,
+        "mode": "forgive",
+        "successor": null,
+        "side": null,
+        "tick": 4,
+        "reason": "creditor-retired"
+      }
+    },
+    "creditorSuccession": {
+      "id": "F1",
+      "tick": 4,
+      "rule": "obligation.resolve",
+      "args": {
+        "a": "H0",
+        "b": "H1",
+        "successor": "H2"
+      },
+      "reads": [
+        {
+          "key": "creditBalance:H0:H1",
+          "value": 2
+        },
+        {
+          "key": "creditBalance:H1:H0",
+          "value": -2
+        },
+        {
+          "key": "attr:H0:active",
+          "value": 1
+        },
+        {
+          "key": "attr:H1:active",
+          "value": 0
+        },
+        {
+          "key": "rel:exchange:H0:H1",
+          "value": null
+        },
+        {
+          "key": "rel:exchange:H1:H0",
+          "value": null
+        },
+        {
+          "key": "succession:H1",
+          "value": {
+            "actor": "H1",
+            "peers": [
+              "H2"
+            ],
+            "tick": 3,
+            "origin": "fixture"
+          }
+        },
+        {
+          "key": "rel:exchange:H2:H0",
+          "value": null
+        },
+        {
+          "key": "rel:exchange:H0:H2",
+          "value": {
+            "id": "exchange:H0:H2",
+            "type": "exchange",
+            "a": "H0",
+            "b": "H2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "creditBalance:H0:H2",
+          "value": 0
+        },
+        {
+          "key": "creditBalance:H2:H0",
+          "value": 0
+        }
+      ],
+      "effects": [
+        {
+          "op": "creditBalance",
+          "id": "H0:H2",
+          "value": 2
+        },
+        {
+          "op": "creditBalance",
+          "id": "H2:H0",
+          "value": -2
+        },
+        {
+          "op": "creditBalance",
+          "id": "H0:H1",
+          "value": 0
+        },
+        {
+          "op": "creditBalance",
+          "id": "H1:H0",
+          "value": 0
+        },
+        {
+          "op": "obligationEvent",
+          "id": "F1",
+          "value": {
+            "debtor": "H0",
+            "creditor": "H1",
+            "amount": 2,
+            "mode": "succeed",
+            "successor": "H2",
+            "side": "creditor",
+            "tick": 4,
+            "reason": "creditor-retired"
+          }
+        }
+      ],
+      "causes": [],
+      "decision": {
+        "debtor": "H0",
+        "creditor": "H1",
+        "amount": 2,
+        "mode": "succeed",
+        "successor": "H2",
+        "side": "creditor",
+        "tick": 4,
+        "reason": "creditor-retired"
+      }
+    },
+    "debtorSuccession": {
+      "id": "F1",
+      "tick": 4,
+      "rule": "obligation.resolve",
+      "args": {
+        "a": "H1",
+        "b": "H0",
+        "successor": "H2"
+      },
+      "reads": [
+        {
+          "key": "creditBalance:H1:H0",
+          "value": 2
+        },
+        {
+          "key": "creditBalance:H0:H1",
+          "value": -2
+        },
+        {
+          "key": "attr:H1:active",
+          "value": 0
+        },
+        {
+          "key": "attr:H0:active",
+          "value": 1
+        },
+        {
+          "key": "rel:exchange:H1:H0",
+          "value": null
+        },
+        {
+          "key": "rel:exchange:H0:H1",
+          "value": null
+        },
+        {
+          "key": "succession:H1",
+          "value": {
+            "actor": "H1",
+            "peers": [
+              "H2"
+            ],
+            "tick": 3,
+            "origin": "fixture"
+          }
+        },
+        {
+          "key": "rel:exchange:H2:H0",
+          "value": null
+        },
+        {
+          "key": "rel:exchange:H0:H2",
+          "value": {
+            "id": "exchange:H0:H2",
+            "type": "exchange",
+            "a": "H0",
+            "b": "H2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "creditBalance:H2:H0",
+          "value": 0
+        },
+        {
+          "key": "creditBalance:H0:H2",
+          "value": 0
+        },
+        {
+          "key": "creditBalance:H2:H1",
+          "value": 2
+        },
+        {
+          "key": "creditBalance:H2:H1",
+          "value": 2
+        }
+      ],
+      "effects": [
+        {
+          "op": "creditBalance",
+          "id": "H2:H0",
+          "value": 2
+        },
+        {
+          "op": "creditBalance",
+          "id": "H0:H2",
+          "value": -2
+        },
+        {
+          "op": "creditBalance",
+          "id": "H2:H1",
+          "value": 0
+        },
+        {
+          "op": "creditBalance",
+          "id": "H1:H2",
+          "value": 0
+        },
+        {
+          "op": "creditBalance",
+          "id": "H1:H0",
+          "value": 0
+        },
+        {
+          "op": "creditBalance",
+          "id": "H0:H1",
+          "value": 0
+        },
+        {
+          "op": "obligationEvent",
+          "id": "F1",
+          "value": {
+            "debtor": "H1",
+            "creditor": "H0",
+            "amount": 2,
+            "mode": "succeed",
+            "successor": "H2",
+            "side": "debtor",
+            "tick": 4,
+            "reason": "debtor-retired"
+          }
+        }
+      ],
+      "causes": [],
+      "decision": {
+        "debtor": "H1",
+        "creditor": "H0",
+        "amount": 2,
+        "mode": "succeed",
+        "successor": "H2",
+        "side": "debtor",
+        "tick": 4,
+        "reason": "debtor-retired"
+      }
+    },
+    "displacement": {
+      "service": {
+        "id": "F1",
+        "tick": 4,
+        "rule": "labor.respond",
+        "args": {
+          "a": "H1",
+          "request": "Q"
+        },
+        "reads": [
+          {
+            "key": "request:Q",
+            "value": {
+              "id": "Q",
+              "requester": "H0",
+              "investigator": "H1",
+              "target": "R0",
+              "tick": 1,
+              "expires": 8,
+              "status": "accepted",
+              "accepted": 2,
+              "deadline": 8,
+              "fee": 0,
+              "cap": 0,
+              "credit": 1
+            }
+          },
+          {
+            "key": "rel:exchange:H1:H0",
+            "value": null
+          },
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": {
+              "id": "exchange:H0:H1",
+              "type": "exchange",
+              "a": "H0",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "quarantine:H0",
+            "value": 0
+          },
+          {
+            "key": "escrow:Q",
+            "value": 0
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:capacity",
+            "value": 6
+          },
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          },
+          {
+            "key": "verification:H1:R0",
+            "value": null
+          },
+          {
+            "key": "verification:H1:R1",
+            "value": null
+          },
+          {
+            "key": "verification:H1:R2",
+            "value": null
+          },
+          {
+            "key": "verification:H1:R3",
+            "value": null
+          },
+          {
+            "key": "verification:H1:R4",
+            "value": null
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "inquiryBudget:H1",
+            "value": 0
+          },
+          {
+            "key": "quarantine:H1",
+            "value": 0
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R0",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R1",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R2",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R3",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R4",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "rel:exchange:H1:H0",
+            "value": null
+          },
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": {
+              "id": "exchange:H0:H1",
+              "type": "exchange",
+              "a": "H0",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "responsiveness:H1:H0",
+            "value": null
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "rel:exchange:H1:H2",
+            "value": {
+              "id": "exchange:H1:H2",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H2",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "responsiveness:H1:H2",
+            "value": null
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "rel:exchange:H1:H3",
+            "value": {
+              "id": "exchange:H1:H3",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H3",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "responsiveness:H1:H3",
+            "value": null
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "inquiryBudget:H1",
+            "value": 0
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "laborSpent:H1",
+            "value": 0
+          },
+          {
+            "key": "attr:R0:energy",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H0:H1",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "responsiveness:H0:H1",
+            "value": null
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "energy",
+            "value": 1
+          },
+          {
+            "op": "laborSpent",
+            "id": "H1",
+            "value": 2
+          },
+          {
+            "op": "serviceChoice",
+            "id": "F1",
+            "value": {
+              "actor": "H1",
+              "request": "Q",
+              "tick": 4,
+              "score": 812,
+              "opportunity": 201,
+              "alternative": {
+                "action": "request",
+                "target": "R0",
+                "peer": "H0",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              "cost": 2,
+              "fee": 0,
+              "cached": false,
+              "energy": 3,
+              "capacity": 6
+            }
+          },
+          {
+            "op": "inquiryBudget",
+            "id": "H1",
+            "value": 1
+          },
+          {
+            "op": "knowledge",
+            "id": "H1:R0",
+            "value": {
+              "holder": "H1",
+              "supplier": "R0",
+              "kind": "verification",
+              "source": "R0",
+              "observed": 4,
+              "learned": 4,
+              "status": "unavailable"
+            }
+          },
+          {
+            "op": "account",
+            "id": "F1:H1",
+            "value": {
+              "holder": "H1",
+              "supplier": "R0",
+              "kind": "verification",
+              "source": "R0",
+              "observed": 4,
+              "learned": 4,
+              "status": "unavailable",
+              "root": "F1",
+              "path": [
+                "H1"
+              ],
+              "forgotten": false
+            }
+          },
+          {
+            "op": "creditBalance",
+            "id": "H0:H1",
+            "value": 1
+          },
+          {
+            "op": "creditBalance",
+            "id": "H1:H0",
+            "value": -1
+          },
+          {
+            "op": "creditEvent",
+            "id": "F1",
+            "value": {
+              "debtor": "H0",
+              "creditor": "H1",
+              "amount": 1,
+              "request": "Q"
+            }
+          },
+          {
+            "op": "account",
+            "id": "F1:H0",
+            "value": {
+              "holder": "H0",
+              "supplier": "R0",
+              "kind": "reported",
+              "source": "H1",
+              "observed": 4,
+              "learned": 4,
+              "status": "unavailable",
+              "root": "F1",
+              "path": [
+                "H1",
+                "H0"
+              ],
+              "forgotten": false
+            }
+          },
+          {
+            "op": "responsiveness",
+            "id": "H0:H1",
+            "value": {
+              "actor": "H0",
+              "peer": "H1",
+              "answered": 1,
+              "expired": 0,
+              "latency": 3
+            }
+          },
+          {
+            "op": "request",
+            "id": "Q",
+            "value": {
+              "id": "Q",
+              "requester": "H0",
+              "investigator": "H1",
+              "target": "R0",
+              "tick": 1,
+              "expires": 8,
+              "status": "answered",
+              "accepted": 2,
+              "deadline": 8,
+              "fee": 0,
+              "cap": 0,
+              "credit": 1,
+              "response": "F1"
+            }
+          },
+          {
+            "op": "service",
+            "id": "F1",
+            "value": {
+              "actor": "H1",
+              "recipient": "H0",
+              "request": "Q",
+              "target": "R0",
+              "root": "F1",
+              "sourceAccount": "F1:H1",
+              "observed": 4,
+              "tick": 4,
+              "cached": false,
+              "cost": 2,
+              "fee": 0,
+              "decision": {
+                "actor": "H1",
+                "request": "Q",
+                "tick": 4,
+                "score": 812,
+                "opportunity": 201,
+                "alternative": {
+                  "action": "request",
+                  "target": "R0",
+                  "peer": "H0",
+                  "cap": 0,
+                  "probability": 8000,
+                  "latency": 2,
+                  "immediate": -114,
+                  "delayed": 315,
+                  "score": 201,
+                  "feasible": true
+                },
+                "cost": 2,
+                "fee": 0,
+                "cached": false,
+                "energy": 3,
+                "capacity": 6
+              },
+              "status": "unavailable"
+            }
+          }
+        ],
+        "causes": [],
+        "decision": {
+          "actor": "H1",
+          "recipient": "H0",
+          "request": "Q",
+          "target": "R0",
+          "root": "F1",
+          "sourceAccount": "F1:H1",
+          "observed": 4,
+          "tick": 4,
+          "cached": false,
+          "cost": 2,
+          "fee": 0,
+          "decision": {
+            "actor": "H1",
+            "request": "Q",
+            "tick": 4,
+            "score": 812,
+            "opportunity": 201,
+            "alternative": {
+              "action": "request",
+              "target": "R0",
+              "peer": "H0",
+              "cap": 0,
+              "probability": 8000,
+              "latency": 2,
+              "immediate": -114,
+              "delayed": 315,
+              "score": 201,
+              "feasible": true
+            },
+            "cost": 2,
+            "fee": 0,
+            "cached": false,
+            "energy": 3,
+            "capacity": 6
+          },
+          "status": "unavailable"
+        }
+      },
+      "alternative": {
+        "id": "F1",
+        "tick": 4,
+        "rule": "labor.request",
+        "args": {
+          "a": "H1",
+          "peer": "H0"
+        },
+        "reads": [
+          {
+            "key": "attr:H1:active",
+            "value": 1
+          },
+          {
+            "key": "verification:H1:R0",
+            "value": null
+          },
+          {
+            "key": "verification:H1:R1",
+            "value": null
+          },
+          {
+            "key": "verification:H1:R2",
+            "value": null
+          },
+          {
+            "key": "verification:H1:R3",
+            "value": null
+          },
+          {
+            "key": "verification:H1:R4",
+            "value": null
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "inquiryBudget:H1",
+            "value": 0
+          },
+          {
+            "key": "quarantine:H1",
+            "value": 0
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R0",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R1",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R2",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R3",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:prob:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:delivery:R4",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "feedbackHistory:H1:inquiry:unknown",
+            "value": []
+          },
+          {
+            "key": "rel:exchange:H1:H0",
+            "value": null
+          },
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": {
+              "id": "exchange:H0:H1",
+              "type": "exchange",
+              "a": "H0",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "responsiveness:H1:H0",
+            "value": null
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H0",
+            "value": 0
+          },
+          {
+            "key": "rel:exchange:H1:H2",
+            "value": {
+              "id": "exchange:H1:H2",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H2",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "responsiveness:H1:H2",
+            "value": null
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H2",
+            "value": 0
+          },
+          {
+            "key": "rel:exchange:H1:H3",
+            "value": {
+              "id": "exchange:H1:H3",
+              "type": "exchange",
+              "a": "H1",
+              "b": "H3",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "responsiveness:H1:H3",
+            "value": null
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "creditBalance:H1:H3",
+            "value": 0
+          },
+          {
+            "key": "rel:exchange:H1:H0",
+            "value": null
+          },
+          {
+            "key": "rel:exchange:H0:H1",
+            "value": {
+              "id": "exchange:H0:H1",
+              "type": "exchange",
+              "a": "H0",
+              "b": "H1",
+              "value": 1,
+              "since": 0
+            }
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 3
+          },
+          {
+            "key": "laborSpent:H1",
+            "value": 0
+          },
+          {
+            "key": "attr:H1:energy",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "op": "set",
+            "entity": "H1",
+            "key": "energy",
+            "value": 2
+          },
+          {
+            "op": "laborSpent",
+            "id": "H1",
+            "value": 1
+          },
+          {
+            "op": "escrow",
+            "id": "F1",
+            "value": 0
+          },
+          {
+            "op": "request",
+            "id": "F1",
+            "value": {
+              "id": "F1",
+              "requester": "H1",
+              "investigator": "H0",
+              "target": "R0",
+              "tick": 4,
+              "expires": 12,
+              "fee": 0,
+              "cap": 0,
+              "status": "open"
+            }
+          },
+          {
+            "op": "receipt",
+            "id": "F1",
+            "value": {
+              "actor": "H1",
+              "tick": 4,
+              "policy": "delivery-cumulative",
+              "action": "request",
+              "selected": "R0",
+              "peer": "H0",
+              "options": [
+                {
+                  "supplier": "R0",
+                  "unknown": true,
+                  "accounts": [],
+                  "roots": [],
+                  "evidence": [],
+                  "margin": 0,
+                  "currentAvailability": null,
+                  "verification": null
+                },
+                {
+                  "supplier": "R1",
+                  "unknown": true,
+                  "accounts": [],
+                  "roots": [],
+                  "evidence": [],
+                  "margin": 0,
+                  "currentAvailability": null,
+                  "verification": null
+                },
+                {
+                  "supplier": "R2",
+                  "unknown": true,
+                  "accounts": [],
+                  "roots": [],
+                  "evidence": [],
+                  "margin": 0,
+                  "currentAvailability": null,
+                  "verification": null
+                },
+                {
+                  "supplier": "R3",
+                  "unknown": true,
+                  "accounts": [],
+                  "roots": [],
+                  "evidence": [],
+                  "margin": 0,
+                  "currentAvailability": null,
+                  "verification": null
+                },
+                {
+                  "supplier": "R4",
+                  "unknown": true,
+                  "accounts": [],
+                  "roots": [],
+                  "evidence": [],
+                  "margin": 0,
+                  "currentAvailability": null,
+                  "verification": null
+                }
+              ],
+              "actionPlan": {
+                "candidates": [
+                  {
+                    "action": "commit",
+                    "target": "R0",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": 100,
+                    "delayed": 80,
+                    "score": 180,
+                    "feasible": false
+                  },
+                  {
+                    "action": "commit",
+                    "target": "R1",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": 100,
+                    "delayed": 80,
+                    "score": 180,
+                    "feasible": false
+                  },
+                  {
+                    "action": "commit",
+                    "target": "R2",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": 100,
+                    "delayed": 80,
+                    "score": 180,
+                    "feasible": false
+                  },
+                  {
+                    "action": "commit",
+                    "target": "R3",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": 100,
+                    "delayed": 80,
+                    "score": 180,
+                    "feasible": false
+                  },
+                  {
+                    "action": "commit",
+                    "target": "R4",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": 100,
+                    "delayed": 80,
+                    "score": 180,
+                    "feasible": false
+                  },
+                  {
+                    "action": "investigate",
+                    "target": "R0",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": -34,
+                    "delayed": 194,
+                    "score": 160,
+                    "feasible": true
+                  },
+                  {
+                    "action": "investigate",
+                    "target": "R1",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": -34,
+                    "delayed": 194,
+                    "score": 160,
+                    "feasible": true
+                  },
+                  {
+                    "action": "investigate",
+                    "target": "R2",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": -34,
+                    "delayed": 194,
+                    "score": 160,
+                    "feasible": true
+                  },
+                  {
+                    "action": "investigate",
+                    "target": "R3",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": -34,
+                    "delayed": 194,
+                    "score": 160,
+                    "feasible": true
+                  },
+                  {
+                    "action": "investigate",
+                    "target": "R4",
+                    "evidenceClass": "unknown",
+                    "probability": 5000,
+                    "immediate": -34,
+                    "delayed": 194,
+                    "score": 160,
+                    "feasible": true
+                  },
+                  {
+                    "action": "abstain",
+                    "target": null,
+                    "immediate": 0,
+                    "delayed": 0,
+                    "score": 0,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R0",
+                    "peer": "H0",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R1",
+                    "peer": "H0",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R2",
+                    "peer": "H0",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R3",
+                    "peer": "H0",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R4",
+                    "peer": "H0",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R0",
+                    "peer": "H2",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R1",
+                    "peer": "H2",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R2",
+                    "peer": "H2",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R3",
+                    "peer": "H2",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R4",
+                    "peer": "H2",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R0",
+                    "peer": "H3",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R1",
+                    "peer": "H3",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R2",
+                    "peer": "H3",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R3",
+                    "peer": "H3",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  },
+                  {
+                    "action": "request",
+                    "target": "R4",
+                    "peer": "H3",
+                    "cap": 0,
+                    "probability": 8000,
+                    "latency": 2,
+                    "immediate": -114,
+                    "delayed": 315,
+                    "score": 201,
+                    "feasible": true
+                  }
+                ],
+                "selected": {
+                  "action": "request",
+                  "target": "R0",
+                  "peer": "H0",
+                  "cap": 0,
+                  "probability": 8000,
+                  "latency": 2,
+                  "immediate": -114,
+                  "delayed": 315,
+                  "score": 201,
+                  "feasible": true
+                },
+                "energy": 3,
+                "budgetRemaining": 4
+              },
+              "fixedSelection": {
+                "action": "investigate",
+                "target": "R0",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": -34,
+                "delayed": 194,
+                "score": 160,
+                "feasible": true
+              },
+              "outcome": "requested",
+              "cost": 1
+            }
+          }
+        ],
+        "causes": [
+          "F1"
+        ],
+        "decision": {
+          "actor": "H1",
+          "tick": 4,
+          "policy": "delivery-cumulative",
+          "action": "request",
+          "selected": "R0",
+          "peer": "H0",
+          "options": [
+            {
+              "supplier": "R0",
+              "unknown": true,
+              "accounts": [],
+              "roots": [],
+              "evidence": [],
+              "margin": 0,
+              "currentAvailability": null,
+              "verification": null
+            },
+            {
+              "supplier": "R1",
+              "unknown": true,
+              "accounts": [],
+              "roots": [],
+              "evidence": [],
+              "margin": 0,
+              "currentAvailability": null,
+              "verification": null
+            },
+            {
+              "supplier": "R2",
+              "unknown": true,
+              "accounts": [],
+              "roots": [],
+              "evidence": [],
+              "margin": 0,
+              "currentAvailability": null,
+              "verification": null
+            },
+            {
+              "supplier": "R3",
+              "unknown": true,
+              "accounts": [],
+              "roots": [],
+              "evidence": [],
+              "margin": 0,
+              "currentAvailability": null,
+              "verification": null
+            },
+            {
+              "supplier": "R4",
+              "unknown": true,
+              "accounts": [],
+              "roots": [],
+              "evidence": [],
+              "margin": 0,
+              "currentAvailability": null,
+              "verification": null
+            }
+          ],
+          "actionPlan": {
+            "candidates": [
+              {
+                "action": "commit",
+                "target": "R0",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": 100,
+                "delayed": 80,
+                "score": 180,
+                "feasible": false
+              },
+              {
+                "action": "commit",
+                "target": "R1",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": 100,
+                "delayed": 80,
+                "score": 180,
+                "feasible": false
+              },
+              {
+                "action": "commit",
+                "target": "R2",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": 100,
+                "delayed": 80,
+                "score": 180,
+                "feasible": false
+              },
+              {
+                "action": "commit",
+                "target": "R3",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": 100,
+                "delayed": 80,
+                "score": 180,
+                "feasible": false
+              },
+              {
+                "action": "commit",
+                "target": "R4",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": 100,
+                "delayed": 80,
+                "score": 180,
+                "feasible": false
+              },
+              {
+                "action": "investigate",
+                "target": "R0",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": -34,
+                "delayed": 194,
+                "score": 160,
+                "feasible": true
+              },
+              {
+                "action": "investigate",
+                "target": "R1",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": -34,
+                "delayed": 194,
+                "score": 160,
+                "feasible": true
+              },
+              {
+                "action": "investigate",
+                "target": "R2",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": -34,
+                "delayed": 194,
+                "score": 160,
+                "feasible": true
+              },
+              {
+                "action": "investigate",
+                "target": "R3",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": -34,
+                "delayed": 194,
+                "score": 160,
+                "feasible": true
+              },
+              {
+                "action": "investigate",
+                "target": "R4",
+                "evidenceClass": "unknown",
+                "probability": 5000,
+                "immediate": -34,
+                "delayed": 194,
+                "score": 160,
+                "feasible": true
+              },
+              {
+                "action": "abstain",
+                "target": null,
+                "immediate": 0,
+                "delayed": 0,
+                "score": 0,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R0",
+                "peer": "H0",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R1",
+                "peer": "H0",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R2",
+                "peer": "H0",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R3",
+                "peer": "H0",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R4",
+                "peer": "H0",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R0",
+                "peer": "H2",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R1",
+                "peer": "H2",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R2",
+                "peer": "H2",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R3",
+                "peer": "H2",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R4",
+                "peer": "H2",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R0",
+                "peer": "H3",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R1",
+                "peer": "H3",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R2",
+                "peer": "H3",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R3",
+                "peer": "H3",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              },
+              {
+                "action": "request",
+                "target": "R4",
+                "peer": "H3",
+                "cap": 0,
+                "probability": 8000,
+                "latency": 2,
+                "immediate": -114,
+                "delayed": 315,
+                "score": 201,
+                "feasible": true
+              }
+            ],
+            "selected": {
+              "action": "request",
+              "target": "R0",
+              "peer": "H0",
+              "cap": 0,
+              "probability": 8000,
+              "latency": 2,
+              "immediate": -114,
+              "delayed": 315,
+              "score": 201,
+              "feasible": true
+            },
+            "energy": 3,
+            "budgetRemaining": 4
+          },
+          "fixedSelection": {
+            "action": "investigate",
+            "target": "R0",
+            "evidenceClass": "unknown",
+            "probability": 5000,
+            "immediate": -34,
+            "delayed": 194,
+            "score": 160,
+            "feasible": true
+          },
+          "outcome": "requested",
+          "cost": 1
+        }
+      }
+    }
+  }
+}
