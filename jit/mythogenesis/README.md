@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0028: [lineage-aware corroboration](src/lineage.mjs), [Echo Commons](domains/echo-commons.json), [evidence](evidence/M0028.json). 72 validated bundles, 12,380 echo ancestry checks, 159 actor packets, matched false-report interventions; prior audit exact. Next: M0029 — evidence quality and endogenous trust: separate repeated observations from genuinely distinct sources and time-correlated evidence; introduce contact-calibrated source reliability with explicit uncertainty, test whether corrective feedback alters trust and decisions under controlled persistent misinformation, compare against lineage-only baseline, and retain actor-bounded receipts and deterministic histories. No frontend or new governance.
+M0029: [endogenous trust](src/trust.mjs), [Credence Commons](domains/credence-commons.json), [evidence](evidence/M0029.json). 108 validated bundles, 2,030 calibration checks, 235 actor packets, frozen-prior ablation; adaptive trust underperforms lineage connectivity, prior audit exact. Next: M0030 — epistemic restraint and active verification: make abstention and verification explicit consequential actions with bounded costs; separate confidence in claim truth from predicted current availability, compare selective-feedback calibration against an independent bounded verification mechanism, and test whether decision quality improves without collapsing useful connectivity. Preserve actor-bounded receipts, deterministic histories and prior specimens; no frontend or new governance.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -58,3 +58,5 @@ M0026: `node test/consequences.mjs` exercises actor packets and matched informat
 M0027: `node test/adjudication.mjs` exercises competing policies and decision receipts; native Node invocation not verified.
 
 M0028: `node test/lineage.mjs` exercises root-aware voting and matched misinformation; native Node invocation not verified.
+
+M0029: `node test/trust.mjs` exercises predictive calibration, persistent false-report campaigns and frozen-prior comparison; native Node invocation not verified.
