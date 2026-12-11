@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0027: [epistemic adjudication](src/adjudication.mjs), [Judgment Commons](domains/judgment-commons.json), [evidence](evidence/M0027.json). 108 validated bundles, 230 actor packets, three resolution policies and independently varied information interventions; prior audit exact. Next: M0028 — provenance-aware corroboration: distinguish independent testimony from echoed reports by carrying root observation identities through report chains; test mistaken consensus and conflicting evidence under matched misinformation interventions, compare lineage-aware resolution to immediate-source voting, and preserve actor-visible bounded receipts and deterministic replay. No frontend or new governance.
+M0028: [lineage-aware corroboration](src/lineage.mjs), [Echo Commons](domains/echo-commons.json), [evidence](evidence/M0028.json). 72 validated bundles, 12,380 echo ancestry checks, 159 actor packets, matched false-report interventions; prior audit exact. Next: M0029 — evidence quality and endogenous trust: separate repeated observations from genuinely distinct sources and time-correlated evidence; introduce contact-calibrated source reliability with explicit uncertainty, test whether corrective feedback alters trust and decisions under controlled persistent misinformation, compare against lineage-only baseline, and retain actor-bounded receipts and deterministic histories. No frontend or new governance.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -56,3 +56,5 @@ M0025: `node test/epistemic.mjs` exercises matched search and information-loss i
 M0026: `node test/consequences.mjs` exercises actor packets and matched information interventions; native Node invocation not verified.
 
 M0027: `node test/adjudication.mjs` exercises competing policies and decision receipts; native Node invocation not verified.
+
+M0028: `node test/lineage.mjs` exercises root-aware voting and matched misinformation; native Node invocation not verified.
