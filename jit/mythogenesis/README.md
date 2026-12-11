@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0040: [institutional succession and insolvency](src/succession.mjs), [Succession Commons](domains/succession-commons.json), [evidence](evidence/M0040.json). 21 validated histories; dormant mandates recover authority, not solvency. Two funded orphaned claims paid, one unfunded claim discharged only under liquidation. Next: M0041 — institutional formation and collective choice: let actors evaluate membership, contributions, representation and assumption of service liabilities against private alternatives; implement explicit accession/exit and competing institutional offers in the service economy. Compare no institution, voluntary pool and prescribed pool under matched scarcity, measuring solvency, burden, agency, and actor-local outcomes. Preserve deterministic histories and prior specimens.
+M0041: [institutional formation and collective choice](src/collective.mjs), [Collective Commons](domains/collective-commons.json), [evidence](evidence/M0041.json). 36 validated histories; voluntary pools settle claims with fewer contributions and substantial exits; prescribed pools settle more, with greater burden. Next: M0042 — institutional reciprocity and distributed burden: distinguish private benefit from common benefit through explicit contribution rights, patronage and service eligibility; let members negotiate contribution and coverage terms, measure free riding and distribution of net costs, and compare enforceable reciprocal commitments with voluntary donation. Preserve actor-local choice and deterministic histories.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -82,3 +82,5 @@ M0038: `node test/obligations.mjs` audits closure, estate redemption and obligat
 M0039: `node test/institutions.mjs` audits institutional identity, voluntary membership, authority, pooled settlement and participant loss. Native Node invocation not verified.
 
 M0040: `node test/succession.mjs` audits service-credit novation, reserves, orphan recovery, creditor succession and insolvency. Native Node invocation not verified.
+
+M0041: `node test/collective.mjs` audits formation, membership, funding, representation assent, competing offers and service liability novation. Native Node invocation not verified.
