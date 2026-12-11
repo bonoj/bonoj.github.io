@@ -22,7 +22,7 @@ export function creditActions(options,context,lookup){const c=context,rows=[],co
 export function reciprocalRegistry(input){
  const m=copy(input),p=m.epistemic,u=m.trust,v=m.inquiry,policy=m.adjudication.policy,flags=creditFlags(policy),L=m.labor;
  if(!["private","uncompensated","compensated"].includes(L.mode)||![L.requestCost,L.responseCost,L.requestTTL].every(x=>Number.isInteger(x)&&x>0))throw Error("labor config");
- if(![L.fee,L.latencyPrior,L.serviceBenefit,L.opportunityCost].every(x=>Number.isInteger(x)&&x>=0))throw Error("exchange config");
+ if(![L.fee,L.latencyPrior,L.serviceBenefit,L.opportunityCost,L.parallelValue].every(x=>Number.isInteger(x)&&x>=0))throw Error("exchange config");
  if(!Number.isInteger(v.recencyWindow)||v.recencyWindow<1)throw Error("recency window");
  for(const k of ["priorWeight","delayHorizon","deliveryValue","priorDelivery","shiftRate","cost","period","budget","rateCap","benefit","failureCost","delayCost","discount","verificationTTL"])if(!Number.isSafeInteger(v[k])||v[k]<1)throw Error("valuation "+k);
  if(v.discount>10000||v.delayHorizon!==p.period||v.period!==p.period||v.shiftRate>v.rateCap)throw Error("valuation bounds");
@@ -46,7 +46,7 @@ export function reciprocalRegistry(input){
  const fee=L.mode==="compensated"?L.fee:0;
  if(L.mode!=="private"){const pending=Object.values(s.requests).filter(x=>x.requester===a&&x.status==="open");for(const x of pending)c.read("request:"+x.id,x);
  const candidates=[...plan.candidates];for(const peer of peers(s,a)){channel(c,a,peer);const stat=c.read("responsiveness:"+a+":"+peer,s.responsiveness[a+":"+peer]??null),answered=stat?.answered??0,expired=stat?.expired??0,probability=Math.floor(10000*(4+answered)/(5+answered+expired)),latency=Math.ceil((L.latencyPrior+(stat?.latency??0))/(1+answered));
- for(const row of plan.candidates.filter(x=>x.action==="investigate")){const immediate=-Math.ceil((L.requestCost+fee)*100/Math.max(1,plan.energy)),delayed=Math.floor(Math.max(0,row.delayed+v.delayCost)*probability/10000)-v.delayCost-latency*5; candidates.push({action:"request",target:row.target,peer,probability,latency,immediate,delayed,score:immediate+delayed,feasible:!pending.length&&tick%v.period===0&&tick>=(s.quarantines[a]??0)&&plan.energy>=L.requestCost+fee});}}
+ for(const row of plan.candidates.filter(x=>x.action==="investigate")){const immediate=-Math.ceil((L.requestCost+fee)*100/Math.max(1,plan.energy)),delayed=Math.floor(Math.max(0,row.delayed+v.delayCost)*probability/10000)-v.delayCost-latency*5+Math.floor(L.parallelValue*probability/10000); candidates.push({action:"request",target:row.target,peer,probability,latency,immediate,delayed,score:immediate+delayed,feasible:!pending.length&&tick%v.period===0&&tick>=(s.quarantines[a]??0)&&plan.energy>=L.requestCost+fee});}}
  plan={...plan,candidates,selected:candidates.filter(x=>x.feasible).sort((a,b)=>b.score-a.score||a.action.localeCompare(b.action)||String(a.target).localeCompare(String(b.target))||String(a.peer??"").localeCompare(String(b.peer??"")))[0]};}
  const fixedPlan=creditActions(options,{...v,...creditFlags("fixed-cumulative"),energy:plan.energy,used:v.budget-plan.budgetRemaining,quarantine:s.quarantines[a]??0,tick},()=>null);
  return {old,options,plan,fixedSelection:fixedPlan.selected};};
