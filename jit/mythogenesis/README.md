@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0022: [adaptive topology](src/morphogenesis.mjs), [Growing Commons](domains/growing-commons.json), [evidence](evidence/M0022.json). 12 adaptive worlds, 36 births, 201 rewirings, matched fixed controls and historical branches; 48 stress retirements and prior graph audit exact. Next: M0023 — characterize adaptive topology rather than merely generate it: introduce measurable resource and relationship maintenance costs, hysteresis and bounded local candidate visibility; compare persistence, churn, recovery and propagation under matched interventions, and factor validated adaptive rules into reusable topology mechanisms. Preserve all earlier worlds and the headless boundary.
+M0023: [relationship economics](src/relationship-policy.mjs), [Enduring Commons](domains/enduring-commons.json), [evidence](evidence/M0023.json). 38 vs 201 rewires, longer-lived surviving links, but weaker post-cut connectivity; four-tick maintenance collapses. 12 matched seeds, 24 branches, prior audit exact. Next: M0024 — distinguish relationship persistence from robustness: factorially isolate maintenance cadence, switching hysteresis and visibility; add bounded repair/discovery that can restore connectivity after information loss, with explicit costs and provenance, matched perturbations and held-out seeds. Measure survival, recovery, propagation and energy budgets rather than optimizing churn alone. Preserve headless boundary and earlier worlds.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -46,3 +46,5 @@ M0020: `node test/transfer.mjs` exercises manifest-bound reusable mechanisms; na
 M0021: `node test/graph.mjs` exercises graph composition; native Node invocation not verified.
 
 M0022: `node test/morphogenesis.mjs` exercises adaptive topology and stress controls; native Node invocation not verified.
+
+M0023: `node test/economics.mjs` exercises the matched policy audit; native Node invocation not verified.
