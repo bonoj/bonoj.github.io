@@ -89,6 +89,7 @@ export function bindUniverse(input,registry){
  const copy=x=>JSON.parse(JSON.stringify(x)),m=copy(input),fail=x=>{throw Error("manifest: "+x)},own=(o,k)=>Object.hasOwn(o,k);
  if(m.schema!=="mythogenesis-domain/v0"||typeof m.id!=="string"||!m.id||typeof m.version!=="string"||!m.version)fail("identity");
  const list=(a,label)=>{if(!Array.isArray(a))fail(label);const ids=new Set();for(const x of a){if(typeof x.id!=="string"||!x.id||ids.has(x.id)||["__proto__","constructor","prototype"].includes(x.id))fail("duplicate/invalid "+label);ids.add(x.id);}return ids;};
+ if(typeof m.implementationSet!=="string"||!m.implementationSet||registry.identity!==m.implementationSet)fail("implementation set");
  const types=list(m.types,"types"),relations=list(m.relations,"relations"),ruleIds=list(m.rules,"rules");list(m.constraints,"constraints");list(m.phases,"phases");list(m.interventions,"interventions");
  for(const x of m.types){if(!x.attributes||typeof x.attributes!=="object"||Array.isArray(x.attributes))fail("attributes "+x.id);for(const v of Object.values(x.attributes))if(!["integer","number","string","boolean"].includes(v))fail("attribute kind");}
  for(const r of m.relations)if(!Array.isArray(r.roles)||r.roles.length!==2||r.roles.some(x=>typeof x.name!=="string"||!x.name||!types.has(x.type))||r.roles[0].name===r.roles[1].name)fail("relation roles "+r.id);
@@ -101,14 +102,15 @@ export function bindUniverse(input,registry){
  const rulePack=Object.fromEntries(m.rules.map(r=>[r.id,resolve("rules",r.impl)]));
  const constraints=composeConstraints(m.constraints.map(x=>({id:x.id,after:x.after??[],run:resolve("constraints",x.impl)})));
  const assertState=s=>{typeCheck(s);constraints(s);};
- const phases=m.phases.map(x=>({id:x.id,after:x.after??[],run:c=>{const allowed=new Set(x.rules??[]),run=c.run;resolve("phases",x.impl)({...c,run:(id,...args)=>{if(!allowed.has(id))fail("undeclared phase rule "+id);return run(id,...args);}});}}));
+ const phases=m.phases.map(x=>{const impl=resolve("phases",x.impl),allowed=new Set(x.rules??[]);return {id:x.id,after:x.after??[],run:c=>{const run=c.run;impl({...c,run:(id,...args)=>{if(!allowed.has(id))fail("undeclared phase rule "+id);return run(id,...args);}});}};});
  // Eagerly resolve phase implementations and dependency graph.
  for(const x of m.phases)resolve("phases",x.impl);
  const schedule=composeSchedule(phases),transition=createInterpreter({rules:composePacks(rulePack),assertState});
  const interventions=new Map(m.interventions.map(x=>{if(!["genesis","historical"].includes(x.mode))fail("intervention mode");if(x.mode==="historical"&&!ruleIds.has(x.rule))fail("intervention rule");return [x.id,{...x,run:resolve("interventions",x.impl)}];}));
  const select=(w,i,mode)=>{const x=interventions.get(i.action);if(!x||x.mode!==mode)fail("intervention "+i.action);return x;};
- const compiler=createWorldCompiler({version:m.id+"/"+m.version,genesis:resolve("genesis",m.genesis),transition,assertState,schedule,prepareSchedule:m.prepareSchedule?resolve("prepareSchedule",m.prepareSchedule):undefined,
+ const canonical=JSON.stringify(m,function(k,v){return v&&typeof v==="object"&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v;});let h=2166136261;for(const c of canonical)h=Math.imul(h^c.charCodeAt(0),16777619);const manifestDigest=(h>>>0).toString(16).padStart(8,"0");
+ const compiler=createWorldCompiler({version:m.id+"/"+m.version+"+"+manifestDigest,genesis:resolve("genesis",m.genesis),transition,assertState,schedule,prepareSchedule:m.prepareSchedule?resolve("prepareSchedule",m.prepareSchedule):undefined,
  genesisIntervention:(w,i)=>select(w,i,"genesis").run(w,i),
  historicalIntervention:(w,i,s)=>{const x=select(w,i,"historical"),args=x.run(w,i,s);return {rule:x.rule,args};}});
- return {...compiler,...createInspection({canon:compiler.canon}),manifest:copy(m)};
+ return {...compiler,branch:(w,i)=>{const v=compiler.validate(w);if(!v.ok)fail("invalid parent: "+v.error);return compiler.branch(w,i);},...createInspection({canon:compiler.canon}),manifest:copy(m),manifestDigest};
 }
