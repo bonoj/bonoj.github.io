@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0018: [generic inspection](src/substrate.mjs), [evidence](evidence/M0018.json), [sample packet](evidence/M0018-packet.json). 24/24 exact civilization histories, 360 matched legacy selectors, 634 verified civilization packets and 12 independent watershed packet tests. Next: M0019 — model-authored universe composition: expose a portable, inspectable domain manifest describing types, relation roles, rules, constraints, phase dependencies and intervention surfaces, with a checked compiler binding to trusted implementations; use it to construct and interrogate a new cross-domain universe without a bespoke core.
+M0019: [checked manifest binding](src/substrate.mjs), [Signal Archipelago](domains/signal-archipelago.json), [trusted implementations](src/archipelago.mjs), [evidence](evidence/M0019.json). 12 new worlds, 24 valid branches, 300 directly power-dependent replication events, 11 rejected invalid cases; 24 legacy worlds exactly preserved. Next: M0020 — model-mediated composition beyond one bespoke registry: factor reusable parameterized mechanisms and explicit cross-pack bindings, then author a second manifest reusing the same implementations with changed ontology and test consequential differences. Do not add a frontend or new governance.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -38,3 +38,5 @@ M0016: `node test/composition.mjs` exercises dependency composition and independ
 M0017: `node test/compiler.mjs` exercises the shared world compiler in an independent domain; native Node invocation not verified.
 
 M0018: `node cli.mjs inspect world.json selector.json` (e.g. `{"id":"P2","limit":8}`), `node cli.mjs verifyInspection world.json packet.json`, `node test/inspection.mjs`. Native Node invocation not verified.
+
+M0019: `node test/manifest.mjs` executes the manifest audit; library entry is `bindUniverse(manifest,registry)`. Native Node invocation not verified.
