@@ -1,1 +1,8 @@
-// staging
+import {checkedMechanisms} from "./mechanisms.mjs";
+// Generic seed-generated chain topology for stock/propagation domains.
+export function registryFor(manifest){
+ const {supply:S,propagation:P,decay:D}=manifest.mechanisms,T=manifest.genesisTemplate;
+ for(const k of ["sourceCapacity","sourceRateBase","sourceRateMod","targetCountBase","targetCountMod","targetCapacityBase","targetCapacityMod","initialQuantity"])if(!Number.isInteger(T[k])||T[k]<1)throw Error("invalid template "+k);
+ if(T.initialQuantity>P.limit||T.targetCountBase+T.targetCountMod>100||T.sourcePrefix===T.targetPrefix||T.targetPrefix!==D.offsetPrefix||![T.sourcePrefix,T.targetPrefix].every(x=>typeof x==="string"&&/^[A-Za-z]+$/.test(x)))throw Error("invalid template ports");
+ return {...checkedMechanisms(manifest),genesis:{network(config){const seed=config.seed??1;if(!Number.isInteger(seed)||seed<0)throw Error("seed");const entities={},relations={},origins={},add=(id,type,attrs)=>{entities[id]={id,type,attrs};origins["entity:"+id]="genesis";for(const k of Object.keys(attrs))origins["attr:"+id+":"+k]="genesis";},link=(type,a,b)=>{const id=type+":"+a+":"+b;relations[id]={id,type,a,b,value:1,since:0};origins["rel:"+id]="genesis";};const source=T.sourcePrefix+"0";add(source,S.sourceType,{[S.sourceStock]:0,[S.rate]:config.rate??(T.sourceRateBase+seed%T.sourceRateMod),[S.sourceCapacity]:T.sourceCapacity});for(let i=0;i<T.targetCountBase+seed%T.targetCountMod;i++){const id=T.targetPrefix+i;add(id,S.targetType,{[S.targetStock]:0,[P.quantity]:i===0?T.initialQuantity:0,[S.targetCapacity]:T.targetCapacityBase+seed%T.targetCapacityMod});link(S.relation,source,id);if(i)link(P.relation,T.targetPrefix+(i-1),id);}return {tick:0,entities,relations,origins};}},interventions:{rate(w,i){if(!Number.isInteger(i.n)||i.n<0)throw Error("rate");return {...w.manifest.config,rate:i.n};},outage(w,i){return {a:i.a,b:i.b};}}};
+}
