@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0024: [paid discovery](src/discovery.mjs), [Rediscovery Commons](domains/rediscovery-commons.json), [evidence](evidence/M0024.json). 108 base worlds and 108 matched branches; post-cut 83 vs 48 surviving links with discovery; exact energy balance, prior audit exact. Next: M0025 — epistemic topology: separate actual relationships from remembered, reported and discoverable relationships; factor search from retirement grace, charge bounded failed exploration, and test incomplete/stale knowledge and information loss with genuinely diversified graph ensembles. Preserve deterministic replay and explicit provenance; no frontend or new governance.
+M0025: [epistemic topology](src/epistemic.mjs), [Unmapped Commons](domains/unmapped-commons.json), [evidence](evidence/M0025.json). 12 distinct graphs, 72 validated bundles; post-cut 90 vs 43 surviving links with search; 57 paid failed probes, exact energy accounting, prior audit exact. Next: M0026 — epistemic consequences: expose actor-bounded packets and verify information boundaries; distinguish report chains, conflicting claims and forgetting from physical facts; design matched isolation/information-loss perturbations that genuinely affect decisions without inventing consequences. Preserve deterministic replay, provenance and earlier universes; no frontend or new governance.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -50,3 +50,5 @@ M0022: `node test/morphogenesis.mjs` exercises adaptive topology and stress cont
 M0023: `node test/economics.mjs` exercises the matched policy audit; native Node invocation not verified.
 
 M0024: `node test/discovery.mjs` executes the factorial, provenance and energy audit; native Node invocation not verified.
+
+M0025: `node test/epistemic.mjs` exercises matched search and information-loss interventions; native Node invocation not verified.
