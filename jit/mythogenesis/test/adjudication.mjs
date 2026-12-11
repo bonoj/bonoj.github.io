@@ -1,1 +1,20 @@
-// staging
+import {bindUniverse} from "../src/substrate.mjs";
+import {adjudicationRegistry,resolveAccounts,decisionPacket,verifyDecisionPacket} from "../src/adjudication.mjs";
+import {readFileSync} from "node:fs";
+export function adjudicationAudit(bindUniverse,adjudicationRegistry,resolveAccounts,decisionPacket,verifyDecisionPacket,manifest){
+ const copy=x=>JSON.parse(JSON.stringify(x)),assert=(v,m)=>{if(!v)throw Error(m)},results=[];let packets=0,example=null;
+ const physical=s=>({entities:s.entities,relations:s.relations,birthTicks:s.birthTicks});
+ const metric=w=>({links:Object.values(w.snapshot.relations).filter(x=>x.type==="conduit").length,mistaken:w.events.filter(e=>e.rule==="know.decide"&&e.decision.outcome==="mistaken").length,connected:w.events.filter(e=>e.rule==="know.decide"&&e.decision.outcome==="connected").length,propagation:w.events.filter(e=>e.rule==="habitat.replicate").length});
+ const claims=[["E1:H1",{holder:"H1",supplier:"R1",source:"R1",kind:"direct",observed:4,learned:4,status:"unavailable"}],["E2:H1",{holder:"H1",supplier:"R1",source:"H0",kind:"reported",observed:5,learned:5,status:"known"}]];
+ assert(resolveAccounts(claims,5,12,"direct").selected===null&&resolveAccounts(claims,5,12,"recent").selected==="R1"&&resolveAccounts(claims,5,12,"vote").selected===null,"contradictory policy");
+ const duplicate=[...claims,["E3:H1",{...claims[1][1],learned:6}]];assert(resolveAccounts(duplicate,6,12,"vote").selected===null,"duplicate source");
+ for(const policy of ["direct","recent","vote"]){const m=copy(manifest);m.adjudication.policy=policy;const c=bindUniverse(m,adjudicationRegistry(m));
+ for(let seed=300;seed<312;seed++){const cfg={seed,ticks:36},w=c.generate(cfg),edge=Object.values(w.genesis.relations).find(x=>x.type==="conduit"&&x.b==="H1"),cut=c.branch(w,{mode:"historical",action:"isolate",tick:2,a:edge.a,b:"H1"});assert(c.canon(w)===c.canon(c.generate(cfg))&&[w,cut].every(x=>c.validate(x).ok),"replay");
+ const variants={};if(policy==="direct"){for(const action of ["forget","interrupt","quarantine"]){const b=c.branch(cut,{mode:"historical",action,tick:5,a:"H1"}),prefix=cut.events.filter(e=>e.tick<=5),s=c.replay({...cut,events:prefix}),z=c.replay({...b,events:b.events.slice(0,prefix.length+1)});assert(c.validate(b).ok&&c.canon(prefix)===c.canon(b.events.slice(0,prefix.length))&&c.canon(physical(s))===c.canon(physical(z)),"matched information intervention");variants[action]={...metric(b),digest:b.digest,diverged:c.canon(physical(b.snapshot))!==c.canon(physical(cut.snapshot))};}}
+ for(const e of cut.events.filter(e=>e.rule==="know.decide")){assert(e.decision.actor===e.args.a&&e.decision.options.every(o=>o.accounts.every(k=>k.endsWith(":"+e.args.a))),"account boundary");const selected=e.decision.selected,idx=e.reads.findIndex(x=>x.key==="attr:"+selected+":energy");assert(idx>=0&&e.reads.slice(0,idx).some(x=>x.key.startsWith("account:")),"claim before contact");if(e.decision.outcome==="mistaken")assert(e.effects.some(x=>x.op==="knowledge"&&x.value.status==="unavailable"),"correction");}
+ for(const actor of Object.values(cut.snapshot.entities).filter(e=>e.type==="habitat")){const p=decisionPacket(cut,actor.id);assert(verifyDecisionPacket(cut,p).ok&&p.receipts.every(x=>x.receipt.actor===actor.id),"receipt boundary");const bad=copy(p);bad.receipts.push({receipt:{actor:"remote"},origin:"E0"});assert(!verifyDecisionPacket(cut,bad).ok,"injection");packets++;if(!example&&p.receipts.some(x=>x.receipt.outcome==="mistaken"))example=p;}
+ results.push({policy,seed,base:metric(w),cut:metric(cut),digest:w.digest,cutDigest:cut.digest,variants});
+ }}
+ return {results,packets,example,controlledConflict:{direct:resolveAccounts(claims,5,12,"direct"),recent:resolveAccounts(claims,5,12,"recent"),vote:resolveAccounts(claims,5,12,"vote")}};
+}
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("adjudication.mjs"))console.log(JSON.stringify(adjudicationAudit(bindUniverse,adjudicationRegistry,resolveAccounts,decisionPacket,verifyDecisionPacket,JSON.parse(readFileSync(new URL("../domains/judgment-commons.json",import.meta.url),"utf8"))),null,2));
