@@ -83,3 +83,32 @@ export function createInspection({canon=x=>JSON.stringify(x,function(k,v){return
  function verifyPacket(w,p){try{if(canon(packet(w,p.query))!==canon(p))throw Error("packet mismatch");const ids=new Set(w.events.map(e=>e.id));for(const c of p.claims)if(c.origin!=="genesis"&&!ids.has(c.origin))throw Error("unresolved origin "+c.key);return {ok:true,claims:p.claims.length};}catch(e){return {ok:false,error:e.message};}}
  return {query,diff,packet,verifyPacket};
 }
+
+// Portable manifest binding. Implementations are explicitly supplied trusted functions, never evaluated from JSON.
+export function bindUniverse(input,registry){
+ const copy=x=>JSON.parse(JSON.stringify(x)),m=copy(input),fail=x=>{throw Error("manifest: "+x)},own=(o,k)=>Object.hasOwn(o,k);
+ if(m.schema!=="mythogenesis-domain/v0"||typeof m.id!=="string"||!m.id||typeof m.version!=="string"||!m.version)fail("identity");
+ const list=(a,label)=>{if(!Array.isArray(a))fail(label);const ids=new Set();for(const x of a){if(typeof x.id!=="string"||!x.id||ids.has(x.id)||["__proto__","constructor","prototype"].includes(x.id))fail("duplicate/invalid "+label);ids.add(x.id);}return ids;};
+ const types=list(m.types,"types"),relations=list(m.relations,"relations"),ruleIds=list(m.rules,"rules");list(m.constraints,"constraints");list(m.phases,"phases");list(m.interventions,"interventions");
+ for(const x of m.types){if(!x.attributes||typeof x.attributes!=="object"||Array.isArray(x.attributes))fail("attributes "+x.id);for(const v of Object.values(x.attributes))if(!["integer","number","string","boolean"].includes(v))fail("attribute kind");}
+ for(const r of m.relations)if(!Array.isArray(r.roles)||r.roles.length!==2||r.roles.some(x=>typeof x.name!=="string"||!x.name||!types.has(x.type))||r.roles[0].name===r.roles[1].name)fail("relation roles "+r.id);
+ const resolve=(kind,key)=>{if(typeof key!=="string"||!registry[kind]||!own(registry[kind],key)||typeof registry[kind][key]!=="function")fail("unbound "+kind+" "+key);return registry[kind][key];};
+ const defs=Object.fromEntries(m.types.map(x=>[x.id,x])),relDefs=Object.fromEntries(m.relations.map(x=>[x.id,x]));
+ for(const r of m.rules){for(const id of r.types??[])if(!types.has(id))fail("rule type "+id);for(const id of r.relations??[])if(!relations.has(id))fail("rule relation "+id);}
+ for(const p of m.phases)for(const id of p.rules??[])if(!ruleIds.has(id))fail("phase rule "+id);
+ const typeCheck=s=>{for(const [id,e] of Object.entries(s.entities)){if(id!==e.id||!own(defs,e.type))fail("entity type/identity");const d=defs[e.type];for(const [k,v] of Object.entries(d.attributes)){const x=e.attrs[k];if(v==="integer"?!Number.isInteger(x):v==="number"?typeof x!=="number"||!Number.isFinite(x):typeof x!==v)fail("attribute "+id+" "+k);}for(const k of Object.keys(e.attrs))if(!own(d.attributes,k))fail("undeclared attribute "+k);}
+  for(const [id,r] of Object.entries(s.relations)){const d=own(relDefs,r.type)?relDefs[r.type]:null;if(!d||r.id!==id||id!==r.type+":"+r.a+":"+r.b||s.entities[r.a]?.type!==d.roles[0].type||s.entities[r.b]?.type!==d.roles[1].type||!Number.isInteger(r.since)||r.since>s.tick||!Number.isInteger(r.value)||r.value<=0)fail("relation "+id);}};
+ const rulePack=Object.fromEntries(m.rules.map(r=>[r.id,resolve("rules",r.impl)]));
+ const constraints=composeConstraints(m.constraints.map(x=>({id:x.id,after:x.after??[],run:resolve("constraints",x.impl)})));
+ const assertState=s=>{typeCheck(s);constraints(s);};
+ const phases=m.phases.map(x=>({id:x.id,after:x.after??[],run:c=>{const allowed=new Set(x.rules??[]),run=c.run;resolve("phases",x.impl)({...c,run:(id,...args)=>{if(!allowed.has(id))fail("undeclared phase rule "+id);return run(id,...args);}});}}));
+ // Eagerly resolve phase implementations and dependency graph.
+ for(const x of m.phases)resolve("phases",x.impl);
+ const schedule=composeSchedule(phases),transition=createInterpreter({rules:composePacks(rulePack),assertState});
+ const interventions=new Map(m.interventions.map(x=>{if(!["genesis","historical"].includes(x.mode))fail("intervention mode");if(x.mode==="historical"&&!ruleIds.has(x.rule))fail("intervention rule");return [x.id,{...x,run:resolve("interventions",x.impl)}];}));
+ const select=(w,i,mode)=>{const x=interventions.get(i.action);if(!x||x.mode!==mode)fail("intervention "+i.action);return x;};
+ const compiler=createWorldCompiler({version:m.id+"/"+m.version,genesis:resolve("genesis",m.genesis),transition,assertState,schedule,prepareSchedule:m.prepareSchedule?resolve("prepareSchedule",m.prepareSchedule):undefined,
+ genesisIntervention:(w,i)=>select(w,i,"genesis").run(w,i),
+ historicalIntervention:(w,i,s)=>{const x=select(w,i,"historical"),args=x.run(w,i,s);return {rule:x.rule,args};}});
+ return {...compiler,...createInspection({canon:compiler.canon}),manifest:copy(m)};
+}
