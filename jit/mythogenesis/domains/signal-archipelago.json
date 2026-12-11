@@ -1,1 +1,160 @@
-{}
+{
+  "schema": "mythogenesis-domain/v0",
+  "id": "signal-archipelago",
+  "version": "1",
+  "implementationSet": "signal-archipelago-js/1",
+  "description": "Energy infrastructure and cultural archive persistence coupled by power-dependent replication.",
+  "types": [
+    {
+      "id": "source",
+      "attributes": {
+        "charge": "integer",
+        "rate": "integer",
+        "capacity": "integer"
+      }
+    },
+    {
+      "id": "archive",
+      "attributes": {
+        "charge": "integer",
+        "copies": "integer",
+        "capacity": "integer"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "cable",
+      "roles": [
+        {
+          "name": "supplier",
+          "type": "source"
+        },
+        {
+          "name": "receiver",
+          "type": "archive"
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "archive"
+        },
+        {
+          "name": "receiver",
+          "type": "archive"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "energize",
+      "impl": "energize",
+      "types": [
+        "source"
+      ]
+    },
+    {
+      "id": "deliver",
+      "impl": "deliver",
+      "types": [
+        "source",
+        "archive"
+      ],
+      "relations": [
+        "cable"
+      ]
+    },
+    {
+      "id": "replicate",
+      "impl": "replicate",
+      "types": [
+        "archive"
+      ],
+      "relations": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "decay",
+      "impl": "decay",
+      "types": [
+        "archive"
+      ]
+    },
+    {
+      "id": "sever",
+      "impl": "sever",
+      "types": [
+        "source",
+        "archive"
+      ],
+      "relations": [
+        "cable"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "bounds",
+      "impl": "bounds"
+    }
+  ],
+  "phases": [
+    {
+      "id": "replicate",
+      "impl": "replicate",
+      "after": [
+        "deliver"
+      ],
+      "rules": [
+        "replicate"
+      ]
+    },
+    {
+      "id": "decay",
+      "impl": "decay",
+      "after": [
+        "replicate"
+      ],
+      "rules": [
+        "decay"
+      ]
+    },
+    {
+      "id": "deliver",
+      "impl": "deliver",
+      "after": [
+        "energize"
+      ],
+      "rules": [
+        "deliver"
+      ]
+    },
+    {
+      "id": "energize",
+      "impl": "energize",
+      "rules": [
+        "energize"
+      ]
+    }
+  ],
+  "genesis": "archipelago",
+  "interventions": [
+    {
+      "id": "rate",
+      "mode": "genesis",
+      "impl": "rate"
+    },
+    {
+      "id": "outage",
+      "mode": "historical",
+      "rule": "sever",
+      "impl": "outage"
+    }
+  ]
+}
