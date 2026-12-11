@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0032: [situated epistemic choice](src/situated.mjs), [Situated Commons](domains/situated-commons.json), [evidence](evidence/M0032.json). 168 validated histories, 3,742 action checks, 407 actor packets, exact energy/budget accounting. Choice improves connectivity relative to exclusive inquiry at increased mistake cost; parallel control isolates opportunity displacement. Next: M0033 — consequential epistemic valuation: calibrate actor-local predictive probabilities and action value from actual outcomes rather than fixed confidence proxies; separate immediate and delayed utility, enumerate all feasible commitment and investigation targets, compare fixed heuristic versus learned valuation under held-out seeds and changing scarcity; retain actor-bounded receipts, deterministic replay and prior specimens.
+M0033: [consequential epistemic valuation](src/valuation.mjs), [Valuation Commons](domains/valuation-commons.json), [evidence](evidence/M0033.json). 48 validated histories, 873 action checks, 772 delayed settlements, 172 actor packets. Learning changes choices without aggregate connectivity improvement; same-action calibration worsens after scarcity shift. Next: M0034 — epistemic credit assignment: factor probability learning, delivery learning and inquiry-return learning independently; distinguish observation value from downstream action reward using matched counterfactual intervention histories and explicitly censored outcomes; compare recency-weighted versus cumulative feedback after scarcity shifts with held-out seeds, preserving actor-local evidence boundaries, deterministic replay and prior specimens.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -66,3 +66,5 @@ M0030: `node test/inquiry.mjs` exercises five policy arms; native Node invocatio
 M0031: `node test/epistemic-agency.mjs` exercises matched resource ceilings, exclusive action receipts and actor budgets. Native Node invocation not verified.
 
 M0032: `node test/situated-choice.mjs` exercises seven policy arms across matched scarcity and misinformation histories. Native Node invocation not verified.
+
+M0033: `node test/valuation.mjs` audits fixed versus learned valuation, exhaustive candidates, delayed outcomes and historical scarcity. Native Node invocation not verified.
