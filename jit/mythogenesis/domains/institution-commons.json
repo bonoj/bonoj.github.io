@@ -1,1 +1,138 @@
-{}
+{
+  "schema": "mythogenesis-domain/v0",
+  "id": "institution-commons",
+  "version": "1",
+  "implementationSet": "relational-institution/1",
+  "types": [
+    {
+      "id": "person",
+      "attributes": {
+        "active": "integer",
+        "energy": "integer",
+        "capacity": "integer"
+      }
+    },
+    {
+      "id": "institution",
+      "attributes": {
+        "open": "integer",
+        "energy": "integer",
+        "capacity": "integer"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "member",
+      "roles": [
+        {
+          "name": "person",
+          "type": "person"
+        },
+        {
+          "name": "institution",
+          "type": "institution"
+        }
+      ]
+    },
+    {
+      "id": "represents",
+      "roles": [
+        {
+          "name": "person",
+          "type": "person"
+        },
+        {
+          "name": "institution",
+          "type": "institution"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "institution.found",
+      "impl": "institution.found"
+    },
+    {
+      "id": "institution.offer",
+      "impl": "institution.offer"
+    },
+    {
+      "id": "institution.join",
+      "impl": "institution.join"
+    },
+    {
+      "id": "institution.delegate",
+      "impl": "institution.delegate"
+    },
+    {
+      "id": "institution.exit",
+      "impl": "institution.exit"
+    },
+    {
+      "id": "institution.contribute",
+      "impl": "institution.contribute"
+    },
+    {
+      "id": "institution.assume",
+      "impl": "institution.assume"
+    },
+    {
+      "id": "institution.accept",
+      "impl": "institution.accept"
+    },
+    {
+      "id": "institution.settle",
+      "impl": "institution.settle"
+    },
+    {
+      "id": "institution.designate",
+      "impl": "institution.designate"
+    },
+    {
+      "id": "institution.loss",
+      "impl": "institution.loss"
+    },
+    {
+      "id": "institution.close",
+      "impl": "institution.close"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "bounds",
+      "impl": "bounds"
+    }
+  ],
+  "phases": [
+    {
+      "id": "history",
+      "impl": "history",
+      "rules": [
+        "institution.found",
+        "institution.offer",
+        "institution.join",
+        "institution.delegate",
+        "institution.exit",
+        "institution.contribute",
+        "institution.assume",
+        "institution.accept",
+        "institution.settle",
+        "institution.designate",
+        "institution.loss",
+        "institution.close"
+      ],
+      "after": []
+    }
+  ],
+  "genesis": "graph",
+  "interventions": [
+    {
+      "id": "loss",
+      "mode": "historical",
+      "rule": "institution.loss",
+      "impl": "loss"
+    }
+  ]
+}
