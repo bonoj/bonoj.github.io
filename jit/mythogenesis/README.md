@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0031: [epistemic agency](src/agency.mjs), [Agency Commons](domains/agency-commons.json), [evidence](evidence/M0031.json). 72 validated histories, 1,876 action checks, 230 actor packets, exact energy/budget accounting. Actor-funded inquiry improves post-cut connectivity relative to restraint; rotation outperforms disagreement targeting after cuts. Next: M0032 — situated epistemic choice: compare investigate, commit and abstain as competing actor-local actions with explicit expected benefit and cost; equalize candidate sets between targeting and rotation, factor opportunity displacement from information selection, and test matched scarcity and misinformation branches. Retain actor-bounded receipts, deterministic replay, prior specimens and headless boundary.
+M0032: [situated epistemic choice](src/situated.mjs), [Situated Commons](domains/situated-commons.json), [evidence](evidence/M0032.json). 168 validated histories, 3,742 action checks, 407 actor packets, exact energy/budget accounting. Choice improves connectivity relative to exclusive inquiry at increased mistake cost; parallel control isolates opportunity displacement. Next: M0033 — consequential epistemic valuation: calibrate actor-local predictive probabilities and action value from actual outcomes rather than fixed confidence proxies; separate immediate and delayed utility, enumerate all feasible commitment and investigation targets, compare fixed heuristic versus learned valuation under held-out seeds and changing scarcity; retain actor-bounded receipts, deterministic replay and prior specimens.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -64,3 +64,5 @@ M0029: `node test/trust.mjs` exercises predictive calibration, persistent false-
 M0030: `node test/inquiry.mjs` exercises five policy arms; native Node invocation not verified. Executed evidence split into three segments and consolidated.
 
 M0031: `node test/epistemic-agency.mjs` exercises matched resource ceilings, exclusive action receipts and actor budgets. Native Node invocation not verified.
+
+M0032: `node test/situated-choice.mjs` exercises seven policy arms across matched scarcity and misinformation histories. Native Node invocation not verified.
