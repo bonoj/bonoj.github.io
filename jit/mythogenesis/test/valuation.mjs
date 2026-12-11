@@ -35,11 +35,11 @@ export function valuationAudit(bindUniverse,valuationRegistry,valuationPacket,ve
  const o=d.options.find(x=>x.supplier===d.selected),actual=Number(e.reads.find(x=>x.key==="attr:"+d.selected+":energy").value>=m.morphogenesis.rewireCost),cls=evidenceClass(o),k=a+":prob:"+cls,prior=values[k];
  assert(row.probability===forecast(o.unknown?null:o,prior,v.priorWeight,policy==="learned")&&d.calibration.actual===actual&&d.calibration.key==="prob:"+cls,"prequential prediction");
  const allowed=new Set([a,old,d.selected]);assert(e.reads.filter(x=>/^attr:R\d+:energy$/.test(x.key)).every(x=>allowed.has(x.key.split(":")[1])),"no other supplier stocks");
- values[k]={actor:a,key:"prob:"+cls,yes:(prior?.yes??0)+actual,no:(prior?.no??0)+1};assert(c.canon(e.effects.find(x=>x.op==="valuation"&&x.id===k).value)===c.canon(values[k]),"calibration accounting");
+ values[k]={actor:a,key:"prob:"+cls,yes:(prior?.yes??0)+actual,no:(prior?.no??0)+1-actual};assert(c.canon(e.effects.find(x=>x.op==="valuation"&&x.id===k).value)===c.canon(values[k]),"calibration accounting");
  brier+=(row.probability-10000*actual)**2;fixedBrier+=(forecast(o.unknown?null:o,null,v.priorWeight,false)-10000*actual)**2;forecasts++;probabilityChecks++;
  const pair=a+":"+d.selected;if(d.action==="investigate"){investigated++;spent+=d.cost;budgets[a]=(budgets[a]??0)+d.cost;assert(budgets[a]<=v.budget&&d.cost===v.cost,"budget");const debit=e.effects.find(x=>x.op==="set"&&x.entity===a&&x.key==="energy");assert(debit.value===d.actionPlan.energy-v.cost,"actor debit");}
  else if(d.outcome==="connected"){connected++;spent+=d.cost;connections[pair]=(connections[pair]??0)+1;}else mistaken++;
- const q=e.effects.find(x=>x.op==="pendingValue");pending[e.id]=q.value;assert(q.id===e.id&&q.value.baseline===(deliveries[pair]??0)&&q.value.connections===(connections[pair]??0)&&q.value.due===e.tick+v.delayHorizon*(d.action==="investigate"?2:1),"delayed baseline");
+ const q=e.effects.find(x=>x.op==="pendingValue");pending[e.id]=copy(q.value);assert(q.id===e.id&&q.value.baseline===(deliveries[pair]??0)&&q.value.connections===(connections[pair]??0)&&q.value.due===e.tick+v.delayHorizon*(d.action==="investigate"?2:1),"delayed baseline");
  }else{abstained++;assert(d.selected===null,"abstain");}
  actions++;
  }
