@@ -1,1 +1,3759 @@
-{}
+{
+  "turn": "M0030",
+  "utc": "2026-12-11T12:42:11.848Z",
+  "identities": {
+    "src/substrate.mjs": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "src/mechanisms.mjs": "ff9526ec20978decaac598d78ea37b9953c6f9e4",
+    "src/graph.mjs": "c9ad5fef16e2cd1032bea91167a6aaa6e01d714e",
+    "src/morphogenesis.mjs": "5f2500ed3836f88910e6c4e0af1745c144dfd9e6",
+    "src/relationship-policy.mjs": "73469c4ead5d692f1aeb34487694fa01d739fac4",
+    "src/epistemic.mjs": "17780446e7a491f6a465b581f63cd46a7c883dfd",
+    "src/consequences.mjs": "959e84d39f1c2f1558d67dfed4f9f41007243254",
+    "src/adjudication.mjs": "99c6b58e96c43a7cacc46be6db4782b205e56ce5",
+    "src/lineage.mjs": "b22bf52ff0d320a1ba2200a3183780f594be4696",
+    "src/trust.mjs": "5679587fe324e44e4105f2485483f721fb653a6e",
+    "src/inquiry.mjs": "fb313c6ac428687a1ef06e48ecda6ef4422b182b",
+    "domains/inquiry-commons.json": "2cbbd1d769aa2b2be7a81b9f06debba6db6a838b",
+    "test/inquiry.mjs": "5d09a3d213917fb41d0a2601acfef98ecd9b8548"
+  },
+  "segments": {
+    "evidence/M0030-lineage-trust.json": "6291d87b214d39316c97a91dc225a059bf3448a3",
+    "evidence/M0030-restraint-sample.json": "1fe00a30a5e6d045ed2c2c2078c1fadfeb5a8dd4",
+    "evidence/M0030-verify.json": "5c9f943802b0c3358d5cc9085c83a9d278d69d5a"
+  },
+  "priorAuditExact": 36,
+  "matchedPhysicalHashes": true,
+  "results": [
+    {
+      "policy": "lineage",
+      "seed": 600,
+      "base": {
+        "links": 6,
+        "mistaken": 0,
+        "connected": 2,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 31,
+        "generated": 168,
+        "spent": 93,
+        "retained": 77,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 0,
+        "connected": 2,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 31,
+        "generated": 168,
+        "spent": 93,
+        "retained": 77,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 14,
+        "connected": 2,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 31,
+        "generated": 168,
+        "spent": 93,
+        "retained": 77,
+        "verificationCalibrations": 0
+      },
+      "digest": "6c77da5d",
+      "cutDigest": "d68b9ab5",
+      "campaignDigest": "d5bf8175",
+      "matchedPhysical": "a258224b"
+    },
+    {
+      "policy": "lineage",
+      "seed": 601,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 19,
+        "generated": 116,
+        "spent": 54,
+        "retained": 64,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 4,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 23,
+        "generated": 148,
+        "spent": 73,
+        "retained": 77,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 2,
+        "mistaken": 4,
+        "connected": 1,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 35,
+        "generated": 160,
+        "spent": 85,
+        "retained": 77,
+        "verificationCalibrations": 0
+      },
+      "digest": "fc518e4e",
+      "cutDigest": "15e59d8a",
+      "campaignDigest": "257c158b",
+      "matchedPhysical": "4cb0d309"
+    },
+    {
+      "policy": "lineage",
+      "seed": 602,
+      "base": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 5,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 48,
+        "generated": 212,
+        "spent": 123,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 14,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 50,
+        "generated": 218,
+        "spent": 131,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 7,
+        "mistaken": 3,
+        "connected": 13,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 50,
+        "generated": 218,
+        "spent": 130,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "digest": "3be95031",
+      "cutDigest": "7b360163",
+      "campaignDigest": "7c9de5ac",
+      "matchedPhysical": "9315e405"
+    },
+    {
+      "policy": "lineage",
+      "seed": 603,
+      "base": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 16,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 20,
+        "generated": 188,
+        "spent": 99,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 16,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 20,
+        "generated": 188,
+        "spent": 99,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 5,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 22,
+        "generated": 182,
+        "spent": 94,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "digest": "0788063a",
+      "cutDigest": "27955da3",
+      "campaignDigest": "b13060e8",
+      "matchedPhysical": "93c77667"
+    },
+    {
+      "policy": "lineage",
+      "seed": 604,
+      "base": {
+        "links": 6,
+        "mistaken": 3,
+        "connected": 10,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 28,
+        "generated": 176,
+        "spent": 97,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 2,
+        "mistaken": 16,
+        "connected": 12,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 33,
+        "generated": 184,
+        "spent": 99,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 5,
+        "mistaken": 8,
+        "connected": 12,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 30,
+        "generated": 176,
+        "spent": 96,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "digest": "c210b3fb",
+      "cutDigest": "42b97855",
+      "campaignDigest": "185c4dd5",
+      "matchedPhysical": "5901c482"
+    },
+    {
+      "policy": "lineage",
+      "seed": 605,
+      "base": {
+        "links": 8,
+        "mistaken": 6,
+        "connected": 9,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 47,
+        "generated": 204,
+        "spent": 116,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 7,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 28,
+        "generated": 184,
+        "spent": 97,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 7,
+        "mistaken": 2,
+        "connected": 6,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 25,
+        "generated": 174,
+        "spent": 90,
+        "retained": 86,
+        "verificationCalibrations": 0
+      },
+      "digest": "1a7128d7",
+      "cutDigest": "c58c3e7e",
+      "campaignDigest": "6bb08301",
+      "matchedPhysical": "889640cf"
+    },
+    {
+      "policy": "lineage",
+      "seed": 606,
+      "base": {
+        "links": 4,
+        "mistaken": 0,
+        "connected": 3,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 5,
+        "generated": 134,
+        "spent": 58,
+        "retained": 78,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 5,
+        "mistaken": 2,
+        "connected": 5,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 15,
+        "generated": 148,
+        "spent": 69,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 12,
+        "connected": 11,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 18,
+        "generated": 158,
+        "spent": 77,
+        "retained": 83,
+        "verificationCalibrations": 0
+      },
+      "digest": "77ce620d",
+      "cutDigest": "9b79dea1",
+      "campaignDigest": "9fe90097",
+      "matchedPhysical": "b211f332"
+    },
+    {
+      "policy": "lineage",
+      "seed": 607,
+      "base": {
+        "links": 2,
+        "mistaken": 17,
+        "connected": 13,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 24,
+        "generated": 176,
+        "spent": 91,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 10,
+        "connected": 14,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 21,
+        "generated": 188,
+        "spent": 98,
+        "retained": 92,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 11,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 21,
+        "generated": 184,
+        "spent": 97,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "digest": "237e02e8",
+      "cutDigest": "2e81978b",
+      "campaignDigest": "5bf386c5",
+      "matchedPhysical": "7a86d4da"
+    },
+    {
+      "policy": "lineage",
+      "seed": 608,
+      "base": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 11,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 45,
+        "generated": 220,
+        "spent": 128,
+        "retained": 94,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 13,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 38,
+        "generated": 210,
+        "spent": 121,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 6,
+        "connected": 13,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 38,
+        "generated": 210,
+        "spent": 121,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "digest": "2e8f2f5b",
+      "cutDigest": "383a4c2c",
+      "campaignDigest": "6b111bad",
+      "matchedPhysical": "435ba825"
+    },
+    {
+      "policy": "lineage",
+      "seed": 609,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 4,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 17,
+        "generated": 124,
+        "spent": 54,
+        "retained": 72,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 2,
+        "mistaken": 11,
+        "connected": 10,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 24,
+        "generated": 142,
+        "spent": 68,
+        "retained": 76,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 4,
+        "mistaken": 12,
+        "connected": 12,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 24,
+        "generated": 144,
+        "spent": 70,
+        "retained": 76,
+        "verificationCalibrations": 0
+      },
+      "digest": "b35db7e9",
+      "cutDigest": "f85ba64e",
+      "campaignDigest": "75a128e2",
+      "matchedPhysical": "e9ccc847"
+    },
+    {
+      "policy": "lineage",
+      "seed": 610,
+      "base": {
+        "links": 5,
+        "mistaken": 5,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 7,
+        "generated": 144,
+        "spent": 60,
+        "retained": 86,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 5,
+        "mistaken": 5,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 4,
+        "generated": 140,
+        "spent": 57,
+        "retained": 85,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 5,
+        "mistaken": 3,
+        "connected": 3,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 7,
+        "generated": 146,
+        "spent": 61,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "digest": "8254a24d",
+      "cutDigest": "4ad01f6a",
+      "campaignDigest": "f16159d8",
+      "matchedPhysical": "dfa3b7a5"
+    },
+    {
+      "policy": "lineage",
+      "seed": 611,
+      "base": {
+        "links": 8,
+        "mistaken": 7,
+        "connected": 10,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 49,
+        "generated": 210,
+        "spent": 123,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 1,
+        "connected": 5,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 30,
+        "generated": 156,
+        "spent": 86,
+        "retained": 72,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 3,
+        "connected": 5,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 30,
+        "generated": 156,
+        "spent": 86,
+        "retained": 72,
+        "verificationCalibrations": 0
+      },
+      "digest": "db51bece",
+      "cutDigest": "03b334c9",
+      "campaignDigest": "2fe7bf60",
+      "matchedPhysical": "6af7bfd7"
+    },
+    {
+      "policy": "trust",
+      "seed": 600,
+      "base": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 164,
+        "spent": 90,
+        "retained": 76,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 164,
+        "spent": 90,
+        "retained": 76,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 9,
+        "connected": 12,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 32,
+        "generated": 180,
+        "spent": 101,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "digest": "bf56426a",
+      "cutDigest": "3189feb0",
+      "campaignDigest": "6465fbe5",
+      "matchedPhysical": "a258224b"
+    },
+    {
+      "policy": "trust",
+      "seed": 601,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 19,
+        "generated": 116,
+        "spent": 54,
+        "retained": 64,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 19,
+        "generated": 130,
+        "spent": 59,
+        "retained": 73,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 19,
+        "generated": 130,
+        "spent": 59,
+        "retained": 73,
+        "verificationCalibrations": 0
+      },
+      "digest": "7e8eb66a",
+      "cutDigest": "672a5121",
+      "campaignDigest": "8e1a9b3d",
+      "matchedPhysical": "4cb0d309"
+    },
+    {
+      "policy": "trust",
+      "seed": 602,
+      "base": {
+        "links": 8,
+        "mistaken": 6,
+        "connected": 11,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 53,
+        "generated": 214,
+        "spent": 131,
+        "retained": 85,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 8,
+        "connected": 14,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 50,
+        "generated": 216,
+        "spent": 130,
+        "retained": 88,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 14,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 50,
+        "generated": 218,
+        "spent": 131,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "digest": "0911a258",
+      "cutDigest": "507045d7",
+      "campaignDigest": "b7f8774f",
+      "matchedPhysical": "9315e405"
+    },
+    {
+      "policy": "trust",
+      "seed": 603,
+      "base": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 188,
+        "spent": 100,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 188,
+        "spent": 100,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 190,
+        "spent": 100,
+        "retained": 92,
+        "verificationCalibrations": 0
+      },
+      "digest": "fbcea9ec",
+      "cutDigest": "50a10759",
+      "campaignDigest": "919ad9f7",
+      "matchedPhysical": "93c77667"
+    },
+    {
+      "policy": "trust",
+      "seed": 604,
+      "base": {
+        "links": 6,
+        "mistaken": 2,
+        "connected": 10,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 28,
+        "generated": 174,
+        "spent": 96,
+        "retained": 80,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 11,
+        "connected": 16,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 33,
+        "generated": 184,
+        "spent": 105,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 8,
+        "connected": 12,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 33,
+        "generated": 184,
+        "spent": 103,
+        "retained": 83,
+        "verificationCalibrations": 0
+      },
+      "digest": "fb493ace",
+      "cutDigest": "ff11482e",
+      "campaignDigest": "08efcee5",
+      "matchedPhysical": "5901c482"
+    },
+    {
+      "policy": "trust",
+      "seed": 605,
+      "base": {
+        "links": 2,
+        "mistaken": 13,
+        "connected": 11,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 52,
+        "generated": 198,
+        "spent": 114,
+        "retained": 86,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 4,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 36,
+        "generated": 162,
+        "spent": 85,
+        "retained": 79,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 4,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 36,
+        "generated": 162,
+        "spent": 85,
+        "retained": 79,
+        "verificationCalibrations": 0
+      },
+      "digest": "47ff676c",
+      "cutDigest": "bdd8c40f",
+      "campaignDigest": "653c04bd",
+      "matchedPhysical": "889640cf"
+    },
+    {
+      "policy": "trust",
+      "seed": 606,
+      "base": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 4,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 5,
+        "generated": 140,
+        "spent": 61,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 5,
+        "mistaken": 2,
+        "connected": 5,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 15,
+        "generated": 150,
+        "spent": 70,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 3,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 24,
+        "generated": 174,
+        "spent": 89,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "digest": "c50e8139",
+      "cutDigest": "59d81ee4",
+      "campaignDigest": "eaaad54f",
+      "matchedPhysical": "b211f332"
+    },
+    {
+      "policy": "trust",
+      "seed": 607,
+      "base": {
+        "links": 0,
+        "mistaken": 7,
+        "connected": 7,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 168,
+        "spent": 87,
+        "retained": 83,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 7,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 20,
+        "generated": 168,
+        "spent": 83,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 7,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 20,
+        "generated": 168,
+        "spent": 83,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "digest": "b6b4bb8d",
+      "cutDigest": "a4e85063",
+      "campaignDigest": "b27d93bf",
+      "matchedPhysical": "7a86d4da"
+    },
+    {
+      "policy": "trust",
+      "seed": 608,
+      "base": {
+        "links": 0,
+        "mistaken": 11,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 41,
+        "generated": 190,
+        "spent": 108,
+        "retained": 84,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 16,
+        "connected": 6,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 32,
+        "generated": 168,
+        "spent": 93,
+        "retained": 77,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 2,
+        "mistaken": 16,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 32,
+        "generated": 174,
+        "spent": 96,
+        "retained": 80,
+        "verificationCalibrations": 0
+      },
+      "digest": "de24cd65",
+      "cutDigest": "f898f63f",
+      "campaignDigest": "9f0016de",
+      "matchedPhysical": "435ba825"
+    },
+    {
+      "policy": "trust",
+      "seed": 609,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 4,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 17,
+        "generated": 124,
+        "spent": 54,
+        "retained": 72,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 7,
+        "connected": 4,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 23,
+        "generated": 126,
+        "spent": 59,
+        "retained": 69,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 4,
+        "mistaken": 8,
+        "connected": 8,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 25,
+        "generated": 146,
+        "spent": 71,
+        "retained": 77,
+        "verificationCalibrations": 0
+      },
+      "digest": "86615292",
+      "cutDigest": "61208ace",
+      "campaignDigest": "45605344",
+      "matchedPhysical": "e9ccc847"
+    },
+    {
+      "policy": "trust",
+      "seed": 610,
+      "base": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 7,
+        "generated": 122,
+        "spent": 48,
+        "retained": 76,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 4,
+        "generated": 118,
+        "spent": 45,
+        "retained": 75,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 3,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 4,
+        "generated": 118,
+        "spent": 45,
+        "retained": 75,
+        "verificationCalibrations": 0
+      },
+      "digest": "5b800bf0",
+      "cutDigest": "0ea773e5",
+      "campaignDigest": "e69ed7b7",
+      "matchedPhysical": "dfa3b7a5"
+    },
+    {
+      "policy": "trust",
+      "seed": 611,
+      "base": {
+        "links": 1,
+        "mistaken": 14,
+        "connected": 10,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 52,
+        "generated": 196,
+        "spent": 116,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 2,
+        "connected": 5,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 30,
+        "generated": 168,
+        "spent": 88,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 14,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 32,
+        "generated": 192,
+        "spent": 105,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "digest": "3beb0671",
+      "cutDigest": "82149892",
+      "campaignDigest": "e1faba8c",
+      "matchedPhysical": "6af7bfd7"
+    },
+    {
+      "policy": "restraint",
+      "seed": 600,
+      "base": {
+        "links": 6,
+        "mistaken": 6,
+        "connected": 5,
+        "abstain": 16,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 28,
+        "generated": 166,
+        "spent": 90,
+        "retained": 78,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 6,
+        "connected": 5,
+        "abstain": 17,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 28,
+        "generated": 166,
+        "spent": 90,
+        "retained": 78,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 7,
+        "connected": 12,
+        "abstain": 4,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 32,
+        "generated": 180,
+        "spent": 101,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "digest": "482a32a4",
+      "cutDigest": "8fe18f46",
+      "campaignDigest": "41c5c09c",
+      "matchedPhysical": "a258224b"
+    },
+    {
+      "policy": "restraint",
+      "seed": 601,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "abstain": 32,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 19,
+        "generated": 116,
+        "spent": 54,
+        "retained": 64,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "abstain": 31,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 19,
+        "generated": 130,
+        "spent": 59,
+        "retained": 73,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "abstain": 31,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 19,
+        "generated": 130,
+        "spent": 59,
+        "retained": 73,
+        "verificationCalibrations": 0
+      },
+      "digest": "95149cb5",
+      "cutDigest": "fef2ac09",
+      "campaignDigest": "872a1bb7",
+      "matchedPhysical": "4cb0d309"
+    },
+    {
+      "policy": "restraint",
+      "seed": 602,
+      "base": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 5,
+        "abstain": 1,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 48,
+        "generated": 212,
+        "spent": 123,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 11,
+        "abstain": 4,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 50,
+        "generated": 218,
+        "spent": 129,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 13,
+        "abstain": 11,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 50,
+        "generated": 218,
+        "spent": 130,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "digest": "a4f46e8e",
+      "cutDigest": "dd983601",
+      "campaignDigest": "c977bacc",
+      "matchedPhysical": "9315e405"
+    },
+    {
+      "policy": "restraint",
+      "seed": 603,
+      "base": {
+        "links": 7,
+        "mistaken": 0,
+        "connected": 7,
+        "abstain": 9,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 180,
+        "spent": 97,
+        "retained": 85,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 0,
+        "connected": 7,
+        "abstain": 10,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 180,
+        "spent": 97,
+        "retained": 85,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 8,
+        "abstain": 7,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 190,
+        "spent": 100,
+        "retained": 92,
+        "verificationCalibrations": 0
+      },
+      "digest": "19680cd3",
+      "cutDigest": "7b01c4c1",
+      "campaignDigest": "3628b957",
+      "matchedPhysical": "93c77667"
+    },
+    {
+      "policy": "restraint",
+      "seed": 604,
+      "base": {
+        "links": 6,
+        "mistaken": 1,
+        "connected": 10,
+        "abstain": 7,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 28,
+        "generated": 176,
+        "spent": 97,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 9,
+        "connected": 7,
+        "abstain": 18,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 37,
+        "generated": 186,
+        "spent": 107,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 8,
+        "connected": 12,
+        "abstain": 16,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 33,
+        "generated": 184,
+        "spent": 103,
+        "retained": 83,
+        "verificationCalibrations": 0
+      },
+      "digest": "c3795fef",
+      "cutDigest": "bda86fda",
+      "campaignDigest": "df57ac08",
+      "matchedPhysical": "5901c482"
+    },
+    {
+      "policy": "restraint",
+      "seed": 605,
+      "base": {
+        "links": 6,
+        "mistaken": 6,
+        "connected": 11,
+        "abstain": 21,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 49,
+        "generated": 192,
+        "spent": 113,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 3,
+        "connected": 6,
+        "abstain": 23,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 34,
+        "generated": 172,
+        "spent": 92,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 3,
+        "connected": 6,
+        "abstain": 23,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 34,
+        "generated": 172,
+        "spent": 92,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "digest": "ab65f54d",
+      "cutDigest": "3be8b3ce",
+      "campaignDigest": "ea0b351f",
+      "matchedPhysical": "889640cf"
+    },
+    {
+      "policy": "restraint",
+      "seed": 606,
+      "base": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 4,
+        "abstain": 8,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 5,
+        "generated": 140,
+        "spent": 61,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 5,
+        "mistaken": 2,
+        "connected": 5,
+        "abstain": 14,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 15,
+        "generated": 150,
+        "spent": 70,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 5,
+        "abstain": 11,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 24,
+        "generated": 172,
+        "spent": 89,
+        "retained": 85,
+        "verificationCalibrations": 0
+      },
+      "digest": "383cbc8a",
+      "cutDigest": "40df25cc",
+      "campaignDigest": "186822a3",
+      "matchedPhysical": "b211f332"
+    },
+    {
+      "policy": "restraint",
+      "seed": 607,
+      "base": {
+        "links": 0,
+        "mistaken": 7,
+        "connected": 7,
+        "abstain": 26,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 27,
+        "generated": 168,
+        "spent": 87,
+        "retained": 83,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 7,
+        "abstain": 30,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 20,
+        "generated": 168,
+        "spent": 83,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 7,
+        "abstain": 30,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 20,
+        "generated": 168,
+        "spent": 83,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "digest": "3f0b70dc",
+      "cutDigest": "3a8a03dc",
+      "campaignDigest": "60aad00a",
+      "matchedPhysical": "7a86d4da"
+    },
+    {
+      "policy": "restraint",
+      "seed": 608,
+      "base": {
+        "links": 7,
+        "mistaken": 2,
+        "connected": 9,
+        "abstain": 18,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 41,
+        "generated": 206,
+        "spent": 119,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 16,
+        "connected": 7,
+        "abstain": 29,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 28,
+        "generated": 168,
+        "spent": 90,
+        "retained": 80,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 6,
+        "connected": 9,
+        "abstain": 14,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 31,
+        "generated": 198,
+        "spent": 108,
+        "retained": 92,
+        "verificationCalibrations": 0
+      },
+      "digest": "a630639e",
+      "cutDigest": "529527b5",
+      "campaignDigest": "95653c2a",
+      "matchedPhysical": "435ba825"
+    },
+    {
+      "policy": "restraint",
+      "seed": 609,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 4,
+        "abstain": 27,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 17,
+        "generated": 124,
+        "spent": 54,
+        "retained": 72,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 2,
+        "connected": 6,
+        "abstain": 13,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 17,
+        "generated": 150,
+        "spent": 70,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 5,
+        "connected": 6,
+        "abstain": 10,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 17,
+        "generated": 150,
+        "spent": 70,
+        "retained": 82,
+        "verificationCalibrations": 0
+      },
+      "digest": "991c5f72",
+      "cutDigest": "d8108498",
+      "campaignDigest": "99ffdb56",
+      "matchedPhysical": "e9ccc847"
+    },
+    {
+      "policy": "restraint",
+      "seed": 610,
+      "base": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 5,
+        "abstain": 16,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 7,
+        "generated": 144,
+        "spent": 59,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 5,
+        "abstain": 17,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 4,
+        "generated": 140,
+        "spent": 56,
+        "retained": 86,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 4,
+        "mistaken": 0,
+        "connected": 3,
+        "abstain": 12,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 7,
+        "generated": 138,
+        "spent": 59,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "digest": "3e28dd4a",
+      "cutDigest": "8ea00429",
+      "campaignDigest": "5075c5a6",
+      "matchedPhysical": "dfa3b7a5"
+    },
+    {
+      "policy": "restraint",
+      "seed": 611,
+      "base": {
+        "links": 8,
+        "mistaken": 9,
+        "connected": 11,
+        "abstain": 15,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 49,
+        "generated": 194,
+        "spent": 118,
+        "retained": 78,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 6,
+        "mistaken": 2,
+        "connected": 5,
+        "abstain": 35,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 30,
+        "generated": 162,
+        "spent": 86,
+        "retained": 78,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 6,
+        "mistaken": 8,
+        "connected": 10,
+        "abstain": 20,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 32,
+        "generated": 186,
+        "spent": 99,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "digest": "87d088d7",
+      "cutDigest": "bbe29100",
+      "campaignDigest": "6678e9b2",
+      "matchedPhysical": "6af7bfd7"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 600,
+      "base": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 10,
+        "abstain": 9,
+        "samples": 7,
+        "sampleCost": 7,
+        "propagation": 29,
+        "generated": 180,
+        "spent": 103,
+        "retained": 79,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 10,
+        "abstain": 10,
+        "samples": 7,
+        "sampleCost": 7,
+        "propagation": 29,
+        "generated": 180,
+        "spent": 103,
+        "retained": 79,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 7,
+        "connected": 12,
+        "abstain": 3,
+        "samples": 5,
+        "sampleCost": 5,
+        "propagation": 32,
+        "generated": 180,
+        "spent": 106,
+        "retained": 76,
+        "verificationCalibrations": 0
+      },
+      "digest": "5d56c150",
+      "cutDigest": "5c43712a",
+      "campaignDigest": "ebad529d",
+      "matchedPhysical": "a258224b"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 601,
+      "base": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 10,
+        "abstain": 2,
+        "samples": 13,
+        "sampleCost": 13,
+        "propagation": 35,
+        "generated": 207,
+        "spent": 120,
+        "retained": 89,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 10,
+        "abstain": 1,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 36,
+        "generated": 211,
+        "spent": 121,
+        "retained": 92,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 10,
+        "abstain": 1,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 36,
+        "generated": 211,
+        "spent": 121,
+        "retained": 92,
+        "verificationCalibrations": 0
+      },
+      "digest": "09d8e289",
+      "cutDigest": "ae3c5c17",
+      "campaignDigest": "c73ea719",
+      "matchedPhysical": "4cb0d309"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 602,
+      "base": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 10,
+        "abstain": 1,
+        "samples": 12,
+        "sampleCost": 12,
+        "propagation": 49,
+        "generated": 230,
+        "spent": 140,
+        "retained": 92,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 1,
+        "samples": 9,
+        "sampleCost": 9,
+        "propagation": 51,
+        "generated": 227,
+        "spent": 139,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 1,
+        "samples": 9,
+        "sampleCost": 9,
+        "propagation": 51,
+        "generated": 227,
+        "spent": 139,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "digest": "9e3b34ff",
+      "cutDigest": "10d686e4",
+      "campaignDigest": "7fee4178",
+      "matchedPhysical": "9315e405"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 603,
+      "base": {
+        "links": 7,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 7,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 27,
+        "generated": 188,
+        "spent": 103,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 8,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 27,
+        "generated": 188,
+        "spent": 103,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 9,
+        "abstain": 6,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 27,
+        "generated": 194,
+        "spent": 105,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "digest": "27bd4c09",
+      "cutDigest": "2c0e3aec",
+      "campaignDigest": "39eef969",
+      "matchedPhysical": "93c77667"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 604,
+      "base": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 2,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 38,
+        "generated": 221,
+        "spent": 130,
+        "retained": 93,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 5,
+        "abstain": 2,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 42,
+        "generated": 220,
+        "spent": 128,
+        "retained": 94,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 5,
+        "abstain": 2,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 42,
+        "generated": 220,
+        "spent": 128,
+        "retained": 94,
+        "verificationCalibrations": 0
+      },
+      "digest": "85423541",
+      "cutDigest": "f177c86d",
+      "campaignDigest": "3a4eb175",
+      "matchedPhysical": "5901c482"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 605,
+      "base": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 9,
+        "abstain": 0,
+        "samples": 10,
+        "sampleCost": 10,
+        "propagation": 59,
+        "generated": 232,
+        "spent": 143,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 10,
+        "abstain": 1,
+        "samples": 12,
+        "sampleCost": 12,
+        "propagation": 43,
+        "generated": 218,
+        "spent": 129,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 8,
+        "abstain": 1,
+        "samples": 10,
+        "sampleCost": 10,
+        "propagation": 44,
+        "generated": 214,
+        "spent": 126,
+        "retained": 90,
+        "verificationCalibrations": 0
+      },
+      "digest": "bb64e117",
+      "cutDigest": "dc2f9f49",
+      "campaignDigest": "e1e84015",
+      "matchedPhysical": "889640cf"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 606,
+      "base": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 4,
+        "abstain": 8,
+        "samples": 1,
+        "sampleCost": 1,
+        "propagation": 5,
+        "generated": 141,
+        "spent": 62,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 6,
+        "abstain": 7,
+        "samples": 3,
+        "sampleCost": 3,
+        "propagation": 24,
+        "generated": 177,
+        "spent": 93,
+        "retained": 86,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 6,
+        "abstain": 6,
+        "samples": 3,
+        "sampleCost": 3,
+        "propagation": 24,
+        "generated": 177,
+        "spent": 93,
+        "retained": 86,
+        "verificationCalibrations": 0
+      },
+      "digest": "5f4375e9",
+      "cutDigest": "8b25af9b",
+      "campaignDigest": "9e453f4b",
+      "matchedPhysical": "b211f332"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 607,
+      "base": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 9,
+        "abstain": 1,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 41,
+        "generated": 225,
+        "spent": 134,
+        "retained": 93,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 7,
+        "abstain": 2,
+        "samples": 9,
+        "sampleCost": 9,
+        "propagation": 34,
+        "generated": 215,
+        "spent": 124,
+        "retained": 93,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 7,
+        "abstain": 2,
+        "samples": 9,
+        "sampleCost": 9,
+        "propagation": 34,
+        "generated": 215,
+        "spent": 124,
+        "retained": 93,
+        "verificationCalibrations": 0
+      },
+      "digest": "ab373467",
+      "cutDigest": "bec07b86",
+      "campaignDigest": "2324746b",
+      "matchedPhysical": "7a86d4da"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 608,
+      "base": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 4,
+        "abstain": 1,
+        "samples": 3,
+        "sampleCost": 3,
+        "propagation": 45,
+        "generated": 221,
+        "spent": 130,
+        "retained": 93,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 6,
+        "abstain": 2,
+        "samples": 6,
+        "sampleCost": 6,
+        "propagation": 43,
+        "generated": 222,
+        "spent": 131,
+        "retained": 93,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 6,
+        "abstain": 1,
+        "samples": 6,
+        "sampleCost": 6,
+        "propagation": 43,
+        "generated": 222,
+        "spent": 131,
+        "retained": 93,
+        "verificationCalibrations": 0
+      },
+      "digest": "4d00e895",
+      "cutDigest": "bb4a7e79",
+      "campaignDigest": "ccae9acc",
+      "matchedPhysical": "435ba825"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 609,
+      "base": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 6,
+        "samples": 5,
+        "sampleCost": 5,
+        "propagation": 29,
+        "generated": 177,
+        "spent": 95,
+        "retained": 84,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 13,
+        "abstain": 7,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 26,
+        "generated": 180,
+        "spent": 103,
+        "retained": 79,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 13,
+        "abstain": 4,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 26,
+        "generated": 180,
+        "spent": 103,
+        "retained": 79,
+        "verificationCalibrations": 0
+      },
+      "digest": "a24b9170",
+      "cutDigest": "550b5263",
+      "campaignDigest": "dfdbb187",
+      "matchedPhysical": "e9ccc847"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 610,
+      "base": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 8,
+        "abstain": 8,
+        "samples": 5,
+        "sampleCost": 5,
+        "propagation": 7,
+        "generated": 155,
+        "spent": 70,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 3,
+        "abstain": 9,
+        "samples": 2,
+        "sampleCost": 2,
+        "propagation": 4,
+        "generated": 142,
+        "spent": 59,
+        "retained": 85,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 5,
+        "abstain": 9,
+        "samples": 3,
+        "sampleCost": 3,
+        "propagation": 7,
+        "generated": 149,
+        "spent": 66,
+        "retained": 85,
+        "verificationCalibrations": 0
+      },
+      "digest": "b8a2df9c",
+      "cutDigest": "9c34d60c",
+      "campaignDigest": "f4258ebe",
+      "matchedPhysical": "dfa3b7a5"
+    },
+    {
+      "policy": "sample-only",
+      "seed": 611,
+      "base": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 4,
+        "abstain": 4,
+        "samples": 2,
+        "sampleCost": 2,
+        "propagation": 54,
+        "generated": 218,
+        "spent": 128,
+        "retained": 92,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 12,
+        "abstain": 7,
+        "samples": 14,
+        "sampleCost": 14,
+        "propagation": 38,
+        "generated": 220,
+        "spent": 131,
+        "retained": 91,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 14,
+        "abstain": 3,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 38,
+        "generated": 221,
+        "spent": 130,
+        "retained": 93,
+        "verificationCalibrations": 0
+      },
+      "digest": "9309ebe1",
+      "cutDigest": "aeb7e3ab",
+      "campaignDigest": "651e84d1",
+      "matchedPhysical": "6af7bfd7"
+    },
+    {
+      "policy": "verify",
+      "seed": 600,
+      "base": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 10,
+        "abstain": 9,
+        "samples": 7,
+        "sampleCost": 7,
+        "propagation": 29,
+        "generated": 180,
+        "spent": 103,
+        "retained": 79,
+        "verificationCalibrations": 7
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 10,
+        "abstain": 10,
+        "samples": 7,
+        "sampleCost": 7,
+        "propagation": 29,
+        "generated": 180,
+        "spent": 103,
+        "retained": 79,
+        "verificationCalibrations": 7
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 7,
+        "connected": 12,
+        "abstain": 3,
+        "samples": 5,
+        "sampleCost": 5,
+        "propagation": 32,
+        "generated": 180,
+        "spent": 106,
+        "retained": 76,
+        "verificationCalibrations": 2
+      },
+      "digest": "b4835cf7",
+      "cutDigest": "790a90ba",
+      "campaignDigest": "fe1f2a82",
+      "matchedPhysical": "a258224b"
+    },
+    {
+      "policy": "verify",
+      "seed": 601,
+      "base": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 10,
+        "abstain": 2,
+        "samples": 13,
+        "sampleCost": 13,
+        "propagation": 35,
+        "generated": 207,
+        "spent": 120,
+        "retained": 89,
+        "verificationCalibrations": 8
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 10,
+        "abstain": 1,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 36,
+        "generated": 211,
+        "spent": 121,
+        "retained": 92,
+        "verificationCalibrations": 4
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 10,
+        "abstain": 1,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 36,
+        "generated": 211,
+        "spent": 121,
+        "retained": 92,
+        "verificationCalibrations": 7
+      },
+      "digest": "8a74f9f9",
+      "cutDigest": "6c6b775d",
+      "campaignDigest": "64a61877",
+      "matchedPhysical": "4cb0d309"
+    },
+    {
+      "policy": "verify",
+      "seed": 602,
+      "base": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 10,
+        "abstain": 1,
+        "samples": 12,
+        "sampleCost": 12,
+        "propagation": 49,
+        "generated": 230,
+        "spent": 140,
+        "retained": 92,
+        "verificationCalibrations": 12
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 1,
+        "samples": 9,
+        "sampleCost": 9,
+        "propagation": 51,
+        "generated": 227,
+        "spent": 139,
+        "retained": 90,
+        "verificationCalibrations": 7
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 1,
+        "samples": 9,
+        "sampleCost": 9,
+        "propagation": 51,
+        "generated": 227,
+        "spent": 139,
+        "retained": 90,
+        "verificationCalibrations": 8
+      },
+      "digest": "17958450",
+      "cutDigest": "0a90e8e2",
+      "campaignDigest": "da670ac9",
+      "matchedPhysical": "9315e405"
+    },
+    {
+      "policy": "verify",
+      "seed": 603,
+      "base": {
+        "links": 7,
+        "mistaken": 0,
+        "connected": 8,
+        "abstain": 8,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 27,
+        "generated": 186,
+        "spent": 102,
+        "retained": 86,
+        "verificationCalibrations": 6
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 0,
+        "connected": 8,
+        "abstain": 9,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 27,
+        "generated": 186,
+        "spent": 102,
+        "retained": 86,
+        "verificationCalibrations": 6
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 9,
+        "abstain": 6,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 27,
+        "generated": 194,
+        "spent": 105,
+        "retained": 91,
+        "verificationCalibrations": 6
+      },
+      "digest": "c58e18d8",
+      "cutDigest": "01ed1869",
+      "campaignDigest": "274d0d55",
+      "matchedPhysical": "93c77667"
+    },
+    {
+      "policy": "verify",
+      "seed": 604,
+      "base": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 2,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 38,
+        "generated": 221,
+        "spent": 130,
+        "retained": 93,
+        "verificationCalibrations": 8
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 5,
+        "abstain": 2,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 42,
+        "generated": 220,
+        "spent": 128,
+        "retained": 94,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 5,
+        "abstain": 2,
+        "samples": 4,
+        "sampleCost": 4,
+        "propagation": 42,
+        "generated": 220,
+        "spent": 128,
+        "retained": 94,
+        "verificationCalibrations": 1
+      },
+      "digest": "414e2dae",
+      "cutDigest": "eb68c650",
+      "campaignDigest": "a3bbe3e0",
+      "matchedPhysical": "5901c482"
+    },
+    {
+      "policy": "verify",
+      "seed": 605,
+      "base": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 9,
+        "abstain": 0,
+        "samples": 10,
+        "sampleCost": 10,
+        "propagation": 59,
+        "generated": 232,
+        "spent": 143,
+        "retained": 91,
+        "verificationCalibrations": 11
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 10,
+        "abstain": 1,
+        "samples": 12,
+        "sampleCost": 12,
+        "propagation": 43,
+        "generated": 218,
+        "spent": 129,
+        "retained": 91,
+        "verificationCalibrations": 16
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 8,
+        "abstain": 1,
+        "samples": 10,
+        "sampleCost": 10,
+        "propagation": 44,
+        "generated": 214,
+        "spent": 126,
+        "retained": 90,
+        "verificationCalibrations": 5
+      },
+      "digest": "20de0bbf",
+      "cutDigest": "e9325524",
+      "campaignDigest": "32aefafd",
+      "matchedPhysical": "889640cf"
+    },
+    {
+      "policy": "verify",
+      "seed": 606,
+      "base": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 4,
+        "abstain": 8,
+        "samples": 1,
+        "sampleCost": 1,
+        "propagation": 5,
+        "generated": 141,
+        "spent": 62,
+        "retained": 81,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 6,
+        "abstain": 7,
+        "samples": 3,
+        "sampleCost": 3,
+        "propagation": 24,
+        "generated": 177,
+        "spent": 93,
+        "retained": 86,
+        "verificationCalibrations": 5
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 6,
+        "abstain": 6,
+        "samples": 3,
+        "sampleCost": 3,
+        "propagation": 24,
+        "generated": 177,
+        "spent": 93,
+        "retained": 86,
+        "verificationCalibrations": 6
+      },
+      "digest": "f04229ec",
+      "cutDigest": "3292c8b2",
+      "campaignDigest": "d37fc273",
+      "matchedPhysical": "b211f332"
+    },
+    {
+      "policy": "verify",
+      "seed": 607,
+      "base": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 9,
+        "abstain": 1,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 41,
+        "generated": 225,
+        "spent": 134,
+        "retained": 93,
+        "verificationCalibrations": 9
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 7,
+        "abstain": 2,
+        "samples": 9,
+        "sampleCost": 9,
+        "propagation": 34,
+        "generated": 215,
+        "spent": 124,
+        "retained": 93,
+        "verificationCalibrations": 9
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 1,
+        "connected": 7,
+        "abstain": 2,
+        "samples": 9,
+        "sampleCost": 9,
+        "propagation": 34,
+        "generated": 215,
+        "spent": 124,
+        "retained": 93,
+        "verificationCalibrations": 11
+      },
+      "digest": "569d36c2",
+      "cutDigest": "aa014480",
+      "campaignDigest": "788c4ceb",
+      "matchedPhysical": "7a86d4da"
+    },
+    {
+      "policy": "verify",
+      "seed": 608,
+      "base": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 4,
+        "abstain": 1,
+        "samples": 3,
+        "sampleCost": 3,
+        "propagation": 45,
+        "generated": 221,
+        "spent": 130,
+        "retained": 93,
+        "verificationCalibrations": 2
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 6,
+        "abstain": 2,
+        "samples": 6,
+        "sampleCost": 6,
+        "propagation": 43,
+        "generated": 222,
+        "spent": 131,
+        "retained": 93,
+        "verificationCalibrations": 4
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 6,
+        "abstain": 1,
+        "samples": 6,
+        "sampleCost": 6,
+        "propagation": 43,
+        "generated": 222,
+        "spent": 131,
+        "retained": 93,
+        "verificationCalibrations": 3
+      },
+      "digest": "010ba20a",
+      "cutDigest": "9b96e6ee",
+      "campaignDigest": "bd7583e4",
+      "matchedPhysical": "435ba825"
+    },
+    {
+      "policy": "verify",
+      "seed": 609,
+      "base": {
+        "links": 8,
+        "mistaken": 0,
+        "connected": 9,
+        "abstain": 6,
+        "samples": 5,
+        "sampleCost": 5,
+        "propagation": 29,
+        "generated": 177,
+        "spent": 95,
+        "retained": 84,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 13,
+        "abstain": 7,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 26,
+        "generated": 180,
+        "spent": 103,
+        "retained": 79,
+        "verificationCalibrations": 5
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 13,
+        "abstain": 4,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 26,
+        "generated": 180,
+        "spent": 103,
+        "retained": 79,
+        "verificationCalibrations": 6
+      },
+      "digest": "e28abac1",
+      "cutDigest": "12bceaa3",
+      "campaignDigest": "184c4af7",
+      "matchedPhysical": "e9ccc847"
+    },
+    {
+      "policy": "verify",
+      "seed": 610,
+      "base": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 8,
+        "abstain": 8,
+        "samples": 5,
+        "sampleCost": 5,
+        "propagation": 7,
+        "generated": 155,
+        "spent": 70,
+        "retained": 87,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 3,
+        "abstain": 9,
+        "samples": 2,
+        "sampleCost": 2,
+        "propagation": 4,
+        "generated": 142,
+        "spent": 59,
+        "retained": 85,
+        "verificationCalibrations": 2
+      },
+      "campaign": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 5,
+        "abstain": 9,
+        "samples": 3,
+        "sampleCost": 3,
+        "propagation": 7,
+        "generated": 149,
+        "spent": 66,
+        "retained": 85,
+        "verificationCalibrations": 1
+      },
+      "digest": "4bc7c733",
+      "cutDigest": "6c7bbbed",
+      "campaignDigest": "bb86f1d8",
+      "matchedPhysical": "dfa3b7a5"
+    },
+    {
+      "policy": "verify",
+      "seed": 611,
+      "base": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 4,
+        "abstain": 4,
+        "samples": 2,
+        "sampleCost": 2,
+        "propagation": 54,
+        "generated": 218,
+        "spent": 128,
+        "retained": 92,
+        "verificationCalibrations": 2
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 2,
+        "connected": 12,
+        "abstain": 7,
+        "samples": 14,
+        "sampleCost": 14,
+        "propagation": 38,
+        "generated": 220,
+        "spent": 131,
+        "retained": 91,
+        "verificationCalibrations": 14
+      },
+      "campaign": {
+        "links": 8,
+        "mistaken": 3,
+        "connected": 14,
+        "abstain": 3,
+        "samples": 11,
+        "sampleCost": 11,
+        "propagation": 38,
+        "generated": 221,
+        "spent": 130,
+        "retained": 93,
+        "verificationCalibrations": 11
+      },
+      "digest": "d8af30f5",
+      "cutDigest": "e29892ec",
+      "campaignDigest": "479ed441",
+      "matchedPhysical": "6af7bfd7"
+    }
+  ],
+  "sums": {
+    "lineage": {
+      "base": {
+        "links": 63,
+        "mistaken": 45,
+        "connected": 91,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 340,
+        "generated": 2072,
+        "spent": 1096,
+        "retained": 1000,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 71,
+        "mistaken": 60,
+        "connected": 110,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 317,
+        "generated": 2074,
+        "spent": 1091,
+        "retained": 1007,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 72,
+        "mistaken": 77,
+        "connected": 94,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 331,
+        "generated": 2076,
+        "spent": 1100,
+        "retained": 1000,
+        "verificationCalibrations": 0
+      }
+    },
+    "trust": {
+      "base": {
+        "links": 38,
+        "mistaken": 63,
+        "connected": 84,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 355,
+        "generated": 1994,
+        "spent": 1059,
+        "retained": 959,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 41,
+        "mistaken": 77,
+        "connected": 83,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 316,
+        "generated": 1942,
+        "spent": 1007,
+        "retained": 959,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 49,
+        "mistaken": 84,
+        "connected": 101,
+        "abstain": 0,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 334,
+        "generated": 2036,
+        "spent": 1068,
+        "retained": 992,
+        "verificationCalibrations": 0
+      }
+    },
+    "restraint": {
+      "base": {
+        "links": 58,
+        "mistaken": 34,
+        "connected": 78,
+        "abstain": 196,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 345,
+        "generated": 2018,
+        "spent": 1072,
+        "retained": 970,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 55,
+        "mistaken": 58,
+        "connected": 74,
+        "abstain": 241,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 309,
+        "generated": 1990,
+        "spent": 1029,
+        "retained": 985,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 68,
+        "mistaken": 57,
+        "connected": 94,
+        "abstain": 189,
+        "samples": 0,
+        "sampleCost": 0,
+        "propagation": 326,
+        "generated": 2086,
+        "spent": 1093,
+        "retained": 1017,
+        "verificationCalibrations": 0
+      }
+    },
+    "sample-only": {
+      "base": {
+        "links": 88,
+        "mistaken": 15,
+        "connected": 95,
+        "abstain": 49,
+        "samples": 84,
+        "sampleCost": 84,
+        "propagation": 418,
+        "generated": 2395,
+        "spent": 1358,
+        "retained": 1061,
+        "verificationCalibrations": 0
+      },
+      "cut": {
+        "links": 91,
+        "mistaken": 16,
+        "connected": 100,
+        "abstain": 57,
+        "samples": 92,
+        "sampleCost": 92,
+        "propagation": 397,
+        "generated": 2400,
+        "spent": 1364,
+        "retained": 1060,
+        "verificationCalibrations": 0
+      },
+      "campaign": {
+        "links": 93,
+        "mistaken": 25,
+        "connected": 104,
+        "abstain": 39,
+        "samples": 86,
+        "sampleCost": 86,
+        "propagation": 404,
+        "generated": 2410,
+        "spent": 1372,
+        "retained": 1062,
+        "verificationCalibrations": 0
+      }
+    },
+    "verify": {
+      "base": {
+        "links": 88,
+        "mistaken": 15,
+        "connected": 94,
+        "abstain": 50,
+        "samples": 84,
+        "sampleCost": 84,
+        "propagation": 418,
+        "generated": 2393,
+        "spent": 1357,
+        "retained": 1060,
+        "verificationCalibrations": 65
+      },
+      "cut": {
+        "links": 91,
+        "mistaken": 16,
+        "connected": 99,
+        "abstain": 58,
+        "samples": 92,
+        "sampleCost": 92,
+        "propagation": 397,
+        "generated": 2398,
+        "spent": 1363,
+        "retained": 1059,
+        "verificationCalibrations": 79
+      },
+      "campaign": {
+        "links": 93,
+        "mistaken": 25,
+        "connected": 104,
+        "abstain": 39,
+        "samples": 86,
+        "sampleCost": 86,
+        "propagation": 404,
+        "generated": 2410,
+        "spent": 1372,
+        "retained": 1062,
+        "verificationCalibrations": 67
+      }
+    }
+  },
+  "packets": 442,
+  "checks": 2756,
+  "example": {
+    "schema": "mythogenesis-actor/v0",
+    "actor": "H5",
+    "tick": 36,
+    "attributes": {
+      "energy": {
+        "value": 4,
+        "origin": "E592"
+      },
+      "capacity": {
+        "value": 4,
+        "origin": "E271"
+      },
+      "cultures": {
+        "value": 0,
+        "origin": "E776"
+      },
+      "active": {
+        "value": 1,
+        "origin": "E271"
+      }
+    },
+    "links": [
+      {
+        "relation": {
+          "id": "exchange:H4:H5",
+          "type": "exchange",
+          "a": "H4",
+          "b": "H5",
+          "value": 1,
+          "since": 12
+        },
+        "origin": "E271"
+      },
+      {
+        "relation": {
+          "id": "exchange:H5:H6",
+          "type": "exchange",
+          "a": "H5",
+          "b": "H6",
+          "value": 1,
+          "since": 24
+        },
+        "origin": "E553"
+      },
+      {
+        "relation": {
+          "id": "exchange:H5:H7",
+          "type": "exchange",
+          "a": "H5",
+          "b": "H7",
+          "value": 1,
+          "since": 28
+        },
+        "origin": "E643"
+      },
+      {
+        "relation": {
+          "id": "conduit:R3:H5",
+          "type": "conduit",
+          "a": "R3",
+          "b": "H5",
+          "value": 1,
+          "since": 32
+        },
+        "origin": "E745"
+      }
+    ],
+    "claims": [
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 32,
+          "learned": 32,
+          "source": "R2",
+          "status": "unavailable"
+        },
+        "origin": "E708"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R3",
+          "kind": "direct",
+          "observed": 36,
+          "learned": 36,
+          "source": "R3",
+          "status": "known"
+        },
+        "origin": "E804"
+      }
+    ],
+    "reports": [
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 16,
+          "learned": 16,
+          "source": "R2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E343",
+          "path": [
+            "H5"
+          ]
+        },
+        "origin": "E343"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 16,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E342",
+          "path": [
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E368"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 16,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E246",
+          "path": [
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E369"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 20,
+          "learned": 20,
+          "source": "R2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E434",
+          "path": [
+            "H5"
+          ]
+        },
+        "origin": "E434"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 20,
+          "learned": 20,
+          "source": "H4",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E433",
+          "path": [
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E459"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R1",
+          "kind": "reported",
+          "source": "H4",
+          "observed": 16,
+          "learned": 20,
+          "status": "unavailable",
+          "root": "E374",
+          "path": [
+            "H4",
+            "H5"
+          ],
+          "forgotten": false
+        },
+        "origin": "E460"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 24,
+          "learned": 24,
+          "source": "R2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E525",
+          "path": [
+            "H5"
+          ]
+        },
+        "origin": "E525"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R4",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 24,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E524",
+          "path": [
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E551"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 20,
+          "learned": 24,
+          "source": "H4",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E431",
+          "path": [
+            "H2",
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E552"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 28,
+          "learned": 28,
+          "source": "R2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E612",
+          "path": [
+            "H5"
+          ]
+        },
+        "origin": "E612"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R4",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 28,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E611",
+          "path": [
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E638"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 28,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E522",
+          "path": [
+            "H2",
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E639"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 28,
+          "source": "H6",
+          "status": "known",
+          "forgotten": false,
+          "root": "E613",
+          "path": [
+            "H6",
+            "H5"
+          ]
+        },
+        "origin": "E640"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 32,
+          "learned": 32,
+          "source": "R2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E708",
+          "path": [
+            "H5"
+          ]
+        },
+        "origin": "E708"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R4",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 32,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E707",
+          "path": [
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E734"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 32,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E609",
+          "path": [
+            "H2",
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E735"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R3",
+          "kind": "verification",
+          "source": "R3",
+          "observed": 32,
+          "learned": 32,
+          "status": "known",
+          "root": "E744",
+          "path": [
+            "H5"
+          ],
+          "forgotten": false
+        },
+        "origin": "E744"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R3",
+          "kind": "contact",
+          "source": "R3",
+          "observed": 32,
+          "learned": 32,
+          "status": "known",
+          "root": "E745",
+          "path": [
+            "H5"
+          ],
+          "forgotten": false
+        },
+        "origin": "E745"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R3",
+          "kind": "direct",
+          "observed": 36,
+          "learned": 36,
+          "source": "R3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E804",
+          "path": [
+            "H5"
+          ]
+        },
+        "origin": "E804"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R4",
+          "kind": "reported",
+          "observed": 36,
+          "learned": 36,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E803",
+          "path": [
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E832"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 36,
+          "source": "H4",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E706",
+          "path": [
+            "H2",
+            "H4",
+            "H5"
+          ]
+        },
+        "origin": "E833"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R4",
+          "kind": "reported",
+          "observed": 36,
+          "learned": 36,
+          "source": "H6",
+          "status": "known",
+          "forgotten": false,
+          "root": "E805",
+          "path": [
+            "H6",
+            "H5"
+          ]
+        },
+        "origin": "E834"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R4",
+          "kind": "reported",
+          "source": "H6",
+          "observed": 32,
+          "learned": 36,
+          "status": "known",
+          "root": "E746",
+          "path": [
+            "H6",
+            "H5"
+          ],
+          "forgotten": false
+        },
+        "origin": "E835"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R0",
+          "kind": "reported",
+          "observed": 36,
+          "learned": 36,
+          "source": "H7",
+          "status": "known",
+          "forgotten": false,
+          "root": "E806",
+          "path": [
+            "H7",
+            "H5"
+          ]
+        },
+        "origin": "E836"
+      },
+      {
+        "claim": {
+          "holder": "H5",
+          "supplier": "R0",
+          "kind": "reported",
+          "source": "H7",
+          "observed": 32,
+          "learned": 36,
+          "status": "known",
+          "root": "E748",
+          "path": [
+            "H7",
+            "H5"
+          ],
+          "forgotten": false
+        },
+        "origin": "E837"
+      }
+    ],
+    "interpretation": "Historical accounts are claims; verification records describe availability at the sampled time only.",
+    "receiptLimit": 24,
+    "receipts": [
+      {
+        "receipt": {
+          "actor": "H5",
+          "tick": 20,
+          "policy": "verify",
+          "options": [
+            {
+              "supplier": "R1",
+              "status": "unavailable",
+              "observed": 16,
+              "support": 0,
+              "opposition": 45000,
+              "accounts": [
+                "E460:H5"
+              ],
+              "roots": [
+                "E374"
+              ],
+              "evidence": [
+                {
+                  "account": "E460:H5",
+                  "root": "E374",
+                  "source": "H4",
+                  "observed": 16,
+                  "status": "unavailable",
+                  "weight": 45000,
+                  "reliability": {
+                    "agree": 0,
+                    "disagree": 0,
+                    "alpha": 2,
+                    "beta": 2,
+                    "samples": 0,
+                    "meanBasisPoints": 5000,
+                    "variance": 0.05
+                  }
+                }
+              ],
+              "margin": -10000,
+              "currentAvailability": null,
+              "verification": null
+            }
+          ],
+          "selected": null,
+          "outcome": "abstained",
+          "cost": 0,
+          "feedback": []
+        },
+        "origin": "E464"
+      },
+      {
+        "receipt": {
+          "actor": "H5",
+          "tick": 32,
+          "policy": "verify",
+          "options": [
+            {
+              "supplier": "R3",
+              "status": "known",
+              "observed": 32,
+              "support": 65000,
+              "opposition": 0,
+              "accounts": [
+                "E744:H5"
+              ],
+              "roots": [
+                "E744"
+              ],
+              "evidence": [
+                {
+                  "account": "E744:H5",
+                  "root": "E744",
+                  "source": "H5",
+                  "observed": 32,
+                  "status": "known",
+                  "weight": 65000,
+                  "reliability": {
+                    "agree": 0,
+                    "disagree": 0,
+                    "alpha": 2,
+                    "beta": 2,
+                    "samples": 0,
+                    "meanBasisPoints": 5000,
+                    "variance": 0.05
+                  }
+                }
+              ],
+              "margin": 10000,
+              "currentAvailability": "known",
+              "verification": "E744"
+            },
+            {
+              "supplier": "R4",
+              "status": "known",
+              "observed": 32,
+              "support": 65000,
+              "opposition": 0,
+              "accounts": [
+                "E734:H5"
+              ],
+              "roots": [
+                "E707"
+              ],
+              "evidence": [
+                {
+                  "account": "E734:H5",
+                  "root": "E707",
+                  "source": "H4",
+                  "observed": 32,
+                  "status": "known",
+                  "weight": 65000,
+                  "reliability": {
+                    "agree": 0,
+                    "disagree": 0,
+                    "alpha": 2,
+                    "beta": 2,
+                    "samples": 0,
+                    "meanBasisPoints": 5000,
+                    "variance": 0.05
+                  }
+                }
+              ],
+              "margin": 10000,
+              "currentAvailability": null,
+              "verification": null
+            }
+          ],
+          "selected": "R3",
+          "outcome": "connected",
+          "cost": 1,
+          "feedback": []
+        },
+        "origin": "E745"
+      }
+    ],
+    "reliabilityPrior": 2,
+    "reliabilities": [],
+    "verifications": [
+      {
+        "actor": "H5",
+        "supplier": "R3",
+        "tick": 32,
+        "status": "known",
+        "origin": "E744"
+      }
+    ]
+  },
+  "limitations": [
+    "Native Node module loading untested; fetched JS bodies executed in V8; audit split into three segments after timeout",
+    "Sampling is claim-ranking-independent deterministic rotation among existing relay addresses, conditional on eligibility and funding; not randomized or spatial discovery",
+    "Verification funded by shared generator; failed availability observations paid, unfunded attempts rejected",
+    "Current availability can change between sample and contact; not historical truth or intent",
+    "Restraint comparator removes selective-contact feedback and adds margin, so differs from trust in both respects; sample-only versus verify isolates verification feedback",
+    "Abstention has no direct energy debit; opportunity cost measured via outcomes, not explicitly charged",
+    "Verification sample accounts remain in history; no dedicated verification-budget stock",
+    "Actor packets are projection, not access-control boundary",
+    "Finite twelve-seed ensemble, no universal optimality claim"
+  ]
+}
