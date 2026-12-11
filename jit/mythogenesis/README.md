@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0043: [temporal institutional coordination](src/temporal.mjs), [Temporal Commons](domains/temporal-commons.json), [evidence](evidence/M0043.json). 36 validated histories; dated lots and reserved rights enable delayed coverage without duplicate assignment, but overaccumulation persists. Next: M0044 — institutional memory and adaptive terms: allow institutions and members to evaluate historical contribution, utilization, expiry and outstanding demand; compare fixed versus adaptive contribution and coverage offers using actor-local evidence and bounded retrospective windows. Separate institutional accumulation from member benefit and test overfunding, adverse selection and distribution of surplus. Preserve prior specimens and deterministic histories.
+M0044: [institutional memory and adaptive terms](src/institution-memory.mjs), [Memory Commons](domains/memory-commons.json), [evidence](evidence/M0044.json). 36 validated histories; adaptive terms substantially reduce accumulated estate while improving paid coverage under scarcity, with slightly fewer deliveries. Next: M0045 — institutional epistemic reliability: distinguish observed demand, reported demand, inferred need and strategic misrepresentation. Give institutions bounded, provenance-bearing forecasts and members incentives to disclose or withhold information; compare truthful, noisy and strategic signals under matched scarcity. Test calibration, selective coverage, auditability and the effects of institutional belief on membership and resource allocation. Preserve prior specimens and deterministic histories.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -88,3 +88,5 @@ M0041: `node test/collective.mjs` audits formation, membership, funding, represe
 M0042: `node test/institution-reciprocity.mjs` audits contributions, negotiated coverage, commitment closure, patronage and distributed burden. Native Node invocation not verified.
 
 M0043: `node test/temporal.mjs` audits service lots, netting, reservations, expiry and delayed novation. Native Node invocation not verified.
+
+M0044: `node test/institution-memory.mjs` audits bounded memory, demand signals, adaptive terms, and protected surplus returns. Native Node invocation not verified.
