@@ -1,1 +1,1375 @@
-{}
+{
+  "turn": "M0025",
+  "utc": "2026-12-11T01:17:53.810Z",
+  "identities": {
+    "src/substrate.mjs": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "src/mechanisms.mjs": "ff9526ec20978decaac598d78ea37b9953c6f9e4",
+    "src/graph.mjs": "c9ad5fef16e2cd1032bea91167a6aaa6e01d714e",
+    "src/morphogenesis.mjs": "5f2500ed3836f88910e6c4e0af1745c144dfd9e6",
+    "src/relationship-policy.mjs": "73469c4ead5d692f1aeb34487694fa01d739fac4",
+    "src/epistemic.mjs": "17780446e7a491f6a465b581f63cd46a7c883dfd",
+    "domains/unmapped-commons.json": "e293b5bd1752739562f0884cc137fe9b9dc14189",
+    "test/epistemic.mjs": "2ca3ac4b560b5e7be1b3bee7415f2c978b1cfb4e"
+  },
+  "legacyDiscoveryAuditExact": 108,
+  "results": [
+    {
+      "seed": 100,
+      "topology": "[\"conduit:R0:H3\",\"conduit:R1:H2\",\"conduit:R2:H1\",\"conduit:R3:H0\",\"conduit:R3:H4\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H0:H3\",\"exchange:H1:H2\",\"exchange:H1:H3\",\"exchange:H2:H4\",\"exchange:H3:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R0:R2\",\"sync:R1:R3\",\"sync:R2:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 49,
+          "probe": 0,
+          "failed": 0,
+          "connections": 14,
+          "stale": 16,
+          "reports": 47,
+          "forgotten": 0,
+          "generated": 200,
+          "spent": 125,
+          "retained": 77
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 48,
+          "probe": 0,
+          "failed": 0,
+          "connections": 23,
+          "stale": 19,
+          "reports": 38,
+          "forgotten": 0,
+          "generated": 202,
+          "spent": 126,
+          "retained": 78
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 49,
+          "probe": 0,
+          "failed": 0,
+          "connections": 14,
+          "stale": 16,
+          "reports": 48,
+          "forgotten": 2,
+          "generated": 200,
+          "spent": 125,
+          "retained": 77
+        },
+        "digest": "0d1a3e0b",
+        "cutDigest": "464bc3de",
+        "lossDigest": "1d02ff21"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 55,
+          "probe": 5,
+          "failed": 2,
+          "connections": 15,
+          "stale": 7,
+          "reports": 63,
+          "forgotten": 0,
+          "generated": 228,
+          "spent": 145,
+          "retained": 85
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 53,
+          "probe": 17,
+          "failed": 9,
+          "connections": 13,
+          "stale": 10,
+          "reports": 74,
+          "forgotten": 0,
+          "generated": 235,
+          "spent": 148,
+          "retained": 89
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 55,
+          "probe": 5,
+          "failed": 2,
+          "connections": 15,
+          "stale": 7,
+          "reports": 64,
+          "forgotten": 2,
+          "generated": 228,
+          "spent": 145,
+          "retained": 85
+        },
+        "digest": "2276ea9b",
+        "cutDigest": "afb9882a",
+        "lossDigest": "3f5eabd0"
+      }
+    },
+    {
+      "seed": 101,
+      "topology": "[\"conduit:R0:H1\",\"conduit:R0:H2\",\"conduit:R2:H4\",\"conduit:R3:H3\",\"conduit:R4:H0\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H1:H4\",\"exchange:H2:H3\",\"exchange:H3:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R1:R2\",\"sync:R2:R3\",\"sync:R2:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 7,
+          "active": 7,
+          "propagation": 36,
+          "probe": 0,
+          "failed": 0,
+          "connections": 9,
+          "stale": 2,
+          "reports": 13,
+          "forgotten": 0,
+          "generated": 190,
+          "spent": 110,
+          "retained": 82
+        },
+        "cut": {
+          "links": 0,
+          "active": 8,
+          "propagation": 34,
+          "probe": 0,
+          "failed": 0,
+          "connections": 10,
+          "stale": 13,
+          "reports": 23,
+          "forgotten": 0,
+          "generated": 178,
+          "spent": 99,
+          "retained": 81
+        },
+        "loss": {
+          "links": 7,
+          "active": 7,
+          "propagation": 36,
+          "probe": 0,
+          "failed": 0,
+          "connections": 9,
+          "stale": 2,
+          "reports": 13,
+          "forgotten": 1,
+          "generated": 190,
+          "spent": 110,
+          "retained": 82
+        },
+        "digest": "d4509e48",
+        "cutDigest": "732603a9",
+        "lossDigest": "25fd7afc"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 44,
+          "probe": 6,
+          "failed": 1,
+          "connections": 9,
+          "stale": 2,
+          "reports": 59,
+          "forgotten": 0,
+          "generated": 218,
+          "spent": 129,
+          "retained": 91
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 44,
+          "probe": 6,
+          "failed": 1,
+          "connections": 10,
+          "stale": 3,
+          "reports": 65,
+          "forgotten": 0,
+          "generated": 220,
+          "spent": 131,
+          "retained": 91
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 44,
+          "probe": 6,
+          "failed": 1,
+          "connections": 9,
+          "stale": 2,
+          "reports": 59,
+          "forgotten": 1,
+          "generated": 218,
+          "spent": 129,
+          "retained": 91
+        },
+        "digest": "40dc0db3",
+        "cutDigest": "0d016cf5",
+        "lossDigest": "74308262"
+      }
+    },
+    {
+      "seed": 102,
+      "topology": "[\"conduit:R0:H2\",\"conduit:R1:H0\",\"conduit:R2:H1\",\"conduit:R2:H3\",\"conduit:R2:H4\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H1:H2\",\"exchange:H1:H4\",\"exchange:H2:H3\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R0:R3\",\"sync:R1:R2\",\"sync:R3:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 45,
+          "probe": 0,
+          "failed": 0,
+          "connections": 19,
+          "stale": 9,
+          "reports": 31,
+          "forgotten": 0,
+          "generated": 180,
+          "spent": 103,
+          "retained": 79
+        },
+        "cut": {
+          "links": 0,
+          "active": 6,
+          "propagation": 34,
+          "probe": 0,
+          "failed": 0,
+          "connections": 11,
+          "stale": 9,
+          "reports": 16,
+          "forgotten": 0,
+          "generated": 154,
+          "spent": 82,
+          "retained": 74
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 45,
+          "probe": 0,
+          "failed": 0,
+          "connections": 19,
+          "stale": 9,
+          "reports": 32,
+          "forgotten": 2,
+          "generated": 180,
+          "spent": 103,
+          "retained": 79
+        },
+        "digest": "458660cf",
+        "cutDigest": "3d902dc6",
+        "lossDigest": "38532edc"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 45,
+          "probe": 5,
+          "failed": 1,
+          "connections": 19,
+          "stale": 11,
+          "reports": 39,
+          "forgotten": 0,
+          "generated": 180,
+          "spent": 108,
+          "retained": 74
+        },
+        "cut": {
+          "links": 7,
+          "active": 7,
+          "propagation": 37,
+          "probe": 9,
+          "failed": 4,
+          "connections": 17,
+          "stale": 8,
+          "reports": 42,
+          "forgotten": 0,
+          "generated": 180,
+          "spent": 108,
+          "retained": 74
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 45,
+          "probe": 5,
+          "failed": 1,
+          "connections": 19,
+          "stale": 11,
+          "reports": 40,
+          "forgotten": 2,
+          "generated": 180,
+          "spent": 108,
+          "retained": 74
+        },
+        "digest": "2b060736",
+        "cutDigest": "2f1e3f7c",
+        "lossDigest": "43631061"
+      }
+    },
+    {
+      "seed": 103,
+      "topology": "[\"conduit:R0:H0\",\"conduit:R0:H1\",\"conduit:R3:H2\",\"conduit:R4:H3\",\"conduit:R4:H4\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H1:H2\",\"exchange:H1:H3\",\"exchange:H1:H4\",\"exchange:H2:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R0:R2\",\"sync:R1:R3\",\"sync:R1:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 45,
+          "probe": 0,
+          "failed": 0,
+          "connections": 16,
+          "stale": 4,
+          "reports": 35,
+          "forgotten": 0,
+          "generated": 204,
+          "spent": 122,
+          "retained": 84
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 47,
+          "probe": 0,
+          "failed": 0,
+          "connections": 21,
+          "stale": 7,
+          "reports": 38,
+          "forgotten": 0,
+          "generated": 210,
+          "spent": 129,
+          "retained": 83
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 45,
+          "probe": 0,
+          "failed": 0,
+          "connections": 16,
+          "stale": 4,
+          "reports": 35,
+          "forgotten": 1,
+          "generated": 204,
+          "spent": 122,
+          "retained": 84
+        },
+        "digest": "319e7567",
+        "cutDigest": "87df0037",
+        "lossDigest": "89238573"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 45,
+          "probe": 8,
+          "failed": 5,
+          "connections": 15,
+          "stale": 0,
+          "reports": 40,
+          "forgotten": 0,
+          "generated": 218,
+          "spent": 131,
+          "retained": 89
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 47,
+          "probe": 8,
+          "failed": 4,
+          "connections": 13,
+          "stale": 1,
+          "reports": 48,
+          "forgotten": 0,
+          "generated": 224,
+          "spent": 134,
+          "retained": 92
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 45,
+          "probe": 8,
+          "failed": 5,
+          "connections": 15,
+          "stale": 0,
+          "reports": 40,
+          "forgotten": 1,
+          "generated": 218,
+          "spent": 131,
+          "retained": 89
+        },
+        "digest": "76edbd58",
+        "cutDigest": "6f9a3dd4",
+        "lossDigest": "1b156fe9"
+      }
+    },
+    {
+      "seed": 104,
+      "topology": "[\"conduit:R0:H3\",\"conduit:R1:H1\",\"conduit:R1:H2\",\"conduit:R1:H4\",\"conduit:R2:H0\",\"exchange:H0:H1\",\"exchange:H0:H4\",\"exchange:H1:H2\",\"exchange:H1:H3\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R1:R2\",\"sync:R2:R3\",\"sync:R3:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 44,
+          "probe": 0,
+          "failed": 0,
+          "connections": 15,
+          "stale": 9,
+          "reports": 41,
+          "forgotten": 0,
+          "generated": 206,
+          "spent": 121,
+          "retained": 87
+        },
+        "cut": {
+          "links": 6,
+          "active": 6,
+          "propagation": 32,
+          "probe": 0,
+          "failed": 0,
+          "connections": 13,
+          "stale": 1,
+          "reports": 20,
+          "forgotten": 0,
+          "generated": 182,
+          "spent": 103,
+          "retained": 81
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 44,
+          "probe": 0,
+          "failed": 0,
+          "connections": 15,
+          "stale": 9,
+          "reports": 42,
+          "forgotten": 3,
+          "generated": 206,
+          "spent": 121,
+          "retained": 87
+        },
+        "digest": "a53b70f2",
+        "cutDigest": "5b206d25",
+        "lossDigest": "70ee7ce9"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 42,
+          "probe": 11,
+          "failed": 3,
+          "connections": 16,
+          "stale": 4,
+          "reports": 67,
+          "forgotten": 0,
+          "generated": 223,
+          "spent": 137,
+          "retained": 88
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 42,
+          "probe": 6,
+          "failed": 3,
+          "connections": 20,
+          "stale": 4,
+          "reports": 45,
+          "forgotten": 0,
+          "generated": 217,
+          "spent": 134,
+          "retained": 85
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 42,
+          "probe": 11,
+          "failed": 3,
+          "connections": 16,
+          "stale": 4,
+          "reports": 68,
+          "forgotten": 3,
+          "generated": 223,
+          "spent": 137,
+          "retained": 88
+        },
+        "digest": "fc16b2c6",
+        "cutDigest": "6c72f3dc",
+        "lossDigest": "e03619f7"
+      }
+    },
+    {
+      "seed": 105,
+      "topology": "[\"conduit:R0:H4\",\"conduit:R1:H0\",\"conduit:R1:H2\",\"conduit:R3:H1\",\"conduit:R3:H3\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H0:H4\",\"exchange:H1:H3\",\"exchange:H1:H4\",\"exchange:H2:H3\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R0:R2\",\"sync:R0:R3\",\"sync:R2:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 7,
+          "active": 7,
+          "propagation": 32,
+          "probe": 0,
+          "failed": 0,
+          "connections": 21,
+          "stale": 15,
+          "reports": 44,
+          "forgotten": 0,
+          "generated": 180,
+          "spent": 103,
+          "retained": 79
+        },
+        "cut": {
+          "links": 7,
+          "active": 7,
+          "propagation": 32,
+          "probe": 0,
+          "failed": 0,
+          "connections": 22,
+          "stale": 15,
+          "reports": 31,
+          "forgotten": 0,
+          "generated": 176,
+          "spent": 101,
+          "retained": 77
+        },
+        "loss": {
+          "links": 7,
+          "active": 7,
+          "propagation": 32,
+          "probe": 0,
+          "failed": 0,
+          "connections": 21,
+          "stale": 15,
+          "reports": 45,
+          "forgotten": 2,
+          "generated": 180,
+          "spent": 103,
+          "retained": 79
+        },
+        "digest": "feadd548",
+        "cutDigest": "78b62793",
+        "lossDigest": "e4afb778"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 42,
+          "probe": 12,
+          "failed": 7,
+          "connections": 16,
+          "stale": 7,
+          "reports": 43,
+          "forgotten": 0,
+          "generated": 212,
+          "spent": 132,
+          "retained": 82
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 43,
+          "probe": 13,
+          "failed": 5,
+          "connections": 12,
+          "stale": 6,
+          "reports": 85,
+          "forgotten": 0,
+          "generated": 215,
+          "spent": 131,
+          "retained": 86
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 42,
+          "probe": 12,
+          "failed": 7,
+          "connections": 16,
+          "stale": 7,
+          "reports": 44,
+          "forgotten": 2,
+          "generated": 212,
+          "spent": 132,
+          "retained": 82
+        },
+        "digest": "730e9abb",
+        "cutDigest": "d2d72961",
+        "lossDigest": "57e1d215"
+      }
+    },
+    {
+      "seed": 106,
+      "topology": "[\"conduit:R0:H1\",\"conduit:R1:H3\",\"conduit:R1:H4\",\"conduit:R2:H2\",\"conduit:R3:H0\",\"exchange:H0:H1\",\"exchange:H0:H4\",\"exchange:H1:H2\",\"exchange:H1:H3\",\"exchange:H2:H3\",\"exchange:H2:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R0:R4\",\"sync:R1:R2\",\"sync:R1:R3\"]",
+      "noSearch": {
+        "base": {
+          "links": 0,
+          "active": 8,
+          "propagation": 49,
+          "probe": 0,
+          "failed": 0,
+          "connections": 14,
+          "stale": 19,
+          "reports": 40,
+          "forgotten": 0,
+          "generated": 188,
+          "spent": 107,
+          "retained": 83
+        },
+        "cut": {
+          "links": 0,
+          "active": 6,
+          "propagation": 28,
+          "probe": 0,
+          "failed": 0,
+          "connections": 9,
+          "stale": 9,
+          "reports": 14,
+          "forgotten": 0,
+          "generated": 158,
+          "spent": 79,
+          "retained": 81
+        },
+        "loss": {
+          "links": 0,
+          "active": 8,
+          "propagation": 49,
+          "probe": 0,
+          "failed": 0,
+          "connections": 14,
+          "stale": 19,
+          "reports": 40,
+          "forgotten": 1,
+          "generated": 188,
+          "spent": 107,
+          "retained": 83
+        },
+        "digest": "f015e153",
+        "cutDigest": "d48165ca",
+        "lossDigest": "f400ca33"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 50,
+          "probe": 21,
+          "failed": 9,
+          "connections": 22,
+          "stale": 13,
+          "reports": 55,
+          "forgotten": 0,
+          "generated": 215,
+          "spent": 137,
+          "retained": 80
+        },
+        "cut": {
+          "links": 6,
+          "active": 6,
+          "propagation": 28,
+          "probe": 8,
+          "failed": 2,
+          "connections": 15,
+          "stale": 4,
+          "reports": 40,
+          "forgotten": 0,
+          "generated": 178,
+          "spent": 99,
+          "retained": 81
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 50,
+          "probe": 21,
+          "failed": 9,
+          "connections": 22,
+          "stale": 13,
+          "reports": 55,
+          "forgotten": 1,
+          "generated": 215,
+          "spent": 137,
+          "retained": 80
+        },
+        "digest": "cfa4b5fa",
+        "cutDigest": "680e301a",
+        "lossDigest": "dbc5fc79"
+      }
+    },
+    {
+      "seed": 107,
+      "topology": "[\"conduit:R2:H1\",\"conduit:R2:H2\",\"conduit:R2:H3\",\"conduit:R4:H0\",\"conduit:R4:H4\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H0:H3\",\"exchange:H1:H2\",\"exchange:H2:H3\",\"exchange:H3:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R1:R2\",\"sync:R2:R3\",\"sync:R3:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 0,
+          "active": 3,
+          "propagation": 11,
+          "probe": 0,
+          "failed": 0,
+          "connections": 3,
+          "stale": 5,
+          "reports": 3,
+          "forgotten": 0,
+          "generated": 134,
+          "spent": 61,
+          "retained": 75
+        },
+        "cut": {
+          "links": 0,
+          "active": 4,
+          "propagation": 11,
+          "probe": 0,
+          "failed": 0,
+          "connections": 3,
+          "stale": 5,
+          "reports": 3,
+          "forgotten": 0,
+          "generated": 134,
+          "spent": 61,
+          "retained": 75
+        },
+        "loss": {
+          "links": 0,
+          "active": 3,
+          "propagation": 11,
+          "probe": 0,
+          "failed": 0,
+          "connections": 3,
+          "stale": 5,
+          "reports": 3,
+          "forgotten": 1,
+          "generated": 134,
+          "spent": 61,
+          "retained": 75
+        },
+        "digest": "b29a0740",
+        "cutDigest": "486efd2a",
+        "lossDigest": "ab7913f1"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 36,
+          "probe": 10,
+          "failed": 7,
+          "connections": 10,
+          "stale": 0,
+          "reports": 60,
+          "forgotten": 0,
+          "generated": 224,
+          "spent": 127,
+          "retained": 99
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 42,
+          "probe": 13,
+          "failed": 9,
+          "connections": 12,
+          "stale": 1,
+          "reports": 50,
+          "forgotten": 0,
+          "generated": 229,
+          "spent": 136,
+          "retained": 95
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 36,
+          "probe": 10,
+          "failed": 7,
+          "connections": 10,
+          "stale": 0,
+          "reports": 60,
+          "forgotten": 1,
+          "generated": 224,
+          "spent": 127,
+          "retained": 99
+        },
+        "digest": "ec4b2f86",
+        "cutDigest": "40f84e69",
+        "lossDigest": "bf925f93"
+      }
+    },
+    {
+      "seed": 108,
+      "topology": "[\"conduit:R0:H0\",\"conduit:R1:H4\",\"conduit:R2:H1\",\"conduit:R2:H2\",\"conduit:R3:H3\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H2:H3\",\"exchange:H2:H4\",\"exchange:H3:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R1:R2\",\"sync:R1:R3\",\"sync:R3:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 40,
+          "probe": 0,
+          "failed": 0,
+          "connections": 3,
+          "stale": 2,
+          "reports": 84,
+          "forgotten": 0,
+          "generated": 208,
+          "spent": 121,
+          "retained": 89
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 38,
+          "probe": 0,
+          "failed": 0,
+          "connections": 9,
+          "stale": 1,
+          "reports": 91,
+          "forgotten": 0,
+          "generated": 210,
+          "spent": 123,
+          "retained": 89
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 40,
+          "probe": 0,
+          "failed": 0,
+          "connections": 3,
+          "stale": 2,
+          "reports": 84,
+          "forgotten": 2,
+          "generated": 208,
+          "spent": 121,
+          "retained": 89
+        },
+        "digest": "9afcb88a",
+        "cutDigest": "bfc4d98a",
+        "lossDigest": "33a685e4"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 40,
+          "probe": 2,
+          "failed": 0,
+          "connections": 3,
+          "stale": 2,
+          "reports": 84,
+          "forgotten": 0,
+          "generated": 210,
+          "spent": 123,
+          "retained": 89
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 38,
+          "probe": 6,
+          "failed": 3,
+          "connections": 9,
+          "stale": 1,
+          "reports": 93,
+          "forgotten": 0,
+          "generated": 216,
+          "spent": 129,
+          "retained": 89
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 40,
+          "probe": 2,
+          "failed": 0,
+          "connections": 3,
+          "stale": 2,
+          "reports": 84,
+          "forgotten": 2,
+          "generated": 210,
+          "spent": 123,
+          "retained": 89
+        },
+        "digest": "c2a4eef7",
+        "cutDigest": "98677e4b",
+        "lossDigest": "62faf517"
+      }
+    },
+    {
+      "seed": 109,
+      "topology": "[\"conduit:R0:H2\",\"conduit:R1:H1\",\"conduit:R1:H3\",\"conduit:R1:H4\",\"conduit:R2:H0\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H1:H3\",\"exchange:H1:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R0:R3\",\"sync:R1:R2\",\"sync:R2:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 7,
+          "active": 7,
+          "propagation": 33,
+          "probe": 0,
+          "failed": 0,
+          "connections": 15,
+          "stale": 11,
+          "reports": 25,
+          "forgotten": 0,
+          "generated": 184,
+          "spent": 102,
+          "retained": 84
+        },
+        "cut": {
+          "links": 6,
+          "active": 6,
+          "propagation": 29,
+          "probe": 0,
+          "failed": 0,
+          "connections": 11,
+          "stale": 1,
+          "reports": 14,
+          "forgotten": 0,
+          "generated": 178,
+          "spent": 98,
+          "retained": 82
+        },
+        "loss": {
+          "links": 7,
+          "active": 7,
+          "propagation": 33,
+          "probe": 0,
+          "failed": 0,
+          "connections": 15,
+          "stale": 11,
+          "reports": 26,
+          "forgotten": 2,
+          "generated": 184,
+          "spent": 102,
+          "retained": 84
+        },
+        "digest": "673b62bc",
+        "cutDigest": "7b1bd64d",
+        "lossDigest": "505ae786"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 37,
+          "probe": 7,
+          "failed": 4,
+          "connections": 9,
+          "stale": 0,
+          "reports": 74,
+          "forgotten": 0,
+          "generated": 209,
+          "spent": 121,
+          "retained": 90
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 36,
+          "probe": 10,
+          "failed": 5,
+          "connections": 15,
+          "stale": 1,
+          "reports": 66,
+          "forgotten": 0,
+          "generated": 214,
+          "spent": 127,
+          "retained": 89
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 37,
+          "probe": 7,
+          "failed": 4,
+          "connections": 9,
+          "stale": 0,
+          "reports": 75,
+          "forgotten": 2,
+          "generated": 209,
+          "spent": 121,
+          "retained": 90
+        },
+        "digest": "49f3ad6c",
+        "cutDigest": "c4902bab",
+        "lossDigest": "d9b259a4"
+      }
+    },
+    {
+      "seed": 110,
+      "topology": "[\"conduit:R0:H1\",\"conduit:R0:H3\",\"conduit:R0:H4\",\"conduit:R1:H2\",\"conduit:R2:H0\",\"exchange:H0:H1\",\"exchange:H0:H2\",\"exchange:H0:H3\",\"exchange:H0:H4\",\"exchange:H1:H2\",\"exchange:H1:H3\",\"exchange:H3:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R0:R3\",\"sync:R1:R2\",\"sync:R2:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 0,
+          "active": 4,
+          "propagation": 23,
+          "probe": 0,
+          "failed": 0,
+          "connections": 4,
+          "stale": 8,
+          "reports": 7,
+          "forgotten": 0,
+          "generated": 130,
+          "spent": 61,
+          "retained": 71
+        },
+        "cut": {
+          "links": 0,
+          "active": 4,
+          "propagation": 19,
+          "probe": 0,
+          "failed": 0,
+          "connections": 4,
+          "stale": 8,
+          "reports": 7,
+          "forgotten": 0,
+          "generated": 130,
+          "spent": 57,
+          "retained": 75
+        },
+        "loss": {
+          "links": 0,
+          "active": 4,
+          "propagation": 23,
+          "probe": 0,
+          "failed": 0,
+          "connections": 4,
+          "stale": 8,
+          "reports": 7,
+          "forgotten": 1,
+          "generated": 130,
+          "spent": 61,
+          "retained": 71
+        },
+        "digest": "8797b3c7",
+        "cutDigest": "1eb82be8",
+        "lossDigest": "396509e6"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 37,
+          "probe": 6,
+          "failed": 3,
+          "connections": 10,
+          "stale": 8,
+          "reports": 51,
+          "forgotten": 0,
+          "generated": 180,
+          "spent": 106,
+          "retained": 76
+        },
+        "cut": {
+          "links": 5,
+          "active": 5,
+          "propagation": 19,
+          "probe": 7,
+          "failed": 3,
+          "connections": 9,
+          "stale": 8,
+          "reports": 41,
+          "forgotten": 0,
+          "generated": 157,
+          "spent": 77,
+          "retained": 82
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 37,
+          "probe": 6,
+          "failed": 3,
+          "connections": 10,
+          "stale": 8,
+          "reports": 51,
+          "forgotten": 1,
+          "generated": 180,
+          "spent": 106,
+          "retained": 76
+        },
+        "digest": "349585b8",
+        "cutDigest": "1b4665ea",
+        "lossDigest": "a17b3919"
+      }
+    },
+    {
+      "seed": 111,
+      "topology": "[\"conduit:R0:H4\",\"conduit:R1:H1\",\"conduit:R2:H0\",\"conduit:R2:H2\",\"conduit:R3:H3\",\"exchange:H0:H1\",\"exchange:H0:H3\",\"exchange:H1:H2\",\"exchange:H1:H3\",\"exchange:H1:H4\",\"exchange:H3:H4\",\"feed:G0:R0\",\"feed:G0:R1\",\"feed:G0:R2\",\"feed:G0:R3\",\"feed:G0:R4\",\"sync:R0:R1\",\"sync:R1:R2\",\"sync:R2:R3\",\"sync:R3:R4\"]",
+      "noSearch": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 53,
+          "probe": 0,
+          "failed": 0,
+          "connections": 12,
+          "stale": 4,
+          "reports": 61,
+          "forgotten": 0,
+          "generated": 234,
+          "spent": 139,
+          "retained": 97
+        },
+        "cut": {
+          "links": 0,
+          "active": 3,
+          "propagation": 29,
+          "probe": 0,
+          "failed": 0,
+          "connections": 6,
+          "stale": 11,
+          "reports": 14,
+          "forgotten": 0,
+          "generated": 152,
+          "spent": 84,
+          "retained": 70
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 53,
+          "probe": 0,
+          "failed": 0,
+          "connections": 12,
+          "stale": 4,
+          "reports": 62,
+          "forgotten": 2,
+          "generated": 234,
+          "spent": 139,
+          "retained": 97
+        },
+        "digest": "4576e972",
+        "cutDigest": "7fcffa0d",
+        "lossDigest": "08af7e5b"
+      },
+      "search": {
+        "base": {
+          "links": 8,
+          "active": 8,
+          "propagation": 53,
+          "probe": 7,
+          "failed": 4,
+          "connections": 12,
+          "stale": 4,
+          "reports": 64,
+          "forgotten": 0,
+          "generated": 241,
+          "spent": 146,
+          "retained": 97
+        },
+        "cut": {
+          "links": 8,
+          "active": 8,
+          "propagation": 50,
+          "probe": 17,
+          "failed": 9,
+          "connections": 15,
+          "stale": 10,
+          "reports": 74,
+          "forgotten": 0,
+          "generated": 247,
+          "spent": 153,
+          "retained": 96
+        },
+        "loss": {
+          "links": 8,
+          "active": 8,
+          "propagation": 53,
+          "probe": 7,
+          "failed": 4,
+          "connections": 12,
+          "stale": 4,
+          "reports": 65,
+          "forgotten": 2,
+          "generated": 241,
+          "spent": 146,
+          "retained": 97
+        },
+        "digest": "582d4888",
+        "cutDigest": "f390889f",
+        "lossDigest": "9360f842"
+      }
+    }
+  ],
+  "sums": {
+    "noSearch": {
+      "base": {
+        "links": 69,
+        "active": 84,
+        "propagation": 460,
+        "probe": 0,
+        "failed": 0,
+        "connections": 145,
+        "stale": 104,
+        "reports": 431,
+        "forgotten": 0,
+        "generated": 2238,
+        "spent": 1275,
+        "retained": 987
+      },
+      "cut": {
+        "links": 43,
+        "active": 74,
+        "propagation": 381,
+        "probe": 0,
+        "failed": 0,
+        "connections": 142,
+        "stale": 99,
+        "reports": 309,
+        "forgotten": 0,
+        "generated": 2064,
+        "spent": 1142,
+        "retained": 946
+      },
+      "loss": {
+        "links": 69,
+        "active": 84,
+        "propagation": 460,
+        "probe": 0,
+        "failed": 0,
+        "connections": 145,
+        "stale": 104,
+        "reports": 437,
+        "forgotten": 20,
+        "generated": 2238,
+        "spent": 1275,
+        "retained": 987
+      }
+    },
+    "search": {
+      "base": {
+        "links": 96,
+        "active": 96,
+        "propagation": 526,
+        "probe": 100,
+        "failed": 46,
+        "connections": 156,
+        "stale": 58,
+        "reports": 699,
+        "forgotten": 0,
+        "generated": 2558,
+        "spent": 1542,
+        "retained": 1040
+      },
+      "cut": {
+        "links": 90,
+        "active": 90,
+        "propagation": 479,
+        "probe": 120,
+        "failed": 57,
+        "connections": 160,
+        "stale": 57,
+        "reports": 723,
+        "forgotten": 0,
+        "generated": 2532,
+        "spent": 1507,
+        "retained": 1049
+      },
+      "loss": {
+        "links": 96,
+        "active": 96,
+        "propagation": 526,
+        "probe": 100,
+        "failed": 46,
+        "connections": 156,
+        "stale": 58,
+        "reports": 705,
+        "forgotten": 20,
+        "generated": 2558,
+        "spent": 1542,
+        "retained": 1040
+      }
+    }
+  },
+  "distinctTopologies": 12,
+  "invalid": [
+    "zero cost",
+    "impossible reserve",
+    "oversize ensemble"
+  ],
+  "example": {
+    "id": "E411",
+    "tick": 16,
+    "rule": "know.probe",
+    "args": {
+      "a": "H6",
+      "b": "R3"
+    },
+    "reads": [
+      {
+        "key": "attr:H6:active",
+        "value": 1
+      },
+      {
+        "key": "attr:G0:energy",
+        "value": 19
+      },
+      {
+        "key": "attr:G0:energy",
+        "value": 19
+      },
+      {
+        "key": "attr:G0:energy",
+        "value": 19
+      },
+      {
+        "key": "entity:R3",
+        "value": {
+          "id": "R3",
+          "type": "relay",
+          "attrs": {
+            "energy": 0,
+            "rate": 0,
+            "capacity": 9,
+            "records": 4
+          }
+        }
+      },
+      {
+        "key": "attr:R3:energy",
+        "value": 0
+      }
+    ],
+    "effects": [
+      {
+        "op": "set",
+        "entity": "G0",
+        "key": "energy",
+        "value": 18
+      },
+      {
+        "op": "knowledge",
+        "id": "H6:R3",
+        "value": {
+          "holder": "H6",
+          "supplier": "R3",
+          "kind": "probe",
+          "observed": 16,
+          "learned": 16,
+          "source": "R3",
+          "status": "unavailable"
+        }
+      }
+    ],
+    "causes": [
+      "E316",
+      "E384",
+      "E409"
+    ],
+    "decision": {
+      "status": "failed",
+      "cost": 1
+    }
+  },
+  "limitations": [
+    "Native Node imports untested; fetched source bodies executed in V8",
+    "Twelve distinct finite graphs, not a statistical estimate of all possible networks",
+    "Knowledge loss tested at tick five on H1 only; subsequent reports restore knowledge before physical divergence, so no observed physical impact",
+    "Search service centrally funded by generator, not a physical travel model; insufficient funding yields rejected attempts without charge",
+    "Known address space is fixed and bounded; no false reports or adversarial deception implemented",
+    "Retirement grace fixed by age, not time since isolation; same in both arms",
+    "Knowledge records store latest claim per holder/supplier; prior claims preserved in event ledger, not snapshot",
+    "Actor inspection API not yet exposed; generic packets remain omniscient",
+    "Some candidate/absence enumeration is not provenance-indexed; contact explicitly resolves stock",
+    "Prior core unchanged; M0024 audit rerun"
+  ]
+}
