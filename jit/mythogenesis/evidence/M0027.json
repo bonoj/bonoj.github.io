@@ -1,1 +1,1601 @@
-{}
+{
+  "turn": "M0027",
+  "utc": "2026-12-11T01:56:46.233Z",
+  "identities": {
+    "src/substrate.mjs": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "src/mechanisms.mjs": "ff9526ec20978decaac598d78ea37b9953c6f9e4",
+    "src/graph.mjs": "c9ad5fef16e2cd1032bea91167a6aaa6e01d714e",
+    "src/morphogenesis.mjs": "5f2500ed3836f88910e6c4e0af1745c144dfd9e6",
+    "src/relationship-policy.mjs": "73469c4ead5d692f1aeb34487694fa01d739fac4",
+    "src/epistemic.mjs": "17780446e7a491f6a465b581f63cd46a7c883dfd",
+    "src/consequences.mjs": "959e84d39f1c2f1558d67dfed4f9f41007243254",
+    "src/adjudication.mjs": "99c6b58e96c43a7cacc46be6db4782b205e56ce5",
+    "domains/judgment-commons.json": "1137e4ff99f330322ad6cd84d3b6c0c32541afb3",
+    "test/adjudication.mjs": "c8cc21d2fa5318f946ae0d0e9ed88b0855b606e9"
+  },
+  "legacyConsequencesAuditExact": 12,
+  "results": [
+    {
+      "policy": "direct",
+      "seed": 300,
+      "base": {
+        "links": 8,
+        "mistaken": 4,
+        "connected": 14,
+        "propagation": 46
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 13,
+        "propagation": 49
+      },
+      "digest": "2203ca74",
+      "cutDigest": "007bb7a7",
+      "variants": {
+        "forget": {
+          "links": 8,
+          "mistaken": 5,
+          "connected": 13,
+          "propagation": 49,
+          "digest": "283f2fd1",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 7,
+          "mistaken": 10,
+          "connected": 12,
+          "propagation": 45,
+          "digest": "0e5ae350",
+          "diverged": true
+        },
+        "quarantine": {
+          "links": 7,
+          "mistaken": 9,
+          "connected": 12,
+          "propagation": 45,
+          "digest": "0f214cc2",
+          "diverged": true
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 301,
+      "base": {
+        "links": 7,
+        "mistaken": 9,
+        "connected": 10,
+        "propagation": 39
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 6,
+        "connected": 1,
+        "propagation": 12
+      },
+      "digest": "56e7aaad",
+      "cutDigest": "b1773f15",
+      "variants": {
+        "forget": {
+          "links": 0,
+          "mistaken": 6,
+          "connected": 1,
+          "propagation": 12,
+          "digest": "297df6ec",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 0,
+          "mistaken": 6,
+          "connected": 1,
+          "propagation": 12,
+          "digest": "d956a0de",
+          "diverged": false
+        },
+        "quarantine": {
+          "links": 0,
+          "mistaken": 5,
+          "connected": 1,
+          "propagation": 12,
+          "digest": "42776ea2",
+          "diverged": false
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 302,
+      "base": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "propagation": 18
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 6
+      },
+      "digest": "d30eeba5",
+      "cutDigest": "acae1211",
+      "variants": {
+        "forget": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 6,
+          "digest": "6a8d0a05",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 6,
+          "digest": "4e486bed",
+          "diverged": false
+        },
+        "quarantine": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 6,
+          "digest": "f0ea4ae2",
+          "diverged": false
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 303,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 9
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 0
+      },
+      "digest": "f97477eb",
+      "cutDigest": "41023f48",
+      "variants": {
+        "forget": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 0,
+          "digest": "553b0c1d",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 0,
+          "digest": "620e49b5",
+          "diverged": false
+        },
+        "quarantine": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 0,
+          "digest": "7fd349e2",
+          "diverged": false
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 304,
+      "base": {
+        "links": 5,
+        "mistaken": 8,
+        "connected": 11,
+        "propagation": 47
+      },
+      "cut": {
+        "links": 4,
+        "mistaken": 4,
+        "connected": 2,
+        "propagation": 29
+      },
+      "digest": "be8e2726",
+      "cutDigest": "99c03dad",
+      "variants": {
+        "forget": {
+          "links": 4,
+          "mistaken": 4,
+          "connected": 2,
+          "propagation": 29,
+          "digest": "fe7565f0",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 0,
+          "mistaken": 8,
+          "connected": 2,
+          "propagation": 29,
+          "digest": "9414a0ce",
+          "diverged": true
+        },
+        "quarantine": {
+          "links": 0,
+          "mistaken": 8,
+          "connected": 2,
+          "propagation": 29,
+          "digest": "d96dd819",
+          "diverged": true
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 305,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 11
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 7
+      },
+      "digest": "88b9aeee",
+      "cutDigest": "ffefd78c",
+      "variants": {
+        "forget": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 7,
+          "digest": "f9684bb7",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 7,
+          "digest": "7202556b",
+          "diverged": false
+        },
+        "quarantine": {
+          "links": 0,
+          "mistaken": 0,
+          "connected": 0,
+          "propagation": 7,
+          "digest": "c30a5520",
+          "diverged": false
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 306,
+      "base": {
+        "links": 0,
+        "mistaken": 16,
+        "connected": 12,
+        "propagation": 37
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 4,
+        "connected": 13,
+        "propagation": 38
+      },
+      "digest": "fcf0aae2",
+      "cutDigest": "b2d16100",
+      "variants": {
+        "forget": {
+          "links": 8,
+          "mistaken": 4,
+          "connected": 13,
+          "propagation": 38,
+          "digest": "2e9bd95d",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 2,
+          "mistaken": 4,
+          "connected": 6,
+          "propagation": 35,
+          "digest": "e3614689",
+          "diverged": true
+        },
+        "quarantine": {
+          "links": 2,
+          "mistaken": 4,
+          "connected": 6,
+          "propagation": 35,
+          "digest": "b897aefd",
+          "diverged": true
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 307,
+      "base": {
+        "links": 0,
+        "mistaken": 12,
+        "connected": 5,
+        "propagation": 40
+      },
+      "cut": {
+        "links": 4,
+        "mistaken": 1,
+        "connected": 6,
+        "propagation": 22
+      },
+      "digest": "23763ab1",
+      "cutDigest": "4cd507a7",
+      "variants": {
+        "forget": {
+          "links": 4,
+          "mistaken": 1,
+          "connected": 6,
+          "propagation": 22,
+          "digest": "29f0672b",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 0,
+          "mistaken": 4,
+          "connected": 2,
+          "propagation": 22,
+          "digest": "fb723769",
+          "diverged": true
+        },
+        "quarantine": {
+          "links": 0,
+          "mistaken": 4,
+          "connected": 2,
+          "propagation": 22,
+          "digest": "82c742e6",
+          "diverged": true
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 308,
+      "base": {
+        "links": 7,
+        "mistaken": 14,
+        "connected": 12,
+        "propagation": 38
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 4,
+        "connected": 3,
+        "propagation": 29
+      },
+      "digest": "040163d9",
+      "cutDigest": "2484cf88",
+      "variants": {
+        "forget": {
+          "links": 8,
+          "mistaken": 4,
+          "connected": 3,
+          "propagation": 29,
+          "digest": "887d1618",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 8,
+          "mistaken": 2,
+          "connected": 2,
+          "propagation": 29,
+          "digest": "1929f1cc",
+          "diverged": true
+        },
+        "quarantine": {
+          "links": 8,
+          "mistaken": 2,
+          "connected": 2,
+          "propagation": 29,
+          "digest": "fdb9fa5f",
+          "diverged": true
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 309,
+      "base": {
+        "links": 5,
+        "mistaken": 10,
+        "connected": 12,
+        "propagation": 32
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 9,
+        "connected": 13,
+        "propagation": 32
+      },
+      "digest": "ce6dce40",
+      "cutDigest": "9d16ceaf",
+      "variants": {
+        "forget": {
+          "links": 7,
+          "mistaken": 9,
+          "connected": 13,
+          "propagation": 32,
+          "digest": "ef210d02",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 7,
+          "mistaken": 9,
+          "connected": 11,
+          "propagation": 36,
+          "digest": "fe11bb32",
+          "diverged": true
+        },
+        "quarantine": {
+          "links": 7,
+          "mistaken": 8,
+          "connected": 11,
+          "propagation": 36,
+          "digest": "9b32edee",
+          "diverged": true
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 310,
+      "base": {
+        "links": 4,
+        "mistaken": 1,
+        "connected": 5,
+        "propagation": 21
+      },
+      "cut": {
+        "links": 4,
+        "mistaken": 1,
+        "connected": 5,
+        "propagation": 19
+      },
+      "digest": "60e82835",
+      "cutDigest": "8ac4f6c6",
+      "variants": {
+        "forget": {
+          "links": 4,
+          "mistaken": 1,
+          "connected": 5,
+          "propagation": 19,
+          "digest": "4554c8ea",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 0,
+          "mistaken": 4,
+          "connected": 2,
+          "propagation": 19,
+          "digest": "40a33585",
+          "diverged": true
+        },
+        "quarantine": {
+          "links": 0,
+          "mistaken": 4,
+          "connected": 2,
+          "propagation": 19,
+          "digest": "e4d89498",
+          "diverged": true
+        }
+      }
+    },
+    {
+      "policy": "direct",
+      "seed": 311,
+      "base": {
+        "links": 5,
+        "mistaken": 9,
+        "connected": 13,
+        "propagation": 58
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 14,
+        "propagation": 57
+      },
+      "digest": "b4b33ba9",
+      "cutDigest": "a96e8887",
+      "variants": {
+        "forget": {
+          "links": 7,
+          "mistaken": 6,
+          "connected": 14,
+          "propagation": 57,
+          "digest": "50924ee9",
+          "diverged": false
+        },
+        "interrupt": {
+          "links": 8,
+          "mistaken": 9,
+          "connected": 16,
+          "propagation": 62,
+          "digest": "08ea29d0",
+          "diverged": true
+        },
+        "quarantine": {
+          "links": 0,
+          "mistaken": 16,
+          "connected": 13,
+          "propagation": 59,
+          "digest": "b9860b44",
+          "diverged": true
+        }
+      }
+    },
+    {
+      "policy": "recent",
+      "seed": 300,
+      "base": {
+        "links": 0,
+        "mistaken": 12,
+        "connected": 9,
+        "propagation": 41
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 15,
+        "connected": 10,
+        "propagation": 41
+      },
+      "digest": "e66a5952",
+      "cutDigest": "bd196350",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 301,
+      "base": {
+        "links": 0,
+        "mistaken": 13,
+        "connected": 9,
+        "propagation": 30
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 6,
+        "connected": 1,
+        "propagation": 12
+      },
+      "digest": "588c1f00",
+      "cutDigest": "10316304",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 302,
+      "base": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "propagation": 18
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 6
+      },
+      "digest": "0fdb854f",
+      "cutDigest": "f9c8ea81",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 303,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 9
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 0
+      },
+      "digest": "03265235",
+      "cutDigest": "3368853d",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 304,
+      "base": {
+        "links": 0,
+        "mistaken": 16,
+        "connected": 9,
+        "propagation": 43
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 4,
+        "propagation": 22
+      },
+      "digest": "713d011f",
+      "cutDigest": "4cc2b4ae",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 305,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 11
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 7
+      },
+      "digest": "d9927790",
+      "cutDigest": "28a48e00",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 306,
+      "base": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 11,
+        "propagation": 39
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 9,
+        "connected": 20,
+        "propagation": 35
+      },
+      "digest": "d02310ae",
+      "cutDigest": "ac712501",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 307,
+      "base": {
+        "links": 7,
+        "mistaken": 3,
+        "connected": 17,
+        "propagation": 40
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 7,
+        "connected": 7,
+        "propagation": 24
+      },
+      "digest": "dbb41cde",
+      "cutDigest": "03c1dc97",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 308,
+      "base": {
+        "links": 0,
+        "mistaken": 14,
+        "connected": 8,
+        "propagation": 34
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 4,
+        "connected": 3,
+        "propagation": 29
+      },
+      "digest": "e702c6dc",
+      "cutDigest": "074e829e",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 309,
+      "base": {
+        "links": 7,
+        "mistaken": 13,
+        "connected": 14,
+        "propagation": 32
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 11,
+        "connected": 6,
+        "propagation": 26
+      },
+      "digest": "0b481049",
+      "cutDigest": "abd1de81",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 310,
+      "base": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 6,
+        "propagation": 23
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 7,
+        "connected": 6,
+        "propagation": 22
+      },
+      "digest": "118c1807",
+      "cutDigest": "ff11ffe4",
+      "variants": {}
+    },
+    {
+      "policy": "recent",
+      "seed": 311,
+      "base": {
+        "links": 7,
+        "mistaken": 13,
+        "connected": 15,
+        "propagation": 56
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 11,
+        "connected": 15,
+        "propagation": 57
+      },
+      "digest": "efc9f7a7",
+      "cutDigest": "15e43ee1",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 300,
+      "base": {
+        "links": 8,
+        "mistaken": 4,
+        "connected": 14,
+        "propagation": 46
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 10,
+        "connected": 16,
+        "propagation": 47
+      },
+      "digest": "26f09de3",
+      "cutDigest": "55bba75a",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 301,
+      "base": {
+        "links": 7,
+        "mistaken": 9,
+        "connected": 10,
+        "propagation": 39
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 6,
+        "connected": 1,
+        "propagation": 12
+      },
+      "digest": "54f3d9d7",
+      "cutDigest": "8bec1c81",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 302,
+      "base": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "propagation": 18
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 6
+      },
+      "digest": "051542e2",
+      "cutDigest": "b80ba837",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 303,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 9
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 0
+      },
+      "digest": "7f6d57e2",
+      "cutDigest": "f4f00132",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 304,
+      "base": {
+        "links": 5,
+        "mistaken": 8,
+        "connected": 11,
+        "propagation": 47
+      },
+      "cut": {
+        "links": 4,
+        "mistaken": 4,
+        "connected": 2,
+        "propagation": 29
+      },
+      "digest": "08f5ea8c",
+      "cutDigest": "69d7fed5",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 305,
+      "base": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 11
+      },
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 7
+      },
+      "digest": "1b2d0fb5",
+      "cutDigest": "5ce0b21a",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 306,
+      "base": {
+        "links": 0,
+        "mistaken": 16,
+        "connected": 12,
+        "propagation": 37
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 4,
+        "connected": 13,
+        "propagation": 38
+      },
+      "digest": "7dd1051d",
+      "cutDigest": "827c88e5",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 307,
+      "base": {
+        "links": 0,
+        "mistaken": 12,
+        "connected": 5,
+        "propagation": 40
+      },
+      "cut": {
+        "links": 4,
+        "mistaken": 1,
+        "connected": 6,
+        "propagation": 22
+      },
+      "digest": "f47e45cd",
+      "cutDigest": "6643f93c",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 308,
+      "base": {
+        "links": 7,
+        "mistaken": 12,
+        "connected": 10,
+        "propagation": 38
+      },
+      "cut": {
+        "links": 8,
+        "mistaken": 4,
+        "connected": 3,
+        "propagation": 29
+      },
+      "digest": "f9fedb22",
+      "cutDigest": "f25abeb3",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 309,
+      "base": {
+        "links": 5,
+        "mistaken": 10,
+        "connected": 12,
+        "propagation": 32
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 9,
+        "connected": 13,
+        "propagation": 32
+      },
+      "digest": "002b5eba",
+      "cutDigest": "2289a254",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 310,
+      "base": {
+        "links": 4,
+        "mistaken": 1,
+        "connected": 5,
+        "propagation": 21
+      },
+      "cut": {
+        "links": 4,
+        "mistaken": 1,
+        "connected": 5,
+        "propagation": 19
+      },
+      "digest": "eb9dc9ba",
+      "cutDigest": "1887de71",
+      "variants": {}
+    },
+    {
+      "policy": "vote",
+      "seed": 311,
+      "base": {
+        "links": 5,
+        "mistaken": 9,
+        "connected": 13,
+        "propagation": 58
+      },
+      "cut": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 14,
+        "propagation": 57
+      },
+      "digest": "a038dada",
+      "cutDigest": "fa70b917",
+      "variants": {}
+    }
+  ],
+  "sums": {
+    "direct": {
+      "links": 50,
+      "mistaken": 40,
+      "connected": 70,
+      "propagation": 300
+    },
+    "recent": {
+      "links": 23,
+      "mistaken": 78,
+      "connected": 72,
+      "propagation": 281
+    },
+    "vote": {
+      "links": 50,
+      "mistaken": 45,
+      "connected": 73,
+      "propagation": 298
+    }
+  },
+  "variants": {
+    "forget": {
+      "links": 50,
+      "mistaken": 40,
+      "connected": 70,
+      "propagation": 300,
+      "diverged": 0
+    },
+    "interrupt": {
+      "links": 32,
+      "mistaken": 56,
+      "connected": 54,
+      "propagation": 302,
+      "diverged": 8
+    },
+    "quarantine": {
+      "links": 24,
+      "mistaken": 60,
+      "connected": 51,
+      "propagation": 299,
+      "diverged": 8
+    }
+  },
+  "packets": 230,
+  "controlledConflict": {
+    "direct": {
+      "policy": "direct",
+      "options": [
+        {
+          "supplier": "R1",
+          "status": "unavailable",
+          "observed": 5,
+          "support": 1,
+          "opposition": 1,
+          "accounts": [
+            "E1:H1",
+            "E2:H1"
+          ]
+        }
+      ],
+      "selected": null
+    },
+    "recent": {
+      "policy": "recent",
+      "options": [
+        {
+          "supplier": "R1",
+          "status": "known",
+          "observed": 5,
+          "support": 1,
+          "opposition": 1,
+          "accounts": [
+            "E2:H1",
+            "E1:H1"
+          ]
+        }
+      ],
+      "selected": "R1"
+    },
+    "vote": {
+      "policy": "vote",
+      "options": [
+        {
+          "supplier": "R1",
+          "status": "uncertain",
+          "observed": 5,
+          "support": 1,
+          "opposition": 1,
+          "accounts": [
+            "E2:H1",
+            "E1:H1"
+          ]
+        }
+      ],
+      "selected": null
+    }
+  },
+  "example": {
+    "schema": "mythogenesis-actor/v0",
+    "actor": "H0",
+    "tick": 36,
+    "attributes": {
+      "energy": {
+        "value": 3,
+        "origin": "E66"
+      },
+      "capacity": {
+        "value": 3,
+        "origin": "genesis"
+      },
+      "cultures": {
+        "value": 0,
+        "origin": "E222"
+      },
+      "active": {
+        "value": 1,
+        "origin": "genesis"
+      }
+    },
+    "links": [
+      {
+        "relation": {
+          "id": "exchange:H0:H1",
+          "type": "exchange",
+          "a": "H0",
+          "b": "H1",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      },
+      {
+        "relation": {
+          "id": "exchange:H0:H2",
+          "type": "exchange",
+          "a": "H0",
+          "b": "H2",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      },
+      {
+        "relation": {
+          "id": "conduit:R4:H0",
+          "type": "conduit",
+          "a": "R4",
+          "b": "H0",
+          "value": 1,
+          "since": 20
+        },
+        "origin": "E471"
+      }
+    ],
+    "claims": [
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R0",
+          "kind": "reported",
+          "observed": 36,
+          "learned": 36,
+          "source": "H1",
+          "status": "known"
+        },
+        "origin": "E733"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 36,
+          "source": "H2",
+          "status": "known"
+        },
+        "origin": "E734"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R4",
+          "kind": "direct",
+          "observed": 36,
+          "learned": 36,
+          "source": "R4",
+          "status": "known"
+        },
+        "origin": "E725"
+      }
+    ],
+    "reports": [
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R0",
+          "kind": "direct",
+          "observed": 4,
+          "learned": 4,
+          "source": "R0",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E99"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R0",
+          "kind": "contact",
+          "source": "R0",
+          "observed": 8,
+          "learned": 8,
+          "status": "unavailable",
+          "forgotten": false
+        },
+        "origin": "E202"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 12,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E274"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "contact",
+          "source": "R1",
+          "observed": 12,
+          "learned": 12,
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E279"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R4",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 16,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E386"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R0",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 16,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E387"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "contact",
+          "source": "R1",
+          "observed": 16,
+          "learned": 16,
+          "status": "unavailable",
+          "forgotten": false
+        },
+        "origin": "E397"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R4",
+          "kind": "contact",
+          "source": "R4",
+          "observed": 20,
+          "learned": 20,
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E471"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R4",
+          "kind": "direct",
+          "observed": 24,
+          "learned": 24,
+          "source": "R4",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E547"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R0",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 24,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E555"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R4",
+          "kind": "direct",
+          "observed": 28,
+          "learned": 28,
+          "source": "R4",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E612"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R0",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 28,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E620"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 28,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E621"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R4",
+          "kind": "direct",
+          "observed": 32,
+          "learned": 32,
+          "source": "R4",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E674"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R0",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 32,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E682"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 32,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E683"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R4",
+          "kind": "direct",
+          "observed": 36,
+          "learned": 36,
+          "source": "R4",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E725"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R0",
+          "kind": "reported",
+          "observed": 36,
+          "learned": 36,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E733"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 36,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false
+        },
+        "origin": "E734"
+      }
+    ],
+    "interpretation": "Claims and reports are not physical facts. Origins identify ledger events but do not grant access to their raw contents.",
+    "receiptLimit": 24,
+    "receipts": [
+      {
+        "receipt": {
+          "actor": "H0",
+          "tick": 8,
+          "policy": "direct",
+          "options": [
+            {
+              "supplier": "R0",
+              "status": "known",
+              "observed": 4,
+              "support": 1,
+              "opposition": 0,
+              "accounts": [
+                "E99:H0"
+              ]
+            }
+          ],
+          "selected": "R0",
+          "outcome": "mistaken"
+        },
+        "origin": "E202"
+      },
+      {
+        "receipt": {
+          "actor": "H0",
+          "tick": 12,
+          "policy": "direct",
+          "options": [
+            {
+              "supplier": "R1",
+              "status": "known",
+              "observed": 12,
+              "support": 1,
+              "opposition": 0,
+              "accounts": [
+                "E274:H0"
+              ]
+            },
+            {
+              "supplier": "R0",
+              "status": "unavailable",
+              "observed": 8,
+              "support": 0,
+              "opposition": 1,
+              "accounts": [
+                "E202:H0"
+              ]
+            }
+          ],
+          "selected": "R1",
+          "outcome": "connected"
+        },
+        "origin": "E279"
+      },
+      {
+        "receipt": {
+          "actor": "H0",
+          "tick": 16,
+          "policy": "direct",
+          "options": [
+            {
+              "supplier": "R0",
+              "status": "unavailable",
+              "observed": 16,
+              "support": 1,
+              "opposition": 1,
+              "accounts": [
+                "E202:H0",
+                "E387:H0"
+              ]
+            },
+            {
+              "supplier": "R1",
+              "status": "known",
+              "observed": 12,
+              "support": 2,
+              "opposition": 0,
+              "accounts": [
+                "E279:H0",
+                "E274:H0"
+              ]
+            },
+            {
+              "supplier": "R4",
+              "status": "known",
+              "observed": 12,
+              "support": 1,
+              "opposition": 0,
+              "accounts": [
+                "E386:H0"
+              ]
+            }
+          ],
+          "selected": "R1",
+          "outcome": "mistaken"
+        },
+        "origin": "E397"
+      },
+      {
+        "receipt": {
+          "actor": "H0",
+          "tick": 20,
+          "policy": "direct",
+          "options": [
+            {
+              "supplier": "R0",
+              "status": "unavailable",
+              "observed": 16,
+              "support": 1,
+              "opposition": 1,
+              "accounts": [
+                "E202:H0",
+                "E387:H0"
+              ]
+            },
+            {
+              "supplier": "R1",
+              "status": "unavailable",
+              "observed": 16,
+              "support": 1,
+              "opposition": 1,
+              "accounts": [
+                "E397:H0",
+                "E274:H0"
+              ]
+            },
+            {
+              "supplier": "R4",
+              "status": "known",
+              "observed": 12,
+              "support": 1,
+              "opposition": 0,
+              "accounts": [
+                "E386:H0"
+              ]
+            }
+          ],
+          "selected": "R4",
+          "outcome": "connected"
+        },
+        "origin": "E471"
+      }
+    ]
+  },
+  "limitations": [
+    "Native Node imports untested; fetched JS bodies executed in V8",
+    "Resolution compares latest immediate source reports; shared upstream origins can still create false corroboration",
+    "Controlled contradictory input proves resolver selection differences, not isolated downstream effects of injected misinformation",
+    "Receipts retain historical decision memory after forgetting; actor-bound projection not a security boundary",
+    "Receipt account IDs may refer to subsequently forgotten claims; no raw event contents exposed",
+    "Search disabled in manifest; scheduler does not probe",
+    "Policy selection differences measured on twelve seeded finite worlds, not general superiority",
+    "No separate energy-budget audit this turn; earlier core unchanged"
+  ]
+}
