@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0038: [persistence of obligation](src/obligations.mjs), [Obligation Commons](domains/obligation-commons.json), [evidence](evidence/M0038.json). 48 validated histories, 198 checks, 356 actor packets, seven atomic fixtures. Settlement and forgiveness clear disconnected credit; succession verified in controlled fixtures only. Next: M0039 — relational institutions: separate durable obligations from individual holders through explicit institutional identity, membership, authorized representation, and a conserved common estate. Compare bilateral closure with pooled settlement under matched participant loss; implement estate succession and voluntary accession/exit with auditable authorization. Avoid assuming institutional permanence or collective benefit; preserve actor-local provenance, deterministic replay and prior specimens.
+M0039: [relational institutions](src/institutions.mjs), [Institution Commons](domains/institution-commons.json), [evidence](evidence/M0039.json). 36 validated histories; pooled claims survive founder loss but fixed representation can strand a funded estate. Explicit fallback restores payment under either single loss; total loss remains unresolved. Next: M0040 — institutional succession and insolvency: compose institutional claims with Obligation Commons service histories; distinguish reserved liabilities, creditor succession and disputed claims from available estate; introduce explicit recovery of representation or winding up after total member loss, including insolvent and competing-creditor controls. Preserve prior specimens and deterministic histories.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -78,3 +78,5 @@ M0036: `node test/reciprocal.mjs` audits utility, escrow and local responsivenes
 M0037: `node test/contracts.mjs` audits offers, acceptance, bilateral credits and escrow. Native Node invocation not verified.
 
 M0038: `node test/obligations.mjs` audits closure, estate redemption and obligation resolution. Native Node invocation not verified.
+
+M0039: `node test/institutions.mjs` audits institutional identity, voluntary membership, authority, pooled settlement and participant loss. Native Node invocation not verified.
