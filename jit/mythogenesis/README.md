@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0034: [epistemic credit assignment](src/credit.mjs), [Credit Commons](domains/credit-commons.json), [evidence](evidence/M0034.json). 108 principal histories, 14 matched counterfactual branches, 2,011 action checks, 1,794 settlements, 265 actor packets. Delivery-only learning improves aggregate connectivity; observation's downstream effect differs from target-specific reward; recent feedback not uniformly superior. Next: M0035 — distributed epistemic labor: separate investigators from consumers of information through explicit, costly, actor-local requests and responses; compare private inquiry, shared observations and specialized inquiry roles under matched scarcity, preserving provenance and knowledge boundaries. Measure recipient decisions and collective resource cost independently; do not assume shared knowledge or specialization is beneficial.
+M0035: [distributed epistemic labor](src/labor.mjs), [Labor Commons](domains/labor-commons.json), [evidence](evidence/M0035.json). 36 validated histories, 936 checks, 85 actor packets. Flexible delegation reduces mistaken commitments and increases deliveries at higher energy cost; fixed specialization has little aggregate benefit. Next: M0036 — reciprocal epistemic exchange: make private investigation, delegation and service compete under explicit actor-local expected utility, including request latency, cost, observed responsiveness and opportunity displacement; introduce bounded compensation or reciprocal service and compare against uncompensated delegation. Measure burden distribution, unmet demand, calibration and collective outcomes under matched scarcity; retain provenance, deterministic replay and prior specimens.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -70,3 +70,5 @@ M0032: `node test/situated-choice.mjs` exercises seven policy arms across matche
 M0033: `node test/valuation.mjs` audits fixed versus learned valuation, exhaustive candidates, delayed outcomes and historical scarcity. Native Node invocation not verified.
 
 M0034: `node test/credit.mjs` audits independent learning gates, recent feedback, censoring and matched observation counterfactuals. Native Node invocation not verified.
+
+M0035: `node test/labor.mjs` audits paid requests, service provenance, recipient decisions and collective accounting. Native Node invocation not verified.
