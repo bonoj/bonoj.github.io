@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0030: [epistemic restraint](src/inquiry.mjs), [Inquiry Commons](domains/inquiry-commons.json), [evidence](evidence/M0030.json). 180 validated bundles, 2,756 checks, 442 actor packets, exact energy accounting; verification improves connectivity and reduces mistakes, learning ablation shows no incremental campaign benefit. Next: M0031 — epistemic agency: generalize inquiry as a composable bounded action policy, introduce actor-local inquiry budgets and explicit opportunity costs, compare targeted uncertainty reduction against rotating sampling and no inquiry under matched resource scarcity; persist abstention, investigation and commitment as distinct actor-visible decision receipts. Preserve prior worlds, deterministic histories and headless boundary.
+M0031: [epistemic agency](src/agency.mjs), [Agency Commons](domains/agency-commons.json), [evidence](evidence/M0031.json). 72 validated histories, 1,876 action checks, 230 actor packets, exact energy/budget accounting. Actor-funded inquiry improves post-cut connectivity relative to restraint; rotation outperforms disagreement targeting after cuts. Next: M0032 — situated epistemic choice: compare investigate, commit and abstain as competing actor-local actions with explicit expected benefit and cost; equalize candidate sets between targeting and rotation, factor opportunity displacement from information selection, and test matched scarcity and misinformation branches. Retain actor-bounded receipts, deterministic replay, prior specimens and headless boundary.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -62,3 +62,5 @@ M0028: `node test/lineage.mjs` exercises root-aware voting and matched misinform
 M0029: `node test/trust.mjs` exercises predictive calibration, persistent false-report campaigns and frozen-prior comparison; native Node invocation not verified.
 
 M0030: `node test/inquiry.mjs` exercises five policy arms; native Node invocation not verified. Executed evidence split into three segments and consolidated.
+
+M0031: `node test/epistemic-agency.mjs` exercises matched resource ceilings, exclusive action receipts and actor budgets. Native Node invocation not verified.
