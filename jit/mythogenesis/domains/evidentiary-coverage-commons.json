@@ -1,1 +1,1188 @@
-{}
+{
+  "schema": "mythogenesis-domain/v0",
+  "id": "evidentiary-coverage-commons",
+  "version": "1",
+  "implementationSet": "institution-evidentiary-coverage/1",
+  "description": "Public counterparty scope, local zero certificates and bounded bidirectional decision inquiry",
+  "types": [
+    {
+      "id": "generator",
+      "attributes": {
+        "energy": "integer",
+        "rate": "integer",
+        "capacity": "integer"
+      }
+    },
+    {
+      "id": "relay",
+      "attributes": {
+        "energy": "integer",
+        "capacity": "integer",
+        "records": "integer",
+        "rate": "integer"
+      }
+    },
+    {
+      "id": "habitat",
+      "attributes": {
+        "energy": "integer",
+        "capacity": "integer",
+        "cultures": "integer",
+        "active": "integer"
+      }
+    },
+    {
+      "id": "institution",
+      "attributes": {
+        "open": "integer",
+        "energy": "integer",
+        "capacity": "integer"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "feed",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "generator"
+        },
+        {
+          "name": "receiver",
+          "type": "relay"
+        }
+      ]
+    },
+    {
+      "id": "sync",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "relay"
+        },
+        {
+          "name": "receiver",
+          "type": "relay"
+        }
+      ]
+    },
+    {
+      "id": "conduit",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "relay"
+        },
+        {
+          "name": "receiver",
+          "type": "habitat"
+        }
+      ]
+    },
+    {
+      "id": "exchange",
+      "roles": [
+        {
+          "name": "sender",
+          "type": "habitat"
+        },
+        {
+          "name": "receiver",
+          "type": "habitat"
+        }
+      ]
+    },
+    {
+      "id": "member",
+      "roles": [
+        {
+          "name": "participant",
+          "type": "habitat"
+        },
+        {
+          "name": "institution",
+          "type": "institution"
+        }
+      ]
+    },
+    {
+      "id": "represents",
+      "roles": [
+        {
+          "name": "participant",
+          "type": "habitat"
+        },
+        {
+          "name": "institution",
+          "type": "institution"
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "grid",
+      "mechanisms": {
+        "supply": {
+          "sourceType": "generator",
+          "targetType": "relay",
+          "sourceStock": "energy",
+          "targetStock": "energy",
+          "sourceCapacity": "capacity",
+          "targetCapacity": "capacity",
+          "rate": "rate",
+          "relation": "feed",
+          "lot": 2
+        },
+        "propagation": {
+          "consumerType": "relay",
+          "relation": "sync",
+          "quantity": "records",
+          "costStock": "energy",
+          "cost": 1,
+          "limit": 4
+        },
+        "decay": {
+          "offsetPrefix": "R",
+          "period": 4
+        }
+      }
+    },
+    {
+      "id": "habitat",
+      "mechanisms": {
+        "supply": {
+          "sourceType": "relay",
+          "targetType": "habitat",
+          "sourceStock": "energy",
+          "targetStock": "energy",
+          "sourceCapacity": "capacity",
+          "targetCapacity": "capacity",
+          "rate": "rate",
+          "relation": "conduit",
+          "lot": 1
+        },
+        "propagation": {
+          "consumerType": "habitat",
+          "relation": "exchange",
+          "quantity": "cultures",
+          "costStock": "energy",
+          "cost": 1,
+          "limit": 3
+        },
+        "decay": {
+          "offsetPrefix": "H",
+          "period": 3
+        }
+      }
+    }
+  ],
+  "sharedPorts": [
+    {
+      "port": "relay.energy",
+      "instances": [
+        "grid",
+        "habitat"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "grid.energize",
+      "impl": "grid.energize"
+    },
+    {
+      "id": "grid.deliver",
+      "impl": "grid.deliver"
+    },
+    {
+      "id": "grid.replicate",
+      "impl": "grid.replicate"
+    },
+    {
+      "id": "grid.decay",
+      "impl": "grid.decay"
+    },
+    {
+      "id": "grid.sever",
+      "impl": "grid.sever"
+    },
+    {
+      "id": "habitat.energize",
+      "impl": "habitat.energize"
+    },
+    {
+      "id": "habitat.deliver",
+      "impl": "habitat.deliver"
+    },
+    {
+      "id": "habitat.replicate",
+      "impl": "habitat.replicate"
+    },
+    {
+      "id": "habitat.decay",
+      "impl": "habitat.decay"
+    },
+    {
+      "id": "habitat.sever",
+      "impl": "habitat.sever"
+    },
+    {
+      "id": "morph.spawn",
+      "impl": "morph.spawn"
+    },
+    {
+      "id": "morph.rewire",
+      "impl": "morph.rewire"
+    },
+    {
+      "id": "morph.retire",
+      "impl": "morph.retire"
+    },
+    {
+      "id": "morph.abandon",
+      "impl": "morph.abandon"
+    },
+    {
+      "id": "economy.maintain",
+      "impl": "economy.maintain"
+    },
+    {
+      "id": "know.observe",
+      "impl": "know.observe"
+    },
+    {
+      "id": "know.report",
+      "impl": "know.report"
+    },
+    {
+      "id": "know.probe",
+      "impl": "know.probe"
+    },
+    {
+      "id": "know.connect",
+      "impl": "know.connect"
+    },
+    {
+      "id": "know.forget",
+      "impl": "know.forget"
+    },
+    {
+      "id": "know.quarantine",
+      "impl": "know.quarantine"
+    },
+    {
+      "id": "know.conflict",
+      "impl": "know.conflict"
+    },
+    {
+      "id": "know.interrupt",
+      "impl": "know.interrupt"
+    },
+    {
+      "id": "know.decide",
+      "impl": "know.decide"
+    },
+    {
+      "id": "know.echo",
+      "impl": "know.echo"
+    },
+    {
+      "id": "know.seedReport",
+      "impl": "know.seedReport"
+    },
+    {
+      "id": "trust.campaign",
+      "impl": "trust.campaign"
+    },
+    {
+      "id": "trust.broadcast",
+      "impl": "trust.broadcast"
+    },
+    {
+      "id": "inquiry.sample",
+      "impl": "inquiry.sample"
+    },
+    {
+      "id": "inquiry.abstain",
+      "impl": "inquiry.abstain"
+    },
+    {
+      "id": "value.settle",
+      "impl": "value.settle"
+    },
+    {
+      "id": "value.scarcity",
+      "impl": "value.scarcity"
+    },
+    {
+      "id": "credit.intervene",
+      "impl": "credit.intervene"
+    },
+    {
+      "id": "labor.request",
+      "impl": "labor.request"
+    },
+    {
+      "id": "labor.respond",
+      "impl": "labor.respond"
+    },
+    {
+      "id": "labor.expire",
+      "impl": "labor.expire"
+    },
+    {
+      "id": "labor.defer",
+      "impl": "labor.defer"
+    },
+    {
+      "id": "contract.offer",
+      "impl": "contract.offer"
+    },
+    {
+      "id": "contract.accept",
+      "impl": "contract.accept"
+    },
+    {
+      "id": "contract.lapse",
+      "impl": "contract.lapse"
+    },
+    {
+      "id": "obligation.close",
+      "impl": "obligation.close"
+    },
+    {
+      "id": "obligation.resolve",
+      "impl": "obligation.resolve"
+    },
+    {
+      "id": "obligation.redeem",
+      "impl": "obligation.redeem"
+    },
+    {
+      "id": "obligation.sever",
+      "impl": "obligation.sever"
+    },
+    {
+      "id": "institution.found",
+      "impl": "institution.found"
+    },
+    {
+      "id": "institution.fund",
+      "impl": "institution.fund"
+    },
+    {
+      "id": "institution.mandate",
+      "impl": "institution.mandate"
+    },
+    {
+      "id": "institution.assent",
+      "impl": "institution.assent"
+    },
+    {
+      "id": "institution.propose",
+      "impl": "institution.propose"
+    },
+    {
+      "id": "institution.accept",
+      "impl": "institution.accept"
+    },
+    {
+      "id": "institution.exit",
+      "impl": "institution.exit"
+    },
+    {
+      "id": "institution.orphan",
+      "impl": "institution.orphan"
+    },
+    {
+      "id": "institution.recover",
+      "impl": "institution.recover"
+    },
+    {
+      "id": "institution.heir",
+      "impl": "institution.heir"
+    },
+    {
+      "id": "institution.heirAssent",
+      "impl": "institution.heirAssent"
+    },
+    {
+      "id": "institution.inherit",
+      "impl": "institution.inherit"
+    },
+    {
+      "id": "institution.dispute",
+      "impl": "institution.dispute"
+    },
+    {
+      "id": "institution.release",
+      "impl": "institution.release"
+    },
+    {
+      "id": "institution.pay",
+      "impl": "institution.pay"
+    },
+    {
+      "id": "institution.liquidate",
+      "impl": "institution.liquidate"
+    },
+    {
+      "id": "institution.close",
+      "impl": "institution.close"
+    },
+    {
+      "id": "collective.decideForm",
+      "impl": "collective.decideForm"
+    },
+    {
+      "id": "collective.decideJoin",
+      "impl": "collective.decideJoin"
+    },
+    {
+      "id": "collective.decideFund",
+      "impl": "collective.decideFund"
+    },
+    {
+      "id": "collective.decideRepresent",
+      "impl": "collective.decideRepresent"
+    },
+    {
+      "id": "collective.decideAssume",
+      "impl": "collective.decideAssume"
+    },
+    {
+      "id": "collective.decideCreditor",
+      "impl": "collective.decideCreditor"
+    },
+    {
+      "id": "collective.decideExit",
+      "impl": "collective.decideExit"
+    },
+    {
+      "id": "collective.invite",
+      "impl": "collective.invite"
+    },
+    {
+      "id": "collective.join",
+      "impl": "collective.join"
+    },
+    {
+      "id": "collective.represent",
+      "impl": "collective.represent"
+    },
+    {
+      "id": "collective.decline",
+      "impl": "collective.decline"
+    },
+    {
+      "id": "collective.decideGrant",
+      "impl": "collective.decideGrant"
+    },
+    {
+      "id": "reciprocal.offer",
+      "impl": "reciprocal.offer"
+    },
+    {
+      "id": "reciprocal.counter",
+      "impl": "reciprocal.counter"
+    },
+    {
+      "id": "reciprocal.agree",
+      "impl": "reciprocal.agree"
+    },
+    {
+      "id": "reciprocal.pay",
+      "impl": "reciprocal.pay"
+    },
+    {
+      "id": "reciprocal.default",
+      "impl": "reciprocal.default"
+    },
+    {
+      "id": "reciprocal.deny",
+      "impl": "reciprocal.deny"
+    },
+    {
+      "id": "temporal.reserve",
+      "impl": "temporal.reserve"
+    },
+    {
+      "id": "temporal.lapse",
+      "impl": "temporal.lapse"
+    },
+    {
+      "id": "temporal.decide",
+      "impl": "temporal.decide"
+    },
+    {
+      "id": "memory.signal",
+      "impl": "memory.signal"
+    },
+    {
+      "id": "memory.return",
+      "impl": "memory.return"
+    },
+    {
+      "id": "belief.audit",
+      "impl": "belief.audit"
+    },
+    {
+      "id": "institute.observe",
+      "impl": "institute.observe"
+    },
+    {
+      "id": "institute.choose",
+      "impl": "institute.choose"
+    },
+    {
+      "id": "institute.query",
+      "impl": "institute.query"
+    },
+    {
+      "id": "institute.reply",
+      "impl": "institute.reply"
+    },
+    {
+      "id": "institute.admit",
+      "impl": "institute.admit"
+    },
+    {
+      "id": "epiv.open",
+      "impl": "epiv.open"
+    },
+    {
+      "id": "epiv.resolve",
+      "impl": "epiv.resolve"
+    },
+    {
+      "id": "epiv.lapse",
+      "impl": "epiv.lapse"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "grid.bounds",
+      "impl": "grid.bounds"
+    },
+    {
+      "id": "habitat.bounds",
+      "impl": "habitat.bounds"
+    },
+    {
+      "id": "morph.topology",
+      "impl": "morph.topology"
+    },
+    {
+      "id": "obligation.bounds",
+      "impl": "obligation.bounds"
+    },
+    {
+      "id": "institution.bounds",
+      "impl": "institution.bounds"
+    },
+    {
+      "id": "reciprocal.bounds",
+      "impl": "reciprocal.bounds"
+    },
+    {
+      "id": "temporal.bounds",
+      "impl": "temporal.bounds"
+    },
+    {
+      "id": "memory.bounds",
+      "impl": "memory.bounds"
+    },
+    {
+      "id": "belief.bounds",
+      "impl": "belief.bounds"
+    },
+    {
+      "id": "institute.bounds",
+      "impl": "institute.bounds"
+    },
+    {
+      "id": "epiv.bounds",
+      "impl": "epiv.bounds"
+    }
+  ],
+  "phases": [
+    {
+      "id": "grid.energize",
+      "impl": "grid.energize",
+      "rules": [
+        "grid.energize"
+      ],
+      "after": []
+    },
+    {
+      "id": "grid.deliver",
+      "impl": "grid.deliver",
+      "rules": [
+        "grid.deliver"
+      ],
+      "after": [
+        "grid.energize"
+      ]
+    },
+    {
+      "id": "grid.replicate",
+      "impl": "grid.replicate",
+      "rules": [
+        "grid.replicate"
+      ],
+      "after": [
+        "grid.deliver"
+      ]
+    },
+    {
+      "id": "grid.decay",
+      "impl": "grid.decay",
+      "rules": [
+        "grid.decay"
+      ],
+      "after": [
+        "grid.replicate"
+      ]
+    },
+    {
+      "id": "habitat.energize",
+      "impl": "habitat.energize",
+      "rules": [
+        "habitat.energize"
+      ],
+      "after": [
+        "grid.decay"
+      ]
+    },
+    {
+      "id": "habitat.deliver",
+      "impl": "habitat.deliver",
+      "rules": [
+        "habitat.deliver"
+      ],
+      "after": [
+        "habitat.energize"
+      ]
+    },
+    {
+      "id": "habitat.replicate",
+      "impl": "habitat.replicate",
+      "rules": [
+        "habitat.replicate"
+      ],
+      "after": [
+        "habitat.deliver"
+      ]
+    },
+    {
+      "id": "habitat.decay",
+      "impl": "habitat.decay",
+      "rules": [
+        "habitat.decay"
+      ],
+      "after": [
+        "habitat.replicate"
+      ]
+    },
+    {
+      "id": "morph.adapt",
+      "impl": "morph.adapt",
+      "after": [
+        "habitat.decay"
+      ],
+      "rules": [
+        "morph.spawn",
+        "morph.rewire",
+        "morph.retire",
+        "morph.abandon",
+        "economy.maintain",
+        "know.observe",
+        "know.report",
+        "know.probe",
+        "know.connect",
+        "know.decide",
+        "know.echo",
+        "trust.broadcast",
+        "inquiry.sample",
+        "inquiry.abstain",
+        "value.settle",
+        "labor.request",
+        "labor.respond",
+        "labor.expire",
+        "labor.defer",
+        "contract.offer",
+        "contract.accept",
+        "contract.lapse",
+        "obligation.close",
+        "obligation.resolve",
+        "obligation.redeem"
+      ]
+    },
+    {
+      "id": "institution.adapt",
+      "impl": "institution.adapt",
+      "after": [
+        "morph.adapt"
+      ],
+      "rules": [
+        "institution.found",
+        "institution.fund",
+        "institution.mandate",
+        "institution.assent",
+        "institution.propose",
+        "institution.accept",
+        "institution.exit",
+        "institution.orphan",
+        "institution.recover",
+        "institution.heir",
+        "institution.heirAssent",
+        "institution.inherit",
+        "institution.dispute",
+        "institution.release",
+        "institution.pay",
+        "institution.liquidate",
+        "institution.close",
+        "collective.decideForm",
+        "collective.decideJoin",
+        "collective.decideFund",
+        "collective.decideRepresent",
+        "collective.decideAssume",
+        "collective.decideCreditor",
+        "collective.decideExit",
+        "collective.invite",
+        "collective.join",
+        "collective.represent",
+        "collective.decline",
+        "collective.decideGrant",
+        "reciprocal.offer",
+        "reciprocal.counter",
+        "reciprocal.agree",
+        "reciprocal.pay",
+        "reciprocal.default",
+        "reciprocal.deny",
+        "temporal.reserve",
+        "temporal.lapse",
+        "temporal.decide",
+        "memory.signal",
+        "memory.return",
+        "belief.audit",
+        "institute.observe",
+        "institute.choose",
+        "institute.query",
+        "institute.reply",
+        "institute.admit",
+        "epiv.open",
+        "epiv.resolve",
+        "epiv.lapse"
+      ]
+    }
+  ],
+  "genesis": "graph",
+  "graph": {
+    "entities": [
+      {
+        "id": "G0",
+        "type": "generator",
+        "attrs": {
+          "energy": 0,
+          "rate": {
+            "base": 4,
+            "mod": 5
+          },
+          "capacity": 16
+        }
+      },
+      {
+        "id": "R0",
+        "type": "relay",
+        "attrs": {
+          "energy": 0,
+          "capacity": 6,
+          "records": 4,
+          "rate": 0
+        }
+      },
+      {
+        "id": "R1",
+        "type": "relay",
+        "attrs": {
+          "energy": 0,
+          "capacity": 6,
+          "records": 0,
+          "rate": 0
+        }
+      },
+      {
+        "id": "R2",
+        "type": "relay",
+        "attrs": {
+          "energy": 0,
+          "capacity": 6,
+          "records": 0,
+          "rate": 0
+        }
+      },
+      {
+        "id": "H0",
+        "type": "habitat",
+        "attrs": {
+          "energy": 0,
+          "capacity": 4,
+          "cultures": 3,
+          "active": 1
+        }
+      },
+      {
+        "id": "H1",
+        "type": "habitat",
+        "attrs": {
+          "energy": 0,
+          "capacity": 4,
+          "cultures": 0,
+          "active": 1
+        }
+      },
+      {
+        "id": "H2",
+        "type": "habitat",
+        "attrs": {
+          "energy": 0,
+          "capacity": 4,
+          "cultures": 0,
+          "active": 1
+        }
+      },
+      {
+        "id": "H3",
+        "type": "habitat",
+        "attrs": {
+          "energy": 0,
+          "capacity": 4,
+          "cultures": 0,
+          "active": 1
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "feed",
+        "a": "G0",
+        "b": "R0"
+      },
+      {
+        "type": "feed",
+        "a": "G0",
+        "b": "R1"
+      },
+      {
+        "type": "feed",
+        "a": "G0",
+        "b": "R2"
+      },
+      {
+        "type": "sync",
+        "a": "R0",
+        "b": "R1"
+      },
+      {
+        "type": "sync",
+        "a": "R1",
+        "b": "R2"
+      },
+      {
+        "type": "conduit",
+        "a": "R0",
+        "b": "H0"
+      },
+      {
+        "type": "conduit",
+        "a": "R1",
+        "b": "H1"
+      },
+      {
+        "type": "conduit",
+        "a": "R2",
+        "b": "H2"
+      },
+      {
+        "type": "conduit",
+        "a": "R2",
+        "b": "H3"
+      },
+      {
+        "type": "exchange",
+        "a": "H0",
+        "b": "H1"
+      },
+      {
+        "type": "exchange",
+        "a": "H1",
+        "b": "H2"
+      },
+      {
+        "type": "exchange",
+        "a": "H2",
+        "b": "H3"
+      },
+      {
+        "type": "exchange",
+        "a": "H0",
+        "b": "H3",
+        "when": {
+          "mod": 2,
+          "equals": 1
+        }
+      }
+    ]
+  },
+  "interventions": [
+    {
+      "id": "disconnect",
+      "mode": "historical",
+      "rule": "grid.sever",
+      "impl": "sever"
+    },
+    {
+      "id": "isolate",
+      "mode": "historical",
+      "rule": "habitat.sever",
+      "impl": "sever"
+    },
+    {
+      "id": "forget",
+      "mode": "historical",
+      "rule": "know.forget",
+      "impl": "forget"
+    },
+    {
+      "id": "quarantine",
+      "mode": "historical",
+      "rule": "know.quarantine",
+      "impl": "quarantine"
+    },
+    {
+      "id": "conflict",
+      "mode": "historical",
+      "rule": "know.conflict",
+      "impl": "conflict"
+    },
+    {
+      "id": "interrupt",
+      "mode": "historical",
+      "rule": "know.interrupt",
+      "impl": "interrupt"
+    },
+    {
+      "id": "seedReport",
+      "mode": "historical",
+      "rule": "know.seedReport",
+      "impl": "seedReport"
+    },
+    {
+      "id": "campaign",
+      "mode": "historical",
+      "rule": "trust.campaign",
+      "impl": "campaign"
+    },
+    {
+      "id": "scarcity",
+      "mode": "historical",
+      "rule": "value.scarcity",
+      "impl": "scarcity"
+    },
+    {
+      "id": "credit",
+      "mode": "historical",
+      "rule": "credit.intervene",
+      "impl": "credit"
+    },
+    {
+      "id": "severExchange",
+      "mode": "historical",
+      "rule": "obligation.sever",
+      "impl": "severExchange"
+    },
+    {
+      "id": "orphanInstitution",
+      "mode": "historical",
+      "rule": "institution.orphan",
+      "impl": "orphanInstitution"
+    }
+  ],
+  "morphogenesis": {
+    "birthCost": 2,
+    "birthThreshold": 2,
+    "maxEntities": 8,
+    "rewireCost": 1,
+    "retirementAge": 6,
+    "period": 4,
+    "newCapacity": 4
+  },
+  "economics": {
+    "supplierType": "relay",
+    "consumerType": "habitat",
+    "relation": "conduit",
+    "peerRelation": "exchange",
+    "stock": "energy",
+    "active": "active",
+    "maintenanceCost": 1,
+    "maintenancePeriod": 8,
+    "minTenure": 8,
+    "improvement": 2,
+    "maxCandidates": 2
+  },
+  "discovery": {
+    "cost": 1,
+    "period": 4,
+    "reach": 2
+  },
+  "epistemic": {
+    "ttl": 12,
+    "grace": 20,
+    "searchCost": 1,
+    "searchReserve": 2,
+    "period": 4,
+    "relayCount": 5,
+    "habitatCount": 5,
+    "maxPeers": 2,
+    "quarantine": 12
+  },
+  "search": false,
+  "adjudication": {
+    "policy": "delivery-cumulative",
+    "receiptLimit": 24
+  },
+  "trust": {
+    "prior": 2,
+    "calibrationLag": 4,
+    "correlationWindow": 4,
+    "campaignPeriod": 4
+  },
+  "inquiry": {
+    "cost": 1,
+    "period": 4,
+    "marginBasisPoints": 2000,
+    "verificationTTL": 8,
+    "budget": 4,
+    "rateCap": 12,
+    "benefit": 400,
+    "failureCost": 200,
+    "delayCost": 30,
+    "discount": 8000,
+    "priorWeight": 3,
+    "delayHorizon": 4,
+    "deliveryValue": 100,
+    "priorDelivery": 2,
+    "shiftRate": 3,
+    "recencyWindow": 8
+  },
+  "labor": {
+    "mode": "credit",
+    "requestCost": 1,
+    "responseCost": 1,
+    "requestTTL": 8,
+    "fee": 2,
+    "latencyPrior": 2,
+    "serviceBenefit": 160,
+    "opportunityCost": 60,
+    "parallelValue": 220,
+    "maxFee": 3,
+    "creditLimit": 4,
+    "offerTTL": 5,
+    "creditUnit": 80
+  },
+  "obligation": {
+    "mode": "retain",
+    "settlementRate": 1
+  },
+  "collective": {
+    "maxPools": 2,
+    "continuityValue": 120,
+    "formationCost": 35,
+    "accessValue": 75,
+    "coverageValue": 85,
+    "riskCost": 90,
+    "membershipCost": 30,
+    "reserveValue": 65,
+    "fundingCost": 20,
+    "representationCost": 45,
+    "assumptionCost": 35,
+    "creditorCost": 70,
+    "reliabilityCost": 10,
+    "exitPeriod": 4
+  },
+  "reciprocity": {
+    "coverageValue": 75,
+    "needValue": 30,
+    "commitmentCost": 15,
+    "poolValue": 80,
+    "adminCost": 25
+  },
+  "temporal": {
+    "window": 8,
+    "hold": 2,
+    "delayCost": 8
+  },
+  "memory": {
+    "window": 8,
+    "returnPeriod": 4,
+    "coverageValue": 75,
+    "needValue": 30,
+    "commitmentCost": 15,
+    "wasteCost": 45
+  },
+  "reliability": {
+    "window": 8,
+    "auditDelay": 2,
+    "priorCorrect": 2,
+    "priorTotal": 3,
+    "priorDemand": 5000,
+    "accessValue": 65,
+    "subsidyValue": 45,
+    "penalty": 100,
+    "privacyValue": 75,
+    "wasteCost": 55
+  },
+  "institutionInquiry": {
+    "window": 8,
+    "delay": 2,
+    "maxSources": 2,
+    "cost": 1,
+    "discloseFloor": 2,
+    "noiseModulo": 5,
+    "missingValue": 180,
+    "highValue": 135,
+    "lowValue": 65,
+    "conflictValue": 15,
+    "costWeight": 2,
+    "ageCost": 8,
+    "repeatCost": 25
+  },
+  "epistemicValue": {
+    "prior": 5000,
+    "reportProbabilities": [
+      3500,
+      6500,
+      8000
+    ],
+    "benefit": 160,
+    "loss": 160,
+    "sensitivity": 7500,
+    "falsePositive": 1000,
+    "oldSensitivity": 6000,
+    "oldFalsePositive": 2000,
+    "response": 7500,
+    "materialValue": 12,
+    "delayValue": 5,
+    "evidenceTTL": 3,
+    "replyDelay": 1,
+    "deadline": 1,
+    "settlementLead": 2,
+    "zeroGivenAbsent": 9800,
+    "zeroGivenPresent": 100,
+    "sourceValue": 3,
+    "sourceCost": 1
+  }
+}
