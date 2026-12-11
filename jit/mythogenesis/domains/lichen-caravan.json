@@ -1,1 +1,197 @@
-{}
+{
+  "schema": "mythogenesis-domain/v0",
+  "id": "lichen-caravan",
+  "version": "1",
+  "implementationSet": "stock-propagation/1",
+  "description": "Mineral springs feed symbiotic colonies; viable spores propagate between colonies only when mineral reserves can support growth.",
+  "types": [
+    {
+      "id": "spring",
+      "attributes": {
+        "mineral": "integer",
+        "yield": "integer",
+        "reservoir": "integer"
+      }
+    },
+    {
+      "id": "colony",
+      "attributes": {
+        "nutrient": "integer",
+        "spores": "integer",
+        "storage": "integer"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "seepage",
+      "roles": [
+        {
+          "name": "spring",
+          "type": "spring"
+        },
+        {
+          "name": "recipient",
+          "type": "colony"
+        }
+      ]
+    },
+    {
+      "id": "symbiosis",
+      "roles": [
+        {
+          "name": "donor",
+          "type": "colony"
+        },
+        {
+          "name": "recipient",
+          "type": "colony"
+        }
+      ]
+    }
+  ],
+  "mechanisms": {
+    "supply": {
+      "sourceType": "spring",
+      "targetType": "colony",
+      "sourceStock": "mineral",
+      "targetStock": "nutrient",
+      "sourceCapacity": "reservoir",
+      "targetCapacity": "storage",
+      "rate": "yield",
+      "relation": "seepage",
+      "lot": 2
+    },
+    "propagation": {
+      "consumerType": "colony",
+      "relation": "symbiosis",
+      "quantity": "spores",
+      "costStock": "nutrient",
+      "cost": 2,
+      "limit": 4
+    },
+    "decay": {
+      "offsetPrefix": "C",
+      "period": 4
+    }
+  },
+  "rules": [
+    {
+      "id": "energize",
+      "impl": "energize",
+      "types": [
+        "spring"
+      ]
+    },
+    {
+      "id": "deliver",
+      "impl": "deliver",
+      "types": [
+        "spring",
+        "colony"
+      ],
+      "relations": [
+        "seepage"
+      ]
+    },
+    {
+      "id": "replicate",
+      "impl": "replicate",
+      "types": [
+        "colony"
+      ],
+      "relations": [
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "decay",
+      "impl": "decay",
+      "types": [
+        "colony"
+      ]
+    },
+    {
+      "id": "sever",
+      "impl": "sever",
+      "types": [
+        "spring",
+        "colony"
+      ],
+      "relations": [
+        "seepage"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "bounds",
+      "impl": "bounds"
+    }
+  ],
+  "phases": [
+    {
+      "id": "energize",
+      "impl": "energize",
+      "rules": [
+        "energize"
+      ]
+    },
+    {
+      "id": "deliver",
+      "impl": "deliver",
+      "after": [
+        "energize"
+      ],
+      "rules": [
+        "deliver"
+      ]
+    },
+    {
+      "id": "replicate",
+      "impl": "replicate",
+      "after": [
+        "deliver"
+      ],
+      "rules": [
+        "replicate"
+      ]
+    },
+    {
+      "id": "decay",
+      "impl": "decay",
+      "after": [
+        "replicate"
+      ],
+      "rules": [
+        "decay"
+      ]
+    }
+  ],
+  "genesis": "network",
+  "genesisTemplate": {
+    "sourcePrefix": "M",
+    "targetPrefix": "C",
+    "sourceCapacity": 20,
+    "sourceRateBase": 4,
+    "sourceRateMod": 5,
+    "targetCountBase": 3,
+    "targetCountMod": 5,
+    "targetCapacityBase": 4,
+    "targetCapacityMod": 3,
+    "initialQuantity": 4
+  },
+  "interventions": [
+    {
+      "id": "dry",
+      "mode": "genesis",
+      "impl": "rate"
+    },
+    {
+      "id": "isolate",
+      "mode": "historical",
+      "rule": "sever",
+      "impl": "outage"
+    }
+  ]
+}
