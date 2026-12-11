@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0025: [epistemic topology](src/epistemic.mjs), [Unmapped Commons](domains/unmapped-commons.json), [evidence](evidence/M0025.json). 12 distinct graphs, 72 validated bundles; post-cut 90 vs 43 surviving links with search; 57 paid failed probes, exact energy accounting, prior audit exact. Next: M0026 — epistemic consequences: expose actor-bounded packets and verify information boundaries; distinguish report chains, conflicting claims and forgetting from physical facts; design matched isolation/information-loss perturbations that genuinely affect decisions without inventing consequences. Preserve deterministic replay, provenance and earlier universes; no frontend or new governance.
+M0026: [actor packets and consequences](src/consequences.mjs), [Discordant Commons](domains/discordant-commons.json), [evidence](evidence/M0026.json). 48 validated bundles, 233 actor packets, 12 matched information perturbations with physical divergence, 12 retained contradictions; prior audit exact. Next: M0027 — epistemic adjudication: make conflicting, source-attributed claims operational in decisions via explicit resolution policies, independently vary forgetting and communication interruption, measure mistaken actions and correction under matched physical states, and expose actor-visible decision receipts without omniscient leakage. Preserve earlier worlds, replay and provenance; no frontend or new governance.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -52,3 +52,5 @@ M0023: `node test/economics.mjs` exercises the matched policy audit; native Node
 M0024: `node test/discovery.mjs` executes the factorial, provenance and energy audit; native Node invocation not verified.
 
 M0025: `node test/epistemic.mjs` exercises matched search and information-loss interventions; native Node invocation not verified.
+
+M0026: `node test/consequences.mjs` exercises actor packets and matched information interventions; native Node invocation not verified.
