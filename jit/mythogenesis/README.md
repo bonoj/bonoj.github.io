@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0029: [endogenous trust](src/trust.mjs), [Credence Commons](domains/credence-commons.json), [evidence](evidence/M0029.json). 108 validated bundles, 2,030 calibration checks, 235 actor packets, frozen-prior ablation; adaptive trust underperforms lineage connectivity, prior audit exact. Next: M0030 — epistemic restraint and active verification: make abstention and verification explicit consequential actions with bounded costs; separate confidence in claim truth from predicted current availability, compare selective-feedback calibration against an independent bounded verification mechanism, and test whether decision quality improves without collapsing useful connectivity. Preserve actor-bounded receipts, deterministic histories and prior specimens; no frontend or new governance.
+M0030: [epistemic restraint](src/inquiry.mjs), [Inquiry Commons](domains/inquiry-commons.json), [evidence](evidence/M0030.json). 180 validated bundles, 2,756 checks, 442 actor packets, exact energy accounting; verification improves connectivity and reduces mistakes, learning ablation shows no incremental campaign benefit. Next: M0031 — epistemic agency: generalize inquiry as a composable bounded action policy, introduce actor-local inquiry budgets and explicit opportunity costs, compare targeted uncertainty reduction against rotating sampling and no inquiry under matched resource scarcity; persist abstention, investigation and commitment as distinct actor-visible decision receipts. Preserve prior worlds, deterministic histories and headless boundary.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -60,3 +60,5 @@ M0027: `node test/adjudication.mjs` exercises competing policies and decision re
 M0028: `node test/lineage.mjs` exercises root-aware voting and matched misinformation; native Node invocation not verified.
 
 M0029: `node test/trust.mjs` exercises predictive calibration, persistent false-report campaigns and frozen-prior comparison; native Node invocation not verified.
+
+M0030: `node test/inquiry.mjs` exercises five policy arms; native Node invocation not verified. Executed evidence split into three segments and consolidated.
