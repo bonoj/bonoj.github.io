@@ -1,1 +1,20 @@
-// staging
+import {bindUniverse} from "../src/substrate.mjs";
+import {epistemicRegistry} from "../src/epistemic.mjs";
+import {readFileSync} from "node:fs";
+export function epistemicAudit(bindUniverse,epistemicRegistry,manifest){
+ const copy=x=>JSON.parse(JSON.stringify(x)),assert=(v,m)=>{if(!v)throw Error(m)},build=m=>bindUniverse(m,epistemicRegistry(m)),results=[];
+ const metrics=w=>{const total=s=>Object.values(s.entities).reduce((n,e)=>n+e.attrs.energy,0);let generated=0,spent=0,failed=0,probe=0,connections=0,stale=0,reports=0,forgotten=0;for(const e of w.events){if(e.rule.endsWith(".energize")){const x=e.effects.find(x=>x.op==="set"&&x.key==="energy"),b=e.reads.find(v=>v.key==="attr:"+x.entity+":energy");generated+=x.value-b.value;}else if(e.rule.endsWith(".replicate"))spent++;else if(e.rule==="morph.spawn")spent+=manifest.morphogenesis.birthCost;else if(e.rule==="economy.maintain"||e.rule==="know.probe"||e.rule==="know.connect"){spent+=e.decision.cost;if(e.rule==="know.probe"){probe++;failed+=+(e.decision.status==="failed");}if(e.rule==="know.connect"){connections+=+(e.decision.status==="connected");stale+=+(e.decision.status==="stale");}}else if(e.rule==="know.report")reports++;else if(e.rule==="know.forget")forgotten+=e.effects.filter(x=>x.op==="knowledge").length;}
+ assert(total(w.genesis)+generated-spent===total(w.snapshot),"energy");
+ const links=Object.values(w.snapshot.relations).filter(r=>r.type==="conduit");return {links:links.length,active:Object.values(w.snapshot.entities).filter(e=>e.type==="habitat"&&e.attrs.active).length,propagation:w.events.filter(e=>e.rule==="habitat.replicate").length,probe,failed,connections,stale,reports,forgotten,generated,spent,retained:total(w.snapshot)};};
+ const seen=new Set();
+ for(let seed=100;seed<112;seed++){const row={seed};for(const search of [false,true]){const m=copy(manifest);m.search=search;const c=build(m),cfg={seed,ticks:36},w=c.generate(cfg),edge=Object.values(w.genesis.relations).find(r=>r.type==="conduit"&&r.b==="H1"),cut=c.branch(w,{mode:"historical",action:"isolate",tick:2,a:edge.a,b:"H1"}),loss=c.branch(w,{mode:"historical",action:"forget",tick:5,a:"H1"});
+  assert(c.canon(w)===c.canon(c.generate(cfg))&&[w,cut,loss].every(x=>c.validate(x).ok),"repeat/replay");for(const [b,t] of [[cut,2],[loss,5]])assert(c.canon(w.events.filter(e=>e.tick<=t))===c.canon(b.events.slice(0,w.events.filter(e=>e.tick<=t).length)),"prefix");
+  const topology=c.canon(Object.values(w.genesis.relations).map(r=>r.id).sort());if(!search){seen.add(topology);row.topology=topology;}else assert(row.topology===topology,"matched graph");
+  for(const b of [w,cut,loss]){const map=new Map(b.events.map(e=>[e.id,e]));for(const e of b.events.filter(e=>e.rule==="know.connect"))assert(e.causes.some(id=>["know.observe","know.report","know.probe","know.connect"].includes(map.get(id)?.rule)),"knowledge ancestry");for(const e of b.events.filter(e=>e.rule==="know.probe"&&e.decision.status==="failed"))assert(e.decision.cost===m.epistemic.searchCost&&e.effects.some(x=>x.op==="set"&&x.entity==="G0"),"charged failure");}
+  const forget=loss.events.find(e=>e.rule==="know.forget");assert(forget&&forget.effects.every(x=>x.op==="knowledge"),"loss only knowledge");assert(c.verifyPacket(cut,c.packet(cut,{id:"H1",limit:8})).ok,"packet");row[search?"search":"noSearch"]={base:metrics(w),cut:metrics(cut),loss:metrics(loss),digest:w.digest,cutDigest:cut.digest,lossDigest:loss.digest};
+ }results.push(row);}
+ assert(seen.size===12,"distinct topology");
+ const invalid=[];for(const [label,mutate] of [["zero cost",m=>m.epistemic.searchCost=0],["impossible reserve",m=>m.epistemic.searchReserve=0],["oversize ensemble",m=>m.epistemic.relayCount=30]]){const m=copy(manifest);mutate(m);let rejected=false;try{build(m)}catch{rejected=true}assert(rejected,label);invalid.push(label);}
+ const c=build(manifest),w=c.generate({seed:100,ticks:36});return {results,invalid,distinctTopologies:seen.size,example:w.events.find(e=>e.rule==="know.probe"&&e.decision.status==="failed")??null};
+}
+if(typeof process!=="undefined"&&process.argv[1]?.endsWith("epistemic.mjs"))console.log(JSON.stringify(epistemicAudit(bindUniverse,epistemicRegistry,JSON.parse(readFileSync(new URL("../domains/unmapped-commons.json",import.meta.url),"utf8"))),null,2));
