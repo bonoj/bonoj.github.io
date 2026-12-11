@@ -1,1 +1,2536 @@
-{}
+{
+  "turn": "M0028",
+  "utc": "2026-12-11T02:22:08.198Z",
+  "identities": {
+    "src/substrate.mjs": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "src/mechanisms.mjs": "ff9526ec20978decaac598d78ea37b9953c6f9e4",
+    "src/graph.mjs": "c9ad5fef16e2cd1032bea91167a6aaa6e01d714e",
+    "src/morphogenesis.mjs": "5f2500ed3836f88910e6c4e0af1745c144dfd9e6",
+    "src/relationship-policy.mjs": "73469c4ead5d692f1aeb34487694fa01d739fac4",
+    "src/epistemic.mjs": "17780446e7a491f6a465b581f63cd46a7c883dfd",
+    "src/consequences.mjs": "959e84d39f1c2f1558d67dfed4f9f41007243254",
+    "src/adjudication.mjs": "99c6b58e96c43a7cacc46be6db4782b205e56ce5",
+    "src/lineage.mjs": "b22bf52ff0d320a1ba2200a3183780f594be4696",
+    "domains/echo-commons.json": "ee70f0ebab2ca33a444f500e2e35f9db1b990591",
+    "test/lineage.mjs": "66b36cc118f7ddaa17f3dba514f7f8a1535e5eda"
+  },
+  "legacyAdjudicationAuditExact": 36,
+  "results": [
+    {
+      "policy": "vote",
+      "seed": 400,
+      "status": "unavailable",
+      "cut": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 11,
+        "propagation": 35,
+        "echoes": 286,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 5,
+        "mistaken": 13,
+        "connected": 12,
+        "propagation": 35,
+        "echoes": 286,
+        "injectedEchoes": 5,
+        "injectedDecisions": 0
+      },
+      "digest": "22790614",
+      "cutDigest": "bf3b6b52",
+      "injectedDigest": "0417f6ab",
+      "physicalDiverged": true
+    },
+    {
+      "policy": "vote",
+      "seed": 401,
+      "status": "known",
+      "cut": {
+        "links": 0,
+        "mistaken": 6,
+        "connected": 3,
+        "propagation": 13,
+        "echoes": 83,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 0,
+        "mistaken": 6,
+        "connected": 3,
+        "propagation": 13,
+        "echoes": 88,
+        "injectedEchoes": 5,
+        "injectedDecisions": 0
+      },
+      "digest": "e1c869a6",
+      "cutDigest": "059796eb",
+      "injectedDigest": "de0dca30",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 402,
+      "status": "unavailable",
+      "cut": {
+        "links": 3,
+        "mistaken": 9,
+        "connected": 6,
+        "propagation": 30,
+        "echoes": 165,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 3,
+        "mistaken": 9,
+        "connected": 6,
+        "propagation": 30,
+        "echoes": 168,
+        "injectedEchoes": 3,
+        "injectedDecisions": 0
+      },
+      "digest": "9be8b5de",
+      "cutDigest": "d8379183",
+      "injectedDigest": "16b3f6e1",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 403,
+      "status": "known",
+      "cut": {
+        "links": 6,
+        "mistaken": 16,
+        "connected": 13,
+        "propagation": 38,
+        "echoes": 233,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 6,
+        "mistaken": 16,
+        "connected": 13,
+        "propagation": 38,
+        "echoes": 236,
+        "injectedEchoes": 3,
+        "injectedDecisions": 0
+      },
+      "digest": "224b8693",
+      "cutDigest": "4e26a618",
+      "injectedDigest": "7993f81f",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 404,
+      "status": "unavailable",
+      "cut": {
+        "links": 4,
+        "mistaken": 7,
+        "connected": 10,
+        "propagation": 45,
+        "echoes": 204,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 4,
+        "mistaken": 7,
+        "connected": 10,
+        "propagation": 45,
+        "echoes": 206,
+        "injectedEchoes": 2,
+        "injectedDecisions": 0
+      },
+      "digest": "985ec81a",
+      "cutDigest": "c0904a5d",
+      "injectedDigest": "89e0dc9e",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 405,
+      "status": "known",
+      "cut": {
+        "links": 0,
+        "mistaken": 5,
+        "connected": 3,
+        "propagation": 16,
+        "echoes": 76,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 3,
+        "propagation": 16,
+        "echoes": 88,
+        "injectedEchoes": 4,
+        "injectedDecisions": 3
+      },
+      "digest": "0b66954b",
+      "cutDigest": "b43ffafc",
+      "injectedDigest": "3ac7691c",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 406,
+      "status": "known",
+      "cut": {
+        "links": 5,
+        "mistaken": 0,
+        "connected": 5,
+        "propagation": 15,
+        "echoes": 163,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 5,
+        "mistaken": 1,
+        "connected": 5,
+        "propagation": 15,
+        "echoes": 168,
+        "injectedEchoes": 5,
+        "injectedDecisions": 1
+      },
+      "digest": "a0832861",
+      "cutDigest": "04953528",
+      "injectedDigest": "ed97f031",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 407,
+      "status": "unavailable",
+      "cut": {
+        "links": 0,
+        "mistaken": 6,
+        "connected": 4,
+        "propagation": 12,
+        "echoes": 108,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 0,
+        "mistaken": 6,
+        "connected": 4,
+        "propagation": 12,
+        "echoes": 113,
+        "injectedEchoes": 5,
+        "injectedDecisions": 0
+      },
+      "digest": "218d260e",
+      "cutDigest": "bafe44a4",
+      "injectedDigest": "1261070d",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 408,
+      "status": "unavailable",
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 6,
+        "echoes": 28,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 6,
+        "echoes": 35,
+        "injectedEchoes": 7,
+        "injectedDecisions": 0
+      },
+      "digest": "649b5485",
+      "cutDigest": "55a83806",
+      "injectedDigest": "184218ef",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 409,
+      "status": "known",
+      "cut": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 10,
+        "propagation": 24,
+        "echoes": 220,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 7,
+        "mistaken": 6,
+        "connected": 10,
+        "propagation": 24,
+        "echoes": 224,
+        "injectedEchoes": 4,
+        "injectedDecisions": 0
+      },
+      "digest": "7ea8c6af",
+      "cutDigest": "215f509a",
+      "injectedDigest": "24e82289",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 410,
+      "status": "known",
+      "cut": {
+        "links": 0,
+        "mistaken": 10,
+        "connected": 6,
+        "propagation": 28,
+        "echoes": 104,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 0,
+        "mistaken": 8,
+        "connected": 6,
+        "propagation": 28,
+        "echoes": 105,
+        "injectedEchoes": 3,
+        "injectedDecisions": 1
+      },
+      "digest": "3b71f2ae",
+      "cutDigest": "a9b2b610",
+      "injectedDigest": "6a2d3a35",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "vote",
+      "seed": 411,
+      "status": "known",
+      "cut": {
+        "links": 4,
+        "mistaken": 4,
+        "connected": 8,
+        "propagation": 27,
+        "echoes": 132,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 4,
+        "mistaken": 4,
+        "connected": 8,
+        "propagation": 27,
+        "echoes": 133,
+        "injectedEchoes": 1,
+        "injectedDecisions": 0
+      },
+      "digest": "aae4b162",
+      "cutDigest": "2d9c7f1c",
+      "injectedDigest": "88b8c1bd",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 400,
+      "status": "unavailable",
+      "cut": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 8,
+        "propagation": 35,
+        "echoes": 285,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 8,
+        "mistaken": 5,
+        "connected": 8,
+        "propagation": 35,
+        "echoes": 289,
+        "injectedEchoes": 5,
+        "injectedDecisions": 0
+      },
+      "digest": "55fabef5",
+      "cutDigest": "b608fe2f",
+      "injectedDigest": "68840d42",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 401,
+      "status": "known",
+      "cut": {
+        "links": 5,
+        "mistaken": 10,
+        "connected": 12,
+        "propagation": 9,
+        "echoes": 146,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 5,
+        "mistaken": 10,
+        "connected": 12,
+        "propagation": 9,
+        "echoes": 151,
+        "injectedEchoes": 5,
+        "injectedDecisions": 0
+      },
+      "digest": "eba42975",
+      "cutDigest": "1ce484b8",
+      "injectedDigest": "71f135d0",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 402,
+      "status": "unavailable",
+      "cut": {
+        "links": 6,
+        "mistaken": 7,
+        "connected": 13,
+        "propagation": 22,
+        "echoes": 193,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 6,
+        "mistaken": 7,
+        "connected": 13,
+        "propagation": 22,
+        "echoes": 196,
+        "injectedEchoes": 3,
+        "injectedDecisions": 0
+      },
+      "digest": "ebe9a9df",
+      "cutDigest": "acaba1e0",
+      "injectedDigest": "c74da574",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 403,
+      "status": "known",
+      "cut": {
+        "links": 7,
+        "mistaken": 12,
+        "connected": 7,
+        "propagation": 36,
+        "echoes": 240,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 7,
+        "mistaken": 12,
+        "connected": 7,
+        "propagation": 36,
+        "echoes": 243,
+        "injectedEchoes": 3,
+        "injectedDecisions": 0
+      },
+      "digest": "30027254",
+      "cutDigest": "141e1cd8",
+      "injectedDigest": "31aabe24",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 404,
+      "status": "unavailable",
+      "cut": {
+        "links": 6,
+        "mistaken": 17,
+        "connected": 18,
+        "propagation": 49,
+        "echoes": 197,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 6,
+        "mistaken": 17,
+        "connected": 18,
+        "propagation": 49,
+        "echoes": 199,
+        "injectedEchoes": 2,
+        "injectedDecisions": 0
+      },
+      "digest": "6aedf3b6",
+      "cutDigest": "18459352",
+      "injectedDigest": "4cf632aa",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 405,
+      "status": "known",
+      "cut": {
+        "links": 4,
+        "mistaken": 0,
+        "connected": 2,
+        "propagation": 19,
+        "echoes": 98,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 4,
+        "mistaken": 3,
+        "connected": 2,
+        "propagation": 19,
+        "echoes": 108,
+        "injectedEchoes": 4,
+        "injectedDecisions": 3
+      },
+      "digest": "59d67b30",
+      "cutDigest": "4e97eed8",
+      "injectedDigest": "62d7e450",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 406,
+      "status": "known",
+      "cut": {
+        "links": 0,
+        "mistaken": 3,
+        "connected": 4,
+        "propagation": 16,
+        "echoes": 165,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 0,
+        "mistaken": 4,
+        "connected": 4,
+        "propagation": 16,
+        "echoes": 171,
+        "injectedEchoes": 5,
+        "injectedDecisions": 1
+      },
+      "digest": "3f9e2703",
+      "cutDigest": "7f7126b8",
+      "injectedDigest": "96d8e46b",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 407,
+      "status": "unavailable",
+      "cut": {
+        "links": 6,
+        "mistaken": 6,
+        "connected": 11,
+        "propagation": 13,
+        "echoes": 176,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 6,
+        "mistaken": 6,
+        "connected": 11,
+        "propagation": 13,
+        "echoes": 181,
+        "injectedEchoes": 5,
+        "injectedDecisions": 0
+      },
+      "digest": "42bc4f57",
+      "cutDigest": "0d30e5c3",
+      "injectedDigest": "fb25247c",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 408,
+      "status": "unavailable",
+      "cut": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 6,
+        "echoes": 28,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 0,
+        "mistaken": 0,
+        "connected": 0,
+        "propagation": 6,
+        "echoes": 35,
+        "injectedEchoes": 7,
+        "injectedDecisions": 0
+      },
+      "digest": "d6fb7060",
+      "cutDigest": "bf9bbc43",
+      "injectedDigest": "468cb289",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 409,
+      "status": "known",
+      "cut": {
+        "links": 7,
+        "mistaken": 1,
+        "connected": 9,
+        "propagation": 20,
+        "echoes": 227,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 7,
+        "mistaken": 1,
+        "connected": 9,
+        "propagation": 20,
+        "echoes": 231,
+        "injectedEchoes": 4,
+        "injectedDecisions": 0
+      },
+      "digest": "867a6a73",
+      "cutDigest": "9183dac1",
+      "injectedDigest": "76485ffd",
+      "physicalDiverged": false
+    },
+    {
+      "policy": "lineage",
+      "seed": 410,
+      "status": "known",
+      "cut": {
+        "links": 5,
+        "mistaken": 7,
+        "connected": 3,
+        "propagation": 37,
+        "echoes": 130,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 2,
+        "mistaken": 14,
+        "connected": 13,
+        "propagation": 26,
+        "echoes": 164,
+        "injectedEchoes": 2,
+        "injectedDecisions": 2
+      },
+      "digest": "dc2cc09f",
+      "cutDigest": "79e9a846",
+      "injectedDigest": "7dfdf49d",
+      "physicalDiverged": true
+    },
+    {
+      "policy": "lineage",
+      "seed": 411,
+      "status": "known",
+      "cut": {
+        "links": 3,
+        "mistaken": 6,
+        "connected": 9,
+        "propagation": 31,
+        "echoes": 149,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 3,
+        "mistaken": 6,
+        "connected": 9,
+        "propagation": 31,
+        "echoes": 150,
+        "injectedEchoes": 1,
+        "injectedDecisions": 0
+      },
+      "digest": "1d8df2a1",
+      "cutDigest": "987c7559",
+      "injectedDigest": "196a5b86",
+      "physicalDiverged": false
+    }
+  ],
+  "sums": {
+    "vote": {
+      "cut": {
+        "links": 37,
+        "mistaken": 74,
+        "connected": 79,
+        "propagation": 289,
+        "echoes": 1802,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 34,
+        "mistaken": 84,
+        "connected": 80,
+        "propagation": 289,
+        "echoes": 1850,
+        "injectedEchoes": 47,
+        "injectedDecisions": 5
+      },
+      "diverged": 1
+    },
+    "lineage": {
+      "cut": {
+        "links": 57,
+        "mistaken": 74,
+        "connected": 96,
+        "propagation": 293,
+        "echoes": 2034,
+        "injectedEchoes": 0,
+        "injectedDecisions": 0
+      },
+      "injected": {
+        "links": 54,
+        "mistaken": 85,
+        "connected": 106,
+        "propagation": 282,
+        "echoes": 2118,
+        "injectedEchoes": 46,
+        "injectedDecisions": 6
+      },
+      "diverged": 1
+    }
+  },
+  "packets": 159,
+  "echoes": 12380,
+  "control": {
+    "vote": {
+      "policy": "vote",
+      "options": [
+        {
+          "supplier": "R4",
+          "status": "known",
+          "observed": 3,
+          "support": 2,
+          "opposition": 1,
+          "accounts": [
+            "E1:H1",
+            "E2:H1",
+            "E3:H1"
+          ],
+          "roots": [
+            "E0",
+            "E3"
+          ]
+        }
+      ],
+      "selected": "R4"
+    },
+    "lineage": {
+      "policy": "lineage",
+      "options": [
+        {
+          "supplier": "R4",
+          "status": "uncertain",
+          "observed": 3,
+          "support": 1,
+          "opposition": 1,
+          "accounts": [
+            "E2:H1",
+            "E3:H1"
+          ],
+          "roots": [
+            "E0",
+            "E3"
+          ]
+        }
+      ],
+      "selected": null
+    }
+  },
+  "example": {
+    "schema": "mythogenesis-actor/v0",
+    "actor": "H0",
+    "tick": 36,
+    "attributes": {
+      "energy": {
+        "value": 4,
+        "origin": "E84"
+      },
+      "capacity": {
+        "value": 4,
+        "origin": "genesis"
+      },
+      "cultures": {
+        "value": 0,
+        "origin": "E237"
+      },
+      "active": {
+        "value": 1,
+        "origin": "genesis"
+      }
+    },
+    "links": [
+      {
+        "relation": {
+          "id": "exchange:H0:H1",
+          "type": "exchange",
+          "a": "H0",
+          "b": "H1",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      },
+      {
+        "relation": {
+          "id": "exchange:H0:H2",
+          "type": "exchange",
+          "a": "H0",
+          "b": "H2",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      },
+      {
+        "relation": {
+          "id": "exchange:H0:H3",
+          "type": "exchange",
+          "a": "H0",
+          "b": "H3",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      },
+      {
+        "relation": {
+          "id": "exchange:H0:H4",
+          "type": "exchange",
+          "a": "H0",
+          "b": "H4",
+          "value": 1,
+          "since": 0
+        },
+        "origin": "genesis"
+      },
+      {
+        "relation": {
+          "id": "conduit:R3:H0",
+          "type": "conduit",
+          "a": "R3",
+          "b": "H0",
+          "value": 1,
+          "since": 28
+        },
+        "origin": "E748"
+      }
+    ],
+    "claims": [
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "contact",
+          "source": "R2",
+          "observed": 24,
+          "learned": 24,
+          "status": "unavailable"
+        },
+        "origin": "E662"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "direct",
+          "observed": 36,
+          "learned": 36,
+          "source": "R3",
+          "status": "known"
+        },
+        "origin": "E872"
+      }
+    ],
+    "reports": [
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R4",
+          "kind": "injected",
+          "source": "H0",
+          "observed": 3,
+          "learned": 3,
+          "status": "unavailable",
+          "root": "E67",
+          "path": [
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E67"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 4,
+          "learned": 4,
+          "source": "R2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E90",
+          "path": [
+            "H0"
+          ]
+        },
+        "origin": "E90"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 4,
+          "learned": 4,
+          "source": "H2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E91",
+          "path": [
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E94"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 4,
+          "learned": 4,
+          "source": "H3",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E92",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E95"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 4,
+          "learned": 4,
+          "source": "H4",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E93",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E96"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 8,
+          "learned": 8,
+          "source": "R2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E190",
+          "path": [
+            "H0"
+          ]
+        },
+        "origin": "E190"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 4,
+          "learned": 8,
+          "source": "H1",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E91",
+          "path": [
+            "H2",
+            "H1",
+            "H0"
+          ]
+        },
+        "origin": "E194"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 8,
+          "learned": 8,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E191",
+          "path": [
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E195"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 4,
+          "learned": 8,
+          "source": "H2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E92",
+          "path": [
+            "H3",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E196"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 8,
+          "learned": 8,
+          "source": "H3",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E192",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E197"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 4,
+          "learned": 8,
+          "source": "H3",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E91",
+          "path": [
+            "H2",
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E198"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 8,
+          "learned": 8,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E193",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E199"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 4,
+          "learned": 8,
+          "source": "H4",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E91",
+          "path": [
+            "H2",
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E200"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "contact",
+          "source": "R3",
+          "observed": 8,
+          "learned": 8,
+          "status": "known",
+          "root": "E221",
+          "path": [
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E221"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "direct",
+          "observed": 12,
+          "learned": 12,
+          "source": "R3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E287",
+          "path": [
+            "H0"
+          ]
+        },
+        "origin": "E287"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 8,
+          "learned": 12,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false,
+          "root": "E191",
+          "path": [
+            "H2",
+            "H1",
+            "H0"
+          ]
+        },
+        "origin": "E291"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 12,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E288",
+          "path": [
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E292"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 8,
+          "learned": 12,
+          "source": "H2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E192",
+          "path": [
+            "H3",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E293"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 12,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E289",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E294"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 8,
+          "learned": 12,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E191",
+          "path": [
+            "H2",
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E295"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 12,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E290",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E296"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 8,
+          "learned": 12,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E191",
+          "path": [
+            "H2",
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E297"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "direct",
+          "observed": 16,
+          "learned": 16,
+          "source": "R3",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E414",
+          "path": [
+            "H0"
+          ]
+        },
+        "origin": "E414"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 16,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false,
+          "root": "E288",
+          "path": [
+            "H2",
+            "H1",
+            "H0"
+          ]
+        },
+        "origin": "E418"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "source": "H1",
+          "observed": 12,
+          "learned": 16,
+          "status": "known",
+          "root": "E317",
+          "path": [
+            "H1",
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E419"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 16,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E289",
+          "path": [
+            "H3",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E420"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 16,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E290",
+          "path": [
+            "H4",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E421"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 16,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E415",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E422"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 16,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E288",
+          "path": [
+            "H2",
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E423"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 16,
+          "source": "H4",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E416",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E424"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 16,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E288",
+          "path": [
+            "H2",
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E425"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "contact",
+          "source": "R2",
+          "observed": 16,
+          "learned": 16,
+          "status": "known",
+          "root": "E453",
+          "path": [
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E453"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "direct",
+          "observed": 20,
+          "learned": 20,
+          "source": "R2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E515",
+          "path": [
+            "H0"
+          ]
+        },
+        "origin": "E515"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "source": "H1",
+          "observed": 16,
+          "learned": 20,
+          "status": "unavailable",
+          "root": "E454",
+          "path": [
+            "H1",
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E519"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 12,
+          "learned": 20,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false,
+          "root": "E289",
+          "path": [
+            "H3",
+            "H2",
+            "H1",
+            "H0"
+          ]
+        },
+        "origin": "E520"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 20,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E415",
+          "path": [
+            "H3",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E521"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 20,
+          "source": "H2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E416",
+          "path": [
+            "H4",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E522"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 20,
+          "learned": 20,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E516",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E523"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 20,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E417",
+          "path": [
+            "H6",
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E524"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 20,
+          "learned": 20,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E517",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E525"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R1",
+          "kind": "reported",
+          "source": "H4",
+          "observed": 16,
+          "learned": 20,
+          "status": "unavailable",
+          "root": "E457",
+          "path": [
+            "H4",
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E526"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "source": "H1",
+          "observed": 20,
+          "learned": 24,
+          "status": "known",
+          "root": "E555",
+          "path": [
+            "H1",
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E625"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 24,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false,
+          "root": "E415",
+          "path": [
+            "H3",
+            "H2",
+            "H1",
+            "H0"
+          ]
+        },
+        "origin": "E626"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 20,
+          "learned": 24,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E516",
+          "path": [
+            "H3",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E627"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 20,
+          "learned": 24,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E517",
+          "path": [
+            "H4",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E628"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 24,
+          "source": "H3",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E622",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E629"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 20,
+          "learned": 24,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E518",
+          "path": [
+            "H6",
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E630"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 24,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E623",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E631"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 16,
+          "learned": 24,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E415",
+          "path": [
+            "H3",
+            "H2",
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E632"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "contact",
+          "source": "R2",
+          "observed": 24,
+          "learned": 24,
+          "status": "unavailable",
+          "root": "E662",
+          "path": [
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E662"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "source": "H1",
+          "observed": 24,
+          "learned": 28,
+          "status": "unavailable",
+          "root": "E663",
+          "path": [
+            "H1",
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E712"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 20,
+          "learned": 28,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false,
+          "root": "E516",
+          "path": [
+            "H3",
+            "H2",
+            "H1",
+            "H0"
+          ]
+        },
+        "origin": "E713"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 28,
+          "source": "H2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E622",
+          "path": [
+            "H3",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E714"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 28,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E623",
+          "path": [
+            "H4",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E715"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 28,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E709",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E716"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "source": "H3",
+          "observed": 24,
+          "learned": 28,
+          "status": "known",
+          "root": "E665",
+          "path": [
+            "H3",
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E717"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 28,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E710",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E718"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 28,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E624",
+          "path": [
+            "H7",
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E719"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "contact",
+          "source": "R3",
+          "observed": 28,
+          "learned": 28,
+          "status": "known",
+          "root": "E748",
+          "path": [
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E748"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "direct",
+          "observed": 32,
+          "learned": 32,
+          "source": "R3",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E799",
+          "path": [
+            "H0"
+          ]
+        },
+        "origin": "E799"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "source": "H1",
+          "observed": 28,
+          "learned": 32,
+          "status": "known",
+          "root": "E749",
+          "path": [
+            "H1",
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E803"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R2",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 32,
+          "source": "H1",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E622",
+          "path": [
+            "H3",
+            "H2",
+            "H1",
+            "H0"
+          ]
+        },
+        "origin": "E804"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 32,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E709",
+          "path": [
+            "H3",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E805"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 32,
+          "source": "H2",
+          "status": "known",
+          "forgotten": false,
+          "root": "E710",
+          "path": [
+            "H4",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E806"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 32,
+          "source": "H3",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E800",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E807"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 24,
+          "learned": 32,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E623",
+          "path": [
+            "H4",
+            "H2",
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E808"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 32,
+          "source": "H4",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E801",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E809"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 32,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E711",
+          "path": [
+            "H7",
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E810"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "direct",
+          "observed": 36,
+          "learned": 36,
+          "source": "R3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E872",
+          "path": [
+            "H0"
+          ]
+        },
+        "origin": "E872"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "source": "H1",
+          "observed": 32,
+          "learned": 36,
+          "status": "unavailable",
+          "root": "E840",
+          "path": [
+            "H1",
+            "H0"
+          ],
+          "forgotten": false
+        },
+        "origin": "E876"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 36,
+          "source": "H1",
+          "status": "known",
+          "forgotten": false,
+          "root": "E709",
+          "path": [
+            "H3",
+            "H2",
+            "H1",
+            "H0"
+          ]
+        },
+        "origin": "E877"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 36,
+          "source": "H2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E800",
+          "path": [
+            "H3",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E878"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 36,
+          "source": "H2",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E801",
+          "path": [
+            "H4",
+            "H2",
+            "H0"
+          ]
+        },
+        "origin": "E879"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 36,
+          "learned": 36,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E873",
+          "path": [
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E880"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 28,
+          "learned": 36,
+          "source": "H3",
+          "status": "known",
+          "forgotten": false,
+          "root": "E710",
+          "path": [
+            "H4",
+            "H2",
+            "H3",
+            "H0"
+          ]
+        },
+        "origin": "E881"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 36,
+          "learned": 36,
+          "source": "H4",
+          "status": "known",
+          "forgotten": false,
+          "root": "E874",
+          "path": [
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E882"
+      },
+      {
+        "claim": {
+          "holder": "H0",
+          "supplier": "R3",
+          "kind": "reported",
+          "observed": 32,
+          "learned": 36,
+          "source": "H4",
+          "status": "unavailable",
+          "forgotten": false,
+          "root": "E802",
+          "path": [
+            "H7",
+            "H4",
+            "H0"
+          ]
+        },
+        "origin": "E883"
+      }
+    ],
+    "interpretation": "Claims and reports are not physical facts. Origins identify ledger events but do not grant access to their raw contents.",
+    "receiptLimit": 24,
+    "receipts": [
+      {
+        "receipt": {
+          "actor": "H0",
+          "tick": 8,
+          "policy": "vote",
+          "options": [
+            {
+              "supplier": "R1",
+              "status": "unavailable",
+              "observed": 8,
+              "support": 1,
+              "opposition": 3,
+              "accounts": [
+                "E194:H0",
+                "E195:H0",
+                "E198:H0",
+                "E200:H0"
+              ],
+              "roots": [
+                "E191",
+                "E91"
+              ]
+            },
+            {
+              "supplier": "R3",
+              "status": "known",
+              "observed": 8,
+              "support": 1,
+              "opposition": 0,
+              "accounts": [
+                "E199:H0"
+              ],
+              "roots": [
+                "E193"
+              ]
+            },
+            {
+              "supplier": "R4",
+              "status": "unavailable",
+              "observed": 3,
+              "support": 0,
+              "opposition": 1,
+              "accounts": [
+                "E67:H0"
+              ],
+              "roots": [
+                "E67"
+              ]
+            }
+          ],
+          "selected": "R3",
+          "outcome": "connected"
+        },
+        "origin": "E221"
+      },
+      {
+        "receipt": {
+          "actor": "H0",
+          "tick": 16,
+          "policy": "vote",
+          "options": [
+            {
+              "supplier": "R2",
+              "status": "known",
+              "observed": 16,
+              "support": 2,
+              "opposition": 1,
+              "accounts": [
+                "E190:H0",
+                "E420:H0",
+                "E422:H0"
+              ],
+              "roots": [
+                "E190",
+                "E289",
+                "E415"
+              ]
+            },
+            {
+              "supplier": "R1",
+              "status": "known",
+              "observed": 12,
+              "support": 4,
+              "opposition": 0,
+              "accounts": [
+                "E292:H0",
+                "E419:H0",
+                "E423:H0",
+                "E425:H0"
+              ],
+              "roots": [
+                "E288",
+                "E317"
+              ]
+            }
+          ],
+          "selected": "R2",
+          "outcome": "connected"
+        },
+        "origin": "E453"
+      },
+      {
+        "receipt": {
+          "actor": "H0",
+          "tick": 24,
+          "policy": "vote",
+          "options": [
+            {
+              "supplier": "R2",
+              "status": "known",
+              "observed": 24,
+              "support": 4,
+              "opposition": 1,
+              "accounts": [
+                "E515:H0",
+                "E625:H0",
+                "E627:H0",
+                "E629:H0",
+                "E632:H0"
+              ],
+              "roots": [
+                "E415",
+                "E515",
+                "E516",
+                "E555",
+                "E622"
+              ]
+            },
+            {
+              "supplier": "R3",
+              "status": "known",
+              "observed": 24,
+              "support": 2,
+              "opposition": 1,
+              "accounts": [
+                "E414:H0",
+                "E628:H0",
+                "E631:H0"
+              ],
+              "roots": [
+                "E414",
+                "E517",
+                "E623"
+              ]
+            },
+            {
+              "supplier": "R1",
+              "status": "uncertain",
+              "observed": 16,
+              "support": 2,
+              "opposition": 2,
+              "accounts": [
+                "E292:H0",
+                "E423:H0",
+                "E519:H0",
+                "E526:H0"
+              ],
+              "roots": [
+                "E288",
+                "E454",
+                "E457"
+              ]
+            }
+          ],
+          "selected": "R2",
+          "outcome": "mistaken"
+        },
+        "origin": "E662"
+      },
+      {
+        "receipt": {
+          "actor": "H0",
+          "tick": 28,
+          "policy": "vote",
+          "options": [
+            {
+              "supplier": "R3",
+              "status": "known",
+              "observed": 28,
+              "support": 3,
+              "opposition": 1,
+              "accounts": [
+                "E414:H0",
+                "E715:H0",
+                "E716:H0",
+                "E718:H0"
+              ],
+              "roots": [
+                "E414",
+                "E623",
+                "E709",
+                "E710"
+              ]
+            },
+            {
+              "supplier": "R2",
+              "status": "unavailable",
+              "observed": 24,
+              "support": 1,
+              "opposition": 4,
+              "accounts": [
+                "E629:H0",
+                "E632:H0",
+                "E662:H0",
+                "E712:H0",
+                "E714:H0"
+              ],
+              "roots": [
+                "E415",
+                "E622",
+                "E662",
+                "E663"
+              ]
+            },
+            {
+              "supplier": "R1",
+              "status": "unavailable",
+              "observed": 16,
+              "support": 0,
+              "opposition": 2,
+              "accounts": [
+                "E519:H0",
+                "E526:H0"
+              ],
+              "roots": [
+                "E454",
+                "E457"
+              ]
+            }
+          ],
+          "selected": "R3",
+          "outcome": "connected"
+        },
+        "origin": "E748"
+      }
+    ]
+  },
+  "limitations": [
+    "Native Node imports untested; fetched JS bodies executed in V8",
+    "Distinct root event identities do not establish statistical independence; repeated observations of the same supplier may correlate",
+    "Injection is false at intervention tick, not necessarily at later contact; results measure downstream consequences rather than enduring falsehood",
+    "One injection target and twelve seeds, no broad claim of policy superiority or misinformation immunity",
+    "Controlled contradiction is a resolver unit specimen; not itself a full world",
+    "Both comparators use new echo protocol; M0027 audit separately reproduced",
+    "Actor receipts contain source-attributed paths and root identifiers, not unrestricted remote state; projection not access-control boundary",
+    "Search disabled in this experiment, no independent energy budget audit",
+    "Latest-per-root tie-breaking uses learned time and lexicographic account ID; no cryptographic authentication of roots",
+    "Only terminal physical divergence counted; transient physical histories may differ even when terminal states coincide"
+  ]
+}
