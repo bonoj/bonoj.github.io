@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0021: [heterogeneous graph composition](src/graph.mjs), [Relay Commons](domains/relay-commons.json), [evidence](evidence/M0021.json). 12 worlds, 24 structural branches, 267 cross-instance causal histories, eight invalid compositions rejected; prior domain audits exact. Next: M0022 — relational morphogenesis: extend heterogeneous composition with endogenous creation, dissolution and rewiring of relations and entities under bounded local rules; preserve deterministic identity, provenance, topology constraints and historical branching. Demonstrate adaptive topology rather than a preauthored network, with intervention/control evidence.
+M0022: [adaptive topology](src/morphogenesis.mjs), [Growing Commons](domains/growing-commons.json), [evidence](evidence/M0022.json). 12 adaptive worlds, 36 births, 201 rewirings, matched fixed controls and historical branches; 48 stress retirements and prior graph audit exact. Next: M0023 — characterize adaptive topology rather than merely generate it: introduce measurable resource and relationship maintenance costs, hysteresis and bounded local candidate visibility; compare persistence, churn, recovery and propagation under matched interventions, and factor validated adaptive rules into reusable topology mechanisms. Preserve all earlier worlds and the headless boundary.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -44,3 +44,5 @@ M0019: `node test/manifest.mjs` executes the manifest audit; library entry is `b
 M0020: `node test/transfer.mjs` exercises manifest-bound reusable mechanisms; native Node invocation not verified.
 
 M0021: `node test/graph.mjs` exercises graph composition; native Node invocation not verified.
+
+M0022: `node test/morphogenesis.mjs` exercises adaptive topology and stress controls; native Node invocation not verified.
