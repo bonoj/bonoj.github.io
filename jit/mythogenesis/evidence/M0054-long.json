@@ -1,1 +1,292 @@
-{}
+{
+  "config": {
+    "seed": 52,
+    "places": 8,
+    "ticks": 160
+  },
+  "metric": {
+    "digest": "e0afc266",
+    "events": 20522,
+    "initialPopulation": 128,
+    "living": 21,
+    "persons": 260,
+    "births": 132,
+    "deaths": 239,
+    "starvation": 0,
+    "householdMoves": 0,
+    "movedPeople": 0,
+    "activeUnions": 5,
+    "encounters": 1662,
+    "lateEncounters": 801,
+    "livingMemories": 45,
+    "maxGeneration": 6,
+    "members": 15,
+    "joined": 194,
+    "exited": 1,
+    "contributions": 94,
+    "aid": 0,
+    "elections": 37,
+    "petitions": 295,
+    "charters": 6,
+    "places": [
+      {
+        "id": "P0",
+        "pop": 8,
+        "food": 28,
+        "unrest": 0,
+        "hunger": 0,
+        "commonFood": 10,
+        "office": "A0.0@11@32@52@76@112"
+      },
+      {
+        "id": "P1",
+        "pop": 0,
+        "food": 2,
+        "unrest": 0,
+        "hunger": 0,
+        "commonFood": 12,
+        "office": null
+      },
+      {
+        "id": "P2",
+        "pop": 4,
+        "food": 1776,
+        "unrest": 0,
+        "hunger": 0,
+        "commonFood": 12,
+        "office": "A2.10@24@58@94@115"
+      },
+      {
+        "id": "P3",
+        "pop": 0,
+        "food": 799,
+        "unrest": 0,
+        "hunger": 0,
+        "commonFood": 12,
+        "office": null
+      },
+      {
+        "id": "P4",
+        "pop": 9,
+        "food": 147,
+        "unrest": 0,
+        "hunger": 0,
+        "commonFood": 12,
+        "office": "A4.0@10@54@85"
+      },
+      {
+        "id": "P5",
+        "pop": 0,
+        "food": 361,
+        "unrest": 0,
+        "hunger": 0,
+        "commonFood": 12,
+        "office": null
+      },
+      {
+        "id": "P6",
+        "pop": 0,
+        "food": 1686,
+        "unrest": 0,
+        "hunger": 0,
+        "commonFood": 12,
+        "office": null
+      },
+      {
+        "id": "P7",
+        "pop": 0,
+        "food": 840,
+        "unrest": 0,
+        "hunger": 0,
+        "commonFood": 12,
+        "office": null
+      }
+    ],
+    "counts": {
+      "materialProduce": 1280,
+      "produce": 1280,
+      "consume": 1280,
+      "observe": 1199,
+      "investment": 368,
+      "exchange": 648,
+      "siteTransit": 1371,
+      "dependenceDecay": 882,
+      "wear": 320,
+      "court": 115,
+      "birth": 132,
+      "civicExit": 337,
+      "civicInvite": 305,
+      "civicJoin": 305,
+      "civicWork": 487,
+      "communicate": 1028,
+      "pact": 34,
+      "council": 1,
+      "brief": 115,
+      "rupture": 9,
+      "siteClaim": 18,
+      "siteCustody": 9,
+      "sitePolicy": 44,
+      "siteDenial": 61,
+      "witness": 217,
+      "contact": 1662,
+      "exchangeAccounts": 1662,
+      "civicContribute": 126,
+      "death": 239,
+      "civicElect": 37,
+      "siteMemorial": 5,
+      "archiveMemory": 12,
+      "transmitTestimony": 3382,
+      "reconsider": 389,
+      "petition": 295,
+      "charterReview": 45,
+      "assessment": 20,
+      "levy": 95,
+      "siteVisit": 297,
+      "inheritMemory": 203,
+      "materialTrade": 88,
+      "repay": 118,
+      "dissolve": 1,
+      "sitePermit": 1
+    }
+  },
+  "genMs": 191821,
+  "stats": {
+    "attempts": 108874,
+    "accepted": 20522,
+    "rejected": 88352,
+    "ruleMs": 10475,
+    "validationMs": 116088,
+    "rollbackMs": 135
+  },
+  "sources": {
+    "src/substrate.mjs": "ea80bd047ecbd5f5d7ae8abab1007a2674130d9e",
+    "src/packs.mjs": "fb685ad935d3e64306142d3535572fd4aa3a3471",
+    "src/journal.mjs": "cf1a2bcf69ef794219b0388059bc6750d3587cbf",
+    "src/indexed-constraints.mjs": "716efb8be1cd4804fd29008944ca5ed024f55348",
+    "src/inhabited.mjs": "b1f1e2bf33dcebac6748f794a8aa6700f53b3da8",
+    "src/engine-inhabited.mjs": "77560887bb10831b2d88efae066541c4da129087",
+    "src/projection.mjs": "1b5445a1e1ae386dc3f76e867c4f1def7a81f32c"
+  },
+  "worldReading": {
+    "lateEncounters": [
+      {
+        "id": "E20315",
+        "tick": 157,
+        "args": {
+          "a": "A3.0@15@60@91",
+          "b": "A4.0@10@31@78@103@131",
+          "site": "S:P3:P4",
+          "occurrence": "E3266"
+        },
+        "causes": [
+          "E14836",
+          "E15434",
+          "E18754",
+          "E18837",
+          "E19197",
+          "E2027",
+          "E3266"
+        ]
+      },
+      {
+        "id": "E20346",
+        "tick": 158,
+        "args": {
+          "a": "A0.0@11@32@52@76@112",
+          "b": "A4.0@10@31@65@87@128",
+          "site": "S:P0:P4",
+          "occurrence": "E1248"
+        },
+        "causes": [
+          "E1248",
+          "E17164",
+          "E17678",
+          "E18522",
+          "E18967",
+          "E20005"
+        ]
+      },
+      {
+        "id": "E20388",
+        "tick": 159,
+        "args": {
+          "a": "A0.0@11@32@52@76@112@153",
+          "b": "A4.0@10@31@65@87@128",
+          "site": "S:P0:P4",
+          "occurrence": "E1248"
+        },
+        "causes": [
+          "E1248",
+          "E18522",
+          "E18967",
+          "E20005",
+          "E20129",
+          "E20385"
+        ]
+      },
+      {
+        "id": "E20521",
+        "tick": 160,
+        "args": {
+          "a": "A0.0@11@32@62@84@124",
+          "b": "A4.0@10@31@65@87@119",
+          "site": "S:P0:P4",
+          "occurrence": "E1248"
+        },
+        "causes": [
+          "E1248",
+          "E17867",
+          "E18228",
+          "E18352",
+          "E18603",
+          "E20005"
+        ]
+      }
+    ],
+    "moves": [],
+    "aid": [],
+    "elections": [
+      {
+        "id": "E746",
+        "tick": 9,
+        "args": {
+          "a": "I7"
+        },
+        "winner": "A7.1",
+        "tally": {
+          "A7.1": 1,
+          "A7.7": 1
+        },
+        "causes": [
+          "E286",
+          "E672"
+        ]
+      },
+      {
+        "id": "E4505",
+        "tick": 31,
+        "args": {
+          "a": "I6"
+        },
+        "winner": "A6.15",
+        "tally": {
+          "A6.14": 0,
+          "A6.15": 4,
+          "A6.16": 0,
+          "A6.2": 1,
+          "A6.4": 1,
+          "A6.6": 1
+        },
+        "causes": [
+          "E1108",
+          "E1111",
+          "E1115",
+          "E2385",
+          "E2389",
+          "E4490",
+          "E670"
+        ]
+      }
+    ]
+  }
+}
