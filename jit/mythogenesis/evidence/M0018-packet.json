@@ -1,1 +1,1886 @@
-// staging
+{
+  "schema": "mythogenesis-inspection/v0",
+  "world": "2fc9849a",
+  "version": "0.9.0",
+  "query": {
+    "id": "P2",
+    "limit": 8
+  },
+  "claims": [
+    {
+      "key": "entity:P2",
+      "value": {
+        "id": "P2",
+        "type": "place"
+      },
+      "origin": "genesis"
+    },
+    {
+      "key": "attr:P2:pop",
+      "value": 4,
+      "origin": "E4148"
+    },
+    {
+      "key": "attr:P2:capacity",
+      "value": 10,
+      "origin": "E437"
+    },
+    {
+      "key": "attr:P2:food",
+      "value": 0,
+      "origin": "E4144"
+    },
+    {
+      "key": "attr:P2:unrest",
+      "value": 98,
+      "origin": "E4144"
+    },
+    {
+      "key": "attr:P2:hunger",
+      "value": 0,
+      "origin": "E4144"
+    },
+    {
+      "key": "attr:P2:material",
+      "value": 6,
+      "origin": "E4138"
+    },
+    {
+      "key": "attr:P2:materialCapacity",
+      "value": 0,
+      "origin": "genesis"
+    },
+    {
+      "key": "attr:P2:infrastructure",
+      "value": 0,
+      "origin": "E4127"
+    },
+    {
+      "key": "rel:jurisdiction:I2:P2",
+      "value": {
+        "id": "jurisdiction:I2:P2",
+        "type": "jurisdiction",
+        "a": "I2",
+        "b": "P2",
+        "value": 1,
+        "since": 0
+      },
+      "origin": "genesis"
+    },
+    {
+      "key": "rel:route:P1:P2",
+      "value": {
+        "id": "route:P1:P2",
+        "type": "route",
+        "a": "P1",
+        "b": "P2",
+        "value": 1,
+        "since": 0
+      },
+      "origin": "genesis"
+    },
+    {
+      "key": "rel:route:P2:P3",
+      "value": {
+        "id": "route:P2:P3",
+        "type": "route",
+        "a": "P2",
+        "b": "P3",
+        "value": 1,
+        "since": 0
+      },
+      "origin": "genesis"
+    },
+    {
+      "key": "rel:route:P2:P5",
+      "value": {
+        "id": "route:P2:P5",
+        "type": "route",
+        "a": "P2",
+        "b": "P5",
+        "value": 1,
+        "since": 0
+      },
+      "origin": "genesis"
+    },
+    {
+      "key": "rel:bounds:S:P1:P2:P2",
+      "value": {
+        "id": "bounds:S:P1:P2:P2",
+        "type": "bounds",
+        "a": "S:P1:P2",
+        "b": "P2",
+        "value": 1,
+        "since": 0
+      },
+      "origin": "genesis"
+    },
+    {
+      "key": "rel:bounds:S:P2:P3:P2",
+      "value": {
+        "id": "bounds:S:P2:P3:P2",
+        "type": "bounds",
+        "a": "S:P2:P3",
+        "b": "P2",
+        "value": 1,
+        "since": 0
+      },
+      "origin": "genesis"
+    },
+    {
+      "key": "rel:bounds:S:P2:P5:P2",
+      "value": {
+        "id": "bounds:S:P2:P5:P2",
+        "type": "bounds",
+        "a": "S:P2:P5",
+        "b": "P2",
+        "value": 1,
+        "since": 0
+      },
+      "origin": "genesis"
+    },
+    {
+      "key": "rel:supply:P2:P3",
+      "value": {
+        "id": "supply:P2:P3",
+        "type": "supply",
+        "a": "P2",
+        "b": "P3",
+        "value": 422,
+        "since": 2
+      },
+      "origin": "E3987"
+    }
+  ],
+  "history": [
+    {
+      "id": "E4128",
+      "tick": 100,
+      "rule": "produce",
+      "args": {
+        "a": "P2"
+      },
+      "reads": [
+        {
+          "key": "attr:P2:capacity",
+          "value": 10
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 1
+        },
+        {
+          "key": "attr:P2:infrastructure",
+          "value": 0
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 1
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 6
+        }
+      ],
+      "causes": [
+        "E4101",
+        "E4127",
+        "E437"
+      ]
+    },
+    {
+      "id": "E4138",
+      "tick": 100,
+      "rule": "materialTrade",
+      "args": {
+        "a": "P1",
+        "b": "P2",
+        "n": 3
+      },
+      "reads": [
+        {
+          "key": "rel:route:P1:P2",
+          "value": {
+            "id": "route:P1:P2",
+            "type": "route",
+            "a": "P1",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P1:P2:mode",
+          "value": "open"
+        },
+        {
+          "key": "attr:P1:material",
+          "value": 135
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 3
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 3
+        },
+        {
+          "key": "attr:P1:material",
+          "value": 135
+        },
+        {
+          "key": "attr:P1:material",
+          "value": 135
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 3
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 3
+        },
+        {
+          "key": "rel:materialSupply:P2:P1",
+          "value": {
+            "id": "materialSupply:P2:P1",
+            "type": "materialSupply",
+            "a": "P2",
+            "b": "P1",
+            "value": 95,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:materialSupply:P2:P1",
+          "value": {
+            "id": "materialSupply:P2:P1",
+            "type": "materialSupply",
+            "a": "P2",
+            "b": "P1",
+            "value": 95,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:materialDebt:P2:P1",
+          "value": {
+            "id": "materialDebt:P2:P1",
+            "type": "materialDebt",
+            "a": "P2",
+            "b": "P1",
+            "value": 5,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:materialDebt:P2:P1",
+          "value": {
+            "id": "materialDebt:P2:P1",
+            "type": "materialDebt",
+            "a": "P2",
+            "b": "P1",
+            "value": 5,
+            "since": 4
+          }
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P1",
+          "key": "material",
+          "value": 132
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "material",
+          "value": 6
+        },
+        {
+          "op": "relation",
+          "id": "materialSupply:P2:P1",
+          "value": 98
+        },
+        {
+          "op": "relation",
+          "id": "materialDebt:P2:P1",
+          "value": 8
+        }
+      ],
+      "causes": [
+        "E4022",
+        "E4093",
+        "E4123",
+        "E4126"
+      ]
+    },
+    {
+      "id": "E4140",
+      "tick": 100,
+      "rule": "exchange",
+      "args": {
+        "a": "P5",
+        "b": "P2",
+        "n": 4
+      },
+      "reads": [
+        {
+          "key": "rel:route:P5:P2",
+          "value": null
+        },
+        {
+          "key": "rel:route:P2:P5",
+          "value": {
+            "id": "route:P2:P5",
+            "type": "route",
+            "a": "P2",
+            "b": "P5",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P2:P5:mode",
+          "value": "open"
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 22
+        },
+        {
+          "key": "attr:P5:pop",
+          "value": 12
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 6
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 6
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 22
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 22
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 6
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 6
+        },
+        {
+          "key": "rel:supply:P2:P5",
+          "value": {
+            "id": "supply:P2:P5",
+            "type": "supply",
+            "a": "P2",
+            "b": "P5",
+            "value": 148,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:supply:P2:P5",
+          "value": {
+            "id": "supply:P2:P5",
+            "type": "supply",
+            "a": "P2",
+            "b": "P5",
+            "value": 148,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:debt:P2:P5",
+          "value": {
+            "id": "debt:P2:P5",
+            "type": "debt",
+            "a": "P2",
+            "b": "P5",
+            "value": 148,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:debt:P2:P5",
+          "value": {
+            "id": "debt:P2:P5",
+            "type": "debt",
+            "a": "P2",
+            "b": "P5",
+            "value": 148,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:dependence:P2:P5",
+          "value": {
+            "id": "dependence:P2:P5",
+            "type": "dependence",
+            "a": "P2",
+            "b": "P5",
+            "value": 13,
+            "since": 67
+          }
+        },
+        {
+          "key": "rel:dependence:P2:P5",
+          "value": {
+            "id": "dependence:P2:P5",
+            "type": "dependence",
+            "a": "P2",
+            "b": "P5",
+            "value": 13,
+            "since": 67
+          }
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P5",
+          "key": "food",
+          "value": 18
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 10
+        },
+        {
+          "op": "relation",
+          "id": "supply:P2:P5",
+          "value": 152
+        },
+        {
+          "op": "relation",
+          "id": "debt:P2:P5",
+          "value": 152
+        },
+        {
+          "op": "relation",
+          "id": "dependence:P2:P5",
+          "value": 15
+        }
+      ],
+      "causes": [
+        "E3044",
+        "E4097",
+        "E4105",
+        "E4119",
+        "E4128",
+        "E4137"
+      ]
+    },
+    {
+      "id": "E4141",
+      "tick": 100,
+      "rule": "exchange",
+      "args": {
+        "a": "P2",
+        "b": "P5",
+        "n": 5
+      },
+      "reads": [
+        {
+          "key": "rel:route:P2:P5",
+          "value": {
+            "id": "route:P2:P5",
+            "type": "route",
+            "a": "P2",
+            "b": "P5",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P2:P5:mode",
+          "value": "open"
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 10
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 18
+        },
+        {
+          "key": "attr:P5:pop",
+          "value": 12
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 18
+        },
+        {
+          "key": "attr:P5:pop",
+          "value": 12
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 10
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 10
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 18
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 18
+        },
+        {
+          "key": "rel:supply:P5:P2",
+          "value": {
+            "id": "supply:P5:P2",
+            "type": "supply",
+            "a": "P5",
+            "b": "P2",
+            "value": 192,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:supply:P5:P2",
+          "value": {
+            "id": "supply:P5:P2",
+            "type": "supply",
+            "a": "P5",
+            "b": "P2",
+            "value": 192,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:debt:P5:P2",
+          "value": {
+            "id": "debt:P5:P2",
+            "type": "debt",
+            "a": "P5",
+            "b": "P2",
+            "value": 192,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:debt:P5:P2",
+          "value": {
+            "id": "debt:P5:P2",
+            "type": "debt",
+            "a": "P5",
+            "b": "P2",
+            "value": 192,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:dependence:P5:P2",
+          "value": {
+            "id": "dependence:P5:P2",
+            "type": "dependence",
+            "a": "P5",
+            "b": "P2",
+            "value": 13,
+            "since": 63
+          }
+        },
+        {
+          "key": "rel:dependence:P5:P2",
+          "value": {
+            "id": "dependence:P5:P2",
+            "type": "dependence",
+            "a": "P5",
+            "b": "P2",
+            "value": 13,
+            "since": 63
+          }
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 5
+        },
+        {
+          "op": "set",
+          "entity": "P5",
+          "key": "food",
+          "value": 23
+        },
+        {
+          "op": "relation",
+          "id": "supply:P5:P2",
+          "value": 197
+        },
+        {
+          "op": "relation",
+          "id": "debt:P5:P2",
+          "value": 197
+        },
+        {
+          "op": "relation",
+          "id": "dependence:P5:P2",
+          "value": 15
+        }
+      ],
+      "causes": [
+        "E3044",
+        "E4098",
+        "E4105",
+        "E4118",
+        "E4140"
+      ]
+    },
+    {
+      "id": "E4144",
+      "tick": 100,
+      "rule": "consume",
+      "args": {
+        "a": "P2"
+      },
+      "reads": [
+        {
+          "key": "attr:P2:food",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:hunger",
+          "value": 0
+        },
+        {
+          "key": "attr:P2:unrest",
+          "value": 100
+        },
+        {
+          "key": "attr:P2:unrest",
+          "value": 100
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 0
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "hunger",
+          "value": 0
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "unrest",
+          "value": 98
+        }
+      ],
+      "causes": [
+        "E4101",
+        "E4105",
+        "E4141"
+      ]
+    },
+    {
+      "id": "E4148",
+      "tick": 100,
+      "rule": "migration",
+      "args": {
+        "a": "P2",
+        "b": "P1"
+      },
+      "reads": [
+        {
+          "key": "rel:route:P2:P1",
+          "value": null
+        },
+        {
+          "key": "rel:route:P1:P2",
+          "value": {
+            "id": "route:P1:P2",
+            "type": "route",
+            "a": "P1",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P1:P2:mode",
+          "value": "open"
+        },
+        {
+          "key": "attr:P2:unrest",
+          "value": 98
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P1:food",
+          "value": 82
+        },
+        {
+          "key": "attr:P1:pop",
+          "value": 15
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P1:pop",
+          "value": 15
+        },
+        {
+          "key": "attr:P1:pop",
+          "value": 15
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "pop",
+          "value": 4
+        },
+        {
+          "op": "set",
+          "entity": "P1",
+          "key": "pop",
+          "value": 16
+        }
+      ],
+      "causes": [
+        "E4105",
+        "E4143",
+        "E4144"
+      ]
+    },
+    {
+      "id": "E4151",
+      "tick": 100,
+      "rule": "siteTransit",
+      "args": {
+        "a": "S:P1:P2",
+        "b": "P2"
+      },
+      "reads": [
+        {
+          "key": "rel:bounds:S:P1:P2:P1",
+          "value": {
+            "id": "bounds:S:P1:P2:P1",
+            "type": "bounds",
+            "a": "S:P1:P2",
+            "b": "P1",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "rel:bounds:S:P1:P2:P2",
+          "value": {
+            "id": "bounds:S:P1:P2:P2",
+            "type": "bounds",
+            "a": "S:P1:P2",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "rel:jurisdiction:I2:P2",
+          "value": {
+            "id": "jurisdiction:I2:P2",
+            "type": "jurisdiction",
+            "a": "I2",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P1:P2:mode",
+          "value": "open"
+        },
+        {
+          "key": "rel:custody:I2:S:P1:P2",
+          "value": {
+            "id": "custody:I2:S:P1:P2",
+            "type": "custody",
+            "a": "I2",
+            "b": "S:P1:P2",
+            "value": 1,
+            "since": 6
+          }
+        },
+        {
+          "key": "rel:dependence:P2:P1",
+          "value": {
+            "id": "dependence:P2:P1",
+            "type": "dependence",
+            "a": "P2",
+            "b": "P1",
+            "value": 7,
+            "since": 22
+          }
+        },
+        {
+          "key": "rel:dependence:P1:P2",
+          "value": null
+        },
+        {
+          "key": "attr:S:P1:P2:traffic",
+          "value": 173
+        },
+        {
+          "key": "attr:S:P1:P2:traffic",
+          "value": 173
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "S:P1:P2",
+          "key": "traffic",
+          "value": 174
+        }
+      ],
+      "causes": [
+        "E235",
+        "E283",
+        "E4117",
+        "E4150"
+      ]
+    },
+    {
+      "id": "E4152",
+      "tick": 100,
+      "rule": "siteTransit",
+      "args": {
+        "a": "S:P2:P5",
+        "b": "P2"
+      },
+      "reads": [
+        {
+          "key": "rel:bounds:S:P2:P5:P2",
+          "value": {
+            "id": "bounds:S:P2:P5:P2",
+            "type": "bounds",
+            "a": "S:P2:P5",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "rel:bounds:S:P2:P5:P5",
+          "value": {
+            "id": "bounds:S:P2:P5:P5",
+            "type": "bounds",
+            "a": "S:P2:P5",
+            "b": "P5",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "rel:jurisdiction:I2:P2",
+          "value": {
+            "id": "jurisdiction:I2:P2",
+            "type": "jurisdiction",
+            "a": "I2",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P2:P5:mode",
+          "value": "open"
+        },
+        {
+          "key": "rel:custody:I2:S:P2:P5",
+          "value": {
+            "id": "custody:I2:S:P2:P5",
+            "type": "custody",
+            "a": "I2",
+            "b": "S:P2:P5",
+            "value": 1,
+            "since": 6
+          }
+        },
+        {
+          "key": "rel:dependence:P2:P5",
+          "value": {
+            "id": "dependence:P2:P5",
+            "type": "dependence",
+            "a": "P2",
+            "b": "P5",
+            "value": 15,
+            "since": 67
+          }
+        },
+        {
+          "key": "rel:dependence:P5:P2",
+          "value": {
+            "id": "dependence:P5:P2",
+            "type": "dependence",
+            "a": "P5",
+            "b": "P2",
+            "value": 15,
+            "since": 63
+          }
+        },
+        {
+          "key": "attr:S:P2:P5:traffic",
+          "value": 104
+        },
+        {
+          "key": "attr:S:P2:P5:traffic",
+          "value": 104
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "S:P2:P5",
+          "key": "traffic",
+          "value": 105
+        }
+      ],
+      "causes": [
+        "E290",
+        "E3044",
+        "E4113",
+        "E4140",
+        "E4141"
+      ]
+    }
+  ],
+  "ancestry": [
+    {
+      "id": "E4148",
+      "tick": 100,
+      "rule": "migration",
+      "args": {
+        "a": "P2",
+        "b": "P1"
+      },
+      "reads": [
+        {
+          "key": "rel:route:P2:P1",
+          "value": null
+        },
+        {
+          "key": "rel:route:P1:P2",
+          "value": {
+            "id": "route:P1:P2",
+            "type": "route",
+            "a": "P1",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P1:P2:mode",
+          "value": "open"
+        },
+        {
+          "key": "attr:P2:unrest",
+          "value": 98
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P1:food",
+          "value": 82
+        },
+        {
+          "key": "attr:P1:pop",
+          "value": 15
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P1:pop",
+          "value": 15
+        },
+        {
+          "key": "attr:P1:pop",
+          "value": 15
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "pop",
+          "value": 4
+        },
+        {
+          "op": "set",
+          "entity": "P1",
+          "key": "pop",
+          "value": 16
+        }
+      ],
+      "causes": [
+        "E4105",
+        "E4143",
+        "E4144"
+      ]
+    },
+    {
+      "id": "E437",
+      "tick": 9,
+      "rule": "investment",
+      "args": {
+        "a": "I2",
+        "b": "P2"
+      },
+      "reads": [
+        {
+          "key": "rel:jurisdiction:I2:P2",
+          "value": {
+            "id": "jurisdiction:I2:P2",
+            "type": "jurisdiction",
+            "a": "I2",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:I2:active",
+          "value": true
+        },
+        {
+          "key": "attr:I2:priorities",
+          "value": {
+            "security": 1,
+            "growth": 4,
+            "autonomy": 3
+          }
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 6
+        },
+        {
+          "key": "attr:P2:infrastructure",
+          "value": 2
+        },
+        {
+          "key": "attr:P2:capacity",
+          "value": 9
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 19
+        },
+        {
+          "key": "attr:P2:hunger",
+          "value": 6
+        },
+        {
+          "key": "attr:I2:treasury",
+          "value": 1
+        },
+        {
+          "key": "rel:materialDebt:P2:P1",
+          "value": {
+            "id": "materialDebt:P2:P1",
+            "type": "materialDebt",
+            "a": "P2",
+            "b": "P1",
+            "value": 5,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:materialDebt:P2:P3",
+          "value": {
+            "id": "materialDebt:P2:P3",
+            "type": "materialDebt",
+            "a": "P2",
+            "b": "P3",
+            "value": 1,
+            "since": 7
+          }
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 6
+        },
+        {
+          "key": "attr:P2:capacity",
+          "value": 9
+        },
+        {
+          "key": "attr:I2:treasury",
+          "value": 1
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "material",
+          "value": 2
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "capacity",
+          "value": 10
+        },
+        {
+          "op": "set",
+          "entity": "I2",
+          "key": "treasury",
+          "value": 0
+        }
+      ],
+      "causes": [
+        "E251",
+        "E319",
+        "E320",
+        "E376",
+        "E393",
+        "E414",
+        "E427"
+      ],
+      "decision": {
+        "selected": {
+          "action": "expand",
+          "score": 50,
+          "feasible": true
+        },
+        "options": [
+          {
+            "action": "reserve",
+            "score": 8,
+            "feasible": true
+          },
+          {
+            "action": "repair",
+            "score": 7,
+            "feasible": true
+          },
+          {
+            "action": "expand",
+            "score": 50,
+            "feasible": true
+          },
+          {
+            "action": "settle",
+            "target": "P1",
+            "score": 17,
+            "feasible": true
+          },
+          {
+            "action": "settle",
+            "target": "P3",
+            "score": 5,
+            "feasible": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "E4144",
+      "tick": 100,
+      "rule": "consume",
+      "args": {
+        "a": "P2"
+      },
+      "reads": [
+        {
+          "key": "attr:P2:food",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:hunger",
+          "value": 0
+        },
+        {
+          "key": "attr:P2:unrest",
+          "value": 100
+        },
+        {
+          "key": "attr:P2:unrest",
+          "value": 100
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 0
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "hunger",
+          "value": 0
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "unrest",
+          "value": 98
+        }
+      ],
+      "causes": [
+        "E4101",
+        "E4105",
+        "E4141"
+      ]
+    },
+    {
+      "id": "E4138",
+      "tick": 100,
+      "rule": "materialTrade",
+      "args": {
+        "a": "P1",
+        "b": "P2",
+        "n": 3
+      },
+      "reads": [
+        {
+          "key": "rel:route:P1:P2",
+          "value": {
+            "id": "route:P1:P2",
+            "type": "route",
+            "a": "P1",
+            "b": "P2",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P1:P2:mode",
+          "value": "open"
+        },
+        {
+          "key": "attr:P1:material",
+          "value": 135
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 3
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 3
+        },
+        {
+          "key": "attr:P1:material",
+          "value": 135
+        },
+        {
+          "key": "attr:P1:material",
+          "value": 135
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 3
+        },
+        {
+          "key": "attr:P2:material",
+          "value": 3
+        },
+        {
+          "key": "rel:materialSupply:P2:P1",
+          "value": {
+            "id": "materialSupply:P2:P1",
+            "type": "materialSupply",
+            "a": "P2",
+            "b": "P1",
+            "value": 95,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:materialSupply:P2:P1",
+          "value": {
+            "id": "materialSupply:P2:P1",
+            "type": "materialSupply",
+            "a": "P2",
+            "b": "P1",
+            "value": 95,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:materialDebt:P2:P1",
+          "value": {
+            "id": "materialDebt:P2:P1",
+            "type": "materialDebt",
+            "a": "P2",
+            "b": "P1",
+            "value": 5,
+            "since": 4
+          }
+        },
+        {
+          "key": "rel:materialDebt:P2:P1",
+          "value": {
+            "id": "materialDebt:P2:P1",
+            "type": "materialDebt",
+            "a": "P2",
+            "b": "P1",
+            "value": 5,
+            "since": 4
+          }
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P1",
+          "key": "material",
+          "value": 132
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "material",
+          "value": 6
+        },
+        {
+          "op": "relation",
+          "id": "materialSupply:P2:P1",
+          "value": 98
+        },
+        {
+          "op": "relation",
+          "id": "materialDebt:P2:P1",
+          "value": 8
+        }
+      ],
+      "causes": [
+        "E4022",
+        "E4093",
+        "E4123",
+        "E4126"
+      ]
+    },
+    {
+      "id": "E4127",
+      "tick": 100,
+      "rule": "wear",
+      "args": {
+        "a": "P2"
+      },
+      "reads": [
+        {
+          "key": "attr:P2:infrastructure",
+          "value": 0
+        },
+        {
+          "key": "attr:P2:infrastructure",
+          "value": 0
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "infrastructure",
+          "value": 0
+        }
+      ],
+      "causes": [
+        "E3969"
+      ]
+    },
+    {
+      "id": "E3987",
+      "tick": 96,
+      "rule": "exchange",
+      "args": {
+        "a": "P3",
+        "b": "P2",
+        "n": 2
+      },
+      "reads": [
+        {
+          "key": "rel:route:P3:P2",
+          "value": null
+        },
+        {
+          "key": "rel:route:P2:P3",
+          "value": {
+            "id": "route:P2:P3",
+            "type": "route",
+            "a": "P2",
+            "b": "P3",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P2:P3:mode",
+          "value": "restricted"
+        },
+        {
+          "key": "rel:custody:I2:S:P2:P3",
+          "value": {
+            "id": "custody:I2:S:P2:P3",
+            "type": "custody",
+            "a": "I2",
+            "b": "S:P2:P3",
+            "value": 1,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:access:I3:S:P2:P3",
+          "value": {
+            "id": "access:I3:S:P2:P3",
+            "type": "access",
+            "a": "I3",
+            "b": "S:P2:P3",
+            "value": 1,
+            "since": 95
+          }
+        },
+        {
+          "key": "attr:P3:food",
+          "value": 81
+        },
+        {
+          "key": "attr:P3:pop",
+          "value": 25
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 12
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 7
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 12
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 7
+        },
+        {
+          "key": "attr:P3:food",
+          "value": 81
+        },
+        {
+          "key": "attr:P3:food",
+          "value": 81
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 12
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 12
+        },
+        {
+          "key": "rel:supply:P2:P3",
+          "value": {
+            "id": "supply:P2:P3",
+            "type": "supply",
+            "a": "P2",
+            "b": "P3",
+            "value": 420,
+            "since": 2
+          }
+        },
+        {
+          "key": "rel:supply:P2:P3",
+          "value": {
+            "id": "supply:P2:P3",
+            "type": "supply",
+            "a": "P2",
+            "b": "P3",
+            "value": 420,
+            "since": 2
+          }
+        },
+        {
+          "key": "rel:debt:P2:P3",
+          "value": {
+            "id": "debt:P2:P3",
+            "type": "debt",
+            "a": "P2",
+            "b": "P3",
+            "value": 420,
+            "since": 2
+          }
+        },
+        {
+          "key": "rel:debt:P2:P3",
+          "value": {
+            "id": "debt:P2:P3",
+            "type": "debt",
+            "a": "P2",
+            "b": "P3",
+            "value": 420,
+            "since": 2
+          }
+        },
+        {
+          "key": "rel:dependence:P2:P3",
+          "value": {
+            "id": "dependence:P2:P3",
+            "type": "dependence",
+            "a": "P2",
+            "b": "P3",
+            "value": 6,
+            "since": 2
+          }
+        },
+        {
+          "key": "rel:dependence:P2:P3",
+          "value": {
+            "id": "dependence:P2:P3",
+            "type": "dependence",
+            "a": "P2",
+            "b": "P3",
+            "value": 6,
+            "since": 2
+          }
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P3",
+          "key": "food",
+          "value": 79
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 14
+        },
+        {
+          "op": "relation",
+          "id": "supply:P2:P3",
+          "value": 422
+        },
+        {
+          "op": "relation",
+          "id": "debt:P2:P3",
+          "value": 422
+        },
+        {
+          "op": "relation",
+          "id": "dependence:P2:P3",
+          "value": 8
+        }
+      ],
+      "causes": [
+        "E3831",
+        "E3865",
+        "E3879",
+        "E3953",
+        "E3958",
+        "E3973",
+        "E3986",
+        "E97"
+      ]
+    },
+    {
+      "id": "E4128",
+      "tick": 100,
+      "rule": "produce",
+      "args": {
+        "a": "P2"
+      },
+      "reads": [
+        {
+          "key": "attr:P2:capacity",
+          "value": 10
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 1
+        },
+        {
+          "key": "attr:P2:infrastructure",
+          "value": 0
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 1
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 6
+        }
+      ],
+      "causes": [
+        "E4101",
+        "E4127",
+        "E437"
+      ]
+    },
+    {
+      "id": "E4140",
+      "tick": 100,
+      "rule": "exchange",
+      "args": {
+        "a": "P5",
+        "b": "P2",
+        "n": 4
+      },
+      "reads": [
+        {
+          "key": "rel:route:P5:P2",
+          "value": null
+        },
+        {
+          "key": "rel:route:P2:P5",
+          "value": {
+            "id": "route:P2:P5",
+            "type": "route",
+            "a": "P2",
+            "b": "P5",
+            "value": 1,
+            "since": 0
+          }
+        },
+        {
+          "key": "attr:S:P2:P5:mode",
+          "value": "open"
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 22
+        },
+        {
+          "key": "attr:P5:pop",
+          "value": 12
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 6
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 6
+        },
+        {
+          "key": "attr:P2:pop",
+          "value": 5
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 22
+        },
+        {
+          "key": "attr:P5:food",
+          "value": 22
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 6
+        },
+        {
+          "key": "attr:P2:food",
+          "value": 6
+        },
+        {
+          "key": "rel:supply:P2:P5",
+          "value": {
+            "id": "supply:P2:P5",
+            "type": "supply",
+            "a": "P2",
+            "b": "P5",
+            "value": 148,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:supply:P2:P5",
+          "value": {
+            "id": "supply:P2:P5",
+            "type": "supply",
+            "a": "P2",
+            "b": "P5",
+            "value": 148,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:debt:P2:P5",
+          "value": {
+            "id": "debt:P2:P5",
+            "type": "debt",
+            "a": "P2",
+            "b": "P5",
+            "value": 148,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:debt:P2:P5",
+          "value": {
+            "id": "debt:P2:P5",
+            "type": "debt",
+            "a": "P2",
+            "b": "P5",
+            "value": 148,
+            "since": 3
+          }
+        },
+        {
+          "key": "rel:dependence:P2:P5",
+          "value": {
+            "id": "dependence:P2:P5",
+            "type": "dependence",
+            "a": "P2",
+            "b": "P5",
+            "value": 13,
+            "since": 67
+          }
+        },
+        {
+          "key": "rel:dependence:P2:P5",
+          "value": {
+            "id": "dependence:P2:P5",
+            "type": "dependence",
+            "a": "P2",
+            "b": "P5",
+            "value": 13,
+            "since": 67
+          }
+        }
+      ],
+      "effects": [
+        {
+          "op": "set",
+          "entity": "P5",
+          "key": "food",
+          "value": 18
+        },
+        {
+          "op": "set",
+          "entity": "P2",
+          "key": "food",
+          "value": 10
+        },
+        {
+          "op": "relation",
+          "id": "supply:P2:P5",
+          "value": 152
+        },
+        {
+          "op": "relation",
+          "id": "debt:P2:P5",
+          "value": 152
+        },
+        {
+          "op": "relation",
+          "id": "dependence:P2:P5",
+          "value": 15
+        }
+      ],
+      "causes": [
+        "E3044",
+        "E4097",
+        "E4105",
+        "E4119",
+        "E4128",
+        "E4137"
+      ]
+    }
+  ],
+  "coverage": {
+    "attributes": 8,
+    "relations": 25,
+    "history": 1231,
+    "includedAttributes": 8,
+    "includedRelations": 8,
+    "includedHistory": 8,
+    "ancestryTruncated": true
+  },
+  "boundary": "Canonical omniscient facts; no actor knowledge, genre realization or textual entailment. Ancestry is bounded; origin references may be outside included events."
+}
