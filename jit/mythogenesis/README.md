@@ -6,7 +6,7 @@
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
 ## Frontier
-M0035: [distributed epistemic labor](src/labor.mjs), [Labor Commons](domains/labor-commons.json), [evidence](evidence/M0035.json). 36 validated histories, 936 checks, 85 actor packets. Flexible delegation reduces mistaken commitments and increases deliveries at higher energy cost; fixed specialization has little aggregate benefit. Next: M0036 — reciprocal epistemic exchange: make private investigation, delegation and service compete under explicit actor-local expected utility, including request latency, cost, observed responsiveness and opportunity displacement; introduce bounded compensation or reciprocal service and compare against uncompensated delegation. Measure burden distribution, unmet demand, calibration and collective outcomes under matched scarcity; retain provenance, deterministic replay and prior specimens.
+M0036: [reciprocal epistemic exchange](src/reciprocal.mjs), [Reciprocal Commons](domains/reciprocal-commons.json), [evidence](evidence/M0036.json). 36 validated histories, 1,103 checks, 77 actor packets. Compensation reduces delegation and redistributes burden without uniform collective improvement. Next: M0037 — endogenous epistemic contracts: test heterogeneous prices and service terms, explicit offers and acceptance rather than fixed fees, actual foregone actor-local action value, and compensation capacity constraints. Compare voluntary exchange with reciprocal credit and private acquisition under matched scarcity, including controlled expiry/refund and displaced-action fixtures. Preserve actor-local knowledge, conservation, deterministic replay and prior specimens.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
@@ -72,3 +72,5 @@ M0033: `node test/valuation.mjs` audits fixed versus learned valuation, exhausti
 M0034: `node test/credit.mjs` audits independent learning gates, recent feedback, censoring and matched observation counterfactuals. Native Node invocation not verified.
 
 M0035: `node test/labor.mjs` audits paid requests, service provenance, recipient decisions and collective accounting. Native Node invocation not verified.
+
+M0036: `node test/reciprocal.mjs` audits utility, escrow and local responsiveness. Native Node invocation not verified.
