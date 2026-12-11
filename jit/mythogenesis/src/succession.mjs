@@ -36,11 +36,11 @@ export function successionRegistry(m){
  for(const [k,v] of Object.entries(rules))r.rules["institution."+k]=v;
  r.constraints["institution.bounds"]=s=>{for(const e of Object.values(s.entities).filter(x=>x.type==="institution"))if(![0,1].includes(e.attrs.open)||e.attrs.energy<0||e.attrs.energy>e.attrs.capacity)throw Error("estate bounds");for(const x of Object.values(s.relations).filter(x=>["member","represents"].includes(x.type)))if(!s.entities[x.a].attrs.active||!s.entities[x.b].attrs.open||x.type==="represents"&&!s.relations["member:"+x.a+":"+x.b])throw Error("institution authority");for(const [k,q] of Object.entries(s.institutionClaims))if(q.service!==k||!s.entities[q.institution]||!s.entities[q.creditor]||!Number.isInteger(q.remaining)||q.remaining<0||q.remaining>q.amount||s.novations[k]?.status!=="accepted")throw Error("institution claim");};
  r.phases["institution.adapt"]=c=>{const run=(k,args)=>c.run("institution."+k,args),s=c.state(),i="I0";if(!s.entities[i]){const x=Object.entries(s.creditEvents).find(([k,z])=>s.entities[z.debtor]?.attrs.active&&s.entities[z.creditor]?.attrs.active&&(s.creditBalances[z.debtor+":"+z.creditor]??0)>0);if(!x)return;const [k,z]=x,a=z.debtor;const trustee=Object.values(s.entities).filter(e=>e.type==="habitat"&&e.attrs.active&&e.id!==a&&e.id!==z.creditor).map(e=>e.id).sort()[0];if(!trustee)return;run("found",{a,b:i});if(c.state().entities[a].attrs.energy>0)run("fund",{a,b:i,n:1});run("mandate",{a,b:trustee,institution:i});run("assent",{a:trustee,b:i});run("propose",{a,b:z.creditor,institution:i,service:k});run("accept",{a:z.creditor,service:k});return;}
- if(!s.entities[i].attrs.open)return;const q=Object.values(s.institutionClaims).find(q=>q.remaining>0);if(!q)return;const rep=Object.values(s.relations).find(x=>x.type==="represents"&&x.b===i)?.a;if(rep)return; // Only orphaned institutions exercise the recovery policies.
- if(c.config.recovery==="retain")return;
- const h=Object.values(s.mandates).find(x=>x.institution===i&&x.accepted&&!x.used);if(h)run("recover",{a:h.nominee,b:i});
+ if(!s.entities[i].attrs.open||c.config.recovery==="retain")return;const q=Object.values(s.institutionClaims).find(q=>q.remaining>0);const rep=Object.values(s.relations).find(x=>x.type==="represents"&&x.b===i)?.a;const used=Object.values(s.mandates).some(x=>x.institution===i&&x.used);if(rep&&!used)return; // Only orphaned institutions exercise the recovery policies.
+ if(!rep){const h=Object.values(s.mandates).find(x=>x.institution===i&&x.accepted&&!x.used);if(h)run("recover",{a:h.nominee,b:i});}
  const a=Object.values(c.state().relations).find(x=>x.type==="represents"&&x.b===i)?.a;if(!a)return;
- if(c.config.recovery==="liquidate")run("liquidate",{a,b:i});else run("pay",{a,claim:q.service});
+ if(!q){if(c.config.recovery==="liquidate")run("close",{a,b:i});return;}
+ if(c.config.recovery==="liquidate"&&run("liquidate",{a,b:i}))return;run("pay",{a,claim:q.service});
  };
  r.interventions.orphanInstitution=(w,i)=>({a:i.a});return r;
 }
