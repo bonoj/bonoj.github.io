@@ -1,1 +1,67 @@
-<!doctype html><title>Brickborne Minifig</title>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Brickborne · Minifig</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#111f31;color:#edf2fa;font:14px system-ui;overflow:hidden}#view{position:fixed;inset:0}canvas{display:block;touch-action:none}header{position:absolute;top:0;left:0;right:0;padding:16px 18px;background:linear-gradient(#0b1422df,transparent);pointer-events:none}h1{font-size:23px;letter-spacing:.12em;margin:0}small{color:#a7c6dd}a,button{color:#edf2fa;background:#21364b;border:1px solid #58748e;border-radius:8px;padding:10px 13px;text-decoration:none;font:inherit;cursor:pointer}a{pointer-events:auto;display:inline-block;float:right}#panel{position:absolute;bottom:0;left:0;right:0;padding:28px 12px max(12px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#0b1422ed 30%)}#buttons{display:flex;gap:6px;flex-wrap:wrap}button[aria-pressed=true]{background:#496780;border-color:#c1e9ff}#status{color:#b9d3e5;margin:6px 0}#error{color:#ffb7a9}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/"}}</script></head>
+<body><div id="view"></div><header><a href="../">← Hangar</a><h1>BRICKBORNE</h1><small>SPECIMEN 02 · Classic minifig</small><p id="error">Loading specimen…</p></header>
+<div id="panel"><div id="status" aria-live="polite">Classic red / blue / yellow</div><div id="buttons"><button data-pose="stand" aria-pressed="true">Stand</button><button data-pose="wave">Wave</button><button data-pose="walk">Walk</button><button data-pose="sit">Sit</button><button id="explode">Separate</button><button id="turn">Rotate view</button></div><p style="margin:7px 0 0"><small>Drag to orbit · pinch to zoom · tap a pose · articulated geometry</small></p></div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+const $=id=>document.getElementById(id);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x142333);scene.fog=new THREE.FogExp2(0x142333,.023);
+const camera=new THREE.PerspectiveCamera(34,innerWidth/innerHeight,.1,100);camera.position.set(9,8,17);
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;$('view').append(renderer.domElement);
+const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,4.1,0);controls.enableDamping=true;controls.minDistance=8;controls.maxDistance=35;controls.maxPolarAngle=Math.PI*.49;
+scene.add(new THREE.HemisphereLight(0xe4efff,0x6c5841,2.0));const key=new THREE.DirectionalLight(0xffe9ce,3.0);key.position.set(-7,12,10);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-7,right:7,top:9,bottom:-7,near:1,far:32});key.shadow.normalBias=.025;scene.add(key);const rim=new THREE.DirectionalLight(0x90caff,1.8);rim.position.set(5,8,-8);scene.add(rim);
+const plastic=c=>new THREE.MeshPhysicalMaterial({color:c,roughness:.27,metalness:0,clearcoat:.35,clearcoatRoughness:.22});
+const yellow=plastic(0xffcb05),red=plastic(0xd91b23),blue=plastic(0x075cce),black=new THREE.MeshStandardMaterial({color:0x161617,roughness:.65}),recess=plastic(0x093b78);
+const stage=new THREE.Mesh(new THREE.CylinderGeometry(4.6,4.6,.3,96),new THREE.MeshStandardMaterial({color:0x293e52,metalness:.35,roughness:.6}));stage.position.y=-.16;stage.receiveShadow=true;scene.add(stage);
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(150,150),new THREE.MeshStandardMaterial({color:0x172737,roughness:.95}));ground.rotation.x=-Math.PI/2;ground.position.y=-.32;ground.receiveShadow=true;scene.add(ground);
+const ring=new THREE.Mesh(new THREE.TorusGeometry(4.25,.025,8,96),new THREE.MeshBasicMaterial({color:0x638aa3}));ring.rotation.x=-Math.PI/2;ring.position.y=.002;scene.add(ring);
+const figure=new THREE.Group();figure.name='minifig';scene.add(figure);
+const pieces=[],pivots={};function group(name,parent,pos){const g=new THREE.Group();g.name=name;g.position.set(...pos);parent.add(g);return g}
+function mesh(name,parent,geo,mat,pos=[0,0,0]){const m=new THREE.Mesh(geo,mat);m.name=name;m.position.set(...pos);m.castShadow=true;m.receiveShadow=true;parent.add(m);return m}
+function part(name,parent,pos,offset){const g=group(name,parent,pos);pieces.push({g,base:g.position.clone(),offset:new THREE.Vector3(...offset)});return g}
+function box(name,g,w,h,d,x,y,z,mat){return mesh(name,g,new THREE.BoxGeometry(w,h,d),mat,[x,y,z])}
+function lathe(name,g,profile,mat,pos=[0,0,0]){return mesh(name,g,new THREE.LatheGeometry(profile.map(([r,y])=>new THREE.Vector2(r,y)),64),mat,pos)}
+function cylinder(name,g,r,h,mat,pos){return mesh(name,g,new THREE.CylinderGeometry(r,r,h,48),mat,pos)}
+function extrusion(shape,depth,bevel=.045){const geo=new THREE.ExtrudeGeometry(shape,{depth,bevelEnabled:bevel>0,bevelSegments:3,steps:1,bevelSize:bevel,bevelThickness:bevel,curveSegments:32});geo.translate(0,0,-depth/2);return geo}
+function polygon(points){const s=new THREE.Shape();points.forEach(([x,y],i)=>i?s.lineTo(x,y):s.moveTo(x,y));s.closePath();return s}
+// The figure uses approximate reference proportions, not retail manufacturing dimensions.
+const pelvis=part('hip block',figure,[0,3.1,0],[0,-.5,-.2]);box('waist',pelvis,2.25,.46,1.23,0,0,0,blue);
+const torso=part('trapezoidal torso',figure,[0,3.32,0],[0,.9,0]);
+mesh('torso shell',torso,extrusion(polygon([[-1.13,.05],[1.13,.05],[.9,2.33],[-.9,2.33]]),1.14,.065),red);
+cylinder('neck peg',torso,.43,.34,yellow,[0,2.49,0]);
+const head=part('head',figure,[0,5.95,0],[0,1.65,0]);pivots.head=head;
+// Rounded shoulders and crown of the cylindrical head via a revolved profile.
+lathe('head shell',head,[[0,0],[.72,0],[.91,.035],[1.03,.12],[1.09,.26],[1.10,.44],[1.10,1.54],[1.07,1.71],[.99,1.83],[.86,1.9],[.65,1.93],[0,1.93]],yellow);
+lathe('top stud',head,[[0,1.93],[.54,1.93],[.56,1.97],[.56,2.23],[.53,2.27],[0,2.27]],yellow);
+// Face markings follow the curved front surface; no flat face panel.
+function front(x,y,extra=.009){return new THREE.Vector3(x,y,Math.sqrt(1.10*1.10-x*x)+extra)}
+function eye(x){const m=mesh('printed eye',head,new THREE.CircleGeometry(.105,32),black,front(x,1.13).toArray());m.scale.y=1.12;m.rotation.y=Math.asin(x/1.1)}
+eye(-.33);eye(.33);const smile=[];for(let i=0;i<=24;i++){const x=-.34+i*.68/24;smile.push(front(x,.72+.15*(x/.34)**2,.016))}mesh('printed smile',head,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(smile),32,.035,8,false),black);
+// Legs: side-profile extrusion, rounded hip, straight shin and projecting toe.
+for(const s of [-1,1]){
+ const side=s<0?'left':'right',leg=part(side+' leg',figure,[s*.575,2.91,0],[s*1.35,-.85,0]);pivots[side+'Leg']=leg;
+ const sh=new THREE.Shape();sh.moveTo(-.61,-2.86);sh.lineTo(.99,-2.86);sh.lineTo(.99,-2.37);sh.lineTo(.58,-2.37);sh.lineTo(.58,-.82);sh.quadraticCurveTo(.83,-.6,.78,-.23);sh.quadraticCurveTo(.75,.08,.44,.17);sh.lineTo(-.52,.17);sh.quadraticCurveTo(-.64,.08,-.64,-.16);sh.closePath();
+ const geo=extrusion(sh,1.025,.035);geo.rotateY(-Math.PI/2);mesh(side+' molded leg',leg,geo,blue);
+ // Two inset-looking sockets on the rear; visual recesses, not modeled cavities.
+ for(const y of [-.58,-1.85]){const socket=mesh('rear socket',leg,new THREE.CircleGeometry(.32,32),recess,[0,y,-.682]);socket.rotation.y=Math.PI;const rim=mesh('socket rim',leg,new THREE.RingGeometry(.32,.37,32),blue,[0,y,-.686]);rim.rotation.y=Math.PI}
+}
+// Bent molded arms: swept elliptical rings with rounded shoulder and taper.
+function armGeometry(s){const rings=[[.04,.06,0,.19,.26],[.16,-.12,.01,.37,.36],[.24,-.40,.03,.39,.37],[.37,-.82,.10,.33,.33],[.49,-1.13,.20,.29,.30],[.52,-1.43,.36,.27,.28],[.53,-1.54,.39,.25,.25]];const v=[],indices=[],N=32;for(const [x,y,z,rx,rz] of rings)for(let j=0;j<N;j++){const t=j/N*2*Math.PI;v.push(s*x+rx*Math.cos(t),y,z+rz*Math.sin(t))}for(let i=0;i<rings.length-1;i++)for(let j=0;j<N;j++){const a=i*N+j,b=i*N+(j+1)%N,c=b+N,d=a+N;indices.push(a,b,d,b,c,d)}const first=v.length/3;v.push(s*rings[0][0],rings[0][1],rings[0][2]);const last=v.length/3;v.push(s*rings.at(-1)[0],rings.at(-1)[1],rings.at(-1)[2]);for(let j=0;j<N;j++){indices.push(first,(j+1)%N,j);const k=(rings.length-1)*N;indices.push(last,k+j,k+(j+1)%N)}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.setIndex(indices);g.computeVertexNormals();return g}
+for(const s of [-1,1]){
+ const side=s<0?'left':'right',arm=part(side+' arm',figure,[s*1.0,5.35,0],[s*1.5,.35,0]);pivots[side+'Arm']=arm;mesh(side+' bent sleeve',arm,armGeometry(s),red);
+ const hand=part(side+' hand',arm,[s*.53,-1.62,.39],[s*.65,-.5,.4]);pivots[side+'Hand']=hand;cylinder('wrist',hand,.20,.32,yellow,[0,.04,0]);
+ // A true C-shaped grip with a through opening and bevelled tips.
+ const sh=new THREE.Shape(),outer=.43,inner=.265,start=-Math.PI/2+.52,end=3*Math.PI/2-.52;sh.absarc(0,-.42,outer,start,end,false);sh.absarc(0,-.42,inner,end,start,true);sh.closePath();mesh('C grip',hand,extrusion(sh,.39,.035),yellow);
+}
+let pose='stand',spread=0,separated=false,previous=0,clock=0;
+const target={};function angles(t){const a={head:[0,0,0],leftArm:[0,0,-.07],rightArm:[0,0,.07],leftLeg:[0,0,0],rightLeg:[0,0,0],leftHand:[0,0,0],rightHand:[0,0,0]};if(pose==='wave'){a.rightArm=[-2.1,0,.22];a.rightHand=[0,Math.sin(t*5)*.42,0];a.head=[0,.15,0]}if(pose==='walk'){const w=Math.sin(t*5)*.59;a.leftLeg=[w,0,0];a.rightLeg=[-w,0,0];a.leftArm=[-w*.8,0,-.07];a.rightArm=[w*.8,0,.07];a.head=[0,Math.sin(t*2)*.09,0]}if(pose==='sit'){a.leftLeg=[-Math.PI/2,0,0];a.rightLeg=[-Math.PI/2,0,0];a.leftArm=[-.24,0,-.07];a.rightArm=[-.24,0,.07]}return a}
+function setPose(p){pose=p;separated=false;document.querySelectorAll('[data-pose]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pose===p)));$('explode').textContent='Separate';$('status').textContent='Pose · '+p}
+document.querySelectorAll('[data-pose]').forEach(b=>b.onclick=()=>setPose(b.dataset.pose));$('explode').onclick=()=>{separated=!separated;$('explode').textContent=separated?'Assemble':'Separate';$('status').textContent=separated?'Exploded assembly · nine articulated components':'Pose · '+pose};$('turn').onclick=()=>{camera.position.sub(controls.target).applyAxisAngle(new THREE.Vector3(0,1,0),Math.PI/2).add(controls.target);controls.update()};
+function resize(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);const portrait=innerHeight>innerWidth;controls.target.y=portrait?3.7:4.1;camera.zoom=portrait?.88:1;camera.updateProjectionMatrix()}addEventListener('resize',resize);resize();
+function audit(){figure.updateMatrixWorld(true);const names=new Set();let meshes=0,vertices=0;figure.traverse(o=>{if(o.isMesh){meshes++;const a=o.geometry.attributes.position.array;vertices+=a.length/3;if(!a.every(Number.isFinite))throw Error('nonfinite geometry: '+o.name)} });for(const p of pieces){if(names.has(p.g.name))throw Error('duplicate component');names.add(p.g.name)}if(pieces.length!==9||Object.keys(pivots).length!==7)throw Error('articulation inventory');return {components:pieces.length,pivots:Object.keys(pivots),meshes,vertices,reference:'approximate classic minifig'}}
+window.brickborne={specimen:'minifig',figure,pivots,audit,setPose,snapshot:()=>({pose,separated,components:pieces.map(p=>({name:p.g.name,position:p.g.position.toArray(),rotation:p.g.rotation.toArray()}))})};audit();$('error').textContent='';
+renderer.setAnimationLoop(ms=>{const dt=previous?Math.min(.05,(ms-previous)/1000):1/60;previous=ms;clock+=dt;const k=1-Math.exp(-9*dt);spread+=(Number(separated)-spread)*k;const a=angles(clock);for(const [name,g] of Object.entries(pivots)){const v=separated?[0,0,0]:a[name];g.rotation.x+=(v[0]-g.rotation.x)*k;g.rotation.y+=(v[1]-g.rotation.y)*k;g.rotation.z+=(v[2]-g.rotation.z)*k}for(const p of pieces)p.g.position.copy(p.base).addScaledVector(p.offset,spread);figure.position.y+=( (pose==='sit'&&!separated?-2.15:pose==='walk'&&!separated?.07*Math.abs(Math.sin(clock*5)):0)-figure.position.y)*k;controls.update();renderer.render(scene,camera)});
+</script></body></html>
