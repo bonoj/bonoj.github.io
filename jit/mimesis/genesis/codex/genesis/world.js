@@ -14,7 +14,7 @@ import {createGlasswings} from '../../arcana/creatures/glasswings.js?v=M0009';
 import {createBellwraiths} from '../../arcana/creatures/bellwraiths.js?v=M0009';
 import {createLanternHermits} from '../../arcana/creatures/lantern-hermits.js?v=M0009';
 import {createBeadDebris} from '../../arcana/physics/bead-debris.js';
-import {createProximityBurst} from '../../arcana/interaction/proximity-burst.js?v=M0010';
+import {createProximityBurst} from '../../arcana/interaction/proximity-burst.js?v=M0011';
 import {createImpactDispatcher} from '../../arcana/physics/impact-dispatcher.js?v=M0009';
 import {createMaterialSurvey} from '../../arcana/observation/material-survey.js';
 import {createTerrainNavigation} from '../../arcana/interaction/terrain-navigation.js';
@@ -113,6 +113,8 @@ export function createGenesis(){
  // The retired single eye remains preserved in Arcana, not instantiated.
  const impactDispatcher=createImpactDispatcher({debris,creatures:creatureSystems,plants:[reeds,garden,secondGarden],terrain,surface:terrainSurface});
  const proximity=createProximityBurst({actor:()=>wanderer.inspect(),systems:creatureSystems,impact:impactDispatcher.dispatchCreature});
+ world.testBurst=()=>proximity.test();
+ world.burstReport=()=>({revision:'M0011',actor:wanderer.inspect(),proximity:proximity.inspect(),debris:debris.inspect(),creatures:creatureSystems.map(s=>({name:s.inspect().name,active:s.blastTargets().length}))});
  const cinderfall=createCinderfall(T,{surface:terrainSurface,offset:botanicalOffset,
   targets:()=>creatureSystems.flatMap(s=>s.inspect().creatures||[]),
   parent:world.content,radius:terrain.getAperture(),seed:741,
@@ -146,7 +148,7 @@ export function createGenesis(){
   return navigation.tap(x,y);
  };
 
- world.update=dt=>{updateCradle(dt);wanderer.update(dt);reeds.update(dt);garden.update(dt);secondGarden.update(dt);bestiary.update(dt);velvetDrifters.update(dt);threadwyrms.update(dt);glasswings.update(dt);bellwraiths.update(dt);lanternHermits.update(dt);proximity.update();const stats=proximity.inspect();const indicator=document.getElementById('burstStatus');if(indicator){const label='Bursts '+stats.count+' · nearest '+(stats.nearest==null?'—':stats.nearest.toFixed(1))+' / '+stats.radius.toFixed(1);if(indicator.textContent!==label)indicator.textContent=label}cinderfall.update(dt);debris.update(dt);if(eye&&!eyeError){try{eye.update(dt,eyeCamera)}catch(error){eyeError=String(error);console.error('Eye update disabled; Genesis continues',error)}}};
+ world.update=dt=>{updateCradle(dt);wanderer.update(dt);reeds.update(dt);garden.update(dt);secondGarden.update(dt);bestiary.update(dt);velvetDrifters.update(dt);threadwyrms.update(dt);glasswings.update(dt);bellwraiths.update(dt);lanternHermits.update(dt);proximity.update();const stats=proximity.inspect();const indicator=document.getElementById('burstStatus');if(indicator){const label='M0011 · '+stats.count+'/'+stats.attempts+' bursts · '+stats.active+' alive · near '+(stats.nearest==null?'—':stats.nearest.toFixed(1))+' · BB '+debris.inspect().emitted+(stats.error?' · ERROR '+stats.error.split('\n')[0]:'');if(indicator.textContent!==label)indicator.textContent=label}cinderfall.update(dt);debris.update(dt);if(eye&&!eyeError){try{eye.update(dt,eyeCamera)}catch(error){eyeError=String(error);console.error('Eye update disabled; Genesis continues',error)}}};
  const inspectShell=world.inspect.bind(world);
  const materialSurvey=createMaterialSurvey({populations:[reeds,garden,secondGarden,...creatureSystems],debris});
  world.materialSurvey=materialSurvey;
