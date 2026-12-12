@@ -1,4 +1,4 @@
-import * as T from 'three';import {createGroom} from './groom.mjs';
+import * as T from 'three';import {createGroom} from './groom.mjs';import {loft,paintedTexture} from './surface.mjs';
 export const dollSpec={id:'E001',bay:'E',name:'Bear-ear doll',provenance:'six photo views, stylized procedural reconstruction; measurements and concealed joints inferred',features:['blonde hair','orange bear ears','blue eyes','mint dress','pink bow','bare feet']};
 export function makeDoll(){
 const root=new T.Group(),body=new T.Group();root.add(body);
@@ -8,27 +8,27 @@ function mesh(g,geo,m,x=0,y=0,z=0){let a=new T.Mesh(geo,m);a.position.set(x,y,z)
 function ell(g,m,x,y,z,sx,sy,sz){let a=mesh(g,new T.SphereGeometry(1,40,28),m,x,y,z);a.scale.set(sx,sy,sz);return a}
 function tube(g,m,pts,r){return mesh(g,new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p))),24,r,10,false),m)}
 function lathe(g,m,points,zscale=1){let a=mesh(g,new T.LatheGeometry(points.map(p=>new T.Vector2(...p)),64),m);a.scale.z=zscale;return a}
-// Doll silhouette: long mint A-line dress; decorative rings follow its surface.
-const dress=group(body,0,0,0);const profile=[[.70,.72],[.73,.78],[.64,1.15],[.52,1.65],[.46,2.15],[.47,2.65],[.55,3.10],[.58,3.31],[.32,3.55],[.24,3.62]];
-lathe(dress,mint,profile,.65);function stripe(y,r,m,h=.045){let a=lathe(dress,m,[[r,y-h/2],[r,y+h/2]],.66);a.material.side=T.DoubleSide}stripe(.79,.735,trim,.055);stripe(1.12,.65,pink,.06);stripe(1.18,.638,trim,.05);stripe(3.03,.55,pink,.058);
-for(let i=0;i<10;i++){let a=i*Math.PI/5;for(let j=0;j<2;j++){let y=.91+j*.12,r=.71-j*.024;ell(dress,j?pink:trim,Math.sin(a)*r,y,Math.cos(a)*r*.66,.033,.028,.024)}}
-for(let s of [-1,1]){let b=ell(dress,pink,s*.12,3.03,.378,.15,.075,.035);b.rotation.z=s*.21;tube(dress,pink,[[s*.06,3.03,.39],[s*.11,2.84,.36],[s*.15,2.61,.32]],.034)}ell(dress,pink,0,3.03,.41,.075,.07,.038);
-for(let i=0;i<7;i++){let a=(i-3)*.25;ell(dress,i%2?pink:cream,Math.sin(a)*.30,3.49,Math.cos(a)*.20,.022,.023,.022)}
-// Bare lower legs and feet; shoulder joints retain clothing coverage.
-for(let s of [-1,1]){ell(body,skin,s*.20,.52,0,.118,.57,.13);ell(body,skin,s*.20,.13,.11,.145,.13,.24);for(let j=0;j<4;j++)ell(body,skin,s*.20+(j-1.5)*.05,.105,.29,.036,.047,.047)}
-const arms=[];for(let s of [-1,1]){const a=group(body,s*.48,3.32,0);arms.push(a);ell(a,mint,s*.045,-.035,0,.20,.19,.22);tube(a,skin,[[s*.10,-.11,0],[s*.19,-.39,0],[s*.20,-.64,.06],[s*.14,-.87,.16]],.115);ell(a,skin,s*.14,-.91,.17,.115,.17,.075);for(let j=0;j<4;j++)ell(a,skin,s*.14+(j-1.5)*.038,-1.035,.19,.029,.09,.034);ell(a,skin,s*.06,-.91,.23,.047,.085,.045)}
-ell(body,skin,0,3.66,0,.20,.22,.19);
-const head=group(body,0,4.12,0);ell(head,skin,0,0,0,.60,.67,.51);
-ell(head,skin,0,-.24,.21,.46,.35,.34);
-for(let s of [-1,1]){ell(head,skin,s*.56,-.02,0,.085,.13,.09);ell(head,white,s*.235,.075,.465,.17,.18,.066);ell(head,iris,s*.235,.075,.516,.125,.145,.042);ell(head,dark,s*.235,.075,.548,.071,.091,.025);ell(head,white,s*.235-.033,.13,.566,.034,.039,.012);ell(head,white,s*.235+.038,.028,.564,.017,.019,.01);tube(head,dark,[[s*.09,.12,.505],[s*.17,.235,.51],[s*.30,.23,.48],[s*.39,.13,.435]],.013);for(let j=0;j<4;j++){let x=s*(.24+j*.035);tube(head,dark,[[x,.21,.49],[x+s*.025,.26+j*.005,.49]],.008)}tube(head,brow,[[s*.10,.30,.465],[s*.23,.35,.47],[s*.36,.30,.42]],.018)}
-ell(head,skin,0,-.10,.52,.082,.11,.11);ell(head,lip,0,-.30,.505,.175,.071,.043);tube(head,white,[[-.115,-.291,.541],[0,-.311,.553],[.115,-.291,.541]],.020);
+// Continuous tailored dress, with printed details in its own UV space.
+const dress=group(body);const dressRings=[[.72,.73,.45,0,0],[1.10,.65,.40,0,0],[1.65,.53,.34,0,0],[2.15,.45,.29,0,0],[2.65,.45,.30,0,0],[3.10,.55,.34,0,0],[3.32,.56,.32,0,0],[3.53,.31,.23,0,0],[3.64,.22,.18,0,0]];
+const dressMap=paintedTexture(1024,1024,(c,w,h)=>{c.fillStyle='#c2ddd2';c.fillRect(0,0,w,h);for(let i=0;i<w;i+=4){c.fillStyle=i%8?'#ffffff12':'#426c6510';c.fillRect(i,0,1,h)}const y=t=>(1-t)*h;c.fillStyle='#e392aa';c.fillRect(0,y(.78),w,15);c.fillRect(0,y(.13),w,15);c.fillStyle='#93b5a5';c.fillRect(0,y(.16),w,11);c.fillRect(0,y(.025),w,13);for(let i=0;i<24;i++){let x=i*w/24;c.strokeStyle='#91b6a7';c.lineWidth=2;c.beginPath();c.moveTo(x-11,y(.09));c.lineTo(x+11,y(.045));c.moveTo(x+11,y(.09));c.lineTo(x-11,y(.045));c.stroke();c.fillStyle='#e8b0a8';c.fillRect(x-2,y(.07),4,5)}for(let x of [0,w]){c.fillStyle='#e392aa';c.beginPath();c.moveTo(x,y(.78));c.lineTo(x-42,y(.81));c.lineTo(x-42,y(.75));c.lineTo(x,y(.78));c.lineTo(x+42,y(.81));c.lineTo(x+42,y(.75));c.closePath();c.fill();c.lineWidth=13;c.strokeStyle='#e392aa';for(let s of [-1,1]){c.beginPath();c.moveTo(x+s*6,y(.78));c.lineTo(x+s*18,y(.64));c.stroke()}}});
+mesh(dress,loft(dressRings,{deform:([x,y,z],a,t)=>{let f=1+.035*Math.cos(a*7)*(1-t)**2;return [x*f,y,z*f]}}),new T.MeshStandardMaterial({map:dressMap,roughness:.91,side:T.DoubleSide}));
+// Molded bare legs and feet as continuous lofts.
+for(let s of [-1,1])mesh(body,loft([[.025,.07,.17,s*.19,.12],[.075,.14,.23,s*.19,.12],[.18,.13,.20,s*.19,.08],[.29,.105,.12,s*.19,0],[.54,.12,.13,s*.19,0],[.90,.13,.14,s*.19,0],[1.10,.001,.001,s*.19,0]]),skin);
+const arms=[];for(let s of [-1,1]){const a=group(body,s*.48,3.32,0);arms.push(a);mesh(a,loft([[-1.13,.025,.028,s*.14,.20],[-1.07,.085,.042,s*.14,.19],[-.96,.115,.063,s*.14,.17],[-.85,.076,.07,s*.14,.14],[-.68,.10,.095,s*.19,.07],[-.48,.115,.11,s*.19,.015],[-.25,.13,.12,s*.12,0],[-.06,.135,.13,s*.06,0],[.08,.001,.001,s*.02,0]]),skin);mesh(a,loft([[-.23,.17,.16,s*.10,0],[-.12,.19,.20,s*.06,0],[.06,.19,.21,s*.03,0],[.15,.06,.07,0,0]]),mint);}
+mesh(body,loft([[3.48,.18,.16,0,0],[3.77,.19,.17,0,0],[3.84,.17,.15,0,0]]),skin);
+const head=group(body,0,4.12,0);
+const headRings=[[-.66,.001,.001,0,.07],[-.58,.24,.25,0,.10],[-.43,.43,.37,0,.075],[-.23,.54,.45,0,.035],[.02,.59,.49,0,0],[.24,.57,.48,0,-.015],[.45,.46,.41,0,-.015],[.61,.27,.26,0,-.01],[.68,.001,.001,0,0]];
+const gauss=(x,y,cx,cy,sx,sy)=>Math.exp(-(((x-cx)/sx)**2+((y-cy)/sy)**2));
+const faceGeo=loft(headRings,{around:96,along:96,deform:([x,y,z],a)=>{let front=Math.max(0,Math.cos(a))**4;let sculpt=.145*gauss(x,y,0,-.10,.095,.14)+.045*gauss(x,y,0,-.28,.22,.10)+.045*(gauss(x,y,.32,-.17,.18,.15)+gauss(x,y,-.32,-.17,.18,.15))-.032*(gauss(x,y,.23,.10,.15,.11)+gauss(x,y,-.23,.10,.15,.11));return [x,y,z+front*sculpt]}});
+const faceMap=paintedTexture(2048,1024,(c,w,h)=>{c.fillStyle='#efb38b';c.fillRect(0,0,w,h);const Y=t=>(1-t)*h;function ellipse(x,y,rx,ry,color){c.fillStyle=color;c.beginPath();c.ellipse(x,y,rx,ry,0,0,Math.PI*2);c.fill()}for(let center of [0,w]){for(let s of [-1,1]){let x=center+s*137,y=Y(.53);ellipse(x,y,54,64,'#433541');ellipse(x,y+3,49,57,'#fffaf1');ellipse(x,y+1,36,48,'#4384ca');ellipse(x,y+1,24,37,'#244a8c');ellipse(x,y-4,17,27,'#14213b');ellipse(x-11,y-18,10,12,'#fff');ellipse(x+12,y+17,5,6,'#d7f3ff');c.strokeStyle='#4a3541';c.lineWidth=6;c.beginPath();c.ellipse(x,y,53,62,0,Math.PI,Math.PI*2);c.stroke();for(let i=0;i<5;i++){let a=Math.PI+.25+i*.55;c.beginPath();c.moveTo(x+52*Math.cos(a),y+60*Math.sin(a));c.lineTo(x+66*Math.cos(a),y+74*Math.sin(a));c.stroke()}c.strokeStyle='#9b7256';c.lineWidth=8;c.lineCap='round';c.beginPath();c.moveTo(x-46,y-92);c.quadraticCurveTo(x,y-116,x+46,y-89);c.stroke();let blush=c.createRadialGradient(x+s*35,y+100,1,x+s*35,y+100,43);blush.addColorStop(0,'#db8b8d55');blush.addColorStop(1,'#db8b8d00');ellipse(x+s*35,y+100,43,43,blush)}let y=Y(.245);c.fillStyle='#c96699';c.beginPath();c.moveTo(center-87,y-8);c.quadraticCurveTo(center,y+10,center+87,y-8);c.quadraticCurveTo(center+59,y+53,center,y+53);c.quadraticCurveTo(center-59,y+53,center-87,y-8);c.fill();c.fillStyle='#fff5ed';c.beginPath();c.moveTo(center-66,y+2);c.quadraticCurveTo(center,y+20,center+66,y+2);c.quadraticCurveTo(center,y+37,center-66,y+2);c.fill()}});
+mesh(head,faceGeo,new T.MeshStandardMaterial({map:faceMap,roughness:.44}));
 // Scalp cap only covers rear and crown, open face; scalp-local hair anchors.
 const cap=mesh(head,new T.SphereGeometry(1,48,24,Math.PI,Math.PI,0,Math.PI*.76),cream);cap.scale.set(.625,.69,.54);
 const crown=mesh(head,new T.SphereGeometry(1,48,20,0,Math.PI*2,0,Math.PI*.29),cream);crown.scale.set(.63,.70,.55);
-const clumps=[];for(let s of [-1,1]){for(let i=0;i<13;i++){let a=.20+i*.095;clumps.push({width:.105+(i%3)*.022,points:[[s*.07,.64,-.04-i*.024],[s*(.36+i*.017),.42,-.22-i*.022],[s*(.59+i*.014),-.20,-.30-i*.014],[s*(.64+i*.022),-.92,-.32-i*.011],[s*(.69+i*.023),-1.68-(i%4)*.09,-.32-i*.018]]})}
+const clumps=[];for(let s of [-1,1]){for(let i=0;i<17;i++){let a=.20+i*.095;clumps.push({width:.085+(i%3)*.015,points:[[s*.07,.64,-.04-i*.024],[s*(.36+i*.017),.42,-.22-i*.022],[s*(.59+i*.014),-.20,-.30-i*.014],[s*(.64+i*.022),-.92,-.32-i*.011],[s*(.69+i*.023),-2.05-(i%4)*.07,-.38-i*.012]]})}
 for(let i=0;i<4;i++)clumps.push({width:.075,points:[[s*.035,.65,.12],[s*.31,.53,.32],[s*.57,.22,.22],[s*.66,-.49,.17],[s*(.59+i*.07),-1.27-i*.13,.15]]})}
-for(let i=0;i<10;i++){let x=(i-4.5)*.105;clumps.push({width:.12,points:[[x*.4,.63,-.18],[x,.34,-.48],[x*1.2,-.30,-.58],[x*1.35,-1.02,-.52],[x*1.4,-1.81-(i%3)*.07,-.42]]})}
-const groom=createGroom(head,clumps);
+for(let i=0;i<10;i++){let x=(i-4.5)*.105;clumps.push({width:.12,points:[[x*.4,.63,-.18],[x,.34,-.48],[x*1.2,-.30,-.58],[x*1.35,-1.02,-.52],[x*1.4,-2.08-(i%3)*.07,-.42]]})}
+const groom=createGroom(head,clumps,{colors:[0xdcc08c,0xe7cd9b,0xf2dcb0,0xe9d3a5]});
 // Orange bear-ear band and recessed inner ear shapes.
 tube(head,orange,[[-.58,.38,-.08],[-.47,.57,-.05],[0,.69,-.05],[.47,.57,-.05],[.58,.38,-.08]],.055);
 for(let s of [-1,1]){ell(head,orange,s*.46,.70,.015,.235,.245,.10);ell(head,mat(0xe68a0a),s*.46,.70,.10,.143,.151,.035)}
