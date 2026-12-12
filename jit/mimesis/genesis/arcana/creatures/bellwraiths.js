@@ -26,7 +26,7 @@ export function createBellwraiths(T,{surface,offset=()=>({x:0,z:0}),wanderer=()=
  const dummy=new T.Object3D();let elapsed=0,visible=0;
  const owners=[];const m=new T.Matrix4(),pos=new T.Vector3(),rot=new T.Quaternion(),scale=new T.Vector3(),col=new T.Color();
  function blast(point,options,debris){
-  const hit=new Set();for(const p of agents)if(!p.destroyed&&Math.hypot(p.x-point.x,p.y-point.y,p.z-point.z)<options.radius)hit.add(p.id);
+  const hit=new Set();for(const p of agents)if(!p.destroyed&&(options.targetId==null||p.id===options.targetId)&&Math.hypot(p.x-point.x,p.y-point.y,p.z-point.z)<options.radius)hit.add(p.id);
   if(!hit.size)return 0;
   const items=[],o=offset();for(let i=0;i<mesh.count;i++){if(!hit.has(owners[i]))continue;mesh.getMatrixAt(i,m);m.decompose(pos,rot,scale);mesh.getColorAt(i,col);items.push({x:pos.x+o.x,y:pos.y,z:pos.z+o.z,r:scale.x,color:col.clone()});}
   // Every authored BB transfers exactly once, including clipped or retracted anatomy.
@@ -66,5 +66,5 @@ export function createBellwraiths(T,{surface,offset=()=>({x:0,z:0}),wanderer=()=
   }
   mesh.count=visible;mesh.instanceMatrix.needsUpdate=true;if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;
  }
- return {group,update,blast,inspect:()=>({name:'Bellwraiths',creatures:agents.filter(p=>!p.destroyed).map(p=>({species:'bellwraith',x:+p.x.toFixed(2),z:+p.z.toFixed(2),altitude:+p.y.toFixed(2),state:p.state})),beads:beads.length,activeBeads:beads.reduce((n,b)=>n+(agents[b.id].destroyed?0:1),0),visible}),dispose(){group.removeFromParent();geo.dispose();mat.dispose()}};
+ return {group,update,blast,blastTargets:()=>agents.filter(p=>!p.destroyed).map(p=>({id:p.id,x:p.x,y:p.y,z:p.z})),inspect:()=>({name:'Bellwraiths',creatures:agents.filter(p=>!p.destroyed).map(p=>({species:'bellwraith',x:+p.x.toFixed(2),z:+p.z.toFixed(2),altitude:+p.y.toFixed(2),state:p.state})),beads:beads.length,activeBeads:beads.reduce((n,b)=>n+(agents[b.id].destroyed?0:1),0),visible}),dispose(){group.removeFromParent();geo.dispose();mat.dispose()}};
 }

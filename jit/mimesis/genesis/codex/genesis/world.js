@@ -7,14 +7,15 @@ import {createWanderer} from '../../arcana/wanderer.js';
 import {createMistsReeds} from '../../arcana/populations/mists-reeds.js';
 import {createBBGarden} from '../../arcana/populations/bb-garden.js';
 import {createSecondGarden} from '../../arcana/populations/second-garden.js';
-import {createFirstBestiary} from '../../arcana/creatures/first-bestiary.js';
-import {createVelvetDrifters} from '../../arcana/creatures/velvet-drifters.js';
-import {createThreadwyrms} from '../../arcana/creatures/threadwyrms.js';
-import {createGlasswings} from '../../arcana/creatures/glasswings.js';
-import {createBellwraiths} from '../../arcana/creatures/bellwraiths.js';
-import {createLanternHermits} from '../../arcana/creatures/lantern-hermits.js';
+import {createFirstBestiary} from '../../arcana/creatures/first-bestiary.js?v=M0009';
+import {createVelvetDrifters} from '../../arcana/creatures/velvet-drifters.js?v=M0009';
+import {createThreadwyrms} from '../../arcana/creatures/threadwyrms.js?v=M0009';
+import {createGlasswings} from '../../arcana/creatures/glasswings.js?v=M0009';
+import {createBellwraiths} from '../../arcana/creatures/bellwraiths.js?v=M0009';
+import {createLanternHermits} from '../../arcana/creatures/lantern-hermits.js?v=M0009';
 import {createBeadDebris} from '../../arcana/physics/bead-debris.js';
-import {createImpactDispatcher} from '../../arcana/physics/impact-dispatcher.js';
+import {createProximityBurst} from '../../arcana/interaction/proximity-burst.js';
+import {createImpactDispatcher} from '../../arcana/physics/impact-dispatcher.js?v=M0009';
 import {createMaterialSurvey} from '../../arcana/observation/material-survey.js';
 import {createTerrainNavigation} from '../../arcana/interaction/terrain-navigation.js';
 import {createCinderfall} from '../../arcana/spells/cinderfall.js';
@@ -111,6 +112,7 @@ export function createGenesis(){
  };
  // The retired single eye remains preserved in Arcana, not instantiated.
  const impactDispatcher=createImpactDispatcher({debris,creatures:creatureSystems,plants:[reeds,garden,secondGarden],terrain,surface:terrainSurface});
+ const proximity=createProximityBurst({actor:()=>wanderer.inspect(),systems:creatureSystems,impact:impactDispatcher.dispatchCreature});
  const cinderfall=createCinderfall(T,{surface:terrainSurface,offset:botanicalOffset,
   targets:()=>creatureSystems.flatMap(s=>s.inspect().creatures||[]),
   parent:world.content,radius:terrain.getAperture(),seed:741,
@@ -144,10 +146,10 @@ export function createGenesis(){
   return navigation.tap(x,y);
  };
 
- world.update=dt=>{updateCradle(dt);wanderer.update(dt);reeds.update(dt);garden.update(dt);secondGarden.update(dt);bestiary.update(dt);velvetDrifters.update(dt);threadwyrms.update(dt);glasswings.update(dt);bellwraiths.update(dt);lanternHermits.update(dt);cinderfall.update(dt);debris.update(dt);if(eye&&!eyeError){try{eye.update(dt,eyeCamera)}catch(error){eyeError=String(error);console.error('Eye update disabled; Genesis continues',error)}}};
+ world.update=dt=>{updateCradle(dt);wanderer.update(dt);reeds.update(dt);garden.update(dt);secondGarden.update(dt);bestiary.update(dt);velvetDrifters.update(dt);threadwyrms.update(dt);glasswings.update(dt);bellwraiths.update(dt);lanternHermits.update(dt);proximity.update();cinderfall.update(dt);debris.update(dt);if(eye&&!eyeError){try{eye.update(dt,eyeCamera)}catch(error){eyeError=String(error);console.error('Eye update disabled; Genesis continues',error)}}};
  const inspectShell=world.inspect.bind(world);
  const materialSurvey=createMaterialSurvey({populations:[reeds,garden,secondGarden,...creatureSystems],debris});
  world.materialSurvey=materialSurvey;
- world.inspect=()=>({name:'Genesis',shell:inspectShell(),systems:[{name:'abiogenesis',stationkeeping:{name:cradle.name,center:cradle.center,position:abiogenesis.group.position.toArray()},scale:0.12,...abiogenesis.inspect()},{name:'eye',enabled:false,instantiated:false,error:null},{name:'Betwixt observer swarm',enabled:false,instantiated:false},{name:'terrain',...terrain.inspect()},{name:'wanderer',...wanderer.inspect()},{name:'mists-reeds',...reeds.inspect()},garden.inspect(),secondGarden.inspect(),bestiary.inspect(),velvetDrifters.inspect(),threadwyrms.inspect(),glasswings.inspect(),bellwraiths.inspect(),lanternHermits.inspect(),cinderfall.inspect(),debris.inspect()],material:materialSurvey(),meteorImpact:impactDispatcher.inspect(),edgeGeometry:equatorial.geometry,edgeTreatment:equatorial.inspect(),nodes:nodeMaker.inspect(),tapOwnership:navigation.inspect()});
+ world.inspect=()=>({name:'Genesis',shell:inspectShell(),systems:[{name:'abiogenesis',stationkeeping:{name:cradle.name,center:cradle.center,position:abiogenesis.group.position.toArray()},scale:0.12,...abiogenesis.inspect()},{name:'eye',enabled:false,instantiated:false,error:null},{name:'Betwixt observer swarm',enabled:false,instantiated:false},{name:'terrain',...terrain.inspect()},{name:'wanderer',...wanderer.inspect()},{name:'mists-reeds',...reeds.inspect()},garden.inspect(),secondGarden.inspect(),bestiary.inspect(),velvetDrifters.inspect(),threadwyrms.inspect(),glasswings.inspect(),bellwraiths.inspect(),lanternHermits.inspect(),cinderfall.inspect(),proximity.inspect(),debris.inspect()],material:materialSurvey(),meteorImpact:impactDispatcher.inspect(),edgeGeometry:equatorial.geometry,edgeTreatment:equatorial.inspect(),nodes:nodeMaker.inspect(),tapOwnership:navigation.inspect()});
  return world;
 }

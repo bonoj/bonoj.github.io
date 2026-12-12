@@ -17,5 +17,11 @@ export function createImpactDispatcher({debris,creatures,plants,terrain,surface,
   lastImpact={point,magnitude,crater,force:{...force,receivers:received,loose,creatures:creatureCount,plants:plantCount},timingMs:{loose:t1-t0,creatures:t2-t1,plants:t3-t2,craterAndSurface:t4-t3,total:t4-t0}};
   return lastImpact;
  };
- return {dispatch,inspect:()=>lastImpact};
+ // Same meteor impulse and material-transfer path, restricted to one creature.
+ const dispatchCreature=({system,target,magnitude=1})=>{
+  const point={x:target.x,y:target.y,z:target.z};
+  const force={radius:radiusPerMagnitude*magnitude,impulse:impulsePerMagnitude*magnitude,targetId:target.id};
+  return system.blast(point,force,debris)||0;
+ };
+ return {dispatch,dispatchCreature,inspect:()=>lastImpact};
 }

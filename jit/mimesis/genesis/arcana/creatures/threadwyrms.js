@@ -27,7 +27,7 @@ export function createThreadwyrms(T,{surface,offset=()=>({x:0,z:0}),wanderer=()=
  function blast(point,options,debris){
   let hits=0;const destroyed=new Set();
   for(const p of agents){
-   if(p.destroyed)continue;
+   if(p.destroyed||options.targetId!=null&&p.id!==options.targetId)continue;
    if(Math.hypot(p.x-point.x,p.y+.2-point.y,p.z-point.z)<options.radius){p.destroyed=true;destroyed.add(p.id);hits++;}
   }
   if(!hits)return 0;
@@ -67,5 +67,5 @@ export function createThreadwyrms(T,{surface,offset=()=>({x:0,z:0}),wanderer=()=
   }
   mesh.count=visible;mesh.instanceMatrix.needsUpdate=true;if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;
  }
- return {group,update,blast,inspect:()=>({name:'Threadwyrms',creatures:agents.filter(p=>!p.destroyed).map(p=>({species:'threadwyrm',x:+p.x.toFixed(2),z:+p.z.toFixed(2),state:p.state,trail:p.trail.length})),beads:beads.length,activeBeads:beads.reduce((n,b)=>n+(agents[b.id].destroyed?0:1),0),visible}),dispose(){group.removeFromParent();geo.dispose();mat.dispose()}};
+ return {group,update,blast,blastTargets:()=>agents.filter(p=>!p.destroyed).map(p=>({id:p.id,x:p.x,y:p.y+.2,z:p.z})),inspect:()=>({name:'Threadwyrms',creatures:agents.filter(p=>!p.destroyed).map(p=>({species:'threadwyrm',x:+p.x.toFixed(2),z:+p.z.toFixed(2),state:p.state,trail:p.trail.length})),beads:beads.length,activeBeads:beads.reduce((n,b)=>n+(agents[b.id].destroyed?0:1),0),visible}),dispose(){group.removeFromParent();geo.dispose();mat.dispose()}};
 }
