@@ -16,10 +16,10 @@ export function makeTableNavigation(obstacles,{radius=.072,cell=.025}={}){
  return {free,segment,nearest,flood,approach,path,pos,radius};
 }
 export function createTableExplorer(room,dinner){
- const explorer=makeExplorer(),root=explorer.root;room.root.add(root);explorer.consoleRoot.visible=false;const scale=.026;root.scale.setScalar(scale);root.name='Tabletop explorer and treasure cart';root.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
+ const explorer=makeExplorer(),root=explorer.root;room.root.add(root);explorer.consoleRoot.visible=false;const scale=.014;root.scale.setScalar(scale);root.name='Tabletop explorer and treasure cart';root.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
  const obstacles=[];room.root.updateMatrixWorld(true);for(let g of room.decorations.children){const b=new T.Box3().setFromObject(g);obstacles.push({minX:b.min.x,maxX:b.max.x,minZ:b.min.z,maxZ:b.max.z})}
  for(let p of dinner.plates)obstacles.push({minX:p.x-.137,maxX:p.x+.137,minZ:p.z-.137,maxZ:p.z+.137});
- const nav=makeTableNavigation(obstacles),spawn=nav.pos(nav.nearest({x:-1.1,z:.1}));root.position.set(spawn.x,.789,spawn.z);
+ const nav=makeTableNavigation(obstacles,{radius:.036,cell:.018}),spawn=nav.pos(nav.nearest({x:-1.1,z:.1}));root.position.set(spawn.x,.789,spawn.z);
  let route=[],goal=null,carrying=[],dish=null,phase='wandering',enabled=true,returned=0,clock=0,pickupClock=0,seed=23,angle=0,blocked=0;
  const rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
  const onTable=b=>{let p=b.mesh.position;return !b.carried&&!b.awake&&Math.abs(p.x)<1.325&&p.z>-.31&&p.z<.81&&p.y>.76&&p.y<.95&&!dinner.plates.some(q=>Math.hypot(p.x-q.x,p.z-q.z)<.137)};
