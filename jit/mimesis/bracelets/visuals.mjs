@@ -1,0 +1,25 @@
+import * as T from 'three';
+export function makeBraceletAssets(palette){
+ const bands=palette.map(([,color])=>new T.MeshStandardMaterial({color,roughness:.32,metalness:.02}));
+ const beads=palette.map(([,color])=>new T.MeshPhysicalMaterial({color,roughness:.19,clearcoat:.85,clearcoatRoughness:.2}));
+ // Flattened elastomer ribbon, not a rigid round torus.
+ function bandGeometry(){let p=[],uv=[],idx=[],n=64,m=8;for(let i=0;i<=n;i++){let a=i/n*Math.PI*2;for(let j=0;j<=m;j++){let b=j/m*Math.PI*2;let rx=.022*Math.cos(b),ry=.012*Math.sin(b);p.push((.16+rx)*Math.cos(a),(.102+rx)*Math.sin(a),ry);uv.push(i/n,j/m)}}for(let i=0;i<n;i++)for(let j=0;j<m;j++){let a=i*(m+1)+j,b=a+m+1;idx.push(a,b,a+1,b,b+1,a+1)}let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();return g}
+ const band=bandGeometry(), round=new T.LatheGeometry([[.049,-.077],[.073,-.077],[.094,-.06],[.106,-.032],[.106,.032],[.094,.06],[.073,.077],[.049,.077],[.045,.06],[.045,-.06],[.049,-.077]].map(([x,y])=>new T.Vector2(x,y)),32);
+ const letters=new Map(),cube=new T.BoxGeometry(.155,.155,.155),black=new T.MeshStandardMaterial({color:0x27272d,roughness:.6}),white=new T.MeshStandardMaterial({color:0xf9f4e6,roughness:.27});
+ function glyph(letter){if(letters.has(letter))return letters.get(letter);let c=document.createElement('canvas');c.width=c.height=128;let x=c.getContext('2d');x.fillStyle='#f9f4e6';x.fillRect(0,0,128,128);x.fillStyle='#23252a';x.font='bold 85px sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(letter,64,68);let map=new T.CanvasTexture(c);map.colorSpace=T.SRGBColorSpace;let m=new T.MeshStandardMaterial({map,roughness:.3});letters.set(letter,m);return m}
+ function make(s){let g=new T.Group();g.name=s.kind+' '+s.id;if(s.kind==='band')g.add(new T.Mesh(band,bands[s.color]));else if(s.kind==='bead'){let mesh=new T.Mesh(round,beads[s.color]);mesh.rotation.z=Math.PI/2;g.add(mesh)}else{let m=glyph(s.letter);g.add(new T.Mesh(cube,[white,white,m,m,m,m]));let hole=new T.Mesh(new T.RingGeometry(.023,.032,20),black);hole.position.x=.078;hole.rotation.y=Math.PI/2;g.add(hole);let other=hole.clone();other.position.x=-.078;other.rotation.y=-Math.PI/2;g.add(other)}return g}
+ return {make,band,bands,beads,round};
+}
+export function createProjection(scene,model){let root=new T.Group();scene.add(root);const assets=makeBraceletAssets(model.palette),objects=new Map(),wires=new Map(),up=new T.Vector3(0,1,0),xAxis=new T.Vector3(1,0,0);
+ const glow=new T.Mesh(new T.SphereGeometry(.26,32,24),new T.MeshBasicMaterial({color:0xffe5b7}));root.add(glow);
+ const halo=new T.Mesh(new T.SphereGeometry(.44,32,24),new T.MeshBasicMaterial({color:0x6de0ed,transparent:true,opacity:.10,depthWrite:false}));root.add(halo);
+ const rings=new T.Group();root.add(rings);for(let i=0;i<3;i++){let ring=new T.Mesh(new T.TorusGeometry(.53+i*.085,.009,6,72),new T.MeshBasicMaterial({color:0x7cd8e2,transparent:true,opacity:.45}));ring.rotation.set(i*1.1,.5+i*.8,0);rings.add(ring)}
+ const pos=a=>new T.Vector3(...a);
+ function get(s){if(!objects.has(s.id)){let o=assets.make(s);root.add(o);objects.set(s.id,o)}return objects.get(s.id)}
+ function project(){let t=model.time;glow.scale.setScalar(1+.08*Math.sin(t*3));rings.rotation.set(t*.2,t*.29,t*.13);for(let s of model.shots){let o=get(s);o.position.set(...s.p);o.rotation.set(t*s.spin[0],t*s.spin[1],t*s.spin[2]);o.scale.setScalar(1)}
+ for(let c of model.chains){for(let i=0;i<c.links.length;i++){let s=c.links[i],o=get(s),target=pos(model.slot(c,i)),before=pos(model.slot(c,i-1)),after=pos(model.slot(c,i+1)),tangent=after.sub(before).normalize();let radial=target.clone().normalize();let normal=new T.Vector3().crossVectors(tangent,radial).normalize();let basis=new T.Matrix4().makeBasis(tangent,radial,normal);let q=new T.Quaternion().setFromRotationMatrix(basis);if(s.kind==='band')q.multiply(new T.Quaternion().setFromAxisAngle(xAxis,i%2?1.15:-.2));let f=Math.min(1,(t-s.captured)*3.4);f=f*f*(3-2*f);o.position.copy(pos(s.from)).lerp(target,f);o.quaternion.slerp(q,.2);let spacing=2*c.radius*Math.sin(Math.PI/20);o.scale.set(s.kind==='band'?Math.max(1,spacing/.25):1.18,1.18,1.18)}
+ let line=wires.get(c.id);if(!line){let geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(new Float32Array(21*3),3));line=new T.Line(geo,new T.LineBasicMaterial({color:0x7fd8d4,transparent:true,opacity:.27}));line.frustumCulled=false;root.add(line);wires.set(c.id,line)}let p=line.geometry.attributes.position;for(let i=0;i<c.links.length;i++)p.setXYZ(i,...model.slot(c,i));if(c.closed)p.setXYZ(c.links.length,...model.slot(c,0));line.geometry.setDrawRange(0,c.links.length+(c.closed?1:0));p.needsUpdate=true;
+ }}
+ function reset(){for(let o of objects.values())root.remove(o);objects.clear();for(let l of wires.values()){root.remove(l);l.geometry.dispose();l.material.dispose()}wires.clear()}
+ return {root,project,reset,assets,objects};
+}
