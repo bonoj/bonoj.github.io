@@ -11,3 +11,5 @@ Public Three.js presentation of a photo-informed approximate spacecraft assembly
 [Open specimen](https://bonoj.github.io/jit/brickborne/egg-tree/) · [source](egg-tree/index.html). Five physical reference views inform the procedural geometry: segmented white trunk, two green base tabs, four upper eggs and one lower egg, hollow foliage studs, inferred hidden joints. Orbit, spin, wiggle, separation and export. No photographs published. Source identity 92b9bd60ff37f3f21bd04ca1c8e3b9a1c06bf9a4; runtime acceptance separate.
 
 2026-12-12T14:46:10.982Z — Minifig refinement 02: slimmer rounded sleeves, tapered wrists, compact C-grips, corrected torso/waist join and leg side profile, adjusted sitting height. Head and pose inventory preserved. Source blob 8d68d4c3e2b42670396441f098d39dc8ddb1ddad; visual fidelity not yet accepted.
+
+2026-12-12T14:53:22.577Z — Minifig refinement 03: target-informed molded shoulder and elbow, forward-directed wrist cuff and thick C-grip, actual forearm-axis wrist twist. Source blob 93f13d07e09acdcb6fabc6d835688591aca6782c. Other geometry and specimens preserved; runtime visual acceptance pending.
