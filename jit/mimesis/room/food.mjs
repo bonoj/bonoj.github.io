@@ -22,7 +22,7 @@ export const recipes={
 };
 export function createDinner(Tparent){
  const library=createFoodLibrary(),root=new T.Group();root.name='Composable dinner';Tparent.add(root);const bodies=[],plates=[],random=rng(99);let steps=0,acc=0,blasts=0;
- const tableY=.78,plateY=.797,centers=[[-.87,.34],[-.29,-.34],[.30,.34],[.89,-.34]];
+ const tableY=.78,plateBaseY=tableY+.0015,plateY=plateBaseY+.006,centers=[[-.87,.34],[-.29,-.34],[.30,.34],[.89,-.34]];
  // Positive field is solid, as in Strand. Horizontal support surfaces use exact
  // plate/table/floor heights; no approximate terrain gradients at flat tops.
  function height(x,z){let y=.008;if(Math.abs(x)<1.325&&Math.abs(z-.25)<.56)y=tableY;for(let p of plates)if(Math.hypot(x-p.x,z-p.z)<.125)y=Math.max(y,plateY);return y}
@@ -30,7 +30,7 @@ export function createDinner(Tparent){
  const contacts=createStoneContacts(T,terrain,[.01,.01,.01],{stone:{friction:.86,restitution:.08},food:{friction:.82,restitution:.08}});
  const axis=new T.Vector3(),rot=new T.Quaternion();
  function add(name,x,y,z,dish){let b=library.instantiate(name);b.mesh.position.set(x,y,z);b.mesh.rotation.y=random()*6.28;b.mesh.updateMatrix();root.add(b.mesh);let mass=Math.max(.0001,800*8*b.half.reduce((a,x)=>a*x,1));Object.assign(b,{id:bodies.length,material:'food',dish,mass,invI:1/(mass*(b.half.reduce((a,x)=>a+x*x,0))/3),v:new T.Vector3(),spin:new T.Vector3(),awake:false,quiet:0,home:b.mesh.position.clone(),homeQ:b.mesh.quaternion.clone()});bodies.push(b);return b}
- let dishNames=Object.keys(recipes);for(let i=0;i<4;i++){let [x,dz]=centers[i],z=dz+.25,dish=dishNames[i];plates.push({x,z,dish});let profile=[[0,.002],[.09,.002],[.115,.006],[.132,.018],[.137,.018],[.137,.014],[.12,0],[0,0]].map(([a,b])=>new T.Vector2(a,b));let plate=new T.Mesh(new T.LatheGeometry(profile,48),new T.MeshStandardMaterial({color:i===3?0xb9b9b7:0x232625,roughness:.45,metalness:i===3?.72:0}));plate.position.set(x,tableY,z);root.add(plate);plate.receiveShadow=true;
+ let dishNames=Object.keys(recipes);for(let i=0;i<4;i++){let [x,dz]=centers[i],z=dz+.25,dish=dishNames[i];plates.push({x,z,dish});let profile=[[0,.006],[.09,.006],[.115,.010],[.132,.018],[.137,.018],[.137,.014],[.12,.003],[.082,0],[.068,0],[.068,.002],[0,.002]].map(([a,b])=>new T.Vector2(a,b));let plate=new T.Mesh(new T.LatheGeometry(profile,48),new T.MeshStandardMaterial({color:i===3?0xb9b9b7:0x232625,roughness:.45,metalness:i===3?.72:0}));plate.position.set(x,plateBaseY,z);root.add(plate);plate.receiveShadow=true;
  for(let [name,n] of recipes[dish])for(let j=0;j<n;j++){let a=random()*6.28,rad=Math.sqrt(random())*.081,xx=x+Math.cos(a)*rad,zz=z+Math.sin(a)*rad,h=library.defs[name].half[1],yy=plateY+h+random()*.024;if(name==='tortilla wedge'){xx=x-.035+j*.024;zz=z-.025;yy=plateY+.023+(j%2)*.008}if(name==='burrito wrap'){xx=x+(j? .046:-.046);zz=z;yy=plateY+.036}if(name==='chicken'){xx=x+Math.cos(j*1.25)*.045;zz=z+Math.sin(j*1.25)*.045;yy=plateY+.015}add(name,xx,yy,zz,dish)}}
  function blast(dish=null){blasts++;for(let b of bodies){if(dish&&b.dish!==dish)continue;let plate=plates.find(p=>p.dish===b.dish),dx=b.mesh.position.x-plate.x,dz=b.mesh.position.z-plate.z,a=random()*6.28;b.awake=true;b.quiet=0;b.v.set(dx*8+Math.cos(a)*(.35+random()*1.1),.8+random()*1.9,dz*8+Math.sin(a)*(.35+random()*1.1));b.spin.set((random()-.5)*20,(random()-.5)*20,(random()-.5)*20)}}
  function reset(){for(let b of bodies){b.mesh.position.copy(b.home);b.mesh.quaternion.copy(b.homeQ);b.v.set(0,0,0);b.spin.set(0,0,0);b.awake=false;b.quiet=0}acc=0}
