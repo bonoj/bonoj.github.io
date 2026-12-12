@@ -5,8 +5,8 @@
 ## Cold boot
 Read [CONJOINER.json](CONJOINER.json), resolve the exact pinned manifest in bonoj/Conjoiner and verify member blobs; read CORE, ROUTES and WORKSPACE at that ref. Then read [MYTHOS.md](MYTHOS.md), [ENGINE.md](ENGINE.md), [PROGRAM.md](PROGRAM.md) and [CHRONICLE.md](CHRONICLE.md). Follow Sanctum, Gate and the JIT index for actual publication. Preserve other JIT experiments. No private inputs or credentials in this public source.
 
-## Frontier
-M0053 — [Inhabitant continuity](evidence/M0053.json): isolated engine 0.10.0-continuity, bounded individual representation, age-constrained reproduction, adult recognition, local affiliation and migration coupling. Seed 52 eight-place 160-tick generation yields 43 living people, 511 encounters and six memory generations; full long-world replay outstanding. Matched seed 53 three-place 120-tick comparison validates/repeats, 17 living versus zero, 175 versus 11 encounters, four verified actor packets, validated historical branch. Original engine preserved. Next M0054 — inhabitants in relation: read a living late-history specimen and exercise existing actor-local perspectives and actual encounter/action affordances; select a concrete missing interaction or membership/authority mechanism based on the observed world, not a wholesale Commons merge. No frontend.
+## Frontier — parked
+Human-directed closure 2026-12-12T00:12:07.137Z. [Authoritative handoff and whole-project audit](HANDOFF.md). M0052 is the verified substantial civilization baseline; M0053 is superseded diagnostic work; M0054 full-census candidate and unified dispatcher are incomplete. No automatic next turn. Intended single entry: `node cli.mjs run request.json`; catalogue-wide audit and native CLI unexecuted. Preserve all prior evidence.
 
 Optional sideload: [The Mythogenic Method](METHOD.md) — fictional creative school and self-mythologizing movement, parked at M0002; engine-first frontier unchanged.
 
