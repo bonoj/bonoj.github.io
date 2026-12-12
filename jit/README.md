@@ -16,6 +16,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [`brickborne/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/brickborne) · [page](https://bonoj.github.io/jit/brickborne/) — Three.js articulated spacecraft hangar; public runtime acceptance pending.
 
+- [`mimesis/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/mimesis) · [page](https://bonoj.github.io/jit/mimesis/) — independent digital twins, rigging, worlds and games workshop.
+
 ## Experiments (historical count 81; not a fresh exhaustive count)
 
 - [`mythogenesis/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/mythogenesis) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/mythogenesis/README.md) — procedural lore compiler and Battle Wars satire; concept and pinned Conjoiner only, no browser application.
