@@ -1,14 +1,14 @@
 import * as T from 'three';
 import {loft,paintedTexture} from '../surface.mjs';
 import {createGroom} from '../groom.mjs';
-export const riderSpec={id:'E003',bay:'E',name:'Tropical outfit doll',height:.29,units:'estimated metres',forward:'+Z',provenance:'ten reference views including seated pose',features:['dark brown swept hair','brown painted eyes','yellow sleeveless crop top','yellow tropical print trousers','articulated wrists and ankles']};
+export const riderSpec={id:'E003',bay:'E',name:'Tropical outfit doll',height:.43,units:'estimated metres',forward:'+Z',provenance:'ten reference views including seated pose',features:['dark brown swept hair','brown painted eyes','yellow sleeveless crop top','yellow tropical print trousers','articulated wrists and ankles']};
 export function makeRider(){
  const root=new T.Group();root.name='E003 Tropical outfit doll';const hips=new T.Group();root.add(hips);
  const mat=(color,roughness=.4)=>new T.MeshStandardMaterial({color,roughness}),skin=mat(0xbe8150,.32),joint=mat(0xa66a40,.4),hair=mat(0x291b16,.38),seam=mat(0xe2b72e,.87);
  function g(p,n,x=0,y=0,z=0){let a=new T.Group();a.name=n;a.position.set(x,y,z);p.add(a);return a}
  function mesh(p,n,geo,m,x=0,y=0,z=0){let a=new T.Mesh(geo,m);a.name=n;a.position.set(x,y,z);a.castShadow=true;a.receiveShadow=true;p.add(a);return a}
  // All authored profiles use centimetre-like model units, root scaled to metres.
- root.scale.setScalar(.01);
+ const scale=.0165;root.scale.setScalar(scale);
  function shell(p,n,rings,m,opts={}){return mesh(p,n,loft(rings,{around:40,along:40,...opts}),m)}
  function ell(p,n,m,x,y,z,a,b,c){let o=mesh(p,n,new T.SphereGeometry(1,24,18),m,x,y,z);o.scale.set(a,b,c);return o}
  function tube(p,n,m,pts,r){return mesh(p,n,new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(v=>new T.Vector3(...v))),24,r,8,false),m)}
@@ -22,15 +22,19 @@ export function makeRider(){
  shell(torso,'Neck',[[5.75,.46,.42],[6.1,.42,.39],[7.2,.43,.39],[7.45,.53,.44]],skin);
  shell(hips,'Tropical trouser waist',[[-1.4,1.12,.72],[-.8,1.45,.83],[0,1.41,.77],[.7,1.13,.63],[.85,1.05,.61]],pants,{deform:([x,y,z],a,t)=>[x*(1+.04*Math.sin(a*11)),y,z]});
  const head=g(torso,'Head',0,8.8,0);
- const rings=[[-1.72,.01,.01,0,.23],[-1.52,.68,.63,0,.22],[-1.13,1.02,.91,0,.10],[-.55,1.26,1.03,0,.03],[.12,1.34,1.10,0,0],[.73,1.27,1.04,0,-.05],[1.27,1.01,.89,0,-.09],[1.61,.59,.56,0,-.10],[1.77,.01,.01,0,-.10]];
+ const rings=[[-1.80,.01,.01,0,.23],[-1.60,.62,.67,0,.24],[-1.20,1.04,.94,0,.13],[-.60,1.32,1.09,0,.05],[.10,1.43,1.16,0,0],[.76,1.40,1.13,0,-.03],[1.32,1.16,.98,0,-.08],[1.70,.70,.63,0,-.10],[1.91,.01,.01,0,-.10]];
  const gauss=(x,y,a,b,s,t)=>Math.exp(-(((x-a)/s)**2+((y-b)/t)**2));
  const face=paintedTexture(2048,1024,(c,w,h)=>{c.fillStyle='#be8150';c.fillRect(0,0,w,h);for(let center of [0,w]){for(let s of [-1,1]){let x=center+s*145,y=490;c.save();c.translate(x,y);c.rotate(-s*.10);c.fillStyle='#3b2824';c.beginPath();c.moveTo(-75,2);c.quadraticCurveTo(-15,-66,77,-4);c.quadraticCurveTo(0,53,-75,2);c.fill();c.fillStyle='#fff1e3';c.beginPath();c.moveTo(-65,2);c.quadraticCurveTo(-10,-49,65,-3);c.quadraticCurveTo(0,40,-65,2);c.fill();for(let [r,col] of [[37,'#493125'],[29,'#74523b'],[20,'#231a18'],[8,'#ffffff']]){c.fillStyle=col;c.beginPath();c.arc(r===8?-10:0,r===8?-12:0,r,0,6.283);c.fill()}c.strokeStyle='#30201c';c.lineWidth=5;c.beginPath();c.moveTo(-69,0);c.quadraticCurveTo(-10,-60,72,-5);c.stroke();for(let j=0;j<6;j++){let xx=-30+j*16,yy=-30+Math.abs(xx)*.16;c.beginPath();c.moveTo(xx,yy);c.lineTo(xx+s*10,yy-16);c.stroke()}c.lineWidth=13;c.beginPath();c.moveTo(-65,-80);c.quadraticCurveTo(0,-115,69,-79);c.stroke();c.restore()}let y=745;c.fillStyle='#b95f62';c.beginPath();c.moveTo(center-69,y);c.quadraticCurveTo(center-20,y-22,center,y-10);c.quadraticCurveTo(center+25,y-23,center+69,y);c.quadraticCurveTo(center,y+49,center-69,y);c.fill();c.fillStyle='#e8aaa7';c.beginPath();c.ellipse(center,y+14,48,14,0,0,6.283);c.fill();c.strokeStyle='#854447';c.lineWidth=4;c.beginPath();c.moveTo(center-65,y);c.quadraticCurveTo(center,y+10,center+65,y);c.stroke()}});
  shell(head,'Sculpted painted head',rings,new T.MeshStandardMaterial({map:face,roughness:.34}),{around:96,along:96,deform:([x,y,z],a)=>[x,y,z+Math.max(0,Math.cos(a))**5*(.36*gauss(x,y,0,-.40,.23,.45)+.095*gauss(x,y,0,-.94,.55,.20)+.11*(gauss(x,y,.72,-.45,.4,.35)+gauss(x,y,-.72,-.45,.4,.35)))]});
  for(let s of [-1,1])ell(head,'Ear',skin,s*1.28,-.28,-.04,.23,.42,.23);
  // Rear scalp and crown, with separate swept ribbons reaching mid-back.
- let cap=mesh(head,'Rear scalp',new T.SphereGeometry(1,40,24,Math.PI,Math.PI,0,Math.PI*.85),hair);cap.scale.set(1.39,1.78,1.13);let crown=mesh(head,'Crown',new T.SphereGeometry(1,40,20,0,6.283,0,Math.PI*.30),hair);crown.scale.set(1.43,1.94,1.17);
- let clumps=[];for(let s of [-1,1])for(let i=0;i<26;i++){let u=i/25;clumps.push({width:.12+.07*(i%3),points:[[s*(.12+.22*u),1.66,.40-.88*u],[s*(1.15+.34*u),1.39,-.08-.50*u],[s*(1.53+.3*u),.30,-.48-.52*u],[s*(1.52+.35*u),-1.6,-.72-.42*u],[s*(1.30+.52*u),-3.4,-1.00-.40*u],[s*(1.05+.65*u),-4.8-.55*Math.sin(i),-1.05-.35*u]]})}
- for(let i=0;i<22;i++){let x=(i-10.5)*.115;clumps.push({width:.19,points:[[x*.4,1.65,-.55],[x,.87,-1.16],[x*1.3,-.7,-1.35],[x*1.5,-2.8,-1.45],[x*1.65,-5.25+.25*Math.sin(i),-1.3]]})}
+ // Continuous opaque hair underlay, open around the face; angle zero is front.
+ const hp=[],hi=[],hn=64,hm=32;
+ for(let j=0;j<=hm;j++){let t=j/hm;for(let i=0;i<=hn;i++){let a=i/hn*Math.PI*2,front=Math.max(0,Math.cos(a)),end=2.68-1.72*front**2,polar=.002+t*end;hp.push(1.57*Math.sin(polar)*Math.sin(a),2.07*Math.cos(polar),1.30*Math.sin(polar)*Math.cos(a)-.13)}}
+ for(let j=0;j<hm;j++)for(let i=0;i<hn;i++){let k=j*(hn+1)+i;hi.push(k,k+hn+1,k+1,k+1,k+hn+1,k+hn+2)}let hg=new T.BufferGeometry();hg.setAttribute('position',new T.Float32BufferAttribute(hp,3));hg.setIndex(hi);hg.computeVertexNormals();hair.side=T.DoubleSide;mesh(head,'Continuous swept scalp',hg,hair);
+ shell(head,'Full rear hair volume',[[-5.3,.15,.18,0,-1.05],[-4.6,1.65,.65,0,-1.15],[-3.4,1.95,.78,0,-1.30],[-1.9,1.90,.83,0,-1.37],[-.5,1.65,.77,0,-1.25],[.8,1.48,.63,0,-.98],[1.7,.75,.48,0,-.40],[2.04,.01,.01,0,-.2]],hair);
+ let clumps=[];for(let s of [-1,1])for(let i=0;i<26;i++){let u=i/25;clumps.push({width:.22+.075*(i%3),points:[[s*(.10+.32*u),1.91,.55-.90*u],[s*(1.24+.48*u),1.64,.17-.56*u],[s*(1.75+.35*u),.45,-.15-.56*u],[s*(1.73+.38*u),-1.35,-.36-.50*u],[s*(1.55+.46*u),-3.1,-.73-.50*u],[s*(1.15+.75*u),-4.9-.55*Math.sin(i),-.83-.43*u]]})}
+ for(let i=0;i<22;i++){let x=(i-10.5)*.115;clumps.push({width:.26,points:[[x*.4,1.65,-.55],[x,.87,-1.16],[x*1.3,-.7,-1.35],[x*1.5,-2.8,-1.45],[x*1.65,-5.25+.25*Math.sin(i),-1.3]]})}
  const groom=createGroom(head,clumps,{colors:[0x271914,0x38261e,0x483329,0x302019],segments:20});
  // Rigid molded doll limbs with hinge pivots; each segment's local -Y axis is its length.
  const arms=[],legs=[];
@@ -63,9 +67,9 @@ export function makeRider(){
    let lower=axis.multiplyScalar(d).sub(upper).applyQuaternion(a.quaternion.clone().invert());aimSegment(b,lower);return Math.max(0,end.distanceTo(start)-L1-L2)
  }
  function standing(t=0){hips.position.set(0,14.9,0);torso.rotation.set(0,0,0);head.rotation.set(0,0,0);for(let a of arms){a.shoulder.rotation.set(0,0,a.s*.40);a.elbow.rotation.set(-.20,0,0);a.wrist.rotation.set(0,0,0)}for(let l of legs){l.hip.rotation.set(0,0,l.s*.035);l.knee.rotation.set(0,0,0);l.ankle.rotation.set(0,0,0)}groom.pose(t,{sway:.04})}
- function mounted(scooter,t=0,moving=false){hips.position.set(0,.192/.01,-.065/.01);torso.rotation.set(.24,0,0);head.rotation.set(-.24,0,0);root.updateWorldMatrix(true,true);scooter.root.updateWorldMatrix(true,true);let errors=[];
- for(let a of arms){let target=scooter.handle.localToWorld(new T.Vector3(a.s*.086,-.004,-.001));errors.push(solve(a.shoulder,a.elbow,target,3.65,3.60,new T.Vector3(a.s*.8,-1,-.4)));a.wrist.rotation.set(-.28,0,a.s*.15)}
- for(let l of legs){let target=scooter.root.localToWorld(new T.Vector3(l.s*.039,.064,.041));errors.push(solve(l.hip,l.knee,target,6.9,6.7,new T.Vector3(l.s*.45,0,1)));l.ankle.rotation.set(-.12,0,0)}
+ function mounted(scooter,t=0,moving=false){hips.position.set(0,.200/scale,-.096/scale);torso.rotation.set(.12,0,0);head.rotation.set(-.12,0,0);root.updateWorldMatrix(true,true);scooter.root.updateWorldMatrix(true,true);let errors=[];
+ for(let a of arms){let target=scooter.handle.localToWorld(new T.Vector3(a.s*.086,-.004,-.012));errors.push(solve(a.shoulder,a.elbow,target,3.65,3.60,new T.Vector3(a.s*.8,-1,-.4)));a.wrist.rotation.set(-.48,0,a.s*.12)}
+ for(let l of legs){let target=scooter.root.localToWorld(new T.Vector3(l.s*.052,.049,.023));errors.push(solve(l.hip,l.knee,target,6.9,6.7,new T.Vector3(l.s*.45,0,1)));l.knee.updateWorldMatrix(true,false);let q=l.knee.getWorldQuaternion(new T.Quaternion()).invert().multiply(scooter.root.getWorldQuaternion(new T.Quaternion()));l.ankle.quaternion.copy(q)}
  groom.pose(t,{sway:moving?.16:.045});return errors
  }
  standing();return {root,hips,torso,head,arms,legs,groom,standing,mounted,spec:riderSpec};
