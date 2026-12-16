@@ -20,6 +20,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [`eunoia/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/eunoia) · [page](https://bonoj.github.io/jit/eunoia/) — accessible entertainment and interchangeable browser-local inference laboratory; E0001, device inference unverified.
 
+- [`trivia/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/trivia) · [page](https://bonoj.github.io/jit/trivia/) — reusable curated trivia; initial 25-question Hunger Games pack.
+
 ## Experiments (historical count 81; not a fresh exhaustive count)
 
 - [`mythogenesis/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/mythogenesis) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/mythogenesis/README.md) — procedural lore compiler and Battle Wars satire; concept and pinned Conjoiner only, no browser application.
