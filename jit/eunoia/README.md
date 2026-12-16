@@ -1,0 +1,14 @@
+# Eunoia — a little wonder every day
+
+Independent entertainment laboratory for intellectually capable adults with varying sensory and motor access needs. Preserve intellectual agency as physical agency diminishes. No medical, cognitive-treatment or accessibility-conformance claims. No accounts, advertising, penalties, timers, or personal data collection. Explicit local model downloads only; remote model hosts and CDN see ordinary download requests, not inference prompts.
+
+## Cold boot
+Read CONJOINER.json and verify pinned manifest and all six member identities; read CORE, ROUTES, WORKSPACE, this README and latest CHRONICLE. Source is authoritative. Entry: Eunoia. Preserve other JITs and protected root.
+
+## Architecture
+- engine.mjs: deterministic puzzle generation, category adjudication, hints, model registry and fixed probes.
+- inference.worker.mjs: interchangeable model adapter with one resident pipeline, load/generate, progress, explicit terminate/unload. Transformers.js 3.7.2; selectable WebGPU/WASM and q4/q8/fp16; compatibility not assumed. Cache via browser library. No automatic fallback or weight downloads.
+- index.html: accessible-first Affinity, 22–48px adjustable type, light/dark, large buttons, no precision gestures; settings persistent where storage available; optional experimental model explanation after correct solution; fixed three-probe lab and JSON export. No inference required to play.
+
+## Frontier E0001
+[Play](https://bonoj.github.io/jit/eunoia/). Three candidate models registered: SmolLM2 360M Instruct, Qwen2.5 0.5B Instruct, Qwen3 0.6B. Model repositories checked; browser/device/dtype combinations not verified. 30 curated semantic groups, deterministic six/nine-word puzzle variants; finite corpus, not unbounded generated puzzles. Model prose not answer authority. 4,800 deterministic assertions passed across 600 puzzles; source syntax checked. Next E0002: run actual smartphone model load and matched probes, record backend/quantization/load and generation times, failures and qualitative output; compare against deterministic no-model baseline. Do not expand the model-generated puzzle authority until validation design is justified. Explore literature and logic as separate engines later. No background worker outside open browser session.
