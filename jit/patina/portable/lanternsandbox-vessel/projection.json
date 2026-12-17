@@ -1,0 +1,579 @@
+{
+  "source": {
+    "repository": "bonoj/LanternSandbox",
+    "commit": "8d8eaf56255a68815a2eb025ee1bc0404a896fcc",
+    "language": "C#"
+  },
+  "method": "Manually selected semantic flow; not complete AST/call graph or live Unity telemetry. L02 geometry inherited; code size mapped to rotor descriptor.",
+  "nodes": [
+    {
+      "id": "generation",
+      "role": "construct",
+      "label": "World generation",
+      "files": [
+        {
+          "name": "WorldGenerator.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/WorldGenerator.cs",
+          "sha": "927161396f05a269c0a5419a271ec0eb922c8755",
+          "lines": 134
+        }
+      ],
+      "lines": 134
+    },
+    {
+      "id": "world",
+      "role": "material",
+      "label": "World state",
+      "files": [
+        {
+          "name": "World.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/World.cs",
+          "sha": "b6e872950d0a6611da1b935d1647e5882144ec3d",
+          "lines": 49
+        },
+        {
+          "name": "Node.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/Node.cs",
+          "sha": "21cca5f4c5086a706f1e066a2e2dcf0cffcd672e",
+          "lines": 119
+        }
+      ],
+      "lines": 168
+    },
+    {
+      "id": "context",
+      "role": "observe",
+      "label": "Context gathering",
+      "files": [
+        {
+          "name": "FleetContextProvider.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/FleetContextProvider.cs",
+          "sha": "3d65f9784578a59ff45126aca8d6933fdf50bb5d",
+          "lines": 359
+        },
+        {
+          "name": "CarrierStatusContextProvider.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/CarrierStatusContextProvider.cs",
+          "sha": "54e52da33d873985a87f6d6729f2637c53a1fce5",
+          "lines": 31
+        },
+        {
+          "name": "HistoryContextProvider.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/HistoryContextProvider.cs",
+          "sha": "7909041c42efbb5a8edc608a95668f051f5a8937",
+          "lines": 36
+        },
+        {
+          "name": "ResourceContextProvider.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/ResourceContextProvider.cs",
+          "sha": "05e9721766c4b9fb3ff08425f58be32e87ac0744",
+          "lines": 29
+        }
+      ],
+      "lines": 455
+    },
+    {
+      "id": "decision",
+      "role": "transform",
+      "label": "Decision selection",
+      "files": [
+        {
+          "name": "FuelOptionProvider.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/FuelOptionProvider.cs",
+          "sha": "789d91969e484f95cdeb1591759322cfe34674d7",
+          "lines": 34
+        },
+        {
+          "name": "DecisionMenuBuilder.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/DecisionMenuBuilder.cs",
+          "sha": "227b05e12f83862e8078ad3b0b65904f428c9e28",
+          "lines": 70
+        },
+        {
+          "name": "LLMDecisionSource.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/LLMDecisionSource.cs",
+          "sha": "55184059e3c103ea09837a65075932afe136404d",
+          "lines": 78
+        },
+        {
+          "name": "DeterministicDroneAgent.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/DeterministicDroneAgent.cs",
+          "sha": "ffbd27bb32b6bc56ea4d0b0431a39c95ff5a02c2",
+          "lines": 162
+        }
+      ],
+      "lines": 344
+    },
+    {
+      "id": "execute",
+      "role": "construct",
+      "label": "Agent execution",
+      "files": [
+        {
+          "name": "AgentController.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/AgentController.cs",
+          "sha": "3c3992b2dbc28c89fbdd42ec04e333b1e63e969e",
+          "lines": 233
+        }
+      ],
+      "lines": 233
+    },
+    {
+      "id": "mobility",
+      "role": "interface",
+      "label": "Travel & relocation",
+      "files": [
+        {
+          "name": "TravelExecutionSystem.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/TravelExecutionSystem.cs",
+          "sha": "8b706958196db489feebd4c3de6b42598b5e4a29",
+          "lines": 59
+        },
+        {
+          "name": "CarrierRelocationExecutionSystem.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/CarrierRelocationExecutionSystem.cs",
+          "sha": "10c13eba6e1cca4802ba4204f5bb93ff0866a83d",
+          "lines": 65
+        }
+      ],
+      "lines": 124
+    },
+    {
+      "id": "survey",
+      "role": "observe",
+      "label": "Scan & transmit",
+      "files": [
+        {
+          "name": "ScanExecutionSystem.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/ScanExecutionSystem.cs",
+          "sha": "5ff0919f15f06566a958c0b6e5d6223f422a1ddb",
+          "lines": 33
+        },
+        {
+          "name": "TransmitExecutionSystem.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/TransmitExecutionSystem.cs",
+          "sha": "5499e5db8b765c30fe5d2a7678e413504ef5f3ca",
+          "lines": 63
+        }
+      ],
+      "lines": 96
+    },
+    {
+      "id": "fuel",
+      "role": "material",
+      "label": "Harvest & delivery",
+      "files": [
+        {
+          "name": "HarvestExecutionSystem.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/HarvestExecutionSystem.cs",
+          "sha": "4ebf19c26400c5652a02265f724f7b4631617bd4",
+          "lines": 33
+        },
+        {
+          "name": "DeliverFuelExecutionSystem.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/DeliverFuelExecutionSystem.cs",
+          "sha": "1f3e81c5ee21b56f91616240dd5e6a253b94f1f4",
+          "lines": 49
+        }
+      ],
+      "lines": 82
+    },
+    {
+      "id": "registry",
+      "role": "constraint",
+      "label": "Fleet registry",
+      "files": [
+        {
+          "name": "FleetRegistry.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/FleetRegistry.cs",
+          "sha": "50e73db8c318399bb6e53189adf52cf6dd200140",
+          "lines": 76
+        }
+      ],
+      "lines": 76
+    },
+    {
+      "id": "fleet",
+      "role": "coordinate",
+      "label": "Fleet coordination",
+      "files": [
+        {
+          "name": "CarrierAgentBase.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/CarrierAgentBase.cs",
+          "sha": "ae4994fadbbdb69f3c4aebe46bbe27ac852b1143",
+          "lines": 168
+        },
+        {
+          "name": "DroneAgentBase.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/DroneAgentBase.cs",
+          "sha": "89507492ad176873fb91087c11e2722046160936",
+          "lines": 102
+        },
+        {
+          "name": "CarrierPriorityExecutionSystem.cs",
+          "url": "https://github.com/bonoj/LanternSandbox/blob/8d8eaf56255a68815a2eb025ee1bc0404a896fcc/Assets/CarrierPriorityExecutionSystem.cs",
+          "sha": "77d1ff1557f8c04f3b9516b9951ce6af7eb0cbc9",
+          "lines": 39
+        }
+      ],
+      "lines": 309
+    }
+  ],
+  "edges": [
+    {
+      "from": "generation",
+      "to": "world",
+      "evidence": "Generator registers generated nodes in World."
+    },
+    {
+      "from": "world",
+      "to": "context",
+      "evidence": "World and node state inform resource/context selection."
+    },
+    {
+      "from": "context",
+      "to": "decision",
+      "evidence": "Context and options are supplied to decision selection."
+    },
+    {
+      "from": "decision",
+      "to": "execute",
+      "evidence": "Controller dispatches selected actions to execution handlers."
+    },
+    {
+      "from": "execute",
+      "to": "context",
+      "evidence": "Action results/state affect subsequent context and decisions."
+    },
+    {
+      "from": "execute",
+      "to": "mobility",
+      "evidence": "Travel and relocation execution."
+    },
+    {
+      "from": "execute",
+      "to": "survey",
+      "evidence": "Scan and transmit execution."
+    },
+    {
+      "from": "execute",
+      "to": "fuel",
+      "evidence": "Harvest and fuel delivery execution."
+    },
+    {
+      "from": "survey",
+      "to": "fleet",
+      "evidence": "Transmit supplies carrier fleet intelligence."
+    },
+    {
+      "from": "fuel",
+      "to": "fleet",
+      "evidence": "Delivery transfers fuel to carrier."
+    },
+    {
+      "from": "registry",
+      "to": "fleet",
+      "evidence": "Fleet registry connects carriers and drones."
+    }
+  ],
+  "topology": {
+    "kind": "layered",
+    "recurrence": 0.3,
+    "groups": [
+      [
+        "generation"
+      ],
+      [
+        "world"
+      ],
+      [
+        "context",
+        "decision",
+        "execute"
+      ],
+      [
+        "mobility"
+      ],
+      [
+        "survey"
+      ],
+      [
+        "fuel"
+      ],
+      [
+        "registry"
+      ],
+      [
+        "fleet"
+      ]
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "depth": [
+      0,
+      1,
+      2,
+      3,
+      3,
+      3,
+      0,
+      4
+    ],
+    "centers": [
+      [
+        -2.4,
+        -0.56,
+        0
+      ],
+      [
+        -1.2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1.2,
+        -1.12,
+        0
+      ],
+      [
+        1.2,
+        0,
+        0
+      ],
+      [
+        1.2,
+        1.12,
+        0
+      ],
+      [
+        -2.4,
+        0.56,
+        0
+      ],
+      [
+        2.4,
+        0,
+        0
+      ]
+    ],
+    "nodes": [
+      {
+        "id": "generation",
+        "role": "construct",
+        "label": "World generation",
+        "x": -2.4,
+        "y": -0.56,
+        "z": 0,
+        "angle": 0.4487989505128276,
+        "group": 0
+      },
+      {
+        "id": "world",
+        "role": "material",
+        "label": "World state",
+        "x": -1.2,
+        "y": 0,
+        "z": 0,
+        "angle": 0.4487989505128276,
+        "group": 1
+      },
+      {
+        "id": "context",
+        "role": "observe",
+        "label": "Context gathering",
+        "x": 0,
+        "y": 0.5766200754575482,
+        "z": 0.2776855930352372,
+        "angle": 0.4487989505128276,
+        "group": 2
+      },
+      {
+        "id": "decision",
+        "role": "transform",
+        "label": "Decision selection",
+        "x": 0,
+        "y": -0.5287928155622366,
+        "z": 0.36052483716071826,
+        "angle": 2.543194052906023,
+        "group": 2
+      },
+      {
+        "id": "execute",
+        "role": "construct",
+        "label": "Agent execution",
+        "x": 0,
+        "y": -0.04782725989531183,
+        "z": -0.6382104301959552,
+        "angle": 4.637589155299218,
+        "group": 2
+      },
+      {
+        "id": "mobility",
+        "role": "interface",
+        "label": "Travel & relocation",
+        "x": 1.2,
+        "y": -1.12,
+        "z": 0,
+        "angle": 0.4487989505128276,
+        "group": 3
+      },
+      {
+        "id": "survey",
+        "role": "observe",
+        "label": "Scan & transmit",
+        "x": 1.2,
+        "y": 0,
+        "z": 0,
+        "angle": 0.4487989505128276,
+        "group": 4
+      },
+      {
+        "id": "fuel",
+        "role": "material",
+        "label": "Harvest & delivery",
+        "x": 1.2,
+        "y": 1.12,
+        "z": 0,
+        "angle": 0.4487989505128276,
+        "group": 5
+      },
+      {
+        "id": "registry",
+        "role": "constraint",
+        "label": "Fleet registry",
+        "x": -2.4,
+        "y": 0.56,
+        "z": 0,
+        "angle": 0.4487989505128276,
+        "group": 6
+      },
+      {
+        "id": "fleet",
+        "role": "coordinate",
+        "label": "Fleet coordination",
+        "x": 2.4,
+        "y": 0,
+        "z": 0,
+        "angle": 0.4487989505128276,
+        "group": 7
+      }
+    ]
+  },
+  "fixture": {
+    "provenance": "Nonblank C# line counts mapped to bounded L02 rotor descriptor by region; artistic proxy, not activity.",
+    "zones": [
+      {
+        "id": "generation",
+        "bay": 0,
+        "region": 0,
+        "load": 119,
+        "lines": 134
+      },
+      {
+        "id": "world",
+        "bay": 1,
+        "region": 1,
+        "load": 130,
+        "lines": 168
+      },
+      {
+        "id": "context",
+        "bay": 2,
+        "region": 2,
+        "load": 216,
+        "lines": 455
+      },
+      {
+        "id": "decision",
+        "bay": 0,
+        "region": 3,
+        "load": 183,
+        "lines": 344
+      },
+      {
+        "id": "execute",
+        "bay": 1,
+        "region": 4,
+        "load": 149,
+        "lines": 233
+      },
+      {
+        "id": "mobility",
+        "bay": 2,
+        "region": 5,
+        "load": 116,
+        "lines": 124
+      },
+      {
+        "id": "survey",
+        "bay": 0,
+        "region": 6,
+        "load": 108,
+        "lines": 96
+      },
+      {
+        "id": "fuel",
+        "bay": 1,
+        "region": 7,
+        "load": 104,
+        "lines": 82
+      },
+      {
+        "id": "registry",
+        "bay": 2,
+        "region": 8,
+        "load": 102,
+        "lines": 76
+      },
+      {
+        "id": "fleet",
+        "bay": 0,
+        "region": 9,
+        "load": 172,
+        "lines": 309
+      }
+    ],
+    "source": "8d8eaf56255a68815a2eb025ee1bc0404a896fcc"
+  },
+  "rendererParent": {
+    "path": "jit/patina/portable/exordium-vessel-reconciled/runtime.mjs",
+    "blob": "895dc73ea40ba7afc70f49913761ddb48ac15f56"
+  }
+}
