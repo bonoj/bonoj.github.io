@@ -33,16 +33,61 @@ for(const sign of [-1,1]){const local=new T.Vector3(sign*cap,0,0),key=p.id+(sign
 const shaft=mesh(g,cyl,dark,sign*cap*.5,0,0,.13,cap,.13);shaft.rotation.z=Math.PI/2;
 const collar=mesh(g,cyl,warm,sign*cap,0,0,rad,2*reconciliation.capHalfWidth,rad);collar.rotation.z=Math.PI/2;
 const lip=mesh(g,ring,gold,sign*cap,0,0,rad*.88,rad*.88,rad*.60);lip.rotation.y=Math.PI/2;}}
-const bridges=[];
-for(const [a,b] of spec.edges){const A=positions.get(a),B=positions.get(b),same=Math.abs(A.x-B.x)<.001,sa=same?1:Math.sign(B.x-A.x),sb=same?1:-sa,ka=a+(sa>0?'/aft':'/fore'),kb=b+(sb>0?'/aft':'/fore'),u=sockets.get(ka),v=sockets.get(kb);
+// BEGIN ROUTING KERNEL — conservative centerline envelopes include both rails and collars.
+function planBridges(spec,topology,reconciliation){
+ const add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,s)=>a.map(x=>x*s),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),len=a=>Math.hypot(...a),dist=(a,b)=>len(sub(a,b)),clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+ const center=new Map(topology.nodes.map(p=>{const s=topology.groups[p.group].length>1?reconciliation.radialSpread:1;return[p.id,[p.x*2.2,p.y*2.1*s,p.z*1.5*s]]}));
+ const rec=new Set(topology.groups.filter(g=>g.length>1).flat()),envelope=.19,stub=.30;
+ // Axial swept cylinders enclose rotating boxes, rings and breathing skin.
+ const obstacles=topology.nodes.map(p=>({id:p.id,c:center.get(p.id),h:(rec.has(p.id)?1.055:.70)+envelope,r:(rec.has(p.id)?1.17:.84)+envelope}));
+ const coreIds=[...rec],coreCenter=mul(coreIds.reduce((a,id)=>add(a,center.get(id)),[0,0,0]),1/coreIds.length);
+ const cage={id:'@cage',c:coreCenter,h:reconciliation.recurrentCap+reconciliation.cageTube+envelope,r:reconciliation.cageRadius+reconciliation.cageTube+envelope};
+ // Exact minimum radial distance on the part of a segment within an expanded axial slab.
+ function hits(a,b,o){const d=sub(b,a),p=sub(a,o.c);let lo=0,hi=1;if(Math.abs(d[0])<1e-9){if(Math.abs(p[0])>o.h)return false;}else{const t1=(-o.h-p[0])/d[0],t2=(o.h-p[0])/d[0];lo=Math.max(lo,Math.min(t1,t2));hi=Math.min(hi,Math.max(t1,t2));if(lo>hi)return false;}const q=d[1]*d[1]+d[2]*d[2],t=q>1e-12?clamp(-(p[1]*d[1]+p[2]*d[2])/q,lo,hi):lo;return Math.hypot(p[1]+t*d[1],p[2]+t*d[2])<=o.r;}
+ // Distance between two finite segments, including endpoint cases.
+ function segDistance(a,b,c,d){const u=sub(b,a),v=sub(d,c),w=sub(a,c),A=dot(u,u),B=dot(u,v),C=dot(v,v),D=dot(u,w),E=dot(v,w),den=A*C-B*B;const opts=[[0,C?clamp(E/C,0,1):0],[1,C?clamp((E+B)/C,0,1):0],[A?clamp(-D/A,0,1):0,0],[A?clamp((B-D)/A,0,1):0,1]];if(den>1e-10){const s=(B*E-C*D)/den,t=(A*E-B*D)/den;if(s>=0&&s<=1&&t>=0&&t<=1)opts.push([s,t]);}return Math.min(...opts.map(([s,t])=>len(sub(add(w,mul(u,s)),mul(v,t)))));}
+ const routes=[],directBlocked=[];
+ for(const [a,b] of spec.edges){const A=center.get(a),B=center.get(b),same=Math.abs(A[0]-B[0])<.001,sa=same?1:Math.sign(B[0]-A[0]),sb=same?1:-sa;
+ const cap=id=>rec.has(id)?reconciliation.recurrentCap:reconciliation.ordinaryCap;
+ const u=add(A,[sa*cap(a),0,0]),v=add(B,[sb*cap(b),0,0]),s=add(u,[sa*stub,0,0]),t=add(v,[sb*stub,0,0]);
+ // A bridge entering a core cap may pass through the cap's own mating plane.
+ // Its main route must stay outside the cage slab just like unrelated links.
+ const obs=[...obstacles,cage];
+ const valid=(x,y)=>!obs.some(o=>hits(x,y,o))&&!routes.some(r=>![r.a,r.b].includes(a)&&![r.a,r.b].includes(b)&&r.points.slice(1).some((q,i)=>segDistance(x,y,r.points[i],q)<.38));
+ const directValid=valid(s,t);if(!directValid)directBlocked.push([a,b]);
+ let route=[s,t];
+ if(!directValid){
+  const pts=[s,t];
+  for(const o of obs){for(const sign of [-1,1])for(let k=0;k<16;k++){const a=k*Math.PI/8,rr=(o.r+.14)/Math.cos(Math.PI/16);pts.push(add(o.c,[sign*(o.h+.10),rr*Math.cos(a),rr*Math.sin(a)]));}}
+  const candidates=pts.filter((p,i)=>i<2||!obs.some(o=>hits(p,p,o)));
+  const n=candidates.length,ds=Array(n).fill(Infinity),prev=Array(n).fill(-1),seen=new Set();ds[0]=0;
+  for(let i=0;i<n;i++){let k=-1;for(let j=0;j<n;j++)if(!seen.has(j)&&(k<0||ds[j]<ds[k]))k=j;if(k<0||!Number.isFinite(ds[k]))break;if(k===1)break;seen.add(k);for(let j=0;j<n;j++){if(seen.has(j))continue;const cost=ds[k]+dist(candidates[k],candidates[j])+.09;if(cost<ds[j]&&valid(candidates[k],candidates[j])){ds[j]=cost;prev[j]=k;}}}
+  if(!Number.isFinite(ds[1]))throw Error('No collision-free bridge '+a+' → '+b);route=[];for(let j=1;j>=0;j=prev[j])route.unshift(candidates[j]);
+ }
+ // The short straight stubs may mate to their own cap/cage only; other modules remain forbidden.
+ for(const [x,y,id] of [[u,s,a],[t,v,b]])if(obstacles.some(o=>o.id!==id&&hits(x,y,o))||(!rec.has(id)&&hits(x,y,cage)))throw Error('Blocked cap stub '+id);
+ const points=[u,...route,v];
+ routes.push({a,b,from:a+(sa>0?'/aft':'/fore'),to:b+(sb>0?'/aft':'/fore'),points,length:points.slice(1).reduce((z,p,i)=>z+dist(points[i],p),0),detour:!directValid});
+ }
+ // Independent final checks against all expanded obstacles and unrelated link segments.
+ for(const r of routes){for(let i=1;i<r.points.length-2;i++)if([...obstacles,cage].some(o=>hits(r.points[i],r.points[i+1],o)))throw Error('Invalid route '+r.a+' → '+r.b);}
+ for(let i=0;i<routes.length;i++)for(let j=i+1;j<routes.length;j++){const a=routes[i],b=routes[j];if([a.a,a.b].some(id=>[b.a,b.b].includes(id)))continue;for(let m=1;m<a.points.length;m++)for(let n=1;n<b.points.length;n++)if(segDistance(a.points[m-1],a.points[m],b.points[n-1],b.points[n])<.38)throw Error('Unrelated bridges collide '+a.a+' / '+b.a);}
+ return {routes,directBlocked,obstacles:obstacles.length+1};
+}
+// END ROUTING KERNEL
+
+const routePlan=planBridges(spec,topology,reconciliation),bridges=routePlan.routes;
+const jointGeo=new T.SphereGeometry(.09,10,8);
+for(const link of bridges){const points=link.points.map(p=>new T.Vector3(...p)),u=points[0],v=points.at(-1);
 const transverse=new T.Vector3(0,-(v.z-u.z),v.y-u.y);if(transverse.lengthSq()<1e-8)transverse.set(0,0,1);transverse.normalize().multiplyScalar(reconciliation.railOffset);
-for(const sign of [-1,1])beam(root,u.clone().addScaledVector(transverse,sign),v.clone().addScaledVector(transverse,sign),reconciliation.railRadius);
-const mid=u.clone().add(v).multiplyScalar(.5),d=v.clone().sub(u).normalize(),joint=mesh(root,cyl,gold,...mid.toArray(),.16,.12,.16);joint.quaternion.setFromUnitVectors(unit,d);
-bridges.push({a,b,from:ka,to:kb,length:u.distanceTo(v)});}
+for(const sign of [-1,1]){const rail=points.map(p=>p.clone().addScaledVector(transverse,sign));for(let i=1;i<rail.length;i++)beam(root,rail[i-1],rail[i],reconciliation.railRadius);
+for(let i=1;i<rail.length-1;i++)mesh(root,jointGeo,gold,...rail[i].toArray(),1,1,1);}
+for(let i=1;i<points.length-1;i++){const c=points[i];beam(root,c.clone().addScaledVector(transverse,-1),c.clone().addScaledVector(transverse,1),.068,warm);}
+}
 const recurrentGroup=topology.groups.find(g=>g.length>1);const center=recurrentGroup.reduce((v,id)=>v.add(positions.get(id)),new T.Vector3()).multiplyScalar(1/recurrentGroup.length);
 const cage=new T.Group();root.add(cage);const cageGeo=new T.TorusGeometry(reconciliation.cageRadius,reconciliation.cageTube,8,64);
 for(const sign of [-1,1]){const plane=center.x+sign*reconciliation.recurrentCap,hoop=mesh(cage,cageGeo,frameMat,plane,center.y,center.z,1,1,1);hoop.rotation.y=Math.PI/2;
 for(const id of recurrentGroup){const socket=sockets.get(id+(sign>0?'/aft':'/fore')),radial=new T.Vector3(0,socket.y-center.y,socket.z-center.z).normalize(),outer=new T.Vector3(plane,center.y,center.z).addScaledVector(radial,reconciliation.cageRadius);beam(cage,socket,outer,.065,frameMat);}}
 function layout(){const w=Math.max(1,cv.clientWidth),h=Math.max(1,cv.clientHeight);r.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();camera.position.set(0,3.5,Math.max(17,15/camera.aspect));ctrl.target.set(0,0,0);ctrl.minDistance=1.8;ctrl.maxDistance=65;ctrl.update();}layout();addEventListener('resize',layout);
 const start=performance.now(),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let first=true;
-function frame(now){const t=reduced?0:Math.max(0,now-start)/1000;for(const x of animated){const v=.35+.65*(.5+.5*Math.sin(t*(.6+x.load/200)+x.phase));x.lamp.color.setRGB(.20*v,.9*v,.65*v);}for(const a of rotors)a.hub.rotation.x=a.phase+t*a.speed*(a.phase>2?-1:1);for(const m of membranes)m.uniforms.time.value=t;root.rotation.y=.20*Math.sin(t*.12);root.rotation.z=.06*Math.sin(t*.09);ctrl.update();r.render(scene,camera);if(first){first=false;status.textContent='LANTERNSANDBOX · '+window.PATINA_LANTERNSANDBOX_BUILD.slice(0,8)+' · L02 · SOURCE PROJECTION';window.PatinaLanternSandbox={build:window.PATINA_LANTERNSANDBOX_BUILD,firstFrame:true,inspect:()=>({source:f.source,regions:topology.groups.length,nodes:topology.nodes.length,edges:spec.edges.length,rotors:rotors.length,sockets:sockets.size,bridges:bridges.length,reconciliation,skinTriangles:membranes.length*40*48*2,drawCalls:r.info.render.calls})};}requestAnimationFrame(frame);}frame(performance.now());}catch(e){status.textContent=phase+' FAILED: '+e.message;console.error(e);}
+function frame(now){const t=reduced?0:Math.max(0,now-start)/1000;for(const x of animated){const v=.35+.65*(.5+.5*Math.sin(t*(.6+x.load/200)+x.phase));x.lamp.color.setRGB(.20*v,.9*v,.65*v);}for(const a of rotors)a.hub.rotation.x=a.phase+t*a.speed*(a.phase>2?-1:1);for(const m of membranes)m.uniforms.time.value=t;root.rotation.y=.20*Math.sin(t*.12);root.rotation.z=.06*Math.sin(t*.09);ctrl.update();r.render(scene,camera);if(first){first=false;status.textContent='LANTERNSANDBOX · '+window.PATINA_LANTERNSANDBOX_BUILD.slice(0,8)+' · L02 · SOURCE PROJECTION';window.PatinaLanternSandbox={build:window.PATINA_LANTERNSANDBOX_BUILD,firstFrame:true,inspect:()=>({source:f.source,regions:topology.groups.length,nodes:topology.nodes.length,edges:spec.edges.length,rotors:rotors.length,sockets:sockets.size,bridges:bridges.length,detours:routePlan.directBlocked,routeLengths:bridges.map(({a,b,length})=>({a,b,length})),reconciliation,skinTriangles:membranes.length*40*48*2,drawCalls:r.info.render.calls})};}requestAnimationFrame(frame);}frame(performance.now());}catch(e){status.textContent=phase+' FAILED: '+e.message;console.error(e);}

@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const source=readFileSync(new URL('./runtime.mjs',import.meta.url),'utf8');
+const fixture=source.match(/const spec=(\{.*?\}),topology=(\{.*?\});\nconst reconciliation=(\{.*?\});/s);
+assert.ok(fixture);
+const [spec,topology,reconciliation]=fixture.slice(1).map(JSON.parse);
+const kernel=source.split('// BEGIN ROUTING KERNEL')[1].split('// END ROUTING KERNEL')[0];
+const planBridges=new Function('// BEGIN ROUTING KERNEL'+kernel+'\nreturn planBridges;')();
+const plan=planBridges(spec,topology,reconciliation);
+assert.deepEqual(plan,planBridges(spec,topology,reconciliation),'deterministic routing');
+assert.equal(plan.routes.length,spec.edges.length,'all semantic links retained');
+assert.deepEqual(plan.directBlocked,[['registry','fleet']],'baseline obstruction identified');
+const long=plan.routes.find(r=>r.a==='registry'&&r.b==='fleet');
+assert.ok(long.detour&&long.points.length>4&&long.length>9,'external detour');
+assert.ok(long.points.some(p=>Math.hypot(p[1],p[2])>3.3),'clears outer cage');
+assert.ok(plan.routes.every(r=>r.points.every(p=>p.every(Number.isFinite))),'finite coordinates');
+assert.equal(plan.obstacles,11,'module and cage envelopes');
+console.log('LANTERN ROUTING AUDIT PASS: '+plan.routes.length+' routes; '+plan.directBlocked.length+' detour; external length '+long.length.toFixed(3));
