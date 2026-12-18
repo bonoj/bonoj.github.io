@@ -203,3 +203,5 @@ All directories below are listed relative to `jit/`, including nested asset and 
 - **Leaf** — premium consumer-product satire, 24 linked routes, cart/search/compare and shared UI. **Minor success** by creator assessment; remaining live deployment and interaction verification should not be inferred from source commits.
 
 These three share presentation patterns (brand, navigation, cinematic hero, editorial sections, calls to action, footer), but no shared framework is established. Next step is choosing another satirical target, not prematurely abstracting a renderer.
+
+- [Department of Permitted Curiosity](https://bonoj.github.io/jit/department-of-permitted-curiosity/) — interactive Three.js bureaucratic satire; browser verification pending.
