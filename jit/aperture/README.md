@@ -14,3 +14,5 @@ Next: explore procedural visual feedback and additional simulation specimens. Pr
 [Machine-readable index](versions.json). Root is now a static experiment index. Append new version directories and update both indexes; preserve previous versions. Live runtime unverified.
 
 - [E03](e03/) — inhibitory kill feedback, uniform control, fast/slow memory, trace and active-area readout. Matched browser seeds; not exact Python reproduction. Runtime unverified.
+
+- [E04](e04/) — Shepherd: periodic component observer, topology abort, goal-directed memory pulses, trails, memory view and accelerated maturation. Browser runtime unverified.
