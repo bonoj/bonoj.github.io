@@ -12,3 +12,5 @@ Next: explore procedural visual feedback and additional simulation specimens. Pr
 - [E02](e02/) — environmental memory; matched browser seeds, uniform/gradient/memory modes, activity/trace views. Changing mode resets. Touch invalidates matched comparison. 192² browser approximation, not exact Python reproduction.
 
 [Machine-readable index](versions.json). Root is now a static experiment index. Append new version directories and update both indexes; preserve previous versions. Live runtime unverified.
+
+- [E03](e03/) — inhibitory kill feedback, uniform control, fast/slow memory, trace and active-area readout. Matched browser seeds; not exact Python reproduction. Runtime unverified.
