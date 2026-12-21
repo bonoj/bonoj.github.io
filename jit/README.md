@@ -209,3 +209,5 @@ These three share presentation patterns (brand, navigation, cinematic hero, edit
 - [Department of Permitted Curiosity](https://bonoj.github.io/jit/department-of-permitted-curiosity/) — interactive Three.js bureaucratic satire; browser verification pending.
 
 - [`basin/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/basin) · [page](https://bonoj.github.io/jit/basin/) — Symbiont portrait ecology game, B0001.
+
+- [`aperture/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/aperture) · [page](https://bonoj.github.io/jit/aperture/) — living chemical field, E01; browser-local reaction diffusion, live verification pending.
