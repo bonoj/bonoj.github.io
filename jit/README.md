@@ -24,6 +24,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [`cardworld/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/cardworld) · [page](https://bonoj.github.io/jit/cardworld/) — illustrated scenes as independent interactive geometry; Three Doors specimen.
 
+- [`illumination/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/illumination) · [page](https://bonoj.github.io/jit/illumination/) — illustrated Three.js material laboratory, E01; runtime witness pending.
+
 ## Experiments (historical count 81; not a fresh exhaustive count)
 
 - [`mythogenesis/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/mythogenesis) · [README](https://github.com/bonoj/bonoj.github.io/blob/master/jit/mythogenesis/README.md) — procedural lore compiler and Battle Wars satire; concept and pinned Conjoiner only, no browser application.
