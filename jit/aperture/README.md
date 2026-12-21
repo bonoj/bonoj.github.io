@@ -5,3 +5,10 @@
 E01: Living chemical field. Gray–Scott reaction diffusion, 192² periodic grid, four chemistry presets, touch disturbances, pause/reset/speed. Browser-local, no dependencies. Port of B056 chat simulation; public page contains only simulation, no private research material. Random initialization, not exact Python specimen reproduction. Source committed and read back; Pages and runtime verification pending.
 
 Next: explore procedural visual feedback and additional simulation specimens. Preserve E01.
+
+## Version index
+
+- [E01](e01/) — original page preserved byte for byte.
+- [E02](e02/) — environmental memory; matched browser seeds, uniform/gradient/memory modes, activity/trace views. Changing mode resets. Touch invalidates matched comparison. 192² browser approximation, not exact Python reproduction.
+
+[Machine-readable index](versions.json). Root is now a static experiment index. Append new version directories and update both indexes; preserve previous versions. Live runtime unverified.
