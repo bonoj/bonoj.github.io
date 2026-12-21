@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Illumination · E01</title><style>
+*{box-sizing:border-box}body{margin:0;background:#102c27;color:#f5dfb3;font:14px system-ui}main{max-width:900px;margin:auto}header{padding:14px 18px;letter-spacing:.14em}#stage{height:clamp(280px,58dvh,650px);touch-action:none;position:relative}canvas{display:block;width:100%;height:100%}#controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:14px}label{display:grid;gap:6px}input{width:100%;accent-color:#e4b55e}button,select{background:#234c40;color:inherit;border:1px solid #82916d;border-radius:7px;padding:10px}#status{padding:0 14px 14px;color:#b5c6ac}
+</style><main><header>ILLUMINATION / E01</header><div id="stage"></div><div id="controls"><button id="spin">Pause rotation</button><select id="shape" aria-label="Ornament shape"><option>Sunburst</option><option>Reliquary</option><option>Crown</option></select><select id="palette" aria-label="Gem palette"><option>Ruby</option><option>Emerald</option><option>Sapphire</option></select><button id="reset">Reset view</button><label>Ink weight<input id="ink" type="range" min="0" max="3" step=".1" value="1.2"></label><label>Light angle<input id="light" type="range" min="0" max="360" value="35"></label><label>Faceting<input id="facet" type="range" min="5" max="16" value="12"></label><label>Gold ornament<input id="orn" type="range" min="8" max="32" step="2" value="24"></label></div><div id="status" role="status">Loading Three.js…</div></main>
+<script type="module">
+const $=id=>document.getElementById(id),stage=$('stage');let spinning=true,yaw=.15,pitch=.1,drag=false,x=0,y=0;
+const palettes=[['#b62938','#f36a3d','#60152e','#ffae71'],['#197c67','#64c9a4','#123d3d','#b3e7bc'],['#315f9f','#7db9d9','#252b59','#c5d7ff']];
+try{
+const T=await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+const renderer=new T.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0x163e35);stage.append(renderer.domElement);
+const scene=new T.Scene(),camera=new T.PerspectiveCamera(36,1,.1,100),group=new T.Group();scene.add(group);camera.position.z=8;
+scene.add(new T.AmbientLight(0xffe5c4,1.1));const sun=new T.DirectionalLight(0xffe5c0,2);scene.add(sun);
+const grad=new T.DataTexture(new Uint8Array([65,145,235,255]),4,1,T.RedFormat);grad.minFilter=grad.magFilter=T.NearestFilter;grad.generateMipmaps=false;grad.needsUpdate=true;
+const toon=c=>new T.MeshToonMaterial({color:c,gradientMap:grad}),gold=toon(0xe3ac52),pale=toon(0xffd994),dark=toon(0x88602c),ink=new T.MeshBasicMaterial({color:0x34251e,side:T.BackSide});let outlines=[],gemMaterial;
+function add(g,m,x=0,y=0,z=0,outline=true){const mesh=new T.Mesh(g,m);mesh.position.set(x,y,z);group.add(mesh);if(outline){const edge=new T.Mesh(g,ink);mesh.add(edge);outlines.push(edge)}return mesh}
+function torus(r,t,m,z){return add(new T.TorusGeometry(r,t,8,64),m,0,0,z)}
+function rebuild(){for(const o of [...group.children]){group.remove(o);o.geometry.dispose()}if(gemMaterial)gemMaterial.dispose();outlines=[];const n=+$('facet').value,m=+$('orn').value,shape=$('shape').selectedIndex,pal=palettes[$('palette').selectedIndex];
+const base=add(new T.CylinderGeometry(1.23,1.2,.23,64),dark,0,0,-.12);base.rotation.x=Math.PI/2;torus(1.12,.10,gold,.06);torus(1.23,.035,pale,.08);
+let positions=[],cs=[],col=new T.Color();const ring=(r,z,i,off=0)=>[r*Math.cos(i*2*Math.PI/n+off),r*Math.sin(i*2*Math.PI/n+off),z];
+function tri(a,b,c,k){positions.push(...a,...b,...c);col.set(pal[k]);for(let j=0;j<3;j++)cs.push(col.r,col.g,col.b)}
+for(let i=0;i<n;i++){let a=ring(1.04,.09,i),b=ring(1.04,.09,i+1),c=ring(.66,.52,i,.13),d=ring(.66,.52,i+1,.13);tri(a,b,c,i%3);tri(b,d,c,(i+1)%4);tri(c,d,[0,0,.61],0)}
+const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(positions,3));geo.setAttribute('color',new T.Float32BufferAttribute(cs,3));geo.computeVertexNormals();gemMaterial=new T.MeshToonMaterial({vertexColors:true,gradientMap:grad,side:T.DoubleSide});add(geo,gemMaterial,0,0,0,false);
+for(let i=0;i<64;i++){let a=i*Math.PI/32;add(new T.SphereGeometry(.036,7,5),pale,1.18*Math.cos(a),1.18*Math.sin(a),.17)}
+for(let i=0;i<m;i++){let a=i*2*Math.PI/m,r=shape===1?1.48:shape===2?1.48+.22*Math.cos(5*a):1.72,len=r-1.25;let rod=add(new T.CylinderGeometry(.045,.065,len,6),gold,(1.25+len/2)*Math.cos(a),(1.25+len/2)*Math.sin(a),-.03);rod.rotation.z=a-Math.PI/2;add(new T.IcosahedronGeometry(.115,0),i%2?gold:pale,1.34*Math.cos(a),1.34*Math.sin(a),.02);add(new T.IcosahedronGeometry(.065,0),pale,r*Math.cos(a),r*Math.sin(a),-.03)}
+for(let i=0;i<4;i++){let a=i*Math.PI/2+.4;add(new T.SphereGeometry(.075,8,5),gold,1.03*Math.cos(a),1.03*Math.sin(a),.19)}
+}
+for(const id of ['facet','orn','shape','palette'])$(id).oninput=rebuild;
+$('spin').onclick=()=>{spinning=!spinning;$('spin').textContent=spinning?'Pause rotation':'Resume rotation'};$('reset').onclick=()=>{yaw=.15;pitch=.1};
+stage.onpointerdown=e=>{drag=true;x=e.clientX;y=e.clientY;stage.setPointerCapture(e.pointerId)};stage.onpointermove=e=>{if(drag){yaw+=(e.clientX-x)*.012;pitch=Math.max(-1.4,Math.min(1.4,pitch+(e.clientY-y)*.012));x=e.clientX;y=e.clientY}};stage.onpointerup=stage.onpointercancel=stage.onlostpointercapture=()=>drag=false;
+rebuild();$('status').textContent='Three.js · Drag to orbit · E01';
+window.Illumination={inspect:()=>({edition:'E01',facets:+$('facet').value,ornaments:+$('orn').value,meshCount:group.children.length,yaw,pitch,spinning})};
+let prev=performance.now();function frame(now){const dt=Math.min(.05,(now-prev)/1000);prev=now;const w=stage.clientWidth,h=stage.clientHeight;if(w&&h){renderer.setSize(w,h,false);camera.aspect=w/h;camera.position.z=8*Math.max(1,1/camera.aspect);camera.updateProjectionMatrix()}if(spinning&&!drag)yaw+=dt*.36;group.rotation.set(pitch,yaw,0);let a=+$('light').value*Math.PI/180;sun.position.set(4*Math.cos(a),4*Math.sin(a),4);for(const o of outlines){o.visible=+$('ink').value>0;o.scale.setScalar(1+.018*+$('ink').value)}renderer.render(scene,camera);requestAnimationFrame(frame)}requestAnimationFrame(frame);
+}catch(e){$('status').textContent='Three.js initialization failed: '+e.message}
+</script></html>
