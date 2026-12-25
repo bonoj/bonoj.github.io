@@ -2,3 +2,6 @@
 
 ## 2026-12-25 — P001 founding
 Human authorized publication and Conjoiner adoption; chat prototype received positive human feedback. Verified all six pinned member blob identities and read operational entry documents. Standalone adaptation retains shader and procedural texture logic. Next: SILPOM comparison. No standalone runtime witness at authoring.
+
+## 2026-12-25 — P002 silhouette experiment
+Human authorized SILPOM and index. Preserved P001 HTML and module; added six-face inward height-field ray intersection with miss discard, binary refinement and local lighting. No browser execution or performance measurement yet. Compare silhouette at matched orientation and relief.
