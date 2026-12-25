@@ -13,5 +13,8 @@ Chat prototype adapted to standalone fullscreen HTML and native ESM. Procedural 
 ## P003 — Screen-space displacement
 [Specimen](ssdm.html). Three G-buffer passes store view-space normals, positions, and color/height. A bounded 9×9 inverse gather reprojects displaced samples and selects nearest depth. Same procedural stone generator; smaller relief range for finite search radius. Screen-space visibility only: missing hidden surfaces, holes, aliasing, and finite search radius are expected limitations. Half-float render targets require compatible WebGL2 hardware. No runtime witness yet.
 
+## P004 — The Mist Ruin
+[Specimen](ruin.html). Hybrid ruin: POM wall infill, irregular geometric quoins and arch voussoirs, rubble, isolated SILPOM fallen block, terrain and distant trees. Adjustable exponential haze and distance-dependent POM sampling; orbit drag, wheel or Near/Far. SILPOM remains expensive and is restricted to one block. No runtime witness yet.
+
 ## Frontier
 Compare P001/P002 at grazing angles, edges, shadows and performance; browser witness pending.
