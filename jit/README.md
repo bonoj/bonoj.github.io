@@ -213,3 +213,5 @@ These three share presentation patterns (brand, navigation, cinematic hero, edit
 - [`basin/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/basin) · [page](https://bonoj.github.io/jit/basin/) — Symbiont portrait ecology game, B0001.
 
 - [`aperture/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/aperture) · [page](https://bonoj.github.io/jit/aperture/) — living chemical field, E01; browser-local reaction diffusion, live verification pending.
+
+- [Sand Place — Battle Wars](sand-place/) — living desert settlement.
