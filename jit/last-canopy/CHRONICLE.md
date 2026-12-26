@@ -33,3 +33,9 @@ Planted swords suppress tide locally. One vanishes at tick 45 in the browser con
 Finite sanctuary slots, deterministic first-come allocation, stranded inhabitants and resident labor constructing huts. No seeded huts. Stranded inhabitants remain stationary until capacity opens; browser unverified.
 
 [Evidence](evidence/E06.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/d7096884da723ba500a52e30c769514b21455d27/jit/last-canopy/index.html). Next E07: stranded inhabitants form unsanctioned shelters from living networks; cleaving affects their survival.
+
+## 2026-12-26T12:22:30.296Z — E07
+
+Excluded inhabitants seek nearest living bond; proximity reduces exposure. Cleaving destroys shelter and restores exposure. Wild shelter is proximity-based, not constructed architecture. Browser unverified.
+
+[Evidence](evidence/E07.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/b36f5b8fd1b1af89690ed0da08e1bbdbd0df5c15/jit/last-canopy/index.html). Next E08: reciprocal human-network influence and persistent wild settlements.
