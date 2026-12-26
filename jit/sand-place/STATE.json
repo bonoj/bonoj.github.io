@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 2,
-  "active": "S003",
+  "revision": 3,
+  "active": "S004",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -34,11 +34,24 @@
     },
     {
       "id": "S003",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S002"
       ],
       "intent": "Introduce spatial construction, dismantling and salvage recovery",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S004",
+      "status": "ready",
+      "depends": [
+        "S003"
+      ],
+      "intent": "Make solar energy spatial and contested with day-night cycles and energy storage",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -50,7 +63,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S003"
+      "next": "S004"
     }
   ],
   "receipts": [
@@ -118,6 +131,38 @@
       ],
       "finding": "qualified",
       "summary": "Faction specialization implemented and tested; published source verified, deployment not observed."
+    },
+    {
+      "task": "S003",
+      "revision": 2,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:38:34.432Z",
+      "ended": "2026-12-26T02:38:48.467Z",
+      "evidence": [
+        "evidence/S003-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Spatial shelters and tap recycling implemented; material conserved; browser deployment not observed."
     }
   ],
   "switches": []

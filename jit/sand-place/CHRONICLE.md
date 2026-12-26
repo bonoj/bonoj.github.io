@@ -23,3 +23,7 @@ Human confirms working JIT from initial build. Prior public retrieval blocker wa
 ## 2026-12-26T02:36:03.991Z — S002
 
 Faction speed, capacity, solar yield and build costs differentiated. Shared salvage competition retained. Seed 42, 3600 ticks: 440 units conserved, shelters 11/11/15. Exact source readback; publisher not observed. Modular dismantling deferred to S003.
+
+## 2026-12-26T02:38:48.467Z — S003
+
+Shelters now spatial entities with material inventory. Tap shelter to dismantle into salvage; tap empty sand to inject salvage. 440 units before and after recycling; 456 after 360 additional ticks and two deposits. Exact source readback; transformed JS test, browser and publisher not observed.
