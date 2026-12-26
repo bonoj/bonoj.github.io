@@ -1,13 +1,11 @@
 {
   "adoptionRevision": 0,
-  "revision": 0,
-  "active": "S001",
+  "revision": 1,
+  "active": "S002",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
-    "CONTINUATION.json",
-    "CHRONICLE.md",
-    "attempts/S001-a01.json"
+    "CONTINUATION.json"
   ],
   "tasks": [
     {
@@ -18,17 +16,64 @@
         "simulation-test",
         "public-entry"
       ],
-      "status": "ready",
+      "status": "done",
       "depends": []
+    },
+    {
+      "id": "S002",
+      "status": "ready",
+      "depends": [
+        "S001"
+      ],
+      "intent": "Develop the game: meaningful faction differences, contested resources and modular settlement growth",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
     }
   ],
   "streams": [
     {
       "id": "game",
       "status": "active",
-      "next": "S001"
+      "next": "S002"
     }
   ],
-  "receipts": [],
+  "receipts": [
+    {
+      "task": "S001",
+      "revision": 0,
+      "trigger": "review",
+      "started": "2026-12-26T02:35:09.557Z",
+      "ended": "2026-12-26T02:35:09.557Z",
+      "evidence": [
+        "evidence/S001-a01.json",
+        "evidence/S001-witness.json"
+      ],
+      "changed": [
+        "STATE.json",
+        "README.md",
+        "CHRONICLE.md",
+        "evidence/S001-witness.json"
+      ],
+      "checks": [
+        {
+          "id": "game-source",
+          "pass": true
+        },
+        {
+          "id": "simulation-test",
+          "pass": true
+        },
+        {
+          "id": "public-entry",
+          "pass": true
+        }
+      ],
+      "finding": "confirmed",
+      "summary": "Existing source and simulation verified; human confirms public JIT worked from initial release."
+    }
+  ],
   "switches": []
 }

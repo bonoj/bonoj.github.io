@@ -15,3 +15,7 @@ Human authorized replacing failed minimal candidate with Mythogenesis-derived li
 ## 2026-12-26T02:33:04.287Z — S001 attempt outcome
 
 Four simulation checks passed in transformed JavaScript, seed 42, 3600 ticks twice; 440 salvage units conserved, shelters 12/11/11. Publisher completed successfully. Public entry retrieval inaccessible; acceptance incomplete. Preserve evidence and S001 frontier. Next attempt verify public entry without rebuilding source.
+
+## 2026-12-26T02:35:09.557Z — S001 closed; trial friction corrected
+
+Human confirms working JIT from initial build. Prior public retrieval blocker was unsupported. Preserve historical attempt, accept witness, advance via extracted kernel (transformed JS). Routine release gates now proportionate; arrow means domain improvement, not administrative ritual. S002 active.

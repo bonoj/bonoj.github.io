@@ -1,7 +1,5 @@
 # Sand Place — Battle Wars
 
-Living desert settlement, three factions, solar energy, salvage and modular construction. Scope: this JIT only.
+Living desert settlement. One arrow authorizes a coherent playable improvement. Verify pins and orient from STATE; recover outstanding attempts when relevant. Do the work, test proportionately, commit source and evidence, advance in the same turn. Successful publisher plus verified source suffices for routine release; direct human runtime observations count as evidence. Do not require human testing or independent URL retrieval as routine gates. Preserve genuine failures; distinguish untested from failed. No plan-only arrow replies, redundant tests or administrative-only increments unless a real blocker prevents domain work. Keep evidence concise. Human may redirect at any time.
 
-Cold entry: verify Conjoiner and Continuation pins, read operational entry, load STATE and requiredReads, run packet, inspect current attempts. One arrow authorizes one coherent increment. Recover staged or passed attempts before new work. Stage and verify source before execution, execute, independently accept, record outcome. Reconcile evidence and chronicle; CAS commit and exact readback. Intermediate writes are not completion. Human can redirect or suspend. No background execution.
-
-S001: source exists; attempt S001-a01 recorded; simulation checks passed and publisher succeeded. Verify public entry in a new attempt before advance. Real durable adapter and native execution not yet verified. Do not claim runtime success from source readback.
+S001 closed. S002 active: meaningful faction differences, contested resources and modular settlement growth.
