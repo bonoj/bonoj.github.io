@@ -6,6 +6,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [The Last Canopy](last-canopy/README.md) · [page](https://bonoj.github.io/jit/last-canopy/) — E01 dying forest and emergent links; runtime witness pending.
 
+- [Prose Cylinder](prose-cylinder/README.md) — model-originated literary construction expedition; context and continuation only, no page.
+
 ## Operating rules
 
 - Keep JIT work isolated under `jit/`. The root `https://bonoj.github.io/` is protected; do not change its appearance, behavior, dependencies, or publisher as a side effect.
