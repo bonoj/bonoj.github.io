@@ -7,3 +7,7 @@ Human-authorized scoped experimental adoption. Common bundle identities verified
 ## 2026-12-26T02:26:08.539Z — S001 implementation checkpoint
 
 First browser specimen implemented: seeded salvage, autonomous gathering, solar energy, shelter construction, touch input and pause. Runtime and public entry not yet verified; frontier remains S001.
+
+## 2026-12-26T02:31:45.412Z — Continuation replacement
+
+Human authorized replacing failed minimal candidate with Mythogenesis-derived lifecycle. Prior trial suffered premature termination including an arrow with no tool call; cause not established. Preserve v1 state and pin. Migrate revision zero without invented receipts. Existing game source staged for outstanding execution; no runtime result claimed. S001 remains active.

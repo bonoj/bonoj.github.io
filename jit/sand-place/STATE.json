@@ -1,13 +1,34 @@
 {
+  "adoptionRevision": 0,
   "revision": 0,
-  "frontier": {
-    "id": "S001",
-    "intent": "Build first playable Sand Place settlement simulation",
-    "acceptance": [
-      "game-source",
-      "simulation-test",
-      "public-entry"
-    ]
-  },
-  "history": []
+  "active": "S001",
+  "requiredReads": [
+    "README.md",
+    "CONJOINER.json",
+    "CONTINUATION.json",
+    "CHRONICLE.md",
+    "attempts/S001-a01.json"
+  ],
+  "tasks": [
+    {
+      "id": "S001",
+      "intent": "Build first playable Sand Place settlement simulation",
+      "acceptance": [
+        "game-source",
+        "simulation-test",
+        "public-entry"
+      ],
+      "status": "ready",
+      "depends": []
+    }
+  ],
+  "streams": [
+    {
+      "id": "game",
+      "status": "active",
+      "next": "S001"
+    }
+  ],
+  "receipts": [],
+  "switches": []
 }
