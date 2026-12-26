@@ -3,3 +3,9 @@
 ## 2026-12-26T11:46:00.999Z — E01 founding
 
 Human authorized new JIT and continuation adoption. Verified r4 manifest and all 12 member blobs, read CORE, ROUTES, WORKSPACE and CONTINUATION. Created pin, state and README; exact readback passed. [E01 source](https://github.com/bonoj/bonoj.github.io/blob/25f26e50864eb43423f2a5e3eb0017fecab9b810/jit/last-canopy/index.html) exact readback and JS syntax parse passed (import removed for parse only). [Index](../README.md) updated and verified. Browser rendering, gameplay, native continuation adapter execution and public deployment not yet verified. E02 ready: survival dynamics, topology cleaving and distant presence. No root or unrelated experiment changed.
+
+## 2026-12-26T11:51:47.420Z — E02
+
+Two affinity networks form and lose bonds under declining energy; cleaving removes incident edges and delays regrowth. Distant presence added. V8 fixture passed; browser unverified.
+
+[Evidence](evidence/E02.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/ac7b0523c92f7d73eaa5b02a417053626b915636/jit/last-canopy/index.html). E01 retained in Git. Next E03: make competing networks affect the forest and give the horizon presence an observable causal influence. Native ESM and browser not tested; pinned advance function executed in V8. No durable attempt adapter yet.
