@@ -2,7 +2,7 @@
   "id": "S001-a01",
   "task": "S001",
   "revision": 0,
-  "status": "staged",
+  "status": "failed",
   "started": "2026-12-26T02:31:45.412Z",
   "sourcePaths": [
     "world.mjs",
@@ -13,5 +13,23 @@
     "world.mjs": "6461327303a045a1d995bd71d38eb2545ae950b2",
     "index.html": "c90fe9136ab22dcaf5a1b5e81989f35c470d8160"
   },
-  "note": "Retrospective staging of existing verified source for outstanding execution; not a claim of earlier staging."
+  "note": "Acceptance incomplete: publisher success but public entry not independently retrieved. Preserve successful simulation observations.",
+  "ended": "2026-12-26T02:33:04.287Z",
+  "evidence": [
+    "evidence/S001-a01.json"
+  ],
+  "checks": [
+    {
+      "id": "game-source",
+      "pass": true
+    },
+    {
+      "id": "simulation-test",
+      "pass": true
+    },
+    {
+      "id": "public-entry",
+      "pass": false
+    }
+  ]
 }

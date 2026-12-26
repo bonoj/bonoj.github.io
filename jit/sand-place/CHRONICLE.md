@@ -11,3 +11,7 @@ First browser specimen implemented: seeded salvage, autonomous gathering, solar 
 ## 2026-12-26T02:31:45.412Z — Continuation replacement
 
 Human authorized replacing failed minimal candidate with Mythogenesis-derived lifecycle. Prior trial suffered premature termination including an arrow with no tool call; cause not established. Preserve v1 state and pin. Migrate revision zero without invented receipts. Existing game source staged for outstanding execution; no runtime result claimed. S001 remains active.
+
+## 2026-12-26T02:33:04.287Z — S001 attempt outcome
+
+Four simulation checks passed in transformed JavaScript, seed 42, 3600 ticks twice; 440 salvage units conserved, shelters 12/11/11. Publisher completed successfully. Public entry retrieval inaccessible; acceptance incomplete. Preserve evidence and S001 frontier. Next attempt verify public entry without rebuilding source.
