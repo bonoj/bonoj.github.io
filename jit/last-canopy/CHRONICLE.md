@@ -21,3 +21,9 @@ Presence modulates affinity energy and forest deformation; matched five-tick con
 Planted swords suppress tide locally. One vanishes at tick 45 in the browser configuration; matched fixture confirms protection and loss of protection. Disappearance is scripted, not emergent. Browser unverified.
 
 [Evidence](evidence/E04.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/4fb953c895660a0f9ffdd8a13791ea8f94b7549b/jit/last-canopy/index.html). Next E05: settlements gather around swords and react to loss of shelter.
+
+## 2026-12-26T12:03:41.890Z — E05
+
+27 inhabitants occupy three seeded settlements. Loss of refuge triggers individual nearest-active-refuge migration, exposure and recovery. Huts are seeded scenery, not emergent construction. Browser unverified.
+
+[Evidence](evidence/E05.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/7f61d680ee32fb88443ae4a4e7c286e978841854/jit/last-canopy/index.html). Next E06: finite refuge capacity and endogenous settlement construction.
