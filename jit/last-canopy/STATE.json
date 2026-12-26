@@ -1,7 +1,7 @@
 {
-  "revision": 5,
+  "revision": 6,
   "adoptionRevision": 0,
-  "active": "E07",
+  "active": "E08",
   "tasks": [
     {
       "id": "E02",
@@ -38,9 +38,16 @@
     },
     {
       "id": "E07",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E06"
+      ]
+    },
+    {
+      "id": "E08",
+      "status": "ready",
+      "depends": [
+        "E07"
       ]
     }
   ],
@@ -48,7 +55,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E07"
+      "next": "E08"
     }
   ],
   "requiredReads": [
@@ -252,6 +259,40 @@
       ],
       "finding": "qualified",
       "summary": "Finite sanctuary slots, deterministic first-come allocation, stranded inhabitants and resident labor constructing huts. No seeded huts. Stranded inhabitants remain stationary until capacity opens; browser unverified."
+    },
+    {
+      "task": "E07",
+      "revision": 5,
+      "trigger": "arrow",
+      "started": "2026-12-26T12:22:25.958Z",
+      "ended": "2026-12-26T12:22:30.296Z",
+      "evidence": [
+        "evidence/E07.json"
+      ],
+      "changed": [
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "refuge",
+          "pass": true
+        },
+        {
+          "name": "cut",
+          "pass": true
+        },
+        {
+          "name": "loss",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Excluded inhabitants seek nearest living bond; proximity reduces exposure. Cleaving destroys shelter and restores exposure. Wild shelter is proximity-based, not constructed architecture. Browser unverified."
     }
   ],
   "switches": []
