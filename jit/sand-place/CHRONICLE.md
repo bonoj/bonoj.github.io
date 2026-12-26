@@ -67,3 +67,7 @@ Habitats add two housing slots; energy-funded recruitment adds autonomous worker
 ## 2026-12-26T03:04:10.914Z — S013
 
 Overcrowding migration. First intervention test produced no migration after dismantling Ember habitats; revised controlled fixture adds one overcrowded worker and two destination housing slots with energy. {"total":600,"population":[24,20,14],"fixtureArrivals":[0,1,0],"fixtureDepartures":[1,0,0]}. Transformed JS and UI syntax tested; browser unobserved.
+
+## 2026-12-26T03:06:16.103Z — S014
+
+Bounded event log records construction, trade, theft, migration and recycling; latest twelve displayed with day and faction. Seed 42, 7200 ticks: {"total":600,"events":67,"kinds":{"construction":49,"trade":16,"raid":2},"ordered":true}. Transformed JS and UI syntax tested; browser unobserved.

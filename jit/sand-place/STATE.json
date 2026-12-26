@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 13,
-  "active": "S014",
+  "revision": 14,
+  "active": "S015",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -177,11 +177,24 @@
     },
     {
       "id": "S014",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S013"
       ],
       "intent": "Add historical event timeline and settlement inspection with causal context",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S015",
+      "status": "ready",
+      "depends": [
+        "S014"
+      ],
+      "intent": "Add seed selection, restart and comparative simulation controls",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -193,7 +206,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S014"
+      "next": "S015"
     }
   ],
   "receipts": [
@@ -613,6 +626,38 @@
       ],
       "finding": "qualified",
       "summary": "Migration under overcrowding and available destination housing; controlled fixture passed; spontaneous migration not demonstrated."
+    },
+    {
+      "task": "S014",
+      "revision": 13,
+      "trigger": "arrow",
+      "started": "2026-12-26T03:06:16.103Z",
+      "ended": "2026-12-26T03:06:16.103Z",
+      "evidence": [
+        "evidence/S014-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Bounded chronological event history and live chronicle panel; transformed JS and UI syntax tested, browser unobserved."
     }
   ],
   "switches": []
