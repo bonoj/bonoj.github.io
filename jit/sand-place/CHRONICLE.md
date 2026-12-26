@@ -39,3 +39,7 @@ Mobile collectors seek local insolation maxima with crowding avoidance. Seed 42,
 ## 2026-12-26T02:45:47.879Z — S006
 
 Scarcity-driven raids transfer rival stock into agent cargo. Territorial halos and raider rings visualize behavior. Seed 42, 7200 ticks: 600 material conserved, nonnegative stock, raided units 20/48/0, shelters 18/17/14. No defense yet. Transformed JS, source verified, publisher unobserved.
+
+## 2026-12-26T02:47:57.904Z — S007
+
+Adaptive alarm recruits up to three patrols per faction; patrols prevent nearby theft and displace gathering labor. Seed 42, 7200 ticks: {"total":600,"guardTicks":19551,"blocked":[0,0,84825],"raids":[2,0,0],"buildings":[8,11,19]}. Transformed JS test before commit; exact source readback required; live deployment unobserved.

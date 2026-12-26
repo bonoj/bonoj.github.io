@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 6,
-  "active": "S007",
+  "revision": 7,
+  "active": "S008",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -86,11 +86,24 @@
     },
     {
       "id": "S007",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S006"
       ],
       "intent": "Introduce defensive patrols and adaptive faction responses to raids",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S008",
+      "status": "ready",
+      "depends": [
+        "S007"
+      ],
+      "intent": "Add trade and negotiated exchange as alternatives to raids",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -102,7 +115,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S007"
+      "next": "S008"
     }
   ],
   "receipts": [
@@ -298,6 +311,38 @@
       ],
       "finding": "qualified",
       "summary": "Scarcity-driven salvage raids and territorial visualization; source verified, deployment unobserved."
+    },
+    {
+      "task": "S007",
+      "revision": 6,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:47:57.904Z",
+      "ended": "2026-12-26T02:47:57.904Z",
+      "evidence": [
+        "evidence/S007-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Adaptive patrols divert gathering labor and block raids; transformed JS tested, browser unobserved."
     }
   ],
   "switches": []
