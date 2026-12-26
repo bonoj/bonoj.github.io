@@ -39,3 +39,7 @@ Finite sanctuary slots, deterministic first-come allocation, stranded inhabitant
 Excluded inhabitants seek nearest living bond; proximity reduces exposure. Cleaving destroys shelter and restores exposure. Wild shelter is proximity-based, not constructed architecture. Browser unverified.
 
 [Evidence](evidence/E07.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/b36f5b8fd1b1af89690ed0da08e1bbdbd0df5c15/jit/last-canopy/index.html). Next E08: reciprocal human-network influence and persistent wild settlements.
+
+## 2026-12-26T12:33:25.484Z — E07 Nocturne visual pass
+
+Human requested visual enrichment. Added procedural twilight sky, eclipse, textured terrain, crystalline debris, drifting motes, branching silhouettes, luminous blade and presence rings. [Source](https://github.com/bonoj/bonoj.github.io/blob/7aa7d39a578780985c9c9b274598ae1ec9304a35/jit/last-canopy/index.html). Syntax and exact readback passed; browser and shader compilation unverified. Extra seeded visual draws change initial ecology placement; ecology rules unchanged. E08 remains active.
