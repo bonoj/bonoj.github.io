@@ -31,3 +31,7 @@ Shelters now spatial entities with material inventory. Tap shelter to dismantle 
 ## 2026-12-26T02:40:34.883Z — S004
 
 Human reports smooth operation, requests cache-busted links. Solar yield varies by terrain and daylight; storage bounded by shelter count. Seed 42, 7200 ticks: 600 material conserved, bounded energy, zero night generation, shelters 18/13/12. Source verified; transformed JS, deployment unobserved.
+
+## 2026-12-26T02:43:46.760Z — S005
+
+Mobile collectors seek local insolation maxima with crowding avoidance. Seed 42, 7200 ticks: initial yields .732/.796/.629, final .99999985/.99999993/.99898, bounded positions, 600 material conserved, shelters 18/13/19. Competition is spacing preference, not direct energy denial. Transformed JS, source verified, publisher unobserved.

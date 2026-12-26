@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 4,
-  "active": "S005",
+  "revision": 5,
+  "active": "S006",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -60,11 +60,24 @@
     },
     {
       "id": "S005",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S004"
       ],
       "intent": "Introduce mobile solar collectors and competition for high-yield terrain",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S006",
+      "status": "ready",
+      "depends": [
+        "S005"
+      ],
+      "intent": "Introduce territorial pressure and salvage raids between factions",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -76,7 +89,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S005"
+      "next": "S006"
     }
   ],
   "receipts": [
@@ -208,6 +221,38 @@
       ],
       "finding": "qualified",
       "summary": "Solar geography and bounded energy storage, day/night, cache-busted module and entry links. Source verified; live deployment unobserved."
+    },
+    {
+      "task": "S005",
+      "revision": 4,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:43:31.077Z",
+      "ended": "2026-12-26T02:43:46.760Z",
+      "evidence": [
+        "evidence/S005-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Mobile solar collectors seek high yield and avoid competing collectors. Source verified, deployment unobserved."
     }
   ],
   "switches": []
