@@ -75,3 +75,7 @@ Bounded event log records construction, trade, theft, migration and recycling; l
 ## 2026-12-26T03:07:44.758Z — S015
 
 Seed restart, 1/4/16x speed and isolated three-seed comparison. Seed 42 repeat matches; 7200 ticks each: [{"seed":42,"population":[24,20,14],"modules":[20,15,14],"traded":28,"total":600},{"seed":43,"population":[24,20,20],"modules":[21,13,16],"traded":21,"total":600},{"seed":44,"population":[24,18,24],"modules":[16,15,20],"traded":24,"total":600}]. Transformed JS and UI syntax tested; browser unobserved. Comparison runs synchronously and may briefly block UI.
+
+## 2026-12-26T03:11:27.545Z — S016
+
+Two prior authorized turns terminated before implementation; second recovered source. No observed tool rejection; underlying cause unknown. Consolidated read, implementation, fixture, commit and verification into one execution. Full event archive and intervention provenance exported as JSON. {"total":620,"repeat":true,"events":65,"interventions":[{"tick":0,"mode":"salvage","x":200,"y":200,"applied":true},{"tick":3600,"mode":"lens","x":100,"y":100,"applied":true},{"tick":3600,"mode":"recycle","x":0,"y":0,"applied":false}],"bytes":20620}. Browser download unobserved.

@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 15,
-  "active": "S016",
+  "revision": 16,
+  "active": "S017",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -203,11 +203,24 @@
     },
     {
       "id": "S016",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S015"
       ],
       "intent": "Add exportable simulation histories and intervention provenance",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S017",
+      "status": "ready",
+      "depends": [
+        "S016"
+      ],
+      "intent": "Replay exported intervention histories and verify resulting world state",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -219,7 +232,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S016"
+      "next": "S017"
     }
   ],
   "receipts": [
@@ -702,6 +715,38 @@
       ],
       "finding": "qualified",
       "summary": "Seed restart, speed controls and isolated three-seed comparison; transformed JS and UI syntax tested, browser unobserved."
+    },
+    {
+      "task": "S016",
+      "revision": 15,
+      "trigger": "arrow",
+      "started": "2026-12-26T03:11:27.545Z",
+      "ended": "2026-12-26T03:11:27.545Z",
+      "evidence": [
+        "evidence/S016-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Full event archive and timestamped intervention export, deterministic fixture; browser download unobserved."
     }
   ],
   "switches": []
