@@ -1,7 +1,7 @@
 {
-  "revision": 1,
+  "revision": 2,
   "adoptionRevision": 0,
-  "active": "E03",
+  "active": "E04",
   "tasks": [
     {
       "id": "E02",
@@ -10,9 +10,16 @@
     },
     {
       "id": "E03",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E02"
+      ]
+    },
+    {
+      "id": "E04",
+      "status": "ready",
+      "depends": [
+        "E03"
       ]
     }
   ],
@@ -20,7 +27,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E03"
+      "next": "E04"
     }
   ],
   "requiredReads": [
@@ -72,6 +79,48 @@
       ],
       "finding": "qualified",
       "summary": "Two affinity networks form and lose bonds under declining energy; cleaving removes incident edges and delays regrowth. Distant presence added. V8 fixture passed; browser unverified."
+    },
+    {
+      "task": "E03",
+      "revision": 1,
+      "trigger": "arrow",
+      "started": "2026-12-26T11:55:20.931Z",
+      "ended": "2026-12-26T11:55:25.428Z",
+      "evidence": [
+        "evidence/E03.json"
+      ],
+      "changed": [
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "presence",
+          "pass": true
+        },
+        {
+          "name": "forest",
+          "pass": true
+        },
+        {
+          "name": "formation",
+          "pass": true
+        },
+        {
+          "name": "cleave",
+          "pass": true
+        },
+        {
+          "name": "replay",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Presence modulates affinity energy and forest deformation; matched five-tick control passed. Twenty-tick energy probe saturated; persistent advantage unestablished. Stable link meshes replace repeated allocations. Browser unverified."
     }
   ],
   "switches": []
