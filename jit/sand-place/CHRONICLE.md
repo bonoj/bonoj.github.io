@@ -91,3 +91,7 @@ Bounded site search with minimum separation, no spending when no site. Version-a
 ## 2026-12-26T03:24:27.116Z — S019
 
 Demand-driven construction; production estimated at 80% insolation, three-day reserve target, housing cap 24. {"ticks":24000,"total":3344,"pop":[0,0,0],"housing":[24,24,24],"modules":[14,12,15],"types":[{"panel":2,"battery":4,"hab":8},{"panel":0,"battery":4,"hab":8},{"panel":3,"battery":4,"hab":8}]}. Exact synthetic replay. Uploaded histories remain outstanding.
+
+## 2026-12-26T03:25:55.538Z — S019 reconciliation
+
+Commit 13fd0a847eb48527bf33b663c80e027f2d23446e recovered after tool-call limit. Re-executed fixture; corrected population measurement from detached objects to live identities: [24,24,24]. S020 remains active.
