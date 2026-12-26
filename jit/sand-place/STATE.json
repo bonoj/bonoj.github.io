@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 18,
-  "active": "S019",
+  "revision": 19,
+  "active": "S020",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -242,11 +242,24 @@
     },
     {
       "id": "S019",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S018"
       ],
       "intent": "Improve infrastructure demand and prevent surplus habitat construction",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S020",
+      "status": "ready",
+      "depends": [
+        "S019"
+      ],
+      "intent": "Give surplus salvage productive uses through differentiated faction industry and exchange",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -258,7 +271,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S019"
+      "next": "S020"
     }
   ],
   "receipts": [
@@ -839,6 +852,40 @@
       ],
       "finding": "qualified",
       "summary": "Bounded nonoverlapping construction tested; uploaded fixtures not independently replayed."
+    },
+    {
+      "task": "S019",
+      "revision": 18,
+      "trigger": "arrow",
+      "started": "2026-12-26T03:24:27.116Z",
+      "ended": "2026-12-26T03:24:27.116Z",
+      "evidence": [
+        "evidence/S019-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "world-S018.mjs",
+        "replay.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Demand-driven construction caps housing and retains surplus; synthetic conservation and replay pass."
     }
   ],
   "switches": []
