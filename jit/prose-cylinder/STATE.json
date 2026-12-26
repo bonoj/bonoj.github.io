@@ -1,19 +1,26 @@
 {
-  "revision": 0,
+  "revision": 1,
   "adoptionRevision": 0,
-  "active": "P01",
+  "active": "P02",
   "tasks": [
     {
       "id": "P01",
-      "status": "ready",
+      "status": "done",
       "depends": []
+    },
+    {
+      "id": "P02",
+      "status": "ready",
+      "depends": [
+        "P01"
+      ]
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "P01"
+      "next": "P02"
     }
   ],
   "requiredReads": [
@@ -24,6 +31,32 @@
     "STATE.json",
     "CHRONICLE.md"
   ],
-  "receipts": [],
+  "receipts": [
+    {
+      "task": "P01",
+      "revision": 0,
+      "trigger": "arrow",
+      "started": "2026-12-26T13:05:14.994Z",
+      "ended": "2026-12-26T13:05:14.994Z",
+      "evidence": [
+        "P01-RECOVERY.md"
+      ],
+      "changed": [
+        "P01-RECOVERY.md"
+      ],
+      "checks": [
+        {
+          "name": "recovered evidence readback",
+          "pass": true
+        },
+        {
+          "name": "historical unknowns explicit",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Recovered dated encounter witnesses and three artifact descriptions; exact editions, final cursor and material ledger remain unknown. Tool-call limit interrupted closure; reconciled existing evidence without repeating creation. Receipt time is reconciliation time."
+    }
+  ],
   "switches": []
 }
