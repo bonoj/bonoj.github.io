@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 3,
-  "active": "S004",
+  "revision": 4,
+  "active": "S005",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -47,11 +47,24 @@
     },
     {
       "id": "S004",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S003"
       ],
       "intent": "Make solar energy spatial and contested with day-night cycles and energy storage",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S005",
+      "status": "ready",
+      "depends": [
+        "S004"
+      ],
+      "intent": "Introduce mobile solar collectors and competition for high-yield terrain",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -63,7 +76,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S004"
+      "next": "S005"
     }
   ],
   "receipts": [
@@ -163,6 +176,38 @@
       ],
       "finding": "qualified",
       "summary": "Spatial shelters and tap recycling implemented; material conserved; browser deployment not observed."
+    },
+    {
+      "task": "S004",
+      "revision": 3,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:40:20.081Z",
+      "ended": "2026-12-26T02:40:34.883Z",
+      "evidence": [
+        "evidence/S004-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Solar geography and bounded energy storage, day/night, cache-busted module and entry links. Source verified; live deployment unobserved."
     }
   ],
   "switches": []

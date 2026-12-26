@@ -27,3 +27,7 @@ Faction speed, capacity, solar yield and build costs differentiated. Shared salv
 ## 2026-12-26T02:38:48.467Z — S003
 
 Shelters now spatial entities with material inventory. Tap shelter to dismantle into salvage; tap empty sand to inject salvage. 440 units before and after recycling; 456 after 360 additional ticks and two deposits. Exact source readback; transformed JS test, browser and publisher not observed.
+
+## 2026-12-26T02:40:34.883Z — S004
+
+Human reports smooth operation, requests cache-busted links. Solar yield varies by terrain and daylight; storage bounded by shelter count. Seed 42, 7200 ticks: 600 material conserved, bounded energy, zero night generation, shelters 18/13/12. Source verified; transformed JS, deployment unobserved.
