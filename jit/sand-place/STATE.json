@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 17,
-  "active": "S018",
+  "revision": 18,
+  "active": "S019",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -229,11 +229,24 @@
     },
     {
       "id": "S018",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S017"
       ],
       "intent": "Validate browser history fixture and correct spatial construction boundaries",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S019",
+      "status": "ready",
+      "depends": [
+        "S018"
+      ],
+      "intent": "Improve infrastructure demand and prevent surplus habitat construction",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -245,7 +258,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S018"
+      "next": "S019"
     }
   ],
   "receipts": [
@@ -793,6 +806,39 @@
       ],
       "finding": "qualified",
       "summary": "Replay implementation and synthetic exact-match/tamper fixture passed. Uploaded browser fixture not replayed in this runtime."
+    },
+    {
+      "task": "S018",
+      "revision": 17,
+      "trigger": "arrow",
+      "started": "2026-12-26T03:22:07.638Z",
+      "ended": "2026-12-26T03:22:07.638Z",
+      "evidence": [
+        "evidence/S018-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "replay.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Bounded nonoverlapping construction tested; uploaded fixtures not independently replayed."
     }
   ],
   "switches": []

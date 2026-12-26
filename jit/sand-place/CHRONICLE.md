@@ -83,3 +83,7 @@ Two prior authorized turns terminated before implementation; second recovered so
 ## 2026-12-26T03:17:21.666Z — S017
 
 Frozen S016 engine, ordered replay and import control. Synthetic 7200-tick exact replay and tamper detection passed. Browser upload received (seed 42, 18432 ticks); exact fixture not yet replayed. Prior incomplete turn preserved as observation.
+
+## 2026-12-26T03:22:07.638Z — S018
+
+Bounded site search with minimum separation, no spending when no site. Version-aware replay preserves S016. {"ticks":24000,"total":3344,"outside":0,"min":9.974719795796114,"modules":283,"exact":true}. Uploaded histories not independently replayed or persisted; outstanding evidence obligation.
