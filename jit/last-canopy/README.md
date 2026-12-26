@@ -2,7 +2,7 @@
 
 Entry: **The Last Canopy.**
 
-[Original human direction — verbatim](ORIGIN.txt).
+[Original human direction — verbatim](ORIGIN.txt) · [Original prose — prologue](PROLOGUE.md).
 
 A dying world of uncanny forests, ultra greatswords and emergent order amid dissolution. Independent creative JIT, no commercial gate.
 
