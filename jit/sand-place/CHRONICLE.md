@@ -35,3 +35,7 @@ Human reports smooth operation, requests cache-busted links. Solar yield varies 
 ## 2026-12-26T02:43:46.760Z — S005
 
 Mobile collectors seek local insolation maxima with crowding avoidance. Seed 42, 7200 ticks: initial yields .732/.796/.629, final .99999985/.99999993/.99898, bounded positions, 600 material conserved, shelters 18/13/19. Competition is spacing preference, not direct energy denial. Transformed JS, source verified, publisher unobserved.
+
+## 2026-12-26T02:45:47.879Z — S006
+
+Scarcity-driven raids transfer rival stock into agent cargo. Territorial halos and raider rings visualize behavior. Seed 42, 7200 ticks: 600 material conserved, nonnegative stock, raided units 20/48/0, shelters 18/17/14. No defense yet. Transformed JS, source verified, publisher unobserved.

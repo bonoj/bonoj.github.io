@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 5,
-  "active": "S006",
+  "revision": 6,
+  "active": "S007",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -73,11 +73,24 @@
     },
     {
       "id": "S006",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S005"
       ],
       "intent": "Introduce territorial pressure and salvage raids between factions",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S007",
+      "status": "ready",
+      "depends": [
+        "S006"
+      ],
+      "intent": "Introduce defensive patrols and adaptive faction responses to raids",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -89,7 +102,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S006"
+      "next": "S007"
     }
   ],
   "receipts": [
@@ -253,6 +266,38 @@
       ],
       "finding": "qualified",
       "summary": "Mobile solar collectors seek high yield and avoid competing collectors. Source verified, deployment unobserved."
+    },
+    {
+      "task": "S006",
+      "revision": 5,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:45:30.119Z",
+      "ended": "2026-12-26T02:45:47.879Z",
+      "evidence": [
+        "evidence/S006-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Scarcity-driven salvage raids and territorial visualization; source verified, deployment unobserved."
     }
   ],
   "switches": []
