@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 14,
-  "active": "S015",
+  "revision": 15,
+  "active": "S016",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -190,11 +190,24 @@
     },
     {
       "id": "S015",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S014"
       ],
       "intent": "Add seed selection, restart and comparative simulation controls",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S016",
+      "status": "ready",
+      "depends": [
+        "S015"
+      ],
+      "intent": "Add exportable simulation histories and intervention provenance",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -206,7 +219,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S015"
+      "next": "S016"
     }
   ],
   "receipts": [
@@ -658,6 +671,37 @@
       ],
       "finding": "qualified",
       "summary": "Bounded chronological event history and live chronicle panel; transformed JS and UI syntax tested, browser unobserved."
+    },
+    {
+      "task": "S015",
+      "revision": 14,
+      "trigger": "arrow",
+      "started": "2026-12-26T03:07:44.758Z",
+      "ended": "2026-12-26T03:07:44.758Z",
+      "evidence": [
+        "evidence/S015-a01.json"
+      ],
+      "changed": [
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Seed restart, speed controls and isolated three-seed comparison; transformed JS and UI syntax tested, browser unobserved."
     }
   ],
   "switches": []

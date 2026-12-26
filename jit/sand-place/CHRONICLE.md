@@ -71,3 +71,7 @@ Overcrowding migration. First intervention test produced no migration after dism
 ## 2026-12-26T03:06:16.103Z — S014
 
 Bounded event log records construction, trade, theft, migration and recycling; latest twelve displayed with day and faction. Seed 42, 7200 ticks: {"total":600,"events":67,"kinds":{"construction":49,"trade":16,"raid":2},"ordered":true}. Transformed JS and UI syntax tested; browser unobserved.
+
+## 2026-12-26T03:07:44.758Z — S015
+
+Seed restart, 1/4/16x speed and isolated three-seed comparison. Seed 42 repeat matches; 7200 ticks each: [{"seed":42,"population":[24,20,14],"modules":[20,15,14],"traded":28,"total":600},{"seed":43,"population":[24,20,20],"modules":[21,13,16],"traded":21,"total":600},{"seed":44,"population":[24,18,24],"modules":[16,15,20],"traded":24,"total":600}]. Transformed JS and UI syntax tested; browser unobserved. Comparison runs synchronously and may briefly block UI.
