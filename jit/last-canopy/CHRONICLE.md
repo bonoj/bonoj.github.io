@@ -15,3 +15,9 @@ Two affinity networks form and lose bonds under declining energy; cleaving remov
 Presence modulates affinity energy and forest deformation; matched five-tick control passed. Twenty-tick energy probe saturated; persistent advantage unestablished. Stable link meshes replace repeated allocations. Browser unverified.
 
 [Evidence](evidence/E03.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/31c3ab7f08af73c4531e3d2b5b4b164a4791fde8/jit/last-canopy/index.html). Next E04: planted colossal swords create local refuges from the tide; explore the cost of their disappearance.
+
+## 2026-12-26T11:59:10.930Z — E04
+
+Planted swords suppress tide locally. One vanishes at tick 45 in the browser configuration; matched fixture confirms protection and loss of protection. Disappearance is scripted, not emergent. Browser unverified.
+
+[Evidence](evidence/E04.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/4fb953c895660a0f9ffdd8a13791ea8f94b7549b/jit/last-canopy/index.html). Next E05: settlements gather around swords and react to loss of shelter.
