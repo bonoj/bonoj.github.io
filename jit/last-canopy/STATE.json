@@ -1,7 +1,7 @@
 {
-  "revision": 6,
+  "revision": 7,
   "adoptionRevision": 0,
-  "active": "E08",
+  "active": "E09",
   "tasks": [
     {
       "id": "E02",
@@ -45,9 +45,16 @@
     },
     {
       "id": "E08",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E07"
+      ]
+    },
+    {
+      "id": "E09",
+      "status": "ready",
+      "depends": [
+        "E08"
       ]
     }
   ],
@@ -55,7 +62,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E08"
+      "next": "E09"
     }
   ],
   "requiredReads": [
@@ -293,6 +300,40 @@
       ],
       "finding": "qualified",
       "summary": "Excluded inhabitants seek nearest living bond; proximity reduces exposure. Cleaving destroys shelter and restores exposure. Wild shelter is proximity-based, not constructed architecture. Browser unverified."
+    },
+    {
+      "task": "E08",
+      "revision": 6,
+      "trigger": "arrow",
+      "started": "2026-12-26T12:36:09.590Z",
+      "ended": "2026-12-26T12:36:15.437Z",
+      "evidence": [
+        "evidence/E08.json"
+      ],
+      "changed": [
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "reciprocity",
+          "pass": true
+        },
+        {
+          "name": "construction",
+          "pass": true
+        },
+        {
+          "name": "ruin",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Wild residents nourish nearby organisms; inhabited bonds accumulate construction work, producing ribbed shelters and persistent ruins after severance. Matched fixture confirms reciprocity, construction and ruin. Browser and actual seeded-world emergence unverified."
     }
   ],
   "switches": []
