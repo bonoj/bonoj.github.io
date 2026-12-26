@@ -1,19 +1,26 @@
 {
-  "revision": 0,
+  "revision": 1,
   "adoptionRevision": 0,
-  "active": "E02",
+  "active": "E03",
   "tasks": [
     {
       "id": "E02",
-      "status": "ready",
+      "status": "done",
       "depends": []
+    },
+    {
+      "id": "E03",
+      "status": "ready",
+      "depends": [
+        "E02"
+      ]
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E02"
+      "next": "E03"
     }
   ],
   "requiredReads": [
@@ -23,6 +30,49 @@
     "CHRONICLE.md",
     "index.html"
   ],
-  "receipts": [],
+  "receipts": [
+    {
+      "task": "E02",
+      "revision": 0,
+      "trigger": "arrow",
+      "started": "2026-12-26T11:51:28.572Z",
+      "ended": "2026-12-26T11:51:47.420Z",
+      "evidence": [
+        "evidence/E02.json"
+      ],
+      "changed": [
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "formation",
+          "pass": true
+        },
+        {
+          "name": "cleave",
+          "pass": true
+        },
+        {
+          "name": "cooldown",
+          "pass": true
+        },
+        {
+          "name": "decline",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        },
+        {
+          "name": "readback",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Two affinity networks form and lose bonds under declining energy; cleaving removes incident edges and delays regrowth. Distant presence added. V8 fixture passed; browser unverified."
+    }
+  ],
   "switches": []
 }
