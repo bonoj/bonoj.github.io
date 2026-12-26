@@ -43,3 +43,9 @@ Excluded inhabitants seek nearest living bond; proximity reduces exposure. Cleav
 ## 2026-12-26T12:33:25.484Z — E07 Nocturne visual pass
 
 Human requested visual enrichment. Added procedural twilight sky, eclipse, textured terrain, crystalline debris, drifting motes, branching silhouettes, luminous blade and presence rings. [Source](https://github.com/bonoj/bonoj.github.io/blob/7aa7d39a578780985c9c9b274598ae1ec9304a35/jit/last-canopy/index.html). Syntax and exact readback passed; browser and shader compilation unverified. Extra seeded visual draws change initial ecology placement; ecology rules unchanged. E08 remains active.
+
+## 2026-12-26T12:36:15.437Z — E08
+
+Wild residents nourish nearby organisms; inhabited bonds accumulate construction work, producing ribbed shelters and persistent ruins after severance. Matched fixture confirms reciprocity, construction and ruin. Browser and actual seeded-world emergence unverified.
+
+[Evidence](evidence/E08.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/d738d83f2a10767daa61903e80ed5a2176209b93/jit/last-canopy/index.html). Next E09: inspect seeded-world trajectories and tune for observable emergent settlements; preserve deterministic replay.
