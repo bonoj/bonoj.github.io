@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 10,
-  "active": "S011",
+  "revision": 11,
+  "active": "S012",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -138,11 +138,24 @@
     },
     {
       "id": "S011",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S010"
       ],
       "intent": "Improve visual identity and tactile player influence with selectable interventions",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S012",
+      "status": "ready",
+      "depends": [
+        "S011"
+      ],
+      "intent": "Introduce population dynamics and habitation demand",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -154,7 +167,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S011"
+      "next": "S012"
     }
   ],
   "receipts": [
@@ -478,6 +491,38 @@
       ],
       "finding": "qualified",
       "summary": "Adaptive module selection, functional panels and batteries; habitation baseline storage; transformed JS tested, browser unobserved."
+    },
+    {
+      "task": "S011",
+      "revision": 10,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:58:56.315Z",
+      "ended": "2026-12-26T02:58:56.315Z",
+      "evidence": [
+        "evidence/S011-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Selectable touch tools, solar lenses, inspection and visual feedback; engine tested and UI syntax parsed, browser unobserved."
     }
   ],
   "switches": []

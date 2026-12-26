@@ -55,3 +55,7 @@ Successful exchanges establish persistent directed routes, one merchant per fact
 ## 2026-12-26T02:56:09.919Z — S010
 
 Energy state selects panel, battery or habitation module. Panels increase generation, batteries increase capacity; dismantling removes benefits and clamps stored energy. Seed 42, 7200 ticks: {"total":600,"bounded":true,"kinds":[{"panel":6,"battery":8,"hab":3},{"panel":6,"battery":5,"hab":2},{"panel":11,"battery":9,"hab":0}],"storage":[44.25,35,47.75]}. Transformed JS test before commit; exact source readback required; live deployment unobserved.
+
+## 2026-12-26T02:58:56.315Z — S011
+
+Explicit salvage, recycle, sun lens and inspect tools. Three persistent lenses maximum, oldest replaced. Seed 42, 7200 ticks: {"total":620,"before":0.675,"after":1,"lenses":3,"buildings":[19,14,19]}. UI script syntax parsed, transformed JS test before commit; browser unobserved.
