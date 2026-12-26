@@ -4,6 +4,8 @@ Canonical source: [`bonoj/bonoj.github.io` (`master:jit/`)](https://github.com/b
 
 This index was originally generated from the GitHub tree on 2026-10-28 and incrementally updated on 2026-11-04; it is not yet a fresh exhaustive tree census. Paths are source-directory links; a folder's existence does **not** establish a working deployed page. Consult each experiment's README, handoff, and source before changing it.
 
+- [The Last Canopy](last-canopy/README.md) · [page](https://bonoj.github.io/jit/last-canopy/) — E01 dying forest and emergent links; runtime witness pending.
+
 ## Operating rules
 
 - Keep JIT work isolated under `jit/`. The root `https://bonoj.github.io/` is protected; do not change its appearance, behavior, dependencies, or publisher as a side effect.
