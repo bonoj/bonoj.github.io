@@ -1,7 +1,7 @@
 {
-  "revision": 4,
+  "revision": 5,
   "adoptionRevision": 0,
-  "active": "E06",
+  "active": "E07",
   "tasks": [
     {
       "id": "E02",
@@ -31,9 +31,16 @@
     },
     {
       "id": "E06",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E05"
+      ]
+    },
+    {
+      "id": "E07",
+      "status": "ready",
+      "depends": [
+        "E06"
       ]
     }
   ],
@@ -41,7 +48,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E06"
+      "next": "E07"
     }
   ],
   "requiredReads": [
@@ -207,6 +214,44 @@
       ],
       "finding": "qualified",
       "summary": "27 inhabitants occupy three seeded settlements. Loss of refuge triggers individual nearest-active-refuge migration, exposure and recovery. Huts are seeded scenery, not emergent construction. Browser unverified."
+    },
+    {
+      "task": "E06",
+      "revision": 4,
+      "trigger": "arrow",
+      "started": "2026-12-26T12:05:59.378Z",
+      "ended": "2026-12-26T12:06:03.944Z",
+      "evidence": [
+        "evidence/E06.json"
+      ],
+      "changed": [
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "capacity",
+          "pass": true
+        },
+        {
+          "name": "excluded",
+          "pass": true
+        },
+        {
+          "name": "construction",
+          "pass": true
+        },
+        {
+          "name": "exposure",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Finite sanctuary slots, deterministic first-come allocation, stranded inhabitants and resident labor constructing huts. No seeded huts. Stranded inhabitants remain stationary until capacity opens; browser unverified."
     }
   ],
   "switches": []
