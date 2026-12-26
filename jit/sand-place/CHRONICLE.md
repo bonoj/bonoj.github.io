@@ -51,3 +51,7 @@ Energy-for-salvage exchange when seller has surplus and low energy; blocked raid
 ## 2026-12-26T02:54:47.271Z — S009
 
 Successful exchanges establish persistent directed routes, one merchant per faction preferentially revisits viable partners. Animated dashed routes encode volume and recency. Seed 42, 7200 ticks: {"total":600,"tradeTicks":231,"routes":[{"from":0,"to":2,"volume":12,"last":2095},{"from":1,"to":2,"volume":18,"last":2160}],"traded":[12,18,0],"buildings":[18,15,17]}. Transformed JS test before commit; exact source readback required; live deployment unobserved.
+
+## 2026-12-26T02:56:09.919Z — S010
+
+Energy state selects panel, battery or habitation module. Panels increase generation, batteries increase capacity; dismantling removes benefits and clamps stored energy. Seed 42, 7200 ticks: {"total":600,"bounded":true,"kinds":[{"panel":6,"battery":8,"hab":3},{"panel":6,"battery":5,"hab":2},{"panel":11,"battery":9,"hab":0}],"storage":[44.25,35,47.75]}. Transformed JS test before commit; exact source readback required; live deployment unobserved.

@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 9,
-  "active": "S010",
+  "revision": 10,
+  "active": "S011",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -125,11 +125,24 @@
     },
     {
       "id": "S010",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S009"
       ],
       "intent": "Develop distinct modular infrastructure and functional settlement silhouettes",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S011",
+      "status": "ready",
+      "depends": [
+        "S010"
+      ],
+      "intent": "Improve visual identity and tactile player influence with selectable interventions",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -141,7 +154,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S010"
+      "next": "S011"
     }
   ],
   "receipts": [
@@ -433,6 +446,38 @@
       ],
       "finding": "qualified",
       "summary": "Persistent trade routes and dedicated merchant journeys; transformed JS tested, browser unobserved."
+    },
+    {
+      "task": "S010",
+      "revision": 9,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:56:09.919Z",
+      "ended": "2026-12-26T02:56:09.919Z",
+      "evidence": [
+        "evidence/S010-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Adaptive module selection, functional panels and batteries; habitation baseline storage; transformed JS tested, browser unobserved."
     }
   ],
   "switches": []
