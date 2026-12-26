@@ -49,3 +49,7 @@ Human requested visual enrichment. Added procedural twilight sky, eclipse, textu
 Wild residents nourish nearby organisms; inhabited bonds accumulate construction work, producing ribbed shelters and persistent ruins after severance. Matched fixture confirms reciprocity, construction and ruin. Browser and actual seeded-world emergence unverified.
 
 [Evidence](evidence/E08.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/d738d83f2a10767daa61903e80ed5a2176209b93/jit/last-canopy/index.html). Next E09: inspect seeded-world trajectories and tune for observable emergent settlements; preserve deterministic replay.
+
+## 2026-12-26T22:48:28.791Z — E08 camera sideload
+
+Human requested smooth behind-player orbit. Source da6cbc5a80fd929347a2955986712b6f7c8f0569. Shortest-arc exponential angular damping (4.2/s), constant 8-unit radius, look target follows camera heading. World-relative movement unchanged to avoid steering feedback. V8 tests: {"noSnap":true,"settles":true,"shortArc":true,"frameRate":true,"slows":true}; HTML module body syntax passed. Browser not observed. E09 frontier unchanged.
