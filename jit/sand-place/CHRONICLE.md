@@ -43,3 +43,7 @@ Scarcity-driven raids transfer rival stock into agent cargo. Territorial halos a
 ## 2026-12-26T02:47:57.904Z — S007
 
 Adaptive alarm recruits up to three patrols per faction; patrols prevent nearby theft and displace gathering labor. Seed 42, 7200 ticks: {"total":600,"guardTicks":19551,"blocked":[0,0,84825],"raids":[2,0,0],"buildings":[8,11,19]}. Transformed JS test before commit; exact source readback required; live deployment unobserved.
+
+## 2026-12-26T02:51:38.460Z — S008
+
+Energy-for-salvage exchange when seller has surplus and low energy; blocked raiders wait 240 ticks before attempting another raid. Seed 42, 7200 ticks: {"total":600,"bounded":true,"traded":[12,18,0],"blocked":[0,0,10],"raids":[1,3,0],"buildings":[18,15,17]}. Transformed JS test before commit; exact source readback required; live deployment unobserved.

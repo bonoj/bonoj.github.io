@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 7,
-  "active": "S008",
+  "revision": 8,
+  "active": "S009",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -99,11 +99,24 @@
     },
     {
       "id": "S008",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S007"
       ],
       "intent": "Add trade and negotiated exchange as alternatives to raids",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S009",
+      "status": "ready",
+      "depends": [
+        "S008"
+      ],
+      "intent": "Develop persistent trade routes and visual economic flows",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -115,7 +128,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S008"
+      "next": "S009"
     }
   ],
   "receipts": [
@@ -343,6 +356,38 @@
       ],
       "finding": "qualified",
       "summary": "Adaptive patrols divert gathering labor and block raids; transformed JS tested, browser unobserved."
+    },
+    {
+      "task": "S008",
+      "revision": 7,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:51:38.460Z",
+      "ended": "2026-12-26T02:51:38.460Z",
+      "evidence": [
+        "evidence/S008-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Energy-for-salvage exchange and raid cooldown; transformed JS tested, browser unobserved."
     }
   ],
   "switches": []
