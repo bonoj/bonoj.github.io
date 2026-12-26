@@ -79,3 +79,7 @@ Seed restart, 1/4/16x speed and isolated three-seed comparison. Seed 42 repeat m
 ## 2026-12-26T03:11:27.545Z — S016
 
 Two prior authorized turns terminated before implementation; second recovered source. No observed tool rejection; underlying cause unknown. Consolidated read, implementation, fixture, commit and verification into one execution. Full event archive and intervention provenance exported as JSON. {"total":620,"repeat":true,"events":65,"interventions":[{"tick":0,"mode":"salvage","x":200,"y":200,"applied":true},{"tick":3600,"mode":"lens","x":100,"y":100,"applied":true},{"tick":3600,"mode":"recycle","x":0,"y":0,"applied":false}],"bytes":20620}. Browser download unobserved.
+
+## 2026-12-26T03:17:21.666Z — S017
+
+Frozen S016 engine, ordered replay and import control. Synthetic 7200-tick exact replay and tamper detection passed. Browser upload received (seed 42, 18432 ticks); exact fixture not yet replayed. Prior incomplete turn preserved as observation.

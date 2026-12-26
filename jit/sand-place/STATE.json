@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 16,
-  "active": "S017",
+  "revision": 17,
+  "active": "S018",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -216,11 +216,24 @@
     },
     {
       "id": "S017",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S016"
       ],
       "intent": "Replay exported intervention histories and verify resulting world state",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S018",
+      "status": "ready",
+      "depends": [
+        "S017"
+      ],
+      "intent": "Validate browser history fixture and correct spatial construction boundaries",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -232,7 +245,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S017"
+      "next": "S018"
     }
   ],
   "receipts": [
@@ -747,6 +760,39 @@
       ],
       "finding": "qualified",
       "summary": "Full event archive and timestamped intervention export, deterministic fixture; browser download unobserved."
+    },
+    {
+      "task": "S017",
+      "revision": 16,
+      "trigger": "arrow",
+      "started": "2026-12-26T03:17:21.666Z",
+      "ended": "2026-12-26T03:17:21.666Z",
+      "evidence": [
+        "evidence/S017-a01.json"
+      ],
+      "changed": [
+        "world-S016.mjs",
+        "replay.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Replay implementation and synthetic exact-match/tamper fixture passed. Uploaded browser fixture not replayed in this runtime."
     }
   ],
   "switches": []
