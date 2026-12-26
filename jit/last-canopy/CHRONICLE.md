@@ -53,3 +53,9 @@ Wild residents nourish nearby organisms; inhabited bonds accumulate construction
 ## 2026-12-26T22:48:28.791Z — E08 camera sideload
 
 Human requested smooth behind-player orbit. Source da6cbc5a80fd929347a2955986712b6f7c8f0569. Shortest-arc exponential angular damping (4.2/s), constant 8-unit radius, look target follows camera heading. World-relative movement unchanged to avoid steering feedback. V8 tests: {"noSnap":true,"settles":true,"shortArc":true,"frameRate":true,"slows":true}; HTML module body syntax passed. Browser not observed. E09 frontier unchanged.
+
+## 2026-12-26T22:50:42.809Z — E09
+
+Seed 927 produced one wild settlement, two wild residents, 25 sword residents, 70 bonds and 12 huts; plateau through tick 300. Shared initializer and browser seed drift guard. V8 replay exact; browser unverified. Receipt time is closure witness; no elapsed duration inferred.
+
+[Evidence](evidence/E09.json). E10: investigate plateau with bounded resource turnover and settlement feedback, compare against unchanged seed 927. No arbitrary tuning to force outcome. Durable attempt adapter still absent.
