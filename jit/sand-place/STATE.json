@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 11,
-  "active": "S012",
+  "revision": 12,
+  "active": "S013",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -151,11 +151,24 @@
     },
     {
       "id": "S012",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S011"
       ],
       "intent": "Introduce population dynamics and habitation demand",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S013",
+      "status": "ready",
+      "depends": [
+        "S012"
+      ],
+      "intent": "Introduce migration and overcrowding responses between settlements",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -167,7 +180,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S012"
+      "next": "S013"
     }
   ],
   "receipts": [
@@ -523,6 +536,38 @@
       ],
       "finding": "qualified",
       "summary": "Selectable touch tools, solar lenses, inspection and visual feedback; engine tested and UI syntax parsed, browser unobserved."
+    },
+    {
+      "task": "S012",
+      "revision": 11,
+      "trigger": "arrow",
+      "started": "2026-12-26T03:01:04.259Z",
+      "ended": "2026-12-26T03:01:04.259Z",
+      "evidence": [
+        "evidence/S012-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Housing-driven recruitment and population energy upkeep; transformed JS and UI syntax tested, browser unobserved."
     }
   ],
   "switches": []
