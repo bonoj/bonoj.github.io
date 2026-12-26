@@ -9,3 +9,6 @@ A dying world of uncanny forests, ultra greatswords and emergent order amid diss
 Cold boot: verify [CONJOINER.json](CONJOINER.json) at its exact manifest ref, read all four entry documents, then [STATE.json](STATE.json), [CHRONICLE.md](CHRONICLE.md) and [index.html](index.html). Continuation-v2 explicitly adopted; use exact pinned modules, workspace-owned Git persistence, reconcile outstanding attempts before advancing. Arrow authorizes one bounded increment. No private bundle bytes published.
 
 E08: reciprocal wild settlements and persistent ruins. [Play](https://bonoj.github.io/jit/last-canopy/?v=d738d83f2a10). Next E09: seeded-world trajectory audit and replay. Browser runtime unverified.
+
+
+E09 complete: [seeded trajectory](evidence/E09.json). STATE.json is authoritative; E10 investigates plateau and resource turnover.
