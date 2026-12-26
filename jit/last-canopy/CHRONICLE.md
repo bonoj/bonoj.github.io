@@ -9,3 +9,9 @@ Human authorized new JIT and continuation adoption. Verified r4 manifest and all
 Two affinity networks form and lose bonds under declining energy; cleaving removes incident edges and delays regrowth. Distant presence added. V8 fixture passed; browser unverified.
 
 [Evidence](evidence/E02.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/ac7b0523c92f7d73eaa5b02a417053626b915636/jit/last-canopy/index.html). E01 retained in Git. Next E03: make competing networks affect the forest and give the horizon presence an observable causal influence. Native ESM and browser not tested; pinned advance function executed in V8. No durable attempt adapter yet.
+
+## 2026-12-26T11:55:25.428Z — E03
+
+Presence modulates affinity energy and forest deformation; matched five-tick control passed. Twenty-tick energy probe saturated; persistent advantage unestablished. Stable link meshes replace repeated allocations. Browser unverified.
+
+[Evidence](evidence/E03.json) · [Source](https://github.com/bonoj/bonoj.github.io/blob/31c3ab7f08af73c4531e3d2b5b4b164a4791fde8/jit/last-canopy/index.html). Next E04: planted colossal swords create local refuges from the tide; explore the cost of their disappearance.
