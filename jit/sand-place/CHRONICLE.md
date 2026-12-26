@@ -47,3 +47,7 @@ Adaptive alarm recruits up to three patrols per faction; patrols prevent nearby 
 ## 2026-12-26T02:51:38.460Z — S008
 
 Energy-for-salvage exchange when seller has surplus and low energy; blocked raiders wait 240 ticks before attempting another raid. Seed 42, 7200 ticks: {"total":600,"bounded":true,"traded":[12,18,0],"blocked":[0,0,10],"raids":[1,3,0],"buildings":[18,15,17]}. Transformed JS test before commit; exact source readback required; live deployment unobserved.
+
+## 2026-12-26T02:54:47.271Z — S009
+
+Successful exchanges establish persistent directed routes, one merchant per faction preferentially revisits viable partners. Animated dashed routes encode volume and recency. Seed 42, 7200 ticks: {"total":600,"tradeTicks":231,"routes":[{"from":0,"to":2,"volume":12,"last":2095},{"from":1,"to":2,"volume":18,"last":2160}],"traded":[12,18,0],"buildings":[18,15,17]}. Transformed JS test before commit; exact source readback required; live deployment unobserved.

@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 8,
-  "active": "S009",
+  "revision": 9,
+  "active": "S010",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -112,11 +112,24 @@
     },
     {
       "id": "S009",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S008"
       ],
       "intent": "Develop persistent trade routes and visual economic flows",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S010",
+      "status": "ready",
+      "depends": [
+        "S009"
+      ],
+      "intent": "Develop distinct modular infrastructure and functional settlement silhouettes",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -128,7 +141,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S009"
+      "next": "S010"
     }
   ],
   "receipts": [
@@ -388,6 +401,38 @@
       ],
       "finding": "qualified",
       "summary": "Energy-for-salvage exchange and raid cooldown; transformed JS tested, browser unobserved."
+    },
+    {
+      "task": "S009",
+      "revision": 8,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:54:47.271Z",
+      "ended": "2026-12-26T02:54:47.271Z",
+      "evidence": [
+        "evidence/S009-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Persistent trade routes and dedicated merchant journeys; transformed JS tested, browser unobserved."
     }
   ],
   "switches": []
