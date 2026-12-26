@@ -19,3 +19,7 @@ Four simulation checks passed in transformed JavaScript, seed 42, 3600 ticks twi
 ## 2026-12-26T02:35:09.557Z — S001 closed; trial friction corrected
 
 Human confirms working JIT from initial build. Prior public retrieval blocker was unsupported. Preserve historical attempt, accept witness, advance via extracted kernel (transformed JS). Routine release gates now proportionate; arrow means domain improvement, not administrative ritual. S002 active.
+
+## 2026-12-26T02:36:03.991Z — S002
+
+Faction speed, capacity, solar yield and build costs differentiated. Shared salvage competition retained. Seed 42, 3600 ticks: 440 units conserved, shelters 11/11/15. Exact source readback; publisher not observed. Modular dismantling deferred to S003.

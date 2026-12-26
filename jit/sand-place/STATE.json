@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 1,
-  "active": "S002",
+  "revision": 2,
+  "active": "S003",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -21,11 +21,24 @@
     },
     {
       "id": "S002",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S001"
       ],
       "intent": "Develop the game: meaningful faction differences, contested resources and modular settlement growth",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S003",
+      "status": "ready",
+      "depends": [
+        "S002"
+      ],
+      "intent": "Introduce spatial construction, dismantling and salvage recovery",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -37,7 +50,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S002"
+      "next": "S003"
     }
   ],
   "receipts": [
@@ -73,6 +86,38 @@
       ],
       "finding": "confirmed",
       "summary": "Existing source and simulation verified; human confirms public JIT worked from initial release."
+    },
+    {
+      "task": "S002",
+      "revision": 1,
+      "trigger": "arrow",
+      "started": "2026-12-26T02:35:49.843Z",
+      "ended": "2026-12-26T02:36:03.991Z",
+      "evidence": [
+        "evidence/S002-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Faction specialization implemented and tested; published source verified, deployment not observed."
     }
   ],
   "switches": []
