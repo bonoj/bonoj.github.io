@@ -1,7 +1,7 @@
 {
   "adoptionRevision": 0,
-  "revision": 12,
-  "active": "S013",
+  "revision": 13,
+  "active": "S014",
   "requiredReads": [
     "README.md",
     "CONJOINER.json",
@@ -164,11 +164,24 @@
     },
     {
       "id": "S013",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "S012"
       ],
       "intent": "Introduce migration and overcrowding responses between settlements",
+      "acceptance": [
+        "working game increment",
+        "simulation sanity",
+        "published source"
+      ]
+    },
+    {
+      "id": "S014",
+      "status": "ready",
+      "depends": [
+        "S013"
+      ],
+      "intent": "Add historical event timeline and settlement inspection with causal context",
       "acceptance": [
         "working game increment",
         "simulation sanity",
@@ -180,7 +193,7 @@
     {
       "id": "game",
       "status": "active",
-      "next": "S013"
+      "next": "S014"
     }
   ],
   "receipts": [
@@ -568,6 +581,38 @@
       ],
       "finding": "qualified",
       "summary": "Housing-driven recruitment and population energy upkeep; transformed JS and UI syntax tested, browser unobserved."
+    },
+    {
+      "task": "S013",
+      "revision": 12,
+      "trigger": "arrow",
+      "started": "2026-12-26T03:04:10.914Z",
+      "ended": "2026-12-26T03:04:10.914Z",
+      "evidence": [
+        "evidence/S013-a01.json"
+      ],
+      "changed": [
+        "world.mjs",
+        "index.html",
+        "STATE.json",
+        "CHRONICLE.md"
+      ],
+      "checks": [
+        {
+          "id": "working game increment",
+          "pass": true
+        },
+        {
+          "id": "simulation sanity",
+          "pass": true
+        },
+        {
+          "id": "published source",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Migration under overcrowding and available destination housing; controlled fixture passed; spontaneous migration not demonstrated."
     }
   ],
   "switches": []

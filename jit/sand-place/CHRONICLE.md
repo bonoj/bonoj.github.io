@@ -63,3 +63,7 @@ Explicit salvage, recycle, sun lens and inspect tools. Three persistent lenses m
 ## 2026-12-26T03:01:04.259Z — S012
 
 Habitats add two housing slots; energy-funded recruitment adds autonomous workers, capped at 24 per faction. Population consumes energy. Dismantling can create overcrowding; migration deferred. Seed 42, 7200 ticks: {"total":600,"bounded":true,"population":[24,20,14],"housing":[28,20,14],"buildings":[20,15,14]}. Transformed JS and UI syntax test before commit; browser unobserved.
+
+## 2026-12-26T03:04:10.914Z — S013
+
+Overcrowding migration. First intervention test produced no migration after dismantling Ember habitats; revised controlled fixture adds one overcrowded worker and two destination housing slots with energy. {"total":600,"population":[24,20,14],"fixtureArrivals":[0,1,0],"fixtureDepartures":[1,0,0]}. Transformed JS and UI syntax tested; browser unobserved.
