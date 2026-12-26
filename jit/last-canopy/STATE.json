@@ -1,7 +1,7 @@
 {
-  "revision": 2,
+  "revision": 3,
   "adoptionRevision": 0,
-  "active": "E04",
+  "active": "E05",
   "tasks": [
     {
       "id": "E02",
@@ -17,9 +17,16 @@
     },
     {
       "id": "E04",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E03"
+      ]
+    },
+    {
+      "id": "E05",
+      "status": "ready",
+      "depends": [
+        "E04"
       ]
     }
   ],
@@ -27,7 +34,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E04"
+      "next": "E05"
     }
   ],
   "requiredReads": [
@@ -121,6 +128,40 @@
       ],
       "finding": "qualified",
       "summary": "Presence modulates affinity energy and forest deformation; matched five-tick control passed. Twenty-tick energy probe saturated; persistent advantage unestablished. Stable link meshes replace repeated allocations. Browser unverified."
+    },
+    {
+      "task": "E04",
+      "revision": 2,
+      "trigger": "arrow",
+      "started": "2026-12-26T11:59:06.747Z",
+      "ended": "2026-12-26T11:59:10.930Z",
+      "evidence": [
+        "evidence/E04.json"
+      ],
+      "changed": [
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "protectedEnergy",
+          "pass": true
+        },
+        {
+          "name": "gone",
+          "pass": true
+        },
+        {
+          "name": "exposed",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Planted swords suppress tide locally. One vanishes at tick 45 in the browser configuration; matched fixture confirms protection and loss of protection. Disappearance is scripted, not emergent. Browser unverified."
     }
   ],
   "switches": []
