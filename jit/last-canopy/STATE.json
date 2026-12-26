@@ -1,7 +1,7 @@
 {
-  "revision": 3,
+  "revision": 4,
   "adoptionRevision": 0,
-  "active": "E05",
+  "active": "E06",
   "tasks": [
     {
       "id": "E02",
@@ -24,9 +24,16 @@
     },
     {
       "id": "E05",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E04"
+      ]
+    },
+    {
+      "id": "E06",
+      "status": "ready",
+      "depends": [
+        "E05"
       ]
     }
   ],
@@ -34,7 +41,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E05"
+      "next": "E06"
     }
   ],
   "requiredReads": [
@@ -162,6 +169,44 @@
       ],
       "finding": "qualified",
       "summary": "Planted swords suppress tide locally. One vanishes at tick 45 in the browser configuration; matched fixture confirms protection and loss of protection. Disappearance is scripted, not emergent. Browser unverified."
+    },
+    {
+      "task": "E05",
+      "revision": 3,
+      "trigger": "arrow",
+      "started": "2026-12-26T12:03:37.257Z",
+      "ended": "2026-12-26T12:03:41.890Z",
+      "evidence": [
+        "evidence/E05.json"
+      ],
+      "changed": [
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "settled",
+          "pass": true
+        },
+        {
+          "name": "reroute",
+          "pass": true
+        },
+        {
+          "name": "exposed",
+          "pass": true
+        },
+        {
+          "name": "arrived",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "27 inhabitants occupy three seeded settlements. Loss of refuge triggers individual nearest-active-refuge migration, exposure and recovery. Huts are seeded scenery, not emergent construction. Browser unverified."
     }
   ],
   "switches": []
