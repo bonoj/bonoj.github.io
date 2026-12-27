@@ -38,3 +38,6 @@ Human redirected from single-arch refinement to general macro/meso/micro engine.
 
 ## 2026-12-27T14:43:05.234Z — E11/E12 rejected; rollback
 Human rejected both regressions. Restored [E10](e10.html) as index and active frontier. Preserve rejected artifacts. Research pivot: [Mikkelsen 2020](https://jcgt.org/published/0009/03/04/) surface-gradient framework; independent metric 3D height field and filtered shading, no UV tiles. E13 not implemented yet. Public rollback unverified.
+
+## 2026-12-27T14:47:42.011Z — E13 surface gradient
+[Shader](surface-gradient.mjs) adds three metric bands with derivative footprint attenuation and view-space surface-gradient normal perturbation. [Experiment](e13.html) retains E10 geometry and base materials, adds relief and moving-light toggles. JS syntax and integration markers checked, GLSL compilation and public runtime unverified. E10 remains default. No material history or UV tiles.
