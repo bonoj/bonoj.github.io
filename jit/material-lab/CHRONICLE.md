@@ -73,3 +73,6 @@ Named descriptors, material and aggregate snapshots, deterministic replay, persi
 
 ## 2026-12-27T10:30:39.083Z — M14d local inertial comparator
 [Evidence](evidence/M14-05.json): eight fixtures conserve water and retain nonnegative depth, momentum and reset verified. No outlet reached after 2 seconds; wetting fronts substantially more localized than diffusion. Solver selector added. Visual witness and longer horizon comparison pending.
+
+## 2026-12-27T10:41:05.439Z — M14e long horizon
+[30s comparator](evidence/M14-06.json): both conserve; inertial slope centroid advances but virtually no outlet discharge, unlike diffusive slope 99.5mL. Different phenomenological timescales, not interchangeable calibration. Diffusive default retained, acceleration selector added. Visual acceptance pending.
