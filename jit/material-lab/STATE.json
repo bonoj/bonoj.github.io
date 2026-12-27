@@ -1,0 +1,42 @@
+{
+  "revision": 0,
+  "adoptionRevision": 0,
+  "active": "M03",
+  "tasks": [
+    {
+      "id": "M02b",
+      "status": "complete_with_runtime_limitation",
+      "depends": []
+    },
+    {
+      "id": "M03",
+      "status": "ready",
+      "depends": [
+        "M02b"
+      ],
+      "objective": "Fit pristine iron to an isolated material reference; compare measured baseline and fitted parameters, preserve periodicity.",
+      "acceptance": [
+        "Actual isolated reference with provenance",
+        "Executable fit and measured baseline comparison",
+        "Periodic boundary regression",
+        "Persist evidence; no decorative image generation"
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "id": "material",
+      "status": "active",
+      "next": "M03"
+    }
+  ],
+  "requiredReads": [
+    "README.md",
+    "CONJOINER.json",
+    "STATE.json",
+    "iron.mjs",
+    "main.mjs"
+  ],
+  "receipts": [],
+  "switches": []
+}
