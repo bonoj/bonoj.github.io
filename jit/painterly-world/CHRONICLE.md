@@ -26,3 +26,6 @@ Human redirected from single-arch refinement to general macro/meso/micro engine.
 
 ## 2026-12-27T14:30:34.762Z — E09 fabrication grammar
 [Engine v4](relational-v4.mjs) adds radial joint subdivision, endpoint-defined tapered branches and explicit pair contact policy. Five fixtures passed: radial extent/gap, branch endpoint, default forbid and explicit join. [Grammars](grammars-v4.mjs) consume radial and branch operations; [renderer](e09.mjs) supports taper. Policy applies only to existing box collision witness; curved/organic collisions remain unvalidated. Public/GPU pending. Next shared microgeometry.
+
+## 2026-12-27T14:34:38.062Z — E10 microgeometry
+[Shared surface kernel](microgeometry.mjs) defines identity-seeded metric relief for stone, wood and metal, inward box edge damage and radial crown refinement. [Renderer](e10.mjs) tessellates boxes at nominal 65mm spacing. Four scalar fixtures passed (determinism, identity, inward inset, bounded stone relief). Fine relief undersampled at this spacing; wedge/taper displacement and correlated shader channels not implemented. No GPU or public validation. Next fabrication/exposure state and correlated shading.
