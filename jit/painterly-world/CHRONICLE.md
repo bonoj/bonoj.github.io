@@ -59,3 +59,6 @@ Human screenshots show rectangular shading artifacts and striped flush pillar co
 
 ## 2026-12-27T15:22:17.999Z — E17 operator-first pivot
 Human rejected directional bevel and repeated manual stone inspection. [Solid operators](solid-operators.mjs) implements symmetric rounded cuboid via inset cuboid plus spherical radius, based on established rounded box approach. Applies to all box components in [E17](e17.html). Five scalar checks passed: axis permutation, unit normal, bounds, face extent, repeatability. No arbitrary polygon bevel, mesh topology audit, GPU or public verification yet. E16 rejected. Program redirected to independent validation and cross-domain operators.
+
+## 2026-12-27T15:25:14.566Z — E18 independent topology audit
+[Mesh audit](mesh-audit.mjs) welds positional vertices and checks edge incidence, orientation, degenerate triangles and signed volume. Six tetrahedron positive/negative fixtures passed. [E18](e18.html) records actual specimen geometry audits in worldWitness.meshReports at runtime. Actual generated mesh results not executed in this turn; self-intersection and vertex-link manifold tests absent. Next execute headless Three mesh audits and correct failures. No human QA requested.
