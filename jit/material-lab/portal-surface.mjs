@@ -1,0 +1,2 @@
+import {createMaterial} from './iron.mjs';
+export function surfaceFor(part){const shelter=part.id.includes('base')?.55:part.kind==='weld'?.35:part.shape==='bolt'?.15:.1;return createMaterial({width:64,height:64,fabrication:part.kind==='machined'?'machined':part.kind==='weld'?'cast':'rolled',corrosion:true,spatial:true,environment:(u,v)=>Math.min(.95,shelter+(part.shape==='box'?.25*Math.max(0,1-v*5):0))})}
