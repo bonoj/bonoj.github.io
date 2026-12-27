@@ -8,7 +8,7 @@ export function materialStudy(T,scene){
  s.fragmentShader='varying vec3 vMatter; varying vec2 vFace;\nfloat band(float x,float w){return 1.-smoothstep(w,w+max(fwidth(x),.001),abs(x));}\n'+s.fragmentShader;
  const code=kind===3?`
  vec2 p=vFace; float row=floor(p.y*7.); float columns=2.+mod(row,3.); vec2 q=fract(vec2(p.x*columns+mod(row,2.)*.5,p.y*7.));
- float edge=min(min(q.x,1.-q.x),min(q.y,1.-q.y));float footprint=max(fwidth(p.x)*columns,fwidth(p.y)*7.);float detail=1.-smoothstep(.035,.22,footprint);float seam=(1.-smoothstep(.012,.028+footprint,edge))*detail;float lip=band(edge-.038,.008)*detail;
+ float edge=min(min(q.x,1.-q.x),min(q.y,1.-q.y));float footprint=max(fwidth(p.x)*columns,fwidth(p.y)*7.);float detail=1.-smoothstep(.10,.48,footprint);float seam=(1.-smoothstep(.012,.028+min(footprint,.10),edge))*detail;float lip=band(edge-.038,.008)*detail;
  float bolt=1.-smoothstep(.018,.035,length(vec2(min(abs(q.x-.075),abs(q.x-.925)),min(abs(q.y-.10),abs(q.y-.90)))));
  bolt*=detail;float panel=.83+.15*sin(row*2.4+floor(p.x*columns)*1.9+vMatter.z*.035)*detail;
  float drain=smoothstep(.2,.9,1.-q.y)*pow(max(0.,cos(q.x*17.+row)),12.);
