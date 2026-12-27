@@ -77,3 +77,9 @@ Ten spatial occurrences and 18 direct memories ingested by actual Mythogenesis j
 9 direct witnesses and 14 attributed reports reach 23 of 27 by tick 120. Matched feedback trial did not alter sampled exile trajectories; no causal behavioral effect established. Local prototype not journal-backed; browser unverified.
 
 [Evidence](evidence/E12.json). E13: journal-backed testimony and decision aperture fixture with competing feasible sites; inspect actual decision traces rather than tune for divergence.
+
+## 2026-12-27T01:19:40.540Z — E13
+
+Mythogenesis spatial-ingest commit c5804c4cfda897480f7c95be3ff77d8bdb1e36dc imports 14 actual reports and records divergent synthetic decisions with causal ancestry. Not live behavior; native ESM unverified. E14 interleave journal events and bind actual feasible spatial choices; no browser changes.
+
+[Evidence](evidence/E13.json). Durable attempt adapter absent.
