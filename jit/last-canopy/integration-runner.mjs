@@ -1,0 +1,7 @@
+// Inject the pinned Mythogenesis spatialJournal; no copied private source.
+export function runIntegration({createWorld,step,identities,spatialStep,culture,observe,exchange,spatialJournal},{feedback=true,ticks=300}={}){
+ const world=identities(createWorld()),c=culture(),j=spatialJournal(),margins=[];
+ world.chooseSite=(p,sites,tick)=>{const k=Object.values(c.knowledge[p.id]??{})[0];if(!k)return sites[0];const options=sites.map(q=>({action:"seek",target:q.id,feasible:true,distance:Math.hypot(q.x-p.x,q.z-p.z),risk:Math.max(0,1-Math.hypot(q.x-k.x,q.z-k.z)/18)}));const event=j.append("decision",{holder:p.id,event:k.event,options,feedback},tick);const nearest=options.slice().sort((a,b)=>a.distance-b.distance||a.target.localeCompare(b.target))[0];const selected=event.decision.selected;const alternatives=event.decision.options.filter(o=>o.target!==selected.target).sort((a,b)=>b.score-a.score);margins.push({tick,holder:p.id,selected:selected.target,nearest:nearest.target,options:options.length,margin:alternatives.length?selected.score-alternatives[0].score:null,risk:selected.risk,riskRange:Math.max(...options.map(o=>o.risk))-Math.min(...options.map(o=>o.risk))});return sites.find(q=>q.id===selected.target)};
+ for(let t=1;t<=ticks;t++){const pending=[];spatialStep(world,step,event=>{pending.push(event);observe(c,event)});for(const packet of pending)j.append("spatialOccurrence",{packet},t);const n=c.reports.length;exchange(c,world);for(const packet of c.reports.slice(n))j.append("testimony",{packet},t)}
+ return {people:world.people,events:j.events,margins};
+}
