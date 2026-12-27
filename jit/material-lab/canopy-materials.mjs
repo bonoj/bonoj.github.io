@@ -24,18 +24,20 @@ float lh(vec3 p){p=fract(p*.1031);p+=dot(p,p.yzx+33.33);return fract((p.x+p.y)*p
 float ln(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(lh(i),lh(i+vec3(1,0,0)),f.x),mix(lh(i+vec3(0,1,0)),lh(i+vec3(1,1,0)),f.x),f.y),mix(mix(lh(i+vec3(0,0,1)),lh(i+vec3(1,0,1)),f.x),mix(lh(i+vec3(0,1,1)),lh(i+vec3(1,1,1)),f.x),f.y),f.z);}
 float lf(vec3 p){float w=max(length(dFdx(p)),length(dFdy(p)));return mix(ln(p),.5,smoothstep(.35,1.3,w));}
 `).replace('#include <color_fragment>',`#include <color_fragment>
-float region=.60*lf(labWorld*3.)+.28*lf(labWorld*11.)+.12*lf(labWorld*37.);
+float macro=lf(labWorld*vec3(.45,.23,.45));
+float region=.34*macro+.38*lf(labWorld*3.)+.20*lf(labWorld*11.)+.08*lf(labWorld*37.);
 float rust=smoothstep(.66-labCoverage*.65,.73-labCoverage*.65,region)*smoothstep(0.,.035,labCoverage);
-float grain=lf(labP*vec3(180.,9.,180.));
+float tarnish=smoothstep(.57-labCoverage*.65,.69-labCoverage*.65,region)*smoothstep(0.,.035,labCoverage);
+float grain=lf(labP*vec3(520.,38.,520.));
 float grit=lf(labP*420.);
 float pit=smoothstep(.68,.84,lf(labP*95.))*rust;
 vec3 bare=${kind==='iron'?'vec3(.56,.58,.61)':'vec3(.88,.46,.25)'};
 vec3 oxide=mix(${kind==='iron'?'vec3(.055,.019,.009),vec3(.31,.105,.032)':'vec3(.025,.055,.043),vec3(.12,.32,.22)'},lf(labWorld*23.));
-diffuseColor.rgb=mix(bare*(.91+.18*grain),oxide*(.65+.7*grit),rust)*(1.-.55*pit);
-float relief=(grain-.5)*.00010*(1.-rust)+(grit-.5)*.00035*rust-pit*.0012;
-`).replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=mix(.23+.19*grain,.72+.22*grit,rust);').replace('#include <metalnessmap_fragment>','#include <metalnessmap_fragment>\nmetalnessFactor=1.-rust;').replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+diffuseColor.rgb=mix(bare*(.97+.06*grain)*mix(1.,.46,tarnish),oxide*(.65+.7*grit),rust)*(1.-.55*pit);
+float relief=(grain-.5)*.000008*(1.-rust)+(grit-.5)*.00035*rust-pit*.0012;
+`).replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=mix(.27+.09*grain+.24*tarnish,.72+.22*grit,rust);').replace('#include <metalnessmap_fragment>','#include <metalnessmap_fragment>\nmetalnessFactor=1.-max(rust,.65*tarnish);').replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
 vec3 lpdx=dFdx(-vViewPosition),lpdy=dFdy(-vViewPosition);vec3 lr1=cross(lpdy,normal),lr2=cross(normal,lpdx);float ld=dot(lpdx,lr1);normal=normalize(abs(ld)*normal-sign(ld)*(dFdx(relief)*lr1+dFdy(relief)*lr2)+normal*1e-12);
-`);};mat.customProgramCacheKey=()=> 'canopy-phase-'+kind;refresh();metals[kind]={state,mat,refresh}}
+`);};mat.customProgramCacheKey=()=> 'canopy-phase-E06-'+kind;refresh();metals[kind]={state,mat,refresh}}
 function metricMap(mat,frequency=4,metal=false){mat.onBeforeCompile=s=>{if(metal){s.uniforms.labOxide={value:mat.userData.oxideMap};s.uniforms.labLoss={value:mat.userData.lossMap}}s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 labP;').replace('#include <begin_vertex>','#include <begin_vertex>\nvec3 metricScale=vec3(length(modelMatrix[0].xyz),length(modelMatrix[1].xyz),length(modelMatrix[2].xyz));\n#ifdef USE_INSTANCING\nmetricScale*=vec3(length(instanceMatrix[0].xyz),length(instanceMatrix[1].xyz),length(instanceMatrix[2].xyz));\n#endif\nlabP=position*metricScale;');s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
 varying vec3 labP;
 uniform sampler2D labOxide;uniform sampler2D labLoss;
