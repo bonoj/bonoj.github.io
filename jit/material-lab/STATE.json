@@ -1,7 +1,7 @@
 {
-  "revision": 2,
+  "revision": 3,
   "adoptionRevision": 0,
-  "active": "M05",
+  "active": "M06",
   "tasks": [
     {
       "id": "M02b",
@@ -33,18 +33,26 @@
     },
     {
       "id": "M05",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M04"
       ],
       "objective": "Separate oxide accumulation from material loss and pitting; preserve periodicity and earlier specimens."
+    },
+    {
+      "id": "M06",
+      "status": "ready",
+      "depends": [
+        "M05"
+      ],
+      "objective": "Spatial exposure: periodic water flow, shelter and pooling influence local corrosion."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M05"
+      "next": "M06"
     }
   ],
   "requiredReads": [
@@ -156,6 +164,57 @@
       ],
       "finding": "qualified",
       "summary": "Fabrication-specific grain, defects and roughness produce distinct exposure histories; rolled baseline preserved; no physical calibration or browser witness."
+    },
+    {
+      "task": "M05",
+      "revision": 2,
+      "trigger": "arrow",
+      "started": "2026-12-27T09:06:30.271Z",
+      "ended": "2026-12-27T09:07:34.276Z",
+      "checks": [
+        {
+          "name": "pristine",
+          "pass": true
+        },
+        {
+          "name": "lossPositive",
+          "pass": true
+        },
+        {
+          "name": "oxideUnchanged",
+          "pass": true
+        },
+        {
+          "name": "priorPreserved",
+          "pass": true
+        },
+        {
+          "name": "reliefChanged",
+          "pass": true
+        },
+        {
+          "name": "dryArrest",
+          "pass": true
+        },
+        {
+          "name": "reset",
+          "pass": true
+        },
+        {
+          "name": "wrapLoss",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M05-01.json"
+      ],
+      "changed": [
+        "iron.mjs",
+        "main.mjs",
+        "index.html"
+      ],
+      "finding": "qualified",
+      "summary": "Separate normalized loss field modifies surface relief, legacy specimens preserved; not mass conserving or calibrated."
     }
   ],
   "switches": [],
