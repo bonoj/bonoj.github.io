@@ -1,7 +1,7 @@
 {
-  "revision": 13,
+  "revision": 14,
   "adoptionRevision": 0,
-  "active": "E14",
+  "active": "E15",
   "tasks": [
     {
       "id": "E01",
@@ -116,19 +116,28 @@
     },
     {
       "id": "E14",
-      "status": "ready",
+      "status": "accepted",
       "depends": [
         "E13"
       ],
       "objective": "Analytic gradients and conservative footprint filtering",
       "nextAction": "Evaluate moving-camera stability; specular filtering if necessary"
+    },
+    {
+      "id": "E15",
+      "status": "ready",
+      "depends": [
+        "E14"
+      ],
+      "objective": "Distinct component morphology preserving contact planes",
+      "nextAction": "Review stone individuality and extend morphology to fabrication-specific components"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E14"
+      "next": "E15"
     }
   ],
   "requiredReads": [
@@ -137,12 +146,13 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e14.mjs",
+    "e15.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
     "microgeometry.mjs",
-    "surface-gradient-v2.mjs"
+    "surface-gradient-v2.mjs",
+    "component-morphology.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -159,6 +169,7 @@
     "attempt-E11.json",
     "attempt-E12.json",
     "attempt-E13.json",
-    "attempt-E14.json"
+    "attempt-E14.json",
+    "attempt-E15.json"
   ]
 }
