@@ -101,3 +101,7 @@ Mythogenesis spatial-ingest commit c5804c4cfda897480f7c95be3ff77d8bdb1e36dc impo
 Browser wiring and local private module import; private bundle a3fd309e4b4762dd0da4146f20befe496c4cba09. Headless bridge reproduces 510 decisions, history and replay. Browser execution unverified. E17 improve local module onboarding and journal export, then investigate actual cultural interpretation.
 
 [Evidence](evidence/E16.json). Durable attempt adapter absent.
+
+## 2026-12-27T02:00:27.694Z — E16b correction
+
+Human authorized standalone journal distribution. Removed file picker and manual startup. [Evidence](evidence/E16b.json). E17 redirected to divergent cultural interpretation and material expression, not onboarding. Browser unverified.
