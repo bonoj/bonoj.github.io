@@ -1,7 +1,7 @@
 {
-  "revision": 12,
+  "revision": 13,
   "adoptionRevision": 0,
-  "active": "E13",
+  "active": "E14",
   "tasks": [
     {
       "id": "E01",
@@ -107,19 +107,28 @@
     },
     {
       "id": "E13",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E10"
       ],
       "objective": "UV independent filtered differential bump mapping",
       "nextAction": "Compare relief toggle under moving light; inspect GPU and human acceptance"
+    },
+    {
+      "id": "E14",
+      "status": "ready",
+      "depends": [
+        "E13"
+      ],
+      "objective": "Analytic gradients and conservative footprint filtering",
+      "nextAction": "Evaluate moving-camera stability; specular filtering if necessary"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E13"
+      "next": "E14"
     }
   ],
   "requiredReads": [
@@ -128,12 +137,12 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e13.mjs",
+    "e14.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
     "microgeometry.mjs",
-    "surface-gradient.mjs"
+    "surface-gradient-v2.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -149,6 +158,7 @@
     "attempt-E10.json",
     "attempt-E11.json",
     "attempt-E12.json",
-    "attempt-E13.json"
+    "attempt-E13.json",
+    "attempt-E14.json"
   ]
 }
