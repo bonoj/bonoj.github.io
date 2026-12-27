@@ -7,7 +7,7 @@ export function archaeology(T,scene){
  mats.push(new T.MeshStandardMaterial({color:0xaaa49a,roughness:.72}));mats[5].userData.family='plating';
  const batches=new Map(),box=new T.BoxGeometry(1,1,1),rod=new T.CylinderGeometry(.7,1,1,5),dummy=new T.Object3D();
  function add(geo,m,x,y,z,sx,sy,sz,rx=0,ry=0,rz=0){dummy.position.set(x,y,z);dummy.scale.set(sx,sy,sz);dummy.rotation.set(rx,ry,rz);dummy.updateMatrix();const k=geo.uuid+':'+m.uuid;if(!batches.has(k))batches.set(k,{geo,m,matrices:[]});batches.get(k).matrices.push(dummy.matrix.clone())}
- const B=(m,...a)=>{add(box,mats[m],...a);if(specimen){const [x,y,z,w,h,d,rx=0,ry=0,rz=0]=a;const pose=new T.Object3D();pose.position.set(x,y,z);pose.rotation.set(rx,ry,rz);physics.register(pose,[w/2,h/2,d/2],true)}};
+ const B=(m,...a)=>{if(!specimen||m!==5)add(box,mats[m],...a);if(specimen){const [x,y,z,w,h,d,rx=0,ry=0,rz=0]=a;const pose=m===5?new T.Mesh(new T.BoxGeometry(w,h,d),mats[m]):new T.Object3D();pose.position.set(x,y,z);pose.rotation.set(rx,ry,rz);const body=physics.register(pose,[w/2,h/2,d/2],true);if(m===5){scene.add(pose);pose.castShadow=true;pose.receiveShadow=true;body.connection={strength:2.5,load:0}}}};
  function beam(a,b,width,m=0,geo=box){const A=new T.Vector3(...a),D=new T.Vector3(...b).sub(A),P=A.clone().addScaledVector(D,.5);dummy.position.copy(P);dummy.scale.set(width,D.length(),width);dummy.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),D.normalize());dummy.updateMatrix();const k=geo.uuid+':'+mats[m].uuid;if(!batches.has(k))batches.set(k,{geo,m:mats[m],matrices:[]});batches.get(k).matrices.push(dummy.matrix.clone())}
  // Broken industrial nave: alternating structural bays, recessed panels, service rails.
  for(const side of [-1,1])for(let z=-68;z<=44;z+=14){const x=side*31,h=22+r()*12;B(5,x,h/2,z,5,h,10);B(5,x-side*3,h*.55,z,1.3,h*.8,8);for(let y=3;y<h-2;y+=4){for(let k=0;k<18;k++){const zz=z-4.2+k*.48;B(k%3,x-side*4.02,y+.25,zz,.14,.12+r()*.7,.06);B(2,x-side*4.1,y-.55,zz,.18,.06,.36)}B(2,x-side*3.8,y,z,.45,.32,9);for(let k=-3;k<=3;k+=2)B(0,x-side*4,y+1,z+k,.5,1.3,1.4)}beam([x-side*4,1,z-5],[x-side*12,h*.78,z+4],.8,1);beam([x-side*5,h*.8,z],[x-side*13,h*.8,z],1.1,0);if(r()>.32)beam([x,h,z],[side*5,h+3,z],1.8,0);for(let k=0;k<6;k++){const xx=x-side*(4+r()*9),zz=z+(r()-.5)*10;B(2,xx,.3,zz,1+r()*3,.5,2+r()*5,0,r()*6,.12)}}
@@ -44,7 +44,14 @@ export function archaeology(T,scene){
  // Continuous tapered root tubes with recursive branch junctions.
  const rootMat=new T.MeshStandardMaterial({color:0x69232d,roughness:.88});
  function root(points,radius,depth=0){
-   const guide=new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p))); const samples=guide.getSpacedPoints(Math.max(20,Math.ceil(guide.getLength()/.065))).map(p=>physics.clearance(p,radius*1.35).point); const curve=new T.CatmullRomCurve3(samples, false, 'centripetal');
+   const target=new T.Vector3(...points[points.length-1]),origin=physics.clearance(new T.Vector3(...points[0]),radius*1.35).point;
+   const samples=[origin],dir=new T.Vector3(...points[1]).sub(origin).normalize(),step=.075;
+   for(let i=0;i<160;i++){const last=samples.at(-1),want=target.clone().sub(last);if(want.length()<step)break;want.normalize();let best=null,score=-Infinity;
+     for(const yaw of [0,.22,-.22,.44,-.44])for(const pitch of [0,.22,-.22]){const d=dir.clone().addScaledVector(want,.18).normalize().applyAxisAngle(new T.Vector3(0,1,0),yaw).applyAxisAngle(new T.Vector3(1,0,0),pitch);if(d.dot(dir)<.85)continue;const next=last.clone().addScaledVector(d,step);if(!physics.free(next,radius*1.35)||!physics.free(last.clone().lerp(next,.5),radius*1.35))continue;const s=d.dot(want)+.5*d.dot(dir);if(s>score){score=s;best={next,d}}}if(!best)break;samples.push(best.next);dir.copy(best.d);
+   }
+   if(samples.length<3)return;
+   const curve=new T.CatmullRomCurve3(samples,false,'centripetal');
+   if(depth===0){let age=0;physics.growth.push(()=>{age++;for(const point of samples.filter((_,i)=>i%8===0))for(const body of physics.blockers(point,radius*1.35+Math.min(.3,age*.006)))physics.pressure(body,.015,point)})}
    const n=samples.length-1,sides=10,g=new T.TubeGeometry(curve,n,radius,sides,false),a=g.attributes.position;
    for(let i=0;i<a.count;i++){const ring=Math.floor(i/(sides+1)),u=ring/n,c=curve.getPointAt(u),v=new T.Vector3().fromBufferAttribute(a,i).sub(c);const rib=1+.13*Math.sin(i%(sides+1)*Math.PI*6/sides+u*14)+.08*Math.sin(u*57);v.multiplyScalar((.15+.85*Math.pow(1-u,.72))*rib).add(c);a.setXYZ(i,v.x,v.y,v.z)}
    g.computeVertexNormals();const mesh=new T.Mesh(g,rootMat);mesh.castShadow=depth===0;mesh.receiveShadow=true;scene.add(mesh);
