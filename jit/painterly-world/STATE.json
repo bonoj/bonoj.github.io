@@ -1,7 +1,7 @@
 {
-  "revision": 1,
+  "revision": 2,
   "adoptionRevision": 0,
-  "active": "E03",
+  "active": "E04",
   "tasks": [
     {
       "id": "E01",
@@ -19,17 +19,26 @@
     },
     {
       "id": "E03",
-      "status": "ready",
+      "status": "accepted",
       "depends": [],
       "objective": "Procedural architectural vocabulary: one arch",
       "nextAction": "Observe E03 and refine profiles, ornament and coherent deterioration before expanding grammar"
+    },
+    {
+      "id": "E04",
+      "status": "ready",
+      "depends": [
+        "E03"
+      ],
+      "objective": "Continuous constructional profile",
+      "nextAction": "Verify rendered geometry and refine architectural transitions"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E03"
+      "next": "E04"
     }
   ],
   "requiredReads": [
@@ -38,12 +47,15 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e03.mjs"
+    "e04.mjs",
+    "architecture.mjs",
+    "PROGRAM.md"
   ],
   "receipts": [],
   "switches": [],
   "attempts": [
     "attempt-E01.json",
-    "attempt-E03.json"
+    "attempt-E03.json",
+    "attempt-E04.json"
   ]
 }
