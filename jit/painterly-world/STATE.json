@@ -1,7 +1,7 @@
 {
-  "revision": 7,
+  "revision": 8,
   "adoptionRevision": 0,
-  "active": "E09",
+  "active": "E10",
   "tasks": [
     {
       "id": "E01",
@@ -71,19 +71,28 @@
     },
     {
       "id": "E09",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E08"
       ],
       "objective": "Radial fabrication, endpoint-defined branches, contact policies",
       "nextAction": "Shared microgeometry with coherent seeded surface and edge damage"
+    },
+    {
+      "id": "E10",
+      "status": "ready",
+      "depends": [
+        "E09"
+      ],
+      "objective": "Deterministic metric microgeometry",
+      "nextAction": "Correlate surface shading and geometry; add fabrication and exposure state across domains"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E09"
+      "next": "E10"
     }
   ],
   "requiredReads": [
@@ -92,10 +101,11 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e09.mjs",
+    "e10.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
-    "grammars-v4.mjs"
+    "grammars-v4.mjs",
+    "microgeometry.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -107,6 +117,7 @@
     "attempt-E06.json",
     "attempt-E07.json",
     "attempt-E08.json",
-    "attempt-E09.json"
+    "attempt-E09.json",
+    "attempt-E10.json"
   ]
 }
