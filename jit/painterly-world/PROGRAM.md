@@ -1,5 +1,3 @@
 # Architectural vocabulary
 
-E03 accepted visual baseline; construction defects identified. E04 shared swept profile, non-overlapping courses and radial joints. E05 introduce coherent carved profiles, springer/impost transitions and erosion without violating assembly constraints. E06 parameterize architectural families. Keep lighting fixed until geometry accepted.
-
-Acceptance: source, analytic assembly checks, immutable public deployment, visual judgment. Analytic interval tests are not a general mesh collision proof.
+E03 accepted visual baseline. E04 rejected: continuous sweep compromised masonry form. E05 restores discrete components with shared mating planes and nonintersecting shafts. Macro: structural silhouette and load paths. Meso: distinct masonry, mouldings, carved vocabulary and intentional joints. Micro: chips, tooling, erosion and material relief. Preserve lighting until geometry accepted. Next: refine meso and micro independently; general mesh intersection audit remains open.
