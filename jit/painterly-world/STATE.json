@@ -1,7 +1,7 @@
 {
-  "revision": 18,
+  "revision": 19,
   "adoptionRevision": 0,
-  "active": "E19",
+  "active": "E20",
   "tasks": [
     {
       "id": "E01",
@@ -161,19 +161,28 @@
     },
     {
       "id": "E19",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E18"
       ],
       "objective": "Execute and repair rounded solid topology",
       "nextAction": "Execute remaining wedge/cylinder/taper/crown geometry audits; general convex bevel operator"
+    },
+    {
+      "id": "E20",
+      "status": "ready",
+      "depends": [
+        "E19"
+      ],
+      "objective": "Explicit closed curved sector operator",
+      "nextAction": "Audit tapered and irregular solids; develop general profile sweep with controlled edge treatment"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E19"
+      "next": "E20"
     }
   ],
   "requiredReads": [
@@ -182,7 +191,7 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e19.mjs",
+    "e20.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
@@ -191,7 +200,8 @@
     "component-morphology.mjs",
     "masonry.mjs",
     "solid-operators-v2.mjs",
-    "mesh-audit.mjs"
+    "mesh-audit.mjs",
+    "sector-solid.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -213,6 +223,7 @@
     "attempt-E16.json",
     "attempt-E17.json",
     "attempt-E18.json",
-    "attempt-E19.json"
+    "attempt-E19.json",
+    "attempt-E20.json"
   ]
 }
