@@ -37,3 +37,6 @@ Second substance uses shared fabrication and exposure with illustrative distinct
 
 ## 2026-12-27T09:29:58.627Z — M08 geometric shelter
 Physical roof dimensions drive both rendered occluder and normal-rain intersection. [Source](https://github.com/bonoj/bonoj.github.io/commit/c858df6e9a503e62e5b33da9758f19a7a0c236d9); [evidence](evidence/M08-01.json). Ten checks passed; covered water .12557 vs open .61578. Roof currently a translucent geometric witness only. No gravity runoff, independent roof weathering, drip or galvanic coupling. Pinned advance() transitions to M08b to finish assembly before biology. No image generated.
+
+## 2026-12-27T09:36:01.264Z — M08b coupled weathering
+Copper canopy acquires independent material state; slope-driven edge discharge transfers area-scaled water to iron plate. [Source](https://github.com/bonoj/bonoj.github.io/commit/2b49b745a617fd0e33b3e7600f194cded80f82c1); [evidence](evidence/M08b-01.json). Seven checks passed; water budget error 1.18e-6. Fixed local slope, periodic microrelief transport, finite downhill discharge; no world-space gravity or solute transport. Pinned advance() transitions to M09. No image generated.
