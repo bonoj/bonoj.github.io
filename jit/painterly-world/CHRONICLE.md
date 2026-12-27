@@ -44,3 +44,6 @@ Human rejected both regressions. Restored [E10](e10.html) as index and active fr
 
 ## 2026-12-27T14:51:16.477Z — E13 UI correction
 Human reported UI failure. Root cause in source: global fixed-position 36px button rule applied to experiment controls, overlapping refresh. Scoped refresh rule, separate wrapping bottom controls, safe-area inset, status clearance, explicit toggle labels. JS syntax checked; mobile visual and public deployment pending.
+
+## 2026-12-27T14:57:21.647Z — E13 seam correction
+Human approved direction, noted slight mesh gaps. Two source defects: independent random perturbation of duplicate crown vertices, and box edge inset opening nominal contact faces. E13 now uses coordinate-dependent crown deformation and nominal box geometry with shader relief only. Intentional voussoir joints retained. JS syntax checked; exact reported gap location and GPU result unverified.
