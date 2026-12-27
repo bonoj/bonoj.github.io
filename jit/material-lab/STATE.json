@@ -1,7 +1,7 @@
 {
-  "revision": 10,
+  "revision": 11,
   "adoptionRevision": 0,
-  "active": "M12-review",
+  "active": "M12a",
   "tasks": [
     {
       "id": "M02b",
@@ -97,18 +97,26 @@
     },
     {
       "id": "M12-review",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M11"
       ],
       "objective": "Human review of audit and proposed consolidation; no implementation until explicit approval."
+    },
+    {
+      "id": "M12a",
+      "status": "ready",
+      "depends": [
+        "M12-review"
+      ],
+      "objective": "Repair reset, roof sampling and load readout; test integration."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M12-review"
+      "next": "M12a"
     }
   ],
   "requiredReads": [
@@ -625,6 +633,32 @@
       ],
       "finding": "qualified",
       "summary": "Audit identifies concrete defects and consolidation proposal; no new feature program authorized."
+    },
+    {
+      "task": "M12-review",
+      "revision": 10,
+      "trigger": "directive",
+      "started": "2026-12-27T09:52:27.371Z",
+      "ended": "2026-12-27T09:52:29.581Z",
+      "checks": [
+        {
+          "name": "humanApproval",
+          "pass": true
+        },
+        {
+          "name": "planPersisted",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "AUDIT.md",
+        "CONSOLIDATION.md"
+      ],
+      "changed": [
+        "CONSOLIDATION.md"
+      ],
+      "finding": "confirmed",
+      "summary": "Human approved proposed consolidation."
     }
   ],
   "switches": [],
