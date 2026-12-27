@@ -130,3 +130,6 @@ Source archaeology inspected: cylindrical light-metal service pipes assigned cop
 
 ## 2026-12-27T12:42:30.846Z — Canopy E04 local metal detail
 512px local maps, loss-conditioned metric pit relief with correlated color/roughness/normal response, footprint filtering and yielding weather steps. [Evidence](evidence/M15c-06.json). GPU/visual checks pending; shared history remains a limitation.
+
+## 2026-12-27T12:45:05.122Z — E03 visual rejection
+Human screenshot at age 100 shows dense speckled laminate rather than steel. E04 not yet visually witnessed. Increasing sampling frequency is not a substitute for coherent corrosion morphology. Hold E05; compare pristine and aged metal in Canopy, recover M04 optical response, separate coarse corrosion coverage from local pit detail, and eliminate uniform speckling before further expansion.
