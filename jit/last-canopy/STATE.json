@@ -1,7 +1,7 @@
 {
-  "revision": 11,
+  "revision": 12,
   "adoptionRevision": 0,
-  "active": "E13",
+  "active": "E14",
   "tasks": [
     {
       "id": "E02",
@@ -80,9 +80,16 @@
     },
     {
       "id": "E13",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E12"
+      ]
+    },
+    {
+      "id": "E14",
+      "status": "ready",
+      "depends": [
+        "E13"
       ]
     }
   ],
@@ -90,7 +97,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E13"
+      "next": "E14"
     }
   ],
   "requiredReads": [
@@ -487,6 +494,39 @@
       ],
       "finding": "qualified",
       "summary": "9 direct witnesses and 14 attributed reports reach 23 of 27 by tick 120. Matched feedback trial did not alter sampled exile trajectories; no causal behavioral effect established. Local prototype not journal-backed; browser unverified."
+    },
+    {
+      "task": "E13",
+      "revision": 11,
+      "trigger": "arrow",
+      "started": "2026-12-27T01:19:40.540Z",
+      "ended": "2026-12-27T01:19:40.540Z",
+      "evidence": [
+        "evidence/E13.json"
+      ],
+      "changed": [
+        "evidence/E13.json"
+      ],
+      "checks": [
+        {
+          "name": "journal replay",
+          "pass": true
+        },
+        {
+          "name": "decision ancestry",
+          "pass": true
+        },
+        {
+          "name": "fixture divergence",
+          "pass": true
+        },
+        {
+          "name": "14 reports",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Mythogenesis spatial-ingest commit c5804c4cfda897480f7c95be3ff77d8bdb1e36dc imports 14 actual reports and records divergent synthetic decisions with causal ancestry. Not live behavior; native ESM unverified. E14 interleave journal events and bind actual feasible spatial choices; no browser changes."
     }
   ],
   "switches": []
