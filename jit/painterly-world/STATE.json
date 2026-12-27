@@ -1,0 +1,41 @@
+{
+  "revision": 0,
+  "adoptionRevision": 0,
+  "active": "E01",
+  "tasks": [
+    {
+      "id": "E01",
+      "status": "ready",
+      "depends": [],
+      "objective": "Publish accepted chat blockout and verify runtime"
+    },
+    {
+      "id": "E02",
+      "status": "pending",
+      "depends": [
+        "E01"
+      ],
+      "objective": "Preserve painting bytes and project onto calibrated geometry"
+    }
+  ],
+  "streams": [
+    {
+      "id": "main",
+      "status": "active",
+      "next": "E01"
+    }
+  ],
+  "requiredReads": [
+    "README.md",
+    "CONJOINER.json",
+    "STATE.json",
+    "CHRONICLE.md",
+    "CONTINUATION.md",
+    "e01.mjs"
+  ],
+  "receipts": [],
+  "switches": [],
+  "attempts": [
+    "attempt-E01.json"
+  ]
+}
