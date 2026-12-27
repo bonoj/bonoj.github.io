@@ -24,7 +24,7 @@ export function archaeology(T,scene){
  for(let j=0;j<6;j++){
    const y=1+j*1.28;
    if(j===3||j===4)continue;
-   B(5,sx,y,sz+1.25,1.38,1.16,.25);
+   B(5,sx+(r()-.5)*.12,y,sz+1.25,1.30+r()*.08,1.10+r()*.06,.25,(r()-.5)*.12,(r()-.5)*.15,(r()-.5)*.12);
    B(2,sx,y-.42,sz+1.4,1.1,.09,.09);
    for(const dx of [-.54,.54])for(const dy of [-.43,.43])B(2,sx+dx,y+dy,sz+1.43,.085,.085,.08);
  }
@@ -39,20 +39,22 @@ export function archaeology(T,scene){
  B(1,sx,8.7,sz,3.2,.35,3);
  for(let j=0;j<9;j++)B(2,sx-1.2+j*.3,8.45,sz+1.4,.12,.42,.35);
  // Continuous tapered root tubes with recursive branch junctions.
- const rootMat=new T.MeshStandardMaterial({color:0x49141d,roughness:.87});
- function root(points,radius){
+ const rootMat=new T.MeshStandardMaterial({color:0x69232d,roughness:.88});
+ function root(points,radius,depth=0){
    const curve=new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p)));
-   const g=new T.TubeGeometry(curve,Math.max(12,points.length*5),radius,7,false);
-   const a=g.attributes.position, rings=7+1;
-   for(let i=0;i<a.count;i++){const u=Math.floor(i/rings)/(a.count/rings-1),c=curve.getPointAt(u),v=new T.Vector3().fromBufferAttribute(a,i).sub(c).multiplyScalar(1-.86*u).add(c);a.setXYZ(i,v.x,v.y,v.z)}
-   g.computeVertexNormals();const mesh=new T.Mesh(g,rootMat);mesh.castShadow=true;mesh.receiveShadow=true;scene.add(mesh);
+   const n=Math.max(16,points.length*7),sides=10,g=new T.TubeGeometry(curve,n,radius,sides,false),a=g.attributes.position;
+   for(let i=0;i<a.count;i++){const ring=Math.floor(i/(sides+1)),u=ring/n,c=curve.getPointAt(u),v=new T.Vector3().fromBufferAttribute(a,i).sub(c);const rib=1+.13*Math.sin(i%(sides+1)*Math.PI*6/sides+u*14)+.08*Math.sin(u*57);v.multiplyScalar((.15+.85*Math.pow(1-u,.72))*rib).add(c);a.setXYZ(i,v.x,v.y,v.z)}
+   g.computeVertexNormals();const mesh=new T.Mesh(g,rootMat);mesh.castShadow=depth===0;mesh.receiveShadow=true;scene.add(mesh);
+   if(depth<2)for(let j=0;j<(depth===0?5:2);j++){const u=.16+j*.15+r()*.08,q=curve.getPointAt(u),dir=(r()-.5)*2,dy=depth===0?-.8:-.25;root([[q.x,q.y,q.z],[q.x+dir*.4,q.y+dy*.4,q.z+.13],[q.x+dir,q.y+dy,q.z+.25+r()*.35],[q.x+dir*1.3,Math.max(.035,q.y+dy*1.8),q.z+.15]],radius*(.24+r()*.15),depth+1)}
  }
- for(let j=0;j<7;j++){
-   const x=sx-1.1+j*.36;
-   const points=[[x,5.8+r()*2,sz+1.5],[x+.3,4,sz+1.55],[x-.25,1.5,sz+1.65],[x,.12,sz+2.2],[x+(j-3)*.7,.08,sz+4.8],[x+(j-3)*1.2,.03,sz+7]];
-   root(points,.12+r()*.08);
-   for(let k=2;k<5;k++){const q=points[k];root([q,[q[0]+(r()-.5)*1.5,q[1]*.65,q[2]+.5],[q[0]+(r()-.5)*3,.045,q[2]+1.6]],.035+r()*.035)}
+ for(let j=0;j<5;j++){
+   const x=sx+(r()-.5)*2.1,y=3.2+r()*4.5;
+   root([[x,y,sz+1.19],[x+.4*Math.sin(j*2),y-.65,sz+1.52],[sx+(j%2?1:-1)*1.18,y*.55,sz+1.32],[sx+(j%2?1:-1)*1.5,.8,sz+.85],[x,.12,sz+2.2],[x+(j-2)*.8,.04,sz+4.8]],.14+r()*.12);
  }
+ // Broken edges: exposed aggregate, oxidized flakes and irregular missing corners.
+ const chipMat=new T.MeshStandardMaterial({color:0x72513e,roughness:1});
+ const chips=new T.InstancedMesh(new T.IcosahedronGeometry(1,0),chipMat,180);
+ for(let j=0;j<180;j++){const side=j%2?1:-1,y=.3+r()*8.2;dummy.position.set(sx+side*(1.19+r()*.12),y,sz+1.13+r()*.27);dummy.rotation.set(r()*6,r()*6,r()*6);dummy.scale.set(.035+r()*.12,.04+r()*.18,.025+r()*.09);dummy.updateMatrix();chips.setMatrixAt(j,dummy.matrix)}chips.receiveShadow=true;scene.add(chips);
  // Fallen plates partly buried at the foot, with irregular orientations.
  for(let j=0;j<12;j++){const x=sx+(r()-.5)*5,z=sz+2+r()*3;B(j%2?5:2,x,.02+r()*.12,z,.35+r()*.8,.12,.4+r()*.9,.08,r()*6,.12)}
  // Gothic silhouette assembled from structural ribs, not a solid wall.
