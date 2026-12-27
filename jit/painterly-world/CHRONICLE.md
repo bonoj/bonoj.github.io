@@ -29,3 +29,6 @@ Human redirected from single-arch refinement to general macro/meso/micro engine.
 
 ## 2026-12-27T14:34:38.062Z — E10 microgeometry
 [Shared surface kernel](microgeometry.mjs) defines identity-seeded metric relief for stone, wood and metal, inward box edge damage and radial crown refinement. [Renderer](e10.mjs) tessellates boxes at nominal 65mm spacing. Four scalar fixtures passed (determinism, identity, inward inset, bounded stone relief). Fine relief undersampled at this spacing; wedge/taper displacement and correlated shader channels not implemented. No GPU or public validation. Next fabrication/exposure state and correlated shading.
+
+## 2026-12-27T14:38:03.421Z — E11 exposure state
+[Surface history](surface-history.mjs) supplies deterministic age, height-dependent exposure and material-specific decay to vertex color, mean roughness and inward box loss. Four scalar tests passed. [Renderer](e11.mjs) integrates it. Exposure is heuristic, not simulated; roughness is per-component average; fine shader detail and material lab integration pending. Public/GPU unverified. Prior turn incorrectly asserted repository access unavailable without attempting access.
