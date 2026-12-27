@@ -2,7 +2,37 @@
   "id": "M11-01",
   "task": "M11",
   "revision": 9,
-  "status": "staged",
+  "status": "passed",
   "started": "2026-12-27T09:49:12.004Z",
-  "baseline": "03711c63cc944218ab98c116aaac3425a6a7754d"
+  "baseline": "03711c63cc944218ab98c116aaac3425a6a7754d",
+  "ended": "2026-12-27T09:50:28.724Z",
+  "checks": [
+    {
+      "name": "syntax",
+      "pass": true
+    },
+    {
+      "name": "mapContract",
+      "pass": true
+    },
+    {
+      "name": "deterministicResetFiveConfigurations",
+      "pass": true
+    },
+    {
+      "name": "evidenceInventory",
+      "pass": true
+    },
+    {
+      "name": "publicationVerified",
+      "pass": true
+    },
+    {
+      "name": "auditPersisted",
+      "pass": true
+    }
+  ],
+  "evidence": [
+    "AUDIT.md"
+  ]
 }
