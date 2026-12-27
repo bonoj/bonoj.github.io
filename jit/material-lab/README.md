@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M10: structural consequences. M09 biofilm integrated; [evidence](evidence/M09-01.json). Browser visual acceptance remains outstanding.
+M11: audit the completed M01–M10 program. M10 tension integrated; [evidence](evidence/M10-01.json). Browser visual acceptance remains outstanding.
