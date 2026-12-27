@@ -28,3 +28,5 @@ E15 complete: [decision margins](evidence/E15.json), [runner](integration-runner
 E16 complete: [browser bridge](journal-bridge.mjs), [evidence](evidence/E16.json). Private local module required for journal mode; pause before loading. E17 onboarding and export.
 
 E16b supersedes manual loading: automatic journal startup. E17 redirected to cultural interpretation and material expression.
+
+E17 complete: [traditions](traditions.mjs), [evidence](evidence/E17.json). E18 encounters between traditions.
