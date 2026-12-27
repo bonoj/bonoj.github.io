@@ -2,11 +2,53 @@
   "id": "M09-01",
   "task": "M09",
   "revision": 7,
-  "status": "staged",
+  "status": "passed",
   "started": "2026-12-27T09:39:06.428Z",
   "baseline": {
     "iron": "e04f1df71afd1a65aa2b6230c975958aa4b7e4d2",
     "main": "e4cf6a46dd2bad74d65945e5b5cf50ab59befbdd",
     "html": "712cabf3e5fd70b214861a85931d443587561950"
-  }
+  },
+  "ended": "2026-12-27T09:39:49.008Z",
+  "checks": [
+    {
+      "name": "wetGrowth",
+      "pass": true
+    },
+    {
+      "name": "dryNoGrowth",
+      "pass": true
+    },
+    {
+      "name": "legacyNoGrowth",
+      "pass": true
+    },
+    {
+      "name": "oxidePreserved",
+      "pass": true
+    },
+    {
+      "name": "appearanceChanged",
+      "pass": true
+    },
+    {
+      "name": "bounded",
+      "pass": true
+    },
+    {
+      "name": "desiccation",
+      "pass": true
+    },
+    {
+      "name": "wrap",
+      "pass": true
+    },
+    {
+      "name": "reset",
+      "pass": true
+    }
+  ],
+  "evidence": [
+    "evidence/M09-01.json"
+  ]
 }
