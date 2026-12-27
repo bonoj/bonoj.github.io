@@ -2,11 +2,49 @@
   "id": "M06-01",
   "task": "M06",
   "revision": 3,
-  "status": "staged",
+  "status": "passed",
   "started": "2026-12-27T09:12:21.275Z",
   "baseline": {
     "iron": "1cd006364b80ecfc7e390ac7f7dcbc60ee783e30",
     "main": "f3beb442351b6cce1256e7548f2b6ad5760107a6",
     "html": "da3a3fe7f159fac54174370d3fe1ad2ccc161901"
-  }
+  },
+  "ended": "2026-12-27T09:18:35.958Z",
+  "checks": [
+    {
+      "name": "budget",
+      "pass": true
+    },
+    {
+      "name": "nonnegative",
+      "pass": true
+    },
+    {
+      "name": "shelter",
+      "pass": true
+    },
+    {
+      "name": "pooling",
+      "pass": true
+    },
+    {
+      "name": "drain",
+      "pass": true
+    },
+    {
+      "name": "residualCorrosion",
+      "pass": true
+    },
+    {
+      "name": "reset",
+      "pass": true
+    },
+    {
+      "name": "wrap",
+      "pass": true
+    }
+  ],
+  "evidence": [
+    "evidence/M06-01.json"
+  ]
 }
