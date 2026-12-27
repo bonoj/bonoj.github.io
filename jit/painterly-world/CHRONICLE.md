@@ -53,3 +53,6 @@ Human reported movement-induced relief jitter. [Analytic gradient](surface-gradi
 
 ## 2026-12-27T15:04:28.914Z — E15 component individuality
 Human accepted E14 direction and requested individual stone character. [Morphology](component-morphology.mjs) derives per-component tone, mineral tint, vein and edge fracture parameters from stable identity. Box deformation tapers to zero on horizontal mating planes. Four scalar fixtures passed. [E15](e15.html) retains analytic gradients and UI. Wedges receive color variation only; no general arbitrary contact mask or mineral simulation. GPU/public pending. Default E10 unchanged.
+
+## 2026-12-27T15:13:26.720Z — E16 masonry interfaces
+Human screenshots show rectangular shading artifacts and striped flush pillar courses; arch joints read as distinct stones. E15 rejected. [Dressed block](masonry.mjs) uses closed bevel extrusion with recessed mortar core, restrained stone palette, removes E15 vertex-color and deformation path. [E16](e16.html) preserves E14 relief. Syntax/patch markers checked; no GPU or contact audit. Mortar core currently assumes horizontal unrotated masonry; arbitrary contacts and irregular edges pending. Default E10 unchanged.
