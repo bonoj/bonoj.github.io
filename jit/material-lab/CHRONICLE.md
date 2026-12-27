@@ -124,3 +124,6 @@ Human requests all five material families in existing scene, free navigation and
 
 ## 2026-12-27T12:37:26.134Z — Canopy E02 lighting baseline
 Human E01 screenshot confirms scene runtime, rejects material appearance. E02 lowers ambient/fill, neutralizes sun, reduces fog and adds adjustable azimuth, elevation, exposure and reflection intensity. [Source](https://github.com/bonoj/bonoj.github.io/commit/172ef7e74002fc02522622f8c92494777446b7cb). Material algorithms unchanged for controlled comparison. Browser visual acceptance pending.
+
+## 2026-12-27T12:38:59.956Z — Canopy E03 metric material frames
+Source archaeology inspected: cylindrical light-metal service pipes assigned copper, iron fit no longer applied to copper. Instance-aware local metric coordinates replace world projection; wood grain follows segment Y; metal sampling 0.125m, basalt 0.5m (provisional). Normal UV derivative alignment attempted; JS syntax checked, GPU unverified. Curved root grain and independent histories remain unresolved. [Source](https://github.com/bonoj/bonoj.github.io/commit/04b58a4b84f6fbc234fbf811a7c769b742ac2023).
