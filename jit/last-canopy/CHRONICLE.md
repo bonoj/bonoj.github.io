@@ -65,3 +65,9 @@ Seed 927 produced one wild settlement, two wild residents, 25 sword residents, 7
 Seed 927, 900 cycles: 144 formations, 132 losses, 12 surviving bonds versus control 71 formations, 71 losses, zero surviving bonds. Exploratory parameters; no proof of long-run persistence. Browser unverified. Receipt timestamp closure witness.
 
 [Evidence](evidence/E10.json). E11: persistent individual habitation history and migration memory; distinguish rebuilt homes from new sites. Durable attempt adapter absent.
+
+## 2026-12-27T00:52:27.857Z — E11
+
+Ten spatial occurrences and 18 direct memories ingested by actual Mythogenesis journal interpreter, experimental adapter commit 1eafeee5d6de831957a5a2b0bd35062faf7ad038. Migration packets denote assignment, not arrival. No cultural feedback yet; separate minimal state, not facade integration. Browser and native ESM unverified.
+
+[Spatial evidence](evidence/E11-spatial.json). E12: contact-mediated testimony and bounded cultural influence on migration, matched control. Durable attempt adapter absent.
