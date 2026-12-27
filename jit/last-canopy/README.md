@@ -20,3 +20,5 @@ E11 complete: [spatial history](evidence/E11-spatial.json). E12 investigates tes
 E12 complete: [testimony evidence](evidence/E12.json). E13 journal-backed testimony and decision traces.
 
 E13 complete: [causal decision fixture](evidence/E13.json). E14 binds actual spatial choices.
+
+E14 complete: [headless causal loop](evidence/E14.json). E15 decision margins and reusable runner.
