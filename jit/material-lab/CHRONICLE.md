@@ -40,3 +40,6 @@ Physical roof dimensions drive both rendered occluder and normal-rain intersecti
 
 ## 2026-12-27T09:36:01.264Z — M08b coupled weathering
 Copper canopy acquires independent material state; slope-driven edge discharge transfers area-scaled water to iron plate. [Source](https://github.com/bonoj/bonoj.github.io/commit/2b49b745a617fd0e33b3e7600f194cded80f82c1); [evidence](evidence/M08b-01.json). Seven checks passed; water budget error 1.18e-6. Fixed local slope, periodic microrelief transport, finite downhill discharge; no world-space gravity or solute transport. Pinned advance() transitions to M09. No image generated.
+
+## 2026-12-27T09:39:49.008Z — M09 biological colonization
+Persistent biofilm state responds to water, oxide and chloride; periodic spread and dry decay. [Source](https://github.com/bonoj/bonoj.github.io/commit/63d1b86f554ee2b5ab8612e467f10e4b5be162b4); [evidence](evidence/M09-01.json). Nine checks passed. Mean biomass .04940 after wet exposure, .000606 after drying. Implicit inoculum, assumed kinetics, no nutrient budget or corrosion feedback. Pinned advance() transitions to M10. No image generated.
