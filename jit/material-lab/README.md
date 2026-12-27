@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M08b: independent roof weathering and gravity runoff. M08 geometric shelter integrated; [evidence](evidence/M08-01.json). Browser visual acceptance remains outstanding.
+M09: biological colonization. M08b coupled weathering integrated; [evidence](evidence/M08b-01.json). Browser visual acceptance remains outstanding.
