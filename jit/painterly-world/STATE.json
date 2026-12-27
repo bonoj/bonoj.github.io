@@ -1,7 +1,7 @@
 {
-  "revision": 17,
+  "revision": 18,
   "adoptionRevision": 0,
-  "active": "E18",
+  "active": "E19",
   "tasks": [
     {
       "id": "E01",
@@ -152,19 +152,28 @@
     },
     {
       "id": "E18",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E17"
       ],
       "objective": "Independent mesh topology audit",
       "nextAction": "Execute actual generated mesh audits in headless Three runtime; repair operator failures before expanding geometry"
+    },
+    {
+      "id": "E19",
+      "status": "ready",
+      "depends": [
+        "E18"
+      ],
+      "objective": "Execute and repair rounded solid topology",
+      "nextAction": "Execute remaining wedge/cylinder/taper/crown geometry audits; general convex bevel operator"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E18"
+      "next": "E19"
     }
   ],
   "requiredReads": [
@@ -173,7 +182,7 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e18.mjs",
+    "e19.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
@@ -181,7 +190,7 @@
     "surface-gradient-v2.mjs",
     "component-morphology.mjs",
     "masonry.mjs",
-    "solid-operators.mjs",
+    "solid-operators-v2.mjs",
     "mesh-audit.mjs"
   ],
   "receipts": [],
@@ -203,6 +212,7 @@
     "attempt-E15.json",
     "attempt-E16.json",
     "attempt-E17.json",
-    "attempt-E18.json"
+    "attempt-E18.json",
+    "attempt-E19.json"
   ]
 }
