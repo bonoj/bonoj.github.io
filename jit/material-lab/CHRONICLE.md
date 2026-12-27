@@ -49,3 +49,6 @@ Weakest cross-section capacity derived from cumulative loss; axial overload latc
 
 ## 2026-12-27T09:50:28.724Z — M11 audit
 [Audit](AUDIT.md) inventories eleven evidence records, 81 historical checks, fresh source checks and reproducible reset defect. M10 publication workflow 52089940716 succeeded. No browser witness. Pinned advance() transitions to review only; no new feature scope authorized.
+
+## 2026-12-27T09:52:27.371Z — Consolidation approved
+Human approved audit proposal. [Program](CONSOLIDATION.md); M12a active.
