@@ -14,3 +14,6 @@ E03 accepted as visual baseline, human identified pillars clipping into supporti
 
 ## 2026-12-27T13:52:36.216Z — E05
 Human rejected E04 continuous curved masonry. Restored E03 discrete components, narrower pier cores, independent shafts with exact top/bottom mating planes, capitals terminating at spring plane, arch bands starting at core faces without bevel penetration, smaller ornament. [Source](https://github.com/bonoj/bonoj.github.io/blob/7052a37b79ca9b7e49dec9c8ac649a80a426ed0f/jit/painterly-world/e05.mjs). Syntax checked before final numeric ornament adjustment; four dimensional assertions embedded, not a general collision proof. Macro/meso/micro program restored. Public and GPU verification pending.
+
+## 2026-12-27T13:59:13.999Z — E06 recursive engine
+Human redirected from single-arch refinement to general macro/meso/micro engine. [Recursive assembly](relational.mjs), [domain grammars](grammars.mjs), [renderer](e06.mjs). Portal 37, machine 17, tree 15 leaves; unique identities, finite coordinates and positive dimensions passed in JS execution. Syntax passed. Stack interfaces only; no general collision or rotational composition yet. Micro bevels and seeded crown perturbation are preliminary. Public/GPU verification pending.
