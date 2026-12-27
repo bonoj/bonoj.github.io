@@ -43,3 +43,6 @@ Copper canopy acquires independent material state; slope-driven edge discharge t
 
 ## 2026-12-27T09:39:49.008Z — M09 biological colonization
 Persistent biofilm state responds to water, oxide and chloride; periodic spread and dry decay. [Source](https://github.com/bonoj/bonoj.github.io/commit/63d1b86f554ee2b5ab8612e467f10e4b5be162b4); [evidence](evidence/M09-01.json). Nine checks passed. Mean biomass .04940 after wet exposure, .000606 after drying. Implicit inoculum, assumed kinetics, no nutrient budget or corrosion feedback. Pinned advance() transitions to M10. No image generated.
+
+## 2026-12-27T09:44:06.598Z — M10 structural consequences
+Weakest cross-section capacity derived from cumulative loss; axial overload latches failure. [Source](https://github.com/bonoj/bonoj.github.io/commit/8dbbbab7bd1f6859aa8889b7b64dc7ee48c1d0b5); [evidence](evidence/M10-01.json). Seven checks passed; first failure step 213 at .85 load, final capacity .82642. Dimensionless thickness proxy, no fracture rendering or engineering calibration. Pinned advance() transitions to M11 audit, not new speculative features. No image generated.
