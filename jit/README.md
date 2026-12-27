@@ -10,6 +10,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [Stillpoint](stillpoint/) · [page](https://bonoj.github.io/jit/stillpoint/) — E01 anchored temporal exploration; authored biomes and persistent interventions, runtime witness pending.
 
+- [Material Laboratory](material-lab/README.md) · [page](https://bonoj.github.io/jit/material-lab/) — M01/M02 iron state and PBR specimen; runtime acceptance pending.
+
 ## Operating rules
 
 - Keep JIT work isolated under `jit/`. The root `https://bonoj.github.io/` is protected; do not change its appearance, behavior, dependencies, or publisher as a side effect.
