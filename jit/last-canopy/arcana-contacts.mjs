@@ -12,6 +12,7 @@ export function createStoneContacts(T,terrain,half,materials={stone:{friction:.8
  const stats={terrain:0,pairs:0,contacts:0,candidates:0,byPair:{},impulseByPair:{},byInterface:{},impulseByInterface:{}};
  const wake={total:0,byReason:{impact:0},last:null};
  const frame={impulses:0,terrainImpulses:0,bodyImpulses:0,normalImpulse:0,frictionImpulse:0,maxEstimatedDepth:0,depthSum:0,slipSum:0,supportImpulses:0,wakeEvents:0,byInterface:{}};
+ let onImpact=null;
  function beginStep(){wake.step=(wake.step||0)+1;for(const k of ['impulses','terrainImpulses','bodyImpulses','normalImpulse','frictionImpulse','maxEstimatedDepth','depthSum','slipSum','supportImpulses','wakeEvents'])frame[k]=0;frame.byInterface={};}
  const pairKey=(a,b)=>[a||'stone',b||'stone'].sort().join('/');
  function response(a,b){const ma=materials[a]||materials.stone,mb=materials[b]||materials.stone;const soft=a==='flesh'||b==='flesh';return {friction:Math.sqrt(ma.friction*mb.friction),restitution:soft?(a==='flesh'&&b==='flesh'?.025:.045):Math.max(ma.restitution,mb.restitution),soft};}
@@ -82,6 +83,7 @@ export function createStoneContacts(T,terrain,half,materials={stone:{friction:.8
     }
    }
   }
+  if(a&&b&&j>0)onImpact?.(a,b,j,point);
   stats.contacts++;
   frame.impulses++;frame.normalImpulse+=j;frame.maxEstimatedDepth=Math.max(frame.maxEstimatedDepth,depth);frame.depthSum+=depth;
   if(a&&b)frame.bodyImpulses++;else frame.terrainImpulses++;
@@ -147,5 +149,5 @@ export function createStoneContacts(T,terrain,half,materials={stone:{friction:.8
   impulse(a,b,axis,contact,Math.min(depth,.15),response(a.material,b.material));
   stats.pairs++;return true;
  }
- return {terrainBody,pair,stats,frame,wake,beginStep,gravity:g};
+ return {terrainBody,pair,stats,frame,wake,beginStep,gravity:g,setImpactHandler(fn){onImpact=fn}};
 }
