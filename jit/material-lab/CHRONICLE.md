@@ -91,3 +91,6 @@ Human rejected low-resolution metal appearance. Added metre-space procedural mic
 
 ## 2026-12-27T11:13:54.666Z — M15b.4 clean steel and bearing correction
 Human screenshot rejected blotchy baseline and questionable upper supports. Removed coarse maps at age zero, retained physical microfinish, added cap plates and aligned gussets with beam underside. [Evidence](evidence/M15-05.json), [page](https://github.com/bonoj/bonoj.github.io/commit/fbe8b0b3ca0b02e8d0612a2c357a52a5419edea8). Analytic contacts pass; visual acceptance pending. Weathered maps unchanged; no engineering certification.
+
+## 2026-12-27T11:24:51.852Z — M15b.5 inheritance repair
+Human rejected untextured pristine and blotchy weathered states; requested reuse of prior machinery. Audited main.mjs against portal: restored original 256² maps, M03 fit, repeat sampling, consistent physical UVs and continuous pristine-to-aged PBR path. Removed experimental shader from portal. Shared fabrication/exposure-class state to bound computation, not independent component histories. [Evidence](evidence/M15-06.json), [page](https://github.com/bonoj/bonoj.github.io/commit/53bbf5f5aeecbcddf1c2ae439aa4b2d9ba32a45d). Four checks passed including exact pristine map parity; geometric exposure and visual acceptance pending.
