@@ -139,3 +139,6 @@ Reference study: https://polyhaven.com/a/rusty_metal_sheet ; https://www2.comput
 
 ## 2026-12-27T12:54:59.632Z — E05 partial visual acceptance
 Human mobile screenshots confirm live E05 and close-up rust/pitting quality; preserve that response. Bare metal rejected (corrugated fabrication relief), large structures rejected (incoherent corrosion distribution). Pale phase boundary also identified as a defect. Next: attenuate directional relief, separate optical scratch anisotropy from height, remove bright transition halo, add structural-scale corrosion modulation while retaining local pit/grit. No runtime changes.
+
+## 2026-12-27T12:55:58.341Z — E06 steel and structural corrosion
+Reduced bare fabrication relief 12.5x, finer directional grain, dark tarnish transition, metre-scale anisotropic corrosion modulation. E05 rust grit and pit kernel/depth retained. [Source](https://github.com/bonoj/bonoj.github.io/commit/44204e4f6ebbc79cbc18f296feda0cc2d304bfee), [page](https://github.com/bonoj/bonoj.github.io/commit/71f9baeba191cd9744944a99a602b14f269f0f80). JS syntax/readback passed; GPU and visual review pending. Shared mean oxidation remains.
