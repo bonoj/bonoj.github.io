@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M06: spatial exposure — water flow, shelter and pooling. M05 loss field integrated; [evidence](evidence/M05-01.json). Browser visual acceptance remains outstanding.
+M07: copper — second substance and shared process interfaces. M06 spatial exposure integrated; [evidence](evidence/M06-01.json). Browser visual acceptance remains outstanding.
