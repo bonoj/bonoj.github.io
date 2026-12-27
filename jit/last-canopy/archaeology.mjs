@@ -44,8 +44,8 @@ export function archaeology(T,scene){
  // Continuous tapered root tubes with recursive branch junctions.
  const rootMat=new T.MeshStandardMaterial({color:0x69232d,roughness:.88});
  function root(points,radius,depth=0){
-   const curve=new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p)));
-   const n=Math.max(16,points.length*7),sides=10,g=new T.TubeGeometry(curve,n,radius,sides,false),a=g.attributes.position;
+   const guide=new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p))); const samples=guide.getSpacedPoints(Math.max(20,Math.ceil(guide.getLength()/.065))).map(p=>physics.clearance(p,radius*1.35).point); const curve=new T.CatmullRomCurve3(samples, false, 'centripetal');
+   const n=samples.length-1,sides=10,g=new T.TubeGeometry(curve,n,radius,sides,false),a=g.attributes.position;
    for(let i=0;i<a.count;i++){const ring=Math.floor(i/(sides+1)),u=ring/n,c=curve.getPointAt(u),v=new T.Vector3().fromBufferAttribute(a,i).sub(c);const rib=1+.13*Math.sin(i%(sides+1)*Math.PI*6/sides+u*14)+.08*Math.sin(u*57);v.multiplyScalar((.15+.85*Math.pow(1-u,.72))*rib).add(c);a.setXYZ(i,v.x,v.y,v.z)}
    g.computeVertexNormals();const mesh=new T.Mesh(g,rootMat);mesh.castShadow=depth===0;mesh.receiveShadow=true;scene.add(mesh);
    if(depth<2)for(let j=0;j<(depth===0?5:2);j++){const u=.16+j*.15+r()*.08,q=curve.getPointAt(u),dir=(r()-.5)*2,dy=depth===0?-.8:-.25;root([[q.x,q.y,q.z],[q.x+dir*.4,q.y+dy*.4,q.z+.13],[q.x+dir,q.y+dy,q.z+.25+r()*.35],[q.x+dir*1.3,Math.max(.035,q.y+dy*1.8),q.z+.15]],radius*(.24+r()*.15),depth+1)}
