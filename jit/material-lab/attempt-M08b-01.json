@@ -2,12 +2,46 @@
   "id": "M08b-01",
   "task": "M08b",
   "revision": 6,
-  "status": "staged",
+  "status": "passed",
   "started": "2026-12-27T09:34:53.800Z",
   "baseline": {
     "iron": "0bbd82b3baf4feebd52e355286ba5863a4992b4a",
     "main": "8347f14f8c111511acd15c79badd908a0fc74b00",
     "assembly": "76222827bb8c4a9c4db00271b49a5837dfec0d1a",
     "html": "3e25e309970491e65c5900f2990c62279b50cfcd"
-  }
+  },
+  "ended": "2026-12-27T09:36:01.264Z",
+  "checks": [
+    {
+      "name": "roofWeathering",
+      "pass": true
+    },
+    {
+      "name": "plateWeathering",
+      "pass": true
+    },
+    {
+      "name": "discharge",
+      "pass": true
+    },
+    {
+      "name": "budget",
+      "pass": true
+    },
+    {
+      "name": "edgeDischarge",
+      "pass": true
+    },
+    {
+      "name": "drainConservation",
+      "pass": true
+    },
+    {
+      "name": "reset",
+      "pass": true
+    }
+  ],
+  "evidence": [
+    "evidence/M08b-01.json"
+  ]
 }
