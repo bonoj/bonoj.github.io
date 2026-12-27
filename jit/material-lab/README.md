@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M05: corrosion — material loss and pitting. M04 fabrication variants integrated; [evidence](evidence/M04-01.json). Browser visual acceptance remains outstanding.
+M06: spatial exposure — water flow, shelter and pooling. M05 loss field integrated; [evidence](evidence/M05-01.json). Browser visual acceptance remains outstanding.
