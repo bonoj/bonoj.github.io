@@ -1,7 +1,7 @@
 {
-  "revision": 6,
+  "revision": 7,
   "adoptionRevision": 0,
-  "active": "E08",
+  "active": "E09",
   "tasks": [
     {
       "id": "E01",
@@ -62,19 +62,28 @@
     },
     {
       "id": "E08",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E07"
       ],
       "objective": "Attachment anchors, oriented box overlap, joint-aware subdivision",
       "nextAction": "Extend fabrication to radial and organic domains; explicit contact policies and microgeometry"
+    },
+    {
+      "id": "E09",
+      "status": "ready",
+      "depends": [
+        "E08"
+      ],
+      "objective": "Radial fabrication, endpoint-defined branches, contact policies",
+      "nextAction": "Shared microgeometry with coherent seeded surface and edge damage"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E08"
+      "next": "E09"
     }
   ],
   "requiredReads": [
@@ -83,10 +92,10 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e08.mjs",
+    "e09.mjs",
     "PROGRAM.md",
-    "relational-v3.mjs",
-    "grammars-v3.mjs"
+    "relational-v4.mjs",
+    "grammars-v4.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -97,6 +106,7 @@
     "attempt-E05.json",
     "attempt-E06.json",
     "attempt-E07.json",
-    "attempt-E08.json"
+    "attempt-E08.json",
+    "attempt-E09.json"
   ]
 }
