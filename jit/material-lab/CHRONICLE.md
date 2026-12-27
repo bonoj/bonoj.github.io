@@ -58,3 +58,6 @@ Cleared stale shelter/terrain on reset, matched roof sampler settings to substra
 
 ## 2026-12-27T10:05:22.967Z — Hydraulic geometry experiment approved
 Human proposed separating visually flat terrain from hydraulic substrate, recalling earlier Hermeticon/Abyss water experiments. Four controlled specimens added to [M14](CONSOLIDATION.md); existing frontier M12b unchanged.
+
+## 2026-12-27T10:05:56.923Z — M12b browser witness
+[Evidence](evidence/M12b-01.json), [run](https://github.com/bonoj/bonoj.github.io/actions/runs/52091147275). All 12 specimens captured, no page errors, load and reset passed. 1534ms/20 steps on software Chromium. Visual acceptance still outstanding; gate before M15. M13 active.
