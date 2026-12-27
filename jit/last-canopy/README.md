@@ -24,3 +24,5 @@ E13 complete: [causal decision fixture](evidence/E13.json). E14 binds actual spa
 E14 complete: [headless causal loop](evidence/E14.json). E15 decision margins and reusable runner.
 
 E15 complete: [decision margins](evidence/E15.json), [runner](integration-runner.mjs). E16 browser integration.
+
+E16 complete: [browser bridge](journal-bridge.mjs), [evidence](evidence/E16.json). Private local module required for journal mode; pause before loading. E17 onboarding and export.
