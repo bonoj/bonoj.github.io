@@ -32,3 +32,6 @@ Human redirected from single-arch refinement to general macro/meso/micro engine.
 
 ## 2026-12-27T14:38:03.421Z — E11 exposure state
 [Surface history](surface-history.mjs) supplies deterministic age, height-dependent exposure and material-specific decay to vertex color, mean roughness and inward box loss. Four scalar tests passed. [Renderer](e11.mjs) integrates it. Exposure is heuristic, not simulated; roughness is per-component average; fine shader detail and material lab integration pending. Public/GPU unverified. Prior turn incorrectly asserted repository access unavailable without attempting access.
+
+## 2026-12-27T14:40:08.633Z — E12 material lab reuse
+[Adapter](lab-adapter.mjs) imports existing [iron reaction](../material-lab/iron.mjs), generates cached 256² machined PBR maps at 128mm physical scale and applies to mechanical specimen. Five numerical checks passed: pristine, aged, loss, cache, channels. Extreme aged mean .984; calibration pending. Dominant-axis UV per vertex may cause curved seams; repeated finite tile not unique spatial history. [Renderer](e12.mjs). Public/GPU unverified. Next correct projection and state/detail separation.
