@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M15c.1: [spatial material architecture](SPATIAL.md). M15b visual acceptance rejected; finite metric plate comparison next. M15 remains active.
+M15c.1: [spatial material architecture](SPATIAL.md). M15b visual acceptance rejected; [finite metric plate comparison](spatial.html) implemented; runtime and visual witness pending. M15 remains active.
