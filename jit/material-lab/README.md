@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M04: fabrication — rolled, cast and machined iron. M03 fitted albedo integrated; [evidence](evidence/M03-integration-02.json). Browser visual acceptance remains outstanding.
+M05: corrosion — material loss and pitting. M04 fabrication variants integrated; [evidence](evidence/M04-01.json). Browser visual acceptance remains outstanding.
