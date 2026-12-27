@@ -71,3 +71,9 @@ Seed 927, 900 cycles: 144 formations, 132 losses, 12 surviving bonds versus cont
 Ten spatial occurrences and 18 direct memories ingested by actual Mythogenesis journal interpreter, experimental adapter commit 1eafeee5d6de831957a5a2b0bd35062faf7ad038. Migration packets denote assignment, not arrival. No cultural feedback yet; separate minimal state, not facade integration. Browser and native ESM unverified.
 
 [Spatial evidence](evidence/E11-spatial.json). E12: contact-mediated testimony and bounded cultural influence on migration, matched control. Durable attempt adapter absent.
+
+## 2026-12-27T01:11:15.961Z — E12
+
+9 direct witnesses and 14 attributed reports reach 23 of 27 by tick 120. Matched feedback trial did not alter sampled exile trajectories; no causal behavioral effect established. Local prototype not journal-backed; browser unverified.
+
+[Evidence](evidence/E12.json). E13: journal-backed testimony and decision aperture fixture with competing feasible sites; inspect actual decision traces rather than tune for divergence.
