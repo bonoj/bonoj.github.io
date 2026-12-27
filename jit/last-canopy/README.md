@@ -30,3 +30,5 @@ E16 complete: [browser bridge](journal-bridge.mjs), [evidence](evidence/E16.json
 E16b supersedes manual loading: automatic journal startup. E17 redirected to cultural interpretation and material expression.
 
 E17 complete: [traditions](traditions.mjs), [evidence](evidence/E17.json). E18 encounters between traditions.
+
+E18 complete: [encounter evidence](evidence/E18.json). E19 endogenous excursions.
