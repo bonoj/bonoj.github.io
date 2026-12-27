@@ -1,0 +1,3 @@
+// Vertical rain, projected top footprint; conservative AABB proxies for bolts/gussets.
+function bounds(p){const [x,y,z]=p.position,[w,h,d]=p.size;if(p.shape==='bolt')return [x-w,x+w,y-h/2,y+h/2,z-w,z+w];if(p.shape==='gusset')return [Math.min(x,x-p.side*w),Math.max(x,x-p.side*w),y-h,y,z-d/2,z+d/2];return [x-w/2,x+w/2,y-h/2,y+h/2,z-d/2,z+d/2]}
+export function exposure(part,parts,n=9){const a=bounds(part),others=parts.filter(p=>p.id!==part.id).map(bounds);let blocked=0;for(let i=0;i<n;i++)for(let j=0;j<n;j++){const x=a[0]+(i+.5)/n*(a[1]-a[0]),z=a[4]+(j+.5)/n*(a[5]-a[4]);if(others.some(q=>q[3]>a[3]+1e-6&&x>q[0]&&x<q[1]&&z>q[4]&&z<q[5]))blocked++}return blocked/(n*n)}
