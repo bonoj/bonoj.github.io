@@ -1,7 +1,7 @@
 {
-  "revision": 8,
+  "revision": 9,
   "adoptionRevision": 0,
-  "active": "E10",
+  "active": "E11",
   "tasks": [
     {
       "id": "E02",
@@ -59,9 +59,16 @@
     },
     {
       "id": "E10",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E09"
+      ]
+    },
+    {
+      "id": "E11",
+      "status": "ready",
+      "depends": [
+        "E10"
       ]
     }
   ],
@@ -69,7 +76,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E10"
+      "next": "E11"
     }
   ],
   "requiredReads": [
@@ -371,6 +378,40 @@
       ],
       "finding": "qualified",
       "summary": "Seed 927 produced one wild settlement, two wild residents, 25 sword residents, 70 bonds and 12 huts; plateau through tick 300. Shared initializer and browser seed drift guard. V8 replay exact; browser unverified. Receipt time is closure witness; no elapsed duration inferred."
+    },
+    {
+      "task": "E10",
+      "revision": 8,
+      "trigger": "arrow",
+      "started": "2026-12-27T00:49:46.095Z",
+      "ended": "2026-12-27T00:49:46.095Z",
+      "evidence": [
+        "evidence/E10.json"
+      ],
+      "changed": [
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "replay",
+          "pass": true
+        },
+        {
+          "name": "matched control",
+          "pass": true
+        },
+        {
+          "name": "bounded reserves",
+          "pass": true
+        },
+        {
+          "name": "readback",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Seed 927, 900 cycles: 144 formations, 132 losses, 12 surviving bonds versus control 71 formations, 71 losses, zero surviving bonds. Exploratory parameters; no proof of long-run persistence. Browser unverified. Receipt timestamp closure witness."
     }
   ],
   "switches": []
