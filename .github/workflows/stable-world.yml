@@ -349,6 +349,16 @@ jobs:
           assert all(i['external'] and i['path'].startswith('https://') for o in m['outputs'].values() for i in o.get('imports',[]))
           pathlib.Path('site/jit/last-canopy/entry-build.mjs').unlink()
           PY
+      - name: Bundle material laboratory (Abyss immutable release pattern)
+        run: |
+          set -euo pipefail
+          p=site/jit/material-lab
+          if [ -f "$p/main.mjs" ]; then
+            mkdir -p "$p/assets"
+            ./node_modules/.bin/esbuild "$p/main.mjs" --bundle --format=esm --platform=browser --target=es2022 '--external:https://*' --outfile="$p/assets/main.${GITHUB_SHA}.mjs"
+            node --check "$p/assets/main.${GITHUB_SHA}.mjs"
+            printf '{"sha":"%s","asset":"assets/main.%s.mjs"}\n' "$GITHUB_SHA" "$GITHUB_SHA" > "$p/build.json"
+          fi
       - name: Syntax check
         run: |
           find site/arcana site/athanor site/codex -type f -name '*.js' -print0 | xargs -0 -n 1 node --check
@@ -781,6 +791,17 @@ jobs:
                       for p in [canopy/'index.html', *canopy.glob('*.mjs')]:
                           assert fetch_canopy(p.name)==p.read_bytes(), 'Canopy stale: '+p.name
                       print('LAST CANOPY PUBLIC RELEASE VERIFIED',expected)
+                  lab=pathlib.Path('site/jit/material-lab')
+                  if (lab/'main.mjs').is_file():
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch_lab(path):
+                          req=urllib.request.Request('https://bonoj.github.io/jit/material-lab/'+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as response:return response.read()
+                      meta=json.loads(fetch_lab('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/main.'+expected+'.mjs'}
+                      assert fetch_lab(meta['asset'])==(lab/meta['asset']).read_bytes()
+                      assert fetch_lab('')==(lab/'index.html').read_bytes()
+                      print('MATERIAL LAB PUBLIC RELEASE VERIFIED',expected)
                   # Validate immutable assets as well as the entry document.
                   with urllib.request.urlopen('https://bonoj.github.io/athanor/compose.js?v='+sha,timeout=15) as r: module=r.read().decode()
                   assert len(module)>100 and 'import' in module
