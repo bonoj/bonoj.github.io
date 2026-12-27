@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M07: copper — second substance and shared process interfaces. M06 spatial exposure integrated; [evidence](evidence/M06-01.json). Browser visual acceptance remains outstanding.
+M07: copper — second substance and shared process interfaces. M06 spatial exposure corrected: no phantom shelter; [evidence](evidence/M06-correction-02.json). Browser visual acceptance remains outstanding.
