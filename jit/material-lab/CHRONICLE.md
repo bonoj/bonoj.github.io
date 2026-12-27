@@ -1,0 +1,18 @@
+# Material Laboratory — Chronicle
+
+Historical reconstruction from prior README and verified Git identities. Original event times unknown; no retrospective timestamps invented.
+
+## Founding — M01/M02
+The human authorized an independent indexed laboratory, with Abyss Strand deployment and refresh machinery first. Publisher [bddb539](https://github.com/bonoj/bonoj.github.io/commit/bddb539042a5aa63a2c1f5df207ab1c968c26224); runtime [628377c](https://github.com/bonoj/bonoj.github.io/commit/628377c25bfc7e4e178fecfed0dc10086e9f1116). Numerical fixture 32×32, 100 wet steps: replay, dry arrest, reset, oxidation passed; mean oxide 0.14822590888798004. Uncalibrated chemistry; browser and GPU evidence absent. The human encountered manifest HTTP 404 before deployment completed.
+
+## M02a/M02b — periodicity
+The human required autotessellation. Periodic noise and wrapped reaction/normal gradients [c60bcf9](https://github.com/bonoj/bonoj.github.io/commit/c60bcf9f3599c5df45b59a56b4804b9497170937); repeat sampler [a36b3fb](https://github.com/bonoj/bonoj.github.io/commit/a36b3fb2774c89098bd44490d1fb57e92034ad64). Tiled plane and grazing light [c550acb](https://github.com/bonoj/bonoj.github.io/commit/c550acb192ffc886c1cbd142282de5a7161b6b07). Instrumented fixture wrapX, wrapY, periodicNoise passed. Visual acceptance outstanding.
+
+## Conjoiner adoption
+The model generated an unnecessary dashboard image; the human rejected that diversion and authorized continuation adoption. Pin and state [d7394ea](https://github.com/bonoj/bonoj.github.io/commit/d7394ea9ffc6b05eb0734bc63aa66c67b9ddddcb). All 12 upstream identities verified, entry documents read. Missing Chronicle and executable adapter were defects, not completed installation.
+
+## 2026-12-27T08:54:41Z — M03 staged attempt
+The human authorized advancement. [Attempt](attempt-M03-reference-01.json), [fit source](fit.py), [workflow](https://github.com/bonoj/bonoj.github.io/actions/runs/52084360963). No image generated. No transition accepted.
+
+## 2026-12-27T08:56:40Z — Continuity reconciliation
+The human requested a clean README and proper Chronicle. The model recovered the successful M03 workflow and its actual logged [result](evidence/M03-reference-01.json). Holdout statistic MSE 228.1719118500225 → 0.6288531470124545. This is affine albedo-statistics fitting only, not physical or visual validation. No fitted runtime integration yet; M03 remains active. Historical README retained at [original blob](https://github.com/bonoj/bonoj.github.io/blob/0fd950ee12dbe3410793e12404007ecc74bad102/jit/material-lab/README.md). No material runtime changes authorized by this cleanup.
