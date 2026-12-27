@@ -109,3 +109,6 @@ Corrosion-only normals and bandlimited metric procedural microdetail, toggle in 
 
 ## 2026-12-27T11:54:13.639Z — M15c.2a surface graph
 Explicit metric control areas and adjacency, conservative donor-limited transport. Cylinder fixture verifies cross-chart transfer and no axial wrap. [Evidence](evidence/M15c-03.json). Reaction coupling and visual witness pending.
+
+## 2026-12-27T12:01:22.503Z — M15c.2b graph reaction
+Extracted original oxide increment and coupled it to graph water transport and neighbor reaction. [Curved diagnostic](curved.html), [evidence](evidence/M15c-04.json). Five runtime checks passed; browser and PBR parity pending.
