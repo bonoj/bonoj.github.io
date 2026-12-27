@@ -35,3 +35,6 @@ Human redirected from single-arch refinement to general macro/meso/micro engine.
 
 ## 2026-12-27T14:40:08.633Z — E12 material lab reuse
 [Adapter](lab-adapter.mjs) imports existing [iron reaction](../material-lab/iron.mjs), generates cached 256² machined PBR maps at 128mm physical scale and applies to mechanical specimen. Five numerical checks passed: pristine, aged, loss, cache, channels. Extreme aged mean .984; calibration pending. Dominant-axis UV per vertex may cause curved seams; repeated finite tile not unique spatial history. [Renderer](e12.mjs). Public/GPU unverified. Next correct projection and state/detail separation.
+
+## 2026-12-27T14:43:05.234Z — E11/E12 rejected; rollback
+Human rejected both regressions. Restored [E10](e10.html) as index and active frontier. Preserve rejected artifacts. Research pivot: [Mikkelsen 2020](https://jcgt.org/published/0009/03/04/) surface-gradient framework; independent metric 3D height field and filtered shading, no UV tiles. E13 not implemented yet. Public rollback unverified.
