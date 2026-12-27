@@ -9,6 +9,52 @@ export function archaeology(T,scene){
  function beam(a,b,width,m=0,geo=box){const A=new T.Vector3(...a),D=new T.Vector3(...b).sub(A),P=A.clone().addScaledVector(D,.5);dummy.position.copy(P);dummy.scale.set(width,D.length(),width);dummy.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),D.normalize());dummy.updateMatrix();const k=geo.uuid+':'+mats[m].uuid;if(!batches.has(k))batches.set(k,{geo,m:mats[m],matrices:[]});batches.get(k).matrices.push(dummy.matrix.clone())}
  // Broken industrial nave: alternating structural bays, recessed panels, service rails.
  for(const side of [-1,1])for(let z=-68;z<=44;z+=14){const x=side*31,h=22+r()*12;B(5,x,h/2,z,5,h,10);B(5,x-side*3,h*.55,z,1.3,h*.8,8);for(let y=3;y<h-2;y+=4){for(let k=0;k<18;k++){const zz=z-4.2+k*.48;B(k%3,x-side*4.02,y+.25,zz,.14,.12+r()*.7,.06);B(2,x-side*4.1,y-.55,zz,.18,.06,.36)}B(2,x-side*3.8,y,z,.45,.32,9);for(let k=-3;k<=3;k+=2)B(0,x-side*4,y+1,z+k,.5,1.3,1.4)}beam([x-side*4,1,z-5],[x-side*12,h*.78,z+4],.8,1);beam([x-side*5,h*.8,z],[x-side*13,h*.8,z],1.1,0);if(r()>.32)beam([x,h,z],[side*5,h+3,z],1.8,0);for(let k=0;k<6;k++){const xx=x-side*(4+r()*9),zz=z+(r()-.5)*10;B(2,xx,.3,zz,1+r()*3,.5,2+r()*5,0,r()*6,.12)}}
+ // V07 specimen: one inhabited-scale service pier, layered fabrication and failure.
+ const sx=-9,sz=-12;
+ B(2,sx,.25,sz,5,.5,5);
+ B(0,sx,4.4,sz,2.4,8.8,2.2);
+ for(const side of [-1,1]){
+   B(1,sx+side*1.28,4.4,sz,.28,8.8,2.65);
+   B(2,sx+side*.83,4.4,sz+1.22,.22,8.2,.18);
+   for(let y=.65;y<8.4;y+=.76){
+     B(1,sx+side*1.1,y,sz+1.37,.44,.18,.28);
+     for(const dx of [-.13,.13]) B(2,sx+side*1.1+dx,y,sz+1.54,.085,.085,.075);
+   }
+ }
+ for(let j=0;j<6;j++){
+   const y=1+j*1.28;
+   if(j===3||j===4)continue;
+   B(5,sx,y,sz+1.25,1.38,1.16,.25);
+   B(2,sx,y-.42,sz+1.4,1.1,.09,.09);
+   for(const dx of [-.54,.54])for(const dy of [-.43,.43])B(2,sx+dx,y+dy,sz+1.43,.085,.085,.08);
+ }
+ // Open service cavity: parallel pipes, brackets, a broken diagonal plate.
+ for(let j=0;j<5;j++){
+   const x=sx-.48+j*.24;
+   beam([x,3.9,sz+1.2],[x,6.7,sz+1.2],.12,j%2?1:2,rod);
+   B(2,x,4.5,sz+1.29,.19,.12,.22);
+   B(2,x,6.1,sz+1.29,.19,.12,.22);
+ }
+ B(5,sx+.42,5.6,sz+1.52,.65,1.15,.14,0,.16,-.48);
+ B(1,sx,8.7,sz,3.2,.35,3);
+ for(let j=0;j<9;j++)B(2,sx-1.2+j*.3,8.45,sz+1.4,.12,.42,.35);
+ // Continuous tapered root tubes with recursive branch junctions.
+ const rootMat=new T.MeshStandardMaterial({color:0x49141d,roughness:.87});
+ function root(points,radius){
+   const curve=new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p)));
+   const g=new T.TubeGeometry(curve,Math.max(12,points.length*5),radius,7,false);
+   const a=g.attributes.position, rings=7+1;
+   for(let i=0;i<a.count;i++){const u=Math.floor(i/rings)/(a.count/rings-1),c=curve.getPointAt(u),v=new T.Vector3().fromBufferAttribute(a,i).sub(c).multiplyScalar(1-.86*u).add(c);a.setXYZ(i,v.x,v.y,v.z)}
+   g.computeVertexNormals();const mesh=new T.Mesh(g,rootMat);mesh.castShadow=true;mesh.receiveShadow=true;scene.add(mesh);
+ }
+ for(let j=0;j<7;j++){
+   const x=sx-1.1+j*.36;
+   const points=[[x,5.8+r()*2,sz+1.5],[x+.3,4,sz+1.55],[x-.25,1.5,sz+1.65],[x,.12,sz+2.2],[x+(j-3)*.7,.08,sz+4.8],[x+(j-3)*1.2,.03,sz+7]];
+   root(points,.12+r()*.08);
+   for(let k=2;k<5;k++){const q=points[k];root([q,[q[0]+(r()-.5)*1.5,q[1]*.65,q[2]+.5],[q[0]+(r()-.5)*3,.045,q[2]+1.6]],.035+r()*.035)}
+ }
+ // Fallen plates partly buried at the foot, with irregular orientations.
+ for(let j=0;j<12;j++){const x=sx+(r()-.5)*5,z=sz+2+r()*3;B(j%2?5:2,x,.02+r()*.12,z,.35+r()*.8,.12,.4+r()*.9,.08,r()*6,.12)}
  // Gothic silhouette assembled from structural ribs, not a solid wall.
  for(let z=-57;z<=-29;z+=7){for(const side of [-1,1]){let a=[side*12,0,z];for(let k=1;k<=8;k++){const u=k/8,b=[side*12*(1-u),22*Math.sin(u*Math.PI/2)+u*4,z];beam(a,b,.8,0);beam([a[0]+side*1.4,a[1],z],[b[0]+side*1.4,b[1],z],.35,1);a=b}B(2,side*12,8,z,1.6,16,1.6);B(1,side*12,18,z,.8,6,.8)}B(0,0,28,z,1.2,7,1.2);B(1,0,32,z,3,.25,.25)}
  // Fallen trusses and exposed mechanical ribs.
