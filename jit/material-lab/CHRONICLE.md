@@ -28,3 +28,6 @@ Separate normalized loss field accumulates with oxide increments and defects; re
 
 ## 2026-12-27T09:18:35.958Z — M06 spatial exposure
 Periodic water flux, prescribed shelter and terrain, evaporation, residual corrosion after rain stops. [Source](https://github.com/bonoj/bonoj.github.io/commit/1b86e468d22ffc46f2150dfd11b59bb1602dc977); [evidence](evidence/M06-01.json). Eight checks passed at 32×32; larger fixture timed out. Sheltered water .1841 vs open .6151; maximum budget error 2.02e-6. No calibrated hydraulics or browser witness. Pinned advance() transitions to M07. No image generated.
+
+## 2026-12-27T09:23:00.841Z — M06 correction
+Human observed an uncorroded spiral on sphere. Removed arbitrary diagonal shelter and prescribed terrain; bare specimen has no occluders. Pooling derives from evolving periodic microrelief. Fixed missing writes to Loss, Water and Shelter diagnostic maps. [Source](https://github.com/bonoj/bonoj.github.io/commit/ab5a0bcd96a67fae00090c626a72bae7d768dfc4); [evidence](evidence/M06-correction-02.json). Nine checks passed, all cells wet and oxidizing in fixture. World-space gravity and actual occlusion remain assembly work. M07 unchanged; no advancement.
