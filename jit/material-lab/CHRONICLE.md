@@ -94,3 +94,6 @@ Human screenshot rejected blotchy baseline and questionable upper supports. Remo
 
 ## 2026-12-27T11:24:51.852Z — M15b.5 inheritance repair
 Human rejected untextured pristine and blotchy weathered states; requested reuse of prior machinery. Audited main.mjs against portal: restored original 256² maps, M03 fit, repeat sampling, consistent physical UVs and continuous pristine-to-aged PBR path. Removed experimental shader from portal. Shared fabrication/exposure-class state to bound computation, not independent component histories. [Evidence](evidence/M15-06.json), [page](https://github.com/bonoj/bonoj.github.io/commit/53bbf5f5aeecbcddf1c2ae439aa4b2d9ba32a45d). Four checks passed including exact pristine map parity; geometric exposure and visual acceptance pending.
+
+## 2026-12-27T11:29:36.926Z — M15b.6 projected geometry exposure
+Replaced arbitrary ID-based shelter with vertical projected occlusion, quantized into shared fabrication/shelter histories. Four analytic checks passed (open, covered, half, above); [evidence](evidence/M15-07.json), [source](https://github.com/bonoj/bonoj.github.io/commit/1848e01c488061fee26f097bc89e48d01b52c08d). AABB proxies, no runoff or per-face exposure. Source verified; browser and visual acceptance pending. M15 remains active.
