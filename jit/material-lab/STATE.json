@@ -1,7 +1,7 @@
 {
-  "revision": 9,
+  "revision": 10,
   "adoptionRevision": 0,
-  "active": "M11",
+  "active": "M12-review",
   "tasks": [
     {
       "id": "M02b",
@@ -89,18 +89,26 @@
     },
     {
       "id": "M11",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M10"
       ],
       "objective": "Audit M01–M10 executable material library, causal contracts, integration gaps, reproducibility and visual acceptance; propose next program without silently expanding scope."
+    },
+    {
+      "id": "M12-review",
+      "status": "ready",
+      "depends": [
+        "M11"
+      ],
+      "objective": "Human review of audit and proposed consolidation; no implementation until explicit approval."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M11"
+      "next": "M12-review"
     }
   ],
   "requiredReads": [
@@ -576,6 +584,47 @@
       ],
       "finding": "qualified",
       "summary": "Weakest-section axial capacity derived from loss; irreversible failure under sustained load, dimensionless approximation."
+    },
+    {
+      "task": "M11",
+      "revision": 9,
+      "trigger": "arrow",
+      "started": "2026-12-27T09:49:12.004Z",
+      "ended": "2026-12-27T09:50:28.724Z",
+      "checks": [
+        {
+          "name": "syntax",
+          "pass": true
+        },
+        {
+          "name": "mapContract",
+          "pass": true
+        },
+        {
+          "name": "deterministicResetFiveConfigurations",
+          "pass": true
+        },
+        {
+          "name": "evidenceInventory",
+          "pass": true
+        },
+        {
+          "name": "publicationVerified",
+          "pass": true
+        },
+        {
+          "name": "auditPersisted",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "AUDIT.md"
+      ],
+      "changed": [
+        "AUDIT.md"
+      ],
+      "finding": "qualified",
+      "summary": "Audit identifies concrete defects and consolidation proposal; no new feature program authorized."
     }
   ],
   "switches": [],
