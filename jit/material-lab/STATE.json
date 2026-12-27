@@ -1,7 +1,7 @@
 {
-  "revision": 1,
+  "revision": 2,
   "adoptionRevision": 0,
-  "active": "M04",
+  "active": "M05",
   "tasks": [
     {
       "id": "M02b",
@@ -25,18 +25,26 @@
     },
     {
       "id": "M04",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M03"
       ],
       "objective": "Derive rolled, cast and machined microstructures from common iron substance; preserve periodicity and prior specimens."
+    },
+    {
+      "id": "M05",
+      "status": "ready",
+      "depends": [
+        "M04"
+      ],
+      "objective": "Separate oxide accumulation from material loss and pitting; preserve periodicity and earlier specimens."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M04"
+      "next": "M05"
     }
   ],
   "requiredReads": [
@@ -101,6 +109,53 @@
       ],
       "finding": "qualified",
       "summary": "Fitted pristine albedo integrated, other maps and oxidation unchanged; source and numerical checks pass, browser visual acceptance pending."
+    },
+    {
+      "task": "M04",
+      "revision": 1,
+      "trigger": "arrow",
+      "started": "2026-12-27T09:03:02.938Z",
+      "ended": "2026-12-27T09:03:48.729Z",
+      "checks": [
+        {
+          "name": "rolledPreserved",
+          "pass": true
+        },
+        {
+          "name": "distinctMaps",
+          "pass": true
+        },
+        {
+          "name": "rolledEvolution",
+          "pass": true
+        },
+        {
+          "name": "distinctEvolution",
+          "pass": true
+        },
+        {
+          "name": "reset",
+          "pass": true
+        },
+        {
+          "name": "wrap",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M04-01.json"
+      ],
+      "changed": [
+        "iron.mjs",
+        "main.mjs",
+        "index.html"
+      ],
+      "finding": "qualified",
+      "summary": "Fabrication-specific grain, defects and roughness produce distinct exposure histories; rolled baseline preserved; no physical calibration or browser witness."
     }
   ],
   "switches": [],
