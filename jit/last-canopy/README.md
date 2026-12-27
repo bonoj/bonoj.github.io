@@ -16,3 +16,5 @@ E09 complete: [seeded trajectory](evidence/E09.json). STATE.json is authoritativ
 E10 complete: [turnover experiment](evidence/E10.json). E11 investigates habitation history and migration memory.
 
 E11 complete: [spatial history](evidence/E11-spatial.json). E12 investigates testimony and feedback.
+
+E12 complete: [testimony evidence](evidence/E12.json). E13 journal-backed testimony and decision traces.
