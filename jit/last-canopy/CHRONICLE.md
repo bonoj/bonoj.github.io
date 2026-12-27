@@ -123,3 +123,7 @@ No cross-tradition encounters or revisions in 300 cycles; controlled contradicti
 306 departures, 163 gathers, 34 directed cultural encounter records vs zero control, no revisions. Authored hunger and energy extraction; post-step movement not journaled and exposure/settlement flags can lag. Browser unverified. E20 reconcile journey lifecycle and actual exposure, then inspect encounter narratives.
 
 [Evidence](evidence/E19.json). Durable attempt adapter absent.
+
+## 2026-12-27T02:27:39.874Z — V01 visual direction
+
+Human supplied two visual references: fragmented industrial megastructure and crimson organic cathedral atmosphere. Added [instanced archaeology](archaeology.mjs), amber palette and root carpet. Independent visual RNG; simulation modules unchanged. HTML commit 5348ab65476f55e1360185aa8c2b7a6a8082f118. Syntax and readback passed; live rendering unverified; ruins are decorative, not collision geometry. E20 remains active.
