@@ -1,5 +1,5 @@
 import {createMaterial} from './iron.mjs';
 export const fit={scale:[0.25342740585403,0.25650508383325854,0.26109994594570163],offset:[150.34299312413367,153.5430356208179,153.51629079318522]};
-export function surfaceFor(part){const shelter=part.id.includes('base')?.55:part.kind==='weld'?.35:part.shape==='bolt'?.15:.1;return createMaterial({width:256,height:256,fit,fabrication:part.kind==='machined'?'machined':part.kind==='weld'?'cast':'rolled',corrosion:true,spatial:true,environment:()=>shelter})}
+export function surfaceFor(part,shelter=0){return createMaterial({width:256,height:256,fit,fabrication:part.kind==='machined'?'machined':part.kind==='weld'?'cast':'rolled',corrosion:true,spatial:true,environment:()=>shelter})}
 // Repeat the original periodic material at a fixed 0.25m tile size.
 export function physicalUV(g,part,tile=.25){const p=g.attributes.position,n=g.attributes.normal,u=g.attributes.uv;let seed=0;for(const c of part.id)seed=(Math.imul(seed,31)+c.charCodeAt(0))>>>0;const ox=(seed%997)/997,oy=(seed%991)/991;for(let i=0;i<p.count;i++){let x=p.getX(i),y=p.getY(i),z=p.getZ(i),a=Math.abs(n.getX(i)),b=Math.abs(n.getY(i)),c=Math.abs(n.getZ(i));let s,t;if(a>=b&&a>=c){s=z;t=y}else if(b>=c){s=x;t=z}else{s=x;t=y}if(part.id.startsWith('beam'))[s,t]=[t,s];u.setXY(i,s/tile+ox,t/tile+oy)}u.needsUpdate=true}
