@@ -142,3 +142,6 @@ Human mobile screenshots confirm live E05 and close-up rust/pitting quality; pre
 
 ## 2026-12-27T12:55:58.341Z — E06 steel and structural corrosion
 Reduced bare fabrication relief 12.5x, finer directional grain, dark tarnish transition, metre-scale anisotropic corrosion modulation. E05 rust grit and pit kernel/depth retained. [Source](https://github.com/bonoj/bonoj.github.io/commit/44204e4f6ebbc79cbc18f296feda0cc2d304bfee), [page](https://github.com/bonoj/bonoj.github.io/commit/71f9baeba191cd9744944a99a602b14f269f0f80). JS syntax/readback passed; GPU and visual review pending. Shared mean oxidation remains.
+
+## 2026-12-27T13:01:40.730Z — E07 reference baseline
+Approved course correction: reference PBR baseline across five families; then rendering foundation, metric nonrepeating synthesis, reconnect evolution, consolidate reusable library. E06 retained as toggleable control. E07 selects CC0 Poly Haven assets at runtime, reports IDs/failures, uses metric projection and bump where available. [Source](https://github.com/bonoj/bonoj.github.io/commit/e598419c02fa1001a562b1a89ab88049b3b6bb54). JS syntax checked; remote assets, GPU and publication unverified. Selection provisional, not curated visual acceptance.
