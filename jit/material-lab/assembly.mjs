@@ -15,5 +15,5 @@ export function createCoupled(make,W=256,H=256){
  const y=Math.max(0,Math.floor((.5-roof.height/7)*H));
  for(let x=0;x<W;x++){const px=Math.min(W-1,Math.floor((.5+((x+.5)/W-.5)*roof.width/3.5)*W));const q=drip[x]*ratio;plate.addWater(px,y,q);discharged+=q}
  plate.step(w,s);
- },stats:()=>({discharged,roofWater:canopy.waterTotal(),plateWater:plate.waterTotal()}),reset(){plate.reset();canopy.reset();discharged=0}};
+ },snapshot(){return {schema:1,plate:plate.snapshot(),canopy:canopy.snapshot(),discharged}},restore(s){if(s.schema!==1||!Number.isFinite(s.discharged)||s.discharged<0)throw Error('Invalid assembly snapshot');const old=this.snapshot();try{plate.restore(s.plate);canopy.restore(s.canopy);discharged=s.discharged}catch(e){plate.restore(old.plate);canopy.restore(old.canopy);throw e}},stats:()=>({discharged,roofWater:canopy.waterTotal(),plateWater:plate.waterTotal()}),reset(){plate.reset();canopy.reset();discharged=0}};
 }
