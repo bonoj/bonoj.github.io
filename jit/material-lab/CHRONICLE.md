@@ -25,3 +25,6 @@ Rolled baseline retained; cast and machined fabrication initialize distinct peri
 
 ## 2026-12-27T09:07:34.276Z — M05 corrosion
 Separate normalized loss field accumulates with oxide increments and defects; relief subtracts loss. [Source](https://github.com/bonoj/bonoj.github.io/commit/5f6de8882b448e55932852c5a26a276c556b0731); [evidence](evidence/M05-01.json). Mean loss .06132, oxide .26510 after 100 steps. Eight checks passed after correcting quantized boundary probe to raw float values; initial failure retained in evidence. No mass conservation, calibrated depth, mesh displacement or browser witness. Pinned advance() transitions to M06. No image generated.
+
+## 2026-12-27T09:18:35.958Z — M06 spatial exposure
+Periodic water flux, prescribed shelter and terrain, evaporation, residual corrosion after rain stops. [Source](https://github.com/bonoj/bonoj.github.io/commit/1b86e468d22ffc46f2150dfd11b59bb1602dc977); [evidence](evidence/M06-01.json). Eight checks passed at 32×32; larger fixture timed out. Sheltered water .1841 vs open .6151; maximum budget error 2.02e-6. No calibrated hydraulics or browser witness. Pinned advance() transitions to M07. No image generated.
