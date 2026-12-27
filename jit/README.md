@@ -8,6 +8,8 @@ This index was originally generated from the GitHub tree on 2026-10-28 and incre
 
 - [Prose Cylinder](prose-cylinder/README.md) — model-originated literary construction expedition; context and continuation only, no page.
 
+- [Stillpoint](stillpoint/) · [page](https://bonoj.github.io/jit/stillpoint/) — E01 anchored temporal exploration; authored biomes and persistent interventions, runtime witness pending.
+
 ## Operating rules
 
 - Keep JIT work isolated under `jit/`. The root `https://bonoj.github.io/` is protected; do not change its appearance, behavior, dependencies, or publisher as a side effect.
