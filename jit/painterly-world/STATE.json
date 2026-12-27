@@ -1,7 +1,7 @@
 {
-  "revision": 3,
+  "revision": 4,
   "adoptionRevision": 0,
-  "active": "E05",
+  "active": "E06",
   "tasks": [
     {
       "id": "E01",
@@ -35,19 +35,28 @@
     },
     {
       "id": "E05",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E03"
       ],
       "objective": "Distinct components with explicit mating planes",
       "nextAction": "Visual acceptance then meso carving and micro erosion"
+    },
+    {
+      "id": "E06",
+      "status": "ready",
+      "depends": [
+        "E05"
+      ],
+      "objective": "Shared recursive assembly across three domains",
+      "nextAction": "Generalize interfaces and transforms, add microgeometry and domain-specific validation"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E05"
+      "next": "E06"
     }
   ],
   "requiredReads": [
@@ -56,8 +65,10 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e05.mjs",
-    "PROGRAM.md"
+    "e06.mjs",
+    "PROGRAM.md",
+    "relational.mjs",
+    "grammars.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -65,6 +76,7 @@
     "attempt-E01.json",
     "attempt-E03.json",
     "attempt-E04.json",
-    "attempt-E05.json"
+    "attempt-E05.json",
+    "attempt-E06.json"
   ]
 }
