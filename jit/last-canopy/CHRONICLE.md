@@ -59,3 +59,9 @@ Human requested smooth behind-player orbit. Source da6cbc5a80fd929347a2955986712
 Seed 927 produced one wild settlement, two wild residents, 25 sword residents, 70 bonds and 12 huts; plateau through tick 300. Shared initializer and browser seed drift guard. V8 replay exact; browser unverified. Receipt time is closure witness; no elapsed duration inferred.
 
 [Evidence](evidence/E09.json). E10: investigate plateau with bounded resource turnover and settlement feedback, compare against unchanged seed 927. No arbitrary tuning to force outcome. Durable attempt adapter still absent.
+
+## 2026-12-27T00:49:46.095Z — E10
+
+Seed 927, 900 cycles: 144 formations, 132 losses, 12 surviving bonds versus control 71 formations, 71 losses, zero surviving bonds. Exploratory parameters; no proof of long-run persistence. Browser unverified. Receipt timestamp closure witness.
+
+[Evidence](evidence/E10.json). E11: persistent individual habitation history and migration memory; distinguish rebuilt homes from new sites. Durable attempt adapter absent.
