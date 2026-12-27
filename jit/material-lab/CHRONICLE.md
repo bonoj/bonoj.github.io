@@ -88,3 +88,6 @@ Named descriptors, material and aggregate snapshots, deterministic replay, persi
 
 ## 2026-12-27T11:05:36.179Z — M15b.3 physical microfinish
 Human rejected low-resolution metal appearance. Added metre-space procedural micro-normal and roughness detail, derivative filtering, anisotropic sampling and reduced coarse normal influence. [Evidence](evidence/M15-04.json), [page](https://github.com/bonoj/bonoj.github.io/commit/f5a4029fd6ed2c85d770d16ce498aeb9f7bbbde9). Shader injection checked; GPU compile and visual acceptance pending. Coarse corrosion UV and geometry-derived exposure remain outstanding.
+
+## 2026-12-27T11:13:54.666Z — M15b.4 clean steel and bearing correction
+Human screenshot rejected blotchy baseline and questionable upper supports. Removed coarse maps at age zero, retained physical microfinish, added cap plates and aligned gussets with beam underside. [Evidence](evidence/M15-05.json), [page](https://github.com/bonoj/bonoj.github.io/commit/fbe8b0b3ca0b02e8d0612a2c357a52a5419edea8). Analytic contacts pass; visual acceptance pending. Weathered maps unchanged; no engineering certification.
