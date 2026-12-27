@@ -6,3 +6,6 @@ E06: extract recursive local-coordinate nodes, stack/repeat/flatten and determin
 
 ## E13 pivot
 E11 and E12 rejected by human. E10 restored. Investigate Mikkelsen 2020 surface-gradient bump mapping (https://jcgt.org/published/0009/03/04/), continuous metric 3D height fields, screen footprint filtering, no UV charts or repeated state tiles. Preserve geometry and baseline color, test under moving light, compare on/off at matched viewpoints. Do not promote without visual evidence. No new corrosion simulation.
+
+## Operator-first correction E17
+Human rejects specimen-by-specimen visual babysitting. Research established techniques: [Houdini PolyBevel](https://www.sidefx.com/docs/houdini/nodes/sop/polybevel-.html), [Three rounded cuboid](https://threejs.org/docs/pages/RoundedBoxGeometry.html), [curved shape grammars](https://www.sciencedirect.com/science/article/pii/S0097849317300134). Implement domain-independent operators, mesh topology audits (welded edge incidence, winding, bounds, normals, contact masks), cross-domain fixtures, then visual comparisons. Do not treat scalar checks as visual acceptance. E17 rounded cuboid is a limited first operator, not arbitrary mesh bevel.
