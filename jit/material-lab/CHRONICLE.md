@@ -16,3 +16,6 @@ The human authorized advancement. [Attempt](attempt-M03-reference-01.json), [fit
 
 ## 2026-12-27T08:56:40Z — Continuity reconciliation
 The human requested a clean README and proper Chronicle. The model recovered the successful M03 workflow and its actual logged [result](evidence/M03-reference-01.json). Holdout statistic MSE 228.1719118500225 → 0.6288531470124545. This is affine albedo-statistics fitting only, not physical or visual validation. No fitted runtime integration yet; M03 remains active. Historical README retained at [original blob](https://github.com/bonoj/bonoj.github.io/blob/0fd950ee12dbe3410793e12404007ecc74bad102/jit/material-lab/README.md). No material runtime changes authorized by this cleanup.
+
+## 2026-12-27T08:59:10.926Z — M03 integration
+Selectable fitted pristine albedo, unchanged rust component, shared exposure history. [Source](https://github.com/bonoj/bonoj.github.io/commit/e0680a0c0931892330959f1e0cb17bd81fd10e1c); [reference fit](evidence/M03-reference-01.json); [regressions](evidence/M03-integration-02.json). Eight checks passed. Transformed JS execution, not browser witness. Advance via pinned advance() to M04; no image generated. Native durable adapter still outstanding.
