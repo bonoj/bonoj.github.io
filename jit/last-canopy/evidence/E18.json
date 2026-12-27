@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "replay": true,
+    "local": true,
+    "fixture": true
+  },
+  "encounters": [],
+  "revisions": [],
+  "fixture": {
+    "beliefs": {
+      "a:e": {
+        "key": "a:e",
+        "holder": "a",
+        "event": "e",
+        "reading": "both-endure"
+      },
+      "b:e": {
+        "key": "b:e",
+        "holder": "b",
+        "event": "e",
+        "reading": "refuge-failed"
+      }
+    },
+    "sites": {},
+    "encounters": [
+      {
+        "key": "a:e>b:e:forest-endures:refuge-failed",
+        "tick": 1,
+        "holder": "a",
+        "other": "b",
+        "event": "e",
+        "reading": "forest-endures",
+        "alternative": "refuge-failed",
+        "distance": 1
+      },
+      {
+        "key": "b:e>a:e:refuge-failed:forest-endures",
+        "tick": 1,
+        "holder": "b",
+        "other": "a",
+        "event": "e",
+        "reading": "refuge-failed",
+        "alternative": "forest-endures",
+        "distance": 1
+      }
+    ],
+    "revisions": [
+      {
+        "tick": 1,
+        "holder": "a",
+        "event": "e",
+        "before": "forest-endures",
+        "after": "both-endure",
+        "encounter": "a:e>b:e:forest-endures:refuge-failed"
+      }
+    ]
+  },
+  "method": "300 cycles transformed V8; synthetic contradiction fixture; no forced encounters"
+}
