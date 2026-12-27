@@ -6,7 +6,36 @@ import {fit} from './portal-surface.mjs';
 export function installMaterials(T,scene,renderer,light){
 const env=new T.Scene();env.background=new T.Color(0x303840);const panels=[];for(const [p,color,w,h] of [[[3,5,4],0xe4edff,5,3],[[-4,2,3],0x929eb0,2,5],[[0,5,-4],0xffffff,3,2]]){let m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color,side:T.DoubleSide}));m.position.set(...p);m.lookAt(0,0,0);env.add(m);panels.push(m)}const pmrem=new T.PMREMGenerator(renderer);scene.environment=pmrem.fromScene(env,.04).texture;scene.environmentIntensity=.8;
 const stone=createStrandStone(T),wood=createStrandWood(T),ice=createStrandIce(T),metals={};
-for(const kind of ['iron','copper']){let state=createMaterial({width:512,height:512,fit:kind==='iron'?fit:null,substance:kind,corrosion:true}),mat=new T.MeshStandardMaterial({metalness:1,roughness:1}),textures={};function refresh(){let {out}=state.maps();for(const k of ['Albedo','Normal','Roughness','Metallic','Oxide','Loss']){let t=textures[k];if(!t){t=textures[k]=new T.DataTexture(out[k],512,512);t.colorSpace=k==='Albedo'?T.SRGBColorSpace:T.NoColorSpace;t.wrapS=t.wrapT=T.RepeatWrapping;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter;t.magFilter=T.LinearFilter}else t.image.data=out[k];t.needsUpdate=true}Object.assign(mat,{map:textures.Albedo,normalMap:textures.Normal,roughnessMap:textures.Roughness,metalnessMap:textures.Metallic});mat.userData.oxideMap=textures.Oxide;mat.userData.lossMap=textures.Loss;mat.needsUpdate=true}refresh();metals[kind]={state,mat,refresh}}
+for(const kind of ['iron','copper']){
+const state=createMaterial({width:128,height:128,substance:kind,corrosion:true}),mat=new T.MeshStandardMaterial({metalness:1,roughness:.32}),coverage={value:0};
+function refresh(){const {out}=state.maps();let sum=0;for(let i=0;i<out.Oxide.length;i+=4)sum+=out.Oxide[i]/255;coverage.value=sum/(out.Oxide.length/4)}
+mat.onBeforeCompile=s=>{s.uniforms.labCoverage=coverage;
+s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 labP;varying vec3 labWorld;').replace('#include <begin_vertex>',`#include <begin_vertex>
+vec4 lp=vec4(position,1.);
+vec3 ms=vec3(length(modelMatrix[0].xyz),length(modelMatrix[1].xyz),length(modelMatrix[2].xyz));
+#ifdef USE_INSTANCING
+ms*=vec3(length(instanceMatrix[0].xyz),length(instanceMatrix[1].xyz),length(instanceMatrix[2].xyz));
+lp=instanceMatrix*lp;
+#endif
+labP=position*ms;labWorld=(modelMatrix*lp).xyz;`);
+s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
+varying vec3 labP;varying vec3 labWorld;uniform float labCoverage;
+float lh(vec3 p){p=fract(p*.1031);p+=dot(p,p.yzx+33.33);return fract((p.x+p.y)*p.z);}
+float ln(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(lh(i),lh(i+vec3(1,0,0)),f.x),mix(lh(i+vec3(0,1,0)),lh(i+vec3(1,1,0)),f.x),f.y),mix(mix(lh(i+vec3(0,0,1)),lh(i+vec3(1,0,1)),f.x),mix(lh(i+vec3(0,1,1)),lh(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float lf(vec3 p){float w=max(length(dFdx(p)),length(dFdy(p)));return mix(ln(p),.5,smoothstep(.35,1.3,w));}
+`).replace('#include <color_fragment>',`#include <color_fragment>
+float region=.60*lf(labWorld*3.)+.28*lf(labWorld*11.)+.12*lf(labWorld*37.);
+float rust=smoothstep(.66-labCoverage*.65,.73-labCoverage*.65,region)*smoothstep(0.,.035,labCoverage);
+float grain=lf(labP*vec3(180.,9.,180.));
+float grit=lf(labP*420.);
+float pit=smoothstep(.68,.84,lf(labP*95.))*rust;
+vec3 bare=${kind==='iron'?'vec3(.56,.58,.61)':'vec3(.88,.46,.25)'};
+vec3 oxide=mix(${kind==='iron'?'vec3(.055,.019,.009),vec3(.31,.105,.032)':'vec3(.025,.055,.043),vec3(.12,.32,.22)'},lf(labWorld*23.));
+diffuseColor.rgb=mix(bare*(.91+.18*grain),oxide*(.65+.7*grit),rust)*(1.-.55*pit);
+float relief=(grain-.5)*.00010*(1.-rust)+(grit-.5)*.00035*rust-pit*.0012;
+`).replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=mix(.23+.19*grain,.72+.22*grit,rust);').replace('#include <metalnessmap_fragment>','#include <metalnessmap_fragment>\nmetalnessFactor=1.-rust;').replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+vec3 lpdx=dFdx(-vViewPosition),lpdy=dFdy(-vViewPosition);vec3 lr1=cross(lpdy,normal),lr2=cross(normal,lpdx);float ld=dot(lpdx,lr1);normal=normalize(abs(ld)*normal-sign(ld)*(dFdx(relief)*lr1+dFdy(relief)*lr2)+normal*1e-12);
+`);};mat.customProgramCacheKey=()=> 'canopy-phase-'+kind;refresh();metals[kind]={state,mat,refresh}}
 function metricMap(mat,frequency=4,metal=false){mat.onBeforeCompile=s=>{if(metal){s.uniforms.labOxide={value:mat.userData.oxideMap};s.uniforms.labLoss={value:mat.userData.lossMap}}s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 labP;').replace('#include <begin_vertex>','#include <begin_vertex>\nvec3 metricScale=vec3(length(modelMatrix[0].xyz),length(modelMatrix[1].xyz),length(modelMatrix[2].xyz));\n#ifdef USE_INSTANCING\nmetricScale*=vec3(length(instanceMatrix[0].xyz),length(instanceMatrix[1].xyz),length(instanceMatrix[2].xyz));\n#endif\nlabP=position*metricScale;');s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
 varying vec3 labP;
 uniform sampler2D labOxide;uniform sampler2D labLoss;
@@ -23,7 +52,7 @@ float labPit=0.;if(pitFade>.001&&labL>.015)labPit=pitField(pitP)*pitFade*smooths
 diffuseColor.rgb*=1.-.48*labPit;
 `).replace('// LAB_END_roughnessmap_fragment', '// LAB_END_roughnessmap_fragment\nroughnessFactor=clamp(roughnessFactor+.25*labPit,0.,1.);').replace('// LAB_END_normal_fragment_maps', '// LAB_END_normal_fragment_maps\nvec3 px=dFdx(-vViewPosition),py=dFdy(-vViewPosition);vec3 rx=cross(py,normal),ry=cross(normal,px);float pd=dot(px,rx);float ph=-labPit*.00065;normal=normalize(abs(pd)*normal-sign(pd)*(dFdx(ph)*rx+dFdy(ph)*ry)+normal*1e-12);');}
 };mat.customProgramCacheKey=()=> 'canopy-metric-3-'+frequency+'-'+metal;mat.needsUpdate=true}
-metricMap(stone,2);for(const m of Object.values(metals))metricMap(m.mat,8,true);
+metricMap(stone,2);
 const woodCompile=wood.onBeforeCompile;wood.onBeforeCompile=s=>{woodCompile(s);s.vertexShader=s.vertexShader.replace('vWoodPosition=position+uWoodOffset;',`vec3 ws=vec3(length(modelMatrix[0].xyz),length(modelMatrix[1].xyz),length(modelMatrix[2].xyz));\n#ifdef USE_INSTANCING\nws*=vec3(length(instanceMatrix[0].xyz),length(instanceMatrix[1].xyz),length(instanceMatrix[2].xyz));\n#endif\nvec3 wp=position*ws;vWoodPosition=wp.yxz+uWoodOffset;`)};wood.customProgramCacheKey=()=> 'canopy-wood-metric-y';
 const counts={iron:0,copper:0,stone:0,wood:0,ice:0};scene.traverse(o=>{if(!o.isMesh||!o.material?.isMeshStandardMaterial)return;let m=o.material,c=m.color?.getHex();let kind=o.geometry.type==='PlaneGeometry'?'stone':[0x8a6b42].includes(c)||(o.geometry.type==='CylinderGeometry'&&c===0xb5aaa0)?'copper':m.userData.family==='plating'||[0xa69a86,0xb5aaa0,0x39383a,0x93877b].includes(c)?'iron':[0x77716b,0x82746a,0x72513e].includes(c)?'stone':[0x4b2021,0x351014,0x652329,0x69232d,0x3d1019,0x721c2a,0x9c3c42,0x30212a].includes(c)?'wood':null;if(kind){o.material=metals[kind]?.mat??(kind==='stone'?stone:wood);counts[kind]+=o.isInstancedMesh?o.count:1;o.receiveShadow=true;if(o.isInstancedMesh&&kind!=='wood')o.castShadow=true}});
  // Ice has no explicit original architectural role: add a small clearly identified comparison cache near the service pier.
