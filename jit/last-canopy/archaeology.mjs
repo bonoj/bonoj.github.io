@@ -47,7 +47,7 @@ export function archaeology(T,scene){
    const target=new T.Vector3(...points[points.length-1]),origin=physics.clearance(new T.Vector3(...points[0]),radius*1.35).point;
    const samples=[origin],dir=new T.Vector3(...points[1]).sub(origin).normalize(),step=.075;
    for(let i=0;i<160;i++){const last=samples.at(-1),want=target.clone().sub(last);if(want.length()<step)break;want.normalize();let best=null,score=-Infinity;
-     for(const yaw of [0,.22,-.22,.44,-.44])for(const pitch of [0,.22,-.22]){const d=dir.clone().addScaledVector(want,.18).normalize().applyAxisAngle(new T.Vector3(0,1,0),yaw).applyAxisAngle(new T.Vector3(1,0,0),pitch);if(d.dot(dir)<.85)continue;const next=last.clone().addScaledVector(d,step);if(!physics.free(next,radius*1.35)||!physics.free(last.clone().lerp(next,.5),radius*1.35))continue;const s=d.dot(want)+.5*d.dot(dir);if(s>score){score=s;best={next,d}}}if(!best)break;samples.push(best.next);dir.copy(best.d);
+     for(const yaw of [0,.15,-.15,.3,-.3,.48,-.48])for(const pitch of [0,.15,-.15,.3,-.3]){const d=dir.clone().addScaledVector(want,.18).normalize().applyAxisAngle(new T.Vector3(0,1,0),yaw).applyAxisAngle(new T.Vector3(1,0,0),pitch);if(d.dot(dir)<.85)continue;const next=last.clone().addScaledVector(d,step);if(!physics.free(next,radius*1.35)||!physics.free(last.clone().lerp(next,.5),radius*1.35))continue;const gap=physics.surfaceDistance(next)-radius*1.35; if(gap>.32)continue;const s=.55*d.dot(want)+.65*d.dot(dir)-4*Math.abs(gap-.025);if(s>score){score=s;best={next,d}}}if(!best)break;samples.push(best.next);dir.copy(best.d);
    }
    if(samples.length<3)return;
    const curve=new T.CatmullRomCurve3(samples,false,'centripetal');
@@ -59,7 +59,7 @@ export function archaeology(T,scene){
  }
  for(let j=0;j<5;j++){
    const x=sx+(r()-.5)*2.1,y=3.2+r()*4.5;
-   root([[x,y,sz+1.19],[x+.4*Math.sin(j*2),y-.65,sz+1.52],[sx+(j%2?1:-1)*1.18,y*.55,sz+1.32],[sx+(j%2?1:-1)*1.5,.8,sz+.85],[x,.12,sz+2.2],[x+(j-2)*.8,.04,sz+4.8]],.14+r()*.12);
+   root([[x,y,sz+1.65],[x+.4*Math.sin(j*2),y-.65,sz+1.52],[sx+(j%2?1:-1)*1.18,y*.55,sz+1.32],[sx+(j%2?1:-1)*1.5,.8,sz+.85],[x,.12,sz+2.2],[x+(j-2)*.8,.04,sz+4.8]],.14+r()*.12);
  }
  // Broken edges: exposed aggregate, oxidized flakes and irregular missing corners.
  const chipMat=new T.MeshStandardMaterial({color:0x72513e,roughness:1});
