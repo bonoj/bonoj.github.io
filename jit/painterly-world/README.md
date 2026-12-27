@@ -5,3 +5,5 @@
 Art is specification, not texture. Actual Three.js, no permanent menus or new image generation without approval. Preserve indexed specimens. Cold entry: verify pinned Conjoiner, recover attempts and state. Arrow advances one bounded increment.
 
 Frontier E10 restored; E11/E12 rejected.
+
+[E13 experimental surface gradient](e13.html) — E10 remains default until visual acceptance.
