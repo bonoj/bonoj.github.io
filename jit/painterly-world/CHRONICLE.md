@@ -47,3 +47,6 @@ Human reported UI failure. Root cause in source: global fixed-position 36px butt
 
 ## 2026-12-27T14:57:21.647Z — E13 seam correction
 Human approved direction, noted slight mesh gaps. Two source defects: independent random perturbation of duplicate crown vertices, and box edge inset opening nominal contact faces. E13 now uses coordinate-dependent crown deformation and nominal box geometry with shader relief only. Intentional voussoir joints retained. JS syntax checked; exact reported gap location and GPU result unverified.
+
+## 2026-12-27T15:00:26.192Z — E14 temporal stability
+Human reported movement-induced relief jitter. [Analytic gradient](surface-gradient-v2.mjs) uses quintic interpolant derivatives, attenuates each gradient band directly at conservative footprint thresholds .12–.45, avoids differentiating changing filter weights. 57 CPU finite-difference comparisons max error 2.24e-10. [E14](e14.html) preserves E13 seam/UI fixes. Specular filtering deferred; GLSL/public/visual validation pending. Default E10 unchanged.
