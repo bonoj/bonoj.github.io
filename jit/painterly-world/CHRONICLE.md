@@ -11,3 +11,6 @@ Human retired projection as research direction; E01/E02 preserved. E03 builds a 
 
 ## 2026-12-27T13:49:50.212Z — E04
 E03 accepted as visual baseline, human identified pillars clipping into supporting blocks. E04 replaces independent pillars and arch overlays with a single swept masonry cross section; exact mating intervals and full-width plinth support. [Source](https://github.com/bonoj/bonoj.github.io/blob/2b5caaf873a893f161ad8d9de95b6493ec1dda98/jit/painterly-world/e04.mjs), [grammar](architecture.mjs). Six analytic checks passed (intervals and support, not arbitrary mesh collision). Lighting unchanged. GPU and public acceptance pending. E03 preserved.
+
+## 2026-12-27T13:52:36.216Z — E05
+Human rejected E04 continuous curved masonry. Restored E03 discrete components, narrower pier cores, independent shafts with exact top/bottom mating planes, capitals terminating at spring plane, arch bands starting at core faces without bevel penetration, smaller ornament. [Source](https://github.com/bonoj/bonoj.github.io/blob/7052a37b79ca9b7e49dec9c8ac649a80a426ed0f/jit/painterly-world/e05.mjs). Syntax checked before final numeric ornament adjustment; four dimensional assertions embedded, not a general collision proof. Macro/meso/micro program restored. Public and GPU verification pending.
