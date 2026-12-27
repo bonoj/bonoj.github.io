@@ -68,3 +68,6 @@ Executed upstream Three r160 BoxGeometry constructor with minimal buffer stubs, 
 
 ## 2026-12-27T15:30:04.249Z — E20 curved sector operator
 [Sector solid](sector-solid.mjs) builds indexed annular sectors with explicit radial caps. Three executed mesh audits, 556 triangles total, zero topology errors. [E20](e20.html) replaces wedge extrusion experimentally; bevel removed, flat normals currently used, visual regression possible. No full GPU validation. Taper and irregular solid audit still pending. [Evidence](attempt-E20.json).
+
+## 2026-12-27T15:32:22.526Z — E21 profile loft
+[Profile loft](profile-loft.mjs) generates capped convex sections along ordered axial stations. Five generated mesh fixtures (240 triangles) passed closure, winding, edge incidence and degeneracy checks. [E21](e21.html) routes cylinder/taper/cone through shared operator. Strict convex equal-cardinality profiles only; no curved centerline, zero-radius apex, self-intersection proof or smooth normals. GPU/public pending. [Evidence](attempt-E21.json).
