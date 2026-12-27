@@ -9,3 +9,5 @@ Frontier E10 restored; E11/E12 rejected.
 [E13 experimental surface gradient](e13.html) — E10 remains default until visual acceptance.
 
 [E14 analytic gradients](e14.html) — camera stability experiment.
+
+[E15 component morphology](e15.html) — distinct stone character, protected horizontal contacts.
