@@ -23,3 +23,6 @@ Human redirected from single-arch refinement to general macro/meso/micro engine.
 
 ## 2026-12-27T14:19:16.043Z — E08 constraint kernel
 [Engine v3](relational-v3.mjs) adds arbitrary local anchor comparison, oriented box separating-axis overlap and joint-aware linear subdivision. Five fixtures passed: touching, penetration, separated rotated box, anchor, subdivision. Portal 190 and machine 6 box pairs tested, zero envelope penetrations; tree has no boxes and is not validated. [Renderer](e08.mjs) reports checks. No general mesh collision, no visual improvement claimed. Public/GPU pending.
+
+## 2026-12-27T14:30:34.762Z — E09 fabrication grammar
+[Engine v4](relational-v4.mjs) adds radial joint subdivision, endpoint-defined tapered branches and explicit pair contact policy. Five fixtures passed: radial extent/gap, branch endpoint, default forbid and explicit join. [Grammars](grammars-v4.mjs) consume radial and branch operations; [renderer](e09.mjs) supports taper. Policy applies only to existing box collision witness; curved/organic collisions remain unvalidated. Public/GPU pending. Next shared microgeometry.
