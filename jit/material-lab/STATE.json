@@ -1,7 +1,7 @@
 {
-  "revision": 8,
+  "revision": 9,
   "adoptionRevision": 0,
-  "active": "M10",
+  "active": "M11",
   "tasks": [
     {
       "id": "M02b",
@@ -81,18 +81,26 @@
     },
     {
       "id": "M10",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M09"
       ],
       "objective": "Translate cumulative material loss into structural consequences in a load-bearing specimen; distinguish mechanical state from appearance."
+    },
+    {
+      "id": "M11",
+      "status": "ready",
+      "depends": [
+        "M10"
+      ],
+      "objective": "Audit M01–M10 executable material library, causal contracts, integration gaps, reproducibility and visual acceptance; propose next program without silently expanding scope."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M10"
+      "next": "M11"
     }
   ],
   "requiredReads": [
@@ -520,6 +528,54 @@
       ],
       "finding": "qualified",
       "summary": "Persistent biofilm responds to water, oxide and chloride, spreads periodically and decays when dry; no nutrient or corrosion feedback."
+    },
+    {
+      "task": "M10",
+      "revision": 8,
+      "trigger": "arrow",
+      "started": "2026-12-27T09:43:19.345Z",
+      "ended": "2026-12-27T09:44:06.598Z",
+      "checks": [
+        {
+          "name": "pristine",
+          "pass": true
+        },
+        {
+          "name": "monotonic",
+          "pass": true
+        },
+        {
+          "name": "failure",
+          "pass": true
+        },
+        {
+          "name": "irreversible",
+          "pass": true
+        },
+        {
+          "name": "weakSection",
+          "pass": true
+        },
+        {
+          "name": "uniform",
+          "pass": true
+        },
+        {
+          "name": "reset",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M10-01.json"
+      ],
+      "changed": [
+        "mechanics.mjs",
+        "iron.mjs",
+        "main.mjs",
+        "index.html"
+      ],
+      "finding": "qualified",
+      "summary": "Weakest-section axial capacity derived from loss; irreversible failure under sustained load, dimensionless approximation."
     }
   ],
   "switches": [],
