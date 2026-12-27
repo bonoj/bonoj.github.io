@@ -1,7 +1,7 @@
 {
-  "revision": 15,
+  "revision": 16,
   "adoptionRevision": 0,
-  "active": "E17",
+  "active": "E18",
   "tasks": [
     {
       "id": "E02",
@@ -108,9 +108,16 @@
     },
     {
       "id": "E17",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E16"
+      ]
+    },
+    {
+      "id": "E18",
+      "status": "ready",
+      "depends": [
+        "E17"
       ]
     }
   ],
@@ -118,7 +125,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E17"
+      "next": "E18"
     }
   ],
   "requiredReads": [
@@ -635,6 +642,37 @@
       ],
       "finding": "qualified",
       "summary": "Browser wiring and local private module import; private bundle a3fd309e4b4762dd0da4146f20befe496c4cba09. Headless bridge reproduces 510 decisions, history and replay. Browser execution unverified. E17 improve local module onboarding and journal export, then investigate actual cultural interpretation."
+    },
+    {
+      "task": "E17",
+      "revision": 15,
+      "trigger": "arrow",
+      "started": "2026-12-27T02:02:41.007Z",
+      "ended": "2026-12-27T02:02:41.007Z",
+      "evidence": [
+        "evidence/E17.json"
+      ],
+      "changed": [
+        "traditions.mjs",
+        "index.html",
+        "evidence/E17.json"
+      ],
+      "checks": [
+        {
+          "name": "replay",
+          "pass": true
+        },
+        {
+          "name": "plural",
+          "pass": true
+        },
+        {
+          "name": "material",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "23 beliefs, two authored interpretations conditional on post-loss assignment, four visible markers after 300 cycles. Interpretations and work are separate from causal journal; no material resource cost; browser unverified. E18 examine encounter between traditions and changing beliefs with provenance, rather than expand administration."
     }
   ],
   "switches": []
