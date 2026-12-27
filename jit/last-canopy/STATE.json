@@ -1,7 +1,7 @@
 {
-  "revision": 14,
+  "revision": 15,
   "adoptionRevision": 0,
-  "active": "E16",
+  "active": "E17",
   "tasks": [
     {
       "id": "E02",
@@ -101,9 +101,16 @@
     },
     {
       "id": "E16",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E15"
+      ]
+    },
+    {
+      "id": "E17",
+      "status": "ready",
+      "depends": [
+        "E16"
       ]
     }
   ],
@@ -111,7 +118,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E16"
+      "next": "E17"
     }
   ],
   "requiredReads": [
@@ -597,6 +604,37 @@
       ],
       "finding": "qualified",
       "summary": "510 choices, 88 single option, zero changed relative to nearest, minimum winning margin 2.592. Reusable injected runner persisted. Transformed V8 only. E16 integrate journal-backed runtime in browser using public-safe pinned dependency distribution and expose local history; verify actual wiring."
+    },
+    {
+      "task": "E16",
+      "revision": 14,
+      "trigger": "arrow",
+      "started": "2026-12-27T01:35:58.069Z",
+      "ended": "2026-12-27T01:35:58.069Z",
+      "evidence": [
+        "evidence/E16.json"
+      ],
+      "changed": [
+        "journal-bridge.mjs",
+        "index.html",
+        "evidence/E16.json"
+      ],
+      "checks": [
+        {
+          "name": "replay",
+          "pass": true
+        },
+        {
+          "name": "decisions",
+          "pass": true
+        },
+        {
+          "name": "history",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Browser wiring and local private module import; private bundle a3fd309e4b4762dd0da4146f20befe496c4cba09. Headless bridge reproduces 510 decisions, history and replay. Browser execution unverified. E17 improve local module onboarding and journal export, then investigate actual cultural interpretation."
     }
   ],
   "switches": []
