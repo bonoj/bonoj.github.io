@@ -5,3 +5,6 @@ User approved deployment of chat Three.js blockout. Separate workspace, pinned C
 
 ## 2026-12-27T13:33:40.062Z — E02 provisional
 E01 Pages workflow succeeded. E02 actual world-space projective shader, local image input, preserved E01. [Source](https://github.com/bonoj/bonoj.github.io/blob/e788cfa688e29693d93ba670a912fc3acee05178/jit/painterly-world/e02.mjs). Syntax/readback passed; GPU and projection alignment not tested. Original PNG exists in container but no verified binary relay to Git connector; local file input is fallback. Next: persist exact original asset and calibrate geometry, projector and occlusion. E01 runtime gate remains open.
+
+## 2026-12-27T13:40:03.072Z — E03 architectural grammar
+Human retired projection as research direction; E01/E02 preserved. E03 builds a single arch with layered voussoirs, six moulding bands, engaged shafts, plinths, capitals, ornament, world-space stone variation and damp-biased coloration. [Source](https://github.com/bonoj/bonoj.github.io/blob/b495090030a84c913432a2d1e875eb51475f4b92/jit/painterly-world/e03.mjs). Syntax and exact readback pass; GPU, visual quality, collision and publication not verified. No painting generated. Next: inspect rendered arch, refine geometry and stone relief before generalizing.
