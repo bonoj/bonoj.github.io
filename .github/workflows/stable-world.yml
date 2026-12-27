@@ -359,6 +359,42 @@ jobs:
             node --check "$p/assets/main.${GITHUB_SHA}.mjs"
             printf '{"sha":"%s","asset":"assets/main.%s.mjs"}\n' "$GITHUB_SHA" "$GITHUB_SHA" > "$p/build.json"
           fi
+      - name: Bundle Painterly World immutable indexed runtimes
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os,pathlib,re,json,subprocess
+          p=pathlib.Path('site/jit/painterly-world')
+          if not p.is_dir(): raise SystemExit(0)
+          sha=os.environ['GITHUB_SHA']
+          (p/'assets').mkdir(exist_ok=True)
+          versions={}
+          for src in sorted(p.glob('e[0-9][0-9].mjs')):
+              version=src.stem
+              asset='assets/'+version+'.'+sha+'.mjs'
+              subprocess.run(['./node_modules/.bin/esbuild',str(src),'--bundle','--format=esm','--platform=browser','--target=es2022','--external:https://*','--outfile='+str(p/asset)],check=True)
+              subprocess.run(['node','--check',str(p/asset)],check=True)
+              versions[version]=asset
+          for page in [p/'index.html',*sorted(p.glob('e[0-9][0-9].html'))]:
+              html=page.read_text()
+              version=re.search(r"import\('\./(e[0-9][0-9])\.mjs",html).group(1)
+              assert version in versions
+              loader="""<script type="module">
+          try {
+            const response=await fetch('./build.json?fresh='+Date.now(),{cache:'no-store'});
+            if(!response.ok)throw Error('Manifest HTTP '+response.status);
+            const meta=await response.json();
+            const version=VERSION;
+            const asset=meta.versions[version];
+            if(!/^[a-f0-9]{40}$/.test(meta.sha)||asset!=='assets/'+version+'.'+meta.sha+'.mjs')throw Error('Invalid build manifest');
+            await import('./'+asset);
+          } catch(e){const s=document.querySelector('#status');s.hidden=false;s.textContent='BOOT FAILED: '+e.message;console.error(e);}
+          </script>""".replace('VERSION',json.dumps(version))
+              html,n=re.subn(r'<script type="module">[\s\S]*?</script>',lambda _:loader,html)
+              assert n==1
+              page.write_text(html)
+          (p/'build.json').write_text(json.dumps({'sha':sha,'versions':versions})+'\n')
+          PY
       - name: Syntax check
         run: |
           find site/arcana site/athanor site/codex -type f -name '*.js' -print0 | xargs -0 -n 1 node --check
@@ -802,6 +838,17 @@ jobs:
                       assert fetch_lab(meta['asset'])==(lab/meta['asset']).read_bytes()
                       assert fetch_lab('')==(lab/'index.html').read_bytes()
                       print('MATERIAL LAB PUBLIC RELEASE VERIFIED',expected)
+                  painter=pathlib.Path('site/jit/painterly-world')
+                  if (painter/'build.json').is_file():
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch_painter(path):
+                          req=urllib.request.Request('https://bonoj.github.io/jit/painterly-world/'+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as response:return response.read()
+                      meta=json.loads(fetch_painter('build.json'))
+                      assert meta==json.loads((painter/'build.json').read_text()) and meta['sha']==expected
+                      for path in ['index.html',*[x.name for x in painter.glob('e[0-9][0-9].html')],*meta['versions'].values()]:
+                          assert fetch_painter(path)==(painter/path).read_bytes(), 'Painterly stale: '+path
+                      print('PAINTERLY WORLD PUBLIC RELEASE VERIFIED',expected)
                   # Validate immutable assets as well as the entry document.
                   with urllib.request.urlopen('https://bonoj.github.io/athanor/compose.js?v='+sha,timeout=15) as r: module=r.read().decode()
                   assert len(module)>100 and 'import' in module
