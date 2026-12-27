@@ -20,3 +20,6 @@ Human redirected from single-arch refinement to general macro/meso/micro engine.
 
 ## 2026-12-27T14:08:38.638Z — E07 interfaces
 [Engine v2](relational-v2.mjs) composes rigid transforms, computes face anchors and opposing normals, checks centered stack interfaces. Rotated parent, exact mating and negative displaced fixture passed. Specimen counts [{"id":"portal","total":18,"passed":18},{"id":"machine","total":2,"passed":2},{"id":"tree","total":0,"passed":0}]. [Renderer](e07.mjs) uses composed matrices. No arbitrary collision or branch/wheel attachment validation; no visual changes intended. Public/GPU pending.
+
+## 2026-12-27T14:19:16.043Z — E08 constraint kernel
+[Engine v3](relational-v3.mjs) adds arbitrary local anchor comparison, oriented box separating-axis overlap and joint-aware linear subdivision. Five fixtures passed: touching, penetration, separated rotated box, anchor, subdivision. Portal 190 and machine 6 box pairs tested, zero envelope penetrations; tree has no boxes and is not validated. [Renderer](e08.mjs) reports checks. No general mesh collision, no visual improvement claimed. Public/GPU pending.
