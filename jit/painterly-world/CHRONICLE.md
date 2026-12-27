@@ -62,3 +62,6 @@ Human rejected directional bevel and repeated manual stone inspection. [Solid op
 
 ## 2026-12-27T15:25:14.566Z — E18 independent topology audit
 [Mesh audit](mesh-audit.mjs) welds positional vertices and checks edge incidence, orientation, degenerate triangles and signed volume. Six tetrahedron positive/negative fixtures passed. [E18](e18.html) records actual specimen geometry audits in worldWitness.meshReports at runtime. Actual generated mesh results not executed in this turn; self-intersection and vertex-link manifold tests absent. Next execute headless Three mesh audits and correct failures. No human QA requested.
+
+## 2026-12-27T15:27:10.295Z — E19 executed topology repair
+Executed upstream Three r160 BoxGeometry constructor with minimal buffer stubs, actual rounded operator and mesh auditor. Found 108 degenerate triangles in 20mm cube at radius saturation. [v2](solid-operators-v2.mjs) retains positive inset and snaps near-zero normal coordinates. Five generated meshes now closed, 300 triangles each, zero boundary/nonmanifold/winding/degenerate counts. [Attempt](attempt-E19.json) preserves before/after. [Fixture](box-audit-fixture.mjs) supports full Three Node replay; not executed in full runtime here. Other primitive types and GPU pending. No human QA.
