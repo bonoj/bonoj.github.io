@@ -1,7 +1,7 @@
 {
-  "revision": 9,
+  "revision": 10,
   "adoptionRevision": 0,
-  "active": "E11",
+  "active": "E12",
   "tasks": [
     {
       "id": "E02",
@@ -66,9 +66,16 @@
     },
     {
       "id": "E11",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E10"
+      ]
+    },
+    {
+      "id": "E12",
+      "status": "ready",
+      "depends": [
+        "E11"
       ]
     }
   ],
@@ -76,7 +83,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E11"
+      "next": "E12"
     }
   ],
   "requiredReads": [
@@ -412,6 +419,36 @@
       ],
       "finding": "qualified",
       "summary": "Seed 927, 900 cycles: 144 formations, 132 losses, 12 surviving bonds versus control 71 formations, 71 losses, zero surviving bonds. Exploratory parameters; no proof of long-run persistence. Browser unverified. Receipt timestamp closure witness."
+    },
+    {
+      "task": "E11",
+      "revision": 9,
+      "trigger": "directive",
+      "started": "2026-12-27T00:52:27.857Z",
+      "ended": "2026-12-27T00:52:27.857Z",
+      "evidence": [
+        "evidence/E11-spatial.json"
+      ],
+      "changed": [
+        "spatial-history.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "spatial replay and witness aperture",
+          "pass": true
+        },
+        {
+          "name": "Mythogenesis journal ingestion replay",
+          "pass": true
+        },
+        {
+          "name": "readback",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "Ten spatial occurrences and 18 direct memories ingested by actual Mythogenesis journal interpreter, experimental adapter commit 1eafeee5d6de831957a5a2b0bd35062faf7ad038. Migration packets denote assignment, not arrival. No cultural feedback yet; separate minimal state, not facade integration. Browser and native ESM unverified."
     }
   ],
   "switches": []
