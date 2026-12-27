@@ -89,3 +89,9 @@ Mythogenesis spatial-ingest commit c5804c4cfda897480f7c95be3ff77d8bdb1e36dc impo
 510 actual spatial decisions via incremental Mythogenesis journal commit 9498df6eb6376f894011152c2c061b71ca5710ef; sampled trajectories identical with feedback disabled. Headless transformed V8 only, no browser change. E15 audit choice margins and persist reusable executable integration runner; no tuning to force divergence.
 
 [Evidence](evidence/E14.json). Durable attempt adapter absent.
+
+## 2026-12-27T01:34:12.549Z — E15
+
+510 choices, 88 single option, zero changed relative to nearest, minimum winning margin 2.592. Reusable injected runner persisted. Transformed V8 only. E16 integrate journal-backed runtime in browser using public-safe pinned dependency distribution and expose local history; verify actual wiring.
+
+[Evidence](evidence/E15.json). Durable attempt adapter absent.
