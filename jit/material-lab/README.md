@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M03: reference fit executed successfully; [evidence](evidence/M03-reference-01.json) recovered. Integrate fitted albedo as selectable specimen, verify periodicity and retain M02b. Do not repeat the completed fitting attempt. Visual acceptance remains outstanding.
+M04: fabrication — rolled, cast and machined iron. M03 fitted albedo integrated; [evidence](evidence/M03-integration-02.json). Browser visual acceptance remains outstanding.
