@@ -46,3 +46,6 @@ Persistent biofilm state responds to water, oxide and chloride; periodic spread 
 
 ## 2026-12-27T09:44:06.598Z — M10 structural consequences
 Weakest cross-section capacity derived from cumulative loss; axial overload latches failure. [Source](https://github.com/bonoj/bonoj.github.io/commit/8dbbbab7bd1f6859aa8889b7b64dc7ee48c1d0b5); [evidence](evidence/M10-01.json). Seven checks passed; first failure step 213 at .85 load, final capacity .82642. Dimensionless thickness proxy, no fracture rendering or engineering calibration. Pinned advance() transitions to M11 audit, not new speculative features. No image generated.
+
+## 2026-12-27T09:50:28.724Z — M11 audit
+[Audit](AUDIT.md) inventories eleven evidence records, 81 historical checks, fresh source checks and reproducible reset defect. M10 publication workflow 52089940716 succeeded. No browser witness. Pinned advance() transitions to review only; no new feature scope authorized.
