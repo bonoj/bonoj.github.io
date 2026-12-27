@@ -65,3 +65,6 @@ Human rejected directional bevel and repeated manual stone inspection. [Solid op
 
 ## 2026-12-27T15:27:10.295Z — E19 executed topology repair
 Executed upstream Three r160 BoxGeometry constructor with minimal buffer stubs, actual rounded operator and mesh auditor. Found 108 degenerate triangles in 20mm cube at radius saturation. [v2](solid-operators-v2.mjs) retains positive inset and snaps near-zero normal coordinates. Five generated meshes now closed, 300 triangles each, zero boundary/nonmanifold/winding/degenerate counts. [Attempt](attempt-E19.json) preserves before/after. [Fixture](box-audit-fixture.mjs) supports full Three Node replay; not executed in full runtime here. Other primitive types and GPU pending. No human QA.
+
+## 2026-12-27T15:30:04.249Z — E20 curved sector operator
+[Sector solid](sector-solid.mjs) builds indexed annular sectors with explicit radial caps. Three executed mesh audits, 556 triangles total, zero topology errors. [E20](e20.html) replaces wedge extrusion experimentally; bevel removed, flat normals currently used, visual regression possible. No full GPU validation. Taper and irregular solid audit still pending. [Evidence](attempt-E20.json).
