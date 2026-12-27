@@ -293,16 +293,6 @@ jobs:
           html=entry.read_text()
           html=html.replace('https://bonoj.github.io/Hermeticon/preview.svg','https://bonoj.github.io/preview.svg')
           entry.write_text(html)
-          # Last Canopy: stamp the actual deployment, not a manually chosen version.
-          canopy=site/'jit/last-canopy'
-          if (canopy/'index.html').is_file():
-              for p in [canopy/'index.html', *canopy.glob('*.mjs')]:
-                  body=p.read_text()
-                  body=re.sub(r"""(['"])(\./[^'"\n?]+\.mjs)(?:\?[^'"\n]*)?\1""",lambda m:m.group(1)+m.group(2)+'?v='+deployed_sha+m.group(1),body)
-                  if p.name=='index.html':
-                      body=body.replace('</head>','<meta name="deployment-sha" content="'+deployed_sha+'"></head>')
-                  p.write_text(body)
-              (canopy/'build.json').write_text(json.dumps({'sha':deployed_sha})+'\n')
           # Stamp all relative module imports, including transitive imports.
           for module in site.rglob('*.js'):
               js=module.read_text()
@@ -320,6 +310,44 @@ jobs:
           assert (site/'athanor/compose.js').is_file()
           assert (site/'codex/genesis/world.js').is_file()
           print('PINNED RELEASE',sha)
+          PY
+      - name: Bundle Last Canopy immutable runtime
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-package-lock esbuild@0.25.12
+          python3 - <<'PY'
+          import os,pathlib,re,json
+          p=pathlib.Path('site/jit/last-canopy')
+          sha=os.environ['GITHUB_SHA']
+          html=(p/'index.html').read_text()
+          matches=list(re.finditer(r'<script type="module">([\s\S]*?)</script>',html))
+          assert len(matches)==1
+          m=matches[0]
+          source=re.sub(r"(\./[^'\x22\s?]+\.mjs)\?v=[^'\x22\s]+",r"\1",m.group(1))
+          (p/'entry-build.mjs').write_text(source)
+          asset='assets/main.'+sha+'.mjs'
+          loader="""<script type="module">
+          const release=document.querySelector('#release');
+          try {
+            const response=await fetch('./build.json?fresh='+Date.now(),{cache:'no-store'});
+            if(!response.ok)throw Error('Manifest HTTP '+response.status);
+            const meta=await response.json();
+            if(!/^[a-f0-9]{40}$/.test(meta.sha)||meta.asset!=='assets/main.'+meta.sha+'.mjs')throw Error('Invalid build manifest');
+            await import('./'+meta.asset);
+            release.textContent=meta.sha.slice(0,12);
+          } catch(e){release.textContent='BOOT FAILED: '+e.message;console.error(e);}
+          </script>"""
+          (p/'index.html').write_text(html[:m.start()]+loader+html[m.end():])
+          (p/'build.json').write_text(json.dumps({'sha':sha,'asset':asset})+'\n')
+          PY
+          mkdir -p site/jit/last-canopy/assets
+          ./node_modules/.bin/esbuild site/jit/last-canopy/entry-build.mjs --bundle --format=esm --platform=browser --target=es2022 '--external:https://*' --metafile=/tmp/canopy-meta.json --outfile="site/jit/last-canopy/assets/main.${GITHUB_SHA}.mjs"
+          node --check "site/jit/last-canopy/assets/main.${GITHUB_SHA}.mjs"
+          python3 - <<'PY'
+          import json,pathlib
+          m=json.loads(pathlib.Path('/tmp/canopy-meta.json').read_text())
+          assert all(i['external'] and i['path'].startswith('https://') for o in m['outputs'].values() for i in o.get('imports',[]))
+          pathlib.Path('site/jit/last-canopy/entry-build.mjs').unlink()
           PY
       - name: Syntax check
         run: |
@@ -746,7 +774,10 @@ jobs:
                       def fetch_canopy(path):
                           req=urllib.request.Request(base+path+'?v='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
                           with urllib.request.urlopen(req,timeout=15) as response:return response.read()
-                      assert json.loads(fetch_canopy('build.json'))=={'sha':expected}
+                      meta=json.loads(fetch_canopy('build.json'))
+                      assert meta=={'sha':expected,'asset':'assets/main.'+expected+'.mjs'}
+                      assert fetch_canopy(meta['asset'])==(canopy/meta['asset']).read_bytes()
+                      assert fetch_canopy('')==(canopy/'index.html').read_bytes()
                       for p in [canopy/'index.html', *canopy.glob('*.mjs')]:
                           assert fetch_canopy(p.name)==p.read_bytes(), 'Canopy stale: '+p.name
                       print('LAST CANOPY PUBLIC RELEASE VERIFIED',expected)
