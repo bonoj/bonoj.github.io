@@ -133,3 +133,6 @@ Source archaeology inspected: cylindrical light-metal service pipes assigned cop
 
 ## 2026-12-27T12:45:05.122Z — E03 visual rejection
 Human screenshot at age 100 shows dense speckled laminate rather than steel. E04 not yet visually witnessed. Increasing sampling frequency is not a substitute for coherent corrosion morphology. Hold E05; compare pristine and aged metal in Canopy, recover M04 optical response, separate coarse corrosion coverage from local pit detail, and eliminate uniform speckling before further expansion.
+
+## 2026-12-27T12:48:53.052Z — Unpublished Canopy metal phase candidate
+Reference study: https://polyhaven.com/a/rusty_metal_sheet ; https://www2.compute.dtu.dk/pubdb/edoc/imm6645.pdf ; https://jsabbott.artstation.com/blog/EKAZO/making-a-procedural-metal-material-blender-4-1 . Replaced tiled metal appearance with continuous metric procedural phase mask, correlated roughness/metalness/relief, and player-attached shadow-casting inspection lamp. [Candidate source](https://github.com/bonoj/bonoj.github.io/commit/e1c377e601b52ead58f1e07217076950ec3e0869). JS syntax and source readback passed. No GPU or visual acceptance. Mean oxide drives appearance coverage; spatial history not yet coupled. Branch only; do not promote before browser witness.
