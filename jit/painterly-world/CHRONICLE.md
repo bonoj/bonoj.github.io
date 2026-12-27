@@ -8,3 +8,6 @@ E01 Pages workflow succeeded. E02 actual world-space projective shader, local im
 
 ## 2026-12-27T13:40:03.072Z — E03 architectural grammar
 Human retired projection as research direction; E01/E02 preserved. E03 builds a single arch with layered voussoirs, six moulding bands, engaged shafts, plinths, capitals, ornament, world-space stone variation and damp-biased coloration. [Source](https://github.com/bonoj/bonoj.github.io/blob/b495090030a84c913432a2d1e875eb51475f4b92/jit/painterly-world/e03.mjs). Syntax and exact readback pass; GPU, visual quality, collision and publication not verified. No painting generated. Next: inspect rendered arch, refine geometry and stone relief before generalizing.
+
+## 2026-12-27T13:49:50.212Z — E04
+E03 accepted as visual baseline, human identified pillars clipping into supporting blocks. E04 replaces independent pillars and arch overlays with a single swept masonry cross section; exact mating intervals and full-width plinth support. [Source](https://github.com/bonoj/bonoj.github.io/blob/2b5caaf873a893f161ad8d9de95b6493ec1dda98/jit/painterly-world/e04.mjs), [grammar](architecture.mjs). Six analytic checks passed (intervals and support, not arbitrary mesh collision). Lighting unchanged. GPU and public acceptance pending. E03 preserved.
