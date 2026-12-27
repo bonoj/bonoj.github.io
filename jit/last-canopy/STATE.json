@@ -1,7 +1,7 @@
 {
-  "revision": 17,
+  "revision": 18,
   "adoptionRevision": 0,
-  "active": "E19",
+  "active": "E20",
   "tasks": [
     {
       "id": "E02",
@@ -122,9 +122,16 @@
     },
     {
       "id": "E19",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E18"
+      ]
+    },
+    {
+      "id": "E20",
+      "status": "ready",
+      "depends": [
+        "E19"
       ]
     }
   ],
@@ -132,7 +139,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E19"
+      "next": "E20"
     }
   ],
   "requiredReads": [
@@ -711,6 +718,38 @@
       ],
       "finding": "qualified",
       "summary": "No cross-tradition encounters or revisions in 300 cycles; controlled contradiction fixture passes. Locality check vacuous for natural run. E19 investigate endogenous excursions driven by unmet needs and spatial exchange, without forcing cultural contact. Browser unverified."
+    },
+    {
+      "task": "E19",
+      "revision": 17,
+      "trigger": "arrow",
+      "started": "2026-12-27T02:24:36.329Z",
+      "ended": "2026-12-27T02:24:36.329Z",
+      "evidence": [
+        "evidence/E19.json"
+      ],
+      "changed": [
+        "subsistence.mjs",
+        "journal-ecology.mjs",
+        "index.html",
+        "evidence/E19.json"
+      ],
+      "checks": [
+        {
+          "name": "replay",
+          "pass": true
+        },
+        {
+          "name": "bounded",
+          "pass": true
+        },
+        {
+          "name": "gather",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "306 departures, 163 gathers, 34 directed cultural encounter records vs zero control, no revisions. Authored hunger and energy extraction; post-step movement not journaled and exposure/settlement flags can lag. Browser unverified. E20 reconcile journey lifecycle and actual exposure, then inspect encounter narratives."
     }
   ],
   "switches": []
