@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M08: assemblies — geometry-derived shelter and runoff. M07 copper integrated; [evidence](evidence/M07-01.json). Browser visual acceptance remains outstanding.
+M08b: independent roof weathering and gravity runoff. M08 geometric shelter integrated; [evidence](evidence/M08-01.json). Browser visual acceptance remains outstanding.
