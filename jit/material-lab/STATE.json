@@ -1,7 +1,7 @@
 {
-  "revision": 13,
+  "revision": 14,
   "adoptionRevision": 0,
-  "active": "M13",
+  "active": "M14",
   "tasks": [
     {
       "id": "M02b",
@@ -121,18 +121,26 @@
     },
     {
       "id": "M13",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M12b"
       ],
       "objective": "Named material descriptors, portable snapshots and deterministic replay, persistent regression runner. Preserve prior specimens and shared exposure semantics."
+    },
+    {
+      "id": "M14",
+      "status": "ready",
+      "depends": [
+        "M13"
+      ],
+      "objective": "Separate finite hydraulic geometry from periodic material coordinates; controlled four-specimen hydraulic experiment, conservative transport and units."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M13"
+      "next": "M14"
     }
   ],
   "requiredReads": [
@@ -751,6 +759,203 @@
       ],
       "finding": "qualified",
       "summary": "Chromium captured all 12 specimens; no page errors, load and reset pass. 1534ms for 20 steps. Visual acceptance outstanding, explicit gate before M15."
+    },
+    {
+      "task": "M13",
+      "revision": 13,
+      "trigger": "arrow",
+      "started": "2026-12-27T10:07:27.832Z",
+      "ended": "2026-12-27T10:15:36.216Z",
+      "checks": [
+        {
+          "name": "legacy0",
+          "pass": true
+        },
+        {
+          "name": "restore0",
+          "pass": true
+        },
+        {
+          "name": "replay0",
+          "pass": true
+        },
+        {
+          "name": "reset0",
+          "pass": true
+        },
+        {
+          "name": "reject0",
+          "pass": true
+        },
+        {
+          "name": "legacy1",
+          "pass": true
+        },
+        {
+          "name": "restore1",
+          "pass": true
+        },
+        {
+          "name": "replay1",
+          "pass": true
+        },
+        {
+          "name": "reset1",
+          "pass": true
+        },
+        {
+          "name": "reject1",
+          "pass": true
+        },
+        {
+          "name": "legacy2",
+          "pass": true
+        },
+        {
+          "name": "restore2",
+          "pass": true
+        },
+        {
+          "name": "replay2",
+          "pass": true
+        },
+        {
+          "name": "reset2",
+          "pass": true
+        },
+        {
+          "name": "reject2",
+          "pass": true
+        },
+        {
+          "name": "legacy3",
+          "pass": true
+        },
+        {
+          "name": "restore3",
+          "pass": true
+        },
+        {
+          "name": "replay3",
+          "pass": true
+        },
+        {
+          "name": "reset3",
+          "pass": true
+        },
+        {
+          "name": "reject3",
+          "pass": true
+        },
+        {
+          "name": "legacy4",
+          "pass": true
+        },
+        {
+          "name": "restore4",
+          "pass": true
+        },
+        {
+          "name": "replay4",
+          "pass": true
+        },
+        {
+          "name": "reset4",
+          "pass": true
+        },
+        {
+          "name": "reject4",
+          "pass": true
+        },
+        {
+          "name": "legacy5",
+          "pass": true
+        },
+        {
+          "name": "restore5",
+          "pass": true
+        },
+        {
+          "name": "replay5",
+          "pass": true
+        },
+        {
+          "name": "reset5",
+          "pass": true
+        },
+        {
+          "name": "reject5",
+          "pass": true
+        },
+        {
+          "name": "historical0",
+          "pass": true
+        },
+        {
+          "name": "historical1",
+          "pass": true
+        },
+        {
+          "name": "historical2",
+          "pass": true
+        },
+        {
+          "name": "historical3",
+          "pass": true
+        },
+        {
+          "name": "historical4",
+          "pass": true
+        },
+        {
+          "name": "historical5",
+          "pass": true
+        },
+        {
+          "name": "assemblyrestore",
+          "pass": true
+        },
+        {
+          "name": "assemblyreplay",
+          "pass": true
+        },
+        {
+          "name": "assemblyreset",
+          "pass": true
+        },
+        {
+          "name": "assemblyreject",
+          "pass": true
+        },
+        {
+          "name": "couponrestore",
+          "pass": true
+        },
+        {
+          "name": "couponreplay",
+          "pass": true
+        },
+        {
+          "name": "couponreset",
+          "pass": true
+        },
+        {
+          "name": "couponreject",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M13-01.json",
+        "evidence/M13-02.json"
+      ],
+      "changed": [
+        "iron.mjs",
+        "assembly.mjs",
+        "mechanics.mjs",
+        "regression.mjs"
+      ],
+      "finding": "qualified",
+      "summary": "44 checks across material and aggregate replay and historical map compatibility; callback implementation external."
     }
   ],
   "switches": [],
