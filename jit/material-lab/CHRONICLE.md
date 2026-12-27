@@ -136,3 +136,6 @@ Human screenshot at age 100 shows dense speckled laminate rather than steel. E04
 
 ## 2026-12-27T12:48:53.052Z — Unpublished Canopy metal phase candidate
 Reference study: https://polyhaven.com/a/rusty_metal_sheet ; https://www2.compute.dtu.dk/pubdb/edoc/imm6645.pdf ; https://jsabbott.artstation.com/blog/EKAZO/making-a-procedural-metal-material-blender-4-1 . Replaced tiled metal appearance with continuous metric procedural phase mask, correlated roughness/metalness/relief, and player-attached shadow-casting inspection lamp. [Candidate source](https://github.com/bonoj/bonoj.github.io/commit/e1c377e601b52ead58f1e07217076950ec3e0869). JS syntax and source readback passed. No GPU or visual acceptance. Mean oxide drives appearance coverage; spatial history not yet coupled. Branch only; do not promote before browser witness.
+
+## 2026-12-27T12:54:59.632Z — E05 partial visual acceptance
+Human mobile screenshots confirm live E05 and close-up rust/pitting quality; preserve that response. Bare metal rejected (corrugated fabrication relief), large structures rejected (incoherent corrosion distribution). Pale phase boundary also identified as a defect. Next: attenuate directional relief, separate optical scratch anisotropy from height, remove bright transition halo, add structural-scale corrosion modulation while retaining local pit/grit. No runtime changes.
