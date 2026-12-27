@@ -1,7 +1,7 @@
 {
-  "revision": 9,
+  "revision": 10,
   "adoptionRevision": 0,
-  "active": "E11",
+  "active": "E12",
   "tasks": [
     {
       "id": "E01",
@@ -89,19 +89,28 @@
     },
     {
       "id": "E11",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E10"
       ],
       "objective": "Shared exposure state drives correlated surface channels",
       "nextAction": "Reuse material lab metric high-frequency detail and validate visual quality"
+    },
+    {
+      "id": "E12",
+      "status": "ready",
+      "depends": [
+        "E11"
+      ],
+      "objective": "Reuse material lab reaction and metric PBR detail",
+      "nextAction": "Correct curved UV projection and separate unique exposure from repeated microstructure; visual review"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E11"
+      "next": "E12"
     }
   ],
   "requiredReads": [
@@ -110,12 +119,13 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e11.mjs",
+    "e12.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
     "microgeometry.mjs",
-    "surface-history.mjs"
+    "surface-history.mjs",
+    "lab-adapter.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -129,6 +139,7 @@
     "attempt-E08.json",
     "attempt-E09.json",
     "attempt-E10.json",
-    "attempt-E11.json"
+    "attempt-E11.json",
+    "attempt-E12.json"
   ]
 }
