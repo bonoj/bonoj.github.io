@@ -2,10 +2,40 @@
   "id": "M12a-01",
   "task": "M12a",
   "revision": 11,
-  "status": "staged",
+  "status": "passed",
   "started": "2026-12-27T09:52:45.380Z",
   "baseline": {
     "iron": "be4efe2c99f5cb90067834e77b2d62433d08cd32",
     "main": "5e428ab965f854f211aecfeba31b008adaf43196"
-  }
+  },
+  "ended": "2026-12-27T09:53:21.548Z",
+  "checks": [
+    {
+      "name": "shelterPopulated",
+      "pass": true
+    },
+    {
+      "name": "resetAllMaps",
+      "pass": true
+    },
+    {
+      "name": "roofSampler",
+      "pass": true
+    },
+    {
+      "name": "loadHandler",
+      "pass": true
+    },
+    {
+      "name": "syntax",
+      "pass": true
+    },
+    {
+      "name": "shelterRecomputed",
+      "pass": true
+    }
+  ],
+  "evidence": [
+    "evidence/M12a-01.json"
+  ]
 }
