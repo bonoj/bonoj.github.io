@@ -1,7 +1,7 @@
 {
-  "revision": 11,
+  "revision": 12,
   "adoptionRevision": 0,
-  "active": "E10",
+  "active": "E13",
   "tasks": [
     {
       "id": "E01",
@@ -104,13 +104,22 @@
       ],
       "objective": "Reuse material lab reaction and metric PBR detail",
       "nextAction": "Correct curved UV projection and separate unique exposure from repeated microstructure; visual review"
+    },
+    {
+      "id": "E13",
+      "status": "ready",
+      "depends": [
+        "E10"
+      ],
+      "objective": "UV independent filtered differential bump mapping",
+      "nextAction": "Compare relief toggle under moving light; inspect GPU and human acceptance"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E10"
+      "next": "E13"
     }
   ],
   "requiredReads": [
@@ -119,11 +128,12 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e10.mjs",
+    "e13.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
-    "microgeometry.mjs"
+    "microgeometry.mjs",
+    "surface-gradient.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -138,6 +148,7 @@
     "attempt-E09.json",
     "attempt-E10.json",
     "attempt-E11.json",
-    "attempt-E12.json"
+    "attempt-E12.json",
+    "attempt-E13.json"
   ]
 }
