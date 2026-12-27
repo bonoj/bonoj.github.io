@@ -7,3 +7,5 @@ Art is specification, not texture. Actual Three.js, no permanent menus or new im
 Frontier E10 restored; E11/E12 rejected.
 
 [E13 experimental surface gradient](e13.html) — E10 remains default until visual acceptance.
+
+[E14 analytic gradients](e14.html) — camera stability experiment.
