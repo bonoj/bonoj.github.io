@@ -8,13 +8,13 @@ export function materialStudy(T,scene){
  s.fragmentShader='varying vec3 vMatter; varying vec2 vFace;\nfloat band(float x,float w){return 1.-smoothstep(w,w+max(fwidth(x),.001),abs(x));}\n'+s.fragmentShader;
  const code=kind===3?`
  vec2 p=vFace; float row=floor(p.y*7.); float columns=2.+mod(row,3.); vec2 q=fract(vec2(p.x*columns+mod(row,2.)*.5,p.y*7.));
- float edge=min(min(q.x,1.-q.x),min(q.y,1.-q.y));float seam=1.-smoothstep(.012,.028,edge);float lip=band(edge-.038,.008);
+ float edge=min(min(q.x,1.-q.x),min(q.y,1.-q.y));float footprint=max(fwidth(p.x)*columns,fwidth(p.y)*7.);float detail=1.-smoothstep(.035,.22,footprint);float seam=(1.-smoothstep(.012,.028+footprint,edge))*detail;float lip=band(edge-.038,.008)*detail;
  float bolt=1.-smoothstep(.018,.035,length(vec2(min(abs(q.x-.075),abs(q.x-.925)),min(abs(q.y-.10),abs(q.y-.90)))));
- float panel=.83+.15*sin(row*2.4+floor(p.x*columns)*1.9+vMatter.z*.035);
+ bolt*=detail;float panel=.83+.15*sin(row*2.4+floor(p.x*columns)*1.9+vMatter.z*.035)*detail;
  float drain=smoothstep(.2,.9,1.-q.y)*pow(max(0.,cos(q.x*17.+row)),12.);
  float sediment=1.-smoothstep(0.,3.8,vMatter.y);
- float oxide=clamp(drain*.8+sediment*.5+seam*.32,0.,1.);
- float pit=pow(max(0.,sin(vMatter.x*49.+sin(vMatter.y*31.))*sin(vMatter.z*43.+vMatter.y*37.)),9.);
+ float oxide=clamp(drain*.8*detail+sediment*.5+seam*.32,0.,1.);
+ float pit=0.;
  diffuseColor.rgb*=panel*mix(vec3(1.),vec3(.19,.21,.22),seam);
  diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.64,.61,.55),lip*.45+bolt*.65);
  diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.24,.12,.065),oxide*.76+pit*.15);
@@ -22,7 +22,7 @@ export function materialStudy(T,scene){
  s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\n'+code);
  if(kind===3){
  s.fragmentShader=s.fragmentShader.replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=clamp(mix(.42,.99,oxide)+pit*.2,.2,1.);');
- s.fragmentShader=s.fragmentShader.replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\nfloat relief=lip*.018-seam*.025-pit*.012+bolt*.025;vec3 px=dFdx(vViewPosition),py=dFdy(vViewPosition);vec3 rx=cross(py,normal),ry=cross(normal,px);float det=dot(px,rx);normal=normalize(abs(det)*normal+sign(det)*(dFdx(relief)*rx+dFdy(relief)*ry));');
+
  }
  };m.customProgramCacheKey=()=> 'canopy-fabrication-'+kind;m.needsUpdate=true;}
  scene.traverse(o=>{if(!o.isMesh||!o.material?.isMeshStandardMaterial)return;const m=o.material;if(o.geometry.type==='PlaneGeometry'){m.vertexColors=false;finish(m,2);o.receiveShadow=true;}else if(o.isInstancedMesh){const c=m.color;finish(m,m.userData.family==='plating'?3:c.r>c.g*1.7?1:0);o.receiveShadow=true;o.castShadow=o.geometry.type==='BoxGeometry';}});
