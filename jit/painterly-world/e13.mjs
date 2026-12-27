@@ -21,8 +21,8 @@ else if(n.kind==='wedge'){let s=new T.Shape();s.absarc(0,0,n.r,n.a,n.b,false);s.
 else if(n.kind==='cylinder')g=new T.CylinderGeometry(w/2,w/2,h,32);
 else if(n.kind==='taper')g=new T.CylinderGeometry(n.tipRadius,w/2,h,12);
 else if(n.kind==='cone')g=new T.CylinderGeometry(w*.12,w/2,h,12);
-else {g=new T.IcosahedronGeometry(.5,2);g.scale(w,h,d);const rng=seeded(n.key),p=g.attributes.position;for(let i=0;i<p.count;i++){let f=.85+rng()*.3;p.setXYZ(i,p.getX(i)*f,p.getY(i)*f,p.getZ(i)*f)}g.computeVertexNormals()}
-g=refine(T,g,n);let base=material[n.surface.material]||pick();let mat=base.clone();mat.onBeforeCompile=base.onBeforeCompile;surfaceGradient(mat,n.surface.material||'stone',identity(n.key),sgControl);let o=mesh(g,...n.at,mat);const b=n.basis;o.quaternion.setFromRotationMatrix(new T.Matrix4().set(b[0],b[1],b[2],0,b[3],b[4],b[5],0,b[6],b[7],b[8],0,0,0,0,1));
+else {g=new T.IcosahedronGeometry(.5,2);g.scale(w,h,d);const rng=seeded(n.key),p=g.attributes.position;for(let i=0;i<p.count;i++){let f=.85+.15*(1+noise(p.getX(i)*7,p.getY(i)*7,p.getZ(i)*7,identity(n.key)));p.setXYZ(i,p.getX(i)*f,p.getY(i)*f,p.getZ(i)*f)}g.computeVertexNormals()}
+if(n.kind!=='box')g=refine(T,g,n);let base=material[n.surface.material]||pick();let mat=base.clone();mat.onBeforeCompile=base.onBeforeCompile;surfaceGradient(mat,n.surface.material||'stone',identity(n.key),sgControl);let o=mesh(g,...n.at,mat);const b=n.basis;o.quaternion.setFromRotationMatrix(new T.Matrix4().set(b[0],b[1],b[2],0,b[3],b[4],b[5],0,b[6],b[7],b[8],0,0,0,0,1));
 }
 for(let j=0;j<8;j++)for(let i=0;i<20;i++){let x=(i-9.5)*.78+(j%2)*.15,z=(j-3.5)*.82;box(.76,.18,.80,x,-.10,z)}
 for(let i=0;i<45;i++){let side=rand()<.5?-1:1,x=side*(2.5+rand()*1.1),z=(rand()-.5)*3;let o=mesh(new T.DodecahedronGeometry(.08+rand()*.18,0),x,.08,z);o.scale.set(1.3,.6,1);o.rotation.set(rand(),rand()*6,rand());}
