@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M12-review: human review of [M11 audit](AUDIT.md). Original prototype program complete; consolidation proposed, not authorized. Browser visual acceptance remains outstanding.
+M12b: browser visual witness and performance baseline. [Consolidation](CONSOLIDATION.md) approved; M12a repairs [verified](evidence/M12a-01.json).
