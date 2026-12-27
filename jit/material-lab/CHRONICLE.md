@@ -121,3 +121,6 @@ Human rejects finite plate appearance as well as curved diagnostic; M04 machined
 
 ## 2026-12-27T12:11:59.835Z — Integrated Last Canopy proving ground
 Human requests all five material families in existing scene, free navigation and variable viewing distance. [Canopy lab](canopy.html), [provenance and limitations](evidence/M15c-05.json). Original scene and Abyss unchanged. Imported Strand sources verbatim; metal metric stochastic sampling prototype. Ecology paused, camera distance adjustable. GPU and visual witness pending.
+
+## 2026-12-27T12:37:26.134Z — Canopy E02 lighting baseline
+Human E01 screenshot confirms scene runtime, rejects material appearance. E02 lowers ambient/fill, neutralizes sun, reduces fog and adds adjustable azimuth, elevation, exposure and reflection intensity. [Source](https://github.com/bonoj/bonoj.github.io/commit/172ef7e74002fc02522622f8c92494777446b7cb). Material algorithms unchanged for controlled comparison. Browser visual acceptance pending.
