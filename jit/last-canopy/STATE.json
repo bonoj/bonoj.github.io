@@ -1,7 +1,7 @@
 {
-  "revision": 16,
+  "revision": 17,
   "adoptionRevision": 0,
-  "active": "E18",
+  "active": "E19",
   "tasks": [
     {
       "id": "E02",
@@ -115,9 +115,16 @@
     },
     {
       "id": "E18",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E17"
+      ]
+    },
+    {
+      "id": "E19",
+      "status": "ready",
+      "depends": [
+        "E18"
       ]
     }
   ],
@@ -125,7 +132,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E18"
+      "next": "E19"
     }
   ],
   "requiredReads": [
@@ -673,6 +680,37 @@
       ],
       "finding": "qualified",
       "summary": "23 beliefs, two authored interpretations conditional on post-loss assignment, four visible markers after 300 cycles. Interpretations and work are separate from causal journal; no material resource cost; browser unverified. E18 examine encounter between traditions and changing beliefs with provenance, rather than expand administration."
+    },
+    {
+      "task": "E18",
+      "revision": 16,
+      "trigger": "arrow",
+      "started": "2026-12-27T02:18:11.812Z",
+      "ended": "2026-12-27T02:18:11.812Z",
+      "evidence": [
+        "evidence/E18.json"
+      ],
+      "changed": [
+        "traditions.mjs",
+        "index.html",
+        "evidence/E18.json"
+      ],
+      "checks": [
+        {
+          "name": "replay",
+          "pass": true
+        },
+        {
+          "name": "local",
+          "pass": true
+        },
+        {
+          "name": "fixture",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "No cross-tradition encounters or revisions in 300 cycles; controlled contradiction fixture passes. Locality check vacuous for natural run. E19 investigate endogenous excursions driven by unmet needs and spatial exchange, without forcing cultural contact. Browser unverified."
     }
   ],
   "switches": []
