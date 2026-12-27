@@ -1,7 +1,7 @@
 {
-  "revision": 14,
+  "revision": 15,
   "adoptionRevision": 0,
-  "active": "E15",
+  "active": "E16",
   "tasks": [
     {
       "id": "E01",
@@ -125,19 +125,28 @@
     },
     {
       "id": "E15",
-      "status": "ready",
+      "status": "rejected",
       "depends": [
         "E14"
       ],
       "objective": "Distinct component morphology preserving contact planes",
       "nextAction": "Review stone individuality and extend morphology to fabrication-specific components"
+    },
+    {
+      "id": "E16",
+      "status": "ready",
+      "depends": [
+        "E14"
+      ],
+      "objective": "Dressed masonry with recessed physical joints",
+      "nextAction": "Review joints under moving light; generalize contact profiles"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E15"
+      "next": "E16"
     }
   ],
   "requiredReads": [
@@ -146,13 +155,14 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e15.mjs",
+    "e16.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
     "microgeometry.mjs",
     "surface-gradient-v2.mjs",
-    "component-morphology.mjs"
+    "component-morphology.mjs",
+    "masonry.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -170,6 +180,7 @@
     "attempt-E12.json",
     "attempt-E13.json",
     "attempt-E14.json",
-    "attempt-E15.json"
+    "attempt-E15.json",
+    "attempt-E16.json"
   ]
 }
