@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M12b: browser visual witness and performance baseline. [Consolidation](CONSOLIDATION.md) approved; M12a repairs [verified](evidence/M12a-01.json).
+M13: reusable material descriptors, snapshots/replay and regression runner. [Consolidation](CONSOLIDATION.md) includes M14 hydraulic geometry experiment. [Browser witness](evidence/M12b-01.json) captured; visual acceptance remains gate before M15.
