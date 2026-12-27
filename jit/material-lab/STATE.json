@@ -1,7 +1,7 @@
 {
-  "revision": 14,
+  "revision": 15,
   "adoptionRevision": 0,
-  "active": "M14",
+  "active": "M15",
   "tasks": [
     {
       "id": "M02b",
@@ -129,18 +129,26 @@
     },
     {
       "id": "M14",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M13"
       ],
       "objective": "Separate finite hydraulic geometry from periodic material coordinates; controlled four-specimen hydraulic experiment, conservative transport and units."
+    },
+    {
+      "id": "M15",
+      "status": "ready",
+      "depends": [
+        "M14"
+      ],
+      "objective": "Integrate one structural material-bearing specimen into original Last Canopy geometry, preserve existing architecture and visual baseline."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M14"
+      "next": "M15"
     }
   ],
   "requiredReads": [
@@ -956,6 +964,43 @@
       ],
       "finding": "qualified",
       "summary": "44 checks across material and aggregate replay and historical map compatibility; callback implementation external."
+    },
+    {
+      "task": "M14",
+      "revision": 14,
+      "trigger": "review",
+      "started": "2026-12-27T10:17:46.581Z",
+      "ended": "2026-12-27T10:44:19.178Z",
+      "checks": [
+        {
+          "name": "human visual acceptance of hydraulic laboratory",
+          "pass": true
+        },
+        {
+          "name": "long horizon conservation",
+          "pass": true
+        },
+        {
+          "name": "long horizon nonnegative depth",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M14-01.json",
+        "evidence/M14-02.json",
+        "evidence/M14-03.json",
+        "evidence/M14-04.json",
+        "evidence/M14-05.json",
+        "evidence/M14-06.json",
+        "evidence/M14-visual.json"
+      ],
+      "changed": [
+        "hydrology.mjs",
+        "inertial.mjs",
+        "hydraulic.html"
+      ],
+      "finding": "qualified",
+      "summary": "Finite hydraulic substrate comparison accepted by human; numerical conservation verified, calibration and convergence remain limited."
     }
   ],
   "switches": [],
