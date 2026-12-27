@@ -112,3 +112,6 @@ Explicit metric control areas and adjacency, conservative donor-limited transpor
 
 ## 2026-12-27T12:01:22.503Z — M15c.2b graph reaction
 Extracted original oxide increment and coupled it to graph water transport and neighbor reaction. [Curved diagnostic](curved.html), [evidence](evidence/M15c-04.json). Five runtime checks passed; browser and PBR parity pending.
+
+## 2026-12-27T12:05:15.636Z — M15c.2b visual review
+Human browser screenshot at age 100 confirms diagnostic renders, but shows flat gray metal, blurry orange oxide and barely perceptible connected/disconnected contrast. Not material acceptance. Correct course: reuse existing calibrated PBR and metric microstructure on graph state, expose quantitative seam flux/wetness separately, validate under moving light before further topology expansion. No runtime change in this review.
