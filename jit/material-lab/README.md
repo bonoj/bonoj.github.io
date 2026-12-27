@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M15b.6: coherent steel portal, inherited PBR and projected geometric shelter. [Portal](portal.html) · [Evidence](evidence/M15-07.json) · [Consolidation](CONSOLIDATION.md). Next: browser witness and visual acceptance; M15 remains active.
+M15c.1: [spatial material architecture](SPATIAL.md). M15b visual acceptance rejected; finite metric plate comparison next. M15 remains active.
