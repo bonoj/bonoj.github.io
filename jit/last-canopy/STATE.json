@@ -1,7 +1,7 @@
 {
-  "revision": 10,
+  "revision": 11,
   "adoptionRevision": 0,
-  "active": "E12",
+  "active": "E13",
   "tasks": [
     {
       "id": "E02",
@@ -73,9 +73,16 @@
     },
     {
       "id": "E12",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E11"
+      ]
+    },
+    {
+      "id": "E13",
+      "status": "ready",
+      "depends": [
+        "E12"
       ]
     }
   ],
@@ -83,7 +90,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E12"
+      "next": "E13"
     }
   ],
   "requiredReads": [
@@ -449,6 +456,37 @@
       ],
       "finding": "qualified",
       "summary": "Ten spatial occurrences and 18 direct memories ingested by actual Mythogenesis journal interpreter, experimental adapter commit 1eafeee5d6de831957a5a2b0bd35062faf7ad038. Migration packets denote assignment, not arrival. No cultural feedback yet; separate minimal state, not facade integration. Browser and native ESM unverified."
+    },
+    {
+      "task": "E12",
+      "revision": 10,
+      "trigger": "arrow",
+      "started": "2026-12-27T01:11:15.961Z",
+      "ended": "2026-12-27T01:11:15.961Z",
+      "evidence": [
+        "evidence/E12.json"
+      ],
+      "changed": [
+        "culture.mjs",
+        "ecology.mjs",
+        "index.html"
+      ],
+      "checks": [
+        {
+          "name": "replay",
+          "pass": true
+        },
+        {
+          "name": "local transmission",
+          "pass": true
+        },
+        {
+          "name": "readback",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "9 direct witnesses and 14 attributed reports reach 23 of 27 by tick 120. Matched feedback trial did not alter sampled exile trajectories; no causal behavioral effect established. Local prototype not journal-backed; browser unverified."
     }
   ],
   "switches": []
