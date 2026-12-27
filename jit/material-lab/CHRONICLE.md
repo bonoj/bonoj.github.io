@@ -70,3 +70,6 @@ Named descriptors, material and aggregate snapshots, deterministic replay, persi
 
 ## 2026-12-27T10:22:37.274Z — M14c wetting mobility
 [Evidence](evidence/M14-04.json): depth-dependent mobility reduces slope/network discharge sensitivity across 16/32/48 grids, conserves volume and maintains nonnegative depth. Accepted phenomenological 0.1mm reference depth; not calibrated. M14 active; inertial comparison next. [Source](https://github.com/bonoj/bonoj.github.io/commit/a35111274197e8fa0a6818ee9f2a3b3bfb5004d6).
+
+## 2026-12-27T10:30:39.083Z — M14d local inertial comparator
+[Evidence](evidence/M14-05.json): eight fixtures conserve water and retain nonnegative depth, momentum and reset verified. No outlet reached after 2 seconds; wetting fronts substantially more localized than diffusion. Solver selector added. Visual witness and longer horizon comparison pending.
