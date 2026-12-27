@@ -1,7 +1,7 @@
 {
-  "revision": 11,
+  "revision": 12,
   "adoptionRevision": 0,
-  "active": "M12a",
+  "active": "M12b",
   "tasks": [
     {
       "id": "M02b",
@@ -105,18 +105,26 @@
     },
     {
       "id": "M12a",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M12-review"
       ],
       "objective": "Repair reset, roof sampling and load readout; test integration."
+    },
+    {
+      "id": "M12b",
+      "status": "ready",
+      "depends": [
+        "M12a"
+      ],
+      "objective": "Establish browser visual witness and performance baseline; preserve shared exposure semantics."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M12a"
+      "next": "M12b"
     }
   ],
   "requiredReads": [
@@ -659,6 +667,48 @@
       ],
       "finding": "confirmed",
       "summary": "Human approved proposed consolidation."
+    },
+    {
+      "task": "M12a",
+      "revision": 11,
+      "trigger": "directive",
+      "started": "2026-12-27T09:52:45.380Z",
+      "ended": "2026-12-27T09:53:21.548Z",
+      "checks": [
+        {
+          "name": "shelterPopulated",
+          "pass": true
+        },
+        {
+          "name": "resetAllMaps",
+          "pass": true
+        },
+        {
+          "name": "roofSampler",
+          "pass": true
+        },
+        {
+          "name": "loadHandler",
+          "pass": true
+        },
+        {
+          "name": "syntax",
+          "pass": true
+        },
+        {
+          "name": "shelterRecomputed",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M12a-01.json"
+      ],
+      "changed": [
+        "iron.mjs",
+        "main.mjs"
+      ],
+      "finding": "qualified",
+      "summary": "Reset diagnostic state repaired; roof sampling and load handler source checks pass. Browser witness pending."
     }
   ],
   "switches": [],
