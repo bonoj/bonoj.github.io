@@ -1,0 +1,8 @@
+import {createMaterial} from '../material-lab/iron.mjs';
+// Shared laboratory reaction and PBR map generation. Local metric appearance tile,
+// not unique spatial history. Each exposure bucket has a bounded cached texture set.
+const cache=new Map();
+export function labMaps(h){let bucket=Math.round(h.age*h.wetness*8),seed=Math.floor(h.seed*4),key=bucket+':'+seed;if(!cache.has(key)){let m=createMaterial({width:256,height:256,fabrication:'machined',corrosion:true,domain:{width:.128,height:.128,seed}});for(let i=0;i<bucket*30;i++)m.step(.85,.15);cache.set(key,m.maps())}return cache.get(key)}
+const textures=new Map();
+export function labMaterial(T,h){let maps=labMaps(h);if(!textures.has(maps)){let out={};for(let name of ['Albedo','Normal','Roughness','Metallic']){let t=new T.DataTexture(maps.out[name],256,256,T.RGBAFormat);t.wrapS=t.wrapT=T.RepeatWrapping;t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter;t.generateMipmaps=true;t.colorSpace=name==='Albedo'?T.SRGBColorSpace:T.NoColorSpace;t.needsUpdate=true;out[name]=t}textures.set(maps,out)}let t=textures.get(maps);let m=new T.MeshStandardMaterial({map:t.Albedo,normalMap:t.Normal,roughnessMap:t.Roughness,metalnessMap:t.Metallic,roughness:1,metalness:1});m.normalScale.set(.7,.7);return m}
+export function metricUV(T,g){let p=g.attributes.position,n=g.attributes.normal,uv=[];for(let i=0;i<p.count;i++){let x=p.getX(i),y=p.getY(i),z=p.getZ(i),a=Math.abs(n.getX(i)),b=Math.abs(n.getY(i)),c=Math.abs(n.getZ(i));uv.push(...(a>=b&&a>=c?[z/.128,y/.128]:b>=c?[x/.128,z/.128]:[x/.128,y/.128]))}g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));return g}
