@@ -19,3 +19,6 @@ The human requested a clean README and proper Chronicle. The model recovered the
 
 ## 2026-12-27T08:59:10.926Z — M03 integration
 Selectable fitted pristine albedo, unchanged rust component, shared exposure history. [Source](https://github.com/bonoj/bonoj.github.io/commit/e0680a0c0931892330959f1e0cb17bd81fd10e1c); [reference fit](evidence/M03-reference-01.json); [regressions](evidence/M03-integration-02.json). Eight checks passed. Transformed JS execution, not browser witness. Advance via pinned advance() to M04; no image generated. Native durable adapter still outstanding.
+
+## 2026-12-27T09:03:48.729Z — M04 fabrication
+Rolled baseline retained; cast and machined fabrication initialize distinct periodic grain/defect fields and roughness. [Source](https://github.com/bonoj/bonoj.github.io/commit/0b9f34a9ba03797aee0729191090fefb8f61a854); [comparison](evidence/M04-01.json). Seven checks passed. Mean oxide after 100 matched steps: rolled .2651, cast .2841, machined .3757. These are model outcomes, not empirical corrosion rankings. Transformed JS execution; visual witness pending. Pinned advance() transitions to M05. No image generated.
