@@ -105,3 +105,9 @@ Browser wiring and local private module import; private bundle a3fd309e4b4762dd0
 ## 2026-12-27T02:00:27.694Z — E16b correction
 
 Human authorized standalone journal distribution. Removed file picker and manual startup. [Evidence](evidence/E16b.json). E17 redirected to divergent cultural interpretation and material expression, not onboarding. Browser unverified.
+
+## 2026-12-27T02:02:41.007Z — E17
+
+23 beliefs, two authored interpretations conditional on post-loss assignment, four visible markers after 300 cycles. Interpretations and work are separate from causal journal; no material resource cost; browser unverified. E18 examine encounter between traditions and changing beliefs with provenance, rather than expand administration.
+
+[Evidence](evidence/E17.json). Durable attempt adapter absent.
