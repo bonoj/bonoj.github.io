@@ -31,3 +31,6 @@ Periodic water flux, prescribed shelter and terrain, evaporation, residual corro
 
 ## 2026-12-27T09:23:00.841Z — M06 correction
 Human observed an uncorroded spiral on sphere. Removed arbitrary diagonal shelter and prescribed terrain; bare specimen has no occluders. Pooling derives from evolving periodic microrelief. Fixed missing writes to Loss, Water and Shelter diagnostic maps. [Source](https://github.com/bonoj/bonoj.github.io/commit/ab5a0bcd96a67fae00090c626a72bae7d768dfc4); [evidence](evidence/M06-correction-02.json). Nine checks passed, all cells wet and oxidizing in fixture. World-space gravity and actual occlusion remain assembly work. M07 unchanged; no advancement.
+
+## 2026-12-27T09:26:32.116Z — M07 copper
+Second substance uses shared fabrication and exposure with illustrative distinct reaction and loss coefficients, copper-colored substrate and green patina. [Source](https://github.com/bonoj/bonoj.github.io/commit/6e9c2d318214478aa5bd502e34dbcfd94f8e7f62); [evidence](evidence/M07-01.json). Eight checks passed; iron preserved byte-for-byte in fixture. No empirical chemical calibration or browser witness. Pinned advance() transitions to M08. No image generated.
