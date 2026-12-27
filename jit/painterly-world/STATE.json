@@ -1,7 +1,7 @@
 {
-  "revision": 15,
+  "revision": 16,
   "adoptionRevision": 0,
-  "active": "E16",
+  "active": "E17",
   "tasks": [
     {
       "id": "E01",
@@ -134,19 +134,28 @@
     },
     {
       "id": "E16",
-      "status": "ready",
+      "status": "rejected",
       "depends": [
         "E14"
       ],
       "objective": "Dressed masonry with recessed physical joints",
       "nextAction": "Review joints under moving light; generalize contact profiles"
+    },
+    {
+      "id": "E17",
+      "status": "ready",
+      "depends": [
+        "E14"
+      ],
+      "objective": "General solid operators and independent geometry validation",
+      "nextAction": "Build topology and mesh audit suite, extend operators to arbitrary convex solids and nonarchitectural assemblies; avoid human specimen QA"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E16"
+      "next": "E17"
     }
   ],
   "requiredReads": [
@@ -155,14 +164,15 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e16.mjs",
+    "e17.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
     "microgeometry.mjs",
     "surface-gradient-v2.mjs",
     "component-morphology.mjs",
-    "masonry.mjs"
+    "masonry.mjs",
+    "solid-operators.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -181,6 +191,7 @@
     "attempt-E13.json",
     "attempt-E14.json",
     "attempt-E15.json",
-    "attempt-E16.json"
+    "attempt-E16.json",
+    "attempt-E17.json"
   ]
 }
