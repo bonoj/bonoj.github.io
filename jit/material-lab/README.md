@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M13: reusable material descriptors, snapshots/replay and regression runner. [Consolidation](CONSOLIDATION.md) includes M14 hydraulic geometry experiment. [Browser witness](evidence/M12b-01.json) captured; visual acceptance remains gate before M15.
+M14: finite geometry and hydraulic substrate experiment. [Consolidation](CONSOLIDATION.md). M13 [evidence](evidence/M13-02.json).
