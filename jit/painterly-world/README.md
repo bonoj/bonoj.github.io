@@ -15,3 +15,5 @@ Frontier E10 restored; E11/E12 rejected.
 [E16 dressed masonry](e16.html) — recessed interfaces, restrained palette.
 
 [E18 topology audit](e18.html) — runtime meshReports witness.
+
+[E19 solid topology repair](e19.html) · [reproducible fixture](box-audit-fixture.mjs).
