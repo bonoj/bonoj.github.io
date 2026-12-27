@@ -1,7 +1,7 @@
 {
-  "revision": 4,
+  "revision": 5,
   "adoptionRevision": 0,
-  "active": "M07",
+  "active": "M08",
   "tasks": [
     {
       "id": "M02b",
@@ -49,18 +49,26 @@
     },
     {
       "id": "M07",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M06"
       ],
       "objective": "Introduce copper as second substance; separate substance properties from shared fabrication and exposure processes."
+    },
+    {
+      "id": "M08",
+      "status": "ready",
+      "depends": [
+        "M07"
+      ],
+      "objective": "Assemble physical material-bearing parts; derive shelter and runoff from geometry, not texture-space patterns."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M07"
+      "next": "M08"
     }
   ],
   "requiredReads": [
@@ -274,6 +282,57 @@
       ],
       "finding": "qualified",
       "summary": "Periodic water transport with shelter and evaporation passes budget and exposure checks; prescribed terrain and uncalibrated hydraulics."
+    },
+    {
+      "task": "M07",
+      "revision": 4,
+      "trigger": "arrow",
+      "started": "2026-12-27T09:25:46.217Z",
+      "ended": "2026-12-27T09:26:32.116Z",
+      "checks": [
+        {
+          "name": "distinctPristine",
+          "pass": true
+        },
+        {
+          "name": "sameFabrication",
+          "pass": true
+        },
+        {
+          "name": "ironPreserved",
+          "pass": true
+        },
+        {
+          "name": "distinctOxide",
+          "pass": true
+        },
+        {
+          "name": "distinctLoss",
+          "pass": true
+        },
+        {
+          "name": "patina",
+          "pass": true
+        },
+        {
+          "name": "reset",
+          "pass": true
+        },
+        {
+          "name": "wrap",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M07-01.json"
+      ],
+      "changed": [
+        "iron.mjs",
+        "main.mjs",
+        "index.html"
+      ],
+      "finding": "qualified",
+      "summary": "Copper shares fabrication and spatial exposure, distinct illustrative patina and loss coefficients; iron preserved."
     }
   ],
   "switches": [],
