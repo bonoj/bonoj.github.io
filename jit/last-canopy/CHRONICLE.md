@@ -117,3 +117,9 @@ Human authorized standalone journal distribution. Removed file picker and manual
 No cross-tradition encounters or revisions in 300 cycles; controlled contradiction fixture passes. Locality check vacuous for natural run. E19 investigate endogenous excursions driven by unmet needs and spatial exchange, without forcing cultural contact. Browser unverified.
 
 [Evidence](evidence/E18.json). Durable attempt adapter absent.
+
+## 2026-12-27T02:24:36.329Z — E19
+
+306 departures, 163 gathers, 34 directed cultural encounter records vs zero control, no revisions. Authored hunger and energy extraction; post-step movement not journaled and exposure/settlement flags can lag. Browser unverified. E20 reconcile journey lifecycle and actual exposure, then inspect encounter narratives.
+
+[Evidence](evidence/E19.json). Durable attempt adapter absent.
