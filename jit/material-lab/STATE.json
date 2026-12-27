@@ -1,7 +1,7 @@
 {
-  "revision": 3,
+  "revision": 4,
   "adoptionRevision": 0,
-  "active": "M06",
+  "active": "M07",
   "tasks": [
     {
       "id": "M02b",
@@ -41,18 +41,26 @@
     },
     {
       "id": "M06",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M05"
       ],
       "objective": "Spatial exposure: periodic water flow, shelter and pooling influence local corrosion."
+    },
+    {
+      "id": "M07",
+      "status": "ready",
+      "depends": [
+        "M06"
+      ],
+      "objective": "Introduce copper as second substance; separate substance properties from shared fabrication and exposure processes."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M06"
+      "next": "M07"
     }
   ],
   "requiredReads": [
@@ -215,6 +223,57 @@
       ],
       "finding": "qualified",
       "summary": "Separate normalized loss field modifies surface relief, legacy specimens preserved; not mass conserving or calibrated."
+    },
+    {
+      "task": "M06",
+      "revision": 3,
+      "trigger": "arrow",
+      "started": "2026-12-27T09:12:21.275Z",
+      "ended": "2026-12-27T09:18:35.958Z",
+      "checks": [
+        {
+          "name": "budget",
+          "pass": true
+        },
+        {
+          "name": "nonnegative",
+          "pass": true
+        },
+        {
+          "name": "shelter",
+          "pass": true
+        },
+        {
+          "name": "pooling",
+          "pass": true
+        },
+        {
+          "name": "drain",
+          "pass": true
+        },
+        {
+          "name": "residualCorrosion",
+          "pass": true
+        },
+        {
+          "name": "reset",
+          "pass": true
+        },
+        {
+          "name": "wrap",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M06-01.json"
+      ],
+      "changed": [
+        "iron.mjs",
+        "main.mjs",
+        "index.html"
+      ],
+      "finding": "qualified",
+      "summary": "Periodic water transport with shelter and evaporation passes budget and exposure checks; prescribed terrain and uncalibrated hydraulics."
     }
   ],
   "switches": [],
