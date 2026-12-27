@@ -55,3 +55,6 @@ Human approved audit proposal. [Program](CONSOLIDATION.md); M12a active.
 
 ## 2026-12-27T09:53:21.548Z — M12a integration repairs
 Cleared stale shelter/terrain on reset, matched roof sampler settings to substrate, wired load input readout. [Source](https://github.com/bonoj/bonoj.github.io/commit/99fca980f0be77ae0c3237735959e806b008fce5); [evidence](evidence/M12a-01.json). Six checks passed; browser witness remains M12b. Pinned advance() applied.
+
+## 2026-12-27T10:05:22.967Z — Hydraulic geometry experiment approved
+Human proposed separating visually flat terrain from hydraulic substrate, recalling earlier Hermeticon/Abyss water experiments. Four controlled specimens added to [M14](CONSOLIDATION.md); existing frontier M12b unchanged.
