@@ -1,7 +1,7 @@
 {
-  "revision": 10,
+  "revision": 11,
   "adoptionRevision": 0,
-  "active": "E12",
+  "active": "E10",
   "tasks": [
     {
       "id": "E01",
@@ -80,16 +80,16 @@
     },
     {
       "id": "E10",
-      "status": "qualified",
+      "status": "ready",
       "depends": [
         "E09"
       ],
       "objective": "Deterministic metric microgeometry",
-      "nextAction": "Correlate surface shading and geometry; add fabrication and exposure state across domains"
+      "nextAction": "E13 independent surface-gradient shader experiment, preserve E10 geometry and base colors"
     },
     {
       "id": "E11",
-      "status": "qualified",
+      "status": "rejected",
       "depends": [
         "E10"
       ],
@@ -98,7 +98,7 @@
     },
     {
       "id": "E12",
-      "status": "ready",
+      "status": "rejected",
       "depends": [
         "E11"
       ],
@@ -110,7 +110,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E12"
+      "next": "E10"
     }
   ],
   "requiredReads": [
@@ -119,13 +119,11 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e12.mjs",
+    "e10.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
-    "microgeometry.mjs",
-    "surface-history.mjs",
-    "lab-adapter.mjs"
+    "microgeometry.mjs"
   ],
   "receipts": [],
   "switches": [],
