@@ -95,3 +95,9 @@ Mythogenesis spatial-ingest commit c5804c4cfda897480f7c95be3ff77d8bdb1e36dc impo
 510 choices, 88 single option, zero changed relative to nearest, minimum winning margin 2.592. Reusable injected runner persisted. Transformed V8 only. E16 integrate journal-backed runtime in browser using public-safe pinned dependency distribution and expose local history; verify actual wiring.
 
 [Evidence](evidence/E15.json). Durable attempt adapter absent.
+
+## 2026-12-27T01:35:58.069Z — E16
+
+Browser wiring and local private module import; private bundle a3fd309e4b4762dd0da4146f20befe496c4cba09. Headless bridge reproduces 510 decisions, history and replay. Browser execution unverified. E17 improve local module onboarding and journal export, then investigate actual cultural interpretation.
+
+[Evidence](evidence/E16.json). Durable attempt adapter absent.
