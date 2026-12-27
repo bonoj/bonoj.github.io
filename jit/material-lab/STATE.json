@@ -1,7 +1,7 @@
 {
-  "revision": 5,
+  "revision": 6,
   "adoptionRevision": 0,
-  "active": "M08",
+  "active": "M08b",
   "tasks": [
     {
       "id": "M02b",
@@ -57,18 +57,26 @@
     },
     {
       "id": "M08",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M07"
       ],
       "objective": "Assemble physical material-bearing parts; derive shelter and runoff from geometry, not texture-space patterns."
+    },
+    {
+      "id": "M08b",
+      "status": "ready",
+      "depends": [
+        "M08"
+      ],
+      "objective": "Complete assembly coupling: independently weathering roof, geometry-derived gravity runoff and edge discharge before biology."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M08"
+      "next": "M08b"
     }
   ],
   "requiredReads": [
@@ -333,6 +341,66 @@
       ],
       "finding": "qualified",
       "summary": "Copper shares fabrication and spatial exposure, distinct illustrative patina and loss coefficients; iron preserved."
+    },
+    {
+      "task": "M08",
+      "revision": 5,
+      "trigger": "arrow",
+      "started": "2026-12-27T09:29:08.309Z",
+      "ended": "2026-12-27T09:29:58.627Z",
+      "checks": [
+        {
+          "name": "centerBlocked",
+          "pass": true
+        },
+        {
+          "name": "edgeOpen",
+          "pass": true
+        },
+        {
+          "name": "removedRoof",
+          "pass": true
+        },
+        {
+          "name": "belowSurface",
+          "pass": true
+        },
+        {
+          "name": "coveredDrier",
+          "pass": true
+        },
+        {
+          "name": "coveredCorrodesLess",
+          "pass": true
+        },
+        {
+          "name": "budget",
+          "pass": true
+        },
+        {
+          "name": "unobstructed",
+          "pass": true
+        },
+        {
+          "name": "edgeOpenBothAxes",
+          "pass": true
+        },
+        {
+          "name": "reset",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M08-01.json"
+      ],
+      "changed": [
+        "assembly.mjs",
+        "iron.mjs",
+        "main.mjs",
+        "index.html"
+      ],
+      "finding": "qualified",
+      "summary": "Geometric shelter fixture passes; runoff and independent roof weathering still outstanding."
     }
   ],
   "switches": [],
