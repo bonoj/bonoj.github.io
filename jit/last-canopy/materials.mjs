@@ -1,13 +1,23 @@
-// World-space material variation, independent of simulation and instance UV scale.
+// Fabrication-aware surfaces. No repeating bitmap or stochastic grain.
 export function materialStudy(T,scene){
  const seen=new Set();
- function finish(m,kind){if(seen.has(m))return;seen.add(m);m.map=null;m.bumpMap=null;m.color.setHex(kind===0?0xbab5aa:kind===1?0x812331:0xb79b7d);m.roughness=kind===0?.68:kind===1?.79:.96;m.metalness=kind===0?.24:0;
+ function finish(m,kind){if(seen.has(m))return;seen.add(m);m.map=null;m.bumpMap=null;m.color.setHex(kind===0?0x777b7d:kind===1?0x70202e:kind===2?0x9e7753:0xb6b0a4);m.roughness=kind===0?.52:kind===1?.76:kind===2?.98:.69;m.metalness=kind===0?.45:kind===3?.23:0;
  m.onBeforeCompile=s=>{
- s.vertexShader='varying vec3 vMatter;\n'+s.vertexShader;
- s.vertexShader=s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvec4 matterPosition=vec4(transformed,1.0);\n#ifdef USE_INSTANCING\nmatterPosition=instanceMatrix*matterPosition;\n#endif\nvMatter=(modelMatrix*matterPosition).xyz;');
- s.fragmentShader='varying vec3 vMatter;\nfloat mh(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}\nfloat mn(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(mix(mh(i),mh(i+vec3(1,0,0)),f.x),mix(mh(i+vec3(0,1,0)),mh(i+vec3(1,1,0)),f.x),f.y),mix(mix(mh(i+vec3(0,0,1)),mh(i+vec3(1,0,1)),f.x),mix(mh(i+vec3(0,1,1)),mh(i+vec3(1,1,1)),f.x),f.y),f.z);}\n'+s.fragmentShader;
- const code=kind===0?'float pat=mn(vMatter*.6);float grit=mn(vMatter*22.);float streak=mn(vMatter*vec3(3.,.18,3.));float rust=smoothstep(.48,.76,pat*.65+streak*.35);diffuseColor.rgb*=mix(vec3(.55,.62,.67),vec3(1.1,.48,.22),rust)*(.65+grit*.65);':kind===1?'float fiber=mn(vMatter*vec3(26.,9.,26.));float patch=mn(vMatter*2.);diffuseColor.rgb*=mix(vec3(.24,.12,.18),vec3(1.65,.85,.73),smoothstep(.25,.8,fiber*.65+patch*.35));':'float grain=mn(vMatter*35.);float dune=mn(vMatter*.7);diffuseColor.rgb*=mix(vec3(.65,.43,.37),vec3(1.35,1.12,.85),dune)*(.65+grain*.7);';
+ s.vertexShader='varying vec3 vMatter; varying vec2 vFace;\n'+s.vertexShader;
+ s.vertexShader=s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvFace=uv; vec4 matterPosition=vec4(transformed,1.0);\n#ifdef USE_INSTANCING\nmatterPosition=instanceMatrix*matterPosition;\n#endif\nvMatter=(modelMatrix*matterPosition).xyz;');
+ s.fragmentShader='varying vec3 vMatter; varying vec2 vFace;\nfloat band(float x,float w){return 1.-smoothstep(w,w+max(fwidth(x),.001),abs(x));}\n'+s.fragmentShader;
+ const code=kind===3?`
+ vec2 p=vFace; float row=floor(p.y*7.); float columns=2.+mod(row,3.); vec2 q=fract(vec2(p.x*columns+mod(row,2.)*.5,p.y*7.));
+ float edge=min(min(q.x,1.-q.x),min(q.y,1.-q.y));float seam=1.-smoothstep(.012,.028,edge);float lip=band(edge-.038,.008);
+ float bolt=1.-smoothstep(.018,.035,length(vec2(min(abs(q.x-.075),abs(q.x-.925)),min(abs(q.y-.10),abs(q.y-.90)))));
+ float panel=.83+.15*sin(row*2.4+floor(p.x*columns)*1.9+vMatter.z*.035);
+ float drain=smoothstep(.2,.9,1.-q.y)*pow(max(0.,cos(q.x*17.+row)),12.);
+ float sediment=1.-smoothstep(0.,3.8,vMatter.y);
+ diffuseColor.rgb*=panel*mix(vec3(1.),vec3(.19,.21,.22),seam);
+ diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.64,.61,.55),lip*.45+bolt*.65);
+ diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.24,.12,.065),drain*.36+sediment*.3);
+ `:kind===0?`float edge=min(min(vFace.x,1.-vFace.x),min(vFace.y,1.-vFace.y));float worn=1.-smoothstep(.008,.045,edge);diffuseColor.rgb=mix(diffuseColor.rgb*.65,vec3(.57,.59,.59),worn*.8);`:kind===1?`float ridge=.5+.5*cos(vFace.x*37.699+sin(vFace.y*6.283)*.65);diffuseColor.rgb*=mix(vec3(.42,.22,.29),vec3(1.35,.73,.78),ridge);`:`float drift=.5+.5*sin(vMatter.x*.18+vMatter.z*.11+sin(vMatter.z*.075)*2.);float bed=.5+.5*sin(vMatter.z*1.9+vMatter.x*.4+sin(vMatter.x*.12)*2.);diffuseColor.rgb*=mix(vec3(.56,.42,.34),vec3(1.16,.95,.69),drift*.85+bed*.15);`;
  s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\n'+code);
- };m.customProgramCacheKey=()=> 'canopy-matter-'+kind;m.needsUpdate=true;}
- scene.traverse(o=>{if(!o.isMesh||!o.material?.isMeshStandardMaterial)return;const m=o.material;if(o.geometry.type==='PlaneGeometry'){m.vertexColors=false;finish(m,2);o.receiveShadow=true;}else if(o.isInstancedMesh){const c=m.color;finish(m,c.r>c.g*1.7?1:0);o.receiveShadow=true;o.castShadow=o.geometry.type==='BoxGeometry';}});
+ };m.customProgramCacheKey=()=> 'canopy-fabrication-'+kind;m.needsUpdate=true;}
+ scene.traverse(o=>{if(!o.isMesh||!o.material?.isMeshStandardMaterial)return;const m=o.material;if(o.geometry.type==='PlaneGeometry'){m.vertexColors=false;finish(m,2);o.receiveShadow=true;}else if(o.isInstancedMesh){const c=m.color;finish(m,m.userData.family==='plating'?3:c.r>c.g*1.7?1:0);o.receiveShadow=true;o.castShadow=o.geometry.type==='BoxGeometry';}});
 }
