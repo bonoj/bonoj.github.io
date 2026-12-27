@@ -17,3 +17,6 @@ Human rejected E04 continuous curved masonry. Restored E03 discrete components, 
 
 ## 2026-12-27T13:59:13.999Z — E06 recursive engine
 Human redirected from single-arch refinement to general macro/meso/micro engine. [Recursive assembly](relational.mjs), [domain grammars](grammars.mjs), [renderer](e06.mjs). Portal 37, machine 17, tree 15 leaves; unique identities, finite coordinates and positive dimensions passed in JS execution. Syntax passed. Stack interfaces only; no general collision or rotational composition yet. Micro bevels and seeded crown perturbation are preliminary. Public/GPU verification pending.
+
+## 2026-12-27T14:08:38.638Z — E07 interfaces
+[Engine v2](relational-v2.mjs) composes rigid transforms, computes face anchors and opposing normals, checks centered stack interfaces. Rotated parent, exact mating and negative displaced fixture passed. Specimen counts [{"id":"portal","total":18,"passed":18},{"id":"machine","total":2,"passed":2},{"id":"tree","total":0,"passed":0}]. [Renderer](e07.mjs) uses composed matrices. No arbitrary collision or branch/wheel attachment validation; no visual changes intended. Public/GPU pending.
