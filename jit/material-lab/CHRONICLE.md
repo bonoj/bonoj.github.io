@@ -106,3 +106,6 @@ Optional seeded metric domain and closed boundaries in original material engine;
 
 ## 2026-12-27T11:45:47.980Z — M15c.1b independent microdetail
 Corrosion-only normals and bandlimited metric procedural microdetail, toggle in finite plate. [Evidence](evidence/M15c-02.json), [source](https://github.com/bonoj/bonoj.github.io/commit/72458d6e6fe6772b08f5514e19b0736b3f4f60f1). Checks {"pristineMacroFlat":true,"legacyNormalVaries":true,"appearanceDoesNotMutateState":true,"weatheredMacroVaries":true,"shaderInjection":true}. GPU and visual acceptance pending.
+
+## 2026-12-27T11:54:13.639Z — M15c.2a surface graph
+Explicit metric control areas and adjacency, conservative donor-limited transport. Cylinder fixture verifies cross-chart transfer and no axial wrap. [Evidence](evidence/M15c-03.json). Reaction coupling and visual witness pending.
