@@ -115,3 +115,6 @@ Extracted original oxide increment and coupled it to graph water transport and n
 
 ## 2026-12-27T12:05:15.636Z — M15c.2b visual review
 Human browser screenshot at age 100 confirms diagnostic renders, but shows flat gray metal, blurry orange oxide and barely perceptible connected/disconnected contrast. Not material acceptance. Correct course: reuse existing calibrated PBR and metric microstructure on graph state, expose quantitative seam flux/wetness separately, validate under moving light before further topology expansion. No runtime change in this review.
+
+## 2026-12-27T12:07:56.457Z — M15c visual correction
+Human rejects finite plate appearance as well as curved diagnostic; M04 machined sphere pitting is a comparative quality reference. Finite history does not imply stretched appearance. [Revised spatial architecture](SPATIAL.md) requires high-resolution metric local synthesis with correlated PBR channels and state-conditioned pitting. No runtime change.
