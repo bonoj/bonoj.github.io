@@ -127,3 +127,6 @@ Human E01 screenshot confirms scene runtime, rejects material appearance. E02 lo
 
 ## 2026-12-27T12:38:59.956Z — Canopy E03 metric material frames
 Source archaeology inspected: cylindrical light-metal service pipes assigned copper, iron fit no longer applied to copper. Instance-aware local metric coordinates replace world projection; wood grain follows segment Y; metal sampling 0.125m, basalt 0.5m (provisional). Normal UV derivative alignment attempted; JS syntax checked, GPU unverified. Curved root grain and independent histories remain unresolved. [Source](https://github.com/bonoj/bonoj.github.io/commit/04b58a4b84f6fbc234fbf811a7c769b742ac2023).
+
+## 2026-12-27T12:42:30.846Z — Canopy E04 local metal detail
+512px local maps, loss-conditioned metric pit relief with correlated color/roughness/normal response, footprint filtering and yielding weather steps. [Evidence](evidence/M15c-06.json). GPU/visual checks pending; shared history remains a limitation.
