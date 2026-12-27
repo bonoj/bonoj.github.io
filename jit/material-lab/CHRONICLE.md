@@ -22,3 +22,6 @@ Selectable fitted pristine albedo, unchanged rust component, shared exposure his
 
 ## 2026-12-27T09:03:48.729Z — M04 fabrication
 Rolled baseline retained; cast and machined fabrication initialize distinct periodic grain/defect fields and roughness. [Source](https://github.com/bonoj/bonoj.github.io/commit/0b9f34a9ba03797aee0729191090fefb8f61a854); [comparison](evidence/M04-01.json). Seven checks passed. Mean oxide after 100 matched steps: rolled .2651, cast .2841, machined .3757. These are model outcomes, not empirical corrosion rankings. Transformed JS execution; visual witness pending. Pinned advance() transitions to M05. No image generated.
+
+## 2026-12-27T09:07:34.276Z — M05 corrosion
+Separate normalized loss field accumulates with oxide increments and defects; relief subtracts loss. [Source](https://github.com/bonoj/bonoj.github.io/commit/5f6de8882b448e55932852c5a26a276c556b0731); [evidence](evidence/M05-01.json). Mean loss .06132, oxide .26510 after 100 steps. Eight checks passed after correcting quantized boundary probe to raw float values; initial failure retained in evidence. No mass conservation, calibrated depth, mesh displacement or browser witness. Pinned advance() transitions to M06. No image generated.
