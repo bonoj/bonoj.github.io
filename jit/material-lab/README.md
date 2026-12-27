@@ -21,3 +21,6 @@ Each increment retains executable specimen, evidence, and causal/visual/generali
 ## Evidence
 Publisher bddb539042a5aa63a2c1f5df207ab1c968c26224; runtime 628377c25bfc7e4e178fecfed0dc10086e9f1116.
 32x32 numerical fixture, 100 wet steps: {"replay":true,"dry":true,"reset":true,"oxidation":true}; mean oxide 0.14822590888798004. Uncalibrated oxidation, not physical chemistry. M02 sphere uses UV maps, not seamless material volume; lighting and GPU performance unverified. Reference fitting absent.
+
+## Mandatory tessellation invariant
+All material fields and derived maps must tile in both axes, including after evolution. Use periodic noise, wrapped process neighborhoods and wrapped height gradients, repeat sampler addressing and mipmaps. Baked illumination is not a material map; M01 shaded preview is exempt. Require a repeated-plane visual witness and numerical boundary tests before acceptance. M02a periodic implementation c60bcf9f3599c5df45b59a56b4804b9497170937; repeat sampler a36b3fb2774c89098bd44490d1fb57e92034ad64. Visual witness pending.
