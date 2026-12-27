@@ -64,3 +64,6 @@ Human proposed separating visually flat terrain from hydraulic substrate, recall
 
 ## 2026-12-27T10:15:36.216Z — M13 reusable material engine
 Named descriptors, material and aggregate snapshots, deterministic replay, persistent runner. 44 checks passed across [material](evidence/M13-01.json) and [aggregate/historical](evidence/M13-02.json) evidence. External callbacks must match. M14 active.
+
+## 2026-12-27T10:21:28.576Z — M14b sensitivity
+[Initial sweep](evidence/M14-02.json) exposed grid-dependent outlet; [correction](evidence/M14-03.json) uses edge conductance. Remaining slope sensitivity explicit. Hydraulic page adds depth and gradient shading; source syntax checked, visual witness pending. M14 remains active.
