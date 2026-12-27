@@ -14,3 +14,5 @@ E08: reciprocal wild settlements and persistent ruins. [Play](https://bonoj.gith
 E09 complete: [seeded trajectory](evidence/E09.json). STATE.json is authoritative; E10 investigates plateau and resource turnover.
 
 E10 complete: [turnover experiment](evidence/E10.json). E11 investigates habitation history and migration memory.
+
+E11 complete: [spatial history](evidence/E11-spatial.json). E12 investigates testimony and feedback.
