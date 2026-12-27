@@ -1,28 +1,35 @@
 {
-  "revision": 0,
+  "revision": 1,
   "adoptionRevision": 0,
-  "active": "E01",
+  "active": "E03",
   "tasks": [
     {
       "id": "E01",
-      "status": "ready",
+      "status": "qualified",
       "depends": [],
       "objective": "Publish accepted chat blockout and verify runtime"
     },
     {
       "id": "E02",
-      "status": "pending",
+      "status": "retired",
       "depends": [
         "E01"
       ],
       "objective": "Preserve painting bytes and project onto calibrated geometry"
+    },
+    {
+      "id": "E03",
+      "status": "ready",
+      "depends": [],
+      "objective": "Procedural architectural vocabulary: one arch",
+      "nextAction": "Observe E03 and refine profiles, ornament and coherent deterioration before expanding grammar"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E01"
+      "next": "E03"
     }
   ],
   "requiredReads": [
@@ -31,11 +38,12 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e01.mjs"
+    "e03.mjs"
   ],
   "receipts": [],
   "switches": [],
   "attempts": [
-    "attempt-E01.json"
+    "attempt-E01.json",
+    "attempt-E03.json"
   ]
 }
