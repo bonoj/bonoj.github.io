@@ -2,12 +2,24 @@
   "id": "M03-reference-01",
   "task": "M03",
   "revision": 0,
-  "status": "staged",
+  "status": "passed",
   "started": "2026-12-27T08:54:41.683Z",
   "sourcePaths": [
     "jit/material-lab/fit.py",
     ".github/workflows/material-fit.yml"
   ],
   "reference": "https://ambientcg.com/view?id=Metal053A",
-  "note": "Container DNS failed; authorized GitHub computation will acquire CC0 reference and execute fit. No image generation."
+  "note": "Container DNS failed; authorized GitHub computation will acquire CC0 reference and execute fit. No image generation.",
+  "ended": "2026-12-27T08:55:09.457Z",
+  "evidence": [
+    "evidence/M03-reference-01.json",
+    "https://github.com/bonoj/bonoj.github.io/actions/runs/52084360963"
+  ],
+  "checks": [
+    {
+      "name": "reference acquisition and holdout improvement",
+      "pass": true
+    }
+  ],
+  "scope": "fit experiment only; not full M03 acceptance"
 }
