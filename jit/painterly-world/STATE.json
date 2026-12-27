@@ -1,7 +1,7 @@
 {
-  "revision": 8,
+  "revision": 9,
   "adoptionRevision": 0,
-  "active": "E10",
+  "active": "E11",
   "tasks": [
     {
       "id": "E01",
@@ -80,19 +80,28 @@
     },
     {
       "id": "E10",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E09"
       ],
       "objective": "Deterministic metric microgeometry",
       "nextAction": "Correlate surface shading and geometry; add fabrication and exposure state across domains"
+    },
+    {
+      "id": "E11",
+      "status": "ready",
+      "depends": [
+        "E10"
+      ],
+      "objective": "Shared exposure state drives correlated surface channels",
+      "nextAction": "Reuse material lab metric high-frequency detail and validate visual quality"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E10"
+      "next": "E11"
     }
   ],
   "requiredReads": [
@@ -101,11 +110,12 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e10.mjs",
+    "e11.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
-    "microgeometry.mjs"
+    "microgeometry.mjs",
+    "surface-history.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -118,6 +128,7 @@
     "attempt-E07.json",
     "attempt-E08.json",
     "attempt-E09.json",
-    "attempt-E10.json"
+    "attempt-E10.json",
+    "attempt-E11.json"
   ]
 }
