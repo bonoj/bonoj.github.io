@@ -97,3 +97,6 @@ Human rejected untextured pristine and blotchy weathered states; requested reuse
 
 ## 2026-12-27T11:29:36.926Z — M15b.6 projected geometry exposure
 Replaced arbitrary ID-based shelter with vertical projected occlusion, quantized into shared fabrication/shelter histories. Four analytic checks passed (open, covered, half, above); [evidence](evidence/M15-07.json), [source](https://github.com/bonoj/bonoj.github.io/commit/1848e01c488061fee26f097bc89e48d01b52c08d). AABB proxies, no runoff or per-face exposure. Source verified; browser and visual acceptance pending. M15 remains active.
+
+## 2026-12-27T11:33:18.321Z — M15c spatial architecture
+Human screenshots reject repeating corrosion before and after projected shelter; human requires arbitrary geometry and scales. [Spatial program](SPATIAL.md) separates fabrication, unique finite histories and environmental forcing; plate is a validation fixture only. M15 remains staged. No runtime change.
