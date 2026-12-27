@@ -293,6 +293,16 @@ jobs:
           html=entry.read_text()
           html=html.replace('https://bonoj.github.io/Hermeticon/preview.svg','https://bonoj.github.io/preview.svg')
           entry.write_text(html)
+          # Last Canopy: stamp the actual deployment, not a manually chosen version.
+          canopy=site/'jit/last-canopy'
+          if (canopy/'index.html').is_file():
+              for p in [canopy/'index.html', *canopy.glob('*.mjs')]:
+                  body=p.read_text()
+                  body=re.sub(r"""(['"])(\./[^'"\n?]+\.mjs)(?:\?[^'"\n]*)?\1""",lambda m:m.group(1)+m.group(2)+'?v='+deployed_sha+m.group(1),body)
+                  if p.name=='index.html':
+                      body=body.replace('</head>','<meta name="deployment-sha" content="'+deployed_sha+'"></head>')
+                  p.write_text(body)
+              (canopy/'build.json').write_text(json.dumps({'sha':deployed_sha})+'\n')
           # Stamp all relative module imports, including transitive imports.
           for module in site.rglob('*.js'):
               js=module.read_text()
@@ -729,6 +739,17 @@ jobs:
                       assert fetch(meta['asset'])==(fossils/'runtime.mjs').read_bytes()
                       assert fetch('index.html')==(fossils/'index.html').read_bytes()
                       print('FOSSILS PUBLIC RELEASE VERIFIED',expected)
+                  canopy=pathlib.Path('site/jit/last-canopy')
+                  if (canopy/'index.html').is_file():
+                      expected=os.environ['GITHUB_SHA']
+                      base='https://bonoj.github.io/jit/last-canopy/'
+                      def fetch_canopy(path):
+                          req=urllib.request.Request(base+path+'?v='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as response:return response.read()
+                      assert json.loads(fetch_canopy('build.json'))=={'sha':expected}
+                      for p in [canopy/'index.html', *canopy.glob('*.mjs')]:
+                          assert fetch_canopy(p.name)==p.read_bytes(), 'Canopy stale: '+p.name
+                      print('LAST CANOPY PUBLIC RELEASE VERIFIED',expected)
                   # Validate immutable assets as well as the entry document.
                   with urllib.request.urlopen('https://bonoj.github.io/athanor/compose.js?v='+sha,timeout=15) as r: module=r.read().decode()
                   assert len(module)>100 and 'import' in module
