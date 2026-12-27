@@ -1,0 +1,27 @@
+name: Material browser witness
+on:
+  push:
+    paths:
+      - '.github/workflows/material-browser.yml'
+      - 'jit/material-lab/browser-witness.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  witness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright esbuild
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          mkdir -p jit/material-lab/assets witness
+          npx esbuild jit/material-lab/main.mjs --bundle --format=esm --external:https://* --outfile=jit/material-lab/assets/main.${GITHUB_SHA}.mjs
+          printf '{"sha":"%s","asset":"assets/main.%s.mjs"}' "$GITHUB_SHA" "$GITHUB_SHA" > jit/material-lab/build.json
+          python -m http.server 8080 > /tmp/material-http.log 2>&1 &
+          node jit/material-lab/browser-witness.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: material-browser-witness
+          path: witness/
