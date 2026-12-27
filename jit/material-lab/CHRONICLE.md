@@ -103,3 +103,6 @@ Human screenshots reject repeating corrosion before and after projected shelter;
 
 ## 2026-12-27T11:34:48.158Z — M15c.1 finite plate
 Optional seeded metric domain and closed boundaries in original material engine; matched periodic/finite plate page. [Evidence](evidence/M15c-01.json), [page](https://github.com/bonoj/bonoj.github.io/commit/1db1359301c31ccd73fe400eb1bec85d1fe67d53). Checks: {"uniqueSeed":true,"nonrepeat":true,"weather":true,"reset":true,"replay":true}. Browser and visual acceptance pending; M15c.1 remains active.
+
+## 2026-12-27T11:45:47.980Z — M15c.1b independent microdetail
+Corrosion-only normals and bandlimited metric procedural microdetail, toggle in finite plate. [Evidence](evidence/M15c-02.json), [source](https://github.com/bonoj/bonoj.github.io/commit/72458d6e6fe6772b08f5514e19b0736b3f4f60f1). Checks {"pristineMacroFlat":true,"legacyNormalVaries":true,"appearanceDoesNotMutateState":true,"weatheredMacroVaries":true,"shaderInjection":true}. GPU and visual acceptance pending.
