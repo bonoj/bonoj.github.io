@@ -32,3 +32,5 @@ E16b supersedes manual loading: automatic journal startup. E17 redirected to cul
 E17 complete: [traditions](traditions.mjs), [evidence](evidence/E17.json). E18 encounters between traditions.
 
 E18 complete: [encounter evidence](evidence/E18.json). E19 endogenous excursions.
+
+E19 complete: [subsistence evidence](evidence/E19.json). E20 journey consequences.
