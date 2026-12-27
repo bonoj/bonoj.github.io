@@ -34,3 +34,6 @@ Human observed an uncorroded spiral on sphere. Removed arbitrary diagonal shelte
 
 ## 2026-12-27T09:26:32.116Z — M07 copper
 Second substance uses shared fabrication and exposure with illustrative distinct reaction and loss coefficients, copper-colored substrate and green patina. [Source](https://github.com/bonoj/bonoj.github.io/commit/6e9c2d318214478aa5bd502e34dbcfd94f8e7f62); [evidence](evidence/M07-01.json). Eight checks passed; iron preserved byte-for-byte in fixture. No empirical chemical calibration or browser witness. Pinned advance() transitions to M08. No image generated.
+
+## 2026-12-27T09:29:58.627Z — M08 geometric shelter
+Physical roof dimensions drive both rendered occluder and normal-rain intersection. [Source](https://github.com/bonoj/bonoj.github.io/commit/c858df6e9a503e62e5b33da9758f19a7a0c236d9); [evidence](evidence/M08-01.json). Ten checks passed; covered water .12557 vs open .61578. Roof currently a translucent geometric witness only. No gravity runoff, independent roof weathering, drip or galvanic coupling. Pinned advance() transitions to M08b to finish assembly before biology. No image generated.
