@@ -1,7 +1,7 @@
 {
-  "revision": 12,
+  "revision": 13,
   "adoptionRevision": 0,
-  "active": "E14",
+  "active": "E15",
   "tasks": [
     {
       "id": "E02",
@@ -87,9 +87,16 @@
     },
     {
       "id": "E14",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "E13"
+      ]
+    },
+    {
+      "id": "E15",
+      "status": "ready",
+      "depends": [
+        "E14"
       ]
     }
   ],
@@ -97,7 +104,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E14"
+      "next": "E15"
     }
   ],
   "requiredReads": [
@@ -527,6 +534,36 @@
       ],
       "finding": "qualified",
       "summary": "Mythogenesis spatial-ingest commit c5804c4cfda897480f7c95be3ff77d8bdb1e36dc imports 14 actual reports and records divergent synthetic decisions with causal ancestry. Not live behavior; native ESM unverified. E14 interleave journal events and bind actual feasible spatial choices; no browser changes."
+    },
+    {
+      "task": "E14",
+      "revision": 12,
+      "trigger": "arrow",
+      "started": "2026-12-27T01:20:57.550Z",
+      "ended": "2026-12-27T01:20:57.550Z",
+      "evidence": [
+        "evidence/E14.json"
+      ],
+      "changed": [
+        "journal-ecology.mjs",
+        "evidence/E14.json"
+      ],
+      "checks": [
+        {
+          "name": "replay",
+          "pass": true
+        },
+        {
+          "name": "ancestry",
+          "pass": true
+        },
+        {
+          "name": "actual options",
+          "pass": true
+        }
+      ],
+      "finding": "qualified",
+      "summary": "510 actual spatial decisions via incremental Mythogenesis journal commit 9498df6eb6376f894011152c2c061b71ca5710ef; sampled trajectories identical with feedback disabled. Headless transformed V8 only, no browser change. E15 audit choice margins and persist reusable executable integration runner; no tuning to force divergence."
     }
   ],
   "switches": []
