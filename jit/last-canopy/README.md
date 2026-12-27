@@ -22,3 +22,5 @@ E12 complete: [testimony evidence](evidence/E12.json). E13 journal-backed testim
 E13 complete: [causal decision fixture](evidence/E13.json). E14 binds actual spatial choices.
 
 E14 complete: [headless causal loop](evidence/E14.json). E15 decision margins and reusable runner.
+
+E15 complete: [decision margins](evidence/E15.json), [runner](integration-runner.mjs). E16 browser integration.
