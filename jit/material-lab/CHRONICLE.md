@@ -76,3 +76,6 @@ Named descriptors, material and aggregate snapshots, deterministic replay, persi
 
 ## 2026-12-27T10:41:05.439Z — M14e long horizon
 [30s comparator](evidence/M14-06.json): both conserve; inertial slope centroid advances but virtually no outlet discharge, unlike diffusive slope 99.5mL. Different phenomenological timescales, not interchangeable calibration. Diffusive default retained, acceleration selector added. Visual acceptance pending.
+
+## 2026-12-27T10:44:19.178Z — M14 accepted
+[Human visual witness](evidence/M14-visual.json); finite hydraulic geometry accepted with numerical and calibration limitations. M15 active: one original Canopy structural specimen, no architectural replacement.
