@@ -1,7 +1,7 @@
 {
-  "revision": 5,
+  "revision": 6,
   "adoptionRevision": 0,
-  "active": "E07",
+  "active": "E08",
   "tasks": [
     {
       "id": "E01",
@@ -53,19 +53,28 @@
     },
     {
       "id": "E07",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E06"
       ],
       "objective": "Composed rigid transforms and mating witnesses",
       "nextAction": "General interface anchors, overlap and support constraints, fabrication-aware subdivision"
+    },
+    {
+      "id": "E08",
+      "status": "ready",
+      "depends": [
+        "E07"
+      ],
+      "objective": "Attachment anchors, oriented box overlap, joint-aware subdivision",
+      "nextAction": "Extend fabrication to radial and organic domains; explicit contact policies and microgeometry"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E07"
+      "next": "E08"
     }
   ],
   "requiredReads": [
@@ -74,10 +83,10 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e07.mjs",
+    "e08.mjs",
     "PROGRAM.md",
-    "relational-v2.mjs",
-    "grammars-v2.mjs"
+    "relational-v3.mjs",
+    "grammars-v3.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -87,6 +96,7 @@
     "attempt-E04.json",
     "attempt-E05.json",
     "attempt-E06.json",
-    "attempt-E07.json"
+    "attempt-E07.json",
+    "attempt-E08.json"
   ]
 }
