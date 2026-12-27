@@ -2,8 +2,50 @@
   "id": "M06-correction-02",
   "task": "M06",
   "revision": 4,
-  "status": "staged",
+  "status": "passed",
   "started": "2026-12-27T09:22:27.554Z",
   "baseline": "611e902cd0039a5105cdbcebf3188ed6719cdf28",
-  "scope": "Human-directed correction before M07; no frontier advancement"
+  "scope": "Human-directed correction before M07; no frontier advancement",
+  "ended": "2026-12-27T09:23:00.841Z",
+  "evidence": [
+    "evidence/M06-correction-02.json"
+  ],
+  "checks": [
+    {
+      "name": "noPhantomShelter",
+      "pass": true
+    },
+    {
+      "name": "allWet",
+      "pass": true
+    },
+    {
+      "name": "allOxidizing",
+      "pass": true
+    },
+    {
+      "name": "budget",
+      "pass": true
+    },
+    {
+      "name": "geometryDerived",
+      "pass": true
+    },
+    {
+      "name": "waterMap",
+      "pass": true
+    },
+    {
+      "name": "lossMap",
+      "pass": true
+    },
+    {
+      "name": "wrap",
+      "pass": true
+    },
+    {
+      "name": "reset",
+      "pass": true
+    }
+  ]
 }
