@@ -50,3 +50,6 @@ Human approved direction, noted slight mesh gaps. Two source defects: independen
 
 ## 2026-12-27T15:00:26.192Z — E14 temporal stability
 Human reported movement-induced relief jitter. [Analytic gradient](surface-gradient-v2.mjs) uses quintic interpolant derivatives, attenuates each gradient band directly at conservative footprint thresholds .12–.45, avoids differentiating changing filter weights. 57 CPU finite-difference comparisons max error 2.24e-10. [E14](e14.html) preserves E13 seam/UI fixes. Specular filtering deferred; GLSL/public/visual validation pending. Default E10 unchanged.
+
+## 2026-12-27T15:04:28.914Z — E15 component individuality
+Human accepted E14 direction and requested individual stone character. [Morphology](component-morphology.mjs) derives per-component tone, mineral tint, vein and edge fracture parameters from stable identity. Box deformation tapers to zero on horizontal mating planes. Four scalar fixtures passed. [E15](e15.html) retains analytic gradients and UI. Wedges receive color variation only; no general arbitrary contact mask or mineral simulation. GPU/public pending. Default E10 unchanged.
