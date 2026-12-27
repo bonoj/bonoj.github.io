@@ -18,3 +18,5 @@ E10 complete: [turnover experiment](evidence/E10.json). E11 investigates habitat
 E11 complete: [spatial history](evidence/E11-spatial.json). E12 investigates testimony and feedback.
 
 E12 complete: [testimony evidence](evidence/E12.json). E13 journal-backed testimony and decision traces.
+
+E13 complete: [causal decision fixture](evidence/E13.json). E14 binds actual spatial choices.
