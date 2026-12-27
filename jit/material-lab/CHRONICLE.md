@@ -52,3 +52,6 @@ Weakest cross-section capacity derived from cumulative loss; axial overload latc
 
 ## 2026-12-27T09:52:27.371Z — Consolidation approved
 Human approved audit proposal. [Program](CONSOLIDATION.md); M12a active.
+
+## 2026-12-27T09:53:21.548Z — M12a integration repairs
+Cleared stale shelter/terrain on reset, matched roof sampler settings to substrate, wired load input readout. [Source](https://github.com/bonoj/bonoj.github.io/commit/99fca980f0be77ae0c3237735959e806b008fce5); [evidence](evidence/M12a-01.json). Six checks passed; browser witness remains M12b. Pinned advance() applied.
