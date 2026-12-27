@@ -41,3 +41,6 @@ Human rejected both regressions. Restored [E10](e10.html) as index and active fr
 
 ## 2026-12-27T14:47:42.011Z — E13 surface gradient
 [Shader](surface-gradient.mjs) adds three metric bands with derivative footprint attenuation and view-space surface-gradient normal perturbation. [Experiment](e13.html) retains E10 geometry and base materials, adds relief and moving-light toggles. JS syntax and integration markers checked, GLSL compilation and public runtime unverified. E10 remains default. No material history or UV tiles.
+
+## 2026-12-27T14:51:16.477Z — E13 UI correction
+Human reported UI failure. Root cause in source: global fixed-position 36px button rule applied to experiment controls, overlapping refresh. Scoped refresh rule, separate wrapping bottom controls, safe-area inset, status clearance, explicit toggle labels. JS syntax checked; mobile visual and public deployment pending.
