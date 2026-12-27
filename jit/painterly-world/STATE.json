@@ -1,7 +1,7 @@
 {
-  "revision": 4,
+  "revision": 5,
   "adoptionRevision": 0,
-  "active": "E06",
+  "active": "E07",
   "tasks": [
     {
       "id": "E01",
@@ -44,19 +44,28 @@
     },
     {
       "id": "E06",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E05"
       ],
       "objective": "Shared recursive assembly across three domains",
       "nextAction": "Generalize interfaces and transforms, add microgeometry and domain-specific validation"
+    },
+    {
+      "id": "E07",
+      "status": "ready",
+      "depends": [
+        "E06"
+      ],
+      "objective": "Composed rigid transforms and mating witnesses",
+      "nextAction": "General interface anchors, overlap and support constraints, fabrication-aware subdivision"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E06"
+      "next": "E07"
     }
   ],
   "requiredReads": [
@@ -65,10 +74,10 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e06.mjs",
+    "e07.mjs",
     "PROGRAM.md",
-    "relational.mjs",
-    "grammars.mjs"
+    "relational-v2.mjs",
+    "grammars-v2.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -77,6 +86,7 @@
     "attempt-E03.json",
     "attempt-E04.json",
     "attempt-E05.json",
-    "attempt-E06.json"
+    "attempt-E06.json",
+    "attempt-E07.json"
   ]
 }
