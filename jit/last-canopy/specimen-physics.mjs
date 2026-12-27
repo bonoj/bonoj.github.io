@@ -5,5 +5,10 @@ export function specimenPhysics(T,scene){
  function register(mesh,half,isFixed){const mass=Math.max(.1,half[0]*half[1]*half[2]*8*7.8);const body={id:(isFixed?'fixed-':'debris-')+(isFixed?fixed.length:bodies.length),mesh,half,fixed:isFixed,awake:!isFixed,v:new T.Vector3(),spin:new T.Vector3(),mass,invI:3/(mass*half.reduce((s,x)=>s+x*x,0)),material:'steel',quiet:0};(isFixed?fixed:bodies).push(body);return body}
  let acc=0,steps=0;const dt=1/120,q=new T.Quaternion(),axis=new T.Vector3();
  function update(elapsed){acc=Math.min(.1,acc+elapsed);while(acc>=dt){acc-=dt;contacts.beginStep();for(const b of bodies){b.v.y-=9.8*dt;b.mesh.position.addScaledVector(b.v,dt);const speed=b.spin.length();if(speed>1e-7)b.mesh.quaternion.premultiply(q.setFromAxisAngle(axis.copy(b.spin).divideScalar(speed),speed*dt)).normalize()}for(let pass=0;pass<4;pass++){for(const b of bodies){contacts.terrainBody(b);for(const s of fixed)contacts.pair(s,b)}for(let i=0;i<bodies.length;i++)for(let j=i+1;j<bodies.length;j++)contacts.pair(bodies[i],bodies[j])}steps++}}
- return {register,update,fixed,bodies,inspect:()=>({steps,fixed:fixed.length,dynamic:bodies.length,contacts:contacts.stats,frame:contacts.frame,kinetic:bodies.reduce((s,b)=>s+.5*b.mass*b.v.lengthSq(),0)})};
+ function clearance(point,radius){
+ const v=point.clone();let corrections=0;
+ for(let pass=0;pass<8;pass++){let changed=false;for(const body of fixed){const q=body.mesh.quaternion,local=v.clone().sub(body.mesh.position).applyQuaternion(q.clone().invert()),e=body.half;const d=[e[0]+radius-Math.abs(local.x),e[1]+radius-Math.abs(local.y),e[2]+radius-Math.abs(local.z)];if(d.some(x=>x<=0))continue;const k=d.indexOf(Math.min(...d)),axis=['x','y','z'][k];local[axis]=(local[axis]<0?-1:1)*(e[k]+radius+.002);v.copy(local.applyQuaternion(q).add(body.mesh.position));changed=true;corrections++}const ground=terrain.sample(v.x,0,v.z)+radius;if(v.y<ground){v.y=ground;changed=true;corrections++}if(!changed)break}
+ return {point:v,corrections};
+ }
+ return {register,update,fixed,bodies,clearance,inspect:()=>({steps,fixed:fixed.length,dynamic:bodies.length,contacts:contacts.stats,frame:contacts.frame,kinetic:bodies.reduce((s,b)=>s+.5*b.mass*b.v.lengthSq(),0)})};
 }
