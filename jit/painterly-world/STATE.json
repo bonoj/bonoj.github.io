@@ -1,7 +1,7 @@
 {
-  "revision": 2,
+  "revision": 3,
   "adoptionRevision": 0,
-  "active": "E04",
+  "active": "E05",
   "tasks": [
     {
       "id": "E01",
@@ -26,19 +26,28 @@
     },
     {
       "id": "E04",
-      "status": "ready",
+      "status": "rejected",
       "depends": [
         "E03"
       ],
       "objective": "Continuous constructional profile",
       "nextAction": "Verify rendered geometry and refine architectural transitions"
+    },
+    {
+      "id": "E05",
+      "status": "ready",
+      "depends": [
+        "E03"
+      ],
+      "objective": "Distinct components with explicit mating planes",
+      "nextAction": "Visual acceptance then meso carving and micro erosion"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E04"
+      "next": "E05"
     }
   ],
   "requiredReads": [
@@ -47,8 +56,7 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e04.mjs",
-    "architecture.mjs",
+    "e05.mjs",
     "PROGRAM.md"
   ],
   "receipts": [],
@@ -56,6 +64,7 @@
   "attempts": [
     "attempt-E01.json",
     "attempt-E03.json",
-    "attempt-E04.json"
+    "attempt-E04.json",
+    "attempt-E05.json"
   ]
 }
