@@ -1,7 +1,7 @@
 {
-  "revision": 6,
+  "revision": 7,
   "adoptionRevision": 0,
-  "active": "M08b",
+  "active": "M09",
   "tasks": [
     {
       "id": "M02b",
@@ -65,18 +65,26 @@
     },
     {
       "id": "M08b",
-      "status": "ready",
+      "status": "done",
       "depends": [
         "M08"
       ],
       "objective": "Complete assembly coupling: independently weathering roof, geometry-derived gravity runoff and edge discharge before biology."
+    },
+    {
+      "id": "M09",
+      "status": "ready",
+      "depends": [
+        "M08b"
+      ],
+      "objective": "Introduce biological colonization as a persistent process responding to moisture and substrate history."
     }
   ],
   "streams": [
     {
       "id": "material",
       "status": "active",
-      "next": "M08b"
+      "next": "M09"
     }
   ],
   "requiredReads": [
@@ -401,6 +409,54 @@
       ],
       "finding": "qualified",
       "summary": "Geometric shelter fixture passes; runoff and independent roof weathering still outstanding."
+    },
+    {
+      "task": "M08b",
+      "revision": 6,
+      "trigger": "arrow",
+      "started": "2026-12-27T09:34:53.800Z",
+      "ended": "2026-12-27T09:36:01.264Z",
+      "checks": [
+        {
+          "name": "roofWeathering",
+          "pass": true
+        },
+        {
+          "name": "plateWeathering",
+          "pass": true
+        },
+        {
+          "name": "discharge",
+          "pass": true
+        },
+        {
+          "name": "budget",
+          "pass": true
+        },
+        {
+          "name": "edgeDischarge",
+          "pass": true
+        },
+        {
+          "name": "drainConservation",
+          "pass": true
+        },
+        {
+          "name": "reset",
+          "pass": true
+        }
+      ],
+      "evidence": [
+        "evidence/M08b-01.json"
+      ],
+      "changed": [
+        "assembly.mjs",
+        "iron.mjs",
+        "main.mjs",
+        "index.html"
+      ],
+      "finding": "qualified",
+      "summary": "Independent copper roof and iron plate exchange area-scaled water via slope-driven finite edge discharge; fixed local gravity approximation."
     }
   ],
   "switches": [],
