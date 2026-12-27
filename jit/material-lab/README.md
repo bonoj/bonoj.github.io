@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M09: biological colonization. M08b coupled weathering integrated; [evidence](evidence/M08b-01.json). Browser visual acceptance remains outstanding.
+M10: structural consequences. M09 biofilm integrated; [evidence](evidence/M09-01.json). Browser visual acceptance remains outstanding.
