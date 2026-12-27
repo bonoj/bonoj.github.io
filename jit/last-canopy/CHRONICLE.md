@@ -83,3 +83,9 @@ Ten spatial occurrences and 18 direct memories ingested by actual Mythogenesis j
 Mythogenesis spatial-ingest commit c5804c4cfda897480f7c95be3ff77d8bdb1e36dc imports 14 actual reports and records divergent synthetic decisions with causal ancestry. Not live behavior; native ESM unverified. E14 interleave journal events and bind actual feasible spatial choices; no browser changes.
 
 [Evidence](evidence/E13.json). Durable attempt adapter absent.
+
+## 2026-12-27T01:20:57.550Z — E14
+
+510 actual spatial decisions via incremental Mythogenesis journal commit 9498df6eb6376f894011152c2c061b71ca5710ef; sampled trajectories identical with feedback disabled. Headless transformed V8 only, no browser change. E15 audit choice margins and persist reusable executable integration runner; no tuning to force divergence.
+
+[Evidence](evidence/E14.json). Durable attempt adapter absent.
