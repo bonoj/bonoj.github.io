@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M15c.2a: [spatial material architecture](SPATIAL.md); [plate witness](spatial.html), [surface graph evidence](evidence/M15c-03.json). Reaction coupling and GPU acceptance pending.
+M15c.2b: [spatial architecture](SPATIAL.md), [plate](spatial.html), [curved diagnostic](curved.html). Graph reaction coupled; PBR and GPU acceptance pending.
