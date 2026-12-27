@@ -1,0 +1,8 @@
+import {oxideIncrement,substances} from './iron.mjs?v=M15c2b';
+export function graphMaterial(graph,{seed=17,substance='iron'}={}){
+const n=graph.nodes.length,rate=substances[substance];if(!rate)throw Error('Unknown substance');let oxide=new Float64Array(n),water=new Float64Array(n),loss=new Float64Array(n),age=0;const ids=new Map(graph.nodes.map((p,i)=>[p.id,i])),adj=Array.from({length:n},()=>[]);for(const e of graph.edges){let a=ids.get(e.a),b=ids.get(e.b),k=e.length/e.distance;adj[a].push([b,k]);adj[b].push([a,k])}
+const hash=(x,y,z)=>{let v=Math.sin(x*127.1+y*311.7+z*74.7+seed*19.19)*43758.5453;return v-Math.floor(v)};
+function field(p,scale){let v=p.map(x=>x/scale),i=v.map(Math.floor),t=v.map((x,j)=>{let f=x-i[j];return f*f*(3-2*f)}),sum=0;for(let a=0;a<2;a++)for(let b=0;b<2;b++)for(let c=0;c<2;c++)sum+=hash(i[0]+a,i[1]+b,i[2]+c)*(a?t[0]:1-t[0])*(b?t[1]:1-t[1])*(c?t[2]:1-t[2]);return sum}
+const defect=graph.nodes.map(p=>.65*field(p.position,.07)**4+.35*field(p.position,.014)**6);
+return {step(w=.65,s=.2,forcing=()=>1){for(let i=0;i<n;i++)water[i]=water[i]*.96+w*.04*Math.max(0,Math.min(1,forcing(graph.nodes[i])));water=graph.transport(water,.00001);let next=oxide.slice();for(let i=0;i<n;i++){let sum=0,k=0;for(const [j,a] of adj[i]){sum+=oxide[j]*a;k+=a}next[i]=Math.min(1,oxide[i]+oxideIncrement(oxide[i],k?sum/k:oxide[i],Math.min(1,water[i]),s,rate.rate,defect[i]));loss[i]=Math.min(1,loss[i]+(next[i]-oxide[i])*rate.lossRate*(.15+.85*defect[i]))}oxide=next;age++},snapshot(){return {age,oxide:Array.from(oxide),water:Array.from(water),loss:Array.from(loss)}},reset(){oxide.fill(0);water.fill(0);loss.fill(0);age=0}}
+}
