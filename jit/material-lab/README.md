@@ -13,4 +13,4 @@
 Follow [CONTINUATION.md](CONTINUATION.md). Arrow advances the active bounded task; human redirection remains authoritative.
 
 ## Current frontier
-M14: finite geometry and hydraulic substrate experiment. [Consolidation](CONSOLIDATION.md). M13 [evidence](evidence/M13-02.json).
+M15b.6: coherent steel portal, inherited PBR and projected geometric shelter. [Portal](portal.html) · [Evidence](evidence/M15-07.json) · [Consolidation](CONSOLIDATION.md). Next: browser witness and visual acceptance; M15 remains active.
