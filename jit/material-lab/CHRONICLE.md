@@ -118,3 +118,6 @@ Human browser screenshot at age 100 confirms diagnostic renders, but shows flat 
 
 ## 2026-12-27T12:07:56.457Z — M15c visual correction
 Human rejects finite plate appearance as well as curved diagnostic; M04 machined sphere pitting is a comparative quality reference. Finite history does not imply stretched appearance. [Revised spatial architecture](SPATIAL.md) requires high-resolution metric local synthesis with correlated PBR channels and state-conditioned pitting. No runtime change.
+
+## 2026-12-27T12:11:59.835Z — Integrated Last Canopy proving ground
+Human requests all five material families in existing scene, free navigation and variable viewing distance. [Canopy lab](canopy.html), [provenance and limitations](evidence/M15c-05.json). Original scene and Abyss unchanged. Imported Strand sources verbatim; metal metric stochastic sampling prototype. Ecology paused, camera distance adjustable. GPU and visual witness pending.
