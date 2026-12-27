@@ -11,3 +11,5 @@ Frontier E10 restored; E11/E12 rejected.
 [E14 analytic gradients](e14.html) — camera stability experiment.
 
 [E15 component morphology](e15.html) — distinct stone character, protected horizontal contacts.
+
+[E16 dressed masonry](e16.html) — recessed interfaces, restrained palette.
