@@ -1,7 +1,7 @@
 {
-  "revision": 16,
+  "revision": 17,
   "adoptionRevision": 0,
-  "active": "E17",
+  "active": "E18",
   "tasks": [
     {
       "id": "E01",
@@ -143,19 +143,28 @@
     },
     {
       "id": "E17",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E14"
       ],
       "objective": "General solid operators and independent geometry validation",
       "nextAction": "Build topology and mesh audit suite, extend operators to arbitrary convex solids and nonarchitectural assemblies; avoid human specimen QA"
+    },
+    {
+      "id": "E18",
+      "status": "ready",
+      "depends": [
+        "E17"
+      ],
+      "objective": "Independent mesh topology audit",
+      "nextAction": "Execute actual generated mesh audits in headless Three runtime; repair operator failures before expanding geometry"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E17"
+      "next": "E18"
     }
   ],
   "requiredReads": [
@@ -164,7 +173,7 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e17.mjs",
+    "e18.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
@@ -172,7 +181,8 @@
     "surface-gradient-v2.mjs",
     "component-morphology.mjs",
     "masonry.mjs",
-    "solid-operators.mjs"
+    "solid-operators.mjs",
+    "mesh-audit.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -192,6 +202,7 @@
     "attempt-E14.json",
     "attempt-E15.json",
     "attempt-E16.json",
-    "attempt-E17.json"
+    "attempt-E17.json",
+    "attempt-E18.json"
   ]
 }
