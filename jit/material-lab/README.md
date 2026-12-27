@@ -24,3 +24,7 @@ Publisher bddb539042a5aa63a2c1f5df207ab1c968c26224; runtime 628377c25bfc7e4e178f
 
 ## Mandatory tessellation invariant
 All material fields and derived maps must tile in both axes, including after evolution. Use periodic noise, wrapped process neighborhoods and wrapped height gradients, repeat sampler addressing and mipmaps. Baked illumination is not a material map; M01 shaded preview is exempt. Require a repeated-plane visual witness and numerical boundary tests before acceptance. M02a periodic implementation c60bcf9f3599c5df45b59a56b4804b9497170937; repeat sampler a36b3fb2774c89098bd44490d1fb57e92034ad64. Visual witness pending.
+
+
+### M02b — tessellation witness
+Sphere/tiled plane selector, 1–12 repeats per axis, light azimuth/elevation relative to initial plane, drag rotation. Runtime 2c83fd8397452f1d9b1583212e6148fae83dd9c3. Instrumented 32×32 source fixture: {"wrapX":true,"wrapY":true,"periodicNoise":true}. Browser visual witness pending; M03 remains next after acceptance.
