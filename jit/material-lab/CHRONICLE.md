@@ -100,3 +100,6 @@ Replaced arbitrary ID-based shelter with vertical projected occlusion, quantized
 
 ## 2026-12-27T11:33:18.321Z — M15c spatial architecture
 Human screenshots reject repeating corrosion before and after projected shelter; human requires arbitrary geometry and scales. [Spatial program](SPATIAL.md) separates fabrication, unique finite histories and environmental forcing; plate is a validation fixture only. M15 remains staged. No runtime change.
+
+## 2026-12-27T11:34:48.158Z — M15c.1 finite plate
+Optional seeded metric domain and closed boundaries in original material engine; matched periodic/finite plate page. [Evidence](evidence/M15c-01.json), [page](https://github.com/bonoj/bonoj.github.io/commit/1db1359301c31ccd73fe400eb1bec85d1fe67d53). Checks: {"uniqueSeed":true,"nonrepeat":true,"weather":true,"reset":true,"replay":true}. Browser and visual acceptance pending; M15c.1 remains active.
