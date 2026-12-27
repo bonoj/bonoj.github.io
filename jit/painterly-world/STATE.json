@@ -1,7 +1,7 @@
 {
-  "revision": 19,
+  "revision": 20,
   "adoptionRevision": 0,
-  "active": "E20",
+  "active": "E21",
   "tasks": [
     {
       "id": "E01",
@@ -170,19 +170,28 @@
     },
     {
       "id": "E20",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E19"
       ],
       "objective": "Explicit closed curved sector operator",
       "nextAction": "Audit tapered and irregular solids; develop general profile sweep with controlled edge treatment"
+    },
+    {
+      "id": "E21",
+      "status": "ready",
+      "depends": [
+        "E20"
+      ],
+      "objective": "Convex profile loft operator",
+      "nextAction": "Audit irregular solids and unify smooth/hard normal policies, then cross-domain assembly fixtures"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E20"
+      "next": "E21"
     }
   ],
   "requiredReads": [
@@ -191,7 +200,7 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e20.mjs",
+    "e21.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
@@ -201,7 +210,8 @@
     "masonry.mjs",
     "solid-operators-v2.mjs",
     "mesh-audit.mjs",
-    "sector-solid.mjs"
+    "sector-solid.mjs",
+    "profile-loft.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -224,6 +234,7 @@
     "attempt-E17.json",
     "attempt-E18.json",
     "attempt-E19.json",
-    "attempt-E20.json"
+    "attempt-E20.json",
+    "attempt-E21.json"
   ]
 }
