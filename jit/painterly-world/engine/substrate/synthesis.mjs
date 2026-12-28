@@ -1,11 +1,13 @@
+import {channels} from './channels.mjs';
 import {pools} from './pools.mjs';
 import {terrain,foundation,supportAudit} from './terrain.mjs';
 import {drainage} from './hydrology.mjs';
 // Generate candidate sites from terrain, not scene coordinates.
 export function synthesize(seed){
- const t=terrain(seed),d=drainage(t),sites=[],candidates=[],basins=pools(t,d,[]);
+ const t=terrain(seed),d=drainage(t),sites=[],candidates=[],basins=pools(t,d,[]),reaches=channels(t,d,basins);
  for(let z=1;z<t.size-4;z++)for(let x=1;x<t.size-4;x++)for(const [w,l] of [[2,2],[3,2],[2,3],[3,3]]){
   if(basins.some(p=>p.triangles.some(tri=>Math.min(...tri.map(v=>v[0]))<x+w&&Math.max(...tri.map(v=>v[0]))>x&&Math.min(...tri.map(v=>v[2]))<z+l&&Math.max(...tri.map(v=>v[2]))>z)))continue;
+  if(reaches.some(r=>[r.from,r.to].some(i=>i%t.size>=x-.2&&i%t.size<=x+w+.2&&Math.floor(i/t.size)>=z-.2&&Math.floor(i/t.size)<=z+l+.2)))continue;
   let f=foundation(t,[x,z,x+w,z+l],.8);if(!f.feasible)continue;
   let i=z*t.size+x;if(d.accum[i]>8)continue;
   let score=f.depth+.035*Math.log1p(d.accum[i])-.045*w*l;
