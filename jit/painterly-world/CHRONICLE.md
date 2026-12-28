@@ -116,3 +116,6 @@ While E30 CI runs, [fabrication-frame.mjs](fabrication-frame.mjs) introduces exp
 
 ## 2026-12-28T02:06:34.583Z — E31 qualified / E32 exposure history
 [evidence-E31.json](evidence-E31.json): all comparisons pass; close wood composition MAE 5.734 vs 3.504, far response reduced to 1.516. [E32 CPU evidence](evidence-E32-cpu.json): oriented-bound shelter rays and bounded exponential reaction pass open/covered/self exclusion/dry/time subdivision fixtures. Bounds conservative; reaction illustrative, not calibrated. Integration pending.
+
+## 2026-12-28T02:08:02.921Z — E32 spatial exposure integration
+Eight inset local corner exposure samples per component, interpolated in shader; exposure conditions metal color and roughness, independent weather control. Runtime 1006b74f7a40cd468a2b9656d4b594f6433599d4; CI f9c43869a82ebb6fe10b437dd177ad69ba76fdbb. Coarse corner interpolation and illustrative oxide coloration only; metalness and transport not yet modeled. Audit pending.
