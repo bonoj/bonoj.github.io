@@ -1,0 +1,27 @@
+name: Painterly region witness
+on:
+  push:
+    paths:
+      - 'jit/painterly-world/engine/substrate/**'
+      - 'jit/painterly-world/region-witness*'
+      - 'jit/painterly-world/tests/region-browser.mjs'
+      - '.github/workflows/painterly-region.yml'
+jobs:
+  witness:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: jit/painterly-world
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock three@0.160.0 playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: python3 -m http.server 8765 > /tmp/region-http.log 2>&1 &
+      - run: node tests/region-browser.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: region-witness
+          path: jit/painterly-world/region-witness.png

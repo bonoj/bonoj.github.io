@@ -247,3 +247,6 @@ Project terrain, biomass coloration and generated support solids from committed 
 
 ## 2026-12-28T04:50:58.301Z — Diagnostic region witness
 Stage standalone browser witness of authoritative region projection, seed URL, existing observer. Diagnostic only; browser runtime and public URL not verified. Prior runs [{"id":52226180185,"conclusion":"success"},{"id":52226180255,"conclusion":"success"},{"id":52226180162,"conclusion":"failure"}].
+
+## 2026-12-28T04:51:22.186Z — Browser witness gate
+Native projection/replay run 52226180185 passed. Correct observer target to array contract. Add independent browser workflow with screenshot artifact and encoded log for actual visual inspection. Runtime verification pending; historical audit remains failing.
