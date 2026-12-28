@@ -11,7 +11,7 @@ export function entrance(t,site,cell){
  for(let k=0;k<count;k++){let u=k/count,v=(k+1)/count,xx=x+dx*u,zz=z+dz*u,ex=x+dx*v,ez=z+dz*v;
  let x0=Math.min(xx,ex)-(dz?.35:0),x1=Math.max(xx,ex)+(dz?.35:0),z0=Math.min(zz,ez)-(dx?.35:0),z1=Math.max(zz,ez)+(dx?.35:0);
  if(x0<0||z0<0||x1>(t.size-1)*t.spacing||z1>(t.size-1)*t.spacing)return null;
- let hs=[t.height(x0,z0),t.height(x0,z1),t.height(x1,z0),t.height(x1,z1)],top=start+rise*v;if(Math.max(...hs)>top+1e-6)return null;
+ let hs=[t.height(x0,z0),t.height(x0,z1),t.height(x1,z0),t.height(x1,z1)],top=k===count-1?floor:start+rise*v;if(Math.max(...hs)>top+1e-6)return null;
  steps.push({x0,x1,z0,z1,bottom:Math.min(...hs)-.05,top});
  }
  return {cell,threshold:[qx,floor,qz],rise,run,steps};
