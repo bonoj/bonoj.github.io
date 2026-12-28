@@ -301,3 +301,6 @@ Human rejects ugly tiny water polygon. [Candidate](https://github.com/bonoj/bono
 
 ## 2026-12-28T06:11:16.662Z — E37 scene reflections and flood constraints
 [Native basin pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52236712571). [Candidate](https://github.com/bonoj/bonoj.github.io/commit/b527d466bcf703c256ff99501174e5242327a36b) renders actual mirrored scene geometry, excludes floodable cells from circulation and ecology, adds close water witness. New verification pending.
+
+## 2026-12-28T06:15:14.588Z — E37 riparian ecology
+[Reflection witness](https://github.com/bonoj/bonoj.github.io/actions/runs/52237343913) inspected; [publication](https://github.com/bonoj/bonoj.github.io/actions/runs/52237367155) passed and human confirmed pond. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/68f5fd35899f48aecc7d4dfe1c955b633f7520e6) derives shoreline moisture, botanical morphology, succession and soil gradients. New gates pending.
