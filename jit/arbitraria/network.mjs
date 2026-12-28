@@ -1,7 +1,7 @@
 import {elevation} from './terrain.mjs';
 import {depthAt} from './hydrology.mjs';
 export function connectivity(seed,paths,water,hubs=[]){
- const ps=Object.values(paths),cuts=ps.map(()=>[0,1]),links=[],cross=(a,b)=>a.x*b.z-a.z*b.x,sub=(a,b)=>({x:a.x-b.x,z:a.z-b.z}),point=(p,t)=>({x:p.a.x+(p.b.x-p.a.x)*t,z:p.a.z+(p.b.z-p.a.z)*t}),height=(p,q)=>p.crossing?p.deck:elevation(seed,q.x,q.z)+.15;
+ const ps=Object.values(paths),cuts=ps.map(()=>[0,1]),links=[],cross=(a,b)=>a.x*b.z-a.z*b.x,sub=(a,b)=>({x:a.x-b.x,z:a.z-b.z}),point=(p,t)=>({x:p.a.x+(p.b.x-p.a.x)*t,z:p.a.z+(p.b.z-p.a.z)*t}),height=(p,q)=>p.raised?elevation(seed,q.x,q.z)+p.raised:p.crossing?p.deck:elevation(seed,q.x,q.z)+.15;
  for(let i=0;i<ps.length;i++)for(let j=0;j<i;j++){const p=ps[i],q=ps[j],a=sub(p.b,p.a),b=sub(q.b,q.a),d=cross(a,b);if(Math.abs(d)<1e-9)continue;const c=sub(q.a,p.a),t=cross(c,b)/d,s=cross(c,a)/d;if(t< -1e-8||t>1+1e-8||s< -1e-8||s>1+1e-8)continue;const x=Math.max(0,Math.min(1,t)),y=Math.max(0,Math.min(1,s));if(Math.abs(height(p,point(p,x))-height(q,point(q,y)))>.35)continue;cuts[i].push(x);cuts[j].push(y);links.push([i,x,j,y])}
  const root=ps.findIndex(p=>p.id==='P0');if(root>=0)cuts[root].push(.5);
  const adj=new Map(),key=(i,t)=>i+':'+t.toFixed(8),join=(a,b)=>{if(!adj.has(a))adj.set(a,[]);if(!adj.has(b))adj.set(b,[]);adj.get(a).push(b);adj.get(b).push(a)};
