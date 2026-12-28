@@ -1,3 +1,4 @@
+import {entrance} from './entrance.mjs';
 import {walkGraph,route} from './navigation.mjs';
 import {world} from './world.mjs';
 import {synthesize,structure} from './synthesis.mjs';
@@ -7,7 +8,7 @@ export function inhabit(seed){
  const a=synthesize(seed),t=a.terrain,d=a.drainage,fields=environment(t,d),sites=a.sites.map(s=>({...s,structure:fabricate({...s,structure:structure(s)})}));
  const graph=walkGraph(t,sites),entry=graph.links.findIndex(a=>a.length>0);
  const reachable=new Set();if(entry>=0){let q=[entry];reachable.add(entry);for(let i=0;i<q.length;i++)for(let j of graph.links[q[i]])if(!reachable.has(j)){reachable.add(j);q.push(j)}}
- const access=sites.map(s=>{let [x0,z0,x1,z1]=s.foundation.footprint;let candidates=[...reachable].filter(i=>{let x=i%t.size*t.spacing,z=Math.floor(i/t.size)*t.spacing;return x>=x0-t.spacing&&x<=x1+t.spacing&&z>=z0-t.spacing&&z<=z1+t.spacing});candidates.sort((a,b)=>Math.abs(t.heights[a]-s.foundation.top)-Math.abs(t.heights[b]-s.foundation.top)||a-b);return {site:s.id,approach:candidates[0]??null}});
+ const access=sites.map(s=>{let [x0,z0,x1,z1]=s.foundation.footprint;let candidates=[...reachable].filter(i=>{let x=i%t.size*t.spacing,z=Math.floor(i/t.size)*t.spacing;return x>=x0-t.spacing&&x<=x1+t.spacing&&z>=z0-t.spacing&&z<=z1+t.spacing});candidates.sort((a,b)=>Math.abs(t.heights[a]-s.foundation.top)-Math.abs(t.heights[b]-s.foundation.top)||a-b);let connection=candidates.map(i=>entrance(t,s,i)).find(Boolean)??null;return {site:s.id,approach:connection?.cell??null,connection}});
  const paths=access.flatMap(a=>a.approach===null?[]:[{site:a.site,cells:route(graph,entry,a.approach)}]);
  const traffic=Array(t.heights.length).fill(0);for(const p of paths)for(const i of p.cells)traffic[i]++;
  const circulation={entry,graph,access,paths,traffic};
