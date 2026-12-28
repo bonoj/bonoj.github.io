@@ -178,3 +178,6 @@ Human rejects entire living-waterworks scene, including arbitrary wheel orientat
 
 ## 2026-12-28T03:23:15.664Z — Perceptual objective reaffirmed
 Human supplied the painterly cloister and valley image: “This is the world we're building. Through systems, not authorship.” Persist interpretation in PROGRAM; no new scene or image generated. Reference image bytes remain in conversation.
+
+## 2026-12-28T03:31:33.809Z — System inventory
+Enumerate seven domains of world substrate, physical integrity, living environment, constructed environment, perception, agency and verification in [SYSTEMS.md](SYSTEMS.md). Provisional inventory only; no implementation claimed.
