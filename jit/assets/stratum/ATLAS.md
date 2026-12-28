@@ -43,3 +43,27 @@ A civilization inhabits the skeleton of an immense, beached leviathan. Its verte
 [Scene](./sunken-sun.html)
 
 An entire civilization built around the cultivation of heat. Eleven observatories occupy the rim of a volcanic crater. Monumental mechanical petals extend inward, gathering sunlight into a communal ceramic furnace. Kilns and thermal conduits populate the slopes below. The entire city is an appliance. Its architecture is inseparable from its economy. As infrastructure deteriorates, petals descend into the crater, burying the furnace beneath the machinery that once sustained it. Basalt, burnished gold, terracotta, porcelain and pale green glass.
+
+## Cloudloom (062F)
+
+[Scene](./cloudloom.html?v=d5c4b6e)
+
+Cloud-harvesting towers suspend condensation sails above a dry ravine. Water is the reason for every connection. Failure tears sails and dries reservoirs.
+
+Seeded deterioration; causal systems prospective. Syntax checked; live rendering unverified.
+
+## Rootvault (062G)
+
+[Scene](./rootvault.html?v=0b25d4f)
+
+A subterranean archive inhabits exposed roots of a colossal tree. Ceramic tablets occupy galleries, and fungal colonies reclaim the structure. Memory has a material substrate.
+
+Seeded deterioration; causal systems prospective. Syntax checked; live rendering unverified.
+
+## Glasswake (062H)
+
+[Scene](./glasswake.html?v=1b11fa9)
+
+A desert railway follows the migrating shadow of a mobile sunshade. Settlements cluster around its track and glass reservoirs. Failure fragments the route and leaves archaeological strata.
+
+Seeded deterioration; causal systems prospective. Syntax checked; live rendering unverified.
