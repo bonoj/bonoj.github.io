@@ -295,3 +295,6 @@ Registered [E37-01](evidence/attempts/attempt-E37.json). [Source](https://github
 
 ## 2026-12-28T05:53:05.932Z — E37 temporal hydrology
 [Native](https://github.com/bonoj/bonoj.github.io/actions/runs/52234718711) and [browser](https://github.com/bonoj/bonoj.github.io/actions/runs/52234686659) passed; three captures inspected. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/a6b81f35f46e7c3917445178f8c26bad4a56f74e) evolves pool budgets atomically with ecology and clock, verifies drying/rewetting and exposes temporal browser witness. New verification pending. Overflow export and evaporation proxy remain limited.
+
+## 2026-12-28T06:06:32.665Z — E37 water scale and optics
+Human rejects ugly tiny water polygon. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/56018cf5f535c4ffe66dc6fc43f49e5f955ff9a1) expands terrain containment to spill-connected basins, reserves land before settlement, retains depth and projects shoreline transparency and Fresnel sky response. Multi-cell fixture added. New gates pending; actual reflections and stream flow remain absent.
