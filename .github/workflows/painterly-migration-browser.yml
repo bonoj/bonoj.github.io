@@ -1,8 +1,8 @@
 name: Painterly migration browser gate
 on:
   push:
-    branches: [painterly-pristine-root]
-    paths: ['.github/workflows/painterly-migration-browser.yml']
+    branches: [master, painterly-pristine-root]
+    paths: ['.github/workflows/painterly-migration-browser.yml', 'jit/painterly-world/runtime/**', 'jit/painterly-world/world/**', 'jit/painterly-world/experiments/e35.*']
 permissions:
   contents: read
 jobs:
@@ -56,3 +56,8 @@ jobs:
           PY
       - run: python3 -m http.server 8765 --directory site &
       - run: node jit/painterly-world/tests/migration-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: living-world
+          path: e35.png
