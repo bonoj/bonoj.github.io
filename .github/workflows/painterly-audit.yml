@@ -37,7 +37,7 @@ jobs:
           node jit/painterly-world/tests/layout-audit.mjs
           node jit/painterly-world/tests/cycle-audit.mjs
       - name: Execute independent browser audit
-        run: set -o pipefail; node jit/painterly-world/tests/exposure-audit-v3.mjs http://127.0.0.1:8765/jit/painterly-world/e34.html | tee audit.json
+        run: set -o pipefail; node jit/painterly-world/tests/exposure-audit-v3.mjs http://127.0.0.1:8765/jit/painterly-world/experiments/e34.html | tee audit.json
         shell: bash
       - uses: actions/upload-artifact@v4
         if: always()
