@@ -142,3 +142,6 @@ Attempt and evidence records moved into evidence/attempts and evidence/results; 
 
 ## 2026-12-28T02:37:19.326Z — Layout verification and simulation seed
 Recursive syntax/import audit added to CI. Fixed-step water cycle under engine/simulation, externally powered pump, turbine output and provisional biomass response. 3600 steps locally executed before pump accounting addition; water conserved to floating point precision. No visual integration yet. CI pending.
+
+## 2026-12-28T02:45:37.441Z — Pristine root promoted
+Migration candidate b54e1f33e53cf88240318d87622c6a57459ef4f0 promoted by leased fast-forward. [Layout and bundle gate](https://github.com/bonoj/bonoj.github.io/actions/runs/52211343951): 78 modules, 221 imports, 32 bundles. [Deployment-shaped browser gate](https://github.com/bonoj/bonoj.github.io/actions/runs/52211564182): 32 legacy URLs/assets HTTP 200; index, E31, E34 booted. Live Pages deployment pending. E35 living environment remains active.
