@@ -131,3 +131,5 @@ Human accepted clouds, rain, snow and fog as adequate foundations, especially lo
 ### Light shafts
 
 Human accepted smoke and darkness, fire needs work. [Godray and piercing modes](./weather-lab.html?v=09e84cf), commit 09e84cf363fdf1b29093d622551eb2b70b462228. Additive tapered shaft meshes with edge/end fades; primary shaft reduces local fog optical depth along its axis and tints surfaces within its footprint. Darkness sprites themselves are not volumetrically relit; secondary shafts are visual only. No actual occluder-derived scattering or shadow maps. JS syntax verified, GLSL/browser and human acceptance pending.
+
+[Atmospheric and dynamic phenomena program](./PHENOMENA.md) — all fifteen proposed visual investigations, existing atmospheric acceptance and nightfall-first continuation. Migration deferred.
