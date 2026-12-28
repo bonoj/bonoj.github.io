@@ -37,3 +37,11 @@ Recovered public documentation and research abstracts:
 - https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/ : Propagande TSL WebGPU background, staged Voronoi/hatch/grain/gradient, useful print art direction but screen-space background not surface-coherent geometry. Inspiration only pending source/license.
 
 Priority: inspect and pin spite/sketch exact modules and dependencies; reproduce upstream demo before port; recover Woan stroke sheets and verify rights; inspect WatercolorPass and r160 SSAOPass; compare original outputs with human before inventing new variants. No actual live demo interaction or source-file audit completed this turn; no claims of visual acceptance. Prioritize static marks, no boil by default. Preserve palette and geometry. Separate screen-space style from surface-anchored marks.
+
+## Interactive upstream viewing shortlist
+
+- [Tonal crosshatching](https://spite.github.io/cross-hatching/) — lighting-dependent stroke density.
+- [Digital Inktober cabinet](https://spite.github.io/sketch/) — prioritize Technical Illustration (post-technical), Crosshatching III, Illustrated Color (post-cartoon II), and Blueprint. Select these from the upstream cabinet; individual deep links not independently recovered in this persistence turn.
+- Proposed pairings: Technical Illustration × Industrial; Crosshatching III × Tidemarrow.
+
+These are upstream visual witnesses, not Stratum ports. Record human impressions before implementation. No live rendering or local archival of upstream code/assets performed.
