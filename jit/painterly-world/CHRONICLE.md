@@ -217,3 +217,6 @@ Add downhill drainage graph with catchment conservation and closed sampled-bed b
 
 ## 2026-12-28T04:29:24.581Z — G1 projection integration
 Native ECS/BVH run 52224332407 and terrain/support run 52224402153 passed. Qualify candidate adapters within fixture scope. Stage Three terrain mesh projection and BVH ray comparison against authoritative height across eight seeds. Hydrology run 52224450605 pending. No visual acceptance claimed.
+
+## 2026-12-28T04:30:58.742Z — Integrated site feasibility
+Generate sites from terrain slope/foundation depth and drainage accumulation, derive platform/support interfaces. 32-seed native fixture staged. Thresholds provisional, no architectural or visual acceptance. Prior runs [{"id":52224512667,"conclusion":null},{"id":52224512628,"conclusion":"success"},{"id":52224512704,"conclusion":null}].
