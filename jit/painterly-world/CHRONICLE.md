@@ -107,3 +107,6 @@ E25 run 52203599676 passed 12 captures and zero browser errors, but artifact onl
 
 ## 2026-12-28T01:54:15.926Z — E29 qualified / E30 channel isolation
 [evidence-E29.json](evidence-E29.json): zero errors, repeat noise zero, wood baseline response restored, stone unchanged. E30 independently disables composition and relief; 45 captures and 27 comparisons, asserts nonempty masks, zero repeat noise and unchanged stone composition control. CI 097c359c7ed702fd73ff1c519ad4d16e8316424a. Composition still combines color and roughness; individual separation later if needed.
+
+## 2026-12-28T01:58:48.558Z — Fabrication frame staging
+While E30 CI runs, [fabrication-frame.mjs](fabrication-frame.mjs) introduces explicit local grain-axis override and longest-dimension fallback, axial primitives use Y. Four CPU fixtures pass (table top X, leg Y, strut Y, explicit X). Not integrated yet; E30 remains active. Source 382d2479f24a6b2d4d2518950be02149bdd6a04c.
