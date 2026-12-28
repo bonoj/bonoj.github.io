@@ -6,8 +6,10 @@ export function pools(t,d,sites,rain=.015){
  for(let i of d.sinks){let x=i%n,z=Math.floor(i/n);if(x<1||z<1||x>=n-1||z>=n-1)continue;
  let ring=[i-1,i-n,i-n+1,i+1,i+n,i+n-1],rim=Math.min(...ring.map(j=>t.heights[j])),bed=t.heights[i];if(rim-bed<.025)continue;
  let px=x*t.spacing,pz=z*t.spacing;if(sites.some(s=>{let [a,b,c,d]=s.foundation.footprint;return px+t.spacing>a&&px-t.spacing<c&&pz+t.spacing>b&&pz-t.spacing<d}))continue;
- let tris=ring.map((j,k)=>[point(i),point(j),point(ring[(k+1)%6])]),capacity=measure(tris,rim).volume,volume=Math.min(capacity*.85,rain*d.accum[i]*t.spacing*t.spacing);if(volume<=0)continue;
+ let tris=ring.map((j,k)=>[point(i),point(j),point(ring[(k+1)%6])]),capacity=measure(tris,rim).volume,volume=Math.min(capacity*.85,rain*d.accum[i]*t.spacing*t.spacing);
  let lo=bed,hi=rim;for(let k=0;k<48;k++){let m=(lo+hi)/2;if(measure(tris,m).volume>volume)hi=m;else lo=m}
- let level=(lo+hi)/2,m=measure(tris,level);out.push({id:'pool-'+i,cell:i,level,rim,volume:m.volume,capacity,surface:m.surface});
+ let level=(lo+hi)/2,m=measure(tris,level);if(volume>0)out.push({id:'pool-'+i,cell:i,level,rim,volume:m.volume,capacity,surface:m.surface,triangles:tris,catchment:d.accum[i]*t.spacing*t.spacing});
  }return out;
 }
+
+export function evolvePools(previous,rain,evaporation){if(![rain,evaporation].every(x=>Number.isFinite(x)&&x>=0))throw Error('invalid weather');return previous.map(p=>{let input=rain*p.catchment,available=p.volume+input,loss=Math.min(available,evaporation*p.catchment),overflow=Math.max(0,available-loss-p.capacity),target=available-loss-overflow;let lo=Math.min(...p.triangles.flat().map(v=>v[1])),hi=p.rim;for(let i=0;i<48;i++){let m=(lo+hi)/2;if(measure(p.triangles,m).volume>target)hi=m;else lo=m}let level=target===0?Math.min(...p.triangles.flat().map(v=>v[1])):(lo+hi)/2,m=measure(p.triangles,level);return {...p,level,volume:target,surface:target===0?[]:m.surface,budget:{input,loss,overflow}}})}
