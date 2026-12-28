@@ -1,0 +1,15 @@
+// Pure local assembly descriptors; original fabric survives occupation changes.
+export function assembly(a){
+ const w=a.width,d=a.depth,h=a.height,parts=[];
+ const add=(id,x,y,z,sx,sy,sz,material)=>parts.push({id,x,y,z,sx,sy,sz,material});
+ add('foundation',0,.12,0,w*1.08,.24,d*1.08,'stone');
+ add('shell',0,h/2,0,w,h,d,'wall');
+ if(a.originalRole==='workshop'){add('industrial-roof',0,h+.18,0,w*1.08,.36,d*1.08,'metal');add('chimney',w*.32,h+.65,-d*.28,.24,1.3,.24,'brick');}
+ else if(a.originalRole==='market'){add('cornice',0,h+.12,0,w*1.1,.24,d*1.1,'stone');for(const x of [-.35,0,.35])add('pier'+x,w*x,h*.43,d*.49,.13,h*.86,.15,'stone');}
+ else {add('ridge',0,h+.2,0,w*.7,.4,d*1.04,'roof');}
+ if(a.role==='market')add('occupation-awning',0,h*.55,-d*.56,w*.82,.12,d*.18,'cloth');
+ if(a.role==='warehouse')add('occupation-loading',0,h*.32,-d*.51,w*.65,h*.62,.12,'metal');
+ if(a.role==='workshop')add('occupation-door',0,h*.35,-d*.51,w*.45,h*.65,.12,'metal');
+ if(a.role==='home')add('occupation-door',0,h*.28,-d*.51,w*.25,h*.52,.12,'wood');
+ return parts;
+}
