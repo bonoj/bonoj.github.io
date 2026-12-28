@@ -1,0 +1,4 @@
+import {node,seeded} from '../engine/geometry/relational-v4.mjs';import {portal,tree} from './grammars/grammars-v4.mjs';
+const stone={material:'stone',edge:.025},wood={material:'wood',edge:.014},metal={material:'metal',edge:.012};
+const box=(id,size,at,surface=stone)=>node(id,'box',size,at,[],surface);
+export function complex(){const parts=[];for(let i=0;i<4;i++){let a=portal();parts.push({...a,id:'vault'+i,at:[-6+i*4,0,-4]})}for(let i=0;i<20;i++)for(let j=0;j<7;j++)parts.push(box('paving'+i+'_'+j,[.78,.22,.78],[(i-9.5)*.8,-.11,j*.8-2]));for(let i=0;i<14;i++)parts.push(box('deck'+i,[.28,.12,2.1],[-3+i*.3,2.2,-1],wood));for(let x of [-3,1])for(let z of [-2,0])parts.push(box('support'+x+'_'+z,[.16,2.2,.16],[x,1.1,z],metal));for(let i=0;i<3;i++){let t=tree();parts.push({...t,id:'tree'+i,at:[-7+i*7,0,-6]})}for(let x of [-2.2,2.2])parts.push(box('channel'+x,[.45,.8,6],[x,-.15,3]));return node('complex','group',[18,8,15],[0,0,0],parts)}
