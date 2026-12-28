@@ -1,8 +1,8 @@
 // Adapted from bonoj/Abyss shell/arcana/terrain.js blob 0a56805683f5f153a08b100868c983cbace61bd3. Preserve signed field, extraction and contacts.
 import * as T from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 // Signed field, tetrahedral chunk extraction and aperture shader migrated from Wanderer Separated.
-export function createTerrain({topology='reference',testBorehole=null,surface=null,halfExtent=25.2,aperture=true}={}){
- const NX=85,NY=21,NZ=85,MINY=-3.6,MAXY=3.6,WORLD_HALF=halfExtent,CHUNK=10,CX=Math.ceil((NX-1)/CHUNK),CZ=Math.ceil((NZ-1)/CHUNK);
+export function createTerrain({topology='reference',testBorehole=null,surface=null,halfExtent=25.2,aperture=true,minY=-3.6,maxY=3.6}={}){
+ const NX=85,NY=21,NZ=85,MINY=minY,MAXY=maxY,WORLD_HALF=halfExtent,CHUNK=10,CX=Math.ceil((NX-1)/CHUNK),CZ=Math.ceil((NZ-1)/CHUNK);
  const depositedMaterial=new Map();
  const MATERIALS=[
  {id:0,name:'neutral bedrock',color:0x747b7d},
@@ -70,7 +70,7 @@ export function createTerrain({topology='reference',testBorehole=null,surface=nu
  fieldMin=Infinity;fieldMax=-Infinity;solidCount=0;voidCount=0;
  for(let z=0;z<NZ;z++)for(let y=0;y<NY;y++)for(let x=0;x<NX;x++){
   const X=xp(x),Y=yp(y),Z=zp(z);
-  let top=surface?surface(X,Z):topology==='atlas'?atlas.fields.elevation[x+NX*z]:1.15,bottom=surface?-3.55:-1.15;
+  let top=surface?surface(X,Z):topology==='atlas'?atlas.fields.elevation[x+NX*z]:1.15,bottom=surface?MINY+.05:-1.15;
   for(const op of operations){if(op.kind==='through-hole')continue;const d=Math.hypot(X-op.x,Z-op.z)/op.r;if(d<1){const w=(1-d*d)**2;if(op.face==='top')top+=op.delta*w;else bottom-=op.delta*w}}
   let v=Math.min(top-Y,Y-bottom);
   for(const op of operations){if(op.kind!=='through-hole')continue;const d=Math.hypot(X-op.x,Z-op.z);v=Math.min(v,d-op.r)}
