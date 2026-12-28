@@ -125,3 +125,6 @@ User reports black unlit metal. [Failed evidence](evidence-E32-failed.json) conf
 
 ## 2026-12-28T02:13:21.267Z — Repair frontier reconciled
 E32 rejected in state and attempt; E33 active, run [52207727353](https://github.com/bonoj/bonoj.github.io/actions/runs/52207727353). Required reads now include current exposure and fabrication machinery. Runtime qualification pending.
+
+## 2026-12-28T02:18:19.305Z — Unified living world direction
+User directs one shared environment, stationary observer, moving light, machines and biology; autonomous automation-game-like behavior. Governing direction persisted in PROGRAM.md. Isolated fixtures remain automated QA; primary human test is opening the living scene. E33 repair remains prerequisite.
