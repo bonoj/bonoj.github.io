@@ -12,3 +12,13 @@ Human rejects specimen-by-specimen visual babysitting. Research established tech
 
 ## Unified living world — governing direction
 One persistent environment integrates architecture, industry, geology and biology under common lighting and atmosphere. Stationary observer by default; the world moves, not the actor. Opening the JIT is the human visual test, with no navigation or menu required. Machines perform resource transformations, water flows, organisms respond to conditions, light moves. Motion should emerge from state and relationships wherever practical, not merely decorative loops. Advance macro, meso, micro and environmental systems concurrently through a coherent scene. Retain isolated fixtures as automated regression tests, not the primary experience. After E33 repair, prioritize integrated world synthesis over further isolated material tuning. Use deterministic simulation time and observable causal state; no claim of persistence between browser sessions until implemented.
+
+## Living world advancement — E36 onward
+Concurrent streams, not sequential phases. Each substantial iteration advances several in the same inhabited environment:
+1. Spatial coherence: terrain, foundations, structural connections, waterways, believable proportions.
+2. Mechanical coherence: reservoirs, sluices, wheels, shafts, gears, pumps coupled to resources and energy.
+3. Material coherence: shared surface machinery, fabrication detail, weathering and wear driven by local conditions.
+4. Ecological coherence: soil, roots, moss, climbing plants and competition responding to water, light and space.
+5. Painterly coherence: atmospheric depth, reflected light, moving shadows, water optics and composition.
+6. Emergence: accumulated history, wear, erosion, colonization and resource changes.
+The waterworks is the first inhabited expression of a general-purpose macro/meso/micro engine, not its limit. No disposable demonstrations or isolated material campaigns; automated fixtures remain regression tools. Invisible observer controls, no avatar or menus. E36: terrain, hydraulic topology and structural coherence together. Preserve E35 as historical baseline. Independently verify runtime, simulation and deployment before qualification.
