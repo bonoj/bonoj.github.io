@@ -97,3 +97,7 @@ Seeded aging; live rendering unverified.
 [Illustrative rendering exploration](./ILLUSTRATIVE-RENDERING.md) — six composable tracks, baseline fixtures, reference recovery, visual and mobile acceptance, integration across all worlds.
 
 [Executable rendering laboratory](./render-lab.html?v=f591577) — initial five profiles, eleven worlds, moving light and capture.
+
+## Atlas World — 2026-12-28
+
+[Shared world](./world.html?v=4e4ae36) · source 4e4ae36170febdb435e21a802fec3db278779b72. Eleven existing builders placed into a provisional common geography, fifteen authored corridors, shared age control, region focus and original ink. Mountain north: Rootvault, Citadel, Cloudloom; interior: Wellwood, Stratum, Seedfleet, Inversion, Glasswake, Sunken Sun; southern coast: Tidemarrow and Bellreef. Geography and corridors are hypotheses, not generated history or simulated transport. Region focus changes detail budget; terrain seams and browser performance unverified. Next: inspect actual world, reconcile terrain boundaries, establish shared hydrology, resources, movement and historical dependencies. Preserve independent region pages.
