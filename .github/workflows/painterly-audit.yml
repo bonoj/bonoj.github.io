@@ -4,6 +4,7 @@ on:
     branches: [master]
     paths:
       - '.github/workflows/painterly-audit.yml'
+      - 'jit/painterly-world/browser-audit.mjs'
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,7 +22,7 @@ jobs:
       - name: Serve exact checkout
         run: python3 -m http.server 8765 > /tmp/painterly-server.log 2>&1 &
       - name: Execute independent browser audit
-        run: node jit/painterly-world/browser-audit.mjs http://127.0.0.1:8765/jit/painterly-world/e23.html | tee audit.json
+        run: set -o pipefail; node jit/painterly-world/browser-audit.mjs http://127.0.0.1:8765/jit/painterly-world/e23.html | tee audit.json
         shell: bash
       - uses: actions/upload-artifact@v4
         if: always()
