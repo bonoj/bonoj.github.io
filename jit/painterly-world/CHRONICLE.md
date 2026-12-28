@@ -163,3 +163,6 @@ Human reports occluded-edge flicker and incoherent construction. Found duplicate
 
 ## 2026-12-28T03:11:48.425Z — E36 browser recovery and contact gate
 [Browser pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52214758379), [publisher pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52214758285). Zero duplicate vertex sets, four deck support contacts, 317 leaves, 34 URLs. [Evidence](evidence/results/evidence-E36-browser.json). Extend existing oriented-box overlap to explicit pair-specific bounded contact allowances; no blanket exemptions. Gate all box-envelope penetrations in complex; wedges, curved solids, terrain and dynamic mechanisms remain outside this gate. E36 attempt remains staged pending structural and rendered witness.
+
+## 2026-12-28T03:15:02.152Z — E36 hydraulic semantic correction
+Human identifies wheel disconnected from water. Derive wheel position/axis, bearings, delivery and discharge from basin topology; open upstream wall at outlet; project race to wheel. Add semantic assertions and four deterministic camera/light captures. Captures not yet inspected; no visual acceptance claimed. Race remains simplified, no fluid solver.

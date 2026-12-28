@@ -14,3 +14,5 @@ The waterworks is the first inhabited expression of a general-purpose macro/meso
 Preserve historical experiments; separate domain, projection, rendered consequence, publication and human acceptance. Current frontier is STATE.json, not this program. No new image generation without explicit approval. Historical program: workspace/archive/PROGRAM-pre-E36.md.
 
 Structural gate: prevent duplicate/coplanar faces, distinguish intended joints from accidental intersections, derive excavation and foundations from site; validate moving-light rendered consequences before qualification. Shadow bias is secondary to geometry repair.
+
+Semantic and visual gate: derive machinery from resource topology and mating interfaces; inspect overview, side, reverse and low-angle rendered witnesses independently before acceptance. Automated geometry checks are necessary but insufficient. Preserve captures and actual reviewer findings; never equate screenshot production with inspection.
