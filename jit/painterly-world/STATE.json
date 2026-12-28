@@ -1,7 +1,7 @@
 {
-  "revision": 35,
+  "revision": 36,
   "adoptionRevision": 0,
-  "active": "E33",
+  "active": "E34",
   "tasks": [
     {
       "id": "E01",
@@ -287,19 +287,28 @@
     },
     {
       "id": "E33",
-      "status": "ready",
+      "status": "rejected",
       "depends": [
         "E31"
       ],
       "objective": "Restore live metal response and validate weathering",
       "nextAction": "Recover run 52207727353; compare pristine metal against E31 and require positive weather response"
+    },
+    {
+      "id": "E34",
+      "status": "ready",
+      "depends": [
+        "E31"
+      ],
+      "objective": "Restore qualified shader and component-level exposure",
+      "nextAction": "Recover b567f63b83c9732ee55420a8e8637350b2039134; verify positive metal response before living world"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E33"
+      "next": "E34"
     }
   ],
   "requiredReads": [
@@ -363,6 +372,7 @@
     "attempt-E30.json",
     "attempt-E31.json",
     "attempt-E32.json",
-    "attempt-E33.json"
+    "attempt-E33.json",
+    "attempt-E34.json"
   ]
 }
