@@ -1,0 +1,45 @@
+# Stratum — atlas and field notes
+
+2026-12-28 · Specimen 062 and companions
+
+## Shared proposition
+
+Graphics are a legible projection of interesting systems. Barebones but elegant in its simplicity is sufficient to begin inhabiting a world with systems. The visual language should recede into the background. Industrial and woodland need not be separate technological universes: they can express the same machinery at different scales and stages of civilization. This is a convergence of Strand, Patina, Mythogenesis and Evermore.
+
+The age slider should eventually become a historical scrubber rather than a deterioration parameter. Present scenes use seeded prescribed geometry and decay, not coupled physical, economic or historical simulation. The notes below preserve conversation language with light editorial consolidation; proposed causal extensions are not claims of implementation.
+
+## Stratum — Industrial archaeology
+
+[Scene](./index.html)
+
+Interpret images as manifestations of systems, not compositions of objects. Hierarchical complexity, relational geometry, historical superposition and partial revelation. We don't want this particular ruin; we want a universe capable of producing ruins this interesting without anyone having to design them individually. E01 is a Canvas projection of seeded geometry, not a structural solver.
+
+## Industrial — E02
+
+[Scene](./experiment-02.html)
+
+Same world. Better aperture into it. Monumental infrastructure, layered conduits, fallen trusses and partially buried machinery. Preserve the illustrative aesthetic while replacing the projection with depth-tested Three.js. Graphics are a legible projection of interesting systems, not the objective.
+
+## Woodland Common
+
+[Scene](./woodland.html)
+
+The interesting question is no longer how to draw a village, but what causes a village to exist, flourish, change and disappear. Eight inward-facing households surround a common well. Hydrology replenishes groundwater; ecology governs competition and decomposition; material economy supports construction and maintenance; inhabitation creates paths, gardens and exchange; history leaves evidence of drought, abandonment, migration and reconstruction. Eventually the age slider becomes a historical scrubber rather than a deterioration parameter. These systems are prospective, not implemented.
+
+## Amethyst Citadel
+
+[Scene](./citadel.html)
+
+Snowy purple mountain, asymmetric crystal towers and floating habitats. Magitech connects the settlement through crystalline levitation cores, suspended conduits and elevated bridges. At its height the network sustains aerial habitation; decline severs links and disables cores; ruin grounds habitats and leaves shattered spires. Amethyst, silver, lavender and glacial white. The causal opportunity is a dependency network in which energy, maintenance and habitation determine what remains aloft.
+
+## The Tidemarrow
+
+[Scene](./tidemarrow.html)
+
+A civilization inhabits the skeleton of an immense, beached leviathan. Its vertebrae support a communal thoroughfare. Houses hang from its ribs. Bronze baskets cultivate tidal gardens in the surrounding shallows. Its open jaws form the entrance to the settlement. Biology has become architecture, and architecture is becoming geology. Three different systems inhabiting the same matter across time. Ivory, oxidized bronze, sea green and muted turquoise.
+
+## The Sunken Sun
+
+[Scene](./sunken-sun.html)
+
+An entire civilization built around the cultivation of heat. Eleven observatories occupy the rim of a volcanic crater. Monumental mechanical petals extend inward, gathering sunlight into a communal ceramic furnace. Kilns and thermal conduits populate the slopes below. The entire city is an appliance. Its architecture is inseparable from its economy. As infrastructure deteriorates, petals descend into the crater, burying the furnace beneath the machinery that once sustained it. Basalt, burnished gold, terracotta, porcelain and pale green glass.
