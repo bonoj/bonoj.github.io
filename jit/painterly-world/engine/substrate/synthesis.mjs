@@ -3,13 +3,16 @@ import {terrain,foundation,supportAudit} from './terrain.mjs';
 import {drainage} from './hydrology.mjs';
 // Generate candidate sites from terrain, not scene coordinates.
 export function synthesize(seed){
- const t=terrain(seed),d=drainage(t),sites=[],basins=pools(t,d,[]);
- for(let z=1;z<t.size-3;z+=3)for(let x=1;x<t.size-3;x+=3){
-  if(basins.some(p=>p.triangles.some(tri=>Math.min(...tri.map(v=>v[0]))<x+2&&Math.max(...tri.map(v=>v[0]))>x&&Math.min(...tri.map(v=>v[2]))<z+2&&Math.max(...tri.map(v=>v[2]))>z)))continue;
-  let f=foundation(t,[x,z,x+2,z+2],.8);if(!f.feasible)continue;
+ const t=terrain(seed),d=drainage(t),sites=[],candidates=[],basins=pools(t,d,[]);
+ for(let z=1;z<t.size-4;z++)for(let x=1;x<t.size-4;x++)for(const [w,l] of [[2,2],[3,2],[2,3],[3,3]]){
+  if(basins.some(p=>p.triangles.some(tri=>Math.min(...tri.map(v=>v[0]))<x+w&&Math.max(...tri.map(v=>v[0]))>x&&Math.min(...tri.map(v=>v[2]))<z+l&&Math.max(...tri.map(v=>v[2]))>z)))continue;
+  let f=foundation(t,[x,z,x+w,z+l],.8);if(!f.feasible)continue;
   let i=z*t.size+x;if(d.accum[i]>8)continue;
-  sites.push({id:'site-'+x+'-'+z,foundation:f,catchment:d.accum[i]});
+  let score=f.depth+.035*Math.log1p(d.accum[i])-.045*w*l;
+  candidates.push({id:'site-'+x+'-'+z,foundation:f,catchment:d.accum[i],score});
  }
+ candidates.sort((a,b)=>a.score-b.score||a.id.localeCompare(b.id));
+ for(const s of candidates){let [a,b,c,d]=s.foundation.footprint;if(sites.some(q=>{let [e,f,g,h]=q.foundation.footprint;return a<g+1.2&&c>e-1.2&&b<h+1.2&&d>f-1.2}))continue;sites.push(s);if(sites.length>=18)break}
  sites.sort((a,b)=>a.foundation.depth-b.foundation.depth||a.id.localeCompare(b.id));
  return {seed,terrain:t,drainage:d,sites};
 }
