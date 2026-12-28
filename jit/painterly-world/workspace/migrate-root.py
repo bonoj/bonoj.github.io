@@ -30,12 +30,4 @@ for f in [p/'STATE.json',p/'README.md',p/'PROGRAM.md',p/'CONTINUATION.md',p/'CHR
     for old,new in mapping.items():
         s=re.sub(r'(?<![\w/.-])'+re.escape(old)+r'(?![\w.-])',new,s)
     f.write_text(s)
-# Deploy legacy HTML URLs from archive; bundle archive modules.
-w=Path('.github/workflows/stable-world.yml')
-s=w.read_text().replace("p.glob('e[0-9][0-9].mjs')","(p/'experiments').glob('e[0-9][0-9].mjs')")
-s=s.replace("for page in [p/'index.html',*sorted(p.glob('e[0-9][0-9].html'))]:","for archived in sorted((p/'experiments').glob('e[0-9][0-9].html')):\n              (p/archived.name).write_text(archived.read_text())\n          for page in [p/'index.html',*sorted(p.glob('e[0-9][0-9].html'))]:")
-s=s.replace("(e[0-9][0-9])\\.mjs","(?:experiments/)?(e[0-9][0-9])\\.mjs")
-w.write_text(s)
-w=Path('.github/workflows/painterly-audit.yml')
-w.write_text(w.read_text().replace('/painterly-world/e34.html','/painterly-world/experiments/e34.html'))
 print('Root:', sorted(x.name for x in p.iterdir()))
