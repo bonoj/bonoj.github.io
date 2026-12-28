@@ -83,3 +83,6 @@ Local Chromium present but DNS unavailable. Added isolated GitHub Actions audit 
 
 ## 2026-12-28T01:35:10.746Z — E24 CI environment repair
 Run 52203113360 failed before browser execution: ubuntu-latest resolved to 26.04, unsupported by pinned Playwright. Pinned ubuntu-24.04 in 15774d4af9c690bd0f2b08919e8522143f56b27b; retry pending. No rendering evidence yet.
+
+## 2026-12-28T01:36:32.142Z — E24 browser audit qualified
+[Full runtime evidence](evidence-E24.json) recovered from successful run 52203259013 job 161429737732. 16 closed component meshes, 3088 triangles, zero reported topology or browser errors, 221 draw calls. Screenshot artifact 18013367071 captured but not visually inspected. E23/E24 qualified for runtime only. E25 multi-view and moving-light visual regression next.
