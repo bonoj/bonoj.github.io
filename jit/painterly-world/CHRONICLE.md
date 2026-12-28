@@ -74,3 +74,6 @@ Executed upstream Three r160 BoxGeometry constructor with minimal buffer stubs, 
 
 ## 2026-12-28T01:29:34.872Z — E22 surface normal policy
 [Surface topology](surface-topology.mjs) computes area-weighted corner normals using welded positions and angular crease threshold. [E22](e22.html) applies policy after non-box deformation. Five checks passed on deformed octahedron: closure, unit normals, hard face, deterministic deformation, shared smooth corner. Irregular shell helper fixture only, not integrated. Angular neighborhood is not edge-connected smoothing groups; full specimen and GPU validation pending. [Evidence](attempt-E22.json).
+
+## 2026-12-28T01:32:52.632Z — E23 cross-domain assemblies
+[Fixtures](assembly-fixtures.mjs) generate truss, table and solid vessel silhouette using shared grammar and renderer. 16 leaves, 16 box-pair tests, zero box penetrations; curved contacts not covered, vessel not hollow. [Browser harness](browser-audit.mjs) captures errors, runtime topology witness and screenshot using Playwright; authored but not executed. [E23](e23.html) experimental. Next execute harness and repair rather than solicit human QA.
