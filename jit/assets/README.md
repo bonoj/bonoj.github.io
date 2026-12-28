@@ -826,3 +826,8 @@ Removed translucent barrel, liquid reservoir, bead animation, viscosity control 
 
 - [Woodland](./stratum/woodland.html?v=c56dfa7) · [Industrial E02](./stratum/experiment-02.html)
 - Shared Three.js projection approach; eight inward-facing timber/plaster houses, radial paths, coursed masonry well, gardens and branching woodland. Seeded layout, not settlement or tree-growth simulation. Syntax checked; live visual acceptance pending.
+
+### Amethyst Citadel — alpine companion (2026-12-28)
+
+- [Citadel](./stratum/citadel.html?v=a6f2868)
+- Snowy purple mountain, nine asymmetric towers, seventeen levitating habitats, crystal cores and links. Seeded age thresholds shorten towers, sever links, disable habitats and ground some platforms. Prescribed historical projection, not magitech physics. Syntax checked; live browser unverified.
