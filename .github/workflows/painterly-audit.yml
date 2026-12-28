@@ -33,7 +33,9 @@ jobs:
       - name: Serve exact checkout
         run: python3 -m http.server 8765 > /tmp/painterly-server.log 2>&1 &
       - name: Verify migrated source layout
-        run: node jit/painterly-world/tests/layout-audit.mjs
+        run: |
+          node jit/painterly-world/tests/layout-audit.mjs
+          node jit/painterly-world/tests/cycle-audit.mjs
       - name: Execute independent browser audit
         run: set -o pipefail; node jit/painterly-world/tests/exposure-audit-v3.mjs http://127.0.0.1:8765/jit/painterly-world/e34.html | tee audit.json
         shell: bash
