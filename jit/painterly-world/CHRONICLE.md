@@ -128,3 +128,6 @@ E32 rejected in state and attempt; E33 active, run [52207727353](https://github.
 
 ## 2026-12-28T02:18:19.305Z — Unified living world direction
 User directs one shared environment, stationary observer, moving light, machines and biology; autonomous automation-game-like behavior. Governing direction persisted in PROGRAM.md. Isolated fixtures remain automated QA; primary human test is opening the living scene. E33 repair remains prerequisite.
+
+## 2026-12-28T02:19:41.521Z — E33 rejected / E34 recovery
+[evidence-E33-failed.json](evidence-E33-failed.json) confirms uniform repacking did not restore metal. E34 restores qualified E31 shader unchanged, applies mean exposure to standard material color, roughness and metalness on CPU. Spatial variation deferred; no proven root cause yet. CI b567f63b83c9732ee55420a8e8637350b2039134 pending. Living world remains next.
