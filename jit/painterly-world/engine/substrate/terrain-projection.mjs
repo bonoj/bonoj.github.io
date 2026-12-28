@@ -1,0 +1,2 @@
+// Pure projection from triangulated terrain; same diagonal as height interpolation.
+export function terrainGeometry(T,t){let p=[],idx=[];for(let z=0;z<t.size;z++)for(let x=0;x<t.size;x++)p.push(x*t.spacing,t.heights[z*t.size+x],z*t.spacing);for(let z=0;z<t.size-1;z++)for(let x=0;x<t.size-1;x++){let a=z*t.size+x,b=a+1,c=a+t.size,d=c+1;idx.push(a,c,b,b,c,d)}let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setIndex(idx);g.computeVertexNormals();return g}

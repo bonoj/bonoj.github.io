@@ -214,3 +214,6 @@ Implement deterministic triangulated terrain, footprint-derived foundation bound
 
 ## 2026-12-28T04:28:53.181Z — G1/G2 hydrological feasibility candidate
 Add downhill drainage graph with catchment conservation and closed sampled-bed basin volume-to-level solver. 32-seed fixtures staged. Basin assumes declared closed rim and cell areas; does not establish physical containment or render water. No placeholder geometry.
+
+## 2026-12-28T04:29:24.581Z — G1 projection integration
+Native ECS/BVH run 52224332407 and terrain/support run 52224402153 passed. Qualify candidate adapters within fixture scope. Stage Three terrain mesh projection and BVH ray comparison against authoritative height across eight seeds. Hydrology run 52224450605 pending. No visual acceptance claimed.
