@@ -1,0 +1,17 @@
+name: Painterly substrate verification
+on:
+  push:
+    paths:
+      - 'jit/painterly-world/engine/substrate/**'
+      - 'jit/painterly-world/tests/substrate.mjs'
+      - '.github/workflows/painterly-substrate.yml'
+  workflow_dispatch:
+jobs:
+  substrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/painterly-world/tests/substrate.mjs

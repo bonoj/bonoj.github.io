@@ -193,3 +193,6 @@ Adopt [ENGINEERING.md](ENGINEERING.md) across SYSTEMS, ADVANCEMENT and PROGRAM. 
 
 ## 2026-12-28T03:57:02.952Z — G0 substrate candidate
 Stage 67-system registry, JSON relational transaction kernel and negative/replay fixtures. No dependency adoption or scene projection. Pending native execution; E37 remains ready.
+
+## 2026-12-28T04:16:49.226Z — G0 verification
+Executed kernel fixture logic in V8 isolate with adapted imports/assertions: PASS. Add independent native Node ESM CI gate; pending run. Evidence: evidence/results/g0-kernel-isolate.json. E37 remains open.
