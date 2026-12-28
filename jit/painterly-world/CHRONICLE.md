@@ -71,3 +71,6 @@ Executed upstream Three r160 BoxGeometry constructor with minimal buffer stubs, 
 
 ## 2026-12-27T15:32:22.526Z — E21 profile loft
 [Profile loft](profile-loft.mjs) generates capped convex sections along ordered axial stations. Five generated mesh fixtures (240 triangles) passed closure, winding, edge incidence and degeneracy checks. [E21](e21.html) routes cylinder/taper/cone through shared operator. Strict convex equal-cardinality profiles only; no curved centerline, zero-radius apex, self-intersection proof or smooth normals. GPU/public pending. [Evidence](attempt-E21.json).
+
+## 2026-12-28T01:29:34.872Z — E22 surface normal policy
+[Surface topology](surface-topology.mjs) computes area-weighted corner normals using welded positions and angular crease threshold. [E22](e22.html) applies policy after non-box deformation. Five checks passed on deformed octahedron: closure, unit normals, hard face, deterministic deformation, shared smooth corner. Irregular shell helper fixture only, not integrated. Angular neighborhood is not edge-connected smoothing groups; full specimen and GPU validation pending. [Evidence](attempt-E22.json).
