@@ -1,3 +1,4 @@
+import {riparian,plantForm} from './riparian.mjs';
 import {pools,evolvePools} from './pools.mjs';
 import {enclose} from './enclosure.mjs';
 import {entrance} from './entrance.mjs';
@@ -18,12 +19,13 @@ export function inhabit(seed){
  const traffic=Array(t.heights.length).fill(0);for(const p of paths)for(const i of p.cells)traffic[i]++;
  const circulation={entry,graph,access,paths,traffic};
  const inhabited=sites.map((s,i)=>enclose(s,access[i],traffic[access[i].approach]??0));
- const vegetation=fields.flatMap((f,i)=>{let x=i%t.size*t.spacing,z=Math.floor(i/t.size)*t.spacing;if(graph.blocked.includes(i)||traffic[i]>0||sites.some(s=>{let [a,b,c,d]=s.foundation.footprint;return Math.hypot(Math.max(a-x,0,x-c),Math.max(b-z,0,z-d))<1.8})||f.moisture<.18||((Math.imul(i+1,2654435761)^seed)>>>0)%13!==0)return [];return [{id:'tree-'+i,cell:i,x,z,y:t.heights[i],potential:1.5+4*f.moisture}]});
+ const shore=riparian(t,basinInventory);
+ const vegetation=fields.flatMap((f,i)=>{let x=i%t.size*t.spacing,z=Math.floor(i/t.size)*t.spacing;if(graph.blocked.includes(i)||traffic[i]>0||sites.some(s=>{let [a,b,c,d]=s.foundation.footprint;return Math.hypot(Math.max(a-x,0,x-c),Math.max(b-z,0,z-d))<1.8})||Math.max(f.moisture,shore[i])<.18||((Math.imul(i+1,2654435761)^seed)>>>0)%(shore[i]>.35?5:13)!==0)return [];return [{id:'tree-'+i,cell:i,x,z,y:t.heights[i],potential:1.5+4*Math.max(f.moisture,shore[i]),form:plantForm(seed,i,Math.max(f.moisture,shore[i]))}]});
  const water=basinInventory.filter(p=>!p.surface.some(([x,y,z])=>reserved.some(f=>x>=f[0]&&x<=f[2]&&z>=f[1]&&z<=f[3])));
  const registry=[{id:'geology',owned:['terrain']},{id:'hydrology',owned:['drainage','pools']},{id:'settlement',owned:['sites']},{id:'ecology',owned:['biomass','vegetation']},{id:'circulation',owned:['circulation']}];
  const schemas={terrain:v=>Number.isInteger(v.size)&&v.heights.length===v.size*v.size&&v.heights.every(Number.isFinite),drainage:v=>Array.isArray(v.down)&&Array.isArray(v.accum),pools:Array.isArray,sites:Array.isArray,vegetation:Array.isArray,circulation:v=>Array.isArray(v.access)&&Array.isArray(v.graph.links),biomass:v=>Array.isArray(v)&&v.every(x=>Number.isFinite(x)&&x>=0&&x<=1)};
  const w=world(registry,schemas,{},[s=>{let e=s.entities.region;if(e?.terrain){let n=e.terrain.heights.length;if(e.drainage&&(e.drainage.down.length!==n||e.drainage.accum.length!==n))throw Error('drainage shape');if(e.biomass&&e.biomass.length!==n)throw Error('biomass shape')}}]);
  w.transact('ontology',[{kind:'create',id:'region'}]);const set=(actor,component,value)=>w.transact(actor,[{kind:'set',id:'region',component,value}]);
  set('geology','terrain',{seed,size:t.size,spacing:t.spacing,heights:t.heights});set('hydrology','drainage',d);set('hydrology','pools',water);set('settlement','sites',inhabited);set('ecology','biomass',fields.map(()=>0));set('ecology','vegetation',vegetation);set('circulation','circulation',circulation);
- return {snapshot:w.snapshot,history:w.history,step(){let snap=w.snapshot(),e=snap.entities.region,b=e.biomass,rain=.0003*Math.max(0,Math.sin(snap.tick*.09)),water=evolvePools(e.pools,rain,.0001),wet=new Set(water.filter(p=>p.volume>0).map(p=>p.cell)),local=fields.map((f,i)=>wet.has(i)?{...f,moisture:1}:f);w.batch([{actor:'hydrology',ops:[{kind:'set',id:'region',component:'pools',value:water}]},{actor:'ecology',ops:[{kind:'set',id:'region',component:'biomass',value:succession(local,b,1)}]},{actor:'time',ops:[{kind:'tick',id:'clock',amount:1}]}]);return w.snapshot()}};
+ return {snapshot:w.snapshot,history:w.history,step(){let snap=w.snapshot(),e=snap.entities.region,b=e.biomass,rain=.0003*Math.max(0,Math.sin(snap.tick*.09)),water=evolvePools(e.pools,rain,.0001),wet=riparian(t,water),local=fields.map((f,i)=>({...f,moisture:Math.max(f.moisture,wet[i])}));w.batch([{actor:'hydrology',ops:[{kind:'set',id:'region',component:'pools',value:water}]},{actor:'ecology',ops:[{kind:'set',id:'region',component:'biomass',value:succession(local,b,1)}]},{actor:'time',ops:[{kind:'tick',id:'clock',amount:1}]}]);return w.snapshot()}};
 }
