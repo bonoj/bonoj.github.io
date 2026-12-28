@@ -208,3 +208,6 @@ Native frontier run 52223675354 passed. Inspect Three r160 package manifest (MIT
 
 ## 2026-12-28T04:27:51.891Z — G0 reuse expansion
 Three adapter native run 52223844241 passed. Inspect Miniplex README and bitECS manifest, choose Miniplex derived query candidate, defer bitECS until profiling. BVH 0.7.6 manifest MIT and compatible peer. Stage query and mesh-ray adapters with native tests. Legacy independent audit 52223844166 failed; not treated as G0 acceptance. No scene change.
+
+## 2026-12-28T04:28:26.995Z — G1 terrain and support feasibility candidate
+Implement deterministic triangulated terrain, footprint-derived foundation bounds and support contact reachability. 32-seed fixture and floating contact rejection staged for native CI. Grounded flag is trusted input; load capacity, stability and physical contact verification remain unqualified. No scene authored.
