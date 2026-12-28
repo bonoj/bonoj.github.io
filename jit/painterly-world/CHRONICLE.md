@@ -331,3 +331,6 @@ Human clarified close view is fine; zoomed-out view chops. Candidate 7297e633385
 
 ## 2026-12-28T07:00:53.962Z — Reflection and ground correction
 Human confirms wide-view framerate fixed, rejects frozen reflections and ground appearance. Candidate 74c20cb0f971140221fa9d58653d3af55a24f449 retains LOD, updates reflection during motion at bounded ~15Hz plus final settle, replaces sinusoidal soil shader with mipmapped tileable multiscale relief texture and bump mapping. This is a candidate, not visual acceptance; browser performance and actual pixels remain unverified. Ground morphology and material richness still need rendered evaluation. 
+
+## 2026-12-28T07:09:40.082Z — Reconstruction specimen
+New visual-reconstruction.html/mjs: monumental masonry arcade, valley terrain, layered instanced vegetation and rocks, ground-level orbit witness, immutable build HUD. Browser capture fixture added at 1360621fedf1ea32c70b8bedd5854d86cf383398. Original reference not recovered; no water or simulation coupling yet. Actual pixels and publication pending; no aesthetic acceptance.
