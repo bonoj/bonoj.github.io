@@ -1,8 +1,9 @@
+import {elevation} from './terrain.mjs';
 // Pure local assembly descriptors; original fabric survives occupation changes.
 export function assembly(a){
  const w=a.width,d=a.depth,h=a.height,parts=[];
  const add=(id,x,y,z,sx,sy,sz,material)=>parts.push({id,x,y,z,sx,sy,sz,material});
- add('foundation',0,.12,0,w*1.08,.24,d*1.08,'stone');if(a.adapted){for(const x of [-.38,.38])for(const z of [-.38,.38]){const depth=a.foundation.deck-a.foundation.low+.1;add('support'+x+':'+z,w*x,-depth/2,d*z,.22,depth,.22,'stone')}}
+ add('foundation',0,.12,0,w*1.08,.24,d*1.08,'stone');if(a.adapted){for(const x of [-.38,.38])for(const z of [-.38,.38]){const lx=w*x,lz=d*z,wx=a.x+Math.cos(a.angle)*lx+Math.sin(a.angle)*lz,wz=a.z-Math.sin(a.angle)*lx+Math.cos(a.angle)*lz;const depth=a.foundation.deck-elevation(a.terrainSeed,wx,wz)+.12;add('support'+x+':'+z,lx,-depth/2,lz,.22,depth,.22,'stone')}}
  add('shell',0,h/2,0,w,h,d,'wall');
  const practice=a.practice??{module:.65,pitch:.5};const bays=Math.max(2,Math.floor(w/practice.module));for(let i=0;i<bays;i++){const x=w*((i+.5)/bays-.5);add('lintel'+i,x,h*.76,-d*.51,w/bays*.68,.12,.13,'stone');add('window'+i,x,h*.65,-d*.515,w/bays*.42,h*.17,.08,'glass');}
  if(a.originalRole==='workshop'){add('industrial-roof',0,h+.18,0,w*1.08,.36,d*1.08,'metal');add('chimney',w*.32,h+.65,-d*.28,.24,1.3,.24,'brick');}
