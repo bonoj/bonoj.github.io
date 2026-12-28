@@ -119,3 +119,6 @@ While E30 CI runs, [fabrication-frame.mjs](fabrication-frame.mjs) introduces exp
 
 ## 2026-12-28T02:08:02.921Z — E32 spatial exposure integration
 Eight inset local corner exposure samples per component, interpolated in shader; exposure conditions metal color and roughness, independent weather control. Runtime 1006b74f7a40cd468a2b9656d4b594f6433599d4; CI f9c43869a82ebb6fe10b437dd177ad69ba76fdbb. Coarse corner interpolation and illustrative oxide coloration only; metalness and transport not yet modeled. Audit pending.
+
+## 2026-12-28T02:12:21.264Z — E32 rejected / E33 repair
+User reports black unlit metal. [Failed evidence](evidence-E32-failed.json) confirms zero metal response for relief, composition and weather even with weather off. Prior audit lacked positive response assertions. E33 replaces scalar uniform array with two vec4 uniforms (hypothesis, not proven root cause), couples oxide to metalness, removes duplicate weather capture, requires positive responses. Runtime c9397b26366062b5b29c4fd2a75783ddd7b1618e; workflow 53ee8feb435af5f86e0aa76a250f9ad1686eb90f. E32 rejected pending E33 qualification.
