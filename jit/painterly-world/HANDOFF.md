@@ -35,3 +35,6 @@ Native 52236712571 passed. Source b527d466bcf703c256ff99501174e5242327a36b adds 
 
 ## E37-01 riparian ecology
 Previous native 52237317673, browser 52237343913 and publisher 52237367155 passed; overview and close water inspected, human confirmed visible pond. Source 68f5fd35899f48aecc7d4dfe1c955b633f7520e6 couples actual wet vertices to moisture gradients, succession, plant establishment and soil color; deterministic branching morphology and fixtures. New CI pending. Moisture distance is proxy, foliage remains stylized, no streams or aesthetic acceptance.
+
+## E37-01 settlement morphology
+Riparian native 52237863309 passed. Source 9d355af9350db135e895d0cba7359d8f9439a311 replaces fixed grid with ranked variable footprint candidates, separation and 18-site provisional cap; derives pitched roof profile and dead-load proxy, projects roof silhouette, tests footprint diversity. New CI pending. Roof projection is solid prism silhouette, not resolved rafters; load proxy only. Public HTTP check unavailable. No receipt.
