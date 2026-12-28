@@ -77,3 +77,6 @@ Executed upstream Three r160 BoxGeometry constructor with minimal buffer stubs, 
 
 ## 2026-12-28T01:32:52.632Z — E23 cross-domain assemblies
 [Fixtures](assembly-fixtures.mjs) generate truss, table and solid vessel silhouette using shared grammar and renderer. 16 leaves, 16 box-pair tests, zero box penetrations; curved contacts not covered, vessel not hollow. [Browser harness](browser-audit.mjs) captures errors, runtime topology witness and screenshot using Playwright; authored but not executed. [E23](e23.html) experimental. Next execute harness and repair rather than solicit human QA.
+
+## 2026-12-28T01:34:09.392Z — E24 independent browser CI
+Local Chromium present but DNS unavailable. Added isolated GitHub Actions audit with pinned Playwright/Three, exact checkout HTTP server, local CDN interception, boot error capture and screenshot artifact. Trigger commit 13bff52d8853a23bad99ff913e91d2ffa9cef9e5. Run discovery returned 1 entries; no completed browser result claimed. Recover run and repair failures next. No human QA.
