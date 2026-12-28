@@ -316,3 +316,6 @@ Human screenshots confirm reflection, reject cardinal zigzags, regular grid and 
 
 ## 2026-12-28T06:47:12.878Z — Visual fidelity priority
 The human directed the model to make Painterly beautiful in place and persist the plan before proceeding. [Visual campaign](VISUAL-CAMPAIGN.md) establishes permanent comparison witnesses, coordinated visual advancement, reuse before reinvention, and explicit aesthetic acceptance. No simulation changes or rendered improvement claimed in this planning turn. E37 remains open; pending CI reconciliation and baseline capture are first actions.
+
+## 2026-12-28T06:49:18.186Z — Visual campaign first candidate
+Reconciled native failure [52239982781](https://github.com/bonoj/bonoj.github.io/actions/runs/52239982781): oversized post fixture no longer invalid on 3x3 footprint; corrected to post:2. [Benchmark control](https://github.com/bonoj/bonoj.github.io/commit/583aa46d55ff224eb1d9b9964c6ad9c3f819dee6) adds deterministic feature-derived views and capture logs. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/6e50897fdb8cda74fbf6f5e103408956d8f04d74) removes unsupported stream ribbons and grid-prone grain, adds secondary branching and filmic warm directional illumination. Control browser pending; candidate verification pending. No terrain or architecture morphology change yet; no aesthetic acceptance or receipt.
