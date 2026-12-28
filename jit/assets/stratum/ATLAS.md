@@ -117,3 +117,5 @@ Seeded aging; live rendering unverified.
 ## Direction — Arbitria (migration deferred)
 
 Human approved future migration of Stratum machinery to a new repository, Arbitria, but explicitly not yet. Land-first causal order: geology, hydrology, climate, ecology, inhabitation, civilization, history. Existing regions are architectural possibilities, not predetermined destinations. Preserve all specimens and rejected experiments. World 04 drainage projection rejected (blue tape rivers, excessive lakes); suspend drainage execution, river/lake rendering and riparian tint while retaining source and common sea. Continue visual experiments here in Stratum before migration. No new repository or migration authorized now. Syntax checked; browser verification pending.
+
+[Arbitria founding record](./ARBITRIA.md) — detailed causal argument, architectural library, rejected experiments, performance and terrain lessons, migration boundary and recovery frontier. Read before any future migration.
