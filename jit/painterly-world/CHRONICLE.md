@@ -223,3 +223,6 @@ Generate sites from terrain slope/foundation depth and drainage accumulation, de
 
 ## 2026-12-28T04:31:22.594Z — Structural load feasibility
 Add gravity load accumulation through downward contact graph with capacity and unsupported-node rejection. Area-proportional sharing is provisional approximation, not stress analysis or overturning stability. Native fixtures staged.
+
+## 2026-12-28T04:31:46.729Z — Environmental coupling
+Stage terrain/drainage-derived moisture, slope, temperature and light proxies, bounded biomass succession. 32-seed tests. Light is a slope proxy, not actual illumination; biomass is scalar, not organisms or conservation of nutrients. No visual claim.
