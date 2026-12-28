@@ -127,3 +127,7 @@ Human approved future migration of Stratum machinery to a new repository, Arbitr
 ### Atmospheric extension — fire, smoke, darkness
 
 Human accepted clouds, rain, snow and fog as adequate foundations, especially localized fog. [Extended laboratory](./weather-lab.html?v=1d8c77d), commit 1d8c77d0fd4769ef96ff31956fd67526877ced72. Adds selected-region fire with animated triangular flames and flickering point light, drifting smoke sprites, and unnatural darkness combining low dark sprites with localized optical attenuation on architecture and ink. Independent weather clock; no combustion, damage, spread, fuel or canonical magical mechanism. Syntax passed; actual shader and mobile rendering pending human witness.
+
+### Light shafts
+
+Human accepted smoke and darkness, fire needs work. [Godray and piercing modes](./weather-lab.html?v=09e84cf), commit 09e84cf363fdf1b29093d622551eb2b70b462228. Additive tapered shaft meshes with edge/end fades; primary shaft reduces local fog optical depth along its axis and tints surfaces within its footprint. Darkness sprites themselves are not volumetrically relit; secondary shafts are visual only. No actual occluder-derived scattering or shadow maps. JS syntax verified, GLSL/browser and human acceptance pending.
