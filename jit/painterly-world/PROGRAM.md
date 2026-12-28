@@ -14,4 +14,4 @@ Terrain, foundations, hydraulic network, mechanical transmission, materials, eco
 
 Validate causal dependencies, support paths, mating interfaces, containment, conservation, unintended intersections and negative fixtures. Independently inspect rendered overview, reverse, detail and low-angle witnesses. Screenshot production alone is not inspection. Preserve evidence and failed attempts. No avatar, permanent menus, isolated material campaigns or new image generation without explicit approval.
 
-E36 is the active frontier; replace authored site layout rather than patching its coordinates. Historical program archived at workspace/archive/PROGRAM-pre-constraint-synthesis.md.
+E37 is the active frontier. E35/E36 scenes and their authored layout machinery are retired; no inherited scene or coordinate patches. Reuse only independently validated general-purpose operators, not scene-specific assemblies. Historical program archived at workspace/archive/PROGRAM-pre-constraint-synthesis.md.

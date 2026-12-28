@@ -1,7 +1,7 @@
 {
-  "revision": 38,
+  "revision": 39,
   "adoptionRevision": 38,
-  "active": "E36",
+  "active": "E37",
   "tasks": [
     {
       "id": "E01",
@@ -307,16 +307,17 @@
     },
     {
       "id": "E35",
-      "status": "complete_with_runtime_limitation",
+      "status": "rejected",
       "depends": [
         "E31"
       ],
       "objective": "Organize engine and runtime, then integrated living world",
-      "historicalStatus": "ready"
+      "historicalStatus": "complete_with_runtime_limitation",
+      "retirementReason": "Authored living-waterworks scene invalid; no reuse as accepted layout."
     },
     {
       "id": "E36",
-      "status": "ready",
+      "status": "rejected",
       "depends": [
         "E35"
       ],
@@ -329,6 +330,21 @@
         "Wheel placement derived from delivery, discharge, bearings and head constraints",
         "Ground support and unintended intersection checks including negative fixtures",
         "Independent rendered inspection from multiple viewpoints before qualification"
+      ],
+      "historicalStatus": "ready",
+      "retirementReason": "Authored living-waterworks scene invalid; no reuse as accepted layout."
+    },
+    {
+      "id": "E37",
+      "status": "ready",
+      "depends": [],
+      "objective": "Clean-sheet constraint-driven world synthesis, no inherited scene layout",
+      "nextAction": "Define generative domain constraints and falsifiable feasibility tests before rendering",
+      "acceptance": [
+        "No inherited authored scene",
+        "No placeholder water",
+        "Placement and orientation derived from physical relationships",
+        "Independent rendered inspection"
       ]
     }
   ],
@@ -336,7 +352,7 @@
     {
       "id": "main",
       "status": "active",
-      "next": "E36"
+      "next": "E37"
     }
   ],
   "requiredReads": [
@@ -353,7 +369,15 @@
     "tests/migration-browser.mjs"
   ],
   "receipts": [],
-  "switches": [],
+  "switches": [
+    {
+      "revision": 38,
+      "from": "E36",
+      "to": "E37",
+      "at": "2026-12-28T03:19:47.481Z",
+      "reason": "Explicit human retirement of invalid scene"
+    }
+  ],
   "attempts": [
     "evidence/attempts/attempt-E01.json",
     "evidence/attempts/attempt-E03.json",

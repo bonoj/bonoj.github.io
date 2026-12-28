@@ -172,3 +172,6 @@ Human identifies floating arch pillars. Existing site placed portal feet at y=0 
 
 ## 2026-12-28T03:18:55.487Z — E36 semantic rejection and architectural pivot
 Human rejects coordinate-authored world and explicitly bans placeholder water. Wheel relocation left disconnected upstream tank and unsupported water ribbon. Mark E36-01 failed; retain source and evidence. E36 remains ready for constraint-driven synthesis, not another coordinate patch. No claim of visual acceptance.
+
+## 2026-12-28T03:19:47.481Z — Explicit scene retirement
+Human rejects entire living-waterworks scene, including arbitrary wheel orientation change. Retire E35/E36 as invalid layouts; preserve historical source and evidence, no accepted scene. E37 clean-sheet frontier. No rendering or implementation authorized by this retirement alone.
