@@ -23,6 +23,8 @@ Recover E01 and E02 and inspect the actual shared code in each companion before 
 
 ### Reference recovery
 
+The [reference recovery register](./RENDERING-REFERENCES.md) is a required input to advancement, with exact source leads, recovery receipts and reuse classifications. Advance source recovery alongside executable comparisons.
+
 Investigate the previously discussed Graphite Sketch Shader, Blender-to-Three.js Sketch Shaders, real-time hatching / tonal art maps, illustrative ambient occlusion and procedural engraving/pigment approaches. Treat prior links as leads, not verified dependencies. Recover actual source, license, version, shader inputs, performance assumptions and example outputs before adoption. Prefer exact reuse when compatible, adaptation with attribution otherwise, or independently implemented principles when source is unsuitable. Do not introduce paid APIs or a mandatory offline pipeline. Check pinned Three.js r160 compatibility; do not silently upgrade the renderer.
 
 ## Implementation architecture
