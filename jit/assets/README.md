@@ -816,3 +816,8 @@ Removed translucent barrel, liquid reservoir, bead animation, viscosity control 
 - Live: https://bonoj.github.io/jit/assets/stratum/?v=1e35b6e
 - Standalone Canvas2D projection of seeded 3D industrial assemblies, trusses, conduits, debris, rover and surveyor; age, burial, detail, restore, evolve, reseed and orbit controls. Added mobile pinch zoom and responsive wrapper to the chat toy.
 - Probabilistic failure and prescribed burial, not structural mechanics or sediment transport; random sequence can change with age/detail. JavaScript syntax checked; deployed browser runtime not independently verified.
+
+### Experiment 02 — Three.js realization
+
+- [E02](./stratum/experiment-02.html?v=8c69c85) · [E01](./stratum/index.html)
+- Preserves E01 face generation; batches triangulated faces and outline segments, depth-tested WebGL, cached directional shadow map, perspective/orthographic toggle, ink toggle, orbit and pinch. Three.js r160 CDN. E01 remains independently accessible. Syntax checked; browser/GPU and Pages not independently verified.
