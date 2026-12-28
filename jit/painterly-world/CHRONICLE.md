@@ -89,3 +89,6 @@ Run 52203113360 failed before browser execution: ubuntu-latest resolved to 26.04
 
 ## 2026-12-28T01:38:13.167Z — E25 controlled capture
 [e25.mjs](e25.mjs) exposes deterministic camera/light/relief pose. [visual-audit.mjs](visual-audit.mjs) requests 12 screenshots across three assemblies, two paired view/light configurations and relief on/off. View and light currently covary; independent factorial comparison and image metrics remain next. CI trigger 02d44d9594e7ecfcf59f63e0bd31c751f158cc3d. [Attempt](attempt-E25.json).
+
+## 2026-12-28T01:39:31.119Z — E26 factorial capture
+E25 run 52203599676 passed 12 captures and zero browser errors, but artifact only 883 bytes; quoted glob corrected. E26 independently varies camera, light and relief: 24 captures, 36 pairwise comparisons, RGB MAE/RMS and changed pixel fraction above controls. Metrics are global differences, not aesthetic scores. Retry 7bcfdff28211f57ab620950cc8c8b17db1d70f9b. [Attempt](attempt-E26.json).
