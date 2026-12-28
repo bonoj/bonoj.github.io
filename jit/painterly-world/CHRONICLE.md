@@ -229,3 +229,6 @@ Stage terrain/drainage-derived moisture, slope, temperature and light proxies, b
 
 ## 2026-12-28T04:32:12.090Z — Capability reconciliation
 Record native evidence and provisional domain operators in registry; no full-system qualification. See evidence/results/substrate-capabilities.md. E37 remains open.
+
+## 2026-12-28T04:35:16.892Z — Transaction lifecycle hardening
+Ecology native run 52224820562 passed. Add relation revalidation, deletion/unlink, JSON operation validation and clock overflow rejection. Native lifecycle fixtures staged. Actor identity remains trusted, no multi-owner atomic transaction yet.
