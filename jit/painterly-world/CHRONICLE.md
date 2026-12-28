@@ -259,3 +259,6 @@ Frame native run 52227467460 passed. Derive masses and contact areas from solid 
 
 ## 2026-12-28T05:05:21.077Z — Inhabited fabrication
 Native load integration run 52228337951 passed. Integrate fabrication into authoritative site state and project timber material identity. Update projection cardinality fixture to derive expected solids from state. Native and browser verification pending; historical audit remains failing. No roof or lateral stability claim.
+
+## 2026-12-28T05:06:15.985Z — Cross-system cadence directive
+Persist human directive requiring advancement across all systems per turn. Supersedes single-operator cadence. This policy commit alone is not a completed maturation cycle.

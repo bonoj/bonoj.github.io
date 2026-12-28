@@ -33,3 +33,6 @@ Audit existing general-purpose operators against G0 contracts; retain only indep
 ## Discovery and reuse gate
 
 Apply [ENGINEERING.md](ENGINEERING.md) before construction. G0 registry must represent system maturation records and adoption decisions. The autonomous loop selects discovery, adoption, adaptation, extension, construction or integration according to evidence and capability gaps.
+
+## Cross-system advancement cadence
+Human directive 2026-12-28: turns require advancement across all systems. An arrow authorizes a full maturation cycle, not an isolated operator or commit. Assess every registered system, advance every actionable frontier within the execution envelope, exercise cross-system interactions, and reconcile evidence. Dependency-blocked systems must have explicit blockers and next enabling actions; do not manufacture changes merely for coverage. A commit or pending CI run is not by itself a reason to terminate. Persist per-system dispositions and integrated verification; report incomplete coverage explicitly rather than calling a partial cycle complete. Human review is reserved for actual decisions, not routine verification.
