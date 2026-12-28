@@ -14,3 +14,6 @@ Source b2f8b5de697f1b3f6c575929635263df039d0fc5: supported roof deck, authoritat
 
 ## E37-01 continuation
 Native 52231191535 passed; browser 52231145705 actual image inspected: repetitive roofed portals, spherical trees, no visible circulation. Source 5bae4d296d10c579ca33e22b2ebefce32b596633 adds route demand, terrain wear projection, canopy clusters, site clearance and second camera capture. New gates pending. Still no entrance connection, lateral stability, water or aesthetic acceptance. Continue from these constraints.
+
+## E37-01 entrance integration
+Native 52232160975 and browser 52232174175 passed; both actual views inspected. Repetitive portals and weak wear remain. Source f4b38a899fe287d26ed04acfe462882f474741dd adds cardinal terrain-to-platform stair solver, rejects excessive rise or inadequate tread, projects committed stairs and tests nonvacuous coverage. New CI pending. Terrain corner sampling is provisional; stair clearance against other sites and continuous agent traversal not proven. No receipt.
