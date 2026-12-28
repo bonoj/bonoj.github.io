@@ -1,0 +1,13 @@
+// Closed one-ring terrain basins. Exact piecewise-linear bed integration.
+function clip(tri,h){let out=[];for(let i=0;i<3;i++){let a=tri[i],b=tri[(i+1)%3];if(a[1]<h)out.push(a);if((a[1]<h)!==(b[1]<h)){let u=(h-a[1])/(b[1]-a[1]);out.push([a[0]+u*(b[0]-a[0]),h,a[2]+u*(b[2]-a[2])])}}return out}
+function measure(tris,h){let volume=0,surface=[];for(let tri of tris){let p=clip(tri,h);for(let i=1;i+1<p.length;i++){let [a,b,c]=[p[0],p[i],p[i+1]],area=Math.abs((b[0]-a[0])*(c[2]-a[2])-(b[2]-a[2])*(c[0]-a[0]))/2;volume+=area*(h-(a[1]+b[1]+c[1])/3);surface.push(...[a,b,c].map(v=>[v[0],h,v[2]]))}}return {volume,surface}}
+export function pools(t,d,sites,rain=.015){
+ const n=t.size,point=i=>[i%n*t.spacing,t.heights[i],Math.floor(i/n)*t.spacing],out=[];
+ for(let i of d.sinks){let x=i%n,z=Math.floor(i/n);if(x<1||z<1||x>=n-1||z>=n-1)continue;
+ let ring=[i-1,i-n,i-n+1,i+1,i+n,i+n-1],rim=Math.min(...ring.map(j=>t.heights[j])),bed=t.heights[i];if(rim-bed<.025)continue;
+ let px=x*t.spacing,pz=z*t.spacing;if(sites.some(s=>{let [a,b,c,d]=s.foundation.footprint;return px+t.spacing>a&&px-t.spacing<c&&pz+t.spacing>b&&pz-t.spacing<d}))continue;
+ let tris=ring.map((j,k)=>[point(i),point(j),point(ring[(k+1)%6])]),capacity=measure(tris,rim).volume,volume=Math.min(capacity*.85,rain*d.accum[i]*t.spacing*t.spacing);if(volume<=0)continue;
+ let lo=bed,hi=rim;for(let k=0;k<48;k++){let m=(lo+hi)/2;if(measure(tris,m).volume>volume)hi=m;else lo=m}
+ let level=(lo+hi)/2,m=measure(tris,level);out.push({id:'pool-'+i,cell:i,level,rim,volume:m.volume,capacity,surface:m.surface});
+ }return out;
+}
