@@ -268,3 +268,6 @@ Inventory all 67 systems, record partial operators and enabling actions. Native 
 
 ## 2026-12-28T05:12:04.909Z — Restore productive continuation cadence
 Human rejects artificial short turns and mandatory all-system quota. Persist binding cadence in continuation adapter and advancement doctrine, with entry pointers in README and PROGRAM. Preserve pinned upstream protocol. No claim that platform turn limits can be changed.
+
+## 2026-12-28T05:13:38.503Z — Terrain circulation candidate
+Derive symmetric walkable graph from slope and foundation exclusion, deterministic shortest-hop routes, 32-seed negative fixtures. Grid-point model only; no body clearance or continuous collision qualification. Previous fixture repair runs [{"id":52229124212,"conclusion":"success"},{"id":52229124174,"conclusion":"success"},{"id":52229124111,"conclusion":"failure"}].
