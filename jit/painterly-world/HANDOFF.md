@@ -41,3 +41,6 @@ Riparian native 52237863309 passed. Source 9d355af9350db135e895d0cba7359d8f9439a
 
 ## E37-01 watershed integration
 Prior native 52238160092 failed only at roof projection extent after integrated worlds passed; fixture now includes authoritative profile rise. Source 7237faf3cdd640bb0803987ee91e4b8009b95ffc adds drainage reaches, channel surfaces, settlement and circulation exclusion, temporal channel state, soil variation, atmospheric perspective and candidate optimization. New gates pending. Channels are terrain-following runoff proxies, not resolved hydraulic flow or waterfalls. No receipt. Advancement unit is integrated world capability, not individual function; continue through verification and repair without artificial approval boundaries.
+
+## 2026-12-28T06:30:50.445Z — E37 grid artifact correction
+Human screenshots confirm reflection, reject cardinal zigzags, regular grid and fog. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/5dc1cb5b5949e9bf4e7efe8c245e0b9a89c4f8cf) uses steepest triangulated edges, joined rounded channel paths, reduced specularity, nonperiodic soil grain and distance-limited fog. Coverage fixtures added. New verification pending; smoothing is geometric, not hydraulic erosion; junctions and remaining terrain grid require visual inspection.
