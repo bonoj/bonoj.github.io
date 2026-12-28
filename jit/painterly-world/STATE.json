@@ -1,7 +1,7 @@
 {
-  "revision": 22,
+  "revision": 23,
   "adoptionRevision": 0,
-  "active": "E23",
+  "active": "E24",
   "tasks": [
     {
       "id": "E01",
@@ -203,13 +203,22 @@
       ],
       "objective": "Cross-domain assemblies and browser audit harness",
       "nextAction": "Execute browser harness via available runtime or CI; repair actual rendered failures"
+    },
+    {
+      "id": "E24",
+      "status": "ready",
+      "depends": [
+        "E23"
+      ],
+      "objective": "Execute browser audit in isolated CI",
+      "nextAction": "Recover workflow run for 13bff52d8853a23bad99ff913e91d2ffa9cef9e5 and inspect logs"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E23"
+      "next": "E24"
     }
   ],
   "requiredReads": [
@@ -258,6 +267,7 @@
     "attempt-E20.json",
     "attempt-E21.json",
     "attempt-E22.json",
-    "attempt-E23.json"
+    "attempt-E23.json",
+    "attempt-E24.json"
   ]
 }
