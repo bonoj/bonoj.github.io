@@ -1,7 +1,7 @@
 {
-  "revision": 21,
+  "revision": 22,
   "adoptionRevision": 0,
-  "active": "E22",
+  "active": "E23",
   "tasks": [
     {
       "id": "E01",
@@ -188,19 +188,28 @@
     },
     {
       "id": "E22",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E21"
       ],
       "objective": "Crease-aware normal policy and irregular shell fixture",
       "nextAction": "Cross-domain assembly fixtures and independent rendering harness; validate full specimen topology"
+    },
+    {
+      "id": "E23",
+      "status": "ready",
+      "depends": [
+        "E22"
+      ],
+      "objective": "Cross-domain assemblies and browser audit harness",
+      "nextAction": "Execute browser harness via available runtime or CI; repair actual rendered failures"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E22"
+      "next": "E23"
     }
   ],
   "requiredReads": [
@@ -209,7 +218,7 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e22.mjs",
+    "e23.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
@@ -221,7 +230,9 @@
     "mesh-audit.mjs",
     "sector-solid.mjs",
     "profile-loft.mjs",
-    "surface-topology.mjs"
+    "surface-topology.mjs",
+    "assembly-fixtures.mjs",
+    "browser-audit.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -246,6 +257,7 @@
     "attempt-E19.json",
     "attempt-E20.json",
     "attempt-E21.json",
-    "attempt-E22.json"
+    "attempt-E22.json",
+    "attempt-E23.json"
   ]
 }
