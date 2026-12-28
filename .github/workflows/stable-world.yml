@@ -369,15 +369,17 @@ jobs:
           sha=os.environ['GITHUB_SHA']
           (p/'assets').mkdir(exist_ok=True)
           versions={}
-          for src in sorted(p.glob('e[0-9][0-9].mjs')):
+          for src in sorted((p/'experiments').glob('e[0-9][0-9].mjs')):
               version=src.stem
               asset='assets/'+version+'.'+sha+'.mjs'
               subprocess.run(['./node_modules/.bin/esbuild',str(src),'--bundle','--format=esm','--platform=browser','--target=es2022','--external:https://*','--outfile='+str(p/asset)],check=True)
               subprocess.run(['node','--check',str(p/asset)],check=True)
               versions[version]=asset
+          for archived in sorted((p/'experiments').glob('e[0-9][0-9].html')):
+              (p/archived.name).write_text(archived.read_text())
           for page in [p/'index.html',*sorted(p.glob('e[0-9][0-9].html'))]:
               html=page.read_text()
-              version=re.search(r"import\('\./(e[0-9][0-9])\.mjs",html).group(1)
+              version=re.search(r"import\('\./(?:experiments/)?(e[0-9][0-9])\.mjs",html).group(1)
               assert version in versions
               loader="""<script type="module">
           try {
