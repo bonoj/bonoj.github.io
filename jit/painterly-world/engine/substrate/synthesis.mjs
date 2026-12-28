@@ -3,8 +3,8 @@ import {pools} from './pools.mjs';
 import {terrain,foundation,supportAudit} from './terrain.mjs';
 import {drainage} from './hydrology.mjs';
 // Generate candidate sites from terrain, not scene coordinates.
-export function synthesize(seed){
- const t=terrain(seed),d=drainage(t),sites=[],candidates=[],basins=pools(t,d,[]),reaches=channels(t,d,basins);
+export function synthesize(seed,profile='control'){
+ const t=terrain(seed,33,1,profile),d=drainage(t),sites=[],candidates=[],basins=pools(t,d,[]),reaches=channels(t,d,basins);
  const basinBoxes=basins.flatMap(p=>p.triangles.map(tri=>[Math.min(...tri.map(v=>v[0])),Math.min(...tri.map(v=>v[2])),Math.max(...tri.map(v=>v[0])),Math.max(...tri.map(v=>v[2]))]));
  for(let z=1;z<t.size-4;z++)for(let x=1;x<t.size-4;x++)for(const [w,l] of [[2,2],[3,2],[2,3],[3,3]]){
   if(basinBoxes.some(([a,b,c,d])=>a<x+w&&c>x&&b<z+l&&d>z))continue;
