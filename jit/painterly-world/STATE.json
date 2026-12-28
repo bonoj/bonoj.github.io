@@ -1,7 +1,7 @@
 {
-  "revision": 26,
+  "revision": 27,
   "adoptionRevision": 0,
-  "active": "E25",
+  "active": "E26",
   "tasks": [
     {
       "id": "E01",
@@ -215,19 +215,28 @@
     },
     {
       "id": "E25",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E24"
       ],
       "objective": "Automated multi-view moving-light visual regression",
       "nextAction": "Recover visual audit workflow result; compare controlled captures and isolate shading defects"
+    },
+    {
+      "id": "E26",
+      "status": "ready",
+      "depends": [
+        "E25"
+      ],
+      "objective": "Factorial visual comparison",
+      "nextAction": "Recover factorial audit for 7bcfdff28211f57ab620950cc8c8b17db1d70f9b; inspect metrics and screenshots"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E25"
+      "next": "E26"
     }
   ],
   "requiredReads": [
@@ -278,6 +287,7 @@
     "attempt-E22.json",
     "attempt-E23.json",
     "attempt-E24.json",
-    "attempt-E25.json"
+    "attempt-E25.json",
+    "attempt-E26.json"
   ]
 }
