@@ -47,3 +47,6 @@ Human screenshots confirm reflection, reject cardinal zigzags, regular grid and 
 
 ## Current priority — visual fidelity campaign
 Read [VISUAL-CAMPAIGN.md](VISUAL-CAMPAIGN.md) before advancement. Supersedes earlier resume priorities; E37 remains open. Reconcile pending CI, establish fixed baseline witnesses, then advance coordinated valley morphology, architecture, vegetation and lighting. No restart or wholesale migration. Cold boot reports readiness only.
+
+## Visual campaign first candidate
+Prior native 52239982781 passed integrated worlds and projection, failed oversized post negative fixture (now post:2). Benchmark camera controls and browser captures added; control source 583aa46d55ff224eb1d9b9964c6ad9c3f819dee6, browser 52242475641 pending. Candidate 6e50897fdb8cda74fbf6f5e103408956d8f04d74 retires false ribbons and grid grain, adds secondary branches and filmic oblique lighting. Inspect actual control/candidate captures, fix any failures, persist resolved poses and compare. Terrain/architecture morphology not yet improved; no aesthetic acceptance. Continue visual campaign.
