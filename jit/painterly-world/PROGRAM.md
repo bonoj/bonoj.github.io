@@ -26,3 +26,6 @@ Engine advancement: [ADVANCEMENT.md](ADVANCEMENT.md). Capability thresholds and 
 Adopt [ENGINEERING.md](ENGINEERING.md) as the inherited first-principles and reuse doctrine for all systems and advancement. G0 includes maturation records and discovery/reuse gates.
 
 Current frontier: [HANDOFF.md](HANDOFF.md). Execution follows [CONTINUATION.md](CONTINUATION.md).
+
+## Active priority — visual fidelity
+[VISUAL-CAMPAIGN.md](VISUAL-CAMPAIGN.md) governs current advancement priority. Improve Painterly in place, retain physical invariants, preserve permanent visual witnesses; simulation expansion is subordinate to perceptual improvement.
