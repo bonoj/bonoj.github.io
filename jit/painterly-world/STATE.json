@@ -1,7 +1,7 @@
 {
-  "revision": 24,
+  "revision": 25,
   "adoptionRevision": 0,
-  "active": "E24",
+  "active": "E25",
   "tasks": [
     {
       "id": "E01",
@@ -197,7 +197,7 @@
     },
     {
       "id": "E23",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E22"
       ],
@@ -206,19 +206,28 @@
     },
     {
       "id": "E24",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E23"
       ],
       "objective": "Execute browser audit in isolated CI",
       "nextAction": "Recover retry run for 15774d4af9c690bd0f2b08919e8522143f56b27b; inspect browser audit logs"
+    },
+    {
+      "id": "E25",
+      "status": "ready",
+      "depends": [
+        "E24"
+      ],
+      "objective": "Automated multi-view moving-light visual regression",
+      "nextAction": "Parameterize camera and lighting witnesses; capture controlled material and geometry comparisons across views"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E24"
+      "next": "E25"
     }
   ],
   "requiredReads": [
