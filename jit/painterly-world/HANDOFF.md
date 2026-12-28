@@ -20,3 +20,6 @@ Native 52232160975 and browser 52232174175 passed; both actual views inspected. 
 
 ## E37-01 enclosure and illumination
 Native 52232614351, browser 52232609720 and publisher 52232614404 passed. Both views inspected: stairs visible, still repetitive. Source 59dac758904542b5c505799910908807331db8f1 adds access-oriented non-load-bearing infill, route-demand purpose selection, stair footprint conflict rejection, shadow projection and evening capture. Native/browser pending. Purpose labels are provisional, not functional economic simulation; no lateral stability or water. Public HTTP not independently checked. No receipt.
+
+## E37-01 bounded hydrology
+Native 52232916684 and browser 52232949946 passed; three images inspected, shadows coherent but architecture kiosk-like. Source 3ce3879cd2cc5b6d0f90a47b08d9227b3026c4a0 adds one-ring closed terrain pools, triangle-clipped shorelines and integrated volume, excludes foundation footprints, persists and projects water, analytic bowl and negative fixtures. New CI pending. Static retained rainfall proxy only, no dynamic water budget or stream flow; stair exclusion is vertex-only and not full intersection. No receipt.
