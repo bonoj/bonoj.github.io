@@ -96,3 +96,5 @@ Climb the tower, defend it, restore it or establish a settlement around it. Thos
 **One world. Many scales. Many forms of participation. One causal history.**
 
 This is a prospective integration witness, not a claim of present capability or novelty. Acceptance requires actual interoperability, stable identities, causal provenance across layers, consistent spatial and temporal scales, replayable history, meaningful observer actions and verified rendering. Distinguish procedural variation from emergence. Current systems have not demonstrated this end-to-end; the harness also remains vulnerable to failures requiring human intervention. Do not mistake coherent doctrine for engineering maturity. Migration remains deferred.
+
+[Atmospheric and dynamic phenomena program](./PHENOMENA.md) — all fifteen proposed visual investigations, existing atmospheric acceptance and nightfall-first continuation. Migration deferred.
