@@ -123,3 +123,7 @@ Human approved future migration of Stratum machinery to a new repository, Arbitr
 ## Atmospheric visual laboratory
 
 [Weather Lab](./weather-lab.html?v=2bee37f), source 2bee37f7a1672df653d61561a25ca23666c110cd. Six selectable modes, seeded drifting canvas-textured cloud sprites, resident rain line and snow point buffers, localized world-space ray-integrated fog on architecture and ink, sky/light response, independent pauseable weather clock. Mixed mode places rain/snow/fog in different regions; single modes center precipitation/fog on selected region. Not climate simulation, no deposition or runoff, no cloud shadows; sprites and particle rendering are provisional. Hydrology suspended and historical stages unchanged. JavaScript syntax passed; shader compilation, actual pixels and mobile performance not verified. Next judge cloud silhouette, fog depth, precipitation density and scale coherence on device.
+
+### Atmospheric extension — fire, smoke, darkness
+
+Human accepted clouds, rain, snow and fog as adequate foundations, especially localized fog. [Extended laboratory](./weather-lab.html?v=1d8c77d), commit 1d8c77d0fd4769ef96ff31956fd67526877ced72. Adds selected-region fire with animated triangular flames and flickering point light, drifting smoke sprites, and unnatural darkness combining low dark sprites with localized optical attenuation on architecture and ink. Independent weather clock; no combustion, damage, spread, fuel or canonical magical mechanism. Syntax passed; actual shader and mobile rendering pending human witness.
