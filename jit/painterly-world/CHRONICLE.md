@@ -98,3 +98,6 @@ E25 run 52203599676 passed 12 captures and zero browser errors, but artifact onl
 
 ## 2026-12-28T01:45:09.253Z — E27 scale audit
 [e27.mjs](e27.mjs) adds isolated component silhouette pass; [scale-audit.mjs](scale-audit.mjs) samples metal, wood and stone at .6, 1.5, 5 m, mask/off/repeat/on. 36 captures, 18 masked comparisons expected. Mask does not account for occlusion by other objects. CI f7f325dd5700c84b4b0f4912864d5ca746ea0e5a, results pending.
+
+## 2026-12-28T01:47:57.646Z — E27 qualified / E28 response experiment
+[evidence-E27.json](evidence-E27.json) confirms zero repeat noise and weak masked metal/wood response. E28 [surface-gradient-v3.mjs](surface-gradient-v3.mjs) lowers metal/wood band frequencies, increases selected amplitudes and applies chain-rule anisotropy in local Y; stone unchanged. Directional axis is provisional (table top grain should eventually use fabrication orientation). Same audit pending 08380ecaeaeac248f097aa80fb070013548d7323. No aesthetic claim.
