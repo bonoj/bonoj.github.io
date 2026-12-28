@@ -160,3 +160,6 @@ Human reports occluded-edge flicker and incoherent construction. Found duplicate
 
 ## 2026-12-28T03:09:41.811Z — E36 construction gate correction
 [Browser failure](https://github.com/bonoj/bonoj.github.io/actions/runs/52214531353): 64 false duplicates from shared wedge transforms. Replace signature with quantized world vertex set; fix deck support height to meet underside; add support-to-deck and support-to-paving contact checks. Scope limited to these interfaces; full contact/occlusion audit pending.
+
+## 2026-12-28T03:11:48.425Z — E36 browser recovery and contact gate
+[Browser pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52214758379), [publisher pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52214758285). Zero duplicate vertex sets, four deck support contacts, 317 leaves, 34 URLs. [Evidence](evidence/results/evidence-E36-browser.json). Extend existing oriented-box overlap to explicit pair-specific bounded contact allowances; no blanket exemptions. Gate all box-envelope penetrations in complex; wedges, curved solids, terrain and dynamic mechanisms remain outside this gate. E36 attempt remains staged pending structural and rendered witness.

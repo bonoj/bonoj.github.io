@@ -1,0 +1,3 @@
+import {flatten,overlap} from './relational-v4.mjs';
+// Explicit pair-specific allowances only; report all other envelope penetrations.
+export function constructionContacts(root,allowed=[]){const parts=flatten(root).filter(n=>n.kind==='box'),pairs=[];for(let i=0;i<parts.length;i++)for(let j=i+1;j<parts.length;j++){const a=parts[i],b=parts[j],q=overlap(a,b);if(q.penetrates)pairs.push({a:a.key,b:b.key,depth:q.depth,allowed:allowed.some(r=>(r.a===a.key&&r.b===b.key||r.a===b.key&&r.b===a.key)&&q.depth<=r.maxDepth)})}return {tested:parts.length*(parts.length-1)/2,pairs,unexpected:pairs.filter(p=>!p.allowed)}}
