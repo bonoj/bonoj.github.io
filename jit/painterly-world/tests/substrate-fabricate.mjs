@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {inhabit} from '../engine/substrate/inhabit.mjs';import {fabricate} from '../engine/substrate/fabricate.mjs';
+for(let seed=0;seed<32;seed++)for(let site of inhabit(seed).snapshot().entities.region.sites){let f=fabricate(site);assert.equal(f.nodes.length,8);assert(Math.abs(f.loads.foundation-f.nodes.reduce((s,n)=>s+n.mass*9.81,0))<1e-6);assert(f.edges.every(e=>e.area>0));}console.log('fabrication load PASS');

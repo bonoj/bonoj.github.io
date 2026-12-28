@@ -253,3 +253,6 @@ Native projection/replay run 52226180185 passed. Correct observer target to arra
 
 ## 2026-12-28T04:53:42.809Z — Fabrication grammar candidate
 Independently inspected region witness run 52227195064: bare terrain and rectangular pads, no mature visual fidelity. Stage platform-derived timber post/beam grammar with explicit support relations and 16-seed fixtures. No load stability or roof yet; not projected until verified.
+
+## 2026-12-28T05:01:06.644Z — Frame load integration
+Frame native run 52227467460 passed. Derive masses and contact areas from solid geometry; integrate vertical load audit and 32-seed conservation fixture. Material densities and compressive capacity proxies provisional; no lateral stability or beam bending qualification. Native test pending.
