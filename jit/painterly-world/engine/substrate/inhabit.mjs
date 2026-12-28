@@ -8,8 +8,8 @@ import {world} from './world.mjs';
 import {synthesize,structure} from './synthesis.mjs';
 import {fabricate} from './fabricate.mjs';
 import {environment,succession} from './ecology.mjs';
-export function inhabit(seed){
- const a=synthesize(seed),t=a.terrain,d=a.drainage,fields=environment(t,d),sites=a.sites.map(s=>({...s,structure:fabricate({...s,structure:structure(s)})}));
+export function inhabit(seed,profile='control'){
+ const a=synthesize(seed,profile),t=a.terrain,d=a.drainage,fields=environment(t,d),sites=a.sites.map(s=>({...s,structure:fabricate({...s,structure:structure(s)})}));
  const basinInventory=pools(t,d,sites),flooded=new Set();for(const p of basinInventory)for(const tri of p.triangles)for(const [x,y,z] of tri)if(y<p.rim)flooded.add(Math.round(z/t.spacing)*t.size+Math.round(x/t.spacing));
  const reaches=channels(t,d,basinInventory);for(const r of reaches){flooded.add(r.from);flooded.add(r.to)}
  const graph=walkGraph(t,sites),entry=graph.links.findIndex((a,i)=>a.length>0&&!flooded.has(i));
