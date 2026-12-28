@@ -307,3 +307,6 @@ Human rejects ugly tiny water polygon. [Candidate](https://github.com/bonoj/bono
 
 ## 2026-12-28T06:17:28.539Z — E37 settlement morphology
 [Ecology native pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52237863309). [Candidate](https://github.com/bonoj/bonoj.github.io/commit/9d355af9350db135e895d0cba7359d8f9439a311) ranks variable terrain-feasible footprints and derives pitched roof geometry and dead-load proxy. Diversity fixtures added. New gates pending.
+
+## 2026-12-28T06:21:03.269Z — E37 watershed integration
+[Prior native failure](https://github.com/bonoj/bonoj.github.io/actions/runs/52238160092) identified roof extent fixture mismatch; corrected. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/7237faf3cdd640bb0803987ee91e4b8009b95ffc) integrates drainage reaches, spatial reservation, temporal authority, soil detail and atmospheric depth. New gates pending. Human requests larger integrated advancement units.
