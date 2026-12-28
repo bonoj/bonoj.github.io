@@ -1,7 +1,7 @@
 {
-  "revision": 31,
+  "revision": 32,
   "adoptionRevision": 0,
-  "active": "E29",
+  "active": "E30",
   "tasks": [
     {
       "id": "E01",
@@ -251,19 +251,28 @@
     },
     {
       "id": "E29",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E28"
       ],
       "objective": "Correlated composition and roughness",
       "nextAction": "Recover 1c06ed1962d8a15c62a08d7f636a279a7ad3794c; check shader compilation and matched captures"
+    },
+    {
+      "id": "E30",
+      "status": "ready",
+      "depends": [
+        "E29"
+      ],
+      "objective": "Independent composition channel validation",
+      "nextAction": "Recover 097c359c7ed702fd73ff1c519ad4d16e8316424a and evaluate isolated channel responses"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E29"
+      "next": "E30"
     }
   ],
   "requiredReads": [
@@ -318,6 +327,7 @@
     "attempt-E26.json",
     "attempt-E27.json",
     "attempt-E28.json",
-    "attempt-E29.json"
+    "attempt-E29.json",
+    "attempt-E30.json"
   ]
 }
