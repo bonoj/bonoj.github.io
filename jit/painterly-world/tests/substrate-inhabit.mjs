@@ -5,3 +5,5 @@ import {pools,evolvePools} from '../engine/substrate/pools.mjs';
 const bowl={size:3,spacing:1,heights:[1,1,1,1,0,1,1,1,1]},d={sinks:[4],accum:Array(9).fill(1)};let [pool]=pools(bowl,d,[],.1);assert(pool);assert(Math.abs(pool.volume-.1)<1e-10);assert(Math.abs(pool.level-Math.cbrt(.1))<1e-10);assert.equal(pools(bowl,d,[{foundation:{footprint:[0,0,2,2]}}]).length,0);assert.equal(pools(bowl,d,[],0).length,0);
 
 let state=[pool];for(let i=0;i<100;i++){let next=evolvePools(state,i<50?.03:0,i<50?0:.05);let a=state[0],b=next[0];assert(Math.abs(a.volume+b.budget.input-b.budget.loss-b.budget.overflow-b.volume)<1e-10);assert(b.volume>=0&&b.volume<=b.capacity);state=next;}assert.equal(state[0].volume,0);assert.equal(state[0].surface.length,0);assert(evolvePools(state,.1,0)[0].volume>0);
+
+const broad={size:5,spacing:1,heights:Array.from({length:25},(_,i)=>i%5===0||i%5===4||i<5||i>=20?2:i===12?0:.5)};let [wide]=pools(broad,{sinks:[12],accum:Array(25).fill(25)},[],.2);assert(wide.triangles.length>6);assert.equal(wide.rim,2);assert(wide.depth.length===wide.surface.length&&wide.depth.every(v=>v>=-1e-10));assert(wide.depth.some(v=>v>0));
