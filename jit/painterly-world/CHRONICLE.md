@@ -280,3 +280,6 @@ Human directs single-word deep read and readiness only. Painterly selects worksp
 
 ## 2026-12-28T05:23:55.486Z — E37 integrated region candidate
 Registered [E37-01](evidence/attempts/attempt-E37.json). [Source](https://github.com/bonoj/bonoj.github.io/commit/b2f8b5de697f1b3f6c575929635263df039d0fc5): roof load path, circulation state and individual vegetation projection; fixtures updated. CI and visual inspection pending. No acceptance or receipt; no placeholder water. See HANDOFF.
+
+## 2026-12-28T05:31:13.507Z — E37 circulation and ecology coupling
+[Native pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52231191535); [browser image](https://github.com/bonoj/bonoj.github.io/actions/runs/52231145705) independently inspected: repetitive portals and spherical trees. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/5bae4d296d10c579ca33e22b2ebefce32b596633) derives traffic, wear, vegetation clearance and canopy clusters; route fixture and second camera capture. New CI pending; E37 remains staged.
