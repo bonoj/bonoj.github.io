@@ -55,9 +55,12 @@ jobs:
           
           PY
       - run: python3 -m http.server 8765 --directory site &
+      - run: node jit/painterly-world/tests/site-audit.mjs
       - run: node jit/painterly-world/tests/migration-browser.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: living-world
-          path: e35.png
+          path: |
+            e35.png
+            e36.png
