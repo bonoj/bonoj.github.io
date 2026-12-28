@@ -32,3 +32,6 @@ Browser 52234992132 passed. Human rejects tiny polygonal water appearance. Sourc
 
 ## E37-01 reflection and flood constraints
 Native 52236712571 passed. Source b527d466bcf703c256ff99501174e5242327a36b adds mirrored-camera clipped scene reflection, per-surface targets and disposal, floodable cell exclusion from circulation/vegetation, basin-derived close camera and browser capture. New gates pending. Reflection performance and correctness not yet inspected; no continuous streams or aesthetic acceptance. No receipt.
+
+## E37-01 riparian ecology
+Previous native 52237317673, browser 52237343913 and publisher 52237367155 passed; overview and close water inspected, human confirmed visible pond. Source 68f5fd35899f48aecc7d4dfe1c955b633f7520e6 couples actual wet vertices to moisture gradients, succession, plant establishment and soil color; deterministic branching morphology and fixtures. New CI pending. Moisture distance is proxy, foliage remains stylized, no streams or aesthetic acceptance.
