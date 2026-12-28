@@ -8,5 +8,5 @@ export function inhabit(seed){
  const w=world(registry,schemas,{},[s=>{let e=s.entities.region;if(e?.terrain){let n=e.terrain.heights.length;if(e.drainage&&(e.drainage.down.length!==n||e.drainage.accum.length!==n))throw Error('drainage shape');if(e.biomass&&e.biomass.length!==n)throw Error('biomass shape')}}]);
  w.transact('ontology',[{kind:'create',id:'region'}]);const set=(actor,component,value)=>w.transact(actor,[{kind:'set',id:'region',component,value}]);
  set('geology','terrain',{seed,size:t.size,spacing:t.spacing,heights:t.heights});set('hydrology','drainage',d);set('settlement','sites',sites);set('ecology','biomass',fields.map(()=>0));
- return {snapshot:w.snapshot,history:w.history,step(){let b=w.snapshot().entities.region.biomass;set('ecology','biomass',succession(fields,b,1));w.transact('time',[{kind:'tick',id:'clock',amount:1}]);return w.snapshot()}};
+ return {snapshot:w.snapshot,history:w.history,step(){let b=w.snapshot().entities.region.biomass;w.batch([{actor:'ecology',ops:[{kind:'set',id:'region',component:'biomass',value:succession(fields,b,1)}]},{actor:'time',ops:[{kind:'tick',id:'clock',amount:1}]}]);return w.snapshot()}};
 }

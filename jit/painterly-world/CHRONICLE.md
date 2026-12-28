@@ -235,3 +235,6 @@ Ecology native run 52224820562 passed. Add relation revalidation, deletion/unlin
 
 ## 2026-12-28T04:35:43.768Z — Integrated transactional region
 Persist terrain, drainage, sites and evolving biomass in authoritative region state; 16 seeds × 20 steps replay fixture. Tick and ecology writes remain separate transactions; terrain immutable by public interface; region aggregates not individual entities. Native verification pending.
+
+## 2026-12-28T04:36:11.528Z — Atomic coupled evolution
+Add multi-owner transaction batches with final invariant checking and rollback; ecology and clock now advance atomically. Actor credentials still trusted; no external untrusted access. Native tests staged.
