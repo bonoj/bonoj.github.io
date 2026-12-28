@@ -199,3 +199,6 @@ Executed kernel fixture logic in V8 isolate with adapted imports/assertions: PAS
 
 ## 2026-12-28T04:21:14.222Z — G0 dependency scheduling
 Native kernel run 52222971297 succeeded. Scheduler adapted V8 fixtures passed (including transitive qualification). Register unqualified reuse candidates. Native scheduler gate pending. E37 remains open.
+
+## 2026-12-28T04:22:24.970Z — G0 executable frontier
+Specify six initial system contracts and dependency-aware maturation selector. Adapted V8 tests pass. Prior native runs: [{"id":52223531048,"conclusion":"success"},{"id":52223530922,"conclusion":null},{"id":52223530930,"conclusion":"success"}]. No candidate library qualified yet. E37 remains open.

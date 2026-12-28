@@ -4,13 +4,22 @@
     "domain": "World substrate",
     "name": "Ontology",
     "responsibility": "Entity types, properties and capabilities",
-    "status": "unassessed",
-    "owned": [],
+    "status": "specified",
+    "owned": [
+      "identity"
+    ],
     "consumed": [],
     "dependencies": [],
-    "invariants": [],
-    "scales": null,
-    "interventions": [],
+    "invariants": [
+      "unique stable entity identity"
+    ],
+    "scales": {
+      "spatial": "meters where applicable",
+      "temporal": "integer ticks"
+    },
+    "interventions": [
+      "request creation"
+    ],
     "candidates": [
       {
         "name": "bitecs",
@@ -24,7 +33,7 @@
       }
     ],
     "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "next": "Implement and independently qualify contract"
   },
   {
     "id": "spatial-topology",
@@ -47,12 +56,21 @@
     "domain": "World substrate",
     "name": "Reference frames",
     "responsibility": "Local and global coordinates, orientation and scale",
-    "status": "unassessed",
-    "owned": [],
-    "consumed": [],
+    "status": "specified",
+    "owned": [
+      "pose"
+    ],
+    "consumed": [
+      "identity"
+    ],
     "dependencies": [],
-    "invariants": [],
-    "scales": null,
+    "invariants": [
+      "finite position; normalized orientation; positive scale"
+    ],
+    "scales": {
+      "spatial": "meters where applicable",
+      "temporal": "integer ticks"
+    },
     "interventions": [],
     "candidates": [
       {
@@ -62,7 +80,7 @@
       }
     ],
     "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "next": "Implement and independently qualify contract"
   },
   {
     "id": "constraint-resolution",
@@ -85,16 +103,23 @@
     "domain": "World substrate",
     "name": "Time",
     "responsibility": "Simulation clocks and multiscale advancement",
-    "status": "unassessed",
-    "owned": [],
+    "status": "specified",
+    "owned": [
+      "clock"
+    ],
     "consumed": [],
     "dependencies": [],
-    "invariants": [],
-    "scales": null,
+    "invariants": [
+      "monotonic integer ticks"
+    ],
+    "scales": {
+      "spatial": "meters where applicable",
+      "temporal": "integer ticks"
+    },
     "interventions": [],
     "candidates": [],
     "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "next": "Implement and independently qualify contract"
   },
   {
     "id": "causality",
@@ -155,12 +180,21 @@
     "domain": "Physical integrity",
     "name": "Solid geometry",
     "responsibility": "Valid volumes, surfaces and boundaries",
-    "status": "unassessed",
-    "owned": [],
-    "consumed": [],
+    "status": "specified",
+    "owned": [
+      "solid"
+    ],
+    "consumed": [
+      "pose"
+    ],
     "dependencies": [],
-    "invariants": [],
-    "scales": null,
+    "invariants": [
+      "finite positive volume; closed boundary"
+    ],
+    "scales": {
+      "spatial": "meters where applicable",
+      "temporal": "integer ticks"
+    },
     "interventions": [],
     "candidates": [
       {
@@ -170,7 +204,7 @@
       }
     ],
     "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "next": "Implement and independently qualify contract"
   },
   {
     "id": "contact",
@@ -193,16 +227,25 @@
     "domain": "Physical integrity",
     "name": "Structural support",
     "responsibility": "Continuous load paths and stability",
-    "status": "unassessed",
-    "owned": [],
-    "consumed": [],
+    "status": "specified",
+    "owned": [
+      "support"
+    ],
+    "consumed": [
+      "solid"
+    ],
     "dependencies": [],
-    "invariants": [],
-    "scales": null,
+    "invariants": [
+      "continuous path to grounded support"
+    ],
+    "scales": {
+      "spatial": "meters where applicable",
+      "temporal": "integer ticks"
+    },
     "interventions": [],
     "candidates": [],
     "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "next": "Implement and independently qualify contract"
   },
   {
     "id": "mechanics",
@@ -791,16 +834,24 @@
     "domain": "Perceptual world",
     "name": "Rendering",
     "responsibility": "Multiscale detail, temporal stability and performance",
-    "status": "unassessed",
+    "status": "specified",
     "owned": [],
-    "consumed": [],
+    "consumed": [
+      "pose",
+      "solid"
+    ],
     "dependencies": [],
-    "invariants": [],
-    "scales": null,
+    "invariants": [
+      "projection does not mutate world state"
+    ],
+    "scales": {
+      "spatial": "meters where applicable",
+      "temporal": "integer ticks"
+    },
     "interventions": [],
     "candidates": [],
     "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "next": "Implement and independently qualify contract"
   },
   {
     "id": "perception",
