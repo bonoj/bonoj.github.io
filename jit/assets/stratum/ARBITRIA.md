@@ -1,4 +1,4 @@
-# Arbitria — founding direction and deferred migration
+# Arbitraria — founding direction and deferred migration
 
 2026-12-28. Migration explicitly deferred by the human. Continue visual exploration in Stratum. This document is a founding design record, not authorization to create a repository or implement the new world.
 
@@ -8,7 +8,7 @@ Human: "That's the problem with authoring civilizations before the land exists."
 
 We inverted causality. Eleven individually compelling architectural specimens were assembled into a world by assigning coordinates, regional terrain, elevations and possible trade corridors. Subsequent geography had to accommodate already-decided civilizations. A continuous mesh fixed topology but not causality. The resulting rectangular hills and periodic striping exposed the artificial construction. Layered 2D noise and radial blending improved the substrate but still preserved private analytic hills to accommodate existing architecture. Drainage was then calculated on that compromised geography and projected as blue strips and excessive lakes. The human rejected it. Each additional system became reconciliation with an authored outcome rather than a cause of the outcome.
 
-Human: "Agreed. So here's the solution. We will migrate everything to a new repo, Arbitria. But not yet. Let's turn off the hydrology you just authored for the time being and we will experiment a bit with visuals here."
+Human: "Agreed. So here's the solution. We will migrate everything to a new repo, Arbitraria. But not yet. Let's turn off the hydrology you just authored for the time being and we will experiment a bit with visuals here."
 
 ## Causal order
 
@@ -57,7 +57,7 @@ Stratum remains the visual playground. Graphics are legible projections of inter
 
 ## Migration boundary and recovery
 
-No Arbitria repository creation, transfer, deletion, rename or consolidation is authorized yet. When explicitly authorized, inventory all Stratum source, atlas, specimens, lab, world versions, plans, references, evidence, rejected approaches and dependencies; preserve provenance and original links. Recover relevant Home WORLD-MORPHOGENESIS doctrine, Strand, Sylva, Patina, Material Laboratory, Mythogenesis and Evermore precedents without assuming wholesale migration of those independent repositories. Determine actual reusable code and authority boundaries before adoption. Preserve executable originals and distinguish exact reuse from adaptation and semantic precedent. The scope of "everything" beyond Stratum must be confirmed from the inventory, not guessed.
+No Arbitraria repository creation, transfer, deletion, rename or consolidation is authorized yet. When explicitly authorized, inventory all Stratum source, atlas, specimens, lab, world versions, plans, references, evidence, rejected approaches and dependencies; preserve provenance and original links. Recover relevant Home WORLD-MORPHOGENESIS doctrine, Strand, Sylva, Patina, Material Laboratory, Mythogenesis and Evermore precedents without assuming wholesale migration of those independent repositories. Determine actual reusable code and authority boundaries before adoption. Preserve executable originals and distinguish exact reuse from adaptation and semantic precedent. The scope of "everything" beyond Stratum must be confirmed from the inventory, not guessed.
 
 Cold entry should recover and read the founding record, atlas, visual program and reference register, then report readiness without advancing. Current frontier: visual experiments in Stratum, hydrology suspended, migration deferred. No browser acceptance of the suspended build yet.
 
@@ -71,3 +71,7 @@ Cold entry should recover and read the founding record, atlas, visual program an
 - [World 03](./world-03.html)
 - [World 04 suspended](./world-04.html?v=3b2e1ed)
 - [Home world morphogenesis doctrine](https://github.com/bonoj/Home/blob/main/WORLD-MORPHOGENESIS.md)
+
+## Naming and canonical world
+
+Human corrected the intended name to **Arbitraria**, and identified it as a great name for the canonical world of Battle Wars. Preserve that connection to Mythogenesis; exact integration and canonical history reconciliation remain deferred. The legacy filename ARBITRIA.md is retained for link continuity.
