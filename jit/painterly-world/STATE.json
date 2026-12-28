@@ -1,7 +1,7 @@
 {
-  "revision": 33,
+  "revision": 34,
   "adoptionRevision": 0,
-  "active": "E31",
+  "active": "E32",
   "tasks": [
     {
       "id": "E01",
@@ -269,19 +269,28 @@
     },
     {
       "id": "E31",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E30"
       ],
       "objective": "Fabrication-oriented material coordinates",
       "nextAction": "Recover ce2f0457fe54a842422d564f478c65c47eae1bf8 and verify geometry-derived material axes and channel responses"
+    },
+    {
+      "id": "E32",
+      "status": "ready",
+      "depends": [
+        "E31"
+      ],
+      "objective": "Relationship-driven exposure history",
+      "nextAction": "Integrate exposure sampling and weather state into renderer; validate sheltered vs exposed matched specimens"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E31"
+      "next": "E32"
     }
   ],
   "requiredReads": [
@@ -338,6 +347,7 @@
     "attempt-E28.json",
     "attempt-E29.json",
     "attempt-E30.json",
-    "attempt-E31.json"
+    "attempt-E31.json",
+    "attempt-E32.json"
   ]
 }
