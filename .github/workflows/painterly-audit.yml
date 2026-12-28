@@ -4,14 +4,14 @@ on:
     branches: [master]
     paths:
       - '.github/workflows/painterly-audit.yml'
-      - 'jit/painterly-world/browser-audit.mjs'
-      - 'jit/painterly-world/visual-audit.mjs'
-      - 'jit/painterly-world/factorial-audit.mjs'
-      - 'jit/painterly-world/scale-audit.mjs'
-      - 'jit/painterly-world/response-audit.mjs'
-      - 'jit/painterly-world/composition-audit.mjs'
-      - 'jit/painterly-world/channel-audit.mjs'
-      - 'jit/painterly-world/fabrication-audit.mjs'
+      - 'jit/painterly-world/tests/browser-audit.mjs'
+      - 'jit/painterly-world/tests/visual-audit.mjs'
+      - 'jit/painterly-world/tests/factorial-audit.mjs'
+      - 'jit/painterly-world/tests/scale-audit.mjs'
+      - 'jit/painterly-world/tests/response-audit.mjs'
+      - 'jit/painterly-world/tests/composition-audit.mjs'
+      - 'jit/painterly-world/tests/channel-audit.mjs'
+      - 'jit/painterly-world/tests/fabrication-audit.mjs'
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,7 +29,7 @@ jobs:
       - name: Serve exact checkout
         run: python3 -m http.server 8765 > /tmp/painterly-server.log 2>&1 &
       - name: Execute independent browser audit
-        run: set -o pipefail; node jit/painterly-world/exposure-audit-v3.mjs http://127.0.0.1:8765/jit/painterly-world/e34.html | tee audit.json
+        run: set -o pipefail; node jit/painterly-world/tests/exposure-audit-v3.mjs http://127.0.0.1:8765/jit/painterly-world/e34.html | tee audit.json
         shell: bash
       - uses: actions/upload-artifact@v4
         if: always()
