@@ -175,3 +175,6 @@ Human rejects coordinate-authored world and explicitly bans placeholder water. W
 
 ## 2026-12-28T03:19:47.481Z — Explicit scene retirement
 Human rejects entire living-waterworks scene, including arbitrary wheel orientation change. Retire E35/E36 as invalid layouts; preserve historical source and evidence, no accepted scene. E37 clean-sheet frontier. No rendering or implementation authorized by this retirement alone.
+
+## 2026-12-28T03:23:15.664Z — Perceptual objective reaffirmed
+Human supplied the painterly cloister and valley image: “This is the world we're building. Through systems, not authorship.” Persist interpretation in PROGRAM; no new scene or image generated. Reference image bytes remain in conversation.
