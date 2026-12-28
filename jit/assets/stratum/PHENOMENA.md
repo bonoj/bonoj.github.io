@@ -45,3 +45,7 @@ Start with nightfall; subsequent order flexible according to observed results an
 ### Nightfall and lightning — first witness
 
 [Interactive witness](./weather-lab.html?v=8d5d404), commit 8d5d404fd809e088addc43ba4e24aa75191f3dce. Continuous night slider independent of weather, indigo ambient palette, moon-colored directional light, amber facade markers sampled deterministically from near-vertical stage geometry with cached stage indices, intermittent global lightning illumination. No semantic windows, occupancy, local lantern illumination or lightning bolt geometry yet; facade markers may occur on nonhabitable structures. Skip precipitation updates in nonprecipitating modes. JS syntax passed; actual rendering and mobile performance pending. Next visual acceptance, then eclipse/aurora/dust and matter-motion tracks; retain composability.
+
+### Eclipse, aurora and dust front
+
+[Witness](./weather-lab.html?v=5f66c09) commit 5f66c09b6afed372818db8040ebc29c0adf5ed2d. Independent eclipse and aurora toggles; moving world-space eclipse shadow plus focus-dependent ambient attenuation; three animated additive folded auroral curtains; moving dust front with sprite wall and integrated optical attenuation. Night-aware fog coloration. All pause with weather clock. Stylized approximations, no celestial orbital geometry, charged particle physics or dust transport/deposition. JS syntax checked, browser/GLSL and human acceptance pending. Next: waterfalls, ocean waves, lava.
