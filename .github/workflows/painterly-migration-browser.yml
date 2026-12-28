@@ -1,0 +1,58 @@
+name: Painterly migration browser gate
+on:
+  push:
+    branches: [painterly-pristine-root]
+    paths: ['.github/workflows/painterly-migration-browser.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save esbuild playwright@1.51.1 three@0.160.0
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          mkdir -p site
+          cp -a jit site/
+          python3 - <<'PY'
+          import os,pathlib,re,json,subprocess
+          p=pathlib.Path('site/jit/painterly-world')
+          if not p.is_dir(): raise SystemExit(0)
+          sha=os.environ['GITHUB_SHA']
+          (p/'assets').mkdir(exist_ok=True)
+          versions={}
+          for src in sorted((p/'experiments').glob('e[0-9][0-9].mjs')):
+              version=src.stem
+              asset='assets/'+version+'.'+sha+'.mjs'
+              subprocess.run(['./node_modules/.bin/esbuild',str(src),'--bundle','--format=esm','--platform=browser','--target=es2022','--external:https://*','--outfile='+str(p/asset)],check=True)
+              subprocess.run(['node','--check',str(p/asset)],check=True)
+              versions[version]=asset
+          for archived in sorted((p/'experiments').glob('e[0-9][0-9].html')):
+              (p/archived.name).write_text(archived.read_text())
+          for page in [p/'index.html',*sorted(p.glob('e[0-9][0-9].html'))]:
+              html=page.read_text()
+              version=re.search(r"import\('\./(?:experiments/)?(e[0-9][0-9])\.mjs",html).group(1)
+              assert version in versions
+              loader="""<script type="module">
+          try {
+            const response=await fetch('./build.json?fresh='+Date.now(),{cache:'no-store'});
+            if(!response.ok)throw Error('Manifest HTTP '+response.status);
+            const meta=await response.json();
+            const version=VERSION;
+            const asset=meta.versions[version];
+            if(!/^[a-f0-9]{40}$/.test(meta.sha)||asset!=='assets/'+version+'.'+meta.sha+'.mjs')throw Error('Invalid build manifest');
+            await import('./'+asset);
+          } catch(e){const s=document.querySelector('#status');s.hidden=false;s.textContent='BOOT FAILED: '+e.message;console.error(e);}
+          </script>""".replace('VERSION',json.dumps(version))
+              html,n=re.subn(r'<script type="module">[\s\S]*?</script>',lambda _:loader,html)
+              assert n==1
+              page.write_text(html)
+          (p/'build.json').write_text(json.dumps({'sha':sha,'versions':versions})+'\n')
+          
+          PY
+      - run: python3 -m http.server 8765 --directory site &
+      - run: node jit/painterly-world/tests/migration-browser.mjs
