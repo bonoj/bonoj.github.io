@@ -223,3 +223,5 @@ These three share presentation patterns (brand, navigation, cinematic hero, edit
 - [`aperture/`](https://github.com/bonoj/bonoj.github.io/tree/master/jit/aperture) · [page](https://bonoj.github.io/jit/aperture/) — living chemical field, E01; browser-local reaction diffusion, live verification pending.
 
 - [Sand Place — Battle Wars](sand-place/) — living desert settlement.
+
+- [Arbitraria](https://bonoj.github.io/jit/arbitraria/) — world morphogenesis laboratory; initial deployment witness.

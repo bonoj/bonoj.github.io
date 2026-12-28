@@ -349,6 +349,23 @@ jobs:
           assert all(i['external'] and i['path'].startswith('https://') for o in m['outputs'].values() for i in o.get('imports',[]))
           pathlib.Path('site/jit/last-canopy/entry-build.mjs').unlink()
           PY
+      - name: Bundle Arbitraria immutable runtime
+        run: |
+          set -euo pipefail
+          p=site/jit/arbitraria
+          if [ -f "$p/release.json" ]; then
+            mkdir -p "$p/assets"
+            ./node_modules/.bin/esbuild "$p/main.mjs" --bundle --format=esm --platform=browser --target=es2022 '--external:https://*' --outfile="$p/assets/main.${GITHUB_SHA}.mjs"
+            node --check "$p/assets/main.${GITHUB_SHA}.mjs"
+            python3 - <<'PY'
+          import json,os,pathlib,re
+          p=pathlib.Path('site/jit/arbitraria')
+          release=json.loads((p/'release.json').read_text())
+          assert re.fullmatch('[0-9a-f]{40}',release['source'])
+          sha=os.environ['GITHUB_SHA']
+          (p/'build.json').write_text(json.dumps({'sha':sha,'source':release['source'],'asset':'assets/main.'+sha+'.mjs'})+'\n')
+          PY
+          fi
       - name: Bundle material laboratory (Abyss immutable release pattern)
         run: |
           set -euo pipefail
@@ -857,6 +874,17 @@ jobs:
                       for path in ['index.html','region-witness.html',meta['region'],*[x.name for x in painter.glob('e[0-9][0-9].html')],*meta['versions'].values()]:
                           assert fetch_painter(path)==(painter/path).read_bytes(), 'Painterly stale: '+path
                       print('PAINTERLY WORLD PUBLIC RELEASE VERIFIED',expected)
+                  arb=pathlib.Path('site/jit/arbitraria')
+                  if (arb/'build.json').is_file():
+                      expected=os.environ['GITHUB_SHA']
+                      def fetch_arb(path):
+                          req=urllib.request.Request('https://bonoj.github.io/jit/arbitraria/'+path+'?verify='+expected+'&attempt='+str(i),headers={'Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=15) as response:return response.read()
+                      meta=json.loads(fetch_arb('build.json'))
+                      assert meta==json.loads((arb/'build.json').read_text()) and meta['sha']==expected
+                      for path in ['index.html',meta['asset'],'release.json']:
+                          assert fetch_arb(path)==(arb/path).read_bytes(), 'Arbitraria stale: '+path
+                      print('ARBITRARIA PUBLIC RELEASE VERIFIED',expected,meta['source'])
                   # Validate immutable assets as well as the entry document.
                   with urllib.request.urlopen('https://bonoj.github.io/athanor/compose.js?v='+sha,timeout=15) as r: module=r.read().decode()
                   assert len(module)>100 and 'import' in module
