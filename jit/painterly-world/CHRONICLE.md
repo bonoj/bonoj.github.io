@@ -292,3 +292,6 @@ Registered [E37-01](evidence/attempts/attempt-E37.json). [Source](https://github
 
 ## 2026-12-28T05:50:53.759Z — E37 bounded physical water
 [Native](https://github.com/bonoj/bonoj.github.io/actions/runs/52232916684) and [three-view browser](https://github.com/bonoj/bonoj.github.io/actions/runs/52232949946) passed; actual images inspected. [Pool candidate](https://github.com/bonoj/bonoj.github.io/commit/3ce3879cd2cc5b6d0f90a47b08d9227b3026c4a0) solves volume against triangulated closed terrain, clips shoreline, persists and projects free surface; analytic and negative fixtures. Static rainfall proxy, not dynamic hydrology. New verification pending.
+
+## 2026-12-28T05:53:05.932Z — E37 temporal hydrology
+[Native](https://github.com/bonoj/bonoj.github.io/actions/runs/52234718711) and [browser](https://github.com/bonoj/bonoj.github.io/actions/runs/52234686659) passed; three captures inspected. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/a6b81f35f46e7c3917445178f8c26bad4a56f74e) evolves pool budgets atomically with ecology and clock, verifies drying/rewetting and exposes temporal browser witness. New verification pending. Overflow export and evaporation proxy remain limited.
