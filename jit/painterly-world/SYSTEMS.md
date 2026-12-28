@@ -114,3 +114,7 @@ World edits are transactions over relationships, not arbitrary scene graph mutat
 An agent wishing to build a bridge does not place a bridge mesh. It expresses an intent to connect two locations. Geography, access, materials, structural constraints and available resources determine what can be constructed. The resulting bridge subsequently participates in weathering, ecology, circulation and history. That is the distinction between an editable scene and a malleable world.
 
 World substrate → physical constraints → nature, construction and agency → perceptual projection → observation and verification → feedback into world substrate. The 67 systems form a capability map, not a sequential implementation backlog. Define common interfaces so systems cooperate without becoming an inseparable monolith.
+
+## Inherited engineering practice
+
+Every listed system inherits [ENGINEERING.md](ENGINEERING.md), including discovery, reuse, independent verification and the system maturation record. This is a governing policy, not a claim that the records already exist.

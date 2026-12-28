@@ -29,3 +29,7 @@ Human supplies direction, approves material changes in scope and judges the aest
 
 ## First increment
 Audit existing general-purpose operators against G0 contracts; retain only independently validated machinery. Define system registry, state ownership, dependency graph, transaction semantics, capability ledger and executable negative fixtures. Establish a working rendered-evidence retrieval path before claiming autonomous visual review. This plan is provisional; no implementation or autonomous runner claimed.
+
+## Discovery and reuse gate
+
+Apply [ENGINEERING.md](ENGINEERING.md) before construction. G0 registry must represent system maturation records and adoption decisions. The autonomous loop selects discovery, adoption, adaptation, extension, construction or integration according to evidence and capability gaps.

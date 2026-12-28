@@ -187,3 +187,6 @@ Human identified lossy persistence. Restore all 67 responsibility descriptions a
 
 ## 2026-12-28T03:35:48.841Z — Autonomous advancement proposal
 Persist [ADVANCEMENT.md](ADVANCEMENT.md): common contracts, integrated thresholds, evidence-driven loop, generated examinations, independent visual judgment and human boundary. Proposal only; runner and visual retrieval unresolved.
+
+## 2026-12-28T03:52:54.311Z — First-principles engineering maturation
+Adopt [ENGINEERING.md](ENGINEERING.md) across SYSTEMS, ADVANCEMENT and PROGRAM. Preserve relational ECS decision, provisional Three.js reuse assessment and autonomous discovery/adoption/extension policy. Registry enforcement remains G0 work; no dependencies installed or upstream changes made.
