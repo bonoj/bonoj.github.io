@@ -289,3 +289,6 @@ Registered [E37-01](evidence/attempts/attempt-E37.json). [Source](https://github
 
 ## 2026-12-28T05:37:07.491Z — E37 enclosure and illumination
 [Native](https://github.com/bonoj/bonoj.github.io/actions/runs/52232614351), [browser](https://github.com/bonoj/bonoj.github.io/actions/runs/52232609720), [publisher](https://github.com/bonoj/bonoj.github.io/actions/runs/52232614404) passed; two images inspected. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/59dac758904542b5c505799910908807331db8f1) integrates access-oriented enclosure, stair interference rejection, load fixtures, shadows and temporal witness. New gates pending; no aesthetic acceptance.
+
+## 2026-12-28T05:50:53.759Z — E37 bounded physical water
+[Native](https://github.com/bonoj/bonoj.github.io/actions/runs/52232916684) and [three-view browser](https://github.com/bonoj/bonoj.github.io/actions/runs/52232949946) passed; actual images inspected. [Pool candidate](https://github.com/bonoj/bonoj.github.io/commit/3ce3879cd2cc5b6d0f90a47b08d9227b3026c4a0) solves volume against triangulated closed terrain, clips shoreline, persists and projects free surface; analytic and negative fixtures. Static rainfall proxy, not dynamic hydrology. New verification pending.
