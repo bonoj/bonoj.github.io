@@ -95,3 +95,5 @@ Seeded aging; live rendering unverified.
 ## Shared rendering advancement
 
 [Illustrative rendering exploration](./ILLUSTRATIVE-RENDERING.md) — six composable tracks, baseline fixtures, reference recovery, visual and mobile acceptance, integration across all worlds.
+
+[Executable rendering laboratory](./render-lab.html?v=f591577) — initial five profiles, eleven worlds, moving light and capture.
