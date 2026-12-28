@@ -1,8 +1,8 @@
 // G1 terrain and support feasibility, independent of rendering.
-export function terrain(seed,size=33,spacing=1){
+export function terrain(seed,size=33,spacing=1,profile='control'){
  if(!Number.isInteger(size)||size<2||!(spacing>0))throw Error('invalid terrain');
  let s=seed>>>0;const rand=()=>((s=Math.imul(1664525,s)+1013904223>>>0)/4294967296);
- let phase=[rand()*6.28,rand()*6.28],heights=Array.from({length:size*size},(_,i)=>{let x=i%size,z=Math.floor(i/size);return 2*Math.sin(x*.17+phase[0])+1.2*Math.cos(z*.23+phase[1])+.4*Math.sin((x+z)*.43)});
+ let phase=[rand()*6.28,rand()*6.28],heights=Array.from({length:size*size},(_,i)=>{let x=i%size,z=Math.floor(i/size);if(profile==='strand'){const X=(x/(size-1)*2-1)*25.2,Z=(z/(size-1)*2-1)*25.2;const mesa=(cx,cz,r,h)=>{const dx=X-cx,dz=Z-cz,a=Math.atan2(dz,dx),edge=r*(1+.08*Math.sin(5*a+cx)+.05*Math.sin(9*a+cz)),t=Math.max(0,Math.min(1,(Math.hypot(dx,dz)-edge+.3)/1.05));return h*(1-t*t*(3-2*t))};const m=Math.max(mesa(-10,6,4.4,1.55),mesa(11,-8,3.7,1.3)),dx=X-10,dz=Z-10,rad=Math.hypot(dx/8.5,dz/8),t=Math.max(0,Math.min(1,(rad-.62)/.56)),mask=1-t*t*(3-2*t),ridge=Math.pow(1-Math.abs(Math.sin(dx*.57+Math.sin(dz*.38))),.65),spur=Math.pow(1-Math.abs(Math.sin(dz*.83-dx*.31)),1.7);return 1.15+Math.max(m,mask*(.3+1.65*(ridge*.74+spur*.26)))}return 2*Math.sin(x*.17+phase[0])+1.2*Math.cos(z*.23+phase[1])+.4*Math.sin((x+z)*.43)});
  function height(x,z){let a=x/spacing,b=z/spacing;if(a<0||b<0||a>size-1||b>size-1)throw Error('outside terrain');let i=Math.min(size-2,Math.floor(a)),j=Math.min(size-2,Math.floor(b)),u=a-i,v=b-j,h=(i,j)=>heights[j*size+i];return u+v<=1?h(i,j)*(1-u-v)+h(i+1,j)*u+h(i,j+1)*v:h(i+1,j+1)*(u+v-1)+h(i+1,j)*(1-v)+h(i,j+1)*(1-u)}
  return {seed,size,spacing,heights,height};
 }
