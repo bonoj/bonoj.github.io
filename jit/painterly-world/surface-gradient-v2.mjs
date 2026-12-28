@@ -1,21 +1,2 @@
-// UV-independent differential bump mapping, local metric coordinates.
-// Perturb the view-space normal using screen derivatives of a scalar height.
-export function surfaceGradient(m,kind,seed,control){const scale={stone:[22,85,240],metal:[45,180,420],wood:[12,60,180],leaf:[18,70,180]}[kind]||[22,85,240];const amplitude={stone:[.0018,.00045,.00012],metal:[.00012,.000045,.000015],wood:[.0012,.0003,.00008],leaf:[.0006,.0002,.00006]}[kind]||[.0018,.00045,.00012];const old=m.onBeforeCompile;const oldKey=m.customProgramCacheKey();m.onBeforeCompile=function(s){old.call(this,s);s.uniforms.sgScale={value:scale};s.uniforms.sgAmp={value:amplitude};s.uniforms.sgSeed={value:seed};s.uniforms.sgEnabled=control;s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 sgP;').replace('#include <begin_vertex>','#include <begin_vertex>\nsgP=position;');s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
-varying vec3 sgP;
-uniform vec3 sgScale,sgAmp;
-uniform float sgSeed,sgEnabled;
-float sgHash(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7))+sgSeed*53.1)*43758.5453);}
-vec3 sgGradient(vec3 p){
-vec3 i=floor(p),t=fract(p),u=t*t*t*(t*(t*6.-15.)+10.),du=30.*t*t*(t-1.)*(t-1.);
-float a=sgHash(i),b=sgHash(i+vec3(1,0,0)),c=sgHash(i+vec3(0,1,0)),d=sgHash(i+vec3(1,1,0)),e=sgHash(i+vec3(0,0,1)),f=sgHash(i+vec3(1,0,1)),g=sgHash(i+vec3(0,1,1)),h=sgHash(i+vec3(1,1,1));
-return du*vec3(mix(mix(b-a,d-c,u.y),mix(f-e,h-g,u.y),u.z),mix(mix(c-a,d-b,u.x),mix(g-e,h-f,u.x),u.z),mix(mix(e-a,f-b,u.x),mix(g-c,h-d,u.x),u.y));
-}
-vec3 sgBand(vec3 p,float f,float a){float footprint=max(length(dFdx(p)),length(dFdy(p)))*f;return a*f*sgGradient(p*f)*(1.-smoothstep(.12,.45,footprint));}
-`).replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
-vec3 sgSlope=sgEnabled*(sgBand(sgP,sgScale.x,sgAmp.x)+sgBand(sgP,sgScale.y,sgAmp.y)+sgBand(sgP,sgScale.z,sgAmp.z));
-vec3 sgX=dFdx(-vViewPosition),sgY=dFdy(-vViewPosition);
-vec3 sgR1=cross(sgY,normal),sgR2=cross(normal,sgX);
-float sgDet=dot(sgX,sgR1);
-vec3 sgGrad=sign(sgDet)*(dot(sgSlope,dFdx(sgP))*sgR1+dot(sgSlope,dFdy(sgP))*sgR2);
-if(abs(sgDet)>1e-12)normal=normalize(abs(sgDet)*normal-sgGrad);
-`);};m.customProgramCacheKey=()=>oldKey+'-sg-v2';return m}
+// Compatibility export
+export * from './engine/materials/surface-gradient-v2.mjs';
