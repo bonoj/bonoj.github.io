@@ -61,3 +61,7 @@ Start with nightfall; subsequent order flexible according to observed results an
 ### Unnatural phenomena — first pass complete
 
 [Witness](./weather-lab.html?v=e1ac8b4) commit e1ac8b4e49b6e44bb9f9b7875d452df8313f2ba7. Local vertex distortion shared by terrain, architecture and ink; 90 ascending orbiting debris instances; 120 pulsing terrain-grounded luminous points with local light; jagged animated fissure displaying a procedural alien horizon; expanding desaturation front with pale rim. All fifteen program concepts now have first-pass witnesses. These are optical/kinematic specimens, not physical gravity, biological agents, actual portals or persistent material conversion. Petrification loops and does not arrest world history. JS syntax checked; GLSL/browser/human acceptance outstanding. Next frontier: visual audit and refinement, especially fire, waterfall and cross-effect interaction; no migration.
+
+### Human visual acceptance — 2026-12-28
+
+Unnatural phenomena batch e1ac8b4: “That batch was full of winners. Especially petrification front. Seriously awesome, especially coming right out of the well in wellwood :).” Preserve Wellwood + petrification as a reference specimen. The apparent source in the well gives a mundane structure narrative significance through spatial coincidence; no causal source or mythology is yet simulated. Future inquiry: persistent transformation, propagation through entities and materials, discoverable origin, aftermath and counterforces. These are proposed directions, not authorized canonical events.
