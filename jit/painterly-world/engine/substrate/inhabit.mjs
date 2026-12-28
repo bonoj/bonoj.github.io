@@ -1,4 +1,4 @@
-import {pools} from './pools.mjs';
+import {pools,evolvePools} from './pools.mjs';
 import {enclose} from './enclosure.mjs';
 import {entrance} from './entrance.mjs';
 import {walkGraph,route} from './navigation.mjs';
@@ -23,5 +23,5 @@ export function inhabit(seed){
  const w=world(registry,schemas,{},[s=>{let e=s.entities.region;if(e?.terrain){let n=e.terrain.heights.length;if(e.drainage&&(e.drainage.down.length!==n||e.drainage.accum.length!==n))throw Error('drainage shape');if(e.biomass&&e.biomass.length!==n)throw Error('biomass shape')}}]);
  w.transact('ontology',[{kind:'create',id:'region'}]);const set=(actor,component,value)=>w.transact(actor,[{kind:'set',id:'region',component,value}]);
  set('geology','terrain',{seed,size:t.size,spacing:t.spacing,heights:t.heights});set('hydrology','drainage',d);set('hydrology','pools',water);set('settlement','sites',inhabited);set('ecology','biomass',fields.map(()=>0));set('ecology','vegetation',vegetation);set('circulation','circulation',circulation);
- return {snapshot:w.snapshot,history:w.history,step(){let b=w.snapshot().entities.region.biomass;w.batch([{actor:'ecology',ops:[{kind:'set',id:'region',component:'biomass',value:succession(fields,b,1)}]},{actor:'time',ops:[{kind:'tick',id:'clock',amount:1}]}]);return w.snapshot()}};
+ return {snapshot:w.snapshot,history:w.history,step(){let snap=w.snapshot(),e=snap.entities.region,b=e.biomass,rain=.0003*Math.max(0,Math.sin(snap.tick*.09)),water=evolvePools(e.pools,rain,.0001),wet=new Set(water.filter(p=>p.volume>0).map(p=>p.cell)),local=fields.map((f,i)=>wet.has(i)?{...f,moisture:1}:f);w.batch([{actor:'hydrology',ops:[{kind:'set',id:'region',component:'pools',value:water}]},{actor:'ecology',ops:[{kind:'set',id:'region',component:'biomass',value:succession(local,b,1)}]},{actor:'time',ops:[{kind:'tick',id:'clock',amount:1}]}]);return w.snapshot()}};
 }
