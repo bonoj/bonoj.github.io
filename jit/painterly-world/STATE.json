@@ -1,7 +1,7 @@
 {
-  "revision": 32,
+  "revision": 33,
   "adoptionRevision": 0,
-  "active": "E30",
+  "active": "E31",
   "tasks": [
     {
       "id": "E01",
@@ -260,19 +260,28 @@
     },
     {
       "id": "E30",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E29"
       ],
       "objective": "Independent composition channel validation",
       "nextAction": "Recover 097c359c7ed702fd73ff1c519ad4d16e8316424a and evaluate isolated channel responses"
+    },
+    {
+      "id": "E31",
+      "status": "ready",
+      "depends": [
+        "E30"
+      ],
+      "objective": "Fabrication-oriented material coordinates",
+      "nextAction": "Recover ce2f0457fe54a842422d564f478c65c47eae1bf8 and verify geometry-derived material axes and channel responses"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E30"
+      "next": "E31"
     }
   ],
   "requiredReads": [
@@ -328,6 +337,7 @@
     "attempt-E27.json",
     "attempt-E28.json",
     "attempt-E29.json",
-    "attempt-E30.json"
+    "attempt-E30.json",
+    "attempt-E31.json"
   ]
 }
