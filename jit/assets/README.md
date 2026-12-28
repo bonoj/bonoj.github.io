@@ -831,3 +831,8 @@ Removed translucent barrel, liquid reservoir, bead animation, viscosity control 
 
 - [Citadel](./stratum/citadel.html?v=a6f2868)
 - Snowy purple mountain, nine asymmetric towers, seventeen levitating habitats, crystal cores and links. Seeded age thresholds shorten towers, sever links, disable habitats and ground some platforms. Prescribed historical projection, not magitech physics. Syntax checked; live browser unverified.
+
+### Tidemarrow — tidal companion (2026-12-28)
+
+- [Tidemarrow](./stratum/tidemarrow.html?v=cd4c868)
+- Leviathan skeleton supporting hanging dwellings, spine walkways and tidal reed gardens. Seeded rib failure, submerged houses, rising water and lost gardens. Prescribed aging, not coupled ecology or mechanics. Syntax checked; live runtime unverified.
