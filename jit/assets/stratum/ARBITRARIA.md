@@ -75,3 +75,24 @@ Cold entry should recover and read the founding record, atlas, visual program an
 ## Naming and canonical world
 
 Human corrected the intended name to **Arbitraria**, and identified it as a great name for the canonical world of Battle Wars. Preserve that connection to Mythogenesis; exact integration and canonical history reconciliation remain deferred.
+
+
+## What might elevate Arbitraria — one world, many apertures
+
+The Stratum screenshots demonstrate an economical visual vocabulary: recognizable silhouettes, material palettes and structural grammars, with distant landmarks inviting exploration. This is not itself a remarkable rendering achievement. Its significance is that the same geometry could support first-person wandering, third-person traversal, ARPG encounters, tower defense, RTS production and territorial strategy, and world-scale historical observation. A Cloudloom tower can be a landmark, a defensive position, a water-producing asset or an archaeological specimen depending on the observer and historical moment. Gameplay is a mode of participation in a persistent world, not the organizing principle of its existence. Geometry and civilization should not need to know which game is being played. Pursue environmental richness (ground texture, atmosphere, vegetation, shadows and material variation) without sacrificing minimalist illustrative legibility.
+
+The potentially unusual foundation is convergence across independently developed investigations: Strand (physical substrate and destruction), Sylva (ecology and resource circulation), Patina (relational construction), Material Lab (material identity and degradation), Mythogenesis (entities, relationships and historical causality), Etymogenesis (linguistic drift), Evermore (situated agents and labor), Stratum (architectural manifestation), Mimesis (physical-to-digital representation), Conjoiner (persistent model-mediated engineering), Exordium (experimental incubation). These are candidate capabilities, not an integrated engine. Simulation-first worlds are not unprecedented: Dwarf Fortress, RimWorld and Minecraft explore related territory. The distinguishing ambition is general machinery not owned by any one gameplay genre.
+
+The entity in relation is the fundamental unit. A building is a relationship among materials, inhabitants, resources, geography and history; a word is not merely a string, a ruin not merely a mesh, a road not merely a spline. Observable forms should manifest relationships that actually developed over time. Conjoiner and Exordium contribute a second ambition: compounding curiosity and inexpensive human interventions into durable executable infrastructure.
+
+### The elevating witness
+
+Generate a continent without designing any settlements. Let its ecology develop, inhabitants establish themselves, civilizations construct infrastructure and centuries pass. Enter that world on foot. Discover a ruined tower. Examine its material degradation. Recover the name of the civilization that built it and trace that name through linguistic drift. Understand why the tower was constructed, what resources sustained it and why it was abandoned.
+
+None of that history was invented upon the observer's arrival. It actually occurred within the simulation.
+
+Climb the tower, defend it, restore it or establish a settlement around it. Those actions become part of subsequent history. Switch to a strategic or historical aperture without replacing the world or its causal record.
+
+**One world. Many scales. Many forms of participation. One causal history.**
+
+This is a prospective integration witness, not a claim of present capability or novelty. Acceptance requires actual interoperability, stable identities, causal provenance across layers, consistent spatial and temporal scales, replayable history, meaningful observer actions and verified rendering. Distinguish procedural variation from emergence. Current systems have not demonstrated this end-to-end; the harness also remains vulnerable to failures requiring human intervention. Do not mistake coherent doctrine for engineering maturity. Migration remains deferred.
