@@ -17,3 +17,6 @@ Native 52231191535 passed; browser 52231145705 actual image inspected: repetitiv
 
 ## E37-01 entrance integration
 Native 52232160975 and browser 52232174175 passed; both actual views inspected. Repetitive portals and weak wear remain. Source f4b38a899fe287d26ed04acfe462882f474741dd adds cardinal terrain-to-platform stair solver, rejects excessive rise or inadequate tread, projects committed stairs and tests nonvacuous coverage. New CI pending. Terrain corner sampling is provisional; stair clearance against other sites and continuous agent traversal not proven. No receipt.
+
+## E37-01 enclosure and illumination
+Native 52232614351, browser 52232609720 and publisher 52232614404 passed. Both views inspected: stairs visible, still repetitive. Source 59dac758904542b5c505799910908807331db8f1 adds access-oriented non-load-bearing infill, route-demand purpose selection, stair footprint conflict rejection, shadow projection and evening capture. Native/browser pending. Purpose labels are provisional, not functional economic simulation; no lateral stability or water. Public HTTP not independently checked. No receipt.
