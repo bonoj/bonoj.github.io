@@ -1,7 +1,7 @@
 {
-  "revision": 20,
+  "revision": 21,
   "adoptionRevision": 0,
-  "active": "E21",
+  "active": "E22",
   "tasks": [
     {
       "id": "E01",
@@ -179,19 +179,28 @@
     },
     {
       "id": "E21",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E20"
       ],
       "objective": "Convex profile loft operator",
       "nextAction": "Audit irregular solids and unify smooth/hard normal policies, then cross-domain assembly fixtures"
+    },
+    {
+      "id": "E22",
+      "status": "ready",
+      "depends": [
+        "E21"
+      ],
+      "objective": "Crease-aware normal policy and irregular shell fixture",
+      "nextAction": "Cross-domain assembly fixtures and independent rendering harness; validate full specimen topology"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E21"
+      "next": "E22"
     }
   ],
   "requiredReads": [
@@ -200,7 +209,7 @@
     "STATE.json",
     "CHRONICLE.md",
     "CONTINUATION.md",
-    "e21.mjs",
+    "e22.mjs",
     "PROGRAM.md",
     "relational-v4.mjs",
     "grammars-v4.mjs",
@@ -211,7 +220,8 @@
     "solid-operators-v2.mjs",
     "mesh-audit.mjs",
     "sector-solid.mjs",
-    "profile-loft.mjs"
+    "profile-loft.mjs",
+    "surface-topology.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -235,6 +245,7 @@
     "attempt-E18.json",
     "attempt-E19.json",
     "attempt-E20.json",
-    "attempt-E21.json"
+    "attempt-E21.json",
+    "attempt-E22.json"
   ]
 }
