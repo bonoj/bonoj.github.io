@@ -4,7 +4,11 @@ on:
     branches: [master]
     paths:
       - '.github/workflows/painterly-audit.yml'
-      - 'jit/painterly-world/tests/browser-audit.mjs'
+      - 'jit/painterly-world/engine/**'
+      - 'jit/painterly-world/world/**'
+      - 'jit/painterly-world/runtime/**'
+      - 'jit/painterly-world/experiments/**'
+      - 'jit/painterly-world/tests/**'
       - 'jit/painterly-world/tests/visual-audit.mjs'
       - 'jit/painterly-world/tests/factorial-audit.mjs'
       - 'jit/painterly-world/tests/scale-audit.mjs'
@@ -28,6 +32,8 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - name: Serve exact checkout
         run: python3 -m http.server 8765 > /tmp/painterly-server.log 2>&1 &
+      - name: Verify migrated source layout
+        run: node jit/painterly-world/tests/layout-audit.mjs
       - name: Execute independent browser audit
         run: set -o pipefail; node jit/painterly-world/tests/exposure-audit-v3.mjs http://127.0.0.1:8765/jit/painterly-world/e34.html | tee audit.json
         shell: bash
