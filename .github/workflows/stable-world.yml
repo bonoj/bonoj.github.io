@@ -395,7 +395,10 @@ jobs:
               html,n=re.subn(r'<script type="module">[\s\S]*?</script>',lambda _:loader,html)
               assert n==1
               page.write_text(html)
-          (p/'build.json').write_text(json.dumps({'sha':sha,'versions':versions})+'\n')
+          region='assets/region.'+sha+'.mjs'
+          subprocess.run(['./node_modules/.bin/esbuild',str(p/'region-witness.mjs'),'--bundle','--format=esm','--platform=browser','--target=es2022','--external:https://*','--outfile='+str(p/region)],check=True)
+          subprocess.run(['node','--check',str(p/region)],check=True)
+          (p/'build.json').write_text(json.dumps({'sha':sha,'versions':versions,'region':region})+'\n')
           PY
       - name: Syntax check
         run: |
@@ -848,7 +851,7 @@ jobs:
                           with urllib.request.urlopen(req,timeout=15) as response:return response.read()
                       meta=json.loads(fetch_painter('build.json'))
                       assert meta==json.loads((painter/'build.json').read_text()) and meta['sha']==expected
-                      for path in ['index.html',*[x.name for x in painter.glob('e[0-9][0-9].html')],*meta['versions'].values()]:
+                      for path in ['index.html','region-witness.html',meta['region'],*[x.name for x in painter.glob('e[0-9][0-9].html')],*meta['versions'].values()]:
                           assert fetch_painter(path)==(painter/path).read_bytes(), 'Painterly stale: '+path
                       print('PAINTERLY WORLD PUBLIC RELEASE VERIFIED',expected)
                   # Validate immutable assets as well as the entry document.
