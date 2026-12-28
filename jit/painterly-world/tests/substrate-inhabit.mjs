@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {inhabit} from '../engine/substrate/inhabit.mjs';
+for(let seed=0;seed<16;seed++){let a=inhabit(seed),b=inhabit(seed);for(let i=0;i<20;i++){a.step();b.step()}assert.deepEqual(a.snapshot(),b.snapshot());assert.equal(a.snapshot().tick,20);assert(a.snapshot().entities.region.biomass.some(x=>x>0));assert.equal(a.history().length,45);let s=a.snapshot();s.entities.region.biomass[0]=999;assert.notEqual(a.snapshot().entities.region.biomass[0],999)}console.log('16 integrated deterministic worlds PASS');

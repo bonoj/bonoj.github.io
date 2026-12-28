@@ -232,3 +232,6 @@ Record native evidence and provisional domain operators in registry; no full-sys
 
 ## 2026-12-28T04:35:16.892Z — Transaction lifecycle hardening
 Ecology native run 52224820562 passed. Add relation revalidation, deletion/unlink, JSON operation validation and clock overflow rejection. Native lifecycle fixtures staged. Actor identity remains trusted, no multi-owner atomic transaction yet.
+
+## 2026-12-28T04:35:43.768Z — Integrated transactional region
+Persist terrain, drainage, sites and evolving biomass in authoritative region state; 16 seeds × 20 steps replay fixture. Tick and ecology writes remain separate transactions; terrain immutable by public interface; region aggregates not individual entities. Native verification pending.

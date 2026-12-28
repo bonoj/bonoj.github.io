@@ -393,7 +393,9 @@
     "name": "Geology",
     "responsibility": "Terrain formation, strata and mineral distribution",
     "status": "partial",
-    "owned": [],
+    "owned": [
+      "terrain"
+    ],
     "consumed": [],
     "dependencies": [],
     "invariants": [],
@@ -414,8 +416,12 @@
     "name": "Hydrology",
     "responsibility": "Watersheds, drainage, groundwater and precipitation",
     "status": "partial",
-    "owned": [],
-    "consumed": [],
+    "owned": [
+      "drainage"
+    ],
+    "consumed": [
+      "terrain"
+    ],
     "dependencies": [],
     "invariants": [],
     "scales": null,
@@ -499,8 +505,13 @@
     "name": "Ecology",
     "responsibility": "Competition, succession and symbiosis",
     "status": "partial",
-    "owned": [],
-    "consumed": [],
+    "owned": [
+      "biomass"
+    ],
+    "consumed": [
+      "terrain",
+      "drainage"
+    ],
     "dependencies": [],
     "invariants": [],
     "scales": null,
@@ -664,8 +675,13 @@
     "name": "Settlement",
     "responsibility": "Spatial organization around geography, needs and access",
     "status": "partial",
-    "owned": [],
-    "consumed": [],
+    "owned": [
+      "sites"
+    ],
+    "consumed": [
+      "terrain",
+      "drainage"
+    ],
     "dependencies": [],
     "invariants": [],
     "scales": null,
