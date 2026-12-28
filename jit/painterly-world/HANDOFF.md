@@ -29,3 +29,6 @@ Native 52234718711 and browser 52234686659 passed; three images inspected, one s
 
 ## E37-01 water scale and optics
 Browser 52234992132 passed. Human rejects tiny polygonal water appearance. Source 56018cf5f535c4ffe66dc6fc43f49e5f955ff9a1 expands basins via minimax boundary spill and connected sublevel terrain, reserves basin before construction, stores exact vertex depth, projects depth-dependent absorption, shoreline transparency and analytic Fresnel sky color. No actual scene reflection, no streams, new native/browser gates pending. Inspect new images and repair failures before qualification. No receipt.
+
+## E37-01 reflection and flood constraints
+Native 52236712571 passed. Source b527d466bcf703c256ff99501174e5242327a36b adds mirrored-camera clipped scene reflection, per-surface targets and disposal, floodable cell exclusion from circulation/vegetation, basin-derived close camera and browser capture. New gates pending. Reflection performance and correctness not yet inspected; no continuous streams or aesthetic acceptance. No receipt.
