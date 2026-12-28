@@ -274,3 +274,6 @@ Derive symmetric walkable graph from slope and foundation exclusion, determinist
 
 ## 2026-12-28T05:17:10.805Z — Cold-entry reconciliation
 Audit exact pinned manifest and 12 members; read entry documents. Remove retired scene reads and stale E36 instruction, consolidate cadence, update verified frontier, archive prior STATE, preserve historical evidence. E34 audit manual-only because retired scene; active substrate and region workflows unchanged. Native 52229885791 and browser 52229885755 passed; actual screenshot inspected. E37 remains open, no invented attempt or receipt. See HANDOFF.md.
+
+## 2026-12-28T05:20:21.596Z — Separate cold entry from advancement
+Human directs single-word deep read and readiness only. Painterly selects workspace; subsequent arrow authorizes execution. No upstream pin change.

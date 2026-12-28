@@ -11,3 +11,6 @@ Revision 38 is the first reconciled frontier; earlier revisions are archived, no
 
 ## Execution cadence
 Current human direction: an arrow authorizes a substantial bounded engineering increment, with routine selection, implementation, verification, recovery and persistence continuing while productive work remains within the turn. A commit or pending CI is not a stopping point. Do not impose system quotas, ceremonial inventories or repeated approval gates. Discover and actually test tool availability before claiming a blocker. Follow pinned CORE; report real limits without inventing them. No unattended execution is implied.
+
+## Cold entry
+The single-word invocation `Painterly` selects this workspace and triggers deep, read-only recovery: verify the pinned Conjoiner manifest and members, read operational entry documents, workspace required reads, relevant chronology, current source, outstanding attempts and actual verification results. Communicate readiness, verified frontier and genuine blockers concisely. Do not stage, mutate, advance, deploy or automatically continue on cold entry. Wait for a subsequent arrow or explicit advancement directive. Readiness is not authorization.
