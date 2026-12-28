@@ -8,8 +8,8 @@ const mats=Array.from({length:12},(_,i)=>{const m=new T.MeshStandardMaterial({co
 const pick=()=>mats[Math.floor(rand()*mats.length)];function mesh(g,x,y,z,m=pick()){const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;scene.add(o);return o}
 function box(w,h,d,x,y,z,m){return mesh(new T.BoxGeometry(w,h,d),x,y,z,m)}
 function lathe(profile,x,y,z){return mesh(new T.LatheGeometry(profile.map(([r,h])=>new T.Vector2(r,h)),16),x,y,z)}
-import {flatten,audit,seeded} from '.././relational.mjs';
-import {specimens} from '.././grammars.mjs';
+import {flatten,audit,seeded} from '../engine/geometry/relational.mjs';
+import {specimens} from '../world/grammars/grammars.mjs';
 const roots=specimens(),reports=roots.map(audit);
 const material={metal:new T.MeshStandardMaterial({color:0x777e82,metalness:.7,roughness:.38}),wood:new T.MeshStandardMaterial({color:0x65442b,roughness:.85}),leaf:new T.MeshStandardMaterial({color:0x56683b,roughness:1})};
 for(const root of roots)for(const n of flatten(root)){let [w,h,d]=n.size,g;

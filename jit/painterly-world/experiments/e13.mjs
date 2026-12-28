@@ -8,10 +8,10 @@ const mats=Array.from({length:12},(_,i)=>{const m=new T.MeshStandardMaterial({co
 const pick=()=>mats[Math.floor(rand()*mats.length)];function mesh(g,x,y,z,m=pick()){const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;scene.add(o);return o}
 function box(w,h,d,x,y,z,m){return mesh(new T.BoxGeometry(w,h,d),x,y,z,m)}
 function lathe(profile,x,y,z){return mesh(new T.LatheGeometry(profile.map(([r,h])=>new T.Vector2(r,h)),16),x,y,z)}
-import {flatten,audit,seeded,stackWitness,collisionWitness} from '.././relational-v4.mjs';
-import {specimens} from '.././grammars-v4.mjs';
-import {refine,identity,noise} from '.././microgeometry.mjs';
-import {surfaceGradient} from '.././surface-gradient.mjs';
+import {flatten,audit,seeded,stackWitness,collisionWitness} from '../engine/geometry/relational-v4.mjs';
+import {specimens} from '../world/grammars/grammars-v4.mjs';
+import {refine,identity,noise} from '../engine/geometry/microgeometry.mjs';
+import {surfaceGradient} from '../engine/materials/surface-gradient.mjs';
 const sgControl={value:1};
 const roots=specimens(),reports=roots.map(r=>({...audit(r),interfaces:stackWitness(r),collision:collisionWitness(r)}));
 const material={metal:new T.MeshStandardMaterial({color:0x777e82,metalness:.7,roughness:.38}),wood:new T.MeshStandardMaterial({color:0x65442b,roughness:.85}),leaf:new T.MeshStandardMaterial({color:0x56683b,roughness:1})};

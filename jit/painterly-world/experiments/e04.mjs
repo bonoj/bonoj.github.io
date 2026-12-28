@@ -8,7 +8,7 @@ const mats=Array.from({length:12},(_,i)=>{const m=new T.MeshStandardMaterial({co
 const pick=()=>mats[Math.floor(rand()*mats.length)];function mesh(g,x,y,z,m=pick()){const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;scene.add(o);return o}
 function box(w,h,d,x,y,z,m){return mesh(new T.BoxGeometry(w,h,d),x,y,z,m)}
 function lathe(profile,x,y,z){return mesh(new T.LatheGeometry(profile.map(([r,h])=>new T.Vector2(r,h)),16),x,y,z)}
-import {H,inner,outer,profile,assembly,audit} from '.././architecture.mjs';
+import {H,inner,outer,profile,assembly,audit} from '../world/grammars/architecture.mjs';
 // Shared cross-section swept through straight and curved masonry. Each piece occupies
 // a disjoint interval; caps meet exactly. No bevel expansion or intersecting overlays.
 const parts=assembly();

@@ -1,4 +1,4 @@
-import {node,stack,repeat} from '../.././relational-v2.mjs';
+import {node,stack,repeat} from '../../engine/geometry/relational-v2.mjs';
 const stone={material:'stone',edge:.025,roughness:.92},metal={material:'metal',edge:.015,roughness:.38},wood={material:'wood',edge:.012,roughness:.83};
 const block=(id,size,at,surface=stone)=>node(id,'box',size,at,[],surface);
 export function portal(){const r=1.35,h=2.8,t=.42,d=.75;let piers=[-1,1].map(s=>stack('pier'+s,[block('foot',[1.05,.22,1.25],[0,0,0]),...repeat(8,i=>block('course'+i,[.70,.29,.85],[0,0,0])),block('impost',[1.02,.26,1.25],[0,0,0])],[s*(r+t/2),0,0]));let arch=repeat(17,(i,n)=>({...node('voussoir'+i,'wedge',[t,.25,d],[0,h,0],[],stone),r,a:i*Math.PI/n+.009,b:(i+1)*Math.PI/n-.009}));return node('portal','group',[4,5,1.3],[-5,0,0],[...piers,...arch])}
