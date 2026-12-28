@@ -104,3 +104,6 @@ E25 run 52203599676 passed 12 captures and zero browser errors, but artifact onl
 
 ## 2026-12-28T01:51:20.366Z — E28 mixed / E29 composition
 [evidence-E28.json](evidence-E28.json) metal medium/far improves, wood weakens, stone unchanged. E29 restores wood relief baseline and adds filtered correlated albedo/roughness field for metal and wood; provisional wood grain local Z. Composition independent of relief toggle; cross-version comparison needed. CI 1c06ed1962d8a15c62a08d7f636a279a7ad3794c pending.
+
+## 2026-12-28T01:54:15.926Z — E29 qualified / E30 channel isolation
+[evidence-E29.json](evidence-E29.json): zero errors, repeat noise zero, wood baseline response restored, stone unchanged. E30 independently disables composition and relief; 45 captures and 27 comparisons, asserts nonempty masks, zero repeat noise and unchanged stone composition control. CI 097c359c7ed702fd73ff1c519ad4d16e8316424a. Composition still combines color and roughness; individual separation later if needed.
