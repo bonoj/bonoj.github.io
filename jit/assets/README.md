@@ -821,3 +821,8 @@ Removed translucent barrel, liquid reservoir, bead animation, viscosity control 
 
 - [E02](./stratum/experiment-02.html?v=8c69c85) · [E01](./stratum/index.html)
 - Preserves E01 face generation; batches triangulated faces and outline segments, depth-tested WebGL, cached directional shadow map, perspective/orthographic toggle, ink toggle, orbit and pinch. Three.js r160 CDN. E01 remains independently accessible. Syntax checked; browser/GPU and Pages not independently verified.
+
+### Woodland common — companion scene (2026-12-28)
+
+- [Woodland](./stratum/woodland.html?v=c56dfa7) · [Industrial E02](./stratum/experiment-02.html)
+- Shared Three.js projection approach; eight inward-facing timber/plaster houses, radial paths, coursed masonry well, gardens and branching woodland. Seeded layout, not settlement or tree-growth simulation. Syntax checked; live visual acceptance pending.
