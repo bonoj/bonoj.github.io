@@ -869,3 +869,27 @@ Seeded deterioration; causal systems prospective. Syntax checked; live rendering
 A desert railway follows the migrating shadow of a mobile sunshade. Settlements cluster around its track and glass reservoirs. Failure fragments the route and leaves archaeological strata.
 
 Seeded deterioration; causal systems prospective. Syntax checked; live rendering unverified.
+
+## Bellreef
+
+[Scene](./stratum/bellreef.html?v=5d74541)
+
+A drowned city communicates through immense bronze bells suspended above a reef. Each bell is a civic meeting place; the network is a language made of architecture. As towers sink, the city's vocabulary disappears.
+
+Seeded aging; live rendering unverified.
+
+## Inversion
+
+[Scene](./stratum/inversion.html?v=85cfae9)
+
+A mining civilization hangs beneath a natural stone arch. Ore moves upward while dwellings descend into the void. Gravity is the organizing constraint; when hoists fail, the city accumulates at the bottom.
+
+Seeded aging; live rendering unverified.
+
+## Seedfleet
+
+[Scene](./stratum/seedfleet.html?v=116a413)
+
+A nomadic agricultural civilization travels on the backs of enormous segmented seed pods. Each pod carries a garden, a household and a seed reserve. Settlement is a phase of a reproductive cycle; abandoned shells become soil for the next generation.
+
+Seeded aging; live rendering unverified.
