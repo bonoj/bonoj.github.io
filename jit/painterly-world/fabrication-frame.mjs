@@ -1,0 +1,3 @@
+// Local fabrication direction, independent of world orientation.
+// Explicit authoring overrides dimensional inference.
+export function fabricationFrame(n){const m=n.surface?.material,declared=n.surface?.grainAxis;if(declared!==undefined&&(!Number.isInteger(declared)||declared<0||declared>2))throw Error('grainAxis must be 0, 1 or 2');const axis=declared??(n.kind==='cylinder'||n.kind==='taper'?1:n.size.indexOf(Math.max(...n.size)));const composition=m==='wood'?[24,24,24]:m==='metal'?[8,8,8]:[1,1,1];const relief=[1,1,1];if(m==='wood')composition[axis]=1.5;if(m==='metal'){composition[axis]=3;relief[axis]=.4}return {axis,composition,relief,source:declared!==undefined?'declared':'inferred'}}
