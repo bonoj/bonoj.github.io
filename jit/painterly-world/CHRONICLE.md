@@ -113,3 +113,6 @@ While E30 CI runs, [fabrication-frame.mjs](fabrication-frame.mjs) introduces exp
 
 ## 2026-12-28T02:02:58.878Z — E30 qualified / E31 fabrication integration
 [evidence-E30.json](evidence-E30.json): 45 captures, 27 comparisons, zero repeat noise and stone composition response; metal composition MAE 2.37–3.64, wood 2.80–3.50. E31 integrates fabrication-frame into shader coordinates and records inferred/declared axis per mesh. Same channel audit pending ce2f0457fe54a842422d564f478c65c47eae1bf8. Longest-dimension fallback is heuristic, not physical fabrication simulation.
+
+## 2026-12-28T02:06:34.583Z — E31 qualified / E32 exposure history
+[evidence-E31.json](evidence-E31.json): all comparisons pass; close wood composition MAE 5.734 vs 3.504, far response reduced to 1.516. [E32 CPU evidence](evidence-E32-cpu.json): oriented-bound shelter rays and bounded exponential reaction pass open/covered/self exclusion/dry/time subdivision fixtures. Bounds conservative; reaction illustrative, not calibrated. Integration pending.
