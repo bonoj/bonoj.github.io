@@ -1,7 +1,7 @@
 {
-  "revision": 29,
+  "revision": 30,
   "adoptionRevision": 0,
-  "active": "E27",
+  "active": "E28",
   "tasks": [
     {
       "id": "E01",
@@ -233,19 +233,28 @@
     },
     {
       "id": "E27",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E26"
       ],
       "objective": "Scale-conditioned surface response",
       "nextAction": "Recover scale audit f7f325dd5700c84b4b0f4912864d5ca746ea0e5a and compare masked relief against repeat noise"
+    },
+    {
+      "id": "E28",
+      "status": "ready",
+      "depends": [
+        "E27"
+      ],
+      "objective": "Directional multiscale relief response",
+      "nextAction": "Recover run for 08380ecaeaeac248f097aa80fb070013548d7323 and compare E27 matched masks; stone unchanged control"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E27"
+      "next": "E28"
     }
   ],
   "requiredReads": [
@@ -298,6 +307,7 @@
     "attempt-E24.json",
     "attempt-E25.json",
     "attempt-E26.json",
-    "attempt-E27.json"
+    "attempt-E27.json",
+    "attempt-E28.json"
   ]
 }
