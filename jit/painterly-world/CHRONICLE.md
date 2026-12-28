@@ -145,3 +145,6 @@ Recursive syntax/import audit added to CI. Fixed-step water cycle under engine/s
 
 ## 2026-12-28T02:45:37.441Z — Pristine root promoted
 Migration candidate b54e1f33e53cf88240318d87622c6a57459ef4f0 promoted by leased fast-forward. [Layout and bundle gate](https://github.com/bonoj/bonoj.github.io/actions/runs/52211343951): 78 modules, 221 imports, 32 bundles. [Deployment-shaped browser gate](https://github.com/bonoj/bonoj.github.io/actions/runs/52211564182): 32 legacy URLs/assets HTTP 200; index, E31, E34 booted. Live Pages deployment pending. E35 living environment remains active.
+
+## 2026-12-28T02:47:26.101Z — E35 staged
+Integrated waterworks source fe38b20a5a858b970a2ecdd97b4899c0d132422c. Shared geometry and surface gradient v6, stationary observer, fixed-step water cycle, rotor, foliage and moving sun. Browser gate pending. Water geometry and biomass are provisional visual mappings; no hydraulic spatial solver or visual qualification yet.
