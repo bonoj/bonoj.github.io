@@ -1,7 +1,7 @@
 {
-  "revision": 36,
+  "revision": 37,
   "adoptionRevision": 0,
-  "active": "E34",
+  "active": "E35",
   "tasks": [
     {
       "id": "E01",
@@ -296,19 +296,28 @@
     },
     {
       "id": "E34",
-      "status": "ready",
+      "status": "rejected",
       "depends": [
         "E31"
       ],
       "objective": "Restore qualified shader and component-level exposure",
       "nextAction": "Recover b567f63b83c9732ee55420a8e8637350b2039134; verify positive metal response before living world"
+    },
+    {
+      "id": "E35",
+      "status": "ready",
+      "depends": [
+        "E31"
+      ],
+      "objective": "Organize engine and runtime, then integrated living world",
+      "nextAction": "Move shared operators and preserve entrypoints; verify migration"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E34"
+      "next": "E35"
     }
   ],
   "requiredReads": [
