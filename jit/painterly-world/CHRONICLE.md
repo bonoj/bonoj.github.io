@@ -283,3 +283,6 @@ Registered [E37-01](evidence/attempts/attempt-E37.json). [Source](https://github
 
 ## 2026-12-28T05:31:13.507Z — E37 circulation and ecology coupling
 [Native pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52231191535); [browser image](https://github.com/bonoj/bonoj.github.io/actions/runs/52231145705) independently inspected: repetitive portals and spherical trees. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/5bae4d296d10c579ca33e22b2ebefce32b596633) derives traffic, wear, vegetation clearance and canopy clusters; route fixture and second camera capture. New CI pending; E37 remains staged.
+
+## 2026-12-28T05:34:35.153Z — E37 entrance feasibility
+[Native](https://github.com/bonoj/bonoj.github.io/actions/runs/52232160975) and [two-view browser](https://github.com/bonoj/bonoj.github.io/actions/runs/52232174175) passed; actual images inspected. [Entrance candidate](https://github.com/bonoj/bonoj.github.io/commit/f4b38a899fe287d26ed04acfe462882f474741dd) integrates stair feasibility, projection and nonvacuous tests. New gates pending; no aesthetic acceptance.
