@@ -256,3 +256,6 @@ Independently inspected region witness run 52227195064: bare terrain and rectang
 
 ## 2026-12-28T05:01:06.644Z — Frame load integration
 Frame native run 52227467460 passed. Derive masses and contact areas from solid geometry; integrate vertical load audit and 32-seed conservation fixture. Material densities and compressive capacity proxies provisional; no lateral stability or beam bending qualification. Native test pending.
+
+## 2026-12-28T05:05:21.077Z — Inhabited fabrication
+Native load integration run 52228337951 passed. Integrate fabrication into authoritative site state and project timber material identity. Update projection cardinality fixture to derive expected solids from state. Native and browser verification pending; historical audit remains failing. No roof or lateral stability claim.
