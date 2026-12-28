@@ -1,0 +1,43 @@
+# Stratum — atmospheric and dynamic visual exploration program
+
+## Purpose and boundary
+
+Explore phenomena that alter the character of the world without requiring more elaborate architecture. Retain the minimalist ink-and-paper language and the resident geometry. These are visual experiments in Stratum before the explicitly deferred Arbitraria migration, not claims of physical or historical simulation. Eventually effects should be manifestations of shared world conditions, not independent decorations. Keep independent controls, pause, orbit and scale inspection; preserve prior specimens and record human acceptance separately from source validation.
+
+## Track A — Light and atmosphere
+
+- Nightfall: deep indigo terrain, amber windows, isolated pools of habitation.
+- Lightning: momentary illumination of an entire civilization through dense fog.
+- Eclipses: a moving shadow across the landscape, with an uncanny change in ambient light.
+- Auroras: translucent, flowing curtains above the mountains.
+- Dust storms: advancing walls of ochre pigment that gradually swallow structures.
+
+## Track B — Matter in motion
+
+- Waterfalls: broken white strokes, mist and turbulent pools.
+- Ocean waves: moving ink contours, foam and coastal spray.
+- Lava: luminous veins threading through dark terrain.
+- Avalanches: cascading masses of snow and debris.
+- Swarms: birds, insects or something less recognizable, moving collectively through the landscape.
+
+## Track C — Unnatural phenomena
+
+- Spatial distortion: architecture appearing displaced or refracted through an invisible disturbance.
+- Gravity anomalies: dust, stones and debris slowly ascending.
+- Luminous organisms: entire forests pulsing faintly at night.
+- Reality fractures: narrow fissures through which a different sky or landscape is visible.
+- Petrification fronts: a spreading boundary that drains color and arrests movement.
+
+## First advancement — Nightfall
+
+Nightfall provides an entirely different canvas for nearly everything already built: smoke illuminated from beneath, fire in distant settlements, lightning revealing silhouettes, fog around lanterns, and godrays transformed into moonbeams. Darkness makes the presence of inhabitants perceptible through light alone; a civilization can feel inhabited without rendering a single person.
+
+Begin with a reversible day/night lighting and palette control, restrained architectural lights, and composability with existing atmospheric effects. Prefer coherent light sources associated with structures rather than arbitrary glowing points. Evaluate at world overview and local inspection distances, with moving camera and frozen weather. Preserve the original daylight baseline. This is proposed implementation guidance, not completed work.
+
+## Existing atmospheric foundation and acceptance
+
+[Weather laboratory](./weather-lab.html?v=f26774e). Human judged localized fog best and clouds, rain and blizzard adequate foundations to evolve; smoke and unnatural darkness great; fire needs work. Godray must pierce and eliminate darkness like the eye of a hurricane. Latest cleared-eye implementation f26774e displaces sprites outward and removes local optical density inside shaft; syntax passed, visual acceptance pending. Earlier shaft approximation 09e84cf retained in history. No physical combustion, weather simulation, deposition, damage or runoff yet. Hydrology remains suspended.
+
+## Advancement and evidence
+
+Start with nightfall; subsequent order flexible according to observed results and opportunities for composability. Maintain a runnable cache-busted witness, source commit, actual verification boundary, human observations and remaining limitations per advancement. Prefer meaningful combined experiments over isolated cosmetic tweaks. Do not initiate migration or canonical world changes. Link this plan from Atlas and Arbitraria founding record.
