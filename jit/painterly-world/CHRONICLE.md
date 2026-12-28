@@ -304,3 +304,6 @@ Human rejects ugly tiny water polygon. [Candidate](https://github.com/bonoj/bono
 
 ## 2026-12-28T06:15:14.588Z — E37 riparian ecology
 [Reflection witness](https://github.com/bonoj/bonoj.github.io/actions/runs/52237343913) inspected; [publication](https://github.com/bonoj/bonoj.github.io/actions/runs/52237367155) passed and human confirmed pond. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/68f5fd35899f48aecc7d4dfe1c955b633f7520e6) derives shoreline moisture, botanical morphology, succession and soil gradients. New gates pending.
+
+## 2026-12-28T06:17:28.539Z — E37 settlement morphology
+[Ecology native pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52237863309). [Candidate](https://github.com/bonoj/bonoj.github.io/commit/9d355af9350db135e895d0cba7359d8f9439a311) ranks variable terrain-feasible footprints and derives pitched roof geometry and dead-load proxy. Diversity fixtures added. New gates pending.
