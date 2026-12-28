@@ -328,3 +328,6 @@ Human reports choppy, ugly, expensive. [Candidate 729c7f4](https://github.com/bo
 
 ## 2026-12-28T06:58:53.941Z — Wide-view performance
 Human clarified close view is fine; zoomed-out view chops. Candidate 7297e633385faa657f70e6a6a920577dbe30f953 adds distance LOD for trees (18 units, hysteresis), main-camera LOD selection shared with reflection, deferred reflections during motion, DPR cap 1, antialiased soil detail. No verified speedup or aesthetic improvement yet. Need wide-view motion measurements and screenshots; avoid sacrificing close fidelity. 
+
+## 2026-12-28T07:00:53.962Z — Reflection and ground correction
+Human confirms wide-view framerate fixed, rejects frozen reflections and ground appearance. Candidate 74c20cb0f971140221fa9d58653d3af55a24f449 retains LOD, updates reflection during motion at bounded ~15Hz plus final settle, replaces sinusoidal soil shader with mipmapped tileable multiscale relief texture and bump mapping. This is a candidate, not visual acceptance; browser performance and actual pixels remain unverified. Ground morphology and material richness still need rendered evaluation. 
