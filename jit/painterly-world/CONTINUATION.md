@@ -8,3 +8,6 @@ This is a documented Git connector adapter, not a native automated store. The ex
 
 ## Adoption boundary
 Revision 38 is the first reconciled frontier; earlier revisions are archived, not synthetic receipts. Execute pinned functions against actual state and inventory; transformed JS evaluation is not native ESM. E36 must stage a registered attempt before execution. No automatic adapter is claimed.
+
+## Binding execution cadence (2026-12-28)
+Current human directive: maximize productive engineering within each conversational turn. An arrow authorizes continued execution, not one commit, operator, test, or milestone. Continue independent work while CI runs; investigate and repair failures; persist continuously; recover and select the next actionable frontier without asking for routine approval. Stop only at actual execution capacity exhaustion, a genuine human decision, or absence of productive work. Report the concrete reason for stopping. Do not impose artificial time, commit, system-count or inventory quotas. Cross-system breadth is a planning consideration, not a mandatory per-turn checklist. This supersedes the earlier all-67-per-turn cadence, not the pinned Conjoiner continuation protocol. On cold entry read and apply this rule before selecting work. A policy-only change is not engineering advancement.

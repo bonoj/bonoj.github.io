@@ -265,3 +265,6 @@ Persist human directive requiring advancement across all systems per turn. Super
 
 ## 2026-12-28T05:07:34.197Z — Cross-system baseline and fixture repair
 Inventory all 67 systems, record partial operators and enabling actions. Native integration failed because old frame fixtures fabricated already-fabricated sites; restore isolated synthesis fixtures, preserving checks. Cycle incomplete; no claim of full-system advancement.
+
+## 2026-12-28T05:12:04.909Z — Restore productive continuation cadence
+Human rejects artificial short turns and mandatory all-system quota. Persist binding cadence in continuation adapter and advancement doctrine, with entry pointers in README and PROGRAM. Preserve pinned upstream protocol. No claim that platform turn limits can be changed.
