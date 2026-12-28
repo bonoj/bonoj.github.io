@@ -141,3 +141,7 @@ Human accepted smoke and darkness, fire needs work. [Godray and piercing modes](
 ### Eclipse, aurora and dust front
 
 [Witness](./weather-lab.html?v=5f66c09) commit 5f66c09b6afed372818db8040ebc29c0adf5ed2d. Independent eclipse and aurora toggles; moving world-space eclipse shadow plus focus-dependent ambient attenuation; three animated additive folded auroral curtains; moving dust front with sprite wall and integrated optical attenuation. Night-aware fog coloration. All pause with weather clock. Stylized approximations, no celestial orbital geometry, charged particle physics or dust transport/deposition. JS syntax checked, browser/GLSL and human acceptance pending. Next: waterfalls, ocean waves, lava.
+
+### Moving matter — first witnesses
+
+[Witness](./weather-lab.html?v=0dc9d14) commit 0dc9d14365058b8209a5b9a715f094d1f3142687. Waterfall mode searches nearby terrain for greatest sampled downhill relief, animates white surface strokes and terminal spray. Coastal waves use southern sea/land crossings and moving foam strokes clipped against terrain. Lava uses downhill path, incandescent/crust shader and local light. Cached paths per focus; resident buffers; night and celestial controls remain independent. Waterfall is a surface cascade rather than free-falling water; no flow conservation, ocean displacement, thermal transport or solidification. Hydrology remains suspended. JS syntax verified, runtime/visual acceptance pending. Next: avalanches and swarms.
