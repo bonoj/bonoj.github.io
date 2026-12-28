@@ -190,3 +190,6 @@ Persist [ADVANCEMENT.md](ADVANCEMENT.md): common contracts, integrated threshold
 
 ## 2026-12-28T03:52:54.311Z — First-principles engineering maturation
 Adopt [ENGINEERING.md](ENGINEERING.md) across SYSTEMS, ADVANCEMENT and PROGRAM. Preserve relational ECS decision, provisional Three.js reuse assessment and autonomous discovery/adoption/extension policy. Registry enforcement remains G0 work; no dependencies installed or upstream changes made.
+
+## 2026-12-28T03:57:02.952Z — G0 substrate candidate
+Stage 67-system registry, JSON relational transaction kernel and negative/replay fixtures. No dependency adoption or scene projection. Pending native execution; E37 remains ready.
