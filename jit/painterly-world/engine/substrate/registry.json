@@ -74,13 +74,17 @@
     "interventions": [],
     "candidates": [
       {
-        "name": "three@0.160.0",
-        "status": "unqualified",
-        "next": "Inspect license, version, footprint and executable fit"
+        "name": "three",
+        "version": "0.160.0",
+        "license": "MIT",
+        "source": "https://github.com/mrdoob/three.js/blob/r160/package.json",
+        "status": "verification-pending",
+        "decision": "reuse native Matrix4, Quaternion, Vector3 via injected adapter; no authoritative state in Three",
+        "limitations": "runtime footprint not measured; native test pending"
       }
     ],
     "evidence": [],
-    "next": "Implement and independently qualify contract"
+    "next": "Verify adapter against pinned package"
   },
   {
     "id": "constraint-resolution",

@@ -17,3 +17,5 @@ jobs:
       - run: node jit/painterly-world/tests/substrate.mjs
       - run: node jit/painterly-world/tests/substrate-schedule.mjs
       - run: node jit/painterly-world/tests/substrate-frontier.mjs
+      - run: npm install --no-save --no-package-lock --prefix jit/painterly-world three@0.160.0
+      - run: node jit/painterly-world/tests/substrate-three.mjs

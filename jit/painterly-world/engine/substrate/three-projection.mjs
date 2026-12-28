@@ -1,0 +1,3 @@
+// Three is injected; authoritative poses remain plain JSON.
+export function poseValid(p){return !!p&&[p.position,p.rotation,p.scale].every(Array.isArray)&&p.position.length===3&&p.rotation.length===4&&p.scale.length===3&&[...p.position,...p.rotation,...p.scale].every(Number.isFinite)&&p.scale.every(x=>x>0)&&Math.abs(Math.hypot(...p.rotation)-1)<1e-8}
+export function projection(T){if(T.REVISION!=='160')throw Error('unqualified Three revision');return {matrix(p){if(!poseValid(p))throw Error('invalid pose');return new T.Matrix4().compose(new T.Vector3(...p.position),new T.Quaternion(...p.rotation),new T.Vector3(...p.scale))},point(p,v){return new T.Vector3(...v).applyMatrix4(this.matrix(p)).toArray()}}}

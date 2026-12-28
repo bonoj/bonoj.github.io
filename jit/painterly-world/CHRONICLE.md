@@ -202,3 +202,6 @@ Native kernel run 52222971297 succeeded. Scheduler adapted V8 fixtures passed (i
 
 ## 2026-12-28T04:22:24.970Z — G0 executable frontier
 Specify six initial system contracts and dependency-aware maturation selector. Adapted V8 tests pass. Prior native runs: [{"id":52223531048,"conclusion":"success"},{"id":52223530922,"conclusion":null},{"id":52223530930,"conclusion":"success"}]. No candidate library qualified yet. E37 remains open.
+
+## 2026-12-28T04:23:46.024Z — G0 first dependency adapter
+Native frontier run 52223675354 passed. Inspect Three r160 package manifest (MIT, ESM, no runtime dependencies declared). Stage injected pose projection adapter and native test; no authoritative state in renderer. ECS repository lookups failed; no ECS dependency decision. Native qualification pending.
