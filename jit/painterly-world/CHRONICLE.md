@@ -298,3 +298,6 @@ Registered [E37-01](evidence/attempts/attempt-E37.json). [Source](https://github
 
 ## 2026-12-28T06:06:32.665Z — E37 water scale and optics
 Human rejects ugly tiny water polygon. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/56018cf5f535c4ffe66dc6fc43f49e5f955ff9a1) expands terrain containment to spill-connected basins, reserves land before settlement, retains depth and projects shoreline transparency and Fresnel sky response. Multi-cell fixture added. New gates pending; actual reflections and stream flow remain absent.
+
+## 2026-12-28T06:11:16.662Z — E37 scene reflections and flood constraints
+[Native basin pass](https://github.com/bonoj/bonoj.github.io/actions/runs/52236712571). [Candidate](https://github.com/bonoj/bonoj.github.io/commit/b527d466bcf703c256ff99501174e5242327a36b) renders actual mirrored scene geometry, excludes floodable cells from circulation and ecology, adds close water witness. New verification pending.
