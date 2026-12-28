@@ -44,3 +44,6 @@ Prior native 52238160092 failed only at roof projection extent after integrated 
 
 ## 2026-12-28T06:30:50.445Z — E37 grid artifact correction
 Human screenshots confirm reflection, reject cardinal zigzags, regular grid and fog. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/5dc1cb5b5949e9bf4e7efe8c245e0b9a89c4f8cf) uses steepest triangulated edges, joined rounded channel paths, reduced specularity, nonperiodic soil grain and distance-limited fog. Coverage fixtures added. New verification pending; smoothing is geometric, not hydraulic erosion; junctions and remaining terrain grid require visual inspection.
+
+## Current priority — visual fidelity campaign
+Read [VISUAL-CAMPAIGN.md](VISUAL-CAMPAIGN.md) before advancement. Supersedes earlier resume priorities; E37 remains open. Reconcile pending CI, establish fixed baseline witnesses, then advance coordinated valley morphology, architecture, vegetation and lighting. No restart or wholesale migration. Cold boot reports readiness only.
