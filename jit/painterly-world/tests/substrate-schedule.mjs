@@ -1,0 +1,4 @@
+import assert from 'node:assert/strict';import {schedule} from '../engine/substrate/schedule.mjs';
+const r=(id,owned=[],consumed=[],dependencies=[],status='qualified')=>({id,owned,consumed,dependencies,status});
+let s=schedule([r('render',[],['pose']),r('pose',['pose'],['terrain']),r('terrain',['terrain']),r('unknown',[],[],[],'unassessed')]);assert.deepEqual(s.order,['terrain','unknown','pose','render']);assert.deepEqual(s.affected(['terrain']),['terrain','pose','render']);assert.deepEqual(s.ready,['terrain','pose','render']);assert.throws(()=>schedule([r('a',[],[],['b']),r('b',[],[],['a'])]));assert.throws(()=>schedule([r('a',[],['missing'])]));assert.throws(()=>schedule([r('a',['x']),r('b',['x'])]));assert.deepEqual(schedule([r('a',[],[],[],'unassessed'),r('b',[],[],['a']),r('c',[],[],['b'])]).ready,[]);
+console.log('scheduler PASS');

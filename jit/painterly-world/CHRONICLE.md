@@ -196,3 +196,6 @@ Stage 67-system registry, JSON relational transaction kernel and negative/replay
 
 ## 2026-12-28T04:16:49.226Z — G0 verification
 Executed kernel fixture logic in V8 isolate with adapted imports/assertions: PASS. Add independent native Node ESM CI gate; pending run. Evidence: evidence/results/g0-kernel-isolate.json. E37 remains open.
+
+## 2026-12-28T04:21:14.222Z — G0 dependency scheduling
+Native kernel run 52222971297 succeeded. Scheduler adapted V8 fixtures passed (including transitive qualification). Register unqualified reuse candidates. Native scheduler gate pending. E37 remains open.

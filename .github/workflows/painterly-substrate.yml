@@ -3,7 +3,7 @@ on:
   push:
     paths:
       - 'jit/painterly-world/engine/substrate/**'
-      - 'jit/painterly-world/tests/substrate.mjs'
+      - 'jit/painterly-world/tests/substrate*.mjs'
       - '.github/workflows/painterly-substrate.yml'
   workflow_dispatch:
 jobs:
@@ -15,3 +15,4 @@ jobs:
         with:
           node-version: '22'
       - run: node jit/painterly-world/tests/substrate.mjs
+      - run: node jit/painterly-world/tests/substrate-schedule.mjs
