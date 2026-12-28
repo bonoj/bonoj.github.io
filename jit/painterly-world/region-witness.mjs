@@ -1,0 +1,13 @@
+import * as T from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import {inhabit} from './engine/substrate/inhabit.mjs';
+import {terrainGeometry} from './engine/substrate/terrain-projection.mjs';
+import {regionProjection} from './engine/substrate/region-projection.mjs';
+import {observer} from './runtime/observer.mjs';
+const seed=Number(new URLSearchParams(location.search).get('seed')||42),w=inhabit(seed);for(let i=0;i<80;i++)w.step();
+const scene=new T.Scene();scene.background=new T.Color(0xb7c6cf);scene.fog=new T.FogExp2(0xb7c6cf,.012);
+const camera=new T.PerspectiveCamera(50,innerWidth/innerHeight,.1,150);camera.position.set(40,25,40);
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2));document.body.append(renderer.domElement);
+scene.add(new T.HemisphereLight(0xddeeff,0x655743,2));const sun=new T.DirectionalLight(0xffe3bc,2);sun.position.set(-10,25,10);scene.add(sun);
+scene.add(regionProjection(T,w.snapshot(),terrainGeometry));camera.lookAt(16,0,16);observer(T,camera,renderer.domElement,new T.Vector3(16,0,16));
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+renderer.setAnimationLoop(()=>renderer.render(scene,camera));window.regionWitness={seed,snapshot:w.snapshot,inspect(){renderer.render(scene,camera);return renderer.domElement.toDataURL('image/png')}};
