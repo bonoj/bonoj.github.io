@@ -148,3 +148,6 @@ Migration candidate b54e1f33e53cf88240318d87622c6a57459ef4f0 promoted by leased 
 
 ## 2026-12-28T02:47:26.101Z — E35 staged
 Integrated waterworks source fe38b20a5a858b970a2ecdd97b4899c0d132422c. Shared geometry and surface gradient v6, stationary observer, fixed-step water cycle, rotor, foliage and moving sun. Browser gate pending. Water geometry and biomass are provisional visual mappings; no hydraulic spatial solver or visual qualification yet.
+
+## 2026-12-28T02:51:56.711Z — Observer navigation
+Invisible orbit, pan, dolly, keyboard translation added in runtime/observer.mjs. Browser assertions for orbit and translation staged; mobile pinch not yet verified. Simulation independent of camera.
