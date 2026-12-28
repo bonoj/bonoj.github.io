@@ -13,3 +13,6 @@ let moisture=riparian(bowl,[pool]);assert.equal(moisture[4],1);assert(moisture[0
 
 import {channels,channelSurface} from '../engine/substrate/channels.mjs';
 let count=0;for(let seed=0;seed<8;seed++){let e=inhabit(seed).snapshot().entities.region;for(let r of e.channels){count++;assert.equal(e.drainage.down[r.from],r.to);assert(r.drop>0);assert(e.circulation.graph.blocked.includes(r.from));assert(channelSurface(e.terrain,r).flat().every(Number.isFinite));}}assert(count>0);
+
+import {channelPaths,smoothChannelSurface} from '../engine/substrate/channels.mjs';
+for(let seed=0;seed<4;seed++){let e=inhabit(seed).snapshot().entities.region,paths=channelPaths(e.terrain,e.channels);assert.equal(paths.flat().length,e.channels.length);for(let path of paths){assert(smoothChannelSurface(e.terrain,path).flat().every(Number.isFinite));for(let i=1;i<path.length;i++)assert.equal(path[i-1].to,path[i].from)}}
