@@ -5,5 +5,7 @@ export function frame(site,{height=2.4,post=.16,beam=.20}={}){
  let nodes=[],edges=[];function add(id,x0,z0,x1,z1,bottom,top,lower){nodes.push({id,x0,z0,x1,z1,bottom,top,grounded:false,material:'timber'});for(let l of lower)edges.push({lower:l,upper:id})}
  for(let [i,x] of [x0,x1-post].entries())for(let [j,z] of [z0,z1-post].entries())add('post-'+i+'-'+j,x,z,x+post,z+post,top,top+height,['platform']);
  for(let [j,z] of [z0,z1-post].entries())add('beam-'+j,x0,z,x1,z+post,top+height,top+height+beam,['post-0-'+j,'post-1-'+j]);
+ // A roof deck bears on both portal beams; geometry is derived from the platform.
+ add('roof',x0,z0,x1,z1,top+height+beam,top+height+beam+.12,['beam-0','beam-1']);
  return {nodes,edges};
 }
