@@ -133,3 +133,7 @@ Human accepted clouds, rain, snow and fog as adequate foundations, especially lo
 Human accepted smoke and darkness, fire needs work. [Godray and piercing modes](./weather-lab.html?v=09e84cf), commit 09e84cf363fdf1b29093d622551eb2b70b462228. Additive tapered shaft meshes with edge/end fades; primary shaft reduces local fog optical depth along its axis and tints surfaces within its footprint. Darkness sprites themselves are not volumetrically relit; secondary shafts are visual only. No actual occluder-derived scattering or shadow maps. JS syntax verified, GLSL/browser and human acceptance pending.
 
 [Atmospheric and dynamic phenomena program](./PHENOMENA.md) — all fifteen proposed visual investigations, existing atmospheric acceptance and nightfall-first continuation. Migration deferred.
+
+### Nightfall and lightning — first witness
+
+[Interactive witness](./weather-lab.html?v=8d5d404), commit 8d5d404fd809e088addc43ba4e24aa75191f3dce. Continuous night slider independent of weather, indigo ambient palette, moon-colored directional light, amber facade markers sampled deterministically from near-vertical stage geometry with cached stage indices, intermittent global lightning illumination. No semantic windows, occupancy, local lantern illumination or lightning bolt geometry yet; facade markers may occur on nonhabitable structures. Skip precipitation updates in nonprecipitating modes. JS syntax passed; actual rendering and mobile performance pending. Next visual acceptance, then eclipse/aurora/dust and matter-motion tracks; retain composability.
