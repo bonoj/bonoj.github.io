@@ -80,3 +80,6 @@ Executed upstream Three r160 BoxGeometry constructor with minimal buffer stubs, 
 
 ## 2026-12-28T01:34:09.392Z — E24 independent browser CI
 Local Chromium present but DNS unavailable. Added isolated GitHub Actions audit with pinned Playwright/Three, exact checkout HTTP server, local CDN interception, boot error capture and screenshot artifact. Trigger commit 13bff52d8853a23bad99ff913e91d2ffa9cef9e5. Run discovery returned 1 entries; no completed browser result claimed. Recover run and repair failures next. No human QA.
+
+## 2026-12-28T01:35:10.746Z — E24 CI environment repair
+Run 52203113360 failed before browser execution: ubuntu-latest resolved to 26.04, unsupported by pinned Playwright. Pinned ubuntu-24.04 in 15774d4af9c690bd0f2b08919e8522143f56b27b; retry pending. No rendering evidence yet.
