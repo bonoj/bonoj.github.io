@@ -11,3 +11,6 @@ Region aggregate is not a mature relational world; actor identities trusted; ver
 
 ## E37-01 staged increment
 Source b2f8b5de697f1b3f6c575929635263df039d0fc5: supported roof deck, authoritative circulation graph and site approach candidates, terrain-rooted vegetation candidates and biomass-scaled projection. Updated native fixtures. Attempt registered in STATE; no receipt. Native and browser results for new source not yet confirmed. Approach is not a traversable entrance; vegetation clearance and lateral/roof stability remain open. Recover CI and inspect actual imagery before qualification. Continue integrated engineering, not scene patching.
+
+## E37-01 continuation
+Native 52231191535 passed; browser 52231145705 actual image inspected: repetitive roofed portals, spherical trees, no visible circulation. Source 5bae4d296d10c579ca33e22b2ebefce32b596633 adds route demand, terrain wear projection, canopy clusters, site clearance and second camera capture. New gates pending. Still no entrance connection, lateral stability, water or aesthetic acceptance. Continue from these constraints.
