@@ -24,6 +24,6 @@ jobs:
       - run: |
           git config user.name 'Painterly migration'
           git config user.email 'actions@users.noreply.github.com'
-          git add jit/painterly-world .github/workflows/stable-world.yml .github/workflows/painterly-audit.yml
+          git add jit/painterly-world
           git commit -m 'Remove root compatibility files; preserve indexed deployment'
           git push origin HEAD:painterly-pristine-root
