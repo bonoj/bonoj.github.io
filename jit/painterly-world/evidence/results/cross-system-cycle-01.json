@@ -1,0 +1,543 @@
+{
+  "coverage": 67,
+  "baseline": "adc56bc",
+  "nativeFailure": "52228852028 duplicate frame fixture",
+  "systems": [
+    {
+      "id": "ontology",
+      "domain": "World substrate",
+      "disposition": "existing partial operator",
+      "operator": "world",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "spatial-topology",
+      "domain": "World substrate",
+      "disposition": "existing partial operator",
+      "operator": "terrain",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "reference-frames",
+      "domain": "World substrate",
+      "disposition": "existing partial operator",
+      "operator": "three-projection",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "constraint-resolution",
+      "domain": "World substrate",
+      "disposition": "existing partial operator",
+      "operator": "synthesis",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "time",
+      "domain": "World substrate",
+      "disposition": "existing partial operator",
+      "operator": "world",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "causality",
+      "domain": "World substrate",
+      "disposition": "existing partial operator",
+      "operator": "schedule",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "history",
+      "domain": "World substrate",
+      "disposition": "existing partial operator",
+      "operator": "replay",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "spatial-indexing",
+      "domain": "World substrate",
+      "disposition": "existing partial operator",
+      "operator": "index-adapters",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "solid-geometry",
+      "domain": "Physical integrity",
+      "disposition": "existing partial operator",
+      "operator": "terrain-projection",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "contact",
+      "domain": "Physical integrity",
+      "disposition": "existing partial operator",
+      "operator": "terrain",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "structural-support",
+      "domain": "Physical integrity",
+      "disposition": "existing partial operator",
+      "operator": "fabricate",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "mechanics",
+      "domain": "Physical integrity",
+      "disposition": "open",
+      "operator": null,
+      "next": "rigid body force integration",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "kinematics",
+      "domain": "Physical integrity",
+      "disposition": "open",
+      "operator": null,
+      "next": "joint constraints",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "containment",
+      "domain": "Physical integrity",
+      "disposition": "existing partial operator",
+      "operator": "hydrology",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "fluid-dynamics",
+      "domain": "Physical integrity",
+      "disposition": "existing partial operator",
+      "operator": "hydrology",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "thermodynamics",
+      "domain": "Physical integrity",
+      "disposition": "open",
+      "operator": null,
+      "next": "thermal state and boundary flux",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "energy",
+      "domain": "Physical integrity",
+      "disposition": "open",
+      "operator": null,
+      "next": "conserved energy ledger",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "material-failure",
+      "domain": "Physical integrity",
+      "disposition": "open",
+      "operator": null,
+      "next": "stress and failure law",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "geology",
+      "domain": "Living environment",
+      "disposition": "existing partial operator",
+      "operator": "terrain",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "hydrology",
+      "domain": "Living environment",
+      "disposition": "existing partial operator",
+      "operator": "hydrology",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "climate",
+      "domain": "Living environment",
+      "disposition": "existing partial operator",
+      "operator": "ecology",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "meteorology",
+      "domain": "Living environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "time-varying atmospheric forcing",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "soil",
+      "domain": "Living environment",
+      "disposition": "existing partial operator",
+      "operator": "ecology",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "botany",
+      "domain": "Living environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "individual plant state and growth",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "ecology",
+      "domain": "Living environment",
+      "disposition": "existing partial operator",
+      "operator": "ecology",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "organisms",
+      "domain": "Living environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "individual metabolism",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "decomposition",
+      "domain": "Living environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "organic matter ledger",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "population",
+      "domain": "Living environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "individual life cycle",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "fabrication",
+      "domain": "Constructed environment",
+      "disposition": "existing partial operator",
+      "operator": "fabricate",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "construction",
+      "domain": "Constructed environment",
+      "disposition": "existing partial operator",
+      "operator": "frame",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "architecture",
+      "domain": "Constructed environment",
+      "disposition": "existing partial operator",
+      "operator": "frame",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "circulation",
+      "domain": "Constructed environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "walkable connectivity",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "infrastructure",
+      "domain": "Constructed environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "resource network",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "machinery",
+      "domain": "Constructed environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "energy and kinematic interfaces",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "settlement",
+      "domain": "Constructed environment",
+      "disposition": "existing partial operator",
+      "operator": "synthesis",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "maintenance",
+      "domain": "Constructed environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "damage and repair transactions",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "ruination",
+      "domain": "Constructed environment",
+      "disposition": "open",
+      "operator": null,
+      "next": "failure and abandonment state",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "material-optics",
+      "domain": "Perceptual world",
+      "disposition": "open",
+      "operator": null,
+      "next": "qualify existing material adapters against current geometry",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "surface-morphology",
+      "domain": "Perceptual world",
+      "disposition": "open",
+      "operator": null,
+      "next": "qualify metric surface operators",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "weathering",
+      "domain": "Perceptual world",
+      "disposition": "open",
+      "operator": null,
+      "next": "integrate exposure history with surfaces",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "illumination",
+      "domain": "Perceptual world",
+      "disposition": "existing partial operator",
+      "operator": "region-witness",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "atmosphere",
+      "domain": "Perceptual world",
+      "disposition": "existing partial operator",
+      "operator": "region-witness",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "vegetation-projection",
+      "domain": "Perceptual world",
+      "disposition": "open",
+      "operator": null,
+      "next": "individual plant geometry",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "water-optics",
+      "domain": "Perceptual world",
+      "disposition": "open",
+      "operator": null,
+      "next": "contained water surface geometry",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "composition",
+      "domain": "Perceptual world",
+      "disposition": "open",
+      "operator": null,
+      "next": "camera-independent spatial hierarchy",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "color",
+      "domain": "Perceptual world",
+      "disposition": "existing partial operator",
+      "operator": "region-projection",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "acoustics",
+      "domain": "Perceptual world",
+      "disposition": "open",
+      "operator": null,
+      "next": "acoustic source and propagation",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "rendering",
+      "domain": "Perceptual world",
+      "disposition": "existing partial operator",
+      "operator": "region-projection",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "perception",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "agent observation interface",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "affordances",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "typed action preconditions",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "intent",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "agent goals",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "planning",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "action graph",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "navigation",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "walkable graph",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "manipulation",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "validated action transactions",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "resource-economy",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "resource ledger",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "knowledge",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "agent belief state",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "coordination",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "multiple agents",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "intervention",
+      "domain": "Agency and malleability",
+      "disposition": "open",
+      "operator": null,
+      "next": "typed external command interface",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "authority",
+      "domain": "Agency and malleability",
+      "disposition": "existing partial operator",
+      "operator": "world",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "invariant-checking",
+      "domain": "Verification and observation",
+      "disposition": "existing partial operator",
+      "operator": "world",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "semantic-validation",
+      "domain": "Verification and observation",
+      "disposition": "open",
+      "operator": null,
+      "next": "purpose-specific functional fixtures",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "negative-fixtures",
+      "domain": "Verification and observation",
+      "disposition": "existing partial operator",
+      "operator": "substrate-lifecycle",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "visual-inspection",
+      "domain": "Verification and observation",
+      "disposition": "existing partial operator",
+      "operator": "region-browser",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "perceptual-evaluation",
+      "domain": "Verification and observation",
+      "disposition": "open",
+      "operator": null,
+      "next": "reference comparison protocol",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "instrumentation",
+      "domain": "Verification and observation",
+      "disposition": "existing partial operator",
+      "operator": "region-browser",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "experimentation",
+      "domain": "Verification and observation",
+      "disposition": "existing partial operator",
+      "operator": "substrate-inhabit",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    },
+    {
+      "id": "persistence",
+      "domain": "Verification and observation",
+      "disposition": "existing partial operator",
+      "operator": "replay",
+      "next": "integrate and independently qualify contract",
+      "qualification": "not system-qualified"
+    }
+  ]
+}
