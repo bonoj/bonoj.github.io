@@ -86,3 +86,6 @@ Run 52203113360 failed before browser execution: ubuntu-latest resolved to 26.04
 
 ## 2026-12-28T01:36:32.142Z — E24 browser audit qualified
 [Full runtime evidence](evidence-E24.json) recovered from successful run 52203259013 job 161429737732. 16 closed component meshes, 3088 triangles, zero reported topology or browser errors, 221 draw calls. Screenshot artifact 18013367071 captured but not visually inspected. E23/E24 qualified for runtime only. E25 multi-view and moving-light visual regression next.
+
+## 2026-12-28T01:38:13.167Z — E25 controlled capture
+[e25.mjs](e25.mjs) exposes deterministic camera/light/relief pose. [visual-audit.mjs](visual-audit.mjs) requests 12 screenshots across three assemblies, two paired view/light configurations and relief on/off. View and light currently covary; independent factorial comparison and image metrics remain next. CI trigger 02d44d9594e7ecfcf59f63e0bd31c751f158cc3d. [Attempt](attempt-E25.json).
