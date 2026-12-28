@@ -226,3 +226,6 @@ Add gravity load accumulation through downward contact graph with capacity and u
 
 ## 2026-12-28T04:31:46.729Z — Environmental coupling
 Stage terrain/drainage-derived moisture, slope, temperature and light proxies, bounded biomass succession. 32-seed tests. Light is a slope proxy, not actual illumination; biomass is scalar, not organisms or conservation of nutrients. No visual claim.
+
+## 2026-12-28T04:32:12.090Z — Capability reconciliation
+Record native evidence and provisional domain operators in registry; no full-system qualification. See evidence/results/substrate-capabilities.md. E37 remains open.

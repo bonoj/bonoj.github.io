@@ -243,7 +243,7 @@
     "domain": "Physical integrity",
     "name": "Structural support",
     "responsibility": "Continuous load paths and stability",
-    "status": "specified",
+    "status": "partial",
     "owned": [
       "support"
     ],
@@ -260,8 +260,14 @@
     },
     "interventions": [],
     "candidates": [],
-    "evidence": [],
-    "next": "Implement and independently qualify contract"
+    "evidence": [
+      "evidence/results/substrate-capabilities.md"
+    ],
+    "next": "Integrate domain state and qualify full contract",
+    "implementation": [
+      "engine/substrate/terrain.mjs",
+      "engine/substrate/loads.mjs"
+    ]
   },
   {
     "id": "mechanics",
@@ -386,7 +392,7 @@
     "domain": "Living environment",
     "name": "Geology",
     "responsibility": "Terrain formation, strata and mineral distribution",
-    "status": "unassessed",
+    "status": "partial",
     "owned": [],
     "consumed": [],
     "dependencies": [],
@@ -394,15 +400,20 @@
     "scales": null,
     "interventions": [],
     "candidates": [],
-    "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "evidence": [
+      "evidence/results/substrate-capabilities.md"
+    ],
+    "next": "Integrate domain state and qualify full contract",
+    "implementation": [
+      "engine/substrate/terrain.mjs"
+    ]
   },
   {
     "id": "hydrology",
     "domain": "Living environment",
     "name": "Hydrology",
     "responsibility": "Watersheds, drainage, groundwater and precipitation",
-    "status": "unassessed",
+    "status": "partial",
     "owned": [],
     "consumed": [],
     "dependencies": [],
@@ -410,8 +421,13 @@
     "scales": null,
     "interventions": [],
     "candidates": [],
-    "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "evidence": [
+      "evidence/results/substrate-capabilities.md"
+    ],
+    "next": "Integrate domain state and qualify full contract",
+    "implementation": [
+      "engine/substrate/hydrology.mjs"
+    ]
   },
   {
     "id": "climate",
@@ -482,7 +498,7 @@
     "domain": "Living environment",
     "name": "Ecology",
     "responsibility": "Competition, succession and symbiosis",
-    "status": "unassessed",
+    "status": "partial",
     "owned": [],
     "consumed": [],
     "dependencies": [],
@@ -490,8 +506,13 @@
     "scales": null,
     "interventions": [],
     "candidates": [],
-    "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "evidence": [
+      "evidence/results/substrate-capabilities.md"
+    ],
+    "next": "Integrate domain state and qualify full contract",
+    "implementation": [
+      "engine/substrate/ecology.mjs"
+    ]
   },
   {
     "id": "organisms",
@@ -642,7 +663,7 @@
     "domain": "Constructed environment",
     "name": "Settlement",
     "responsibility": "Spatial organization around geography, needs and access",
-    "status": "unassessed",
+    "status": "partial",
     "owned": [],
     "consumed": [],
     "dependencies": [],
@@ -650,8 +671,13 @@
     "scales": null,
     "interventions": [],
     "candidates": [],
-    "evidence": [],
-    "next": "Derive contract and audit reusable machinery"
+    "evidence": [
+      "evidence/results/substrate-capabilities.md"
+    ],
+    "next": "Integrate domain state and qualify full contract",
+    "implementation": [
+      "engine/substrate/synthesis.mjs"
+    ]
   },
   {
     "id": "maintenance",
@@ -850,7 +876,7 @@
     "domain": "Perceptual world",
     "name": "Rendering",
     "responsibility": "Multiscale detail, temporal stability and performance",
-    "status": "specified",
+    "status": "partial",
     "owned": [],
     "consumed": [
       "pose",
@@ -866,8 +892,13 @@
     },
     "interventions": [],
     "candidates": [],
-    "evidence": [],
-    "next": "Implement and independently qualify contract"
+    "evidence": [
+      "evidence/results/substrate-capabilities.md"
+    ],
+    "next": "Integrate domain state and qualify full contract",
+    "implementation": [
+      "engine/substrate/terrain-projection.mjs"
+    ]
   },
   {
     "id": "perception",
