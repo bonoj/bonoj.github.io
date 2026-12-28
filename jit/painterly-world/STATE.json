@@ -1,7 +1,7 @@
 {
-  "revision": 34,
+  "revision": 35,
   "adoptionRevision": 0,
-  "active": "E32",
+  "active": "E33",
   "tasks": [
     {
       "id": "E01",
@@ -278,19 +278,28 @@
     },
     {
       "id": "E32",
-      "status": "ready",
+      "status": "rejected",
       "depends": [
         "E31"
       ],
       "objective": "Relationship-driven exposure history",
       "nextAction": "Integrate exposure sampling and weather state into renderer; validate sheltered vs exposed matched specimens"
+    },
+    {
+      "id": "E33",
+      "status": "ready",
+      "depends": [
+        "E31"
+      ],
+      "objective": "Restore live metal response and validate weathering",
+      "nextAction": "Recover run 52207727353; compare pristine metal against E31 and require positive weather response"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E32"
+      "next": "E33"
     }
   ],
   "requiredReads": [
@@ -313,7 +322,12 @@
     "profile-loft.mjs",
     "surface-topology.mjs",
     "assembly-fixtures.mjs",
-    "browser-audit.mjs"
+    "browser-audit.mjs",
+    "fabrication-frame.mjs",
+    "exposure-history.mjs",
+    "surface-gradient-v8.mjs",
+    "exposure-audit-v2.mjs",
+    "e33.mjs"
   ],
   "receipts": [],
   "switches": [],
@@ -348,6 +362,7 @@
     "attempt-E29.json",
     "attempt-E30.json",
     "attempt-E31.json",
-    "attempt-E32.json"
+    "attempt-E32.json",
+    "attempt-E33.json"
   ]
 }
