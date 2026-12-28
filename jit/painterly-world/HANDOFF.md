@@ -56,3 +56,6 @@ Human requested actual Shell refresh/build machinery and Strand terrain. [Contro
 
 ## 2026-12-28T06:56:22.712Z — Performance correction
 Human reports choppy, ugly, expensive. [Candidate 729c7f4](https://github.com/bonoj/bonoj.github.io/commit/729c7f4f0021af88f177801b5708becc9e5958c9) restores lightweight heightfield default, retains Strand via terrain=strand or atlas; renders only on camera/state changes, caches shadow map, caps DPR 1.25, reduces shadow/reflection buffers, batches tree meshes by material. Idle frame budget fixture added. No measured device speedup or aesthetic improvement claimed; CI pending. Next inspect pixels and profile draw calls and frame latency, then improve visual morphology without adding runtime cost. Strand remains available but not default.
+
+## 2026-12-28T06:58:53.941Z — Wide-view performance
+Human clarified close view is fine; zoomed-out view chops. Candidate 7297e633385faa657f70e6a6a920577dbe30f953 adds distance LOD for trees (18 units, hysteresis), main-camera LOD selection shared with reflection, deferred reflections during motion, DPR cap 1, antialiased soil detail. No verified speedup or aesthetic improvement yet. Need wide-view motion measurements and screenshots; avoid sacrificing close fidelity. 
