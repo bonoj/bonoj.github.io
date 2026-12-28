@@ -1,5 +1,7 @@
 # Painterly World
 
-E35/E36 living-waterworks scenes retired by human direction. No current accepted scene. Historical URLs remain evidence only, not baselines. E37 is a clean-sheet constraint-driven synthesis frontier. [Program](PROGRAM.md) · [State](STATE.json) · [Chronicle](CHRONICLE.md)
+Generate navigable painterly worlds through interacting systems, not authored scenes. E37 is active; E35/E36 are retired and no scene is aesthetically accepted.
 
-Execution cadence: apply the binding execution rule in [CONTINUATION.md](CONTINUATION.md#binding-execution-cadence-2026-12-28) on every entry and advancement. Do not terminate at individual commits or pending CI.
+Cold entry: resolve [CONJOINER.json](CONJOINER.json), apply [CONTINUATION.md](CONTINUATION.md), read [PROGRAM.md](PROGRAM.md), [STATE.json](STATE.json), and [HANDOFF.md](HANDOFF.md). Recover actual source and evidence, then continue under current human authorization. [Chronicle](CHRONICLE.md) is historical evidence, not a queue.
+
+[Diagnostic region](region-witness.html?seed=42&v=09ef2aa) — generated terrain and timber frames, not a finished world.

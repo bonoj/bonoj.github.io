@@ -1,4 +1,4 @@
-# Autonomous engine advancement — proposed
+# Engine advancement
 
 ## Objective
 Advance the engine, not an authored scene. The 67-system inventory is a capability map, not a serial backlog. Preserve the painterly reference as a perceptual benchmark. No placeholder water.
@@ -22,17 +22,14 @@ Assess capability coverage, dependencies and outstanding defects. Select highest
 Exercise capabilities across deterministic seeds. Structural cases include steep terrain, discontinuous foundations, incompatible joints, excessive spans and deliberately unsupported structures. Hydrology includes closed basins, drainage networks, dry periods and obstructed flow. Generated worlds are integration tests, not authored products.
 
 ## Independent visual judgment
-Separate construction from evaluation. Reviewer needs actual rendered imagery, multiple viewpoints, temporal samples and ability to identify unanticipated visible defects. Findings become constraints, regression fixtures or capability requirements, not coordinate patches. Screenshot production is not inspection. Reliable capture retrieval and reviewer access remain unresolved; do not claim visual acceptance without them.
+Separate construction from evaluation. Reviewer needs actual rendered imagery, multiple viewpoints, temporal samples and ability to identify unanticipated visible defects. Findings become constraints, regression fixtures or capability requirements, not coordinate patches. Screenshot production is not inspection. Browser screenshot retrieval via region workflow logs is demonstrated; inspect actual images. Multi-view and temporal review remain incomplete.
 
 ## Human boundary
 Human supplies direction, approves material changes in scope and judges the aesthetic objective when needed. Routine selection, testing, failure recovery and persistence belong to the program. Arrow advances the persisted frontier; it does not require human selection of each implementation detail. Continuous unattended execution requires a durable external runner; chat alone does not establish one.
 
-## First increment
-Audit existing general-purpose operators against G0 contracts; retain only independently validated machinery. Define system registry, state ownership, dependency graph, transaction semantics, capability ledger and executable negative fixtures. Establish a working rendered-evidence retrieval path before claiming autonomous visual review. This plan is provisional; no implementation or autonomous runner claimed.
+## Current frontier
+See HANDOFF.md for verified implementation, limits and next work. Thresholds remain provisional; no autonomous runner is claimed.
 
 ## Discovery and reuse gate
 
 Apply [ENGINEERING.md](ENGINEERING.md) before construction. G0 registry must represent system maturation records and adoption decisions. The autonomous loop selects discovery, adoption, adaptation, extension, construction or integration according to evidence and capability gaps.
-
-## Binding execution cadence (2026-12-28)
-Current human directive: maximize productive engineering within each conversational turn. An arrow authorizes continued execution, not one commit, operator, test, or milestone. Continue independent work while CI runs; investigate and repair failures; persist continuously; recover and select the next actionable frontier without asking for routine approval. Stop only at actual execution capacity exhaustion, a genuine human decision, or absence of productive work. Report the concrete reason for stopping. Do not impose artificial time, commit, system-count or inventory quotas. Cross-system breadth is a planning consideration, not a mandatory per-turn checklist. This supersedes the earlier all-67-per-turn cadence, not the pinned Conjoiner continuation protocol. On cold entry read and apply this rule before selecting work. A policy-only change is not engineering advancement.

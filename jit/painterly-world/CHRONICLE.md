@@ -271,3 +271,6 @@ Human rejects artificial short turns and mandatory all-system quota. Persist bin
 
 ## 2026-12-28T05:13:38.503Z — Terrain circulation candidate
 Derive symmetric walkable graph from slope and foundation exclusion, deterministic shortest-hop routes, 32-seed negative fixtures. Grid-point model only; no body clearance or continuous collision qualification. Previous fixture repair runs [{"id":52229124212,"conclusion":"success"},{"id":52229124174,"conclusion":"success"},{"id":52229124111,"conclusion":"failure"}].
+
+## 2026-12-28T05:17:10.805Z — Cold-entry reconciliation
+Audit exact pinned manifest and 12 members; read entry documents. Remove retired scene reads and stale E36 instruction, consolidate cadence, update verified frontier, archive prior STATE, preserve historical evidence. E34 audit manual-only because retired scene; active substrate and region workflows unchanged. Native 52229885791 and browser 52229885755 passed; actual screenshot inspected. E37 remains open, no invented attempt or receipt. See HANDOFF.md.

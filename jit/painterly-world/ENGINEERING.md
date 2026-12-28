@@ -17,4 +17,4 @@ Investigate lightweight ECS, typed relation graphs, computational geometry, cons
 Provisional relational ECS: composable components, first-class typed relationships, constraint resolution and deterministic event processing. Systems operate on components and relations; agents submit validated transactions; projection consumes validated state. A pillar has geometry, transform, material, structural and exposure components and supports/rests upon/shades/conducts relationships. ECS supplies computational organization; relations supply meaning; constraints govern validity.
 
 ## Status
-Doctrine adopted for Painterly World. Registry and automated enforcement remain to be implemented in G0. No upstream Conjoiner modification or dependency installation claimed.
+Doctrine adopted for Painterly World. Registry and partial transaction/dependency enforcement exist; full contract coverage remains open. No upstream Conjoiner modification or dependency installation claimed.

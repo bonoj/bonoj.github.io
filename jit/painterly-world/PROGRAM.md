@@ -21,8 +21,8 @@ The supplied painterly cloister/valley reference is the target caliber, not an a
 
 Provisional capability inventory: [SYSTEMS.md](SYSTEMS.md). This is a dependency map to refine, not a serial implementation queue.
 
-Proposed autonomous engine advancement: [ADVANCEMENT.md](ADVANCEMENT.md). Capability thresholds and feedback loop replace scene-by-scene progression.
+Engine advancement: [ADVANCEMENT.md](ADVANCEMENT.md). Capability thresholds and feedback loop replace scene-by-scene progression.
 
 Adopt [ENGINEERING.md](ENGINEERING.md) as the inherited first-principles and reuse doctrine for all systems and advancement. G0 includes maturation records and discovery/reuse gates.
 
-Execution cadence: apply the binding execution rule in [CONTINUATION.md](CONTINUATION.md#binding-execution-cadence-2026-12-28) on every entry and advancement. Do not terminate at individual commits or pending CI.
+Current frontier: [HANDOFF.md](HANDOFF.md). Execution follows [CONTINUATION.md](CONTINUATION.md).

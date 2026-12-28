@@ -1,21 +1,5 @@
-name: Painterly independent audit
+name: Painterly historical E34 audit
 on:
-  push:
-    branches: [master]
-    paths:
-      - '.github/workflows/painterly-audit.yml'
-      - 'jit/painterly-world/engine/**'
-      - 'jit/painterly-world/world/**'
-      - 'jit/painterly-world/runtime/**'
-      - 'jit/painterly-world/experiments/**'
-      - 'jit/painterly-world/tests/**'
-      - 'jit/painterly-world/tests/visual-audit.mjs'
-      - 'jit/painterly-world/tests/factorial-audit.mjs'
-      - 'jit/painterly-world/tests/scale-audit.mjs'
-      - 'jit/painterly-world/tests/response-audit.mjs'
-      - 'jit/painterly-world/tests/composition-audit.mjs'
-      - 'jit/painterly-world/tests/channel-audit.mjs'
-      - 'jit/painterly-world/tests/fabrication-audit.mjs'
   workflow_dispatch:
 permissions:
   contents: read
