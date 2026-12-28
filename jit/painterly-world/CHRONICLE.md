@@ -184,3 +184,6 @@ Enumerate seven domains of world substrate, physical integrity, living environme
 
 ## 2026-12-28T03:33:21.283Z — Restore inventory semantics
 Human identified lossy persistence. Restore all 67 responsibility descriptions and cooperation example to SYSTEMS.md; preserve cross-system contract. No implementation claim.
+
+## 2026-12-28T03:35:48.841Z — Autonomous advancement proposal
+Persist [ADVANCEMENT.md](ADVANCEMENT.md): common contracts, integrated thresholds, evidence-driven loop, generated examinations, independent visual judgment and human boundary. Proposal only; runner and visual retrieval unresolved.
