@@ -1,19 +1,7 @@
 # Painterly World
 
-[Run E10](experiments/e10.html) · [Rejected E12](experiments/e12.html) · [E11](experiments/e11.html) · [E10](experiments/e10.html) · [E09](experiments/e09.html) · [E08](experiments/e08.html) · [E07](experiments/e07.html) · [E06](experiments/e06.html) · [E05](experiments/e05.html) · [E04 rejected](experiments/e04.html) · [E03 baseline](experiments/e03.html) · [E01](experiments/e01.html) · [E02 retired projection](experiments/e02.html) · [Chronicle](CHRONICLE.md) · [State](STATE.json) · [Continuation](CONTINUATION.md).
+General-purpose macro/meso/micro world engine, first inhabited expression: living waterworks.
 
-Art is specification, not texture. Actual Three.js, no permanent menus or new image generation without approval. Preserve indexed specimens. Cold entry: verify pinned Conjoiner, recover attempts and state. Arrow advances one bounded increment.
+[Current E35](https://bonoj.github.io/jit/painterly-world/e35.html?v=7113aed5) · [Program](PROGRAM.md) · [State](STATE.json) · [Chronicle](CHRONICLE.md) · [Continuation](CONTINUATION.md)
 
-Frontier E10 restored; E11/E12 rejected.
-
-[E13 experimental surface gradient](experiments/e13.html) — E10 remains default until visual acceptance.
-
-[E14 analytic gradients](experiments/e14.html) — camera stability experiment.
-
-[E15 component morphology](experiments/e15.html) — distinct stone character, protected horizontal contacts.
-
-[E16 dressed masonry](experiments/e16.html) — recessed interfaces, restrained palette.
-
-[E18 topology audit](experiments/e18.html) — runtime meshReports witness.
-
-[E19 solid topology repair](experiments/e19.html) · [reproducible fixture](tests/box-audit-fixture.mjs).
+E35: 353 assembly leaves; browser, orbit, keyboard and conservation checks passed; publisher succeeded. Public entry, mobile pinch and aesthetic quality not independently verified. E34 weather failure preserved. E10 remains legacy index baseline. E36 ready: terrain, hydraulic topology, structural coherence. No avatar or menus; invisible observer controls. Cold entry: verify exact Conjoiner pin, execute orientation/recovery/reconciliation, recover actual outstanding evidence. Arrow authorizes one bounded increment.

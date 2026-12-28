@@ -151,3 +151,6 @@ Integrated waterworks source fe38b20a5a858b970a2ecdd97b4899c0d132422c. Shared ge
 
 ## 2026-12-28T02:51:56.711Z — Observer navigation
 Invisible orbit, pan, dolly, keyboard translation added in runtime/observer.mjs. Browser assertions for orbit and translation staged; mobile pinch not yet verified. Simulation independent of camera.
+
+## 2026-12-28T03:01:59.862Z — Continuation adoption reconciliation
+Legacy revision 37 archived intact; invalid frontier reproduced using pinned orient(). E35 baseline evidence: [browser](https://github.com/bonoj/bonoj.github.io/actions/runs/52212604385), [publisher](https://github.com/bonoj/bonoj.github.io/actions/runs/52212604409), [known E34 failure](https://github.com/bonoj/bonoj.github.io/actions/runs/52212604351). Adopt revision 38 with E36 ready; historical statuses retained as historicalStatus; no invented receipts. Pinned source executed via import/export-stripped JS evaluation, not native ESM; orientation/recovery/reconciliation passed on candidate. Public entry and mobile pinch unverified. [Evidence](evidence/results/evidence-E35-adoption.json).
