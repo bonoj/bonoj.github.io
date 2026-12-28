@@ -101,3 +101,6 @@ E25 run 52203599676 passed 12 captures and zero browser errors, but artifact onl
 
 ## 2026-12-28T01:47:57.646Z — E27 qualified / E28 response experiment
 [evidence-E27.json](evidence-E27.json) confirms zero repeat noise and weak masked metal/wood response. E28 [surface-gradient-v3.mjs](surface-gradient-v3.mjs) lowers metal/wood band frequencies, increases selected amplitudes and applies chain-rule anisotropy in local Y; stone unchanged. Directional axis is provisional (table top grain should eventually use fabrication orientation). Same audit pending 08380ecaeaeac248f097aa80fb070013548d7323. No aesthetic claim.
+
+## 2026-12-28T01:51:20.366Z — E28 mixed / E29 composition
+[evidence-E28.json](evidence-E28.json) metal medium/far improves, wood weakens, stone unchanged. E29 restores wood relief baseline and adds filtered correlated albedo/roughness field for metal and wood; provisional wood grain local Z. Composition independent of relief toggle; cross-version comparison needed. CI 1c06ed1962d8a15c62a08d7f636a279a7ad3794c pending.
