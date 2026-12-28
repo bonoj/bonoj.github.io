@@ -313,3 +313,6 @@ Human rejects ugly tiny water polygon. [Candidate](https://github.com/bonoj/bono
 
 ## 2026-12-28T06:30:52.697Z — E37 grid artifact correction
 Human screenshots confirm reflection, reject cardinal zigzags, regular grid and fog. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/5dc1cb5b5949e9bf4e7efe8c245e0b9a89c4f8cf) uses steepest triangulated edges, joined rounded channel paths, reduced specularity, nonperiodic soil grain and distance-limited fog. Coverage fixtures added. New verification pending; smoothing is geometric, not hydraulic erosion; junctions and remaining terrain grid require visual inspection.
+
+## 2026-12-28T06:47:12.878Z — Visual fidelity priority
+The human directed the model to make Painterly beautiful in place and persist the plan before proceeding. [Visual campaign](VISUAL-CAMPAIGN.md) establishes permanent comparison witnesses, coordinated visual advancement, reuse before reinvention, and explicit aesthetic acceptance. No simulation changes or rendered improvement claimed in this planning turn. E37 remains open; pending CI reconciliation and baseline capture are first actions.
