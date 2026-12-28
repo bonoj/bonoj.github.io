@@ -250,3 +250,6 @@ Stage standalone browser witness of authoritative region projection, seed URL, e
 
 ## 2026-12-28T04:51:22.186Z — Browser witness gate
 Native projection/replay run 52226180185 passed. Correct observer target to array contract. Add independent browser workflow with screenshot artifact and encoded log for actual visual inspection. Runtime verification pending; historical audit remains failing.
+
+## 2026-12-28T04:53:42.809Z — Fabrication grammar candidate
+Independently inspected region witness run 52227195064: bare terrain and rectangular pads, no mature visual fidelity. Stage platform-derived timber post/beam grammar with explicit support relations and 16-seed fixtures. No load stability or roof yet; not projected until verified.
