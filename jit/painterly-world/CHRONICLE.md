@@ -166,3 +166,6 @@ Human reports occluded-edge flicker and incoherent construction. Found duplicate
 
 ## 2026-12-28T03:15:02.152Z — E36 hydraulic semantic correction
 Human identifies wheel disconnected from water. Derive wheel position/axis, bearings, delivery and discharge from basin topology; open upstream wall at outlet; project race to wheel. Add semantic assertions and four deterministic camera/light captures. Captures not yet inspected; no visual acceptance claimed. Race remains simplified, no fluid solver.
+
+## 2026-12-28T03:16:42.079Z — E36 missing ground support
+Human identifies floating arch pillars. Existing site placed portal feet at y=0 while terrain lies below. Add terrain-derived embedded foundations under feet and paving, continuous deck beams, and recursive support graph for horizontal boxes; negative floating-box fixture. Gate pending. This is a geometric support approximation, not structural engineering or a visual review.

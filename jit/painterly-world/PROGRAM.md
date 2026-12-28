@@ -16,3 +16,5 @@ Preserve historical experiments; separate domain, projection, rendered consequen
 Structural gate: prevent duplicate/coplanar faces, distinguish intended joints from accidental intersections, derive excavation and foundations from site; validate moving-light rendered consequences before qualification. Shadow bias is secondary to geometry repair.
 
 Semantic and visual gate: derive machinery from resource topology and mating interfaces; inspect overview, side, reverse and low-angle rendered witnesses independently before acceptance. Automated geometry checks are necessary but insufficient. Preserve captures and actual reviewer findings; never equate screenshot production with inspection.
+
+Every load-bearing box must have a continuous support path to sampled terrain; no floating foundations or unsupported deck planks. Negative fixtures must prove the gate detects unsupported geometry. Extend to curved and dynamic assemblies; visual review remains independent.
