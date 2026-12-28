@@ -95,3 +95,6 @@ E25 run 52203599676 passed 12 captures and zero browser errors, but artifact onl
 
 ## 2026-12-28T01:43:06.638Z — E26 qualified
 [Measured evidence](evidence-E26.json): 24 captures, 36 comparisons, zero browser errors; artifact 18013456789 (7.66 MB). Global RGB MAE relief .00105–.07425, lighting 2.364–7.253, camera 14.461–20.121. Relief signal tiny at tested distance, but background dilution and frequency filtering confound interpretation. E27 close/far object-masked measurement and repeat noise floor. No aesthetic qualification.
+
+## 2026-12-28T01:45:09.253Z — E27 scale audit
+[e27.mjs](e27.mjs) adds isolated component silhouette pass; [scale-audit.mjs](scale-audit.mjs) samples metal, wood and stone at .6, 1.5, 5 m, mask/off/repeat/on. 36 captures, 18 masked comparisons expected. Mask does not account for occlusion by other objects. CI f7f325dd5700c84b4b0f4912864d5ca746ea0e5a, results pending.
