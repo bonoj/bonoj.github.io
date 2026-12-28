@@ -12,3 +12,5 @@ The waterworks is the first inhabited expression of a general-purpose macro/meso
 
 ## Acceptance discipline
 Preserve historical experiments; separate domain, projection, rendered consequence, publication and human acceptance. Current frontier is STATE.json, not this program. No new image generation without explicit approval. Historical program: workspace/archive/PROGRAM-pre-E36.md.
+
+Structural gate: prevent duplicate/coplanar faces, distinguish intended joints from accidental intersections, derive excavation and foundations from site; validate moving-light rendered consequences before qualification. Shadow bias is secondary to geometry repair.
