@@ -122,3 +122,6 @@ Eight inset local corner exposure samples per component, interpolated in shader;
 
 ## 2026-12-28T02:12:21.264Z — E32 rejected / E33 repair
 User reports black unlit metal. [Failed evidence](evidence-E32-failed.json) confirms zero metal response for relief, composition and weather even with weather off. Prior audit lacked positive response assertions. E33 replaces scalar uniform array with two vec4 uniforms (hypothesis, not proven root cause), couples oxide to metalness, removes duplicate weather capture, requires positive responses. Runtime c9397b26366062b5b29c4fd2a75783ddd7b1618e; workflow 53ee8feb435af5f86e0aa76a250f9ad1686eb90f. E32 rejected pending E33 qualification.
+
+## 2026-12-28T02:13:21.267Z — Repair frontier reconciled
+E32 rejected in state and attempt; E33 active, run [52207727353](https://github.com/bonoj/bonoj.github.io/actions/runs/52207727353). Required reads now include current exposure and fabrication machinery. Runtime qualification pending.
