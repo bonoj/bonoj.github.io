@@ -54,3 +54,7 @@ Tracks may advance together when dependencies allow; each continuation should de
 ## Frontier
 
 Planning only. No rendering changes or visual acceptance yet. First executable advancement: source and reference recovery plus baseline lab and initial ink/tone comparisons, with actual capture evidence where available.
+
+## Advancement 01 — executable comparison
+
+2026-12-28. [Lab](./render-lab.html?v=f591577), source commit f5915773c6ed8fbeca3a877aa881cbe0233a873e. All eleven scene builders embedded as static snapshots, original pages unchanged. Baseline, EdgesGeometry crease 25 degrees, MeshToonMaterial four-band gradient, world-position sine hatch modulated by lighting, low-amplitude spatial pigment and fog. Profile switches do not rebuild geometry. Light step and screenshot control; CPU submission metric not GPU timing. Ten companion builders executed at ages 0/50/100 with finite vertices in all 30 cases; syntax passed. No browser pixels, shader compilation or mobile timings verified. Baseline uses common industrial lighting/camera rather than exact companion palette; snapshot drift possible. Reference recovery remains outstanding; no external code beyond existing Three.js adopted. Next: recover sources, browser shader verification, per-world baseline settings, independent layer toggles, contact and stipple experiments, evidence captures. Do not promote yet.
