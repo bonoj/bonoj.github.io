@@ -310,3 +310,6 @@ Human rejects ugly tiny water polygon. [Candidate](https://github.com/bonoj/bono
 
 ## 2026-12-28T06:21:03.269Z — E37 watershed integration
 [Prior native failure](https://github.com/bonoj/bonoj.github.io/actions/runs/52238160092) identified roof extent fixture mismatch; corrected. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/7237faf3cdd640bb0803987ee91e4b8009b95ffc) integrates drainage reaches, spatial reservation, temporal authority, soil detail and atmospheric depth. New gates pending. Human requests larger integrated advancement units.
+
+## 2026-12-28T06:30:52.697Z — E37 grid artifact correction
+Human screenshots confirm reflection, reject cardinal zigzags, regular grid and fog. [Candidate](https://github.com/bonoj/bonoj.github.io/commit/5dc1cb5b5949e9bf4e7efe8c245e0b9a89c4f8cf) uses steepest triangulated edges, joined rounded channel paths, reduced specularity, nonperiodic soil grain and distance-limited fog. Coverage fixtures added. New verification pending; smoothing is geometric, not hydraulic erosion; junctions and remaining terrain grid require visual inspection.
