@@ -1,3 +1,2 @@
-// Closed annular sector with shared indexed vertices and explicit radial end caps.
-export function sectorMesh(r,w,a,b,d,segments=12){if(!(r>0&&w>0&&d>0&&b>a&&b-a<2*Math.PI&&Number.isInteger(segments)&&segments>0))throw Error('invalid sector');let points=[],indices=[];for(let i=0;i<=segments;i++){let t=a+(b-a)*i/segments;for(let [radius,z] of [[r,-d/2],[r+w,-d/2],[r+w,d/2],[r,d/2]])points.push([radius*Math.cos(t),radius*Math.sin(t),z])}function quad(a,b,c,d){indices.push(a,b,c,a,c,d)}for(let i=0;i<segments;i++)for(let j=0;j<4;j++){let k=(j+1)%4;quad(i*4+j,(i+1)*4+j,(i+1)*4+k,i*4+k)}quad(0,1,2,3);let e=segments*4;quad(e+3,e+2,e+1,e);return {points,indices}}
-export function sectorGeometry(T,...args){let {points,indices}=sectorMesh(...args);let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(points.flat(),3));g.setIndex(indices);g=g.toNonIndexed();g.computeVertexNormals();return g}
+// Compatibility export
+export * from './engine/geometry/sector-solid.mjs';
