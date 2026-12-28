@@ -92,3 +92,6 @@ Run 52203113360 failed before browser execution: ubuntu-latest resolved to 26.04
 
 ## 2026-12-28T01:39:31.119Z — E26 factorial capture
 E25 run 52203599676 passed 12 captures and zero browser errors, but artifact only 883 bytes; quoted glob corrected. E26 independently varies camera, light and relief: 24 captures, 36 pairwise comparisons, RGB MAE/RMS and changed pixel fraction above controls. Metrics are global differences, not aesthetic scores. Retry 7bcfdff28211f57ab620950cc8c8b17db1d70f9b. [Attempt](attempt-E26.json).
+
+## 2026-12-28T01:43:06.638Z — E26 qualified
+[Measured evidence](evidence-E26.json): 24 captures, 36 comparisons, zero browser errors; artifact 18013456789 (7.66 MB). Global RGB MAE relief .00105–.07425, lighting 2.364–7.253, camera 14.461–20.121. Relief signal tiny at tested distance, but background dilution and frequency filtering confound interpretation. E27 close/far object-masked measurement and repeat noise floor. No aesthetic qualification.
