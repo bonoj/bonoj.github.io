@@ -1,7 +1,7 @@
 {
-  "revision": 30,
+  "revision": 31,
   "adoptionRevision": 0,
-  "active": "E28",
+  "active": "E29",
   "tasks": [
     {
       "id": "E01",
@@ -242,19 +242,28 @@
     },
     {
       "id": "E28",
-      "status": "ready",
+      "status": "qualified",
       "depends": [
         "E27"
       ],
       "objective": "Directional multiscale relief response",
       "nextAction": "Recover run for 08380ecaeaeac248f097aa80fb070013548d7323 and compare E27 matched masks; stone unchanged control"
+    },
+    {
+      "id": "E29",
+      "status": "ready",
+      "depends": [
+        "E28"
+      ],
+      "objective": "Correlated composition and roughness",
+      "nextAction": "Recover 1c06ed1962d8a15c62a08d7f636a279a7ad3794c; check shader compilation and matched captures"
     }
   ],
   "streams": [
     {
       "id": "main",
       "status": "active",
-      "next": "E28"
+      "next": "E29"
     }
   ],
   "requiredReads": [
@@ -308,6 +317,7 @@
     "attempt-E25.json",
     "attempt-E26.json",
     "attempt-E27.json",
-    "attempt-E28.json"
+    "attempt-E28.json",
+    "attempt-E29.json"
   ]
 }
