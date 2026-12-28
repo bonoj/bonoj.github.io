@@ -277,3 +277,6 @@ Audit exact pinned manifest and 12 members; read entry documents. Remove retired
 
 ## 2026-12-28T05:20:21.596Z — Separate cold entry from advancement
 Human directs single-word deep read and readiness only. Painterly selects workspace; subsequent arrow authorizes execution. No upstream pin change.
+
+## 2026-12-28T05:23:55.486Z — E37 integrated region candidate
+Registered [E37-01](evidence/attempts/attempt-E37.json). [Source](https://github.com/bonoj/bonoj.github.io/commit/b2f8b5de697f1b3f6c575929635263df039d0fc5): roof load path, circulation state and individual vegetation projection; fixtures updated. CI and visual inspection pending. No acceptance or receipt; no placeholder water. See HANDOFF.
