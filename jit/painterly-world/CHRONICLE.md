@@ -211,3 +211,6 @@ Three adapter native run 52223844241 passed. Inspect Miniplex README and bitECS 
 
 ## 2026-12-28T04:28:26.995Z — G1 terrain and support feasibility candidate
 Implement deterministic triangulated terrain, footprint-derived foundation bounds and support contact reachability. 32-seed fixture and floating contact rejection staged for native CI. Grounded flag is trusted input; load capacity, stability and physical contact verification remain unqualified. No scene authored.
+
+## 2026-12-28T04:28:53.181Z — G1/G2 hydrological feasibility candidate
+Add downhill drainage graph with catchment conservation and closed sampled-bed basin volume-to-level solver. 32-seed fixtures staged. Basin assumes declared closed rim and cell areas; does not establish physical containment or render water. No placeholder geometry.
