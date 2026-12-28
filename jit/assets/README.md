@@ -841,3 +841,7 @@ Removed translucent barrel, liquid reservoir, bead animation, viscosity control 
 
 - [Sunken Sun](./stratum/sunken-sun.html?v=839aca0)
 - Basalt crater, eleven rim towers and segmented solar petals focusing on a ceramic furnace, bridges and kiln terraces. Seeded aging collapses towers and petals. No optical or thermal solver. Syntax checked; live runtime unverified.
+
+### Stratum field notes
+
+[Atlas and field notes](./stratum/ATLAS.md) — shared proposition, scene-specific concepts and prospective systems. Each scene also contains expandable field notes.
