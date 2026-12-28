@@ -110,3 +110,6 @@ E25 run 52203599676 passed 12 captures and zero browser errors, but artifact onl
 
 ## 2026-12-28T01:58:48.558Z — Fabrication frame staging
 While E30 CI runs, [fabrication-frame.mjs](fabrication-frame.mjs) introduces explicit local grain-axis override and longest-dimension fallback, axial primitives use Y. Four CPU fixtures pass (table top X, leg Y, strut Y, explicit X). Not integrated yet; E30 remains active. Source 382d2479f24a6b2d4d2518950be02149bdd6a04c.
+
+## 2026-12-28T02:02:58.878Z — E30 qualified / E31 fabrication integration
+[evidence-E30.json](evidence-E30.json): 45 captures, 27 comparisons, zero repeat noise and stone composition response; metal composition MAE 2.37–3.64, wood 2.80–3.50. E31 integrates fabrication-frame into shader coordinates and records inferred/declared axis per mesh. Same channel audit pending ce2f0457fe54a842422d564f478c65c47eae1bf8. Longest-dimension fallback is heuristic, not physical fabrication simulation.
