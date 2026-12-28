@@ -23,3 +23,6 @@ Native 52232614351, browser 52232609720 and publisher 52232614404 passed. Both v
 
 ## E37-01 bounded hydrology
 Native 52232916684 and browser 52232949946 passed; three images inspected, shadows coherent but architecture kiosk-like. Source 3ce3879cd2cc5b6d0f90a47b08d9227b3026c4a0 adds one-ring closed terrain pools, triangle-clipped shorelines and integrated volume, excludes foundation footprints, persists and projects water, analytic bowl and negative fixtures. New CI pending. Static retained rainfall proxy only, no dynamic water budget or stream flow; stair exclusion is vertex-only and not full intersection. No receipt.
+
+## E37-01 coupled temporal hydrology
+Native 52234718711 and browser 52234686659 passed; three images inspected, one small blue pool visible in reverse. Source a6b81f35f46e7c3917445178f8c26bad4a56f74e adds retained rainfall, evaporation proxy, overflow accounting, atomic hydrology/ecology/clock updates, dry/rewet conservation fixtures, browser advance and later capture. New gates pending. Overflow is exported, not routed; evaporation uses catchment proxy, not wet area; initially dry basins not registered. No receipt.
