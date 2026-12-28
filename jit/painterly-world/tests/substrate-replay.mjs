@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {world} from '../engine/substrate/world.mjs';import {replay} from '../engine/substrate/replay.mjs';
+let r=[{id:'a',owned:['a']}],s={a:Number.isFinite},w=world(r,s,{});w.transact('ontology',[{kind:'create',id:'x'}]);w.batch([{actor:'a',ops:[{kind:'set',id:'x',component:'a',value:3}]},{actor:'time',ops:[{kind:'tick',id:'clock',amount:1}]}]);assert.deepEqual(replay(r,s,{},[],w.history()),w.snapshot());let h=w.history();h[1].expected=0;assert.throws(()=>replay(r,s,{},[],h));console.log('replay PASS');

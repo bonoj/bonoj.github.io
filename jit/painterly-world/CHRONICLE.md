@@ -238,3 +238,6 @@ Persist terrain, drainage, sites and evolving biomass in authoritative region st
 
 ## 2026-12-28T04:36:11.528Z — Atomic coupled evolution
 Add multi-owner transaction batches with final invariant checking and rollback; ecology and clock now advance atomically. Actor credentials still trusted; no external untrusted access. Native tests staged.
+
+## 2026-12-28T04:42:27.821Z — Transaction replay
+Add exact single/multi-owner event replay and stale-envelope rejection. Previous native run outcomes [{"id":52225362235,"conclusion":"success"},{"id":52225362173,"conclusion":"success"},{"id":52225362184,"conclusion":"failure"}]. Native replay test pending.
