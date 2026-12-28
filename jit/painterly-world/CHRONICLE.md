@@ -139,3 +139,6 @@ Attempt and evidence records moved into evidence/attempts and evidence/results; 
 12 standalone audits moved to tests/ with compatibility entrypoints. E34 restored E31 metal relief and composition exactly; weather response zero at .6m, positive at 1.5/5m. Full qualification rejected. [Evidence](evidence/results/evidence-E34-failed.json). Proceed with organization and integrated world using recovered material channels.
 
 ## 2026-12-28T02:35:23.435Z — Geometry, materials, world grammars and historical experiment implementations relocated. Root compatibility modules preserve public URLs and bundler contract. New work belongs in structured directories; workspace metadata remains root for cold entry. Migration runtime verification pending.
+
+## 2026-12-28T02:37:19.326Z — Layout verification and simulation seed
+Recursive syntax/import audit added to CI. Fixed-step water cycle under engine/simulation, externally powered pump, turbine output and provisional biomass response. 3600 steps locally executed before pump accounting addition; water conserved to floating point precision. No visual integration yet. CI pending.
