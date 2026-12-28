@@ -836,3 +836,8 @@ Removed translucent barrel, liquid reservoir, bead animation, viscosity control 
 
 - [Tidemarrow](./stratum/tidemarrow.html?v=cd4c868)
 - Leviathan skeleton supporting hanging dwellings, spine walkways and tidal reed gardens. Seeded rib failure, submerged houses, rising water and lost gardens. Prescribed aging, not coupled ecology or mechanics. Syntax checked; live runtime unverified.
+
+### The Sunken Sun — crater companion (2026-12-28)
+
+- [Sunken Sun](./stratum/sunken-sun.html?v=839aca0)
+- Basalt crater, eleven rim towers and segmented solar petals focusing on a ceramic furnace, bridges and kiln terraces. Seeded aging collapses towers and petals. No optical or thermal solver. Syntax checked; live runtime unverified.
