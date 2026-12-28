@@ -205,3 +205,6 @@ Specify six initial system contracts and dependency-aware maturation selector. A
 
 ## 2026-12-28T04:23:46.024Z — G0 first dependency adapter
 Native frontier run 52223675354 passed. Inspect Three r160 package manifest (MIT, ESM, no runtime dependencies declared). Stage injected pose projection adapter and native test; no authoritative state in renderer. ECS repository lookups failed; no ECS dependency decision. Native qualification pending.
+
+## 2026-12-28T04:27:51.891Z — G0 reuse expansion
+Three adapter native run 52223844241 passed. Inspect Miniplex README and bitECS manifest, choose Miniplex derived query candidate, defer bitECS until profiling. BVH 0.7.6 manifest MIT and compatible peer. Stage query and mesh-ray adapters with native tests. Legacy independent audit 52223844166 failed; not treated as G0 acceptance. No scene change.

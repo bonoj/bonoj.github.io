@@ -22,14 +22,18 @@
     ],
     "candidates": [
       {
-        "name": "bitecs",
-        "status": "unqualified",
-        "next": "Inspect license, version, footprint and executable fit"
+        "name": "miniplex",
+        "version": "2.0.0",
+        "license": "MIT",
+        "status": "verification-pending",
+        "decision": "derived object query index; matches JSON authority without duplicating scheduler"
       },
       {
-        "name": "miniplex",
-        "status": "unqualified",
-        "next": "Inspect license, version, footprint and executable fit"
+        "name": "bitecs",
+        "version": "0.4.0",
+        "license": "MPL-2.0",
+        "status": "deferred",
+        "decision": "data-oriented storage may help at scale; not required before profiling"
       }
     ],
     "evidence": [],
@@ -78,12 +82,14 @@
         "version": "0.160.0",
         "license": "MIT",
         "source": "https://github.com/mrdoob/three.js/blob/r160/package.json",
-        "status": "verification-pending",
+        "status": "qualified",
         "decision": "reuse native Matrix4, Quaternion, Vector3 via injected adapter; no authoritative state in Three",
-        "limitations": "runtime footprint not measured; native test pending"
+        "limitations": "Native adapter test passed; footprint not measured"
       }
     ],
-    "evidence": [],
+    "evidence": [
+      "https://github.com/bonoj/bonoj.github.io/actions/runs/52223844241"
+    ],
     "next": "Verify adapter against pinned package"
   },
   {
@@ -172,8 +178,10 @@
     "candidates": [
       {
         "name": "three-mesh-bvh",
-        "status": "unqualified",
-        "next": "Inspect license, version, footprint and executable fit"
+        "version": "0.7.6",
+        "license": "MIT",
+        "status": "verification-pending",
+        "decision": "mesh-local acceleration; peer three >=0.151; not global spatial index"
       }
     ],
     "evidence": [],
