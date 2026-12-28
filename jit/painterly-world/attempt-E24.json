@@ -15,5 +15,11 @@
     }
   ],
   "localBlocker": "DNS unavailable",
-  "next": "recover CI audit job logs and fix actual failures"
+  "next": "recover CI audit job logs and fix actual failures",
+  "failure": {
+    "run": 52203113360,
+    "job": 161429275638,
+    "reason": "Playwright 1.51.1 unsupported on Ubuntu 26.04"
+  },
+  "retryCommit": "15774d4af9c690bd0f2b08919e8522143f56b27b"
 }
