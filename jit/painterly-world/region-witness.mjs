@@ -5,7 +5,7 @@ import {regionProjection} from './engine/substrate/region-projection.mjs';
 import {reflections} from './runtime/water-reflection.mjs';
 import {createTerrain as strandTerrain} from './engine/substrate/strand-terrain.mjs';
 import {observer} from './runtime/observer.mjs';
-const seed=Number(new URLSearchParams(location.search).get('seed')||42),w=inhabit(seed);for(let i=0;i<80;i++)w.step();
+const seed=Number(new URLSearchParams(location.search).get('seed')||42),w=inhabit(seed,new URLSearchParams(location.search).get('terrain')==='atlas'?'strand':'control');for(let i=0;i<80;i++)w.step();
 const scene=new T.Scene();scene.background=new T.Color(0xb7c6cf);scene.fog=new T.Fog(0xb7c6cf,35,110);
 const camera=new T.PerspectiveCamera(50,innerWidth/innerHeight,.1,150);camera.position.set(40,25,40);
 const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2));document.body.append(renderer.domElement);
