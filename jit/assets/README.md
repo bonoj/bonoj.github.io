@@ -845,3 +845,27 @@ Removed translucent barrel, liquid reservoir, bead animation, viscosity control 
 ### Stratum field notes
 
 [Atlas and field notes](./stratum/ATLAS.md) — shared proposition, scene-specific concepts and prospective systems. Each scene also contains expandable field notes.
+
+## Cloudloom (062F)
+
+[Scene](./stratum/cloudloom.html?v=d5c4b6e)
+
+Cloud-harvesting towers suspend condensation sails above a dry ravine. Water is the reason for every connection. Failure tears sails and dries reservoirs.
+
+Seeded deterioration; causal systems prospective. Syntax checked; live rendering unverified.
+
+## Rootvault (062G)
+
+[Scene](./stratum/rootvault.html?v=0b25d4f)
+
+A subterranean archive inhabits exposed roots of a colossal tree. Ceramic tablets occupy galleries, and fungal colonies reclaim the structure. Memory has a material substrate.
+
+Seeded deterioration; causal systems prospective. Syntax checked; live rendering unverified.
+
+## Glasswake (062H)
+
+[Scene](./stratum/glasswake.html?v=1b11fa9)
+
+A desert railway follows the migrating shadow of a mobile sunshade. Settlements cluster around its track and glass reservoirs. Failure fragments the route and leaves archaeological strata.
+
+Seeded deterioration; causal systems prospective. Syntax checked; live rendering unverified.
