@@ -1,0 +1,4 @@
+// Run against deployed URL using playwright and chromium.
+import {chromium} from 'playwright';
+const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+try{const page=await browser.newPage({viewport:{width:900,height:700}}),errors=[];page.on('pageerror',e=>errors.push(String(e)));page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});await page.goto(process.argv[2],{waitUntil:'networkidle'});await page.waitForFunction(()=>window.worldWitness?.version==='E23');const report=await page.evaluate(()=>window.worldWitness);await page.screenshot({path:'e23.png'});console.log(JSON.stringify({report,errors},null,2));if(errors.length||!report.meshReports.length||report.meshReports.some(x=>!x.closed))process.exitCode=1;}finally{await browser.close()}
