@@ -241,3 +241,6 @@ Add multi-owner transaction batches with final invariant checking and rollback; 
 
 ## 2026-12-28T04:42:27.821Z — Transaction replay
 Add exact single/multi-owner event replay and stale-envelope rejection. Previous native run outcomes [{"id":52225362235,"conclusion":"success"},{"id":52225362173,"conclusion":"success"},{"id":52225362184,"conclusion":"failure"}]. Native replay test pending.
+
+## 2026-12-28T04:42:54.302Z — Committed region projection
+Project terrain, biomass coloration and generated support solids from committed region snapshots. Eight-seed geometry correspondence fixture staged. Diagnostic boxes and color only, not aesthetic acceptance or mature architecture. No water projection.
