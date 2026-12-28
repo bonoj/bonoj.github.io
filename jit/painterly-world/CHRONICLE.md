@@ -157,3 +157,6 @@ Legacy revision 37 archived intact; invalid frontier reproduced using pinned ori
 
 ## 2026-12-28T03:07:51.295Z — E36 construction correction
 Human reports occluded-edge flicker and incoherent construction. Found duplicate diametric spokes, legacy channel walls overlapping new basin, paving across basin footprint and terrain penetrating basin. Removed duplicate spokes and legacy walls, reserved paving footprint, excavated lower basin, relocated deck, disabled water shadow casting, bounded shadow bias. Added duplicate-transform and shader-console gate. Actual moving-light visual stability not yet verified; contact audit remains open.
+
+## 2026-12-28T03:09:41.811Z — E36 construction gate correction
+[Browser failure](https://github.com/bonoj/bonoj.github.io/actions/runs/52214531353): 64 false duplicates from shared wedge transforms. Replace signature with quantized world vertex set; fix deck support height to meet underside; add support-to-deck and support-to-paving contact checks. Scope limited to these interfaces; full contact/occlusion audit pending.
