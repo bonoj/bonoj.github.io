@@ -169,3 +169,6 @@ Human identifies wheel disconnected from water. Derive wheel position/axis, bear
 
 ## 2026-12-28T03:16:42.079Z — E36 missing ground support
 Human identifies floating arch pillars. Existing site placed portal feet at y=0 while terrain lies below. Add terrain-derived embedded foundations under feet and paving, continuous deck beams, and recursive support graph for horizontal boxes; negative floating-box fixture. Gate pending. This is a geometric support approximation, not structural engineering or a visual review.
+
+## 2026-12-28T03:18:55.487Z — E36 semantic rejection and architectural pivot
+Human rejects coordinate-authored world and explicitly bans placeholder water. Wheel relocation left disconnected upstream tank and unsupported water ribbon. Mark E36-01 failed; retain source and evidence. E36 remains ready for constraint-driven synthesis, not another coordinate patch. No claim of visual acceptance.

@@ -2,7 +2,7 @@
   "id": "E36-01",
   "task": "E36",
   "revision": 38,
-  "status": "staged",
+  "status": "failed",
   "started": "2026-12-28T03:03:42.438Z",
   "sourcePaths": [
     "world/site.mjs",
@@ -11,5 +11,16 @@
     "experiments/e36.mjs",
     "experiments/e36.html",
     "tests/site-audit.mjs"
-  ]
+  ],
+  "ended": "2026-12-28T03:18:55.487Z",
+  "checks": [
+    {
+      "name": "semantic hydraulic coherence",
+      "pass": false
+    }
+  ],
+  "evidence": {
+    "humanFinding": "Wheel relocated without coherent upstream tank connection; unsupported floating water projection; floating pillars previously missed",
+    "source": "b5d389868633fac8e0c579f2b136139acae6581e"
+  }
 }

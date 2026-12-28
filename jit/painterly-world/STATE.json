@@ -321,13 +321,14 @@
         "E35"
       ],
       "objective": "Terrain, hydraulic topology and structural coherence",
-      "nextAction": "Implement shared terrain and connected hydraulic topology; derive foundations and water projection from shared spatial state",
+      "nextAction": "Replace authored layout with constraint-driven site synthesis; solve terrain, hydraulic network, containment, machinery interfaces and support graph before projection. Reject unsatisfied configurations. No placeholder water.",
       "acceptance": [
-        "Deterministic terrain and water graph",
-        "Conservation and bounded flows",
-        "Structural support and waterway connectivity probes",
-        "E35 preserved; browser and publication checks",
-        "Rendered witness; aesthetic judgment separate"
+        "Deterministic constraint-driven placement with explicit causal dependencies",
+        "Every hydraulic edge has continuous supported containment or physically modeled free flow",
+        "Water geometry derived from conserved volume and containment or modeled flow; no placeholder water",
+        "Wheel placement derived from delivery, discharge, bearings and head constraints",
+        "Ground support and unintended intersection checks including negative fixtures",
+        "Independent rendered inspection from multiple viewpoints before qualification"
       ]
     }
   ],
