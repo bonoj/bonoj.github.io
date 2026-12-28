@@ -38,3 +38,6 @@ Previous native 52237317673, browser 52237343913 and publisher 52237367155 passe
 
 ## E37-01 settlement morphology
 Riparian native 52237863309 passed. Source 9d355af9350db135e895d0cba7359d8f9439a311 replaces fixed grid with ranked variable footprint candidates, separation and 18-site provisional cap; derives pitched roof profile and dead-load proxy, projects roof silhouette, tests footprint diversity. New CI pending. Roof projection is solid prism silhouette, not resolved rafters; load proxy only. Public HTTP check unavailable. No receipt.
+
+## E37-01 watershed integration
+Prior native 52238160092 failed only at roof projection extent after integrated worlds passed; fixture now includes authoritative profile rise. Source 7237faf3cdd640bb0803987ee91e4b8009b95ffc adds drainage reaches, channel surfaces, settlement and circulation exclusion, temporal channel state, soil variation, atmospheric perspective and candidate optimization. New gates pending. Channels are terrain-following runoff proxies, not resolved hydraulic flow or waterfalls. No receipt. Advancement unit is integrated world capability, not individual function; continue through verification and repair without artificial approval boundaries.
