@@ -91,3 +91,7 @@ Seeded aging; live rendering unverified.
 A nomadic agricultural civilization travels on the backs of enormous segmented seed pods. Each pod carries a garden, a household and a seed reserve. Settlement is a phase of a reproductive cycle; abandoned shells become soil for the next generation.
 
 Seeded aging; live rendering unverified.
+
+## Shared rendering advancement
+
+[Illustrative rendering exploration](./ILLUSTRATIVE-RENDERING.md) — six composable tracks, baseline fixtures, reference recovery, visual and mobile acceptance, integration across all worlds.
