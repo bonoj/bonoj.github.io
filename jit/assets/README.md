@@ -808,3 +808,11 @@ Removed translucent barrel, liquid reservoir, bead animation, viscosity control 
 
 - [Experiment index](./pigment-fields/) · [Experiment 01](./pigment-fields/experiment-01.html)
 - WebGL2 ray-marched animated spheres, noise-disrupted edges, object-local pigment and smooth SDF union. Preserve separate numbered experiments. Standalone runtime not independently verified.
+
+
+## Specimen 062 — Stratum · E01 (2026-12-28)
+
+- Source: [`stratum/index.html`](./stratum/index.html)
+- Live: https://bonoj.github.io/jit/assets/stratum/?v=1e35b6e
+- Standalone Canvas2D projection of seeded 3D industrial assemblies, trusses, conduits, debris, rover and surveyor; age, burial, detail, restore, evolve, reseed and orbit controls. Added mobile pinch zoom and responsive wrapper to the chat toy.
+- Probabilistic failure and prescribed burial, not structural mechanics or sediment transport; random sequence can change with age/detail. JavaScript syntax checked; deployed browser runtime not independently verified.
