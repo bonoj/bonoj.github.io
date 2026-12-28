@@ -220,3 +220,6 @@ Native ECS/BVH run 52224332407 and terrain/support run 52224402153 passed. Quali
 
 ## 2026-12-28T04:30:58.742Z — Integrated site feasibility
 Generate sites from terrain slope/foundation depth and drainage accumulation, derive platform/support interfaces. 32-seed native fixture staged. Thresholds provisional, no architectural or visual acceptance. Prior runs [{"id":52224512667,"conclusion":null},{"id":52224512628,"conclusion":"success"},{"id":52224512704,"conclusion":null}].
+
+## 2026-12-28T04:31:22.594Z — Structural load feasibility
+Add gravity load accumulation through downward contact graph with capacity and unsupported-node rejection. Area-proportional sharing is provisional approximation, not stress analysis or overturning stability. Native fixtures staged.
