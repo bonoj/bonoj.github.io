@@ -398,7 +398,10 @@ jobs:
           region='assets/region.'+sha+'.mjs'
           subprocess.run(['./node_modules/.bin/esbuild',str(p/'region-witness.mjs'),'--bundle','--format=esm','--platform=browser','--target=es2022','--external:https://*','--outfile='+str(p/region)],check=True)
           subprocess.run(['node','--check',str(p/region)],check=True)
-          (p/'build.json').write_text(json.dumps({'sha':sha,'versions':versions,'region':region})+'\n')
+          visual='assets/visual.'+sha+'.mjs'
+          subprocess.run(['./node_modules/.bin/esbuild',str(p/'visual-reconstruction.mjs'),'--bundle','--format=esm','--platform=browser','--target=es2022','--external:https://*','--outfile='+str(p/visual)],check=True)
+          subprocess.run(['node','--check',str(p/visual)],check=True)
+          (p/'build.json').write_text(json.dumps({'sha':sha,'versions':versions,'region':region,'visual':visual})+'\n')
           PY
       - name: Syntax check
         run: |
