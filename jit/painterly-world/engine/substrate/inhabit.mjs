@@ -1,13 +1,19 @@
+import {walkGraph} from './navigation.mjs';
 import {world} from './world.mjs';
 import {synthesize,structure} from './synthesis.mjs';
 import {fabricate} from './fabricate.mjs';
 import {environment,succession} from './ecology.mjs';
 export function inhabit(seed){
  const a=synthesize(seed),t=a.terrain,d=a.drainage,fields=environment(t,d),sites=a.sites.map(s=>({...s,structure:fabricate({...s,structure:structure(s)})}));
- const registry=[{id:'geology',owned:['terrain']},{id:'hydrology',owned:['drainage']},{id:'settlement',owned:['sites']},{id:'ecology',owned:['biomass']}];
- const schemas={terrain:v=>Number.isInteger(v.size)&&v.heights.length===v.size*v.size&&v.heights.every(Number.isFinite),drainage:v=>Array.isArray(v.down)&&Array.isArray(v.accum),sites:Array.isArray,biomass:v=>Array.isArray(v)&&v.every(x=>Number.isFinite(x)&&x>=0&&x<=1)};
+ const graph=walkGraph(t,sites),entry=graph.links.findIndex(a=>a.length>0);
+ const reachable=new Set();if(entry>=0){let q=[entry];reachable.add(entry);for(let i=0;i<q.length;i++)for(let j of graph.links[q[i]])if(!reachable.has(j)){reachable.add(j);q.push(j)}}
+ const access=sites.map(s=>{let [x0,z0,x1,z1]=s.foundation.footprint;let candidates=[...reachable].filter(i=>{let x=i%t.size*t.spacing,z=Math.floor(i/t.size)*t.spacing;return x>=x0-t.spacing&&x<=x1+t.spacing&&z>=z0-t.spacing&&z<=z1+t.spacing});candidates.sort((a,b)=>Math.abs(t.heights[a]-s.foundation.top)-Math.abs(t.heights[b]-s.foundation.top)||a-b);return {site:s.id,approach:candidates[0]??null}});
+ const circulation={entry,graph,access};
+ const vegetation=fields.flatMap((f,i)=>{let x=i%t.size*t.spacing,z=Math.floor(i/t.size)*t.spacing;if(graph.blocked.includes(i)||access.some(a=>a.approach===i)||f.moisture<.18||((Math.imul(i+1,2654435761)^seed)>>>0)%13!==0)return [];return [{id:'tree-'+i,cell:i,x,z,y:t.heights[i],potential:1.5+4*f.moisture}]});
+ const registry=[{id:'geology',owned:['terrain']},{id:'hydrology',owned:['drainage']},{id:'settlement',owned:['sites']},{id:'ecology',owned:['biomass','vegetation']},{id:'circulation',owned:['circulation']}];
+ const schemas={terrain:v=>Number.isInteger(v.size)&&v.heights.length===v.size*v.size&&v.heights.every(Number.isFinite),drainage:v=>Array.isArray(v.down)&&Array.isArray(v.accum),sites:Array.isArray,vegetation:Array.isArray,circulation:v=>Array.isArray(v.access)&&Array.isArray(v.graph.links),biomass:v=>Array.isArray(v)&&v.every(x=>Number.isFinite(x)&&x>=0&&x<=1)};
  const w=world(registry,schemas,{},[s=>{let e=s.entities.region;if(e?.terrain){let n=e.terrain.heights.length;if(e.drainage&&(e.drainage.down.length!==n||e.drainage.accum.length!==n))throw Error('drainage shape');if(e.biomass&&e.biomass.length!==n)throw Error('biomass shape')}}]);
  w.transact('ontology',[{kind:'create',id:'region'}]);const set=(actor,component,value)=>w.transact(actor,[{kind:'set',id:'region',component,value}]);
- set('geology','terrain',{seed,size:t.size,spacing:t.spacing,heights:t.heights});set('hydrology','drainage',d);set('settlement','sites',sites);set('ecology','biomass',fields.map(()=>0));
+ set('geology','terrain',{seed,size:t.size,spacing:t.spacing,heights:t.heights});set('hydrology','drainage',d);set('settlement','sites',sites);set('ecology','biomass',fields.map(()=>0));set('ecology','vegetation',vegetation);set('circulation','circulation',circulation);
  return {snapshot:w.snapshot,history:w.history,step(){let b=w.snapshot().entities.region.biomass;w.batch([{actor:'ecology',ops:[{kind:'set',id:'region',component:'biomass',value:succession(fields,b,1)}]},{actor:'time',ops:[{kind:'tick',id:'clock',amount:1}]}]);return w.snapshot()}};
 }
