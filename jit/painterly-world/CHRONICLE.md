@@ -181,3 +181,6 @@ Human supplied the painterly cloister and valley image: “This is the world we'
 
 ## 2026-12-28T03:31:33.809Z — System inventory
 Enumerate seven domains of world substrate, physical integrity, living environment, constructed environment, perception, agency and verification in [SYSTEMS.md](SYSTEMS.md). Provisional inventory only; no implementation claimed.
+
+## 2026-12-28T03:33:21.283Z — Restore inventory semantics
+Human identified lossy persistence. Restore all 67 responsibility descriptions and cooperation example to SYSTEMS.md; preserve cross-system contract. No implementation claim.
