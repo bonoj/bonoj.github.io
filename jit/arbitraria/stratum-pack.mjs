@@ -1,0 +1,27 @@
+// Exact donor geometry operators; placement and lifecycle supplied by caller.
+export const provenance={ref:"3d311d4eb07f529fd77898a8d84a4535638d7429",blob:"a1e9e8af4f9eb2eb2b11b29ee47ecd95dbe726cd"};
+export function createPack(){let faces=[];
+function rng(s){return ()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296}}
+const add=(a,b)=>a.map((v,i)=>v+b[i]),sub=(a,b)=>a.map((v,i)=>v-b[i]),mul=(a,s)=>a.map(v=>v*s),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],norm=a=>mul(a,1/(Math.hypot(...a)||1));
+function face(v,col,ink=true){faces.push({v,col,ink})}
+function prism(o,a,b,d,col){let p=[o,add(o,a),add(add(o,a),b),add(o,b)];p=p.concat(p.map(v=>add(v,d)));[[0,3,2,1],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]].forEach(f=>face(f.map(i=>p[i]),col))}
+function box(x,y,z,w,h,l,col){prism([x,y,z],[w,0,0],[0,h,0],[0,0,l],col)}
+function beam(a,b,w,col){let d=sub(b,a),u=mul(norm(cross(d,Math.abs(norm(d)[1])>.9?[1,0,0]:[0,1,0])),w),v=mul(norm(cross(d,u)),w);prism(sub(sub(a,mul(u,.5)),mul(v,.5)),u,v,d,col)}
+function pipe(a,b,r,col,n=8){let d=sub(b,a),u=norm(cross(d,Math.abs(norm(d)[1])>.9?[1,0,0]:[0,1,0])),v=norm(cross(d,u));let ring=Array.from({length:n},(_,i)=>add(mul(u,r*Math.cos(i*2*Math.PI/n)),mul(v,r*Math.sin(i*2*Math.PI/n))));for(let i=0;i<n;i++){let j=(i+1)%n;face([add(a,ring[i]),add(a,ring[j]),add(b,ring[j]),add(b,ring[i])],col)}face(ring.map(p=>add(b,p)),col)}
+const steel='#a6a3a1',dark='#676568',light='#c7c4bd',rust='#95705c',panel='#b8b0a7';
+function truss(a,b,width,segments){let d=sub(b,a),u=mul(norm(cross(d,[0,0,1])),width/2),v=[0,0,width*.48];let corners=[add(u,v),sub(u,v),sub(mul(u,-1),v),add(mul(u,-1),v)];for(let q of corners)beam(add(a,q),add(b,q),.13,steel);for(let i=0;i<=segments;i++){let p=add(a,mul(d,i/segments));for(let j=0;j<4;j++){let k=(j+1)%4;beam(add(p,corners[j]),add(p,corners[k]),.085,dark);if(i<segments)beam(add(p,corners[i%2?j:k]),add(add(p,mul(d,1/segments)),corners[i%2?k:j]),.075,steel)}}}
+function ring(a,b,ra,rb,col,n=9){let d=sub(b,a),u=norm(cross(d,Math.abs(norm(d)[1])>.9?[1,0,0]:[0,1,0])),v=norm(cross(d,u));for(let i=0;i<n;i++){let p=i*2*Math.PI/n,q=(i+1)*2*Math.PI/n;let f=k=>add(mul(u,Math.cos(k)),mul(v,Math.sin(k)));face([add(a,mul(f(p),ra)),add(a,mul(f(q),ra)),add(b,mul(f(q),rb)),add(b,mul(f(p),rb))],col)}}
+function crown(p,s,col){let v=[[0,1,0],[0,-.65,0],[1,0,0],[0,0,1],[-1,0,0],[0,0,-1]].map(q=>add(p,[q[0]*s,q[1]*s*1.1,q[2]*s]));for(let j=0;j<4;j++){face([v[0],v[2+j],v[2+(j+1)%4]],col,false);face([v[1],v[2+(j+1)%4],v[2+j]],col,false)}}
+function tree({x=0,y=0,z=0,h=5,seed=1,dead=false,fallen=false}={}){let r=rng(seed),bark='#655344',wood='#75604a',leaf=['#52684a','#687b50','#82905b','#a1a16a'];
+let rr=.15+h*.035,p=[x,y,z],top=[x+.2,y+h,z-.15];let axis=r()*6.283;let transform=q=>{if(!fallen)return q;let dy=q[1]-y;return [q[0]+Math.cos(axis)*dy,y+.24+(q[0]-x)*.12,q[2]+Math.sin(axis)*dy]};ring(transform(p),transform(top),rr,.045,bark);for(let j=0;j<5;j++){let q=j*1.256+r()*.3;ring([x,y+.42,z],[x+Math.cos(q)*rr*3,y-.03,z+Math.sin(q)*rr*3],rr*.48,.025,bark,5)}
+for(let j=0;j<5;j++){let q=j*2.4+r()*.5,base=[x,y+h*(.43+j*.085),z],len=h*(.31-j*.025),end=[x+Math.cos(q)*len,base[1]+h*.23,z+Math.sin(q)*len];ring(transform(base),transform(end),rr*.43,.025,wood,6);for(let k=0;k<3;k++){let tip=add(end,[Math.cos(q+k*2.1)*.65,.45+k*.24,Math.sin(q+k*2.1)*.65]);ring(transform(end),transform(tip),.04,.012,wood,5);let size=h*(.14+r()*.08),color=leaf[Math.floor(r()*4)];if(!dead)crown(tip,size,color)}}if(!dead)crown(top,h*.23,leaf[1])
+}
+function dwelling({x=0,y=0,z=0,w=3,d=3,h=2.4,angle=0,seed=1,ruined=false}={}){let cx=x,cz=z,a=angle,i=0,t=ruined?1:0,r=rng(seed),fate=id=>rng(seed+id*7919)(),wood='#75604a',plaster='#d4c5a3',roof='#795b46',stone='#9e9c89';let P=(u,v,z)=>[cx-Math.sin(a)*u+Math.cos(a)*z,y+v,cz+Math.cos(a)*u+Math.sin(a)*z];let B=(u,v,z,W,H,D,col)=>prism(P(u,v,z),sub(P(u+W,v,z),P(u,v,z)),[0,H,0],sub(P(u,v,z+D),P(u,v,z)),col);
+B(-w/2,-.18,-d/2,w,.38,d,stone);if(!ruined)B(-w/2,.2,-d/2,w,h-.2,d,plaster);else{for(let side of [-1,1]){B(side<0?-w/2:w/2-.22,.2,-d/2,.22,.55+fate(400+i)*.7,d,stone);for(let j=0;j<6;j++){let u=-w/2+fate(500+i*10+j)*w,z=-d/2+fate(600+i*10+j)*d;B(u,.03,z,.28,.19,.33,stone)}}}
+for(let u of [-w/2,w/2])for(let z of [-d/2,d/2])beam(P(u,.18,z),ruined?P(u*.5,.32,z+1.1):P(u,h,z),.15,wood);
+if(!ruined)for(let z of [-d/2-.03,d/2+.03]){beam(P(-w/2,h,z),P(w/2,h,z),.13,wood);beam(P(-w/2,.35,z),P(w/2,.35,z),.12,wood);for(let u of [-w*.25,w*.25])beam(P(u,.35,z),P(u,h,z),.09,wood)}
+if(!ruined)B(-.37,.2,-d/2-.045,.74,1.48,.055,'#56483a');if(!ruined)for(let u of [-w*.32,w*.32]){B(u-.23,1.1,-d/2-.055,.46,.56,.065,'#4b5550');beam(P(u,1.1,-d/2-.1),P(u,1.66,-d/2-.1),.045,wood)}
+let ruin=ruined;let ridge=h+1.05;if(!ruin)for(let s of [-1,1]){let e=s*(w/2+.23);for(let j=0;j<9;j++){let z=-d/2-.22+j*(d+.44)/9,zz=z+(d+.44)/9-.012;face([P(0,ridge,z),P(0,ridge,zz),P(e,h-.03,zz),P(e,h-.03,z)],j%3===0?'#89694f':roof)}face([P(0,ridge,-d/2),P(s*w/2,h,-d/2),P(0,h,-d/2)],plaster);face([P(0,ridge,d/2),P(s*w/2,h,d/2),P(0,h,d/2)],plaster)}
+if(!ruin){B(w*.22,h+.15,d*.22,.43,1.2,.45,stone);B(w*.19,h+1.33,d*.19,.55,.12,.55,stone)}else{for(let j=0;j<7;j++){let u=-w/2+j*w/7;beam(P(u,.18,-d/2),P(u+.3,.4,d/2),.13,roof)}}
+}
+return {face,prism,box,beam,pipe,truss,ring,crown,tree,dwelling,take(){let a=faces;faces=[];return a}}}
