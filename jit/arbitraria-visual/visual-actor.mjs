@@ -57,5 +57,5 @@ export function createArticulatedActor(T,{coat=0x68523c,skin=0xb29b79,inkStyle=n
  const lampGrip=mesh(lampSocket,new T.BoxGeometry(.035,.105,.035),palette.boot,[0,.06,0]); // grip/handle
  function applyLimb(j,p,pelvisY){j.base.position.set(p.origin[0],p.origin[1]-pelvisY,p.origin[2]);v.fromArray(sub(p.mid,p.origin)).normalize();qA.setFromUnitVectors(down,v);v.fromArray(sub(p.end,p.mid)).normalize();qB.setFromUnitVectors(down,v);j.base.quaternion.copy(qA);j.hinge.quaternion.copy(qA).invert().multiply(qB);j.end.quaternion.copy(qB).invert();if(p.axes){basis.makeBasis(vr.fromArray(p.axes.right),vu.fromArray(p.axes.up),vf.fromArray(p.axes.forward));qFoot.setFromRotationMatrix(basis);j.end.quaternion.multiply(qFoot);}}
  function applyPose(p){pelvis.position.set(0,p.pelvisY,0);headPivot.rotation.set(p.action?.head.pitch??0,p.action?.head.yaw??0,0,'YXZ');for(const side of ['left','right']){applyLimb(joints['leg'+side],p.legs[side],p.pelvisY);applyLimb(joints['arm'+side],p.arms[side],p.pelvisY);}root.updateMatrixWorld(true);return p;}
- return {root,pelvis,joints,lampSocket,lampGrip,headPivot,physical,applyPose,rig};
+ return {root,pelvis,torso,palette,joints,lampSocket,lampGrip,headPivot,physical,applyPose,rig};
 }
