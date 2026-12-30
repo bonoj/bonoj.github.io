@@ -1,7 +1,10 @@
 {
   "schema": 1,
   "id": "L02",
-  "attempt": 1,
-  "role": "visual-only",
-  "check": "Actual visible route-bound deterministic portable fixtures, independent warm/cool native point lights, real local point shadow maps first/both/off, moving footprints, inactive/history/solar/weather compositing, exact V06 and L01d baseline, mobile and internal visual review. No new canonical actors."
+  "attempt": 2,
+  "prior": {
+    "run": 52753134176,
+    "outcome": "Exact V06 and L01d comparator passed; fixture activation failed because a boolean false prevented nullish fallback to admitted route.",
+    "correction": "Use null sentinel for preferred-site route selection."
+  }
 }
