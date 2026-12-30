@@ -132,3 +132,5 @@ Human approved the clean direction and asked to defer terrain shadows until deep
 
 ### 2026-12-30T13:32:37.772Z — L03b qualification
 Human accepted L03a: “Subtle and elegant.” Preserve that indirect-contact treatment. Implemented optional actual sun-shadow-aware atmospheric ray integration rather than hand-authoring shafts or adding a second direct lighting model. Shadowed/unoccluded mist differ across 42.4% of pixels; empty-caster comparison exact. Clear/mist, solar motion, orthographic, shared AO depth and night portable controls pass; V06 exact. Five actual rendered views inspected internally; no broad false terrain bands observed there. [Evidence](evidence/L03b.json) · [run](https://github.com/bonoj/bonoj.github.io/actions/runs/52759871670). Public relay proposal `e526285c9c9d45d9681714fe37c57d0fc4a810d9`; private compute 0.
+
+- Live relay verified: [publisher](https://github.com/bonoj/bonoj.github.io/actions/runs/52760586418) and [independent observer](https://github.com/bonoj/bonoj.github.io/actions/runs/52760600859) passed; all 23 deployed blobs match the exact candidate. L04 ready. No private compute.

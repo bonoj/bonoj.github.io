@@ -1,29 +1,23 @@
 {
   "schema": 1,
   "track": "arbitraria-visual",
-  "sequence": 10,
-  "milestone": "L03b",
-  "status": "qualified-await-live",
-  "question": "Can actual illumination-aware atmospheric effects improve the world without replacing the existing gentle aerial palette or inventing authored shafts?",
-  "compare": "Current L01d/L02 object lighting and L03a ambient contact; same camera/weather/solar and route with atmospheric mode off/on. Prefer actual geometry shadow-driven scattering or sky solar direction. No compulsory effect.",
-  "next": "Execute L03b atmospheric extension only where meaningful: select from pinned native Sky or version-compatible shadow-driven volumetric model using actual light direction/occlusion and weather; compare reversible mode against existing aerial and weather. Preserve L01d stock shadows, L02 point lights, L03a ambient-only direct negative control; no external dependency until source compatibility tested; no authored shafts, no terrain casting, GEO-LIGHT-01 remains deferred. L04 integration/performance after atmospheric proof.",
+  "sequence": 11,
+  "milestone": "L04",
+  "status": "ready",
+  "question": "How can we retain the current lighting, shadows and atmosphere at world scale while eliminating unnecessary geometry submissions?",
+  "compare": "Exact L03b output with native stock solar, independent local emitters, GTAO, atmosphere and V06 fallback; measure frame and shadow-pass submission across matched cameras, light counts and history.",
+  "next": "Measure actual whole vegetation batch cost for dual local shadow emitters and combined render pipeline; use deterministic spatial partition only if measured benefit without visual or geometry receipt regression. Test close/far and shadow map coverage, preserve accepted fidelity. No speculative quality reduction. V07/V08 follow L04. GEO-LIGHT-01 stays deferred.",
   "privateCompute": false,
-  "inFlight": {
-    "id": "L03b",
-    "source": "dc5c1be2983ea79f9535257e22684eb30ac92e28",
-    "workflow": 52759871670,
-    "expectedMaster": "7a239467514d4f2c908306c5b1e31ef03557e67d",
-    "candidate": "e526285c9c9d45d9681714fe37c57d0fc4a810d9"
-  },
+  "inFlight": null,
   "evidence": "evidence/L03b.json",
   "program": "PROGRAM.md",
   "last": {
-    "id": "L03a",
-    "source": "78b576b795490165ff3fbedfc79bb3ebbdda3594",
-    "live": "7a239467514d4f2c908306c5b1e31ef03557e67d",
-    "workflow": 52756935461,
-    "observer": 52757521494,
-    "evidence": "evidence/L03a.json"
+    "id": "L03b",
+    "source": "dc5c1be2983ea79f9535257e22684eb30ac92e28",
+    "live": "e526285c9c9d45d9681714fe37c57d0fc4a810d9",
+    "workflow": 52759871670,
+    "observer": 52760600859,
+    "evidence": "evidence/L03b.json"
   },
   "humanVisualObservation": {
     "date": "2026-12-30",
