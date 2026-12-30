@@ -5,10 +5,10 @@
   "frozenOrigin": "ac8af845ed75a480f573450c2814d3933d0f4144",
   "check": "Same frozen A007; remove index jitter only in V03 via continuous rotated/warped metric color fields and bounded relief; actual cover/elevation/slope/depth. Exact V02 comparison when off; dry terrain detail, settlement and overview, unchanged terrain and water geometry/state, weather + mobile, two captures.",
   "scope": "jit/arbitraria-visual",
-  "attempt": 2,
+  "attempt": 3,
   "prior": {
-    "run": 52720182445,
-    "outcome": "V01 reference PNG hash mismatch with shared shader toggle",
-    "correction": "Separate original and V03 terrain materials; original weather-patched Lambert program unchanged."
+    "run": 52720361060,
+    "outcome": "V01/V02 exact comparator hashes restored; ridge comparison excessive palette delta; inspect compiler errors before quantitative guard",
+    "correction": "Rename GLSL reserved patch token; assert/report browser errors before appearance guard."
   }
 }

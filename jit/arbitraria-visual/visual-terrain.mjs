@@ -28,7 +28,7 @@ export function installTerrainFinish(material,mode){
  vec2 xy=vTerrainMetres.xz;vec2 r=mat2(.819,-.574,.574,.819)*xy;
  vec2 warp=vec2(tf(r*.036+vec2(19.3,27.8)),tf(r*.047+vec2(-7.1,9.6)))-.5;
  vec2 p=r+warp*8.5;
- float broad=tf(p*.065+8.2),patch=tf(mat2(.51,.86,-.86,.51)*p*.37+17.2),grit=tf(p*3.1+24.6),micro=tf(p*18.7+11.4);
+ float broad=tf(p*.065+8.2),patchTone=tf(mat2(.51,.86,-.86,.51)*p*.37+17.2),grit=tf(p*3.1+24.6),micro=tf(p*18.7+11.4);
  float cover=clamp(vTerrainEnv.x,0.,1.),slope=vTerrainEnv.y,wet=max(0.,vTerrainEnv.z);
  float rock=smoothstep(.30,1.27,slope)*(1.-.48*cover);
  float grass=smoothstep(.08,.48,cover)*(1.-.73*rock);
@@ -36,8 +36,8 @@ export function installTerrainFinish(material,mode){
  // Irregular bands follow actual elevation; avoid periodic contour lines.
  float stratum=tf(vec2(p.x*.18+p.y*.10,vTerrainMetres.y*1.85+warp.x*1.7)+vec2(16.,7.));
  float fineMix=mix(grit,mix(grit,stratum,.62),rock);
- float factor=1.+(broad-.5)*.22+(patch-.5)*.18+(fineMix-.5)*.13+(micro-.5)*.065;
- vec3 tint=mix(vec3(1.07,.99,.91),vec3(.90,1.035,.91),grass*(.48+.52*patch));
+ float factor=1.+(broad-.5)*.22+(patchTone-.5)*.18+(fineMix-.5)*.13+(micro-.5)*.065;
+ vec3 tint=mix(vec3(1.07,.99,.91),vec3(.90,1.035,.91),grass*(.48+.52*patchTone));
  tint=mix(tint,vec3(.97,.99,1.025),rock*.57);
  tint=mix(tint,vec3(.88,.95,.96),damp*.30);
  // Retain original elevation/cover/wetness/slope color, minus index-hashed jitter.
