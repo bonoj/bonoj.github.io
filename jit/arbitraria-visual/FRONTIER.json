@@ -1,29 +1,23 @@
 {
   "schema": 1,
   "track": "arbitraria-visual",
-  "sequence": 17,
-  "milestone": "ACT02",
-  "status": "qualified-await-live",
-  "question": "Can actor feet reliably plant on actual terrain while heading, speed, and gait transition continuously along real admitted routes?",
-  "compare": "ACT01 articulated/legacy, actual native hand light/socket, flat straight stance exact; real terrain-derived foot samples and deterministic turn/ping-pong continuity under same route and history. Preserve actual-world visual/lighting authority.",
-  "next": "Execute ACT02 in ACTORS.md: ground-aware stance and swing constraints using actual terrain heights, stable pelvis and joint reach, heading continuity and route reversal handling, speed transitions, deterministic pose replay at different sampling rates. Measure stance sliding, ground penetration, foot reach, turn continuity in real scene; no canonical route/population writes or visual haphazard fixes. ACT03 semantic actions follows.",
+  "sequence": 18,
+  "milestone": "ACT03",
+  "status": "ready",
+  "question": "Can an actor express semantic actions and attach held objects without encoding gameplay meaning in its renderer?",
+  "compare": "ACT02 actual-route terrain gait and attached lights vs semantic action/attachment recipes, deterministic state transitions and actual grounded idle/locomotion; preserve real-world authority.",
+  "next": "Execute ACT03 in ACTORS.md: semantic action/attachment machinery; deterministic action timing and socket contracts, preserve ACT02 grounded gait and native light coupling; use actual world witnesses, distinguish visual projection from canonical simulation. Do not invent canonical jobs or production, no private compute. Follow ACT04 only after next human advancement.",
   "privateCompute": false,
-  "inFlight": {
-    "id": "ACT02",
-    "source": "d08fd2b99d9d2dd000515fc0f86fd2fc3df92501",
-    "workflow": 52793185161,
-    "expectedMaster": "6d9dc576fd36d5fb76358aecd969b1913d42f9de",
-    "candidate": "57e173f5acec93fa830c0982fbbedb37dd28e3ca"
-  },
+  "inFlight": null,
   "evidence": "evidence/ACT02.json",
   "program": "PROGRAM.md",
   "last": {
-    "id": "ACT01",
-    "source": "c782496675eb9b2513bea6b85b32bdedeb2b3d54",
-    "live": "6d9dc576fd36d5fb76358aecd969b1913d42f9de",
-    "workflow": 52790116422,
-    "observer": 52791111401,
-    "evidence": "evidence/ACT01.json"
+    "id": "ACT02",
+    "source": "d08fd2b99d9d2dd000515fc0f86fd2fc3df92501",
+    "live": "57e173f5acec93fa830c0982fbbedb37dd28e3ca",
+    "workflow": 52793185161,
+    "observer": 52794523810,
+    "evidence": "evidence/ACT02.json"
   },
   "humanVisualObservation": {
     "date": "2026-12-30",
@@ -119,8 +113,8 @@
   "actorProgram": "ACTORS.md",
   "actorTrack": {
     "id": "ACT",
-    "status": "ACT02 qualified; live pending",
-    "frontier": "ACT02",
+    "status": "ACT02 verified live; ACT03 ready",
+    "frontier": "ACT03",
     "runtimeChanges": true,
     "canonicalAuthority": false,
     "primaryWitness": "actual frozen public A007 visual laboratory",
