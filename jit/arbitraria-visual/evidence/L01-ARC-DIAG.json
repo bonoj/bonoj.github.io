@@ -1,0 +1,1980 @@
+{
+  "id": "L01-ARC-DIAG",
+  "status": "diagnosed; awaiting human direction, no live changes",
+  "liveComparator": "e526285c9c9d45d9681714fe37c57d0fc4a810d9",
+  "reported": "Rotating dark arc on fronts of lit objects while ground shadows cast behind; especially trees. Investigate before patch.",
+  "cause": {
+    "verified": "Actual donor crown winding is inward (8/8 triangles); woodland dwelling left-handed prisms inward (6/6 surfaces each). Three r160 double-sided materials flip fragment normals but use unflipped shadow receiver vertex normals; native double-sided caster depth samples front surfaces and self-occludes at grazing. Isolated convex crown has no physical self-occlusion on sun-facing surfaces.",
+    "caveat": "Actual Android arc not captured, isolated false darkening reproduced; full tree has legitimate inter-crown occlusion."
+  },
+  "runs": [
+    {
+      "id": 52767396873,
+      "receipt": [
+        {
+          "type": "crown",
+          "minute": 390,
+          "elevation": 6.520614779091017,
+          "direction": [
+            0.9914701993434296,
+            0.11356068938352122,
+            0.06395946873324758
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3808,
+            "bright": 0,
+            "mean": 2.6286806883366034,
+            "max": 6
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3162,
+            "bright": 0,
+            "mean": 2.089292543021036,
+            "max": 6
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 1051,
+            "bright": 0,
+            "mean": 1.5553855959209426,
+            "max": 6
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 301,
+            "mean": 1.0735500318674132,
+            "max": 2.6666666666666665
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 450,
+          "elevation": 19.45143545823646,
+          "direction": [
+            0.9240825479458659,
+            0.3330077459769733,
+            0.18755608681461713
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 4387,
+            "bright": 0,
+            "mean": 5.887571701720883,
+            "max": 13
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 4161,
+            "bright": 0,
+            "mean": 4.2345442957299255,
+            "max": 13
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3742,
+            "bright": 0,
+            "mean": 2.813702995538504,
+            "max": 13
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3156,
+            "mean": 3.074251115360054,
+            "max": 6.666666666666667
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 510,
+          "elevation": 31.99985367920401,
+          "direction": [
+            0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 4243,
+            "bright": 0,
+            "mean": 5.939260675589623,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3752,
+            "bright": 0,
+            "mean": 3.207456978967452,
+            "max": 7.666666666666667
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 1480,
+            "bright": 0,
+            "mean": 1.2897386870618186,
+            "max": 7
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3026,
+            "mean": 4.650414276609111,
+            "max": 11
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 570,
+          "elevation": 43.69901439529558,
+          "direction": [
+            0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3618,
+            "bright": 0,
+            "mean": 5.2163798597835775,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 2059,
+            "bright": 0,
+            "mean": 1.9911408540470228,
+            "max": 5.333333333333333
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 635,
+            "bright": 0,
+            "mean": 0.7734862970044328,
+            "max": 5.333333333333333
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 2977,
+            "mean": 4.443530911408535,
+            "max": 12.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 630,
+          "elevation": 53.59155004404602,
+          "direction": [
+            0.38317433645727217,
+            0.8048062714507583,
+            0.4532816931159443
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3877,
+            "bright": 0,
+            "mean": 6.597004461440417,
+            "max": 14
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3522,
+            "bright": 0,
+            "mean": 3.6915869980879457,
+            "max": 8.666666666666666
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 1539,
+            "bright": 0,
+            "mean": 1.5115997450605783,
+            "max": 8
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3553,
+            "mean": 5.085787125557675,
+            "max": 12
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 690,
+          "elevation": 59.74956056739649,
+          "direction": [
+            0.13071907252116666,
+            0.8638316414614139,
+            0.4865258670299917
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3823,
+            "bright": 0,
+            "mean": 7.2925430210325075,
+            "max": 14.333333333333334
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3619,
+            "bright": 0,
+            "mean": 5.055959209687696,
+            "max": 11.333333333333334
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3361,
+            "bright": 0,
+            "mean": 3.2438495857234115,
+            "max": 9.666666666666666
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3403,
+            "mean": 4.0488209050350505,
+            "max": 11.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 750,
+          "elevation": 59.74956056739649,
+          "direction": [
+            -0.13071907252116666,
+            0.8638316414614139,
+            0.4865258670299917
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3824,
+            "bright": 0,
+            "mean": 7.133652007648185,
+            "max": 14.333333333333334
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3678,
+            "bright": 0,
+            "mean": 5.523199490121118,
+            "max": 11.333333333333334
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3515,
+            "bright": 0,
+            "mean": 4.064563416188642,
+            "max": 9.666666666666666
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 2993,
+            "mean": 3.069088591459537,
+            "max": 11.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 810,
+          "elevation": 53.59155004404602,
+          "direction": [
+            -0.38317433645727217,
+            0.8048062714507583,
+            0.4532816931159443
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3868,
+            "bright": 0,
+            "mean": 6.044359464627131,
+            "max": 13.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3715,
+            "bright": 0,
+            "mean": 4.688718929254362,
+            "max": 8.666666666666666
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3239,
+            "bright": 0,
+            "mean": 3.479732313575494,
+            "max": 8.333333333333334
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 2492,
+            "mean": 2.5647546207775878,
+            "max": 11.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 870,
+          "elevation": 43.69901439529558,
+          "direction": [
+            -0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3766,
+            "bright": 0,
+            "mean": 3.963862332695995,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3375,
+            "bright": 0,
+            "mean": 2.8567877629062566,
+            "max": 8.333333333333334
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 2997,
+            "bright": 0,
+            "mean": 2.1696622052262438,
+            "max": 8.333333333333334
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 817,
+            "mean": 1.794582536647554,
+            "max": 12.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 930,
+          "elevation": 31.99985367920401,
+          "direction": [
+            -0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 670,
+            "bright": 0,
+            "mean": 1.0854047163798608,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 590,
+            "bright": 0,
+            "mean": 0.5321861057998726,
+            "max": 7.333333333333333
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 103,
+            "bright": 0,
+            "mean": 0.14684512428298274,
+            "max": 7
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 634,
+            "mean": 0.9393244104525178,
+            "max": 10.333333333333334
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 990,
+          "elevation": 19.45143545823646,
+          "direction": [
+            -0.9240825479458659,
+            0.3330077459769733,
+            0.18755608681461713
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 683,
+            "bright": 0,
+            "mean": 0.9769279796048465,
+            "max": 10
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 652,
+            "bright": 0,
+            "mean": 0.6699808795411096,
+            "max": 7.333333333333333
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 582,
+            "bright": 0,
+            "mean": 0.41185468451242657,
+            "max": 5.333333333333333
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 620,
+            "mean": 0.5650732950924158,
+            "max": 6.333333333333333
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 1050,
+          "elevation": 6.520614779091017,
+          "direction": [
+            -0.9914701993434296,
+            0.11356068938352122,
+            0.06395946873324758
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 570,
+            "bright": 0,
+            "mean": 0.3947737412364549,
+            "max": 4
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 478,
+            "bright": 0,
+            "mean": 0.3105162523900564,
+            "max": 3.3333333333333335
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 141,
+            "bright": 0,
+            "mean": 0.2319949012109624,
+            "max": 2.3333333333333335
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 54,
+            "mean": 0.16277884002549392,
+            "max": 2.6666666666666665
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "tree",
+          "minute": 450,
+          "elevation": 19.45143545823646,
+          "direction": [
+            0.9240825479458659,
+            0.3330077459769733,
+            0.18755608681461713
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 13573,
+            "bright": 0,
+            "mean": 8.02570526530179,
+            "max": 29.333333333333332
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 13121,
+            "bright": 0,
+            "mean": 6.997820551990996,
+            "max": 29.333333333333332
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 11784,
+            "bright": 0,
+            "mean": 5.9813626642224085,
+            "max": 29.333333333333332
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 6504,
+            "mean": 2.0534270292290318,
+            "max": 10.333333333333334
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 570,
+          "elevation": 43.69901439529558,
+          "direction": [
+            0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 10627,
+            "bright": 0,
+            "mean": 6.759344128730096,
+            "max": 44
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 7693,
+            "bright": 0,
+            "mean": 4.693369996944526,
+            "max": 44
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 5263,
+            "bright": 0,
+            "mean": 3.8274366025053053,
+            "max": 44
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 6397,
+            "mean": 2.9367960077401154,
+            "max": 19.333333333333332
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 690,
+          "elevation": 59.74956056739649,
+          "direction": [
+            0.13071907252116666,
+            0.8638316414614139,
+            0.4865258670299917
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 11247,
+            "bright": 0,
+            "mean": 8.206884611467544,
+            "max": 39.333333333333336
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 10561,
+            "bright": 0,
+            "mean": 6.790569304409759,
+            "max": 39
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 9623,
+            "bright": 0,
+            "mean": 5.543252877075061,
+            "max": 38.333333333333336
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 5,
+            "bright": 6919,
+            "mean": 2.6730420613097,
+            "max": 21.666666666666668
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 810,
+          "elevation": 53.59155004404602,
+          "direction": [
+            -0.38317433645727217,
+            0.8048062714507583,
+            0.4532816931159443
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 11000,
+            "bright": 0,
+            "mean": 7.349037580201794,
+            "max": 36.666666666666664
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 10755,
+            "bright": 0,
+            "mean": 6.7416641205827395,
+            "max": 36.666666666666664
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 10173,
+            "bright": 0,
+            "mean": 6.105896730828174,
+            "max": 36.666666666666664
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 4102,
+            "mean": 1.252021590793362,
+            "max": 13.333333333333334
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 930,
+          "elevation": 31.99985367920401,
+          "direction": [
+            -0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 2459,
+            "bright": 0,
+            "mean": 1.7791221101945298,
+            "max": 33
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 2449,
+            "bright": 0,
+            "mean": 1.6843874121601072,
+            "max": 33
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 2093,
+            "bright": 0,
+            "mean": 1.570017313372045,
+            "max": 33
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 455,
+            "mean": 0.20947143293614412,
+            "max": 14.333333333333334
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 1050,
+          "elevation": 6.520614779091017,
+          "direction": [
+            -0.9914701993434296,
+            0.11356068938352122,
+            0.06395946873324758
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 1388,
+            "bright": 0,
+            "mean": 0.5508911294429246,
+            "max": 9.333333333333334
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 1327,
+            "bright": 0,
+            "mean": 0.5406253182605227,
+            "max": 9.333333333333334
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 1224,
+            "bright": 0,
+            "mean": 0.5147978409206616,
+            "max": 9.333333333333334
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 42,
+            "mean": 0.03613402586821472,
+            "max": 3.3333333333333335
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        }
+      ]
+    },
+    {
+      "id": 52767672587,
+      "receipt": [
+        {
+          "type": "crown",
+          "minute": 450,
+          "elevation": 19.45143545823646,
+          "direction": [
+            0.9240825479458659,
+            0.3330077459769733,
+            0.18755608681461713
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 4387,
+            "bright": 0,
+            "mean": 5.887571701720883,
+            "max": 13
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 4161,
+            "bright": 0,
+            "mean": 4.2345442957299255,
+            "max": 13
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3742,
+            "bright": 0,
+            "mean": 2.813702995538504,
+            "max": 13
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 77,
+            "bright": 0,
+            "mean": 0.07476099426386236,
+            "max": 9.666666666666666
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3156,
+            "mean": 3.074251115360054,
+            "max": 6.666666666666667
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 510,
+          "elevation": 31.99985367920401,
+          "direction": [
+            0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 4243,
+            "bright": 0,
+            "mean": 5.939260675589623,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3752,
+            "bright": 0,
+            "mean": 3.207456978967452,
+            "max": 7.666666666666667
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 1480,
+            "bright": 0,
+            "mean": 1.2897386870618186,
+            "max": 7
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 13,
+            "bright": 0,
+            "mean": 0.028744423199490166,
+            "max": 7
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3026,
+            "mean": 4.650414276609111,
+            "max": 11
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 570,
+          "elevation": 43.69901439529558,
+          "direction": [
+            0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3618,
+            "bright": 0,
+            "mean": 5.2163798597835775,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 2059,
+            "bright": 0,
+            "mean": 1.9911408540470228,
+            "max": 5.333333333333333
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 635,
+            "bright": 0,
+            "mean": 0.7734862970044328,
+            "max": 5.333333333333333
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 1,
+            "bright": 0,
+            "mean": 0.03843212237093683,
+            "max": 2.3333333333333335
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 2977,
+            "mean": 4.443530911408535,
+            "max": 12.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 690,
+          "elevation": 59.74956056739649,
+          "direction": [
+            0.13071907252116666,
+            0.8638316414614139,
+            0.4865258670299917
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3823,
+            "bright": 0,
+            "mean": 7.2925430210325075,
+            "max": 14.333333333333334
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3619,
+            "bright": 0,
+            "mean": 5.055959209687696,
+            "max": 11.333333333333334
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3361,
+            "bright": 0,
+            "mean": 3.2438495857234115,
+            "max": 9.666666666666666
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 25,
+            "bright": 0,
+            "mean": 0.019311663479923514,
+            "max": 7.333333333333333
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3403,
+            "mean": 4.0488209050350505,
+            "max": 11.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 810,
+          "elevation": 53.59155004404602,
+          "direction": [
+            -0.38317433645727217,
+            0.8048062714507583,
+            0.4532816931159443
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3868,
+            "bright": 0,
+            "mean": 6.044359464627131,
+            "max": 13.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3715,
+            "bright": 0,
+            "mean": 4.688718929254362,
+            "max": 8.666666666666666
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3239,
+            "bright": 0,
+            "mean": 3.479732313575494,
+            "max": 8.333333333333334
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 29,
+            "bright": 0,
+            "mean": 0.040025493945188,
+            "max": 6.333333333333333
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 2492,
+            "mean": 2.5647546207775878,
+            "max": 11.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 930,
+          "elevation": 31.99985367920401,
+          "direction": [
+            -0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 670,
+            "bright": 0,
+            "mean": 1.0854047163798608,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 590,
+            "bright": 0,
+            "mean": 0.5321861057998726,
+            "max": 7.333333333333333
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 103,
+            "bright": 0,
+            "mean": 0.14684512428298274,
+            "max": 7
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 32,
+            "bright": 0,
+            "mean": 0.028362014021669855,
+            "max": 5.333333333333333
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 634,
+            "mean": 0.9393244104525178,
+            "max": 10.333333333333334
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "ground": true,
+          "darkGround": 0,
+          "brightGround": 0
+        },
+        {
+          "type": "tree",
+          "minute": 450,
+          "elevation": 19.45143545823646,
+          "direction": [
+            0.9240825479458659,
+            0.3330077459769733,
+            0.18755608681461713
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 13573,
+            "bright": 0,
+            "mean": 8.02570526530179,
+            "max": 29.333333333333332
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 13121,
+            "bright": 0,
+            "mean": 6.997820551990996,
+            "max": 29.333333333333332
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 11784,
+            "bright": 0,
+            "mean": 5.9813626642224085,
+            "max": 29.333333333333332
+          },
+          "backFace": {
+            "inside": 16365,
+            "dark": 5799,
+            "bright": 0,
+            "mean": 4.1128424483145025,
+            "max": 29.333333333333332
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 6504,
+            "mean": 2.0534270292290318,
+            "max": 10.333333333333334
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 570,
+          "elevation": 43.69901439529558,
+          "direction": [
+            0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 10627,
+            "bright": 0,
+            "mean": 6.759344128730096,
+            "max": 44
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 7693,
+            "bright": 0,
+            "mean": 4.693369996944526,
+            "max": 44
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 5263,
+            "bright": 0,
+            "mean": 3.8274366025053053,
+            "max": 44
+          },
+          "backFace": {
+            "inside": 16365,
+            "dark": 3032,
+            "bright": 0,
+            "mean": 2.53231489968428,
+            "max": 38
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 6397,
+            "mean": 2.9367960077401154,
+            "max": 19.333333333333332
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 690,
+          "elevation": 59.74956056739649,
+          "direction": [
+            0.13071907252116666,
+            0.8638316414614139,
+            0.4865258670299917
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 11247,
+            "bright": 0,
+            "mean": 8.206884611467544,
+            "max": 39.333333333333336
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 10561,
+            "bright": 0,
+            "mean": 6.790569304409759,
+            "max": 39
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 9623,
+            "bright": 0,
+            "mean": 5.543252877075061,
+            "max": 38.333333333333336
+          },
+          "backFace": {
+            "inside": 16365,
+            "dark": 3869,
+            "bright": 0,
+            "mean": 3.117710561156939,
+            "max": 33.666666666666664
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 5,
+            "bright": 6919,
+            "mean": 2.6730420613097,
+            "max": 21.666666666666668
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 930,
+          "elevation": 31.99985367920401,
+          "direction": [
+            -0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 2459,
+            "bright": 0,
+            "mean": 1.7791221101945298,
+            "max": 33
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 2449,
+            "bright": 0,
+            "mean": 1.6843874121601072,
+            "max": 33
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 2093,
+            "bright": 0,
+            "mean": 1.570017313372045,
+            "max": 33
+          },
+          "backFace": {
+            "inside": 16365,
+            "dark": 1580,
+            "bright": 0,
+            "mean": 1.3987982482941304,
+            "max": 33
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 455,
+            "mean": 0.20947143293614412,
+            "max": 14.333333333333334
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "ground": true,
+          "darkGround": 0,
+          "brightGround": 0
+        }
+      ]
+    },
+    {
+      "id": 52767877272,
+      "receipt": [
+        {
+          "type": "crown",
+          "minute": 450,
+          "elevation": 19.45143545823646,
+          "direction": [
+            0.9240825479458659,
+            0.3330077459769733,
+            0.18755608681461713
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 4387,
+            "bright": 0,
+            "mean": 5.887571701720883,
+            "max": 13
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 4161,
+            "bright": 0,
+            "mean": 4.2345442957299255,
+            "max": 13
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3742,
+            "bright": 0,
+            "mean": 2.813702995538504,
+            "max": 13
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 77,
+            "bright": 0,
+            "mean": 0.07476099426386236,
+            "max": 9.666666666666666
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3156,
+            "mean": 3.074251115360054,
+            "max": 6.666666666666667
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 510,
+          "elevation": 31.99985367920401,
+          "direction": [
+            0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 4243,
+            "bright": 0,
+            "mean": 5.939260675589623,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3752,
+            "bright": 0,
+            "mean": 3.207456978967452,
+            "max": 7.666666666666667
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 1480,
+            "bright": 0,
+            "mean": 1.2897386870618186,
+            "max": 7
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 13,
+            "bright": 0,
+            "mean": 0.028744423199490166,
+            "max": 7
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3026,
+            "mean": 4.650414276609111,
+            "max": 11
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 570,
+          "elevation": 43.69901439529558,
+          "direction": [
+            0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3618,
+            "bright": 0,
+            "mean": 5.2163798597835775,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 2059,
+            "bright": 0,
+            "mean": 1.9911408540470228,
+            "max": 5.333333333333333
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 635,
+            "bright": 0,
+            "mean": 0.7734862970044328,
+            "max": 5.333333333333333
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 1,
+            "bright": 0,
+            "mean": 0.03843212237093683,
+            "max": 2.3333333333333335
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 2977,
+            "mean": 4.443530911408535,
+            "max": 12.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 690,
+          "elevation": 59.74956056739649,
+          "direction": [
+            0.13071907252116666,
+            0.8638316414614139,
+            0.4865258670299917
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3823,
+            "bright": 0,
+            "mean": 7.2925430210325075,
+            "max": 14.333333333333334
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3619,
+            "bright": 0,
+            "mean": 5.055959209687696,
+            "max": 11.333333333333334
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3361,
+            "bright": 0,
+            "mean": 3.2438495857234115,
+            "max": 9.666666666666666
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 25,
+            "bright": 0,
+            "mean": 0.019311663479923514,
+            "max": 7.333333333333333
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 3403,
+            "mean": 4.0488209050350505,
+            "max": 11.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 810,
+          "elevation": 53.59155004404602,
+          "direction": [
+            -0.38317433645727217,
+            0.8048062714507583,
+            0.4532816931159443
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 3868,
+            "bright": 0,
+            "mean": 6.044359464627131,
+            "max": 13.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 3715,
+            "bright": 0,
+            "mean": 4.688718929254362,
+            "max": 8.666666666666666
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 3239,
+            "bright": 0,
+            "mean": 3.479732313575494,
+            "max": 8.333333333333334
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 29,
+            "bright": 0,
+            "mean": 0.040025493945188,
+            "max": 6.333333333333333
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 2492,
+            "mean": 2.5647546207775878,
+            "max": 11.666666666666666
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "minute": 930,
+          "elevation": 31.99985367920401,
+          "direction": [
+            -0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 5230,
+            "dark": 670,
+            "bright": 0,
+            "mean": 1.0854047163798608,
+            "max": 12.666666666666666
+          },
+          "zeroBias": {
+            "inside": 5230,
+            "dark": 590,
+            "bright": 0,
+            "mean": 0.5321861057998726,
+            "max": 7.333333333333333
+          },
+          "winding": {
+            "inside": 5230,
+            "dark": 103,
+            "bright": 0,
+            "mean": 0.14684512428298274,
+            "max": 7
+          },
+          "backFace": {
+            "inside": 5230,
+            "dark": 32,
+            "bright": 0,
+            "mean": 0.028362014021669855,
+            "max": 5.333333333333333
+          },
+          "windingOff": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 634,
+            "mean": 0.9393244104525178,
+            "max": 10.333333333333334
+          },
+          "radius": 368.63383091371793,
+          "texel": 0.17999698775083883
+        },
+        {
+          "type": "crown",
+          "ground": true,
+          "darkGround": 1426,
+          "brightGround": 0
+        },
+        {
+          "type": "tree",
+          "minute": 450,
+          "elevation": 19.45143545823646,
+          "direction": [
+            0.9240825479458659,
+            0.3330077459769733,
+            0.18755608681461713
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 13573,
+            "bright": 0,
+            "mean": 8.02570526530179,
+            "max": 29.333333333333332
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 13121,
+            "bright": 0,
+            "mean": 6.997820551990996,
+            "max": 29.333333333333332
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 11784,
+            "bright": 0,
+            "mean": 5.9813626642224085,
+            "max": 29.333333333333332
+          },
+          "backFace": {
+            "inside": 16365,
+            "dark": 5799,
+            "bright": 0,
+            "mean": 4.1128424483145025,
+            "max": 29.333333333333332
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 6504,
+            "mean": 2.0534270292290318,
+            "max": 10.333333333333334
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 570,
+          "elevation": 43.69901439529558,
+          "direction": [
+            0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 10627,
+            "bright": 0,
+            "mean": 6.759344128730096,
+            "max": 44
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 7693,
+            "bright": 0,
+            "mean": 4.693369996944526,
+            "max": 44
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 5263,
+            "bright": 0,
+            "mean": 3.8274366025053053,
+            "max": 44
+          },
+          "backFace": {
+            "inside": 16365,
+            "dark": 3032,
+            "bright": 0,
+            "mean": 2.53231489968428,
+            "max": 38
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 6397,
+            "mean": 2.9367960077401154,
+            "max": 19.333333333333332
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 690,
+          "elevation": 59.74956056739649,
+          "direction": [
+            0.13071907252116666,
+            0.8638316414614139,
+            0.4865258670299917
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 11247,
+            "bright": 0,
+            "mean": 8.206884611467544,
+            "max": 39.333333333333336
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 10561,
+            "bright": 0,
+            "mean": 6.790569304409759,
+            "max": 39
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 9623,
+            "bright": 0,
+            "mean": 5.543252877075061,
+            "max": 38.333333333333336
+          },
+          "backFace": {
+            "inside": 16365,
+            "dark": 3869,
+            "bright": 0,
+            "mean": 3.117710561156939,
+            "max": 33.666666666666664
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 5,
+            "bright": 6919,
+            "mean": 2.6730420613097,
+            "max": 21.666666666666668
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "minute": 930,
+          "elevation": 31.99985367920401,
+          "direction": [
+            -0.7937947221519056,
+            0.5299170985035032,
+            0.29845905547898455
+          ],
+          "original": {
+            "inside": 16365,
+            "dark": 2459,
+            "bright": 0,
+            "mean": 1.7791221101945298,
+            "max": 33
+          },
+          "zeroBias": {
+            "inside": 16365,
+            "dark": 2449,
+            "bright": 0,
+            "mean": 1.6843874121601072,
+            "max": 33
+          },
+          "winding": {
+            "inside": 16365,
+            "dark": 2093,
+            "bright": 0,
+            "mean": 1.570017313372045,
+            "max": 33
+          },
+          "backFace": {
+            "inside": 16365,
+            "dark": 1580,
+            "bright": 0,
+            "mean": 1.3987982482941304,
+            "max": 33
+          },
+          "windingOff": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          },
+          "windingEffect": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 455,
+            "mean": 0.20947143293614412,
+            "max": 14.333333333333334
+          },
+          "radius": 368.64681754224665,
+          "texel": 0.18000332887805012
+        },
+        {
+          "type": "tree",
+          "ground": true,
+          "darkGround": 2904,
+          "brightGround": 0
+        }
+      ]
+    }
+  ],
+  "modelVisualReview": "Inspected real paired crown/tree renders; original exhibits unintended darkening and fine bands, corrected winding reduces it; corrected winding plus back-face shadow comparison nearly equals receiver-off on convex crown. Ground casting positive controls inspected: dark footprint retained; zero brightened pixels. Software renderer, not physical Android.",
+  "proposal": "Use render-only topology/handedness semantics for closed primitives (crowns, prism volumes), orient normals outward; use native back-face shadow maps on closed volumes and retain appropriate double-sided policy for nonclosed/open surfaces. Do not globally flip batches or disable reception, do not modify canonical geometry. Test construction and plant rendering, actual scene and solar sweep, both local emitters, previous exact baselines and real ground cast controls; hold before changes.",
+  "privateCompute": 0
+}
