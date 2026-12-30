@@ -3,13 +3,19 @@
   "track": "arbitraria-visual",
   "sequence": 12,
   "milestone": "L04",
-  "status": "ready",
+  "status": "qualified-await-live",
   "question": "How can we retain the current lighting, shadows and atmosphere at world scale while eliminating unnecessary geometry submissions?",
   "compare": "Exact L03b output with native stock solar, independent local emitters, GTAO, atmosphere and V06 fallback; measure frame and shadow-pass submission across matched cameras, light counts and history.",
   "next": "Measure actual whole vegetation batch cost for dual local shadow emitters and combined render pipeline; use deterministic spatial partition only if measured benefit without visual or geometry receipt regression. Test close/far and shadow map coverage, preserve accepted fidelity. No speculative quality reduction. V07/V08 follow L04. GEO-LIGHT-01 stays deferred.",
   "privateCompute": false,
-  "inFlight": null,
-  "evidence": "evidence/L01e.json",
+  "inFlight": {
+    "id": "L04",
+    "source": "3055069cf385e27d022ec17cd954064257efc7b4",
+    "workflow": 52770726566,
+    "expectedMaster": "a96e761f8fdb4de1849ce5f281efb4bb4afd44c6",
+    "candidate": "a7d019d3971bd30255ae356a4ed84accb820fa4c"
+  },
+  "evidence": "evidence/L04.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "L01e",
@@ -67,11 +73,15 @@
   },
   "shadowArcDiagnostic": {
     "id": "L01-ARC-DIAG",
-    "status": "L01e live, browser-qualified; Android human comparison pending",
+    "status": "Human verified on Android: Solved.",
     "evidence": "evidence/L01-ARC-DIAG.json",
     "recommendation": "Topology-aware render-only outward normals plus native back-face shadows for closed geometry, preserve open surfaces; confirm across actual world before relaying.",
     "correction": "evidence/L01e.json",
     "live": "a96e761f8fdb4de1849ce5f281efb4bb4afd44c6",
-    "humanRegression": "Dynamic lighting, Inspect grove, pause around 09:30, toggle Topology corrected/legacy. Confirm cast shadows remain behind trees and eaves/roof skins still cast with Shadows on/off; optional night portable lamps. Leave corrected on."
+    "humanRegression": "Dynamic lighting, Inspect grove, pause around 09:30, toggle Topology corrected/legacy. Confirm cast shadows remain behind trees and eaves/roof skins still cast with Shadows on/off; optional night portable lamps. Leave corrected on.",
+    "humanAcceptance": {
+      "date": "2026-12-30",
+      "observed": "Solved. Quite a team we make. Onwards!"
+    }
   }
 }
