@@ -27,20 +27,25 @@ jobs:
           elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="shadow-topology-qualification"?0:1)'; then
             node jit/arbitraria-visual/tests/shadow-topology-qualification.mjs
             node jit/arbitraria-visual/tests/visual-browser.mjs
+            node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
           elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="performance-qualification"?0:1)'; then
             node jit/arbitraria-visual/tests/visual-performance.mjs
             node jit/arbitraria-visual/tests/visual-browser.mjs
+            node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
           elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="profile-qualification"?0:1)'; then
             node jit/arbitraria-visual/tests/visual-profile.mjs
             node jit/arbitraria-visual/tests/visual-browser.mjs
+            node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
           elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="portable-qualification"?0:1)'; then
             node jit/arbitraria-visual/tests/visual-portable.mjs
             node jit/arbitraria-visual/tests/visual-profile.mjs
             node jit/arbitraria-visual/tests/visual-browser.mjs
+            node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
           elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="tree-shadow-diagnostic"?0:1)'; then
             node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
           else
             node jit/arbitraria-visual/tests/visual-browser.mjs
+            node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
           fi
       - uses: actions/upload-artifact@v4
         if: always()

@@ -1,0 +1,574 @@
+{
+  "id": "LOCAL-TREE-DIAG",
+  "status": "actual world positive control verified; no runtime changes",
+  "humanObservation": "When portables enabled in independent witness, trees behind yellow lantern seemed not to cast; human does not prefer discardable witness for regression.",
+  "liveComparator": "08ed0987f82194aa3eba07611b40ee4ee86621e1",
+  "primary": {
+    "run": 52780054494,
+    "job": 163366358669,
+    "proof": {
+      "status": "observed",
+      "primary": "actual frozen Arbitraria scene; ground receiver only, true plant caster on/off and isolated native lamp",
+      "geometry": {
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
+      },
+      "pairs": [
+        {
+          "which": "amber",
+          "target": {
+            "cycle": 0.1875,
+            "tree": {
+              "x": 18.13873546666902,
+              "y": 6.90994521656725,
+              "z": -134.2358190715862,
+              "h": 5.738287941026103,
+              "cell": 3751,
+              "guild": 0
+            },
+            "lamp": [
+              16.56,
+              8.054769526756441,
+              -130.06720102385214
+            ],
+            "distance": 4.457553376193364,
+            "score": 0.056152701353933576
+          },
+          "points": {
+            "lights": [
+              {
+                "color": "ffa34d",
+                "pos": [
+                  16.56,
+                  8.054769526756441,
+                  -130.06720102385214
+                ],
+                "intensity": 62,
+                "range": 19
+              },
+              {
+                "color": "75d6e5",
+                "pos": [
+                  16.432090506299172,
+                  7.97628795583594,
+                  -124.56
+                ],
+                "intensity": 0,
+                "range": 17
+              }
+            ],
+            "plantMeshes": 291,
+            "visiblePlantCasters": 148
+          },
+          "onMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 76,
+              "triangles": 266296
+            }
+          },
+          "offMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 12,
+              "triangles": 1440
+            }
+          },
+          "groundOnly": {
+            "dark": 4477,
+            "bright": 0,
+            "mean": 0.2110321051497521,
+            "max": 31
+          },
+          "visibleGround": {
+            "dark": 6150,
+            "bright": 0,
+            "mean": 0.3224197371256196,
+            "max": 42
+          },
+          "cutMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 76,
+              "triangles": 266296
+            }
+          }
+        },
+        {
+          "which": "cyan",
+          "target": {
+            "cycle": 0.3125,
+            "tree": {
+              "x": 28.616022866828374,
+              "y": 12.678182673277334,
+              "z": -82.22230031253358,
+              "h": 7.763111332492696,
+              "cell": 5404,
+              "guild": 1
+            },
+            "lamp": [
+              28.56,
+              13.317031418730252,
+              -86.71728280315324
+            ],
+            "distance": 4.495331595398166,
+            "score": 0.11745621823860475
+          },
+          "points": {
+            "lights": [
+              {
+                "color": "ffa34d",
+                "pos": [
+                  28.56,
+                  12.736754103297535,
+                  -93.19054333958775
+                ],
+                "intensity": 0,
+                "range": 19
+              },
+              {
+                "color": "75d6e5",
+                "pos": [
+                  28.56,
+                  13.317031418730252,
+                  -86.71728280315324
+                ],
+                "intensity": 46,
+                "range": 17
+              }
+            ],
+            "plantMeshes": 291,
+            "visiblePlantCasters": 148
+          },
+          "onMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 74,
+              "triangles": 286048
+            }
+          },
+          "offMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 12,
+              "triangles": 1440
+            }
+          },
+          "groundOnly": {
+            "dark": 236,
+            "bright": 0,
+            "mean": 0.011958629605688343,
+            "max": 9.666666666666666
+          },
+          "visibleGround": {
+            "dark": 4287,
+            "bright": 0,
+            "mean": 0.18178194354665428,
+            "max": 28
+          },
+          "cutMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 74,
+              "triangles": 286048
+            }
+          }
+        }
+      ],
+      "witnesses": [],
+      "notes": "The independent courtyard is a portability specimen only, not the authoritative visual regression. Software renderer, not Android."
+    },
+    "review": "Actual overhead natural view and receiver-only cutaway inspected. Both native points produce directional ground footprints (6,150 amber, 4,287 cyan dark pixels) with no brightening; cutaway retained exact caster draw totals. Initial cyan natural camera was blocked by crowns, corrected overhead yields 236 visible dark ground pixels and actual ground-cutaway positive evidence."
+  },
+  "secondary": {
+    "run": 52779604555,
+    "job": 163364823646,
+    "proof": {
+      "status": "observed",
+      "primary": "actual frozen Arbitraria scene; ground receiver only, true plant caster on/off and isolated native lamp",
+      "geometry": {
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
+      },
+      "pairs": [
+        {
+          "which": "amber",
+          "target": {
+            "cycle": 0.1875,
+            "tree": {
+              "x": 18.13873546666902,
+              "y": 6.90994521656725,
+              "z": -134.2358190715862,
+              "h": 5.738287941026103,
+              "cell": 3751,
+              "guild": 0
+            },
+            "lamp": [
+              16.56,
+              8.054769526756441,
+              -130.06720102385214
+            ],
+            "distance": 4.457553376193364,
+            "score": 0.056152701353933576
+          },
+          "points": {
+            "lights": [
+              {
+                "color": "ffa34d",
+                "pos": [
+                  16.56,
+                  8.054769526756441,
+                  -130.06720102385214
+                ],
+                "intensity": 62,
+                "range": 19
+              },
+              {
+                "color": "75d6e5",
+                "pos": [
+                  16.432090506299172,
+                  7.97628795583594,
+                  -124.56
+                ],
+                "intensity": 0,
+                "range": 17
+              }
+            ],
+            "plantMeshes": 291,
+            "visiblePlantCasters": 148
+          },
+          "onMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 76,
+              "triangles": 266296
+            }
+          },
+          "offMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 12,
+              "triangles": 1440
+            }
+          },
+          "groundOnly": {
+            "dark": 104,
+            "bright": 0,
+            "mean": 0.003537312360841775,
+            "max": 6.666666666666667
+          }
+        },
+        {
+          "which": "cyan",
+          "target": {
+            "cycle": 0.3125,
+            "tree": {
+              "x": 28.616022866828374,
+              "y": 12.678182673277334,
+              "z": -82.22230031253358,
+              "h": 7.763111332492696,
+              "cell": 5404,
+              "guild": 1
+            },
+            "lamp": [
+              28.56,
+              13.317031418730252,
+              -86.71728280315324
+            ],
+            "distance": 4.495331595398166,
+            "score": 0.11745621823860475
+          },
+          "points": {
+            "lights": [
+              {
+                "color": "ffa34d",
+                "pos": [
+                  28.56,
+                  12.736754103297535,
+                  -93.19054333958775
+                ],
+                "intensity": 0,
+                "range": 19
+              },
+              {
+                "color": "75d6e5",
+                "pos": [
+                  28.56,
+                  13.317031418730252,
+                  -86.71728280315324
+                ],
+                "intensity": 46,
+                "range": 17
+              }
+            ],
+            "plantMeshes": 291,
+            "visiblePlantCasters": 148
+          },
+          "onMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 74,
+              "triangles": 286048
+            }
+          },
+          "offMap": {
+            "faceSize": 512,
+            "width": 2048,
+            "height": 1024,
+            "draws": {
+              "draws": 12,
+              "triangles": 1440
+            }
+          },
+          "groundOnly": {
+            "dark": 0,
+            "bright": 0,
+            "mean": 0,
+            "max": 0
+          }
+        }
+      ],
+      "witnesses": [
+        {
+          "which": "amber",
+          "points": {
+            "lights": [
+              {
+                "color": "ffa34d",
+                "pos": [
+                  -1.7300000000000015,
+                  1.09,
+                  1.44
+                ],
+                "range": 19,
+                "intensity": 62
+              },
+              {
+                "color": "75d6e5",
+                "pos": [
+                  3.550000000000003,
+                  1.09,
+                  1.44
+                ],
+                "range": 17,
+                "intensity": 0
+              }
+            ]
+          },
+          "onMap": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 84,
+                "triangles": 4146
+              }
+            }
+          },
+          "offMap": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 64,
+                "triangles": 1914
+              }
+            }
+          },
+          "groundOnly": {
+            "dark": 1306,
+            "bright": 0,
+            "mean": 0.05429443572300938,
+            "max": 26
+          },
+          "geometry": {
+            "pieces": 27,
+            "plantCount": 21,
+            "plantVertices": 2268,
+            "plantTriangles": 756,
+            "terrainTriangles": 1800,
+            "packageVersion": "1.0.0"
+          }
+        },
+        {
+          "which": "cyan",
+          "points": {
+            "lights": [
+              {
+                "color": "ffa34d",
+                "pos": [
+                  -1.7300000000000015,
+                  1.09,
+                  1.44
+                ],
+                "range": 19,
+                "intensity": 0
+              },
+              {
+                "color": "75d6e5",
+                "pos": [
+                  3.550000000000003,
+                  1.09,
+                  1.44
+                ],
+                "range": 17,
+                "intensity": 46
+              }
+            ]
+          },
+          "onMap": {
+            "cyan": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 80,
+                "triangles": 3906
+              }
+            }
+          },
+          "offMap": {
+            "cyan": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 62,
+                "triangles": 1890
+              }
+            }
+          },
+          "groundOnly": {
+            "dark": 883,
+            "bright": 0,
+            "mean": 0.03767312053026274,
+            "max": 19.666666666666668
+          },
+          "geometry": {
+            "pieces": 27,
+            "plantCount": 21,
+            "plantVertices": 2268,
+            "plantTriangles": 756,
+            "terrainTriangles": 1800,
+            "packageVersion": "1.0.0"
+          }
+        },
+        {
+          "which": "both",
+          "points": {
+            "lights": [
+              {
+                "color": "ffa34d",
+                "pos": [
+                  -1.7300000000000015,
+                  1.09,
+                  1.44
+                ],
+                "range": 19,
+                "intensity": 62
+              },
+              {
+                "color": "75d6e5",
+                "pos": [
+                  3.550000000000003,
+                  1.09,
+                  1.44
+                ],
+                "range": 17,
+                "intensity": 46
+              }
+            ]
+          },
+          "onMap": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 84,
+                "triangles": 4146
+              }
+            },
+            "cyan": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 80,
+                "triangles": 3906
+              }
+            }
+          },
+          "offMap": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 64,
+                "triangles": 1914
+              }
+            },
+            "cyan": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 62,
+                "triangles": 1890
+              }
+            }
+          },
+          "groundOnly": {
+            "dark": 2204,
+            "bright": 0,
+            "mean": 0.08770626199197436,
+            "max": 26
+          },
+          "geometry": {
+            "pieces": 27,
+            "plantCount": 21,
+            "plantVertices": 2268,
+            "plantTriangles": 756,
+            "terrainTriangles": 1800,
+            "packageVersion": "1.0.0"
+          }
+        }
+      ],
+      "notes": "The independent courtyard is a portability specimen only, not the authoritative visual regression. Software renderer, not Android."
+    },
+    "review": "Independent witness at midnight isolated amber, cyan, both: 1,306, 883, 2,204 dark pixels respectively; no all-tree casting failure. Actual user's exact pose/solar condition not captured; ordinary day lighting and occlusion can mask local footprints."
+  },
+  "decision": "Make real Arbitraria ground/tree/emitter positive control part of regular visual qualification; package witness remains portability-only. Do not patch runtime absent concrete repro of missing native visibility.",
+  "privateCompute": 0
+}
