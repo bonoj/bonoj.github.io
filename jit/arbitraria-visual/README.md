@@ -1,6 +1,6 @@
 # Arbitraria Visual
 
-Public-only, independently advanced rendering and material laboratory. Cold entry: **Arbitraria Visual** — `bonoj/bonoj.github.io` branch `execution/arbitraria-visual`, folder `jit/arbitraria-visual`. Read this file, FRONTIER.json, latest CHRONICLE entry, request and named evidence; read only needed frozen source files. Report readiness; ➡️ authorizes the next visual increment. No private Arbitraria read/write, private workflows, state/attempt/closure, scientific advancement or global Conjoiner change required.
+Public-only, independently advanced rendering and material laboratory. Cold entry: **Arbitraria Visual** — `bonoj/bonoj.github.io` branch `execution/arbitraria-visual`, folder `jit/arbitraria-visual`. Read this file, [PROGRAM.md](PROGRAM.md), FRONTIER.json, latest CHRONICLE entry, request and named evidence; read only needed frozen source files. Report readiness; ➡️ authorizes the next visual increment. No private Arbitraria read/write, private workflows, state/attempt/closure, scientific advancement or global Conjoiner change required.
 
 ## Purpose
 

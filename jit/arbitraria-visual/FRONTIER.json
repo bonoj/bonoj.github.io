@@ -6,7 +6,7 @@
   "status": "ready",
   "question": "Can actual close-range surface relief and directional light improve material legibility without sacrificing the baseline ink and coherence?",
   "compare": "Same frozen A007 and exact facade camera; baseline palette, V01 metric color and a focused V02 surface/lighting candidate. Human visual taste remains separate from runtime proofs.",
-  "next": "Evaluate V01 in the live lab or use current human feedback. Select a small material class and add derivative-filtered metric surface relief/lighting response adapted from public Material Lab, avoiding tiled blotches or overdone noisy contrast. Keep geometry, state, visual mode toggle, camera and ink parity. Use two matched-frame images only, failure capture if needed, public runner and public scoped relay; never touch private closure. If human steers to another visual issue, follow it.",
+  "next": "Execute the focused V02 surface-response-to-light experiment from PROGRAM.md: metric derivative-filtered timber and masonry relief/illumination, keep V01 color and ink as accepted art-direction comparator, same geometry/camera and light change. Public-only qualification and scoped live relay; material vs baseline toggle; two representative screenshots at fixed camera if useful. No private compute or scientific advancement.",
   "privateCompute": false,
   "inFlight": null,
   "evidence": "evidence/V01.json",
@@ -17,5 +17,12 @@
     "workflow": 52714288993,
     "observer": 52714524132,
     "evidence": "evidence/V01.json"
+  },
+  "program": "PROGRAM.md",
+  "humanVisualObservation": {
+    "date": "2026-12-30",
+    "study": "V01",
+    "observed": "Subtle texture that holds up at pretty much all scales; wonderful start.",
+    "status": "favorable visual observation, preserve as comparator"
   }
 }

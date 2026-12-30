@@ -12,3 +12,8 @@ Why: visual iteration must not touch private scientific closure or consume priva
 ## 2026-12-30T08:46:20.776Z — V01 independent visual lab live
 
 [Live visual study](https://bonoj.github.io/jit/arbitraria-visual/?v=23c19824), [public publisher](https://github.com/bonoj/bonoj.github.io/actions/runs/52714505207), [independent live byte observation](https://github.com/bonoj/bonoj.github.io/actions/runs/52714524132), [evidence](evidence/V01.json). Exact 15 lab files verified, science JIT source files unchanged, no private repository operations or runner usage. Root publisher globally stamps release metadata as usual; no private canonical closure change. Public branch owns visual development. V02 ready, subject to human material-art direction; no beauty claim from pixels alone.
+
+
+## 2026-12-30T08:59:11.096Z — Autonomous visual program persisted (administrative)
+
+Human feedback on V01: “Off to a wonderful start, honestly. That subtly adds some texture that holds up at pretty much all scales.” Preserve this subtle scale-aware art-direction anchor. [PROGRAM.md](PROGRAM.md) defines evidence-driven opportunities from material light response through terrain, atmosphere, vegetation/coherence, contact lighting, performance and deliberate portable adoption. V02 remains ready; no new rendering code, scientific advancement, deployment or runner job invoked. Human visual judgment guides next direction.
