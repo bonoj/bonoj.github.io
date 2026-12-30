@@ -16,16 +16,30 @@ export function installVisualFinish(material,strength){
  float vf(vec3 p){float w=max(length(dFdx(p)),length(dFdy(p)));return mix(vn(p),.5,smoothstep(.32,1.1,w));}
  float vjoint(float t,float width){float a=abs(fract(t+.5)-.5),w=max(fwidth(t),.002);return (1.-smoothstep(width,width+w,a))*(1.-smoothstep(.16,.65,w));}
  `).replace('#include <color_fragment>',`#include <color_fragment>
+ float visualHeight=0.;
  if(visualFinish>0.001&&vVisualClass>.5){
  vec3 p=vVisualMetric+vec3(vVisualSalt*29.0,0.0,vVisualSalt*13.0);
  vec3 faceN=abs(normalize(cross(dFdx(vVisualMetric),dFdy(vVisualMetric))));vec2 plane=faceN.y>max(faceN.x,faceN.z)?p.xz:faceN.x>faceN.z?p.zy:p.xy;
  float macro=vf(p*.85),meso=vf(p*7.),fine=vf(p*38.);float fac=1.;
- if(vVisualClass<1.5){float row=floor(plane.y/.27),mortar=max(vjoint(plane.y/.27,.042),vjoint(plane.x/.46+mod(row,2.)*.5,.028));float pit=smoothstep(.72,.87,vf(p*24.));fac=.83+.20*macro+.16*meso+.08*fine-.18*mortar-.10*pit;}
- else if(vVisualClass<2.5){vec3 ax=normalize(vVisualAxis);float along=dot(p,ax);vec3 crossP=p-ax*along;float grain=vf(crossP*95.+ax*along*2.4);float coarse=vf(crossP*18.+ax*along*.9);fac=.78+.26*grain+.14*coarse+.055*fine;}
+ if(vVisualClass<1.5){float row=floor(plane.y/.27),mortar=max(vjoint(plane.y/.27,.042),vjoint(plane.x/.46+mod(row,2.)*.5,.028));float pit=smoothstep(.72,.87,vf(p*24.));fac=.83+.20*macro+.16*meso+.08*fine-.18*mortar-.10*pit;visualHeight=.012*(meso-.5)-.012*mortar-.004*pit;}
+ else if(vVisualClass<2.5){vec3 ax=normalize(vVisualAxis);float along=dot(p,ax);vec3 crossP=p-ax*along;float grain=vf(crossP*95.+ax*along*2.4);float coarse=vf(crossP*18.+ax*along*.9);fac=.78+.26*grain+.14*coarse+.055*fine;visualHeight=.012*(coarse-.5)+.004*(grain-.5);}
  else if(vVisualClass<3.5){float pits=smoothstep(.73,.9,vf(p*29.));fac=.82+.16*macro+.19*meso+.12*fine-.12*pits;}
  else if(vVisualClass<4.5){vec2 t=plane/vec2(.34,.42);float rows=vjoint(t.y,.032),seams=vjoint(t.x+mod(floor(t.y),2.)*.5,.018);fac=.84+.17*macro+.14*meso+.08*fine-.13*max(rows,seams);}
  else {vec3 ax=normalize(vVisualAxis);float along=dot(p,ax),grain=vf((p-ax*along)*130.+ax*along*3.);fac=.88+.15*macro+.10*grain+.09*fine;}
- diffuseColor.rgb*=mix(1.,clamp(fac,.56,1.24),visualFinish);}
+ diffuseColor.rgb*=mix(1.,clamp(fac,.56,1.24),min(visualFinish,1.));}
+ `).replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+ // Lambert r160 performs fragment lighting. Perturb its real view-space normal,
+ // following the Material Lab metric derivative construction, not painted shadows.
+ if(visualFinish>1.5){
+ vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition);
+ vec3 rx=cross(sy,normal),ry=cross(normal,sx);
+ float det=dot(sx,rx);
+ vec3 gradient=sign(det)*(dFdx(visualHeight)*rx+dFdy(visualHeight)*ry)/max(abs(det),1e-8);
+ float footprint=max(length(dFdx(vVisualMetric)),length(dFdy(vVisualMetric)));
+ float fade=1.-smoothstep(.035,.14,footprint);
+ gradient*=min(1.,.42/max(length(gradient),1e-8))*fade;
+ if(vVisualClass>.5&&vVisualClass<2.5)normal=normalize(normal-gradient);
+ }
  `);};
- material.customProgramCacheKey=()=>previousKey()+'|visual-metric-v01';material.needsUpdate=true;
+ material.customProgramCacheKey=()=>previousKey()+'|visual-metric-v02';material.needsUpdate=true;
 }

@@ -15,4 +15,4 @@ Bring the baseline ink, coherent grounded geometry, mobile camera and weather pr
 Prior visual work: [Material Lab](../material-lab/), [Painterly World](../painterly-world/), [Original civilizations specimen](../arbitraria/civilizations.html). The material shader borrows their metric-noise/filtering approach while keeping display classes separate from scientific material authority.
 
 ### Controls
-**Material study / Baseline palette** toggles render-only variation at identical geometry. **Inspect facade** brings the camera close; normal site/overview, orbit, zoom and ink remain. Use the frozen baseline separately when needed.
+**V02 surface relief / Baseline palette / V01 metric color** cycles three render-only variants at identical geometry. **Light** rotates the sun; V02 perturbs the actual Lambert fragment normal for masonry foundations and timber frames, with distance-filtered and bounded slopes. No PBR, geometry displacement or physical material certification. **Inspect facade** brings the camera close; normal site/overview, orbit, zoom and ink remain. Use the frozen baseline separately when needed.
