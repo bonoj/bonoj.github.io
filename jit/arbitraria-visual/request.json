@@ -1,8 +1,11 @@
 {
   "schema": 1,
   "id": "L01",
+  "attempt": 2,
   "role": "visual-only",
-  "frozenOrigin": "ac8af845ed75a480f573450c2814d3933d0f4144",
-  "check": "Deterministic preview solar clock, native geometry shadow passes and matched camera moving footprint, baseline exact restoration, history and weather fallback, mobile layout, no canonical changes",
-  "attempt": 1
+  "prior": {
+    "run": 52731809932,
+    "outcome": "V06 comparator and native shadow draws passed; PNG comparator passed array callback index into parser as options",
+    "correction": "Call decoder with a single buffer argument."
+  }
 }
