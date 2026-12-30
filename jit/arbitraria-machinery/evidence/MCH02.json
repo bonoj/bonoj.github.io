@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "MCH02",
-  "status": "qualified-await-live",
+  "status": "complete",
   "source": "fd93179d9d095ce7d85d81fab52aa3f28263be80",
-  "candidate": "5b219a4b2f24c93b524c17f9d8f529080974719d",
+  "live": "5b219a4b2f24c93b524c17f9d8f529080974719d",
   "proof": {
     "status": "passed",
     "workflow": 52823456241,
@@ -478,6 +478,429 @@
     },
     "inspection": "Actual overview and close linkage images reviewed internally; both compound gear planes, shared shaft, crank and rod joints and guide carriage visible and matches native receipt. No new observed artifact; no device FPS or calibrated contact-force claim.",
     "privateCompute": 0
+  },
+  "publisher": {
+    "id": 52823729904,
+    "conclusion": "success"
+  },
+  "observer": {
+    "id": 52823749672,
+    "conclusion": "success",
+    "bytes": {
+      "status": "passed",
+      "commit": "5b219a4b2f24c93b524c17f9d8f529080974719d",
+      "files": {
+        "index.html": {
+          "blob": "8ab8c0f4cbd0f760eca185f92b838b889b420f9a",
+          "bytes": 3280
+        },
+        "linkage-view.mjs": {
+          "blob": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+          "bytes": 4047
+        },
+        "linkage.mjs": {
+          "blob": "110fce01c984d2039da432013c031da7c8d43f0d",
+          "bytes": 9151
+        },
+        "main.mjs": {
+          "blob": "f269dfcd1c19bad186f4a2a1a460cc8e1adacdf5",
+          "bytes": 9916
+        },
+        "mechanism.mjs": {
+          "blob": "0e8719af52b275b3a1da4067bd6f33d77912dc3c",
+          "bytes": 19057
+        },
+        "projection.mjs": {
+          "blob": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+          "bytes": 6854
+        },
+        "README.md": {
+          "blob": "c04dd212e91c6812a1b6086b7707f751fb81d333",
+          "bytes": 5754
+        },
+        "release.json": {
+          "blob": "c29a303b9837730a86cb44bc4ade5567d06e616b",
+          "bytes": 13607
+        },
+        "donor:jit/arbitraria-visual/portable/v2/visual-ink.mjs": {
+          "blob": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+          "bytes": 1944
+        },
+        "donor:jit/arbitraria-visual/portable/v2/visual-lighting.mjs": {
+          "blob": "af26f40c2170de395bd390ba68740a7345a3acec",
+          "bytes": 5444
+        }
+      },
+      "attempt": 2
+    },
+    "runtime": {
+      "status": "passed",
+      "live": true,
+      "url": "https://bonoj.github.io/jit/arbitraria-machinery/?layout=compound-crank&v=5b219a4b2f24c93b524c17f9d8f529080974719d",
+      "canvas": {
+        "width": 430,
+        "height": 452,
+        "colorBins": 315
+      },
+      "compound": {
+        "rpm": 9,
+        "intermediate": -18,
+        "gears": [
+          {
+            "id": "mesh-ab",
+            "a": "wheel-a",
+            "b": "wheel-b",
+            "ratio": -0.5,
+            "offset": -0.13089969389957448,
+            "contactAngle": 0,
+            "pitchDistance": 2.16,
+            "teeth": [
+              12,
+              24
+            ]
+          },
+          {
+            "id": "mesh-cd",
+            "a": "wheel-c",
+            "b": "wheel-d",
+            "ratio": -0.5,
+            "offset": -0.13089969389957448,
+            "contactAngle": 0,
+            "pitchDistance": 2.16,
+            "teeth": [
+              12,
+              24
+            ]
+          }
+        ],
+        "axial": [
+          {
+            "kind": "unmeshed-clearance",
+            "ids": [
+              "wheel-a",
+              "wheel-c"
+            ],
+            "axial": 0.76,
+            "radial": 0.5208000000000003
+          },
+          {
+            "kind": "unmeshed-clearance",
+            "ids": [
+              "wheel-a",
+              "wheel-d"
+            ],
+            "axial": 0.76,
+            "radial": 1.9608000000000005
+          },
+          {
+            "kind": "unmeshed-clearance",
+            "ids": [
+              "wheel-b",
+              "wheel-c"
+            ],
+            "axial": 0.76,
+            "radial": -2.3592
+          },
+          {
+            "kind": "unmeshed-clearance",
+            "ids": [
+              "wheel-b",
+              "wheel-d"
+            ],
+            "axial": 0.76,
+            "radial": -0.9191999999999996
+          }
+        ]
+      },
+      "link": {
+        "mode": "compound-crank",
+        "stroke": 0.9,
+        "rodLength": 1.9,
+        "actual": {
+          "head": [
+            2.2593138457596758,
+            2.6689040442288308,
+            2.15
+          ],
+          "tail": [
+            4.107925010921127,
+            2.23,
+            2.15
+          ],
+          "carriage": [
+            4.107925010921126,
+            2.23,
+            2.15
+          ],
+          "guide": [
+            4.0600000000000005,
+            2.23,
+            2.15
+          ],
+          "rodLength": 1.9000000000000001,
+          "coincidentError": 8.881784197001252e-16,
+          "guideError": 0,
+          "parts": 16,
+          "ink": {
+            "style": {
+              "day": "#493b35",
+              "night": "#14182a",
+              "surfaceOpacity": 0.4,
+              "stockOpacity": 0.65,
+              "stockInitial": "#51483d",
+              "visibleNames": [
+                "polygon-ink",
+                "vegetation-ink"
+              ]
+            },
+            "registered": 1,
+            "night": 0
+          }
+        },
+        "crank": [
+          2.2593138457596753,
+          2.6689040442288308,
+          2.15
+        ],
+        "maxError": 8.881784197001252e-16,
+        "radii": [
+          1.24,
+          0.56
+        ],
+        "held": true,
+        "disconnected": true,
+        "reversal": [
+          -0.3763001675192377,
+          0.3763001675192377
+        ]
+      },
+      "movement": {
+        "changed": 33883,
+        "mean": 5.805210262742677
+      },
+      "restoreSHA256": "7e18bd810fcc30d84686e1355641c8e235a6fc1301bf12f43ca108bdaca98f40",
+      "rejection": {
+        "accepted": false,
+        "error": {
+          "code": "rod-reach",
+          "detail": "rod must exceed crank radius with clearance"
+        },
+        "before": "8c289414",
+        "after": "8c289414",
+        "unchanged": true,
+        "assembly": "8baaff19",
+        "linkage": "988f3f70"
+      },
+      "draws": 251,
+      "triangles": 22000,
+      "authority": "kinematic-only; no energy or work"
+    },
+    "prior": {
+      "status": "passed",
+      "live": true,
+      "url": "https://bonoj.github.io/jit/arbitraria-machinery/?v=5b219a4b2f24c93b524c17f9d8f529080974719d",
+      "canvas": {
+        "width": 430,
+        "height": 452,
+        "colorBins": 269
+      },
+      "ratios": {
+        "reduction": -18,
+        "increase": -72,
+        "equal": -36,
+        "direct": 36,
+        "reverse": 18,
+        "separated": 0
+      },
+      "maxPose": 4.440892098500626e-16,
+      "maxCentre": 0,
+      "geometry": [
+        {
+          "id": "driver",
+          "kind": "support",
+          "point": [
+            -1.08,
+            0.2200000000000002,
+            -2.22
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "indicator",
+          "kind": "support",
+          "point": [
+            1.08,
+            0.2200000000000002,
+            2.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "shaft-a-bearing-1",
+          "kind": "support",
+          "point": [
+            -1.08,
+            0.2200000000000002,
+            -1.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "shaft-a-bearing-2",
+          "kind": "support",
+          "point": [
+            -1.08,
+            0.2200000000000002,
+            1.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "shaft-b-bearing-1",
+          "kind": "support",
+          "point": [
+            1.08,
+            0.2200000000000002,
+            -1.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "shaft-b-bearing-2",
+          "kind": "support",
+          "point": [
+            1.08,
+            0.2200000000000002,
+            1.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "mesh-ab",
+          "kind": "pitch",
+          "distance": 2.16,
+          "expected": 2.16,
+          "error": 0
+        }
+      ],
+      "shadow": {
+        "generation": 9,
+        "draws": {
+          "mechanical:bench": {
+            "draws": 10,
+            "triangles": 120
+          },
+          "coordinate:driver": {
+            "draws": 5,
+            "triangles": 280
+          },
+          "mechanical:driver": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "coordinate:indicator": {
+            "draws": 5,
+            "triangles": 680
+          },
+          "mechanical:indicator": {
+            "draws": 5,
+            "triangles": 344
+          },
+          "coordinate:shaft-a": {
+            "draws": 5,
+            "triangles": 216
+          },
+          "mechanical:shaft-a-bearing-1": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "mechanical:shaft-a-bearing-2": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "coordinate:shaft-b": {
+            "draws": 5,
+            "triangles": 216
+          },
+          "mechanical:shaft-b-bearing-1": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "mechanical:shaft-b-bearing-2": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "coordinate:wheel-a": {
+            "draws": 4,
+            "triangles": 2352
+          },
+          "coordinate:wheel-b": {
+            "draws": 4,
+            "triangles": 3680
+          }
+        },
+        "submissionMs": 5.399999999994179,
+        "radius": 12.546702729974594,
+        "texel": 0.012252639384740815,
+        "mapSize": 2048
+      },
+      "meshCount": 78,
+      "draws": 157,
+      "triangles": 12570,
+      "hold": {
+        "before": -1.6388641676226754,
+        "after": -1.6388641676226754
+      },
+      "movement": {
+        "changed": 11403,
+        "mean": 1.489262193867051
+      },
+      "restoredSHA256": "5ca5c84e7972958f22021fc3097a09a400072717f1ba82951a7b62ea127471bc",
+      "rejection": {
+        "accepted": false,
+        "error": {
+          "code": "port-domain",
+          "detail": "drive-link requires rotary"
+        },
+        "before": "785877bc",
+        "after": "785877bc",
+        "unchanged": true,
+        "assembly": "72719357"
+      },
+      "separated": {
+        "output": {
+          "id": "indicator",
+          "angle": 0,
+          "omega": 0,
+          "rpm": 0,
+          "root": "indicator",
+          "reason": "disconnected: no driver"
+        },
+        "driver": {
+          "id": "driver",
+          "angle": 3.7699111843077517,
+          "omega": 3.7699111843077517,
+          "rpm": 36,
+          "root": "driver",
+          "reason": "commanded"
+        },
+        "link": {
+          "id": "drive-link",
+          "kind": "coaxial",
+          "a": "shaft-a",
+          "b": "driver",
+          "delta": [
+            0,
+            0,
+            -2.62
+          ],
+          "transfer": null,
+          "engaged": false
+        }
+      },
+      "authority": "kinematic only; no physical power, work or production",
+      "renderer": "Three r160 software qualification; no handset FPS claim"
+    }
   },
   "privateCompute": 0
 }
