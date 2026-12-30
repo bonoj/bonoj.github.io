@@ -57,3 +57,7 @@ Human feedback on V01: “Off to a wonderful start, honestly. That subtly adds s
 ## 2026-12-30T10:07:43.789Z — V06 live, V07 ready
 
 [Live V06](https://bonoj.github.io/jit/arbitraria-visual/?v=4bc8be49), [publisher](https://github.com/bonoj/bonoj.github.io/actions/runs/52727385661), [independent live observer](https://github.com/bonoj/bonoj.github.io/actions/runs/52727408117), [evidence](evidence/V06.json). All 19 exact lab bytes observed; only five lab paths changed on master. V07 integrated art direction and performance ready. Profiling should qualify actual renderer and history costs, not infer mobile frame rate from screenshots. No private compute.
+
+## 2026-12-30T10:19:28.492Z — Direction pivot: dynamic illumination (planning/source evaluation)
+
+The human pointed out that general shadows should arise from actual geometry and moving illumination, and that object-specific contact approximations risk another authorship problem. [LIGHTING.md](LIGHTING.md) records the r160 native shadow APIs and extension source/license/peer compatibility evaluation, architecture for a preview solar clock plus moving emitters, and L01–L04. V06 remains reversible ambient proxy; no external dependency installed or rendered code changed. L01 native sunlight/day-night and real cast shadows ready; integrated performance/controls deferred until lighting is qualified. No runner triggered or private compute.
