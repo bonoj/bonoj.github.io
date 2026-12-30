@@ -1,0 +1,1384 @@
+{
+  "schema": 1,
+  "id": "MCH06",
+  "source": "d2b166f6b3214932733277d2a84053392cea172c",
+  "qualification": {
+    "run": 52833127325,
+    "worldAuditRun": 52832284571,
+    "status": "passed",
+    "previous": "MCH01–05 native/browser passed"
+  },
+  "native": {
+    "status": "passed",
+    "samples": 355,
+    "maxEnergy": 0,
+    "maxMaterial": 0,
+    "maxWork": 7.105427357601002e-14,
+    "maxReach": 0,
+    "rows": [
+      {
+        "scenario": "authorized",
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 9,
+          "residue": 3
+        },
+        "work": 36.00000000000007,
+        "driverRPM": 36,
+        "actions": [
+          {
+            "kind": "admit",
+            "at": 3,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 9,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "admit",
+            "at": 9.1,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 16,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "admit",
+            "at": 16.1,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 23,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          }
+        ]
+      },
+      {
+        "scenario": "denied",
+        "counts": {
+          "feed": 12,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "work": 0,
+        "driverRPM": 36,
+        "actions": [
+          {
+            "kind": "admit",
+            "at": 3,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 9,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          },
+          {
+            "kind": "admit",
+            "at": 9.1,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 16,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          },
+          {
+            "kind": "admit",
+            "at": 16.1,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 23,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          }
+        ]
+      },
+      {
+        "scenario": "absent",
+        "counts": {
+          "feed": 12,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "work": 0,
+        "driverRPM": 36,
+        "actions": [
+          {
+            "kind": "admit",
+            "at": 3,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "unload",
+            "at": 9,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "admit",
+            "at": 9.1,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "unload",
+            "at": 16,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "admit",
+            "at": 16.1,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "unload",
+            "at": 23,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          }
+        ]
+      },
+      {
+        "scenario": "out-of-reach",
+        "counts": {
+          "feed": 12,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "work": 0,
+        "driverRPM": 36,
+        "actions": [
+          {
+            "kind": "admit",
+            "at": 3,
+            "host": false,
+            "custody": false,
+            "reason": "out of reach",
+            "reach": 1.7943840290171211
+          },
+          {
+            "kind": "unload",
+            "at": 9,
+            "host": false,
+            "custody": false,
+            "reason": "out of reach",
+            "reach": 1.8107282637899003
+          },
+          {
+            "kind": "admit",
+            "at": 9.1,
+            "host": false,
+            "custody": false,
+            "reason": "out of reach",
+            "reach": 1.7943840290171211
+          },
+          {
+            "kind": "unload",
+            "at": 16,
+            "host": false,
+            "custody": false,
+            "reason": "out of reach",
+            "reach": 1.8107282637899003
+          },
+          {
+            "kind": "admit",
+            "at": 16.1,
+            "host": false,
+            "custody": false,
+            "reason": "out of reach",
+            "reach": 1.7943840290171211
+          },
+          {
+            "kind": "unload",
+            "at": 23,
+            "host": false,
+            "custody": false,
+            "reason": "out of reach",
+            "reach": 1.8107282637899003
+          }
+        ]
+      },
+      {
+        "scenario": "unload-denied",
+        "counts": {
+          "feed": 8,
+          "workface": 4,
+          "product": 0,
+          "residue": 0
+        },
+        "work": 12.00000000000001,
+        "driverRPM": 36,
+        "actions": [
+          {
+            "kind": "admit",
+            "at": 3,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 9,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          },
+          {
+            "kind": "admit",
+            "at": 9.1,
+            "host": true,
+            "custody": false,
+            "reason": "workface occupied",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 16,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          },
+          {
+            "kind": "admit",
+            "at": 16.1,
+            "host": true,
+            "custody": false,
+            "reason": "workface occupied",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 23,
+            "host": false,
+            "custody": false,
+            "reason": "permission denied",
+            "reach": 0
+          }
+        ]
+      },
+      {
+        "scenario": "depart",
+        "counts": {
+          "feed": 8,
+          "workface": 4,
+          "product": 0,
+          "residue": 0
+        },
+        "work": 12.00000000000001,
+        "driverRPM": 36,
+        "actions": [
+          {
+            "kind": "admit",
+            "at": 3,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 9,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "admit",
+            "at": 9.1,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "unload",
+            "at": 16,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "admit",
+            "at": 16.1,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "unload",
+            "at": 23,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          }
+        ]
+      },
+      {
+        "scenario": "resume",
+        "counts": {
+          "feed": 4,
+          "workface": 0,
+          "product": 6,
+          "residue": 2
+        },
+        "work": 24.00000000000005,
+        "driverRPM": 36,
+        "actions": [
+          {
+            "kind": "admit",
+            "at": 3,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 9,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "admit",
+            "at": 9.1,
+            "host": false,
+            "custody": false,
+            "reason": "operator absent",
+            "reach": null
+          },
+          {
+            "kind": "unload",
+            "at": 16,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "admit",
+            "at": 16.1,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          },
+          {
+            "kind": "unload",
+            "at": 23,
+            "host": true,
+            "custody": true,
+            "reason": "custody changed",
+            "reach": 0
+          }
+        ]
+      }
+    ],
+    "matchedReach": {
+      "authorized": [
+        4.490000000000001,
+        1.12,
+        3.8200000000000003
+      ],
+      "denied": [
+        4.490000000000001,
+        1.12,
+        3.8200000000000003
+      ],
+      "root": [
+        4.110000000000001,
+        0,
+        3.58
+      ],
+      "driverRPM": 36
+    },
+    "distinctBoundary": [
+      {
+        "id": "action:01",
+        "at": 9,
+        "kind": "unload",
+        "actorId": "fixture:operator-01",
+        "hostAccepted": false,
+        "custodyAccepted": false,
+        "reason": "permission denied",
+        "host": {
+          "schema": 1,
+          "authority": "host-operator-validator",
+          "id": "action:01",
+          "at": 9,
+          "kind": "unload",
+          "actorId": "fixture:operator-01",
+          "present": true,
+          "cycle": 0.5,
+          "routeId": "fixture:press-approach",
+          "permitted": false,
+          "accepted": false,
+          "reason": "permission denied",
+          "reachError": 0,
+          "hand": [
+            4.510000000000002,
+            1.2,
+            3.71
+          ],
+          "target": [
+            4.510000000000002,
+            1.2,
+            3.71
+          ],
+          "root": [
+            4.110000000000001,
+            0,
+            3.58
+          ],
+          "heading": 1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                3.705
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                3.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                3.455
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                3.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          }
+        }
+      },
+      {
+        "id": "action:02",
+        "at": 9.1,
+        "kind": "admit",
+        "actorId": "fixture:operator-01",
+        "hostAccepted": true,
+        "custodyAccepted": false,
+        "reason": "workface occupied",
+        "host": {
+          "schema": 1,
+          "authority": "host-operator-validator",
+          "id": "action:02",
+          "at": 9.1,
+          "kind": "admit",
+          "actorId": "fixture:operator-01",
+          "present": true,
+          "cycle": 0.5,
+          "routeId": "fixture:press-approach",
+          "permitted": true,
+          "accepted": true,
+          "reason": "authorized reach",
+          "reachError": 0,
+          "hand": [
+            4.490000000000001,
+            1.12,
+            3.8200000000000003
+          ],
+          "target": [
+            4.490000000000001,
+            1.12,
+            3.8200000000000003
+          ],
+          "root": [
+            4.110000000000001,
+            0,
+            3.58
+          ],
+          "heading": 1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                3.705
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                3.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                3.455
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                3.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          }
+        }
+      }
+    ],
+    "unsafe": {
+      "id": "action:00",
+      "at": 0,
+      "kind": "admit",
+      "actorId": "fixture:operator-01",
+      "hostAccepted": true,
+      "custodyAccepted": false,
+      "reason": "tool not safely retracted",
+      "host": {
+        "schema": 1,
+        "authority": "host-operator-validator",
+        "id": "action:00",
+        "at": 0,
+        "kind": "admit",
+        "actorId": "fixture:operator-01",
+        "present": true,
+        "cycle": 0.5,
+        "routeId": "fixture:press-approach",
+        "permitted": true,
+        "accepted": true,
+        "reason": "authorized reach",
+        "reachError": 0,
+        "hand": [
+          4.490000000000001,
+          1.12,
+          3.8200000000000003
+        ],
+        "target": [
+          4.490000000000001,
+          1.12,
+          3.8200000000000003
+        ],
+        "root": [
+          4.110000000000001,
+          0,
+          3.58
+        ],
+        "heading": 1.5707963267948966,
+        "grounding": {
+          "left": {
+            "stance": true,
+            "center": [
+              4.110000000000001,
+              6.938893903907228e-17,
+              3.705
+            ],
+            "expected": [
+              4.110000000000001,
+              0,
+              3.705
+            ],
+            "error": 6.938893903907228e-17,
+            "maxPenetration": 0,
+            "centerGap": 6.938893903907228e-17,
+            "clearance": 0
+          },
+          "right": {
+            "stance": true,
+            "center": [
+              4.110000000000001,
+              6.938893903907228e-17,
+              3.455
+            ],
+            "expected": [
+              4.110000000000001,
+              0,
+              3.455
+            ],
+            "error": 6.938893903907228e-17,
+            "maxPenetration": 0,
+            "centerGap": 6.938893903907228e-17,
+            "clearance": 0
+          }
+        }
+      }
+    },
+    "manual": {
+      "feed": 8,
+      "workface": 0,
+      "product": 3,
+      "residue": 1
+    },
+    "authority": "host fixture only; no canonical employment or automatic driver stop"
+  },
+  "browser": {
+    "status": "passed",
+    "canvas": {
+      "width": 430,
+      "height": 422,
+      "colorBins": 353
+    },
+    "authorized": {
+      "counts": {
+        "feed": 0,
+        "workface": 0,
+        "product": 9,
+        "residue": 3
+      },
+      "actor": {
+        "id": "fixture:operator-01",
+        "visible": true,
+        "root": [
+          4.110000000000001,
+          0,
+          3.58
+        ],
+        "hand": [
+          4.490000000000001,
+          1.12,
+          3.8200000000000003
+        ],
+        "target": [
+          4.490000000000001,
+          1.12,
+          3.8200000000000003
+        ],
+        "renderPoseError": 0,
+        "reachError": 0,
+        "targets": {
+          "admit": [
+            4.490000000000001,
+            1.12,
+            3.8200000000000003
+          ],
+          "unload": [
+            4.510000000000002,
+            1.2,
+            3.71
+          ]
+        },
+        "propsHidden": true
+      },
+      "receipt": {
+        "id": "action:00",
+        "at": 3,
+        "kind": "admit",
+        "actorId": "fixture:operator-01",
+        "hostAccepted": true,
+        "custodyAccepted": true,
+        "reason": "custody changed",
+        "host": {
+          "schema": 1,
+          "authority": "host-operator-validator",
+          "id": "action:00",
+          "at": 3,
+          "kind": "admit",
+          "actorId": "fixture:operator-01",
+          "present": true,
+          "cycle": 0.5,
+          "routeId": "fixture:press-approach",
+          "permitted": true,
+          "accepted": true,
+          "reason": "authorized reach",
+          "reachError": 0,
+          "hand": [
+            4.490000000000001,
+            1.12,
+            3.8200000000000003
+          ],
+          "target": [
+            4.490000000000001,
+            1.12,
+            3.8200000000000003
+          ],
+          "root": [
+            4.110000000000001,
+            0,
+            3.58
+          ],
+          "heading": 1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                3.705
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                3.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                3.455
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                3.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          }
+        }
+      }
+    },
+    "denied": {
+      "counts": {
+        "feed": 12,
+        "workface": 0,
+        "product": 0,
+        "residue": 0
+      },
+      "actor": {
+        "id": "fixture:operator-01",
+        "visible": true,
+        "root": [
+          4.110000000000001,
+          0,
+          3.58
+        ],
+        "hand": [
+          4.490000000000001,
+          1.12,
+          3.8200000000000003
+        ],
+        "target": [
+          4.490000000000001,
+          1.12,
+          3.8200000000000003
+        ],
+        "renderPoseError": 0,
+        "reachError": 0,
+        "targets": {
+          "admit": [
+            4.490000000000001,
+            1.12,
+            3.8200000000000003
+          ],
+          "unload": [
+            4.510000000000002,
+            1.2,
+            3.71
+          ]
+        },
+        "propsHidden": true
+      },
+      "receipt": {
+        "id": "action:00",
+        "at": 3,
+        "kind": "admit",
+        "actorId": "fixture:operator-01",
+        "hostAccepted": false,
+        "custodyAccepted": false,
+        "reason": "permission denied",
+        "host": {
+          "schema": 1,
+          "authority": "host-operator-validator",
+          "id": "action:00",
+          "at": 3,
+          "kind": "admit",
+          "actorId": "fixture:operator-01",
+          "present": true,
+          "cycle": 0.5,
+          "routeId": "fixture:press-approach",
+          "permitted": false,
+          "accepted": false,
+          "reason": "permission denied",
+          "reachError": 0,
+          "hand": [
+            4.490000000000001,
+            1.12,
+            3.8200000000000003
+          ],
+          "target": [
+            4.490000000000001,
+            1.12,
+            3.8200000000000003
+          ],
+          "root": [
+            4.110000000000001,
+            0,
+            3.58
+          ],
+          "heading": 1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                3.705
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                3.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                3.455
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                3.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          }
+        }
+      }
+    },
+    "outOfReach": {
+      "error": 1.7943840290171207,
+      "reason": "out of reach"
+    },
+    "unloadDenied": {
+      "counts": {
+        "feed": 8,
+        "workface": 4,
+        "product": 0,
+        "residue": 0
+      },
+      "receipts": [
+        {
+          "id": "action:01",
+          "at": 9,
+          "kind": "unload",
+          "actorId": "fixture:operator-01",
+          "hostAccepted": false,
+          "custodyAccepted": false,
+          "reason": "permission denied",
+          "host": {
+            "schema": 1,
+            "authority": "host-operator-validator",
+            "id": "action:01",
+            "at": 9,
+            "kind": "unload",
+            "actorId": "fixture:operator-01",
+            "present": true,
+            "cycle": 0.5,
+            "routeId": "fixture:press-approach",
+            "permitted": false,
+            "accepted": false,
+            "reason": "permission denied",
+            "reachError": 0,
+            "hand": [
+              4.510000000000002,
+              1.2,
+              3.71
+            ],
+            "target": [
+              4.510000000000002,
+              1.2,
+              3.71
+            ],
+            "root": [
+              4.110000000000001,
+              0,
+              3.58
+            ],
+            "heading": 1.5707963267948966,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  4.110000000000001,
+                  6.938893903907228e-17,
+                  3.705
+                ],
+                "expected": [
+                  4.110000000000001,
+                  0,
+                  3.705
+                ],
+                "error": 6.938893903907228e-17,
+                "maxPenetration": 0,
+                "centerGap": 6.938893903907228e-17,
+                "clearance": 0
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  4.110000000000001,
+                  6.938893903907228e-17,
+                  3.455
+                ],
+                "expected": [
+                  4.110000000000001,
+                  0,
+                  3.455
+                ],
+                "error": 6.938893903907228e-17,
+                "maxPenetration": 0,
+                "centerGap": 6.938893903907228e-17,
+                "clearance": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "action:02",
+          "at": 9.1,
+          "kind": "admit",
+          "actorId": "fixture:operator-01",
+          "hostAccepted": true,
+          "custodyAccepted": false,
+          "reason": "workface occupied",
+          "host": {
+            "schema": 1,
+            "authority": "host-operator-validator",
+            "id": "action:02",
+            "at": 9.1,
+            "kind": "admit",
+            "actorId": "fixture:operator-01",
+            "present": true,
+            "cycle": 0.5,
+            "routeId": "fixture:press-approach",
+            "permitted": true,
+            "accepted": true,
+            "reason": "authorized reach",
+            "reachError": 0,
+            "hand": [
+              4.490000000000001,
+              1.12,
+              3.8200000000000003
+            ],
+            "target": [
+              4.490000000000001,
+              1.12,
+              3.8200000000000003
+            ],
+            "root": [
+              4.110000000000001,
+              0,
+              3.58
+            ],
+            "heading": 1.5707963267948966,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  4.110000000000001,
+                  6.938893903907228e-17,
+                  3.705
+                ],
+                "expected": [
+                  4.110000000000001,
+                  0,
+                  3.705
+                ],
+                "error": 6.938893903907228e-17,
+                "maxPenetration": 0,
+                "centerGap": 6.938893903907228e-17,
+                "clearance": 0
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  4.110000000000001,
+                  6.938893903907228e-17,
+                  3.455
+                ],
+                "expected": [
+                  4.110000000000001,
+                  0,
+                  3.455
+                ],
+                "error": 6.938893903907228e-17,
+                "maxPenetration": 0,
+                "centerGap": 6.938893903907228e-17,
+                "clearance": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "departed": {
+      "counts": {
+        "feed": 8,
+        "workface": 4,
+        "product": 0,
+        "residue": 0
+      },
+      "rpm": 36,
+      "work": 12.00000000000001
+    },
+    "resumed": {
+      "feed": 4,
+      "workface": 0,
+      "product": 6,
+      "residue": 2
+    },
+    "manual": {
+      "feed": 8,
+      "workface": 0,
+      "product": 3,
+      "residue": 1
+    },
+    "restoreSHA256": "ebfdd50dee86d87b3b839db7bb82604a7c70a88448e4d7ff7374f353934aae32"
+  },
+  "worldAudit": {
+    "schema": 1,
+    "tick": 144,
+    "authority": "read-only world geometry spot audit; illustrative scenario only",
+    "rules": {
+      "width": 10.88,
+      "depth": 6.4,
+      "controlX": 3.0500000000000003,
+      "maxRelief": 0.55,
+      "maxWater": 0.06,
+      "routeClearance": 0.65,
+      "conservativePlantRadius": "0.65*h trees or .55 shrubs",
+      "noCanonicalMutation": true
+    },
+    "counts": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "world": {
+      "facilities": 271,
+      "shops": 33,
+      "routes": 9,
+      "plants": 3401,
+      "farmPlots": 534
+    },
+    "selected": null,
+    "alternatives": [],
+    "status": "blocked:no-compatible-clear-pad"
+  },
+  "worldBrowser": {
+    "status": "passed",
+    "live": false,
+    "base": {
+      "count": 271,
+      "roles": {
+        "home": 166,
+        "warehouse": 28,
+        "market": 44,
+        "workshop": 33
+      },
+      "farms": 534,
+      "routes": 9,
+      "vegetation": {
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
+      },
+      "terrain": {
+        "vertices": 15625,
+        "triangles": 30752,
+        "waterVertices": 30666,
+        "fnv32": "091cf16a"
+      },
+      "profile": "world",
+      "paid": 10966,
+      "history": 144,
+      "ambient": true,
+      "volume": true
+    },
+    "after": {
+      "count": 271,
+      "roles": {
+        "home": 166,
+        "warehouse": 28,
+        "market": 44,
+        "workshop": 33
+      },
+      "farms": 534,
+      "routes": 9,
+      "vegetation": {
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
+      },
+      "terrain": {
+        "vertices": 15625,
+        "triangles": 30752,
+        "waterVertices": 30666,
+        "fnv32": "091cf16a"
+      },
+      "profile": "world",
+      "paid": 10966,
+      "history": 144,
+      "ambient": true,
+      "volume": true
+    },
+    "worldAudit": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "actualRoleContext": {
+      "role": "artisan",
+      "authority": "render-specimen",
+      "route": "site:1847→site:12777:2",
+      "available": true,
+      "facility": {
+        "id": "site:1847:B28",
+        "role": "workshop",
+        "site": "site:1847",
+        "distance": 2.483722195222813,
+        "size": [
+          3.1,
+          3.7
+        ]
+      },
+      "parkCycle": 0.057755775577557754,
+      "position": [
+        20,
+        6.753126512269228,
+        -177.28119144656253
+      ],
+      "clearance": 2.483722195222813,
+      "context": "compatible visible facility",
+      "endpoints": [
+        "site:1847",
+        "site:12777"
+      ]
+    },
+    "route": "site:1847→site:12777:2",
+    "socketErrors": [
+      0,
+      0
+    ],
+    "canvas": {
+      "width": 420,
+      "height": 463,
+      "colorBins": 968
+    },
+    "decision": "no compatible clear pad; actual frozen workshop and role inspected, no machine or operator placed into A007"
+  },
+  "treeShadow": {
+    "status": "observed",
+    "geometry": {
+      "plantCount": 3401,
+      "vertices": 1768746,
+      "triangles": 589582,
+      "woodVertices": 1178442,
+      "crownVertices": 590304,
+      "segments": 785628,
+      "fnv32": "6a1f93c4"
+    },
+    "pairs": [
+      {
+        "which": "amber",
+        "groundOnly": {
+          "dark": 5577,
+          "bright": 0,
+          "mean": 0.24167744020685342,
+          "max": 30
+        },
+        "visibleGround": {
+          "dark": 8261,
+          "bright": 0,
+          "mean": 0.39623464770523803,
+          "max": 40.333333333333336
+        }
+      },
+      {
+        "which": "cyan",
+        "groundOnly": {
+          "dark": 226,
+          "bright": 0,
+          "mean": 0.010610141492494266,
+          "max": 7.666666666666667
+        },
+        "visibleGround": {
+          "dark": 4018,
+          "bright": 0,
+          "mean": 0.1798696401637566,
+          "max": 29.333333333333332
+        }
+      }
+    ]
+  },
+  "visualInspection": "Operator and actual machine at the lever in independent fixture, overview geometry legible; actual original workshop/role inspection. No invented machine placement in frozen world.",
+  "publication": {
+    "candidate": "ae3bdb9a1c28d8d4066a6149f25e3e19ce8e0f88",
+    "files": {
+      "jit/arbitraria-machinery/chain-main.mjs": "011f291c3fed81ec74bcb7939cf2c62697ac5392",
+      "jit/arbitraria-machinery/chain-view.mjs": "4f2afaa80ba425fe03e518b735b00516642f1972",
+      "jit/arbitraria-machinery/chain.html": "8f61b8f5d882069cfa0d16a7596e6749d0151a30",
+      "jit/arbitraria-machinery/chain.mjs": "c4e8bfab6922b6cc8d7f8ce11e807987be4ee853",
+      "jit/arbitraria-machinery/index.html": "b997be5ee1c90bc63a2b12b40bc1e929457cdeb5",
+      "jit/arbitraria-machinery/linkage-view.mjs": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+      "jit/arbitraria-machinery/linkage.mjs": "110fce01c984d2039da432013c031da7c8d43f0d",
+      "jit/arbitraria-machinery/main.mjs": "18c256961fbc0bec47f9ac941390a45b518110a1",
+      "jit/arbitraria-machinery/mechanism.mjs": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+      "jit/arbitraria-machinery/operator-main.mjs": "38711c4dd4ccb76d95053b8ac68c384c717e34c8",
+      "jit/arbitraria-machinery/operator-view.mjs": "b977490b711d5662b34248d27ca60bbabf85182d",
+      "jit/arbitraria-machinery/operator.html": "47ea7dceb037c1bd572c939c6c34afe7ffc0fa32",
+      "jit/arbitraria-machinery/operator.mjs": "9acfed1cbc88088e80a1f7868e56ed08870b6f48",
+      "jit/arbitraria-machinery/power.mjs": "ce7b417ebf9aa569703192be194dac2cc60613c9",
+      "jit/arbitraria-machinery/process-view.mjs": "e16a5104921e3f04ce2d64f7f34a9f70ba494c12",
+      "jit/arbitraria-machinery/process.mjs": "c1efddb149806f0022bc15f63a0cec231376e0ff",
+      "jit/arbitraria-machinery/projection.mjs": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+      "jit/arbitraria-machinery/world-admission.mjs": "8e3982284f97f246bb3d4522ee530ae1d08359db",
+      "jit/arbitraria-machinery/world-audit.json": "53adf82915c774600b7ccb49a518f9bfbe8e378c",
+      "jit/arbitraria-machinery/README.md": "cadcfcd1fac4ff3653859705b06d55192e31f5f7",
+      "jit/arbitraria-machinery/release.json": "75418aa0e5ac0fcbd99c8df248103896a4e8995e"
+    },
+    "donors": {
+      "jit/arbitraria-visual/FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
+      "jit/arbitraria-visual/civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+      "jit/arbitraria-visual/growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+      "jit/arbitraria-visual/index.html": "ebb30914acacb4118027a6e53e1ef734250f1e37",
+      "jit/arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+      "jit/arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+      "jit/arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+      "jit/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+      "jit/arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+      "jit/arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+      "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+      "jit/arbitraria-visual/regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+      "jit/arbitraria-visual/regional-view.mjs": "08551c74bb9762df38dda0783dfa3a46e7027669"
+    },
+    "status": "awaiting live"
+  },
+  "privateCompute": 0
+}

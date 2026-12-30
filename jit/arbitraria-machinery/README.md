@@ -1,4 +1,4 @@
-# Arbitraria · functional machinery — MCH05
+# Arbitraria · functional machinery — MCH06
 
 [Open workbench](./) · [world](../arbitraria-visual/?profile=world) · [public research program](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-machinery/jit/arbitraria-machinery/PROGRAM.md)
 
@@ -69,3 +69,11 @@ At 8.904 s A unloads first tiles and three IDs dispatch. B accepts exactly those
 - Use 2×/4× playback or scrub, inspect press/finisher or follow the carrier. Scenario settings reset, route/jam events change the same recorded timeline.
 
 `chain.mjs` orchestrates deterministic numerical events of existing local `evaluateProcess` solvers, explicit arrival/dispatch custody events and finite route advancement. Namespaced item IDs survive transfer; B output ancestry retains actual upstream tile IDs. `projectChain` replays a precomputed numerical event plan for current commands, checked against direct event solve at matched times; scheduling carries no hidden oracle or second world. `chain-view.mjs` composes original native projection with explicit station offsets, actual carrier sample and custody geometry, independent Three host. This is bounded fixture transfer, not a calibrated material handling or transportation model; return vehicles, labor and host canonical integration are later tasks. MCH01–04 interactive regression preserved.
+
+## MCH06 — the operator is an authority boundary
+
+[Open the operator workface](./operator.html). An independently authored, supported mechanical fixture, with the exact portable v2 host actor, a named approach route, stable operator identity and real hand/socket reach. Select authorized, reach without permission, out of reach, absent, unload denied, departure or return. Scrub to 3 s to compare identical reach in authorized and denied cases. At 9 s inspect the unload boundary. Permission, presence, support, reach and custody are separate. Manual controls issue named actions on the same timeline. A reached lever does not create labor by itself, and an accepted host action still cannot violate safe phase, capacity or ownership.
+
+Authorized: 12 fibre -> 9 tile + 3 trim, 36 J productive. Unauthorized: 12 fibre retained, 0 product/work; exact same hand geometry and driver at 36 rpm. Authorized admission followed by denied unloading holds 4 worked material quanta, prevents subsequent admission, and does not stop the driver. Leave and return can resume the actual retained lot, yielding 6 tile + 2 trim with 4 feed remaining in the preset. Native and rendered hand/socket positions match exactly in the matched comparison.
+
+[Real frozen world site audit](./world-audit.json): 33 commissioned workshops, 9 existing routes, 1,188 candidate pads after route and actor-support filtering; zero fit the declared conservative flat/dry/clear press envelope. The actual A007 browser world was inspected unchanged instead of fabricating a placement. This is a blocked placement under tested rules, not proof that no possible site exists. `world-admission.mjs` reproduces the audit from actual public frozen inputs. The operator fixture has no authority to create canonical employment or inventory. Next MCH07: condition, use and maintenance as causal state.
