@@ -1,29 +1,23 @@
 {
   "schema": 1,
   "track": "arbitraria-visual",
-  "sequence": 14,
-  "milestone": "V08",
-  "status": "qualified-await-live",
-  "question": "What qualified rendering machinery should be portable beyond the visual laboratory, without changing canonical simulation ownership?",
-  "compare": "V07 coherent opt-in profile; L01e corrected native shadows; L04 exact spatial renderer; independent controls and frozen receipts. Inspect explicit portable module dependencies, provenance, semantic inputs, performance and adoption constraints.",
-  "next": "V08 public-only packaging and deliberate adoption proposal: identify standalone rendering modules and dependencies, semantic contracts, pinned Three r160 compatibility and evidence; qualify portability independently. Do not automatically modify private Arbitraria or its closure. Upstream adoption only after human selects it. GEO-LIGHT-01 stays deferred. Cold portable-night activation latency is a separate measured software observation; reopen if actual handset impact warrants.",
+  "sequence": 15,
+  "milestone": "ADOPT",
+  "status": "awaiting-adoption-selection",
+  "question": "Which qualified public visual treatments should be adopted in canonical Arbitraria when the human chooses?",
+  "compare": "Portable v1 versioned native modules and standalone courtyard; public lab V08 qualified; separate private canonical simulation closure unchanged.",
+  "next": "Public V01–V08 visual laboratory complete. Human may choose continued public experiments, explicit portable v1 adoption into Arbitraria, or resuming canonical MET006 after compute budget reset. No private repository writes or private compute until selected. Use manifest and host contracts to adopt modularly and verify actual upstream witness. GEO-LIGHT-01 stays deferred.",
   "privateCompute": false,
-  "inFlight": {
-    "id": "V08",
-    "source": "00f3a57ee374d0d5647fde603ec42a48365043ab",
-    "workflow": 52776914720,
-    "expectedMaster": "7eaf5cbb0c5c2186d7ea79142f24035ddbb4feed",
-    "candidate": "08ed0987f82194aa3eba07611b40ee4ee86621e1"
-  },
+  "inFlight": null,
   "evidence": "evidence/V08.json",
   "program": "PROGRAM.md",
   "last": {
-    "id": "V07",
-    "source": "9d43587e46754f714d50c6395bf108e171bc0da1",
-    "live": "7eaf5cbb0c5c2186d7ea79142f24035ddbb4feed",
-    "workflow": 52773278218,
-    "observer": 52774269817,
-    "evidence": "evidence/V07.json"
+    "id": "V08",
+    "source": "00f3a57ee374d0d5647fde603ec42a48365043ab",
+    "live": "08ed0987f82194aa3eba07611b40ee4ee86621e1",
+    "workflow": 52776914720,
+    "observer": 52777672166,
+    "evidence": "evidence/V08.json"
   },
   "humanVisualObservation": {
     "date": "2026-12-30",
@@ -93,6 +87,16 @@
     "version": "1.0.0",
     "path": "portable/v1/",
     "manifest": "portable/v1/manifest.json",
-    "status": "public-only package qualified; deliberate private adoption not yet authorized"
+    "status": "live and independently verified; private adoption not yet selected",
+    "live": "08ed0987f82194aa3eba07611b40ee4ee86621e1",
+    "runtimeSmoke": {
+      "observer": 52777672166,
+      "entrypoints": [
+        "lab",
+        "world",
+        "portable"
+      ],
+      "status": "actual public origin and unmocked CDN, nonblank rendered canvas"
+    }
   }
 }
