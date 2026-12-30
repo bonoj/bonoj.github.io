@@ -31,7 +31,7 @@ export function createSolarShadows(THREE,renderer,scene,sun){
    // The region bounds include the actual heightfield even though it is not in
    // the object occluder map. No fit to the view or change upon zoom.
    if(cast||role==='heightfield-receiver'){if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();if(!o.geometry.boundingBox.isEmpty())bounds.union(o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld));}
-   o.onBeforeShadow=(_r,_o,_c,_sc,g,_m,part)=>{const count=part?.count??g.index?.count??g.attributes.position.count;const d=draws[kind]??(draws[kind]={draws:0,triangles:0});d.draws++;d.triangles+=count/3*(o.isInstancedMesh?o.count:1);};
+   o.onBeforeShadow=(_r,_o,_c,_sc,g,_m,part)=>{if(_sc!==camera)return;const count=part?.count??g.index?.count??g.attributes.position.count;const d=draws[kind]??(draws[kind]={draws:0,triangles:0});d.draws++;d.triangles+=count/3*(o.isInstancedMesh?o.count:1);};
   });
   if(!bounds.isEmpty()){bounds.getBoundingSphere(sphere);worldCentre.copy(sphere.center);worldRadius=sphere.radius+8;depthDistance=worldRadius+24;}
   // Last Canopy's -.0004 over its 149 m depth range is ~0.06 m.
