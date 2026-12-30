@@ -16,3 +16,5 @@ Prior visual work: [Material Lab](../material-lab/), [Painterly World](../painte
 
 ### Controls
 **V02 surface relief / Baseline palette / V01 metric color** cycles three render-only variants at identical geometry. **Light** rotates the sun; V02 perturbs the actual Lambert fragment normal for masonry foundations and timber frames, with distance-filtered and bounded slopes. No PBR, geometry displacement or physical material certification. **Inspect facade** brings the camera close; normal site/overview, orbit, zoom and ink remain. Use the frozen baseline separately when needed.
+
+V03 adds independent **Original ground / V03 continuous ground** comparison and **Inspect terrain**, selecting an existing dry sloped patch close to the chosen site. It replaces per-vertex index jitter with continuous rotated/warped metric color and bounded scale-filtered relief using actual frozen cover, slope, elevation and depth. Water geometry, heights, triangulation, history and vegetation placement are unchanged. Terrain appearance is illustrative; no physical soil/rock assignments or new water.

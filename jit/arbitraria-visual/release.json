@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "V02",
+  "id": "V03",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "b6df3fe402a025d6ed5b1919acc83daeb7295fa7",
+  "sourceCommit": "6dfff451960ae188039c932e085d156de97c6ad3",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,17 +18,18 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "e5b57f4747c43444bba3622db58535837164e956",
+    "index.html": "a990a5d2db6b828222770421144a5ce7937b886a",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "4298b606adf357d34c46e7085b9011cfaddbf2d3",
+    "regional-view.mjs": "6f0d42b66a5fd7ce52cbba8c424565fc79acd6ac",
     "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "d1503b631de01e0286b583d536841569f3d753b3"
+    "README.md": "dd6fdfd863ba676679f2b5c0264c372f75228b68",
+    "visual-terrain.mjs": "635f9d218218b1c541b78849f72e5ae226ea5e73"
   },
   "qualification": {
-    "workflow": 52718474793,
-    "job": 163157983706,
-    "artifact": 18227985154,
+    "workflow": 52720926980,
+    "job": 163166221386,
+    "artifact": 18227343523,
     "comparison": {
       "color": {
         "width": 900,
@@ -80,6 +81,51 @@
       "v01SHA256": "11888c9d171f23c7ffd874c099cf078b72a4a29e589c184a2def07933684c06d",
       "v02SHA256": "cf4ee7c6f50fffa7bbb87c068f49cd912ea107f505c1b1e8fd02fee865a3f724"
     },
+    "terrain": {
+      "geometry": {
+        "vertices": 15625,
+        "triangles": 30752,
+        "waterVertices": 30666,
+        "fnv32": "091cf16a"
+      },
+      "detail": {
+        "x": 188,
+        "y": 23.963766240353273,
+        "z": 204,
+        "slope": 0.23582103494253082,
+        "score": 0.4028508611216158
+      },
+      "ridge": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 327360,
+        "pixelFraction": 0.7641456582633053,
+        "meanAbsoluteChannelChange": 6.121061313414255
+      },
+      "town": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 40795,
+        "pixelFraction": 0.09522642390289449,
+        "meanAbsoluteChannelChange": 0.5195308123249299
+      },
+      "region": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 1577,
+        "pixelFraction": 0.003681139122315593,
+        "meanAbsoluteChannelChange": 0.04258481170245876
+      },
+      "weather": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 271943,
+        "pixelFraction": 0.6347875816993465,
+        "meanAbsoluteChannelChange": 10.006580298786181
+      },
+      "originalSHA256": "bd99df5dd55455da0172fb16fe18ec2afbca5e4fb6c1566d281ed52053f1e701",
+      "continuousSHA256": "08ff026e31fb0ff943fb8632c67b73f50d5680d6e7fb3856ead494c9f616a5ec"
+    },
     "state": {
       "count": "271",
       "ink-faces": "56538",
@@ -94,6 +140,6 @@
       "reserved-material": "39"
     }
   },
-  "visualAcceptance": "awaiting human judgment of V02; V01 exact screenshot parity",
+  "visualAcceptance": "awaiting human judgment of V03; V01 and V02 exact screenshot parity",
   "privateCompute": 0
 }
