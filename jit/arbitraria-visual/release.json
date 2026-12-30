@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "L02",
+  "id": "L03a",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "5544f7ff45b5f66a96a835dfa235e6b97db49455",
+  "sourceCommit": "78b576b795490165ff3fbedfc79bb3ebbdda3594",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,23 +18,24 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "46f8c45682b52523184c931570ca1eed2246034e",
+    "index.html": "ca5f7ee455ba10e48a753b6093b0023b97260e2e",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "d3f821f9cb3be84968826594be064cc0328cd70e",
+    "regional-view.mjs": "a775845633acb07a9cdde4c8adf9e871658bf392",
     "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "fae804268ff6579920031a5ba216f5e79149421c",
+    "README.md": "cc6a9034b75ea3526b36b55587e9306f1e9aaa09",
     "visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
     "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
     "visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
-    "visual-emitters.mjs": "b741daa799837f1db53bb277e6336b79a37da8c8"
+    "visual-emitters.mjs": "b741daa799837f1db53bb277e6336b79a37da8c8",
+    "visual-ambient.mjs": "ff10d8706b99b0a376ec8ea23016a677f01f51af"
   },
   "qualification": {
-    "workflow": 52753862217,
-    "job": 163277306909,
-    "artifact": 18242581413,
+    "workflow": 52756935461,
+    "job": 163287655999,
+    "artifact": 18243187212,
     "proof": {
       "status": "passed",
       "frozenOrigin": {
@@ -77,399 +78,238 @@
       "previousReference": {
         "id": "V06",
         "contactSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8",
-        "restoredSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8"
+        "restoredSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8",
+        "exactRestored": true
       },
-      "baselineSolar": {
-        "width": 420,
-        "height": 442,
-        "changedPixels": 52417,
-        "pixelFraction": 0.28235832794656324,
-        "meanAbsoluteChannelChange": 3.050136464842347
-      },
-      "route": {
-        "id": "site:1847→site:12777:2",
-        "from": "site:1847",
-        "to": "site:12777",
-        "length": 393.4019255956958,
-        "points": 99
-      },
-      "primary": {
-        "active": true,
-        "changed": true,
-        "casting": true,
-        "refresh": true,
-        "generation": 7,
-        "route": {
-          "id": "site:1847→site:12777:2",
-          "from": "site:1847",
-          "to": "site:12777",
-          "length": 393.4019255956958,
-          "points": 99
-        },
-        "cycle": 0.16,
-        "states": [
-          {
-            "id": "amber",
-            "active": true,
-            "cast": true,
-            "position": [
-              20,
-              6.772714837574527,
-              -137.0597837483849
-            ],
-            "metres": 62.944308095311385,
-            "segment": 15,
-            "range": 19,
-            "intensity": 62
-          },
-          {
-            "id": "cyan",
-            "active": true,
-            "cast": false,
-            "position": [
-              16,
-              7.068615844049632,
-              -134.5744794198675
-            ],
-            "metres": 69.44430809531129,
-            "segment": 17,
-            "range": 17,
-            "intensity": 46
-          }
-        ],
-        "shadowMode": "primary",
-        "distortionFallback": false,
-        "lastMap": {
-          "generation": 7,
-          "maps": {
-            "amber": {
-              "faceSize": 512,
-              "width": 2048,
-              "height": 1024,
-              "draws": {
-                "draws": 18,
-                "triangles": 3294156
-              }
-            }
-          },
-          "submissionMs": 29.300000000046566
-        },
-        "submissionMs": 29.300000000046566
-      },
-      "both": {
-        "active": true,
-        "changed": true,
-        "casting": true,
-        "refresh": true,
-        "generation": 8,
-        "route": {
-          "id": "site:1847→site:12777:2",
-          "from": "site:1847",
-          "to": "site:12777",
-          "length": 393.4019255956958,
-          "points": 99
-        },
-        "cycle": 0.16,
-        "states": [
-          {
-            "id": "amber",
-            "active": true,
-            "cast": true,
-            "position": [
-              20,
-              6.772714837574527,
-              -137.0597837483849
-            ],
-            "metres": 62.944308095311385,
-            "segment": 15,
-            "range": 19,
-            "intensity": 62
-          },
-          {
-            "id": "cyan",
-            "active": true,
-            "cast": true,
-            "position": [
-              16,
-              7.068615844049632,
-              -134.5744794198675
-            ],
-            "metres": 69.44430809531129,
-            "segment": 17,
-            "range": 17,
-            "intensity": 46
-          }
-        ],
-        "shadowMode": "both",
-        "distortionFallback": false,
-        "lastMap": {
-          "generation": 8,
-          "maps": {
-            "amber": {
-              "faceSize": 512,
-              "width": 2048,
-              "height": 1024,
-              "draws": {
-                "draws": 18,
-                "triangles": 3294156
-              }
-            },
-            "cyan": {
-              "faceSize": 512,
-              "width": 2048,
-              "height": 1024,
-              "draws": {
-                "draws": 18,
-                "triangles": 3294156
-              }
-            }
-          },
-          "submissionMs": 693.4000000000233
-        },
-        "submissionMs": 693.4000000000233
-      },
-      "shadowEffect": {
-        "width": 420,
-        "height": 442,
-        "changedPixels": 52486,
-        "pixelFraction": 0.28273001508295625,
-        "meanAbsoluteChannelChange": 3.219528837175896
-      },
-      "contributions": {
-        "cyan": {
-          "width": 420,
-          "height": 442,
-          "changedPixels": 106828,
-          "pixelFraction": 0.5754578754578754,
-          "meanAbsoluteChannelChange": 8.12414709473533
-        },
-        "amber": {
-          "width": 420,
-          "height": 442,
-          "changedPixels": 117984,
-          "pixelFraction": 0.6355526826115061,
-          "meanAbsoluteChannelChange": 13.81854126265891
-        },
-        "addAmber": {
-          "width": 420,
-          "height": 442,
-          "changedPixels": 117380,
-          "pixelFraction": 0.632299073475544,
-          "meanAbsoluteChannelChange": 11.817313079077785
-        },
-        "addCyan": {
-          "width": 420,
-          "height": 442,
-          "changedPixels": 105253,
-          "pixelFraction": 0.5669737125619478,
-          "meanAbsoluteChannelChange": 6.122918911154205
-        }
-      },
-      "initial": [
-        {
-          "id": "amber",
+      "ambient": {
+        "near": {
           "active": true,
-          "cast": true,
-          "position": [
-            20,
-            6.772714837574527,
-            -137.0597837483849
-          ],
-          "metres": 62.944308095311385,
-          "segment": 15,
-          "range": 19,
-          "intensity": 62
-        },
-        {
-          "id": "cyan",
-          "active": true,
-          "cast": false,
-          "position": [
-            16,
-            7.068615844049632,
-            -134.5744794198675
-          ],
-          "metres": 69.44430809531129,
-          "segment": 17,
-          "range": 17,
-          "intensity": 46
-        }
-      ],
-      "moved": [
-        {
-          "id": "amber",
-          "active": true,
-          "cast": false,
-          "position": [
-            16.073702578891954,
-            7.100750498455759,
-            -136
-          ],
-          "metres": 67.94430809531143,
-          "segment": 16,
-          "range": 19,
-          "intensity": 62
-        },
-        {
-          "id": "cyan",
-          "active": true,
-          "cast": false,
-          "position": [
-            16,
-            6.951245264421328,
-            -129.57588819482862
-          ],
-          "metres": 74.44430809531151,
-          "segment": 18,
-          "range": 17,
-          "intensity": 46
-        }
-      ],
-      "illuminationMovement": {
-        "positive": 57434,
-        "negative": 49408
-      },
-      "samples": [
-        {
-          "time": 48168.5,
-          "cycle": 0.17804770017139396
-        },
-        {
-          "time": 48492.90000000002,
-          "cycle": 0.18059013815891897
-        },
-        {
-          "time": 48674.19999999995,
-          "cycle": 0.18198794524684145
-        },
-        {
-          "time": 48684,
-          "cycle": 0.18211529591988182
-        },
-        {
-          "time": 49190.5,
-          "cycle": 0.18592742774340845
-        }
-      ],
-      "refreshed": {
-        "active": true,
-        "changed": true,
-        "casting": true,
-        "refresh": true,
-        "generation": 10,
-        "route": {
-          "id": "site:1847→site:12777:2",
-          "from": "site:1847",
-          "to": "site:12777",
-          "length": 393.4019255956958,
-          "points": 99
-        },
-        "cycle": 0.177709648008024,
-        "states": [
-          {
-            "id": "amber",
-            "active": true,
-            "cast": true,
-            "position": [
-              16,
-              7.056058236805279,
-              -134.1076386556609
-            ],
-            "metres": 69.91131772328987,
-            "segment": 17,
-            "range": 19,
-            "intensity": 62
-          },
-          {
-            "id": "cyan",
-            "active": true,
-            "cast": false,
-            "position": [
-              16,
-              6.916108031646451,
-              -127.6092080305837
-            ],
-            "metres": 76.41131772328995,
-            "segment": 19,
-            "range": 17,
-            "intensity": 46
-          }
-        ],
-        "shadowMode": "primary",
-        "distortionFallback": false,
-        "lastMap": {
-          "generation": 10,
-          "maps": {
-            "amber": {
-              "faceSize": 512,
-              "width": 2048,
-              "height": 1024,
-              "draws": {
-                "draws": 18,
-                "triangles": 3294156
-              }
-            }
-          },
-          "submissionMs": 15.800000000046566
-        },
-        "submissionMs": 15.800000000046566
-      },
-      "history": {
-        "early": {
-          "active": false,
-          "changed": true,
-          "casting": false,
-          "refresh": false,
-          "generation": 10,
-          "route": null,
-          "cycle": 0.177709648008024,
-          "states": [
-            {
-              "id": "amber",
-              "active": false,
-              "cast": false,
-              "position": null,
-              "metres": null,
-              "segment": null,
-              "range": 19,
-              "intensity": 0
-            },
-            {
-              "id": "cyan",
-              "active": false,
-              "cast": false,
-              "position": null,
-              "metres": null,
-              "segment": null,
-              "range": 17,
-              "intensity": 0
-            }
-          ],
-          "shadowMode": "primary",
-          "distortionFallback": false,
-          "lastMap": {
-            "generation": 10,
-            "maps": {
-              "amber": {
-                "faceSize": 512,
-                "width": 2048,
-                "height": 1024,
-                "draws": {
-                  "draws": 18,
-                  "triangles": 3294156
-                }
-              }
-            },
-            "submissionMs": 15.800000000046566
-          },
-          "submissionMs": 15.099999999976717
-        },
-        "restored": {
-          "active": true,
-          "changed": true,
-          "casting": true,
+          "reason": "active",
           "refresh": true,
-          "generation": 11,
+          "generation": 1,
+          "last": {
+            "generation": 1,
+            "width": 900,
+            "height": 476,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 1277,
+            "excluded": 2234,
+            "normalCalls": 109,
+            "normalTriangles": 589392,
+            "submissionMs": 38.19999999999709
+          }
+        },
+        "facade": {
+          "width": 900,
+          "height": 476,
+          "changedPixels": 39154,
+          "pixelFraction": 0.09139589169000933,
+          "meanAbsoluteChannelChange": 0.43215141612200436,
+          "darker": 39154,
+          "lighter": 0,
+          "max": 62
+        },
+        "grove": {
+          "width": 900,
+          "height": 476,
+          "changedPixels": 17601,
+          "pixelFraction": 0.041085434173669465,
+          "meanAbsoluteChannelChange": 0.18544506691565515,
+          "darker": 17601,
+          "lighter": 0,
+          "max": 73
+        },
+        "directOnly": {
+          "width": 900,
+          "height": 476,
+          "changedPixels": 0,
+          "pixelFraction": 0,
+          "meanAbsoluteChannelChange": 0,
+          "darker": 0,
+          "lighter": 0,
+          "max": 0
+        },
+        "cacheBefore": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "generation": 3,
+          "last": {
+            "generation": 3,
+            "width": 900,
+            "height": 476,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 1277,
+            "excluded": 2234,
+            "normalCalls": 344,
+            "normalTriangles": 606774,
+            "submissionMs": 21.20000000001164
+          }
+        },
+        "cacheAfter": {
+          "active": true,
+          "reason": "active",
+          "refresh": false,
+          "generation": 3,
+          "last": {
+            "generation": 3,
+            "width": 900,
+            "height": 476,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 1277,
+            "excluded": 2234,
+            "normalCalls": 344,
+            "normalTriangles": 606774,
+            "submissionMs": 21.20000000001164
+          }
+        },
+        "orthoReceipt": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "generation": 4,
+          "last": {
+            "generation": 4,
+            "width": 900,
+            "height": 476,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 1277,
+            "excluded": 2234,
+            "normalCalls": 273,
+            "normalTriangles": 602000,
+            "submissionMs": 36
+          }
+        },
+        "ortho": {
+          "width": 900,
+          "height": 476,
+          "changedPixels": 15684,
+          "pixelFraction": 0.03661064425770308,
+          "meanAbsoluteChannelChange": 0.15630641145347027,
+          "darker": 15684,
+          "lighter": 0,
+          "max": 55
+        },
+        "sunWithAO": {
+          "active": true,
+          "reason": "active",
+          "refresh": false,
+          "radius": 369.5288389017046,
+          "texel": 0.3608680067399459,
+          "generation": 3,
+          "mapSize": 2048,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
+          ],
+          "architecture": "native-object-only",
+          "comparison": "stock-PCFSoft",
+          "lastMap": {
+            "generation": 3,
+            "draws": {
+              "vegetation": {
+                "draws": 46,
+                "triangles": 557130
+              },
+              "buildings": {
+                "draws": 1230,
+                "triangles": 110986
+              }
+            },
+            "submissionMs": 34.80000000000291,
+            "radius": 369.5288389017046,
+            "texel": 0.3608680067399459,
+            "mapSize": 2048
+          },
+          "submissionMs": 5.600000000005821
+        },
+        "sunChanged": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "radius": 369.5288389017046,
+          "texel": 0.3608680067399459,
+          "generation": 4,
+          "mapSize": 2048,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
+          ],
+          "architecture": "native-object-only",
+          "comparison": "stock-PCFSoft",
+          "lastMap": {
+            "generation": 4,
+            "draws": {
+              "vegetation": {
+                "draws": 46,
+                "triangles": 557130
+              },
+              "buildings": {
+                "draws": 1230,
+                "triangles": 110986
+              }
+            },
+            "submissionMs": 19.80000000000291,
+            "radius": 369.5288389017046,
+            "texel": 0.3608680067399459,
+            "mapSize": 2048
+          },
+          "submissionMs": 19.80000000000291
+        },
+        "sunAOReceipt": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "generation": 5,
+          "last": {
+            "generation": 5,
+            "width": 420,
+            "height": 442,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 1277,
+            "excluded": 2234,
+            "normalCalls": 229,
+            "normalTriangles": 598130,
+            "submissionMs": 8.200000000011642
+          }
+        },
+        "sunAOChanged": {
+          "active": true,
+          "reason": "active",
+          "refresh": false,
+          "generation": 5,
+          "last": {
+            "generation": 5,
+            "width": 420,
+            "height": 442,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 1277,
+            "excluded": 2234,
+            "normalCalls": 229,
+            "normalTriangles": 598130,
+            "submissionMs": 8.200000000011642
+          }
+        },
+        "local": {
+          "active": true,
+          "changed": false,
+          "casting": true,
+          "refresh": false,
+          "generation": 7,
           "route": {
             "id": "site:1847→site:12777:2",
             "from": "site:1847",
@@ -477,19 +317,19 @@
             "length": 393.4019255956958,
             "points": 99
           },
-          "cycle": 0.177709648008024,
+          "cycle": 0.10965882410017763,
           "states": [
             {
               "id": "amber",
               "active": true,
               "cast": true,
               "position": [
-                16,
-                7.056058236805279,
-                -134.1076386556609
+                20,
+                6.917805690992911,
+                -156.86349987623385
               ],
-              "metres": 69.91131772328987,
-              "segment": 17,
+              "metres": 43.13999255956951,
+              "segment": 10,
               "range": 19,
               "intensity": 62
             },
@@ -498,12 +338,12 @@
               "active": true,
               "cast": false,
               "position": [
-                16,
-                6.916108031646451,
-                -127.6092080305837
+                20,
+                6.874269161056887,
+                -150.36366019281942
               ],
-              "metres": 76.41131772328995,
-              "segment": 19,
+              "metres": 49.639992559569585,
+              "segment": 12,
               "range": 17,
               "intensity": 46
             }
@@ -511,125 +351,76 @@
           "shadowMode": "primary",
           "distortionFallback": false,
           "lastMap": {
-            "generation": 11,
+            "generation": 7,
             "maps": {
               "amber": {
                 "faceSize": 512,
                 "width": 2048,
                 "height": 1024,
                 "draws": {
-                  "draws": 18,
-                  "triangles": 3294156
+                  "draws": 28,
+                  "triangles": 3295074
                 }
               }
             },
-            "submissionMs": 10.5
+            "submissionMs": 11.60000000000582
           },
-          "submissionMs": 10.5
+          "submissionMs": 5218
+        },
+        "localAO": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "generation": 14,
+          "last": {
+            "generation": 14,
+            "width": 420,
+            "height": 442,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 1283,
+            "excluded": 2230,
+            "normalCalls": 30,
+            "normalTriangles": 582246,
+            "submissionMs": 12.60000000000582
+          }
+        },
+        "localEffect": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 5277,
+          "pixelFraction": 0.028425985778926955,
+          "meanAbsoluteChannelChange": 0.10742117359764418,
+          "darker": 5277,
+          "lighter": 0,
+          "max": 19
+        },
+        "mobileAO": {
+          "active": true,
+          "reason": "active",
+          "refresh": false,
+          "generation": 16,
+          "last": {
+            "generation": 16,
+            "width": 390,
+            "height": 574,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 1283,
+            "excluded": 2230,
+            "normalCalls": 23,
+            "normalTriangles": 581634,
+            "submissionMs": 9.299999999988358
+          }
         }
       },
-      "daylight": {
-        "active": true,
-        "reason": "active",
-        "refresh": true,
-        "radius": 369.5288389017046,
-        "texel": 0.3608680067399459,
-        "generation": 5,
-        "mapSize": 2048,
-        "centre": [
-          2.091278076171875,
-          15.557085990905762,
-          0.22314453125
-        ],
-        "architecture": "native-object-only",
-        "comparison": "stock-PCFSoft",
-        "lastMap": {
-          "generation": 5,
-          "draws": {
-            "vegetation": {
-              "draws": 46,
-              "triangles": 557130
-            },
-            "buildings": {
-              "draws": 1230,
-              "triangles": 110986
-            }
-          },
-          "submissionMs": 730.5999999999767,
-          "radius": 369.5288389017046,
-          "texel": 0.3608680067399459,
-          "mapSize": 2048
-        },
-        "submissionMs": 730.5999999999767
-      },
-      "localDay": {
-        "active": true,
-        "changed": false,
-        "casting": true,
-        "refresh": false,
-        "generation": 11,
-        "route": {
-          "id": "site:1847→site:12777:2",
-          "from": "site:1847",
-          "to": "site:12777",
-          "length": 393.4019255956958,
-          "points": 99
-        },
-        "cycle": 0.177709648008024,
-        "states": [
-          {
-            "id": "amber",
-            "active": true,
-            "cast": true,
-            "position": [
-              16,
-              7.056058236805279,
-              -134.1076386556609
-            ],
-            "metres": 69.91131772328987,
-            "segment": 17,
-            "range": 19,
-            "intensity": 62
-          },
-          {
-            "id": "cyan",
-            "active": true,
-            "cast": false,
-            "position": [
-              16,
-              6.916108031646451,
-              -127.6092080305837
-            ],
-            "metres": 76.41131772328995,
-            "segment": 19,
-            "range": 17,
-            "intensity": 46
-          }
-        ],
-        "shadowMode": "primary",
-        "distortionFallback": false,
-        "lastMap": {
-          "generation": 11,
-          "maps": {
-            "amber": {
-              "faceSize": 512,
-              "width": 2048,
-              "height": 1024,
-              "draws": {
-                "draws": 18,
-                "triangles": 3294156
-              }
-            }
-          },
-          "submissionMs": 10.5
-        },
-        "submissionMs": 730.8000000000466
-      },
-      "mobile": "no horizontal overflow; state unchanged; software render only",
+      "mobile": "no horizontal overflow; state/geometry unchanged; software renderer only",
       "screenshots": 2
     },
-    "modelVisualInspection": "Actual night primary and dual shadow, moved position and daytime plus sun frames directly inspected; independently colored pools and actual tree occlusion clear; the fixture is intentionally illustrative, not canonical geometry."
+    "modelVisualInspection": "Actually inspected facade, grove, orthographic settlement, sun-plus-AO and night portable-light-plus-AO views; subtle localized contact and unchanged visibly colored direct-light pools; no obvious large halo or band. Browser gate exact V06 and direct-only negative control."
   },
-  "humanVisualAcceptance": "pending; physical handset not retested",
+  "humanVisualAcceptance": "pending; physical device not measured",
   "privateCompute": 0
 }
