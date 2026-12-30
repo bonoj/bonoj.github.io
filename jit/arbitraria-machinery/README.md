@@ -1,4 +1,4 @@
-# Arbitraria · functional machinery — MCH01
+# Arbitraria · functional machinery — MCH02
 
 [Open workbench](./) · [world](../arbitraria-visual/?profile=world) · [public research program](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-machinery/jit/arbitraria-machinery/PROGRAM.md)
 
@@ -18,4 +18,16 @@ A bounded illustrative kinematic machine, not a canonical workshop, real industr
 
 `projection.mjs` consumes solver positions/angles, uses the exact shared gear outline and unchanged portable v2 native ink/solar style. No hidden pose clock. `main.mjs` controls time and projection; data-state contains solver, actual native transform receipt, profile fingerprint, rejection and shadow state. Physical support is a bounded footprint and bearing contact check, not stress analysis; an ideal specified drive does not imply energy sufficiency.
 
-Next: MCH02 reusable transmission and rotary/linear conversion. Canonical integration, deep-time geology, materials/polish and power/production remain separately scoped. No private compute.
+Next: MCH03 finite power, load and stoppage. Canonical integration, deep-time geology, materials/polish and power/production remain separately scoped. No private compute.
+
+## MCH02 — compound transmission and rotary-to-linear motion
+
+[Compound + crank](./?layout=compound-crank) · [single-stage crank](./?layout=crank) · [compound gears alone](./?layout=compound).
+
+The intermediate shaft has two named axially separated hub ports; two 12:24 external stages use the same MCH01 tooth geometry and ordinary coaxial/mesh relations. Input +36 rpm → intermediate −18 rpm → output +9 rpm. The two gear planes are .76 m apart measured face clearance, and each actual sampled pitch sweep preserved its modeled ~7mm clearance. No extra animation clock.
+
+The crank uses the output shaft's resolved mate and exposes an actual revolute pin. An explicit rod (1.9 modeled metres), second revolute pin and fixed X-axis prismatic guide compose a planar linkage with a validated reach, supported guide footprint and bounded slider envelope. Rotary driver phase yields the pin and actual constrained carriage position, rod angle and linear velocity. At radius .28/.45/.62, stroke .56/.90/1.24 modeled metres, same linkage graph; compound period 6.67s versus single reduction 3.33s with the same commanded input. The guide sleeves/rail and rod end geometry derive from the same frames.
+
+Try **Inspect linkage**, change crank radius, Reverse, Drive off, Separate and Try short rod. Too-short rod/faulty joints are deliberately rejected unchanged. Assembly/radius/coupling changes reset the separate fixture clock; time scrub/drive events replay exact. The new view renders actual pin/rod/slider transformations and reports error in `data-state`; no standalone oscillator. All six radius/stage combinations and 1206 sampled poses qualified, with actual pin and rod-end coordinates agreeing to numerical precision. MCH01 remains a full functional regression. Both are only ideal kinematics; torque, power, energy, load and material processing start in subsequent milestones.
+
+Pure additions: `linkage.mjs` exports `makeExtendedFixture`, `buildFixture`, `compileLinkage`, `evaluateLinkage` and `tryLinkage`. `linkage-view.mjs` projects verified constraint state. The fixture supports one inline positive-X branch, fixed parallel axes, no full collision/dynamics/force solver. Sampled gear envelopes and linkage endpoints are verified, not a universal continuous collision or real-world industrial design guarantee. 

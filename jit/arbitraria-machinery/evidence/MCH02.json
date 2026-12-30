@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "id": "MCH02",
+  "status": "qualified-await-live",
+  "source": "fd93179d9d095ce7d85d81fab52aa3f28263be80",
+  "candidate": "5b219a4b2f24c93b524c17f9d8f529080974719d",
+  "proof": {
+    "status": "passed",
+    "workflow": 52823456241,
+    "qualifiedSource": "fd93179d9d095ce7d85d81fab52aa3f28263be80",
+    "priorRelease": "dc1dc2b2781377841b559e5d05e97b9692d4debb",
+    "native": {
+      "status": "passed",
+      "samples": 1206,
+      "compounds": [
+        {
+          "coupled": true,
+          "output": 9,
+          "intermediate": -18,
+          "components": 16,
+          "relations": 15,
+          "axial": [
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-a",
+                "wheel-c"
+              ],
+              "axial": 0.76,
+              "radial": 0.5208000000000003
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-a",
+                "wheel-d"
+              ],
+              "axial": 0.76,
+              "radial": 1.9608000000000005
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-b",
+                "wheel-c"
+              ],
+              "axial": 0.76,
+              "radial": -2.3592
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-b",
+                "wheel-d"
+              ],
+              "axial": 0.76,
+              "radial": -0.9191999999999996
+            }
+          ]
+        },
+        {
+          "coupled": false,
+          "output": 0,
+          "intermediate": 0,
+          "components": 16,
+          "relations": 15,
+          "axial": [
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-a",
+                "wheel-c"
+              ],
+              "axial": 0.76,
+              "radial": 0.5208000000000003
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-a",
+                "wheel-d"
+              ],
+              "axial": 0.76,
+              "radial": 1.9608000000000005
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-b",
+                "wheel-c"
+              ],
+              "axial": 0.76,
+              "radial": -2.3592
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-b",
+                "wheel-d"
+              ],
+              "axial": 0.76,
+              "radial": -0.9191999999999996
+            }
+          ]
+        }
+      ],
+      "clearances": [
+        {
+          "edge": "mesh-ab",
+          "samples": 41,
+          "min": 0.007104783118143082,
+          "max": 0.007434078395429369,
+          "crossings": 0
+        },
+        {
+          "edge": "mesh-cd",
+          "samples": 41,
+          "min": 0.007104782999501333,
+          "max": 0.0074340780521926254,
+          "crossings": 0
+        }
+      ],
+      "maxRod": 8.881784197001252e-16,
+      "maxGuide": 0,
+      "maxVelocity": 1.2103607005542472e-10,
+      "rows": [
+        {
+          "mode": "crank",
+          "radius": 0.28,
+          "outputRPM": -18,
+          "period": 3.3333333333333335,
+          "stroke": 0.5599999999999998,
+          "range": [
+            -0.27999672745064563,
+            0.27999559620791326
+          ],
+          "left": 2.7,
+          "right": 3.26,
+          "guideMargin": 0.13999999999999999,
+          "negative": {
+            "rod": "rod-reach",
+            "axis": "linkage-port",
+            "missing": "linkage-relations",
+            "offset": "linkage-schema",
+            "frame": "rod-frame"
+          },
+          "held": true,
+          "disconnected": true
+        },
+        {
+          "mode": "crank",
+          "radius": 0.45,
+          "outputRPM": -18,
+          "period": 3.3333333333333335,
+          "stroke": 0.9000000000000001,
+          "range": [
+            -0.4499952924597306,
+            0.4499923705629536
+          ],
+          "left": 2.5300000000000002,
+          "right": 3.43,
+          "guideMargin": 0.1400000000000001,
+          "negative": {
+            "rod": "rod-reach",
+            "axis": "linkage-port",
+            "missing": "linkage-relations",
+            "offset": "linkage-schema",
+            "frame": "rod-frame"
+          },
+          "held": true,
+          "disconnected": true
+        },
+        {
+          "mode": "crank",
+          "radius": 0.62,
+          "outputRPM": -18,
+          "period": 3.3333333333333335,
+          "stroke": 1.2400000000000002,
+          "range": [
+            -0.6199942744712046,
+            0.6199887279156049
+          ],
+          "left": 2.36,
+          "right": 3.6,
+          "guideMargin": 0.13999999999999987,
+          "negative": {
+            "rod": "rod-reach",
+            "axis": "linkage-port",
+            "missing": "linkage-relations",
+            "offset": "linkage-schema",
+            "frame": "rod-frame"
+          },
+          "held": true,
+          "disconnected": true
+        },
+        {
+          "mode": "compound-crank",
+          "radius": 0.28,
+          "outputRPM": 9,
+          "period": 6.666666666666667,
+          "stroke": 0.5599999999999998,
+          "range": [
+            -0.2799991818619707,
+            0.2799988990493807
+          ],
+          "left": 3.7800000000000002,
+          "right": 4.34,
+          "guideMargin": 0.13999999999999999,
+          "negative": {
+            "rod": "rod-reach",
+            "axis": "linkage-port",
+            "missing": "linkage-relations",
+            "offset": "linkage-schema",
+            "frame": "rod-frame"
+          },
+          "held": true,
+          "disconnected": true
+        },
+        {
+          "mode": "compound-crank",
+          "radius": 0.45,
+          "outputRPM": 9,
+          "period": 6.666666666666667,
+          "stroke": 0.9000000000000001,
+          "range": [
+            -0.4499988231146883,
+            0.4499980926356981
+          ],
+          "left": 3.6100000000000003,
+          "right": 4.51,
+          "guideMargin": 0.1400000000000001,
+          "negative": {
+            "rod": "rod-reach",
+            "axis": "linkage-port",
+            "missing": "linkage-relations",
+            "offset": "linkage-schema",
+            "frame": "rod-frame"
+          },
+          "held": true,
+          "disconnected": true
+        },
+        {
+          "mode": "compound-crank",
+          "radius": 0.62,
+          "outputRPM": 9,
+          "period": 6.666666666666667,
+          "stroke": 1.2400000000000002,
+          "range": [
+            -0.619998568618533,
+            0.6199971819708883
+          ],
+          "left": 3.44,
+          "right": 4.68,
+          "guideMargin": 0.13999999999999987,
+          "negative": {
+            "rod": "rod-reach",
+            "axis": "linkage-port",
+            "missing": "linkage-relations",
+            "offset": "linkage-schema",
+            "frame": "rod-frame"
+          },
+          "held": true,
+          "disconnected": true
+        }
+      ],
+      "unsupportedGuide": "rejected",
+      "authority": "kinematic only; no power or work"
+    },
+    "browser": {
+      "status": "passed",
+      "live": false,
+      "url": "http://127.0.0.1:36459/jit/arbitraria-machinery/?layout=compound-crank",
+      "canvas": {
+        "width": 430,
+        "height": 452,
+        "colorBins": 315
+      },
+      "compound": {
+        "rpm": 9,
+        "intermediate": -18,
+        "gears": [
+          {
+            "id": "mesh-ab",
+            "a": "wheel-a",
+            "b": "wheel-b",
+            "ratio": -0.5,
+            "offset": -0.13089969389957448,
+            "contactAngle": 0,
+            "pitchDistance": 2.16,
+            "teeth": [
+              12,
+              24
+            ]
+          },
+          {
+            "id": "mesh-cd",
+            "a": "wheel-c",
+            "b": "wheel-d",
+            "ratio": -0.5,
+            "offset": -0.13089969389957448,
+            "contactAngle": 0,
+            "pitchDistance": 2.16,
+            "teeth": [
+              12,
+              24
+            ]
+          }
+        ],
+        "axial": [
+          {
+            "kind": "unmeshed-clearance",
+            "ids": [
+              "wheel-a",
+              "wheel-c"
+            ],
+            "axial": 0.76,
+            "radial": 0.5208000000000003
+          },
+          {
+            "kind": "unmeshed-clearance",
+            "ids": [
+              "wheel-a",
+              "wheel-d"
+            ],
+            "axial": 0.76,
+            "radial": 1.9608000000000005
+          },
+          {
+            "kind": "unmeshed-clearance",
+            "ids": [
+              "wheel-b",
+              "wheel-c"
+            ],
+            "axial": 0.76,
+            "radial": -2.3592
+          },
+          {
+            "kind": "unmeshed-clearance",
+            "ids": [
+              "wheel-b",
+              "wheel-d"
+            ],
+            "axial": 0.76,
+            "radial": -0.9191999999999996
+          }
+        ]
+      },
+      "link": {
+        "mode": "compound-crank",
+        "stroke": 0.9,
+        "rodLength": 1.9,
+        "actual": {
+          "head": [
+            2.2593138457596758,
+            2.6689040442288308,
+            2.15
+          ],
+          "tail": [
+            4.107925010921127,
+            2.23,
+            2.15
+          ],
+          "carriage": [
+            4.107925010921126,
+            2.23,
+            2.15
+          ],
+          "guide": [
+            4.0600000000000005,
+            2.23,
+            2.15
+          ],
+          "rodLength": 1.9000000000000001,
+          "coincidentError": 8.881784197001252e-16,
+          "guideError": 0,
+          "parts": 16,
+          "ink": {
+            "style": {
+              "day": "#493b35",
+              "night": "#14182a",
+              "surfaceOpacity": 0.4,
+              "stockOpacity": 0.65,
+              "stockInitial": "#51483d",
+              "visibleNames": [
+                "polygon-ink",
+                "vegetation-ink"
+              ]
+            },
+            "registered": 1,
+            "night": 0
+          }
+        },
+        "crank": [
+          2.2593138457596753,
+          2.6689040442288308,
+          2.15
+        ],
+        "maxError": 8.881784197001252e-16,
+        "radii": [
+          1.24,
+          0.56
+        ],
+        "held": true,
+        "disconnected": true,
+        "reversal": [
+          -0.3763001675192377,
+          0.3763001675192377
+        ]
+      },
+      "movement": {
+        "changed": 33883,
+        "mean": 5.805210262742677
+      },
+      "restoreSHA256": "7e18bd810fcc30d84686e1355641c8e235a6fc1301bf12f43ca108bdaca98f40",
+      "rejection": {
+        "accepted": false,
+        "error": {
+          "code": "rod-reach",
+          "detail": "rod must exceed crank radius with clearance"
+        },
+        "before": "8c289414",
+        "after": "8c289414",
+        "unchanged": true,
+        "assembly": "8baaff19",
+        "linkage": "988f3f70"
+      },
+      "draws": 251,
+      "triangles": 22000,
+      "authority": "kinematic-only; no energy or work"
+    },
+    "mch01": {
+      "native": {
+        "status": "passed",
+        "samples": 808,
+        "maxError": 1.7763568394002505e-15,
+        "maxPhase": 9.457491988727826e-14,
+        "clearance": [
+          {
+            "mode": "reduce",
+            "samples": 51,
+            "min": 0.007083923523430794,
+            "max": 0.007434078395429326,
+            "crossings": 0,
+            "oldCrossings": 328
+          },
+          {
+            "mode": "increase",
+            "samples": 51,
+            "min": 0.0070839235729045135,
+            "max": 0.0074340780521922716,
+            "crossings": 0,
+            "oldCrossings": 328
+          },
+          {
+            "mode": "equal",
+            "samples": 51,
+            "min": 0.007132621983161346,
+            "max": 0.007275854240778823,
+            "crossings": 0,
+            "oldCrossings": 344
+          }
+        ]
+      },
+      "browser": {
+        "status": "passed",
+        "ratios": {
+          "reduction": -18,
+          "increase": -72,
+          "equal": -36,
+          "direct": 36,
+          "reverse": 18,
+          "separated": 0
+        },
+        "maxPose": 4.440892098500626e-16,
+        "maxCentre": 0,
+        "restoredSHA256": "5ca5c84e7972958f22021fc3097a09a400072717f1ba82951a7b62ea127471bc"
+      }
+    },
+    "inspection": "Actual overview and close linkage images reviewed internally; both compound gear planes, shared shaft, crank and rod joints and guide carriage visible and matches native receipt. No new observed artifact; no device FPS or calibrated contact-force claim.",
+    "privateCompute": 0
+  },
+  "privateCompute": 0
+}
