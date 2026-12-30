@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "track": "arbitraria-visual",
-  "sequence": 15,
-  "milestone": "ADOPT",
-  "status": "awaiting-adoption-selection",
-  "question": "Which qualified public visual treatments should be adopted in canonical Arbitraria when the human chooses?",
-  "compare": "Portable v1 versioned native modules and standalone courtyard; public lab V08 qualified; separate private canonical simulation closure unchanged.",
-  "next": "Public V01–V08 visual laboratory complete. Human may choose continued public experiments, explicit portable v1 adoption into Arbitraria, or resuming canonical MET006 after compute budget reset. No private repository writes or private compute until selected. Use manifest and host contracts to adopt modularly and verify actual upstream witness. GEO-LIGHT-01 stays deferred.",
+  "sequence": 16,
+  "milestone": "ACT01",
+  "status": "ready",
+  "question": "Can the two existing native lantern fixtures become readable articulated inhabitants with deterministic walking, real hand sockets and unchanged route/lighting admission?",
+  "compare": "V08 actual Arbitraria entry and original L02 capsule fixtures; matched actual route, pose, sun and midnight, legibility and attachment metrics; preserve frozen state and exact V06.",
+  "next": "Execute ACT01 in ACTORS.md: modular joint hierarchy, reusable pose/distance-driven gait and carried-light socket, reversible articulated/legacy comparison, actual real-scene motion and lighting qualification/relay. No private compute or canonical population changes. Continue ACT02–ACT06 as separately arrow-authorized milestones. V08 portability and private adoption explicitly parked.",
   "privateCompute": false,
   "inFlight": null,
-  "evidence": "evidence/V08.json",
+  "evidence": "ACTORS.md",
   "program": "PROGRAM.md",
   "last": {
     "id": "V08",
@@ -108,6 +108,46 @@
       "test": "tests/visual-tree-shadow.mjs",
       "run": 52780054494,
       "requirement": "actual tree cast on/off isolated per emitter, diagnostic clear sight to original ground, same caster draw receipts with cutaway; normal view inspected."
+    }
+  },
+  "actorProgram": "ACTORS.md",
+  "actorTrack": {
+    "id": "ACT",
+    "status": "planned",
+    "frontier": "ACT01",
+    "runtimeChanges": false,
+    "canonicalAuthority": false,
+    "primaryWitness": "actual frozen public A007 visual laboratory",
+    "portableV1": "preserved"
+  },
+  "parkedAdoption": {
+    "milestone": "ADOPT",
+    "status": "awaiting-adoption-selection",
+    "question": "Which qualified public visual treatments should be adopted in canonical Arbitraria when the human chooses?",
+    "next": "Public V01–V08 visual laboratory complete. Human may choose continued public experiments, explicit portable v1 adoption into Arbitraria, or resuming canonical MET006 after compute budget reset. No private repository writes or private compute until selected. Use manifest and host contracts to adopt modularly and verify actual upstream witness. GEO-LIGHT-01 stays deferred.",
+    "last": {
+      "id": "V08",
+      "source": "00f3a57ee374d0d5647fde603ec42a48365043ab",
+      "live": "08ed0987f82194aa3eba07611b40ee4ee86621e1",
+      "workflow": 52776914720,
+      "observer": 52777672166,
+      "evidence": "evidence/V08.json"
+    },
+    "portability": {
+      "version": "1.0.0",
+      "path": "portable/v1/",
+      "manifest": "portable/v1/manifest.json",
+      "status": "live and independently verified; private adoption not yet selected",
+      "live": "08ed0987f82194aa3eba07611b40ee4ee86621e1",
+      "runtimeSmoke": {
+        "observer": 52777672166,
+        "entrypoints": [
+          "lab",
+          "world",
+          "portable"
+        ],
+        "status": "actual public origin and unmocked CDN, nonblank rendered canvas"
+      }
     }
   }
 }
