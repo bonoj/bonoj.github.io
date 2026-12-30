@@ -11,7 +11,31 @@ export function solarFrame(minute){
  return {minute:m,hour:Math.floor(m/60),label:String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),direction,elevation,night,beam,warmth:1-smooth(10,45,elevation)};
 }
 export const opaqueMesh=o=>Boolean(o.isMesh&&o.geometry?.attributes?.position&&o.material&&(Array.isArray(o.material)?o.material:[o.material]).every(m=>!m.transparent&&m.depthWrite&&m.colorWrite));
+// r160 native PCF receiver-plane correction and smooth coverage boundary.
+// Operates on the existing projected triangle, independent of object kind.
+export function installShadowSampling(THREE){
+ const name='shadowmap_pars_fragment',source=THREE.ShaderChunk[name],start=source.indexOf('float getShadow('),end=source.indexOf('vec2 cubeToUV(',start);
+ if(source.includes('visualReceiverCompare'))return;
+ if(THREE.REVISION!=='160'||start<0||end<start)throw Error('Unsupported native shadow shader');
+ let block=source.slice(start,end);
+ const helper=`float visualReceiverCompare(sampler2D map, vec2 uv, vec3 reference, vec2 plane){
+  return texture2DCompare(map,uv,reference.z-0.000015+clamp(dot(plane,uv-reference.xy),-.001,.001));
+ }
+ `;
+ block=block.replace('shadowCoord.z += shadowBias;',`shadowCoord.z += shadowBias;
+  vec3 rx=dFdx(shadowCoord.xyz), ry=dFdy(shadowCoord.xyz);
+  float determinant=rx.x*ry.y-rx.y*ry.x;
+  vec2 receiverPlane=abs(determinant)>1e-12?vec2(ry.y*rx.z-rx.y*ry.z,rx.x*ry.z-ry.x*rx.z)/determinant:vec2(0.0);
+ `);
+ block=block.replace(/texture2DCompare\( shadowMap, (.*?), shadowCoord\.z \)/g,'visualReceiverCompare( shadowMap, $1, shadowCoord.xyz, receiverPlane )');
+ block=block.replace('return shadow;',`vec2 border=min(shadowCoord.xy,1.0-shadowCoord.xy);
+  float coverage=smoothstep(0.0,0.12,min(border.x,border.y));
+  return mix(1.0,shadow,coverage);`);
+ if(!block.includes('receiverPlane')||!block.includes('float coverage'))throw Error('Native shadow adapter patch failed');
+ THREE.ShaderChunk[name]=source.slice(0,start)+helper+block+source.slice(end);
+}
 export function createSolarShadows(THREE,renderer,scene,sun){
+ installShadowSampling(THREE);
  const camera=sun.shadow.camera,up=new THREE.Vector3(0,1,0),right=new THREE.Vector3(),vertical=new THREE.Vector3(),direction=new THREE.Vector3(),centre=new THREE.Vector3();
  renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;sun.shadow.autoUpdate=false;
  sun.shadow.mapSize.set(1024,1024);sun.shadow.bias=-.00012;sun.shadow.normalBias=.045;scene.add(sun.target);
