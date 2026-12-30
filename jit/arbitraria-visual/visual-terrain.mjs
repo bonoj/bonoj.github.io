@@ -8,17 +8,17 @@ export function terrainGeometryReceipt(ground,water){
  for(const a of [ground.attributes.position.array,ground.index.array,ground.attributes.normal.array,water.attributes.position.array])feed(a);
  return {vertices:ground.attributes.position.count,triangles:ground.index.count/3,waterVertices:water.attributes.position.count,fnv32:h.toString(16).padStart(8,'0')};
 }
-export function installTerrainFinish(material,mode){
+export function installTerrainFinish(material,mode,relief={value:1}){
  const previous=material.onBeforeCompile,previousKey=material.customProgramCacheKey.bind(material);
  material.onBeforeCompile=shader=>{
- previous?.(shader);shader.uniforms.terrainFinish=mode;
+ previous?.(shader);shader.uniforms.terrainFinish=mode;shader.uniforms.terrainRelief=relief;
  shader.vertexShader=shader.vertexShader.replace('#include <common>',`#include <common>
  attribute vec3 terrainPalette;attribute vec3 terrainEnv;varying vec3 vTerrainPalette;varying vec3 vTerrainEnv;varying vec3 vTerrainMetres;
  `).replace('#include <begin_vertex>',`#include <begin_vertex>
  vTerrainPalette=terrainPalette;vTerrainEnv=terrainEnv;vTerrainMetres=position;
  `);
  shader.fragmentShader=shader.fragmentShader.replace('#include <common>',`#include <common>
- uniform float terrainFinish;varying vec3 vTerrainPalette;varying vec3 vTerrainEnv;varying vec3 vTerrainMetres;
+ uniform float terrainFinish;uniform float terrainRelief;varying vec3 vTerrainPalette;varying vec3 vTerrainEnv;varying vec3 vTerrainMetres;
  float th(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
  float tn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*f*(f*(f*6.-15.)+10.);return mix(mix(th(i),th(i+vec2(1,0)),f.x),mix(th(i+vec2(0,1)),th(i+vec2(1,1)),f.x),f.y);}
  float tf(vec2 p){float footprint=max(length(dFdx(p)),length(dFdy(p)));return mix(tn(p),.5,smoothstep(.30,1.15,footprint));}
@@ -45,7 +45,7 @@ export function installTerrainFinish(material,mode){
  surfaceHeight=.015*(grit-.5)+.004*(micro-.5)+.018*rock*(stratum-.5);
  }
  `).replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
- if(terrainFinish>.5){
+ if(terrainFinish>.5&&terrainRelief>.5){
  vec3 sx=dFdx(-vViewPosition),sy=dFdy(-vViewPosition),rx=cross(sy,normal),ry=cross(normal,sx);
  float det=dot(sx,rx);
  vec3 gradient=sign(det)*(dFdx(surfaceHeight)*rx+dFdy(surfaceHeight)*ry)/max(abs(det),1e-8);

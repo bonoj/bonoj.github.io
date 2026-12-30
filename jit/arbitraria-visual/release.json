@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "L01c",
+  "id": "L01d",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "1d508187f78df80b88afb03d94df3cd2d6038f7d",
+  "sourceCommit": "e768965533ac345a4dc54cdb941a67688f86f599",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,391 +18,75 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "cc5b4e2c9803a9e7562951575a8b0b74ae0f86ec",
+    "index.html": "d6ec7ec5aec3aa42b812d45b64932e6fc3dd336b",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "928e8997de6849fb46870600308e2792f782ddc6",
+    "regional-view.mjs": "3f093d100af893ccc235a75c309a4200f962b9fb",
     "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "8c63be83143fc478b7c3db31dcf6f007605ab48d",
-    "visual-terrain.mjs": "635f9d218218b1c541b78849f72e5ae226ea5e73",
+    "README.md": "116abd7335e1ba8588cc3b6b3f8a65a13bf977f1",
+    "visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
     "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
-    "visual-lighting.mjs": "a7599a6bde09000a2c3d503b41fb454d04dc70f8"
+    "visual-lighting.mjs": "6011164171016b0e3507a4e97af97f66244c16a9"
   },
   "qualification": {
-    "workflow": 52746119522,
-    "job": 163251172341,
-    "artifact": 18239541560,
-    "previousReference": {
-      "id": "V06",
-      "contactSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8",
-      "restoredSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8"
-    },
-    "terrainGeometry": {
-      "vertices": 15625,
-      "triangles": 30752,
-      "waterVertices": 30666,
-      "fnv32": "091cf16a"
-    },
-    "vegetationGeometry": {
-      "plantCount": 3401,
-      "vertices": 1768746,
-      "triangles": 589582,
-      "woodVertices": 1178442,
-      "crownVertices": 590304,
-      "segments": 785628,
-      "fnv32": "6a1f93c4"
-    },
-    "solar": {
-      "morning": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 69930,
-        "pixelFraction": 0.16323529411764706,
-        "meanAbsoluteChannelChange": 2.00932150638033
+    "workflow": 52749274341,
+    "job": 163261827980,
+    "artifact": 18240750569,
+    "proof": {
+      "status": "passed",
+      "frozenOrigin": {
+        "repo": "bonoj/bonoj.github.io",
+        "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
+        "specimen": "A007 civilizations, world tick 144",
+        "role": "read-only rendering input; no scientific authority"
       },
-      "afternoon": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 57790,
-        "pixelFraction": 0.13489729225023342,
-        "meanAbsoluteChannelChange": 1.4674081854964207
+      "assets": 8,
+      "originalState": {
+        "count": "271",
+        "ink-faces": "56538",
+        "ink-segments": "225740",
+        "paid-components": "10966",
+        "occupation-components": "598",
+        "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+        "active-infrastructure": "9",
+        "farm-cells": "534",
+        "material-total": "78698",
+        "stored-material": "10874",
+        "reserved-material": "39",
+        "vegetation-segments": "785628",
+        "stratum-trees": "true"
       },
-      "movement": {
-        "changed": 68629,
-        "positive": 42388,
-        "negative": 26241,
-        "fraction": 0.1601984126984127
+      "terrainGeometry": {
+        "vertices": 15625,
+        "triangles": 30752,
+        "waterVertices": 30666,
+        "fnv32": "091cf16a"
       },
-      "sa": {
-        "active": true,
-        "reason": "active",
-        "refresh": false,
-        "radius": 64.12605042016807,
-        "texel": 0.06262309611344538,
-        "generation": 2,
-        "mapSize": 2048,
-        "regional": 0,
-        "filterRadius": 2.554967894116105,
-        "centre": [
-          235.99815211522034,
-          21.77831574109194,
-          207.9708035855945
-        ],
-        "depthMode": "native",
-        "depthSupport": true,
-        "lastMap": {
-          "generation": 2,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 14,
-              "triangles": 550482
-            },
-            "buildings": {
-              "draws": 259,
-              "triangles": 20774
-            }
-          },
-          "submissionMs": 20.19999999999709,
-          "radius": 64.12605042016807,
-          "texel": 0.06262309611344538,
-          "mapSize": 2048,
-          "filterRadius": 2.554967894116105
-        },
-        "submissionMs": 22.30000000000291
+      "vegetationGeometry": {
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
       },
-      "sb": {
-        "active": true,
-        "reason": "active",
-        "refresh": true,
-        "radius": 64.12605042016807,
-        "texel": 0.06262309611344538,
-        "generation": 3,
-        "mapSize": 2048,
-        "regional": 0,
-        "filterRadius": 2.554967894116105,
-        "centre": [
-          235.98672455043678,
-          21.735676962266634,
-          208.0156452248499
-        ],
-        "depthMode": "native",
-        "depthSupport": true,
-        "lastMap": {
-          "generation": 3,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 14,
-              "triangles": 550482
-            },
-            "buildings": {
-              "draws": 259,
-              "triangles": 20774
-            }
-          },
-          "submissionMs": 18.30000000000291,
-          "radius": 64.12605042016807,
-          "texel": 0.06262309611344538,
-          "mapSize": 2048,
-          "filterRadius": 2.554967894116105
-        },
-        "submissionMs": 18.30000000000291
+      "previousReference": {
+        "id": "V06",
+        "contactSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8",
+        "restoredSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8"
       },
-      "nightDiff": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 428400,
-        "pixelFraction": 1,
-        "meanAbsoluteChannelChange": 112.1059010270775
-      },
-      "history": {
-        "early": {
-          "active": true,
-          "reason": "active",
-          "refresh": true,
-          "radius": 64.12605042016807,
-          "texel": 0.06262309611344538,
-          "generation": 20,
-          "mapSize": 2048,
-          "regional": 0,
-          "filterRadius": 2.554967894116105,
-          "centre": [
-            235.99815211522034,
-            21.77831574109194,
-            207.9708035855945
-          ],
-          "depthMode": "native",
-          "depthSupport": true,
-          "lastMap": {
-            "generation": 20,
-            "draws": {
-              "terrain": {
-                "draws": 1,
-                "triangles": 30752
-              },
-              "vegetation": {
-                "draws": 44,
-                "triangles": 558332
-              }
-            },
-            "submissionMs": 19.30000000000291,
-            "radius": 64.12605042016807,
-            "texel": 0.06262309611344538,
-            "mapSize": 2048,
-            "filterRadius": 2.554967894116105
-          },
-          "submissionMs": 19.30000000000291
-        },
-        "restored": {
-          "active": true,
-          "reason": "active",
-          "refresh": true,
-          "radius": 64.12605042016807,
-          "texel": 0.06262309611344538,
-          "generation": 21,
-          "mapSize": 2048,
-          "regional": 0,
-          "filterRadius": 2.554967894116105,
-          "centre": [
-            235.99815211522034,
-            21.77831574109194,
-            207.9708035855945
-          ],
-          "depthMode": "native",
-          "depthSupport": true,
-          "lastMap": {
-            "generation": 21,
-            "draws": {
-              "terrain": {
-                "draws": 1,
-                "triangles": 30752
-              },
-              "vegetation": {
-                "draws": 14,
-                "triangles": 550482
-              },
-              "buildings": {
-                "draws": 259,
-                "triangles": 20774
-              }
-            },
-            "submissionMs": 25.60000000000582,
-            "radius": 64.12605042016807,
-            "texel": 0.06262309611344538,
-            "mapSize": 2048,
-            "filterRadius": 2.554967894116105
-          },
-          "submissionMs": 25.60000000000582
-        }
-      },
-      "mobile": {
-        "active": true,
-        "reason": "active",
-        "refresh": false,
-        "radius": 43.75,
-        "texel": 0.042724609375,
-        "generation": 40,
-        "mapSize": 2048,
-        "regional": 0,
-        "filterRadius": 3.7449142857142856,
-        "centre": [
-          235.99877666912204,
-          21.76771173318593,
-          207.98835651003637
-        ],
-        "depthMode": "native",
-        "depthSupport": true,
-        "lastMap": {
-          "generation": 40,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 14,
-              "triangles": 550482
-            },
-            "buildings": {
-              "draws": 247,
-              "triangles": 19244
-            }
-          },
-          "submissionMs": 14.60000000000582,
-          "radius": 43.75,
-          "texel": 0.042724609375,
-          "mapSize": 2048,
-          "filterRadius": 3.7449142857142856
-        },
-        "submissionMs": 10.800000000017462
-      },
-      "morningSHA256": "e06970dd0a16c86751b55937792f57fb56565d5ab5705ae79605bd85fd7d533a",
-      "afternoonSHA256": "497f217b1d840db3475e29495737ec4c0a2f1248a7fc8f7cf7d59fcf8d3d67b4"
-    },
-    "review": {
-      "legacy": {
-        "grove": {
-          "clearance": 5.487390565099297,
-          "terrainNoise": {
-            "mean": 0.009367053445845425,
-            "highFrequency": 0.005065129002427726,
-            "affected": 0.003178639542275906,
-            "samples": 100672
-          },
-          "allShadowEffect": {
-            "width": 420,
-            "height": 442,
-            "changedPixels": 38257,
-            "pixelFraction": 0.2060816634346046,
-            "meanAbsoluteChannelChange": 2.2428948502477914
-          },
-          "sha": "cf44579700aac4ca325fe743679133b140c7ebe9959fa80967471d9e59b05325"
-        },
-        "wide": {
-          "clearance": 5,
-          "terrainNoise": {
-            "mean": 0.005224888802086254,
-            "highFrequency": 0.0040949817601229005,
-            "affected": 0.0017184520025429117,
-            "samples": 100672
-          },
-          "allShadowEffect": {
-            "width": 420,
-            "height": 442,
-            "changedPixels": 32421,
-            "pixelFraction": 0.17464447317388493,
-            "meanAbsoluteChannelChange": 2.6137901314371903
-          },
-          "sha": "937bd96d8dbea3fc78a09efd05a2ebb9afd4b898e40950860161de3d58c076b5"
-        },
-        "stress": {
-          "clearance": 5,
-          "terrainNoise": {
-            "mean": 0.0038971445642800107,
-            "highFrequency": 0.003932738702496169,
-            "affected": 0.0014105212968849332,
-            "samples": 100672
-          },
-          "allShadowEffect": {
-            "width": 420,
-            "height": 442,
-            "changedPixels": 37491,
-            "pixelFraction": 0.20195539754363284,
-            "meanAbsoluteChannelChange": 2.2145748042806868
-          },
-          "sha": "2d6c40b2e96f8a2532eee8e05a16432ed15f67bcef87ccce89667ae1e2ccc6cf"
-        }
-      },
-      "repaired": {
-        "grove": {
-          "clearance": 5.487390565099297,
-          "terrainNoise": {
-            "mean": 0.009367053445845425,
-            "highFrequency": 0.005065129002427726,
-            "affected": 0.003178639542275906,
-            "samples": 100672
-          },
-          "allShadowEffect": {
-            "width": 420,
-            "height": 442,
-            "changedPixels": 38257,
-            "pixelFraction": 0.2060816634346046,
-            "meanAbsoluteChannelChange": 2.242900237017884
-          },
-          "sha": "c35ae376dd643f79233ce229b8ac3af9588f6d3dd0b788ec1a9b4ff5aaf42d47"
-        },
-        "wide": {
-          "clearance": 5,
-          "terrainNoise": {
-            "mean": 0.005224888802086254,
-            "highFrequency": 0.0040949817601229005,
-            "affected": 0.0017184520025429117,
-            "samples": 100672
-          },
-          "allShadowEffect": {
-            "width": 420,
-            "height": 442,
-            "changedPixels": 32421,
-            "pixelFraction": 0.17464447317388493,
-            "meanAbsoluteChannelChange": 2.6138188608776844
-          },
-          "sha": "23b513007a1165ea31e95f2e51a00a6c03a08e4d9e04495a08b92360b1ac54a1"
-        },
-        "stress": {
-          "clearance": 5,
-          "terrainNoise": {
-            "mean": 0.0038971445642800107,
-            "highFrequency": 0.003932738702496169,
-            "affected": 0.0014105212968849332,
-            "samples": 100672
-          },
-          "allShadowEffect": {
-            "width": 420,
-            "height": 442,
-            "changedPixels": 37492,
-            "pixelFraction": 0.2019607843137255,
-            "meanAbsoluteChannelChange": 2.2146286719816133
-          },
-          "sha": "26751f1df79e4497a8df39534f9ccfb97714bfbf6f8b29e0efc8626557abc697"
-        }
-      },
-      "method": "420x650 portrait inward grove and wide interior settlement, plus explicitly reduced bias stress probe on same actual terrain; matched camera, shadow-on, terrain-only and shadow-off; high-frequency Laplacian of terrain-only shadow differential in lower 55%"
-    },
-    "coverage": {
       "admission": {
         "admission": {
+          "heightfield-receiver": {
+            "receivers": 1,
+            "casters": 0
+          },
           "physical": {
-            "receivers": 1444,
-            "casters": 1444
+            "receivers": 1443,
+            "casters": 1443
           },
           "diagnostic": {
             "receivers": 274,
@@ -413,1298 +97,364 @@
             "casters": 0
           }
         },
-        "worldRadius": 483.6958406601376,
+        "worldRadius": 369.5288389017046,
         "worldCentre": [
           2.091278076171875,
           15.557085990905762,
           0.22314453125
         ],
-        "depthDistance": 759.2105616935797
+        "depthDistance": 393.5288389017046,
+        "architecture": "native-object-only"
       },
-      "surfaceFlags": [
-        {
+      "roles": {
+        "ground": {
           "cast": false,
-          "receive": true,
-          "triangles": 1068
+          "receive": true
         },
-        {
-          "cast": false,
-          "receive": true,
-          "triangles": 2786
-        }
-      ],
-      "falseCasting": {
+        "surfaces": [
+          {
+            "cast": false,
+            "receive": true,
+            "triangles": 1068
+          },
+          {
+            "cast": false,
+            "receive": true,
+            "triangles": 2786
+          }
+        ]
+      },
+      "morning": {
         "width": 900,
         "height": 476,
-        "changedPixels": 41168,
-        "pixelFraction": 0.09609710550887021,
-        "meanAbsoluteChannelChange": 0.6881831621537504
+        "changedPixels": 121011,
+        "pixelFraction": 0.2824719887955182,
+        "meanAbsoluteChannelChange": 2.8053260192966074,
+        "largestShadowComponent": 16335,
+        "largestShadowFraction": 0.03813025210084034
       },
-      "physicalMap": {
-        "active": true,
-        "reason": "active",
-        "refresh": true,
-        "radius": 64.12605042016807,
-        "texel": 0.06262309611344538,
-        "generation": 23,
-        "mapSize": 2048,
-        "regional": 0,
-        "filterRadius": 2.554967894116105,
-        "centre": [
-          236.01238310354418,
-          21.738643044105775,
-          207.99369990621568
-        ],
-        "depthMode": "native",
-        "depthSupport": true,
-        "lastMap": {
-          "generation": 23,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 14,
-              "triangles": 550482
-            },
-            "buildings": {
-              "draws": 287,
-              "triangles": 22902
-            }
-          },
-          "submissionMs": 14.10000000000582,
-          "radius": 64.12605042016807,
-          "texel": 0.06262309611344538,
-          "mapSize": 2048,
-          "filterRadius": 2.554967894116105
-        },
-        "submissionMs": 14.10000000000582
+      "afternoon": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 131072,
+        "pixelFraction": 0.30595704948646124,
+        "meanAbsoluteChannelChange": 2.860861344537815,
+        "largestShadowComponent": 29172,
+        "largestShadowFraction": 0.0680952380952381
       },
-      "projectedMap": {
-        "active": true,
-        "reason": "active",
-        "refresh": true,
-        "radius": 64.12605042016807,
-        "texel": 0.06262309611344538,
-        "generation": 24,
-        "mapSize": 2048,
-        "regional": 0,
-        "filterRadius": 2.554967894116105,
-        "centre": [
-          236.01238310354418,
-          21.738643044105775,
-          207.99369990621568
-        ],
-        "depthMode": "native",
-        "depthSupport": true,
-        "lastMap": {
-          "generation": 24,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 14,
-              "triangles": 550482
-            },
-            "buildings": {
-              "draws": 287,
-              "triangles": 22902
-            },
-            "surface-state": {
-              "draws": 2,
-              "triangles": 3854
-            }
-          },
-          "submissionMs": 10.599999999991269,
-          "radius": 64.12605042016807,
-          "texel": 0.06262309611344538,
-          "mapSize": 2048,
-          "filterRadius": 2.554967894116105
-        },
-        "submissionMs": 10.599999999991269
-      },
-      "zoom": [
-        {
-          "distance": 170,
-          "radius": 196.85714285714286,
-          "texel": 0.19224330357142858,
-          "mapSize": 2048,
-          "regional": 0.04296875,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 41,
-              "triangles": 556294
-            },
-            "buildings": {
-              "draws": 1059,
-              "triangles": 98566
-            }
-          },
-          "submissionMs": 107.39999999999418
-        },
-        {
-          "distance": 189,
-          "radius": 218.41176470588235,
-          "texel": 0.21329273897058823,
-          "mapSize": 2048,
-          "regional": 0.10803110532407408,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 41,
-              "triangles": 556294
-            },
-            "buildings": {
-              "draws": 1059,
-              "triangles": 98566
-            }
-          },
-          "submissionMs": 37.19999999998254
-        },
-        {
-          "distance": 190,
-          "radius": 219.54621848739495,
-          "texel": 0.21440060399159663,
-          "mapSize": 2048,
-          "regional": 0.11212384259259262,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 41,
-              "triangles": 556294
-            },
-            "buildings": {
-              "draws": 1059,
-              "triangles": 98566
-            }
-          },
-          "submissionMs": 21.10000000000582
-        },
-        {
-          "distance": 191,
-          "radius": 220.68067226890756,
-          "texel": 0.21550846901260504,
-          "mapSize": 2048,
-          "regional": 0.11627734375,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 41,
-              "triangles": 556294
-            },
-            "buildings": {
-              "draws": 1059,
-              "triangles": 98566
-            }
-          },
-          "submissionMs": 32.10000000000582
-        },
-        {
-          "distance": 210,
-          "radius": 242.23529411764704,
-          "texel": 0.2365579044117647,
-          "mapSize": 2048,
-          "regional": 0.20558449074074078,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 42,
-              "triangles": 556302
-            },
-            "buildings": {
-              "draws": 1087,
-              "triangles": 100792
-            }
-          },
-          "submissionMs": 57.19999999998254
-        },
-        {
-          "distance": 320,
-          "radius": 408.1183655569911,
-          "texel": 0.3985530913642491,
-          "mapSize": 2048,
-          "regional": 0.84375,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 46,
-              "triangles": 557130
-            },
-            "buildings": {
-              "draws": 1230,
-              "triangles": 110986
-            }
-          },
-          "submissionMs": 61.40000000002328
-        },
-        {
-          "distance": 420,
-          "radius": 483.6958406601376,
-          "texel": 0.47235921939466563,
-          "mapSize": 2048,
-          "regional": 1,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 46,
-              "triangles": 557130
-            },
-            "buildings": {
-              "draws": 1230,
-              "triangles": 110986
-            }
-          },
-          "submissionMs": 49.39999999999418
-        },
-        {
-          "distance": 650,
-          "radius": 483.6958406601376,
-          "texel": 0.47235921939466563,
-          "mapSize": 2048,
-          "regional": 1,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 46,
-              "triangles": 557130
-            },
-            "buildings": {
-              "draws": 1230,
-              "triangles": 110986
-            }
-          },
-          "submissionMs": 49.39999999999418
-        }
-      ],
-      "overview": {
-        "active": true,
-        "reason": "active",
-        "refresh": false,
-        "radius": 483.6958406601376,
-        "texel": 0.47235921939466563,
-        "generation": 33,
-        "mapSize": 2048,
-        "regional": 1,
-        "filterRadius": 1.25,
-        "centre": [
-          2.288919630161857,
-          15.416427915495124,
-          0.06953426924443626
-        ],
-        "depthMode": "native",
-        "depthSupport": true,
-        "lastMap": {
-          "generation": 33,
-          "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
-            "vegetation": {
-              "draws": 46,
-              "triangles": 557130
-            },
-            "buildings": {
-              "draws": 1230,
-              "triangles": 110986
-            }
-          },
-          "submissionMs": 49.39999999999418,
-          "radius": 483.6958406601376,
-          "texel": 0.47235921939466563,
-          "mapSize": 2048,
-          "filterRadius": 1.25
-        },
-        "submissionMs": 24.699999999982538
+      "movement": {
+        "positive": 52855,
+        "negative": 59470
       },
       "quality2k": {
         "active": true,
         "reason": "active",
         "refresh": true,
-        "radius": 24,
-        "texel": 0.0234375,
-        "generation": 35,
+        "radius": 369.5288389017046,
+        "texel": 0.3608680067399459,
+        "generation": 3,
         "mapSize": 2048,
-        "regional": 0,
-        "filterRadius": 6,
         "centre": [
-          244.30613826559463,
-          20.556523416871357,
-          244.28505862037986
+          2.091278076171875,
+          15.557085990905762,
+          0.22314453125
         ],
-        "depthMode": "native",
-        "depthSupport": true,
+        "architecture": "native-object-only",
+        "comparison": "stock-PCFSoft",
         "lastMap": {
-          "generation": 35,
+          "generation": 3,
           "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
             "vegetation": {
-              "draws": 3,
-              "triangles": 549200
+              "draws": 46,
+              "triangles": 557130
             },
             "buildings": {
-              "draws": 76,
-              "triangles": 5840
+              "draws": 1230,
+              "triangles": 110986
             }
           },
-          "submissionMs": 7.800000000017462,
-          "radius": 24,
-          "texel": 0.0234375,
-          "mapSize": 2048,
-          "filterRadius": 6
+          "submissionMs": 23.39999999999418,
+          "radius": 369.5288389017046,
+          "texel": 0.3608680067399459,
+          "mapSize": 2048
         },
-        "submissionMs": 7.800000000017462
+        "submissionMs": 23.39999999999418
       },
       "quality4k": {
         "active": true,
         "reason": "active",
         "refresh": true,
-        "radius": 24,
-        "texel": 0.01171875,
-        "generation": 36,
+        "radius": 369.5288389017046,
+        "texel": 0.18043400336997295,
+        "generation": 2,
         "mapSize": 4096,
-        "regional": 0,
-        "filterRadius": 6,
         "centre": [
-          244.30746046658325,
-          20.5472887632414,
-          244.29875647276648
+          2.091278076171875,
+          15.557085990905762,
+          0.22314453125
         ],
-        "depthMode": "native",
-        "depthSupport": true,
+        "architecture": "native-object-only",
+        "comparison": "stock-PCFSoft",
         "lastMap": {
-          "generation": 36,
+          "generation": 2,
           "draws": {
-            "terrain": {
-              "draws": 1,
-              "triangles": 30752
-            },
             "vegetation": {
-              "draws": 3,
-              "triangles": 549200
+              "draws": 46,
+              "triangles": 557130
             },
             "buildings": {
-              "draws": 75,
-              "triangles": 5828
+              "draws": 1230,
+              "triangles": 110986
             }
           },
-          "submissionMs": 9.200000000011642,
-          "radius": 24,
-          "texel": 0.01171875,
-          "mapSize": 4096,
-          "filterRadius": 6
+          "submissionMs": 18.20000000001164,
+          "radius": 369.5288389017046,
+          "texel": 0.18043400336997295,
+          "mapSize": 4096
         },
-        "submissionMs": 9.200000000011642
+        "submissionMs": 18.20000000001164
       },
-      "qualityDiff": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 38757,
-        "pixelFraction": 0.09046918767507003,
-        "meanAbsoluteChannelChange": 0.30762682850918144
-      }
-    },
-    "regionalProbe": {
-      "workflow": 52744832114,
-      "results": {
-        "all": {
-          "diff": {
-            "fraction": 0.21531458737341092,
-            "mean": 2.7302628743805344,
-            "largest": [
-              {
-                "pixels": 1334,
-                "bounds": [
-                  68,
-                  317,
-                  127,
-                  387
-                ]
-              },
-              {
-                "pixels": 1035,
-                "bounds": [
-                  51,
-                  280,
-                  130,
-                  347
-                ]
-              },
-              {
-                "pixels": 881,
-                "bounds": [
-                  220,
-                  394,
-                  277,
-                  431
-                ]
-              },
-              {
-                "pixels": 878,
-                "bounds": [
-                  244,
-                  288,
-                  292,
-                  344
-                ]
-              },
-              {
-                "pixels": 872,
-                "bounds": [
-                  131,
-                  324,
-                  179,
-                  376
-                ]
-              },
-              {
-                "pixels": 798,
-                "bounds": [
-                  141,
-                  132,
-                  208,
-                  166
-                ]
-              }
-            ]
-          },
-          "map": {
-            "active": true,
-            "reason": "active",
-            "refresh": true,
-            "radius": 408.1183655569911,
-            "texel": 0.3985530913642491,
-            "generation": 6,
-            "mapSize": 2048,
-            "regional": 0.84375,
-            "filterRadius": 1.25,
-            "centre": [
-              1.5633792442136665,
-              14.431308559991935,
-              0.22001926895747942
-            ],
-            "lastMap": {
-              "generation": 6,
-              "draws": {
-                "terrain": {
-                  "draws": 1,
-                  "triangles": 30752
-                },
-                "vegetation": {
-                  "draws": 46,
-                  "triangles": 557130
-                },
-                "buildings": {
-                  "draws": 1230,
-                  "triangles": 110986
-                }
-              },
-              "submissionMs": 44.80000000000291,
-              "radius": 408.1183655569911,
-              "texel": 0.3985530913642491,
-              "mapSize": 2048,
-              "filterRadius": 1.25
-            },
-            "submissionMs": 44.80000000000291
-          }
-        },
-        "terrain": {
-          "diff": {
-            "fraction": 0.0003716871363930187,
-            "mean": 0.006516196222078589,
-            "largest": []
-          },
-          "map": {
-            "active": true,
-            "reason": "active",
-            "refresh": true,
-            "radius": 408.1183655569911,
-            "texel": 0.3985530913642491,
-            "generation": 7,
-            "mapSize": 2048,
-            "regional": 0.84375,
-            "filterRadius": 1.25,
-            "centre": [
-              1.5633792442136665,
-              14.431308559991935,
-              0.22001926895747942
-            ],
-            "lastMap": {
-              "generation": 7,
-              "draws": {
-                "terrain": {
-                  "draws": 1,
-                  "triangles": 30752
-                }
-              },
-              "submissionMs": 19.5,
-              "radius": 408.1183655569911,
-              "texel": 0.3985530913642491,
-              "mapSize": 2048,
-              "filterRadius": 1.25
-            },
-            "submissionMs": 19.5
-          }
-        },
-        "vegetation": {
-          "diff": {
-            "fraction": 0.20634561516914457,
-            "mean": 2.661854485383913,
-            "largest": [
-              {
-                "pixels": 1330,
-                "bounds": [
-                  69,
-                  317,
-                  127,
-                  387
-                ]
-              },
-              {
-                "pixels": 1034,
-                "bounds": [
-                  51,
-                  280,
-                  130,
-                  347
-                ]
-              },
-              {
-                "pixels": 880,
-                "bounds": [
-                  220,
-                  394,
-                  277,
-                  431
-                ]
-              },
-              {
-                "pixels": 871,
-                "bounds": [
-                  244,
-                  288,
-                  292,
-                  344
-                ]
-              },
-              {
-                "pixels": 871,
-                "bounds": [
-                  131,
-                  324,
-                  179,
-                  376
-                ]
-              },
-              {
-                "pixels": 798,
-                "bounds": [
-                  141,
-                  132,
-                  208,
-                  166
-                ]
-              }
-            ]
-          },
-          "map": {
-            "active": true,
-            "reason": "active",
-            "refresh": true,
-            "radius": 408.1183655569911,
-            "texel": 0.3985530913642491,
-            "generation": 8,
-            "mapSize": 2048,
-            "regional": 0.84375,
-            "filterRadius": 1.25,
-            "centre": [
-              1.5633792442136665,
-              14.431308559991935,
-              0.22001926895747942
-            ],
-            "lastMap": {
-              "generation": 8,
-              "draws": {
-                "vegetation": {
-                  "draws": 46,
-                  "triangles": 557130
-                }
-              },
-              "submissionMs": 13.599999999991269,
-              "radius": 408.1183655569911,
-              "texel": 0.3985530913642491,
-              "mapSize": 2048,
-              "filterRadius": 1.25
-            },
-            "submissionMs": 13.599999999991269
-          }
-        },
-        "buildings": {
-          "diff": {
-            "fraction": 0.00821482439129498,
-            "mean": 0.06344537815126064,
-            "largest": [
-              {
-                "pixels": 113,
-                "bounds": [
-                  319,
-                  231,
-                  355,
-                  241
-                ]
-              },
-              {
-                "pixels": 59,
-                "bounds": [
-                  343,
-                  196,
-                  362,
-                  203
-                ]
-              },
-              {
-                "pixels": 57,
-                "bounds": [
-                  301,
-                  225,
-                  317,
-                  232
-                ]
-              },
-              {
-                "pixels": 47,
-                "bounds": [
-                  297,
-                  212,
-                  316,
-                  217
-                ]
-              },
-              {
-                "pixels": 34,
-                "bounds": [
-                  307,
-                  194,
-                  314,
-                  201
-                ]
-              },
-              {
-                "pixels": 33,
-                "bounds": [
-                  282,
-                  140,
-                  294,
-                  148
-                ]
-              }
-            ]
-          },
-          "map": {
-            "active": true,
-            "reason": "active",
-            "refresh": true,
-            "radius": 408.1183655569911,
-            "texel": 0.3985530913642491,
-            "generation": 9,
-            "mapSize": 2048,
-            "regional": 0.84375,
-            "filterRadius": 1.25,
-            "centre": [
-              1.5633792442136665,
-              14.431308559991935,
-              0.22001926895747942
-            ],
-            "lastMap": {
-              "generation": 9,
-              "draws": {
-                "buildings": {
-                  "draws": 1230,
-                  "triangles": 110986
-                }
-              },
-              "submissionMs": 27.5,
-              "radius": 408.1183655569911,
-              "texel": 0.3985530913642491,
-              "mapSize": 2048,
-              "filterRadius": 1.25
-            },
-            "submissionMs": 27.5
-          }
-        },
-        "other": {
-          "diff": {
-            "fraction": 0,
-            "mean": 0,
-            "largest": []
-          },
-          "map": {
-            "active": true,
-            "reason": "active",
-            "refresh": true,
-            "radius": 408.1183655569911,
-            "texel": 0.3985530913642491,
-            "generation": 10,
-            "mapSize": 2048,
-            "regional": 0.84375,
-            "filterRadius": 1.25,
-            "centre": [
-              1.5633792442136665,
-              14.431308559991935,
-              0.22001926895747942
-            ],
-            "lastMap": {
-              "generation": 10,
-              "draws": {},
-              "submissionMs": 17.5,
-              "radius": 408.1183655569911,
-              "texel": 0.3985530913642491,
-              "mapSize": 2048,
-              "filterRadius": 1.25
-            },
-            "submissionMs": 17.5
-          }
-        },
-        "none": {
-          "diff": {
-            "fraction": 0,
-            "mean": 0,
-            "largest": []
-          },
-          "map": {
-            "active": true,
-            "reason": "active",
-            "refresh": true,
-            "radius": 408.1183655569911,
-            "texel": 0.3985530913642491,
-            "generation": 11,
-            "mapSize": 2048,
-            "regional": 0.84375,
-            "filterRadius": 1.25,
-            "centre": [
-              1.5633792442136665,
-              14.431308559991935,
-              0.22001926895747942
-            ],
-            "lastMap": {
-              "generation": 11,
-              "draws": {},
-              "submissionMs": 17.30000000000291,
-              "radius": 408.1183655569911,
-              "texel": 0.3985530913642491,
-              "mapSize": 2048,
-              "filterRadius": 1.25
-            },
-            "submissionMs": 17.30000000000291
-          }
-        },
-        "phase834": {
-          "fraction": 0.17553329023917258,
-          "mean": 1.635040939452707,
-          "largest": [
-            {
-              "pixels": 960,
-              "bounds": [
-                187,
-                199,
-                255,
-                254
-              ]
-            },
-            {
-              "pixels": 710,
-              "bounds": [
-                193,
-                90,
-                260,
-                121
-              ]
-            },
-            {
-              "pixels": 672,
-              "bounds": [
-                105,
-                309,
-                142,
-                358
-              ]
-            },
-            {
-              "pixels": 589,
-              "bounds": [
-                363,
-                279,
-                394,
-                328
-              ]
-            },
-            {
-              "pixels": 546,
-              "bounds": [
-                302,
-                289,
-                346,
-                327
-              ]
-            },
-            {
-              "pixels": 533,
-              "bounds": [
-                257,
-                299,
-                299,
-                339
-              ]
-            }
+      "zoom": [
+        {
+          "distance": 189,
+          "radius": 369.5288389017046,
+          "generation": 4,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
           ]
         },
-        "phase865": {
-          "fraction": 0.17401960784313725,
-          "mean": 1.6432396035337302,
-          "largest": [
-            {
-              "pixels": 1295,
-              "bounds": [
-                84,
-                280,
-                142,
-                359
-              ]
-            },
-            {
-              "pixels": 605,
-              "bounds": [
-                188,
-                223,
-                256,
-                254
-              ]
-            },
-            {
-              "pixels": 582,
-              "bounds": [
-                237,
-                391,
-                280,
-                418
-              ]
-            },
-            {
-              "pixels": 487,
-              "bounds": [
-                365,
-                280,
-                395,
-                328
-              ]
-            },
-            {
-              "pixels": 483,
-              "bounds": [
-                118,
-                255,
-                155,
-                289
-              ]
-            },
-            {
-              "pixels": 465,
-              "bounds": [
-                126,
-                128,
-                181,
-                158
-              ]
-            }
+        {
+          "distance": 190,
+          "radius": 369.5288389017046,
+          "generation": 4,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
+          ]
+        },
+        {
+          "distance": 191,
+          "radius": 369.5288389017046,
+          "generation": 4,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
+          ]
+        },
+        {
+          "distance": 320,
+          "radius": 369.5288389017046,
+          "generation": 4,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
+          ]
+        },
+        {
+          "distance": 650,
+          "radius": 369.5288389017046,
+          "generation": 4,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
           ]
         }
+      ],
+      "regional": {
+        "650": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 52417,
+          "pixelFraction": 0.28235832794656324,
+          "meanAbsoluteChannelChange": 3.050136464842347,
+          "largestShadowComponent": 2927,
+          "largestShadowFraction": 0.015767076061193708
+        },
+        "834": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 44138,
+          "pixelFraction": 0.23776125834949363,
+          "meanAbsoluteChannelChange": 1.9942092221503986,
+          "largestShadowComponent": 2199,
+          "largestShadowFraction": 0.011845507433742727
+        },
+        "865": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 43994,
+          "pixelFraction": 0.23698556345615168,
+          "meanAbsoluteChannelChange": 1.9869406737053796,
+          "largestShadowComponent": 1206,
+          "largestShadowFraction": 0.00649644473173885
+        }
       },
-      "camera": {
-        "target": [
-          0,
-          8,
-          0
-        ],
-        "eye": [
-          -174.14836918514953,
-          188.6855914864113,
-          198.55745400099832
-        ],
-        "distance": 320,
-        "angle": -0.72,
-        "tilt": 0.6
-      }
-    },
-    "nativeDepthProbe": {
-      "workflow": 52745811786,
-      "source": "786c0bcf90f470b53b560832b87f06059193d07b",
-      "proof": {
-        "depth": {
-          "isWebGL2": true,
-          "precision": "highp",
-          "type": 1014,
-          "width": 2048,
-          "depthFormat": 1026
-        },
-        "phases": {
-          "650": {
-            "fraction": 0.21531458737341092,
-            "mean": 2.7302772391007815,
-            "largest": [
-              {
-                "pixels": 1334,
-                "bounds": [
-                  68,
-                  317,
-                  127,
-                  387
-                ]
-              },
-              {
-                "pixels": 1035,
-                "bounds": [
-                  51,
-                  280,
-                  130,
-                  347
-                ]
-              },
-              {
-                "pixels": 881,
-                "bounds": [
-                  220,
-                  394,
-                  277,
-                  431
-                ]
-              },
-              {
-                "pixels": 878,
-                "bounds": [
-                  244,
-                  288,
-                  292,
-                  344
-                ]
-              },
-              {
-                "pixels": 872,
-                "bounds": [
-                  131,
-                  324,
-                  179,
-                  376
-                ]
-              },
-              {
-                "pixels": 798,
-                "bounds": [
-                  141,
-                  132,
-                  208,
-                  166
-                ]
-              }
-            ]
-          },
-          "834": {
-            "fraction": 0.17553329023917258,
-            "mean": 1.6351127630539422,
-            "largest": [
-              {
-                "pixels": 960,
-                "bounds": [
-                  187,
-                  199,
-                  255,
-                  254
-                ]
-              },
-              {
-                "pixels": 710,
-                "bounds": [
-                  193,
-                  90,
-                  260,
-                  121
-                ]
-              },
-              {
-                "pixels": 672,
-                "bounds": [
-                  105,
-                  309,
-                  142,
-                  358
-                ]
-              },
-              {
-                "pixels": 589,
-                "bounds": [
-                  363,
-                  279,
-                  394,
-                  328
-                ]
-              },
-              {
-                "pixels": 546,
-                "bounds": [
-                  302,
-                  289,
-                  346,
-                  327
-                ]
-              },
-              {
-                "pixels": 533,
-                "bounds": [
-                  257,
-                  299,
-                  299,
-                  339
-                ]
-              }
-            ]
-          },
-          "865": {
-            "fraction": 0.17403038138332255,
-            "mean": 1.6432557638440086,
-            "largest": [
-              {
-                "pixels": 1295,
-                "bounds": [
-                  84,
-                  280,
-                  142,
-                  359
-                ]
-              },
-              {
-                "pixels": 605,
-                "bounds": [
-                  188,
-                  223,
-                  256,
-                  254
-                ]
-              },
-              {
-                "pixels": 582,
-                "bounds": [
-                  237,
-                  391,
-                  280,
-                  418
-                ]
-              },
-              {
-                "pixels": 487,
-                "bounds": [
-                  365,
-                  280,
-                  395,
-                  328
-                ]
-              },
-              {
-                "pixels": 483,
-                "bounds": [
-                  118,
-                  255,
-                  155,
-                  289
-                ]
-              },
-              {
-                "pixels": 465,
-                "bounds": [
-                  126,
-                  128,
-                  181,
-                  158
-                ]
-              }
-            ]
-          }
-        },
-        "packedVsNative": {
-          "fraction": 0,
-          "mean": 0.000025138260432378075,
-          "largest": []
-        },
-        "noCasters": {
-          "fraction": 0,
-          "mean": 0,
-          "largest": []
-        },
-        "stressEffect": {
-          "fraction": 0.7520254255548373,
-          "mean": 14.116320117791071,
-          "largest": [
-            {
-              "pixels": 138345,
-              "bounds": [
-                0,
-                24,
-                419,
-                441
-              ]
-            },
-            {
-              "pixels": 172,
-              "bounds": [
-                339,
-                199,
-                362,
-                219
-              ]
-            },
-            {
-              "pixels": 56,
-              "bounds": [
-                311,
-                120,
-                322,
-                128
-              ]
-            },
-            {
-              "pixels": 55,
-              "bounds": [
-                324,
-                133,
-                338,
-                142
-              ]
-            },
-            {
-              "pixels": 47,
-              "bounds": [
-                359,
-                61,
-                369,
-                70
-              ]
-            },
-            {
-              "pixels": 39,
-              "bounds": [
-                340,
-                199,
-                349,
-                206
-              ]
-            }
-          ]
-        },
-        "nativeUnaffected": true,
-        "scrub1": {
-          "minute": 650.125,
-          "hour": 10,
-          "label": "10:50",
-          "direction": [
-            0.3005961267434102,
-            0.8310112786594245,
-            0.4680408351070322
-          ],
-          "elevation": 56.20276133744237,
-          "night": 0,
-          "beam": 1,
-          "warmth": 0
-        },
-        "scrub2": {
-          "minute": 650.375,
-          "hour": 10,
-          "label": "10:50",
-          "direction": [
-            0.29955428352150054,
-            0.8312968366385144,
-            0.4682016666124966
-          ],
-          "elevation": 56.23218584565424,
-          "night": 0,
-          "beam": 1,
-          "warmth": 0
-        },
-        "samples": [
-          {
-            "time": 28212.200000000004,
-            "minute": 663.6245
-          },
-          {
-            "time": 29481.000000000007,
-            "minute": 682.6235
-          },
-          {
-            "time": 30576.6,
-            "minute": 698.873
-          },
-          {
-            "time": 31854.500000000007,
-            "minute": 718.1225000000001
-          },
-          {
-            "time": 32986.200000000004,
-            "minute": 735.1205000000001
-          }
-        ],
-        "steps": [
-          {
-            "minutes": 18.999000000000024,
-            "ms": 1268.800000000003
-          },
-          {
-            "minutes": 16.249500000000012,
-            "ms": 1095.5999999999913
-          },
-          {
-            "minutes": 19.249500000000012,
-            "ms": 1277.9000000000087
-          },
-          {
-            "minutes": 16.998000000000047,
-            "ms": 1131.699999999997
-          }
-        ],
-        "errors": [],
-        "limit": "Packed depth perturbation is synthetic, not a reproduction of specific Android hardware."
+      "terrainControl": {
+        "width": 420,
+        "height": 442,
+        "changedPixels": 130322,
+        "pixelFraction": 0.702014652014652,
+        "meanAbsoluteChannelChange": 4.978684550743374,
+        "largestShadowComponent": 121282,
+        "largestShadowFraction": 0.6533182503770739
       },
-      "verifiedRuntimeBlobs": true
+      "terrainInjectedDraws": {
+        "heightfield-receiver": {
+          "draws": 1,
+          "triangles": 30752
+        }
+      },
+      "reinsertMap": {
+        "vegetation": {
+          "draws": 46,
+          "triangles": 557130
+        },
+        "buildings": {
+          "draws": 1230,
+          "triangles": 110986
+        },
+        "surface-state": {
+          "draws": 2,
+          "triangles": 3854
+        }
+      },
+      "falseCasting": {
+        "width": 420,
+        "height": 442,
+        "changedPixels": 30402,
+        "pixelFraction": 0.16376858435681965,
+        "meanAbsoluteChannelChange": 0.6512353659412483,
+        "largestShadowComponent": 0,
+        "largestShadowFraction": 0
+      },
+      "emptyExact": true,
+      "scrub1": {
+        "minute": 650.125,
+        "hour": 10,
+        "label": "10:50",
+        "direction": [
+          0.3005961267434102,
+          0.8310112786594245,
+          0.4680408351070322
+        ],
+        "elevation": 56.20276133744237,
+        "night": 0,
+        "beam": 1,
+        "warmth": 0
+      },
+      "scrub2": {
+        "minute": 650.375,
+        "hour": 10,
+        "label": "10:50",
+        "direction": [
+          0.29955428352150054,
+          0.8312968366385144,
+          0.4682016666124966
+        ],
+        "elevation": 56.23218584565424,
+        "night": 0,
+        "beam": 1,
+        "warmth": 0
+      },
+      "samples": [
+        {
+          "time": 45356.00000000001,
+          "minute": 664.1240000000001
+        },
+        {
+          "time": 45922.6,
+          "minute": 672.6245000000001
+        },
+        {
+          "time": 46487.299999999996,
+          "minute": 681.1235000000001
+        },
+        {
+          "time": 47044.9,
+          "minute": 689.6225000000003
+        },
+        {
+          "time": 47607.9,
+          "minute": 697.8725000000003
+        }
+      ],
+      "history": {
+        "early": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "radius": 369.5288389017046,
+          "texel": 0.3608680067399459,
+          "generation": 40,
+          "mapSize": 2048,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
+          ],
+          "architecture": "native-object-only",
+          "comparison": "stock-PCFSoft",
+          "lastMap": {
+            "generation": 40,
+            "draws": {
+              "vegetation": {
+                "draws": 188,
+                "triangles": 589582
+              }
+            },
+            "submissionMs": 15,
+            "radius": 369.5288389017046,
+            "texel": 0.3608680067399459,
+            "mapSize": 2048
+          },
+          "submissionMs": 15
+        },
+        "restored": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "radius": 369.5288389017046,
+          "texel": 0.3608680067399459,
+          "generation": 41,
+          "mapSize": 2048,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
+          ],
+          "architecture": "native-object-only",
+          "comparison": "stock-PCFSoft",
+          "lastMap": {
+            "generation": 41,
+            "draws": {
+              "vegetation": {
+                "draws": 46,
+                "triangles": 557130
+              },
+              "buildings": {
+                "draws": 1230,
+                "triangles": 110986
+              }
+            },
+            "submissionMs": 36,
+            "radius": 369.5288389017046,
+            "texel": 0.3608680067399459,
+            "mapSize": 2048
+          },
+          "submissionMs": 36
+        }
+      },
+      "mobile": "no horizontal overflow; state and geometry unchanged; browser software only",
+      "screenshots": 2
     },
-    "modelVisualInspection": "Directly reviewed actual regional isolated caster/empty images, native and packed, synthetic packed precision stress, and final portrait grove/wide/stress/4K; no unexplained bands in software; Android root cause not confirmed"
+    "modelVisualInspection": "Directly reviewed three actual regional object-only images, terrain-only reinserted control, and mobile near scene. Terrain-only broad low-contrast component; normal object-only shows distinct cast silhouettes, no unexplained regional bars in inspected software frames."
   },
-  "humanVisualAcceptance": "pending; physical Android band not reproduced or retested",
+  "humanVisualAcceptance": "pending on Android; no claim handset defect eliminated yet",
   "privateCompute": 0
 }
