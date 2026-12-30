@@ -1,7 +1,7 @@
 // Generic ambient-only contact from actual scene geometry.
 // Uses the pinned Three r160 GTAOPass normal/depth + GTAO + Poisson denoise
 // passes, but does not multiply final colour (which would dim direct lights/fog).
-import {projectionRole,opaqueMesh} from './visual-lighting.mjs?v=visual-l03';
+import {projectionRole,opaqueMesh} from './visual-lighting.mjs?v=visual-l03b';
 export function createAmbientContact(T,renderer,scene,worldGroup){
  const uniforms={visualAOEnabled:{value:0},visualAOTexture:{value:null},visualAODepth:{value:null},visualAOSize:{value:new T.Vector2(1,1)},visualAONear:{value:.1},visualAOFar:{value:900},visualAOPerspective:{value:1},visualAOStrength:{value:.72}};
  let pass=null,failed=null,pending=null,key='',generation=0,last=null;const bound=new WeakSet();
@@ -60,5 +60,6 @@ export function createAmbientContact(T,renderer,scene,worldGroup){
   key=next;generation++;uniforms.visualAOEnabled.value=1;last={generation,width:w,height:h,radius,thickness,strength:uniforms.visualAOStrength.value,admitted:allowed.size,excluded,normalCalls,normalTriangles,submissionMs:performance.now()-start};
   return {active:true,reason,refresh:true,generation,last};
  }
- return {activate,bindMaterial,prepare};
+ function depthSource(){return uniforms.visualAOEnabled.value>.5&&pass?{texture:pass.normalRenderTarget.depthTexture,width:pass.width,height:pass.height,generation}:null;}
+ return {activate,bindMaterial,prepare,depthSource};
 }

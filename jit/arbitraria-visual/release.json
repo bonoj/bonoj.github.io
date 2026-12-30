@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "L03a",
+  "id": "L03b",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "78b576b795490165ff3fbedfc79bb3ebbdda3594",
+  "sourceCommit": "dc5c1be2983ea79f9535257e22684eb30ac92e28",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,24 +18,25 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "ca5f7ee455ba10e48a753b6093b0023b97260e2e",
+    "index.html": "22031abcedab12d02bcbcc0ec04df54a634e2ccb",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "a775845633acb07a9cdde4c8adf9e871658bf392",
+    "regional-view.mjs": "a109e40b1163c3549b5f32e2c32167de348ba603",
     "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "cc6a9034b75ea3526b36b55587e9306f1e9aaa09",
+    "README.md": "05e6b615ba9448473189c75df2be06cc865c591a",
     "visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
     "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
     "visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
     "visual-emitters.mjs": "b741daa799837f1db53bb277e6336b79a37da8c8",
-    "visual-ambient.mjs": "ff10d8706b99b0a376ec8ea23016a677f01f51af"
+    "visual-ambient.mjs": "558eefff0bfc9c66e2922e464e37bb744576e90b",
+    "visual-volume.mjs": "1f087ff1768dfc221b7c009fca8df320a998b2bf"
   },
   "qualification": {
-    "workflow": 52756935461,
-    "job": 163287655999,
-    "artifact": 18243187212,
+    "workflow": 52759871670,
+    "job": 163297613362,
+    "artifact": 18245380584,
     "proof": {
       "status": "passed",
       "frozenOrigin": {
@@ -78,238 +79,190 @@
       "previousReference": {
         "id": "V06",
         "contactSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8",
-        "restoredSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8",
-        "exactRestored": true
+        "restoredSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8"
       },
-      "ambient": {
-        "near": {
+      "scattering": {
+        "v1": {
           "active": true,
           "reason": "active",
-          "refresh": true,
-          "generation": 1,
+          "mode": "shadow",
+          "source": "dedicated camera depth",
+          "refreshed": true,
+          "depthGeneration": 1,
           "last": {
             "generation": 1,
-            "width": 900,
-            "height": 476,
-            "radius": 1.15,
-            "thickness": 0.7,
-            "strength": 0.72,
+            "width": 420,
+            "height": 442,
             "admitted": 1277,
             "excluded": 2234,
-            "normalCalls": 109,
-            "normalTriangles": 589392,
-            "submissionMs": 38.19999999999709
-          }
+            "calls": 187,
+            "triangles": 597192,
+            "submissionMs": 13.699999999953434
+          },
+          "occlusionRequested": true,
+          "baseDensity": 0.0015,
+          "mistDensity": 0.013,
+          "steps": 64,
+          "occlusion": true,
+          "submissionMs": 4.599999999860302
         },
-        "facade": {
-          "width": 900,
-          "height": 476,
-          "changedPixels": 39154,
-          "pixelFraction": 0.09139589169000933,
-          "meanAbsoluteChannelChange": 0.43215141612200436,
-          "darker": 39154,
-          "lighter": 0,
-          "max": 62
+        "v2": {
+          "active": true,
+          "reason": "active",
+          "mode": "lit",
+          "source": "dedicated camera depth",
+          "refreshed": false,
+          "depthGeneration": 1,
+          "last": {
+            "generation": 1,
+            "width": 420,
+            "height": 442,
+            "admitted": 1277,
+            "excluded": 2234,
+            "calls": 187,
+            "triangles": 597192,
+            "submissionMs": 13.699999999953434
+          },
+          "occlusionRequested": false,
+          "baseDensity": 0.0015,
+          "mistDensity": 0.013,
+          "steps": 64,
+          "occlusion": false,
+          "submissionMs": 0.10000000009313226
         },
-        "grove": {
-          "width": 900,
-          "height": 476,
-          "changedPixels": 17601,
-          "pixelFraction": 0.041085434173669465,
-          "meanAbsoluteChannelChange": 0.18544506691565515,
-          "darker": 17601,
-          "lighter": 0,
-          "max": 73
+        "mistEffect": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 185640,
+          "pixelFraction": 1,
+          "meanAbsoluteChannelChange": 26.901181498240323,
+          "brighter": 185640,
+          "darker": 0
         },
-        "directOnly": {
-          "width": 900,
-          "height": 476,
+        "occlusionEffect": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 78739,
+          "pixelFraction": 0.4241488903253609,
+          "meanAbsoluteChannelChange": 2.1987987502693387,
+          "brighter": 78739,
+          "darker": 0
+        },
+        "emptyControl": {
+          "width": 420,
+          "height": 442,
           "changedPixels": 0,
           "pixelFraction": 0,
           "meanAbsoluteChannelChange": 0,
-          "darker": 0,
-          "lighter": 0,
-          "max": 0
+          "brighter": 0,
+          "darker": 0
         },
-        "cacheBefore": {
+        "rotatedState": {
           "active": true,
           "reason": "active",
-          "refresh": true,
-          "generation": 3,
+          "mode": "shadow",
+          "source": "dedicated camera depth",
+          "refreshed": false,
+          "depthGeneration": 1,
           "last": {
-            "generation": 3,
-            "width": 900,
-            "height": 476,
-            "radius": 1.15,
-            "thickness": 0.7,
-            "strength": 0.72,
-            "admitted": 1277,
-            "excluded": 2234,
-            "normalCalls": 344,
-            "normalTriangles": 606774,
-            "submissionMs": 21.20000000001164
-          }
-        },
-        "cacheAfter": {
-          "active": true,
-          "reason": "active",
-          "refresh": false,
-          "generation": 3,
-          "last": {
-            "generation": 3,
-            "width": 900,
-            "height": 476,
-            "radius": 1.15,
-            "thickness": 0.7,
-            "strength": 0.72,
-            "admitted": 1277,
-            "excluded": 2234,
-            "normalCalls": 344,
-            "normalTriangles": 606774,
-            "submissionMs": 21.20000000001164
-          }
-        },
-        "orthoReceipt": {
-          "active": true,
-          "reason": "active",
-          "refresh": true,
-          "generation": 4,
-          "last": {
-            "generation": 4,
-            "width": 900,
-            "height": 476,
-            "radius": 1.15,
-            "thickness": 0.7,
-            "strength": 0.72,
-            "admitted": 1277,
-            "excluded": 2234,
-            "normalCalls": 273,
-            "normalTriangles": 602000,
-            "submissionMs": 36
-          }
-        },
-        "ortho": {
-          "width": 900,
-          "height": 476,
-          "changedPixels": 15684,
-          "pixelFraction": 0.03661064425770308,
-          "meanAbsoluteChannelChange": 0.15630641145347027,
-          "darker": 15684,
-          "lighter": 0,
-          "max": 55
-        },
-        "sunWithAO": {
-          "active": true,
-          "reason": "active",
-          "refresh": false,
-          "radius": 369.5288389017046,
-          "texel": 0.3608680067399459,
-          "generation": 3,
-          "mapSize": 2048,
-          "centre": [
-            2.091278076171875,
-            15.557085990905762,
-            0.22314453125
-          ],
-          "architecture": "native-object-only",
-          "comparison": "stock-PCFSoft",
-          "lastMap": {
-            "generation": 3,
-            "draws": {
-              "vegetation": {
-                "draws": 46,
-                "triangles": 557130
-              },
-              "buildings": {
-                "draws": 1230,
-                "triangles": 110986
-              }
-            },
-            "submissionMs": 34.80000000000291,
-            "radius": 369.5288389017046,
-            "texel": 0.3608680067399459,
-            "mapSize": 2048
-          },
-          "submissionMs": 5.600000000005821
-        },
-        "sunChanged": {
-          "active": true,
-          "reason": "active",
-          "refresh": true,
-          "radius": 369.5288389017046,
-          "texel": 0.3608680067399459,
-          "generation": 4,
-          "mapSize": 2048,
-          "centre": [
-            2.091278076171875,
-            15.557085990905762,
-            0.22314453125
-          ],
-          "architecture": "native-object-only",
-          "comparison": "stock-PCFSoft",
-          "lastMap": {
-            "generation": 4,
-            "draws": {
-              "vegetation": {
-                "draws": 46,
-                "triangles": 557130
-              },
-              "buildings": {
-                "draws": 1230,
-                "triangles": 110986
-              }
-            },
-            "submissionMs": 19.80000000000291,
-            "radius": 369.5288389017046,
-            "texel": 0.3608680067399459,
-            "mapSize": 2048
-          },
-          "submissionMs": 19.80000000000291
-        },
-        "sunAOReceipt": {
-          "active": true,
-          "reason": "active",
-          "refresh": true,
-          "generation": 5,
-          "last": {
-            "generation": 5,
+            "generation": 1,
             "width": 420,
             "height": 442,
-            "radius": 1.15,
-            "thickness": 0.7,
-            "strength": 0.72,
             "admitted": 1277,
             "excluded": 2234,
-            "normalCalls": 229,
-            "normalTriangles": 598130,
-            "submissionMs": 8.200000000011642
-          }
+            "calls": 187,
+            "triangles": 597192,
+            "submissionMs": 13.699999999953434
+          },
+          "occlusionRequested": true,
+          "baseDensity": 0.0015,
+          "mistDensity": 0.013,
+          "steps": 64,
+          "occlusion": true,
+          "submissionMs": 0.10000000009313226
         },
-        "sunAOChanged": {
+        "rotatedEffect": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 27333,
+          "pixelFraction": 0.1472365869424693,
+          "meanAbsoluteChannelChange": 0.5455056381526969,
+          "brighter": 27333,
+          "darker": 0
+        },
+        "shaftMovement": {
+          "positive": 48065,
+          "negative": 1798
+        },
+        "clearEffect": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 164703,
+          "pixelFraction": 0.8872171945701357,
+          "meanAbsoluteChannelChange": 9.218799827623357,
+          "brighter": 164703,
+          "darker": 0
+        },
+        "depthBeforeAO": {
           "active": true,
           "reason": "active",
-          "refresh": false,
-          "generation": 5,
+          "mode": "shadow",
+          "source": "dedicated camera depth",
+          "refreshed": false,
+          "depthGeneration": 1,
           "last": {
-            "generation": 5,
+            "generation": 1,
             "width": 420,
             "height": 442,
-            "radius": 1.15,
-            "thickness": 0.7,
-            "strength": 0.72,
             "admitted": 1277,
             "excluded": 2234,
-            "normalCalls": 229,
-            "normalTriangles": 598130,
-            "submissionMs": 8.200000000011642
-          }
+            "calls": 187,
+            "triangles": 597192,
+            "submissionMs": 13.699999999953434
+          },
+          "occlusionRequested": true,
+          "baseDensity": 0.0015,
+          "mistDensity": 0,
+          "steps": 64,
+          "occlusion": true,
+          "submissionMs": 0.10000000009313226
+        },
+        "reuse": {
+          "active": true,
+          "reason": "active",
+          "mode": "shadow",
+          "source": "ambient shared depth",
+          "refreshed": false,
+          "depthGeneration": 1,
+          "last": null,
+          "occlusionRequested": true,
+          "baseDensity": 0.0015,
+          "mistDensity": 0,
+          "steps": 64,
+          "occlusion": true,
+          "submissionMs": 0.20000000018626451
+        },
+        "orthoVol": {
+          "active": true,
+          "reason": "active",
+          "mode": "shadow",
+          "source": "ambient shared depth",
+          "refreshed": false,
+          "depthGeneration": 2,
+          "last": null,
+          "occlusionRequested": true,
+          "baseDensity": 0.0015,
+          "mistDensity": 0,
+          "steps": 64,
+          "occlusion": true,
+          "submissionMs": 0
         },
         "local": {
           "active": true,
           "changed": false,
           "casting": true,
           "refresh": false,
-          "generation": 7,
+          "generation": 5,
           "route": {
             "id": "site:1847→site:12777:2",
             "from": "site:1847",
@@ -317,7 +270,7 @@
             "length": 393.4019255956958,
             "points": 99
           },
-          "cycle": 0.10965882410017763,
+          "cycle": 0.10686320992433276,
           "states": [
             {
               "id": "amber",
@@ -325,10 +278,10 @@
               "cast": true,
               "position": [
                 20,
-                6.917805690992911,
-                -156.86349987623385
+                6.920278482582117,
+                -157.96329709631655
               ],
-              "metres": 43.13999255956951,
+              "metres": 42.04019255956957,
               "segment": 10,
               "range": 19,
               "intensity": 62
@@ -339,10 +292,10 @@
               "cast": false,
               "position": [
                 20,
-                6.874269161056887,
-                -150.36366019281942
+                6.884594974120989,
+                -151.46341171820342
               ],
-              "metres": 49.639992559569585,
+              "metres": 48.54019255956965,
               "segment": 12,
               "range": 17,
               "intensity": 46
@@ -351,76 +304,28 @@
           "shadowMode": "primary",
           "distortionFallback": false,
           "lastMap": {
-            "generation": 7,
+            "generation": 5,
             "maps": {
               "amber": {
                 "faceSize": 512,
                 "width": 2048,
                 "height": 1024,
                 "draws": {
-                  "draws": 28,
-                  "triangles": 3295074
+                  "draws": 30,
+                  "triangles": 3295110
                 }
               }
             },
-            "submissionMs": 11.60000000000582
+            "submissionMs": 7.399999999906868
           },
-          "submissionMs": 5218
-        },
-        "localAO": {
-          "active": true,
-          "reason": "active",
-          "refresh": true,
-          "generation": 14,
-          "last": {
-            "generation": 14,
-            "width": 420,
-            "height": 442,
-            "radius": 1.15,
-            "thickness": 0.7,
-            "strength": 0.72,
-            "admitted": 1283,
-            "excluded": 2230,
-            "normalCalls": 30,
-            "normalTriangles": 582246,
-            "submissionMs": 12.60000000000582
-          }
-        },
-        "localEffect": {
-          "width": 420,
-          "height": 442,
-          "changedPixels": 5277,
-          "pixelFraction": 0.028425985778926955,
-          "meanAbsoluteChannelChange": 0.10742117359764418,
-          "darker": 5277,
-          "lighter": 0,
-          "max": 19
-        },
-        "mobileAO": {
-          "active": true,
-          "reason": "active",
-          "refresh": false,
-          "generation": 16,
-          "last": {
-            "generation": 16,
-            "width": 390,
-            "height": 574,
-            "radius": 1.15,
-            "thickness": 0.7,
-            "strength": 0.72,
-            "admitted": 1283,
-            "excluded": 2230,
-            "normalCalls": 23,
-            "normalTriangles": 581634,
-            "submissionMs": 9.299999999988358
-          }
+          "submissionMs": 775.4000000001397
         }
       },
-      "mobile": "no horizontal overflow; state/geometry unchanged; software renderer only",
+      "mobile": "no horizontal overflow; state and geometry unchanged; software renderer only",
       "screenshots": 2
     },
-    "modelVisualInspection": "Actually inspected facade, grove, orthographic settlement, sun-plus-AO and night portable-light-plus-AO views; subtle localized contact and unchanged visibly colored direct-light pools; no obvious large halo or band. Browser gate exact V06 and direct-only negative control."
+    "modelVisualInspection": "Compared actual shadowed and unoccluded mist, clear, orthographic and portable night render. Shadowed mist has subtle physically anchored variation; clear and night retain geometry legibility and local illumination. No broad false terrain bands observed in these captures; not an Android device test."
   },
-  "humanVisualAcceptance": "pending; physical device not measured",
+  "humanVisualAcceptance": "pending",
   "privateCompute": 0
 }
