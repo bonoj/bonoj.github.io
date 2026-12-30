@@ -17,3 +17,7 @@ Why: visual iteration must not touch private scientific closure or consume priva
 ## 2026-12-30T08:59:11.096Z — Autonomous visual program persisted (administrative)
 
 Human feedback on V01: “Off to a wonderful start, honestly. That subtly adds some texture that holds up at pretty much all scales.” Preserve this subtle scale-aware art-direction anchor. [PROGRAM.md](PROGRAM.md) defines evidence-driven opportunities from material light response through terrain, atmosphere, vegetation/coherence, contact lighting, performance and deliberate portable adoption. V02 remains ready; no new rendering code, scientific advancement, deployment or runner job invoked. Human visual judgment guides next direction.
+
+## 2026-12-30T09:12:08.871Z — V02 browser qualification passed
+
+[Public browser proof](https://github.com/bonoj/bonoj.github.io/actions/runs/52718474793), [evidence](evidence/V02.json). Three r160 Lambert is fragment-lit, so the prior Material Lab derivative perturbation can operate on the actual lighting normal rather than painting directional shadows. Filtered metric masonry joints/pits and anisotropic timber grain yield bounded relief; V01 mode reproduced the exact previous screenshot hash. Same camera: 3.95% and 4.28% of pixels changed under two sun directions, differential light interaction 5.36%; settlement 0.24%, overview zero. All eight frozen assets and structural attributes equal original; mobile passed. Two persisted screenshots. No private compute; scope-limited relay prepared. Human aesthetic judgment pending.
