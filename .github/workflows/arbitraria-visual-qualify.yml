@@ -48,6 +48,13 @@ jobs:
             node jit/arbitraria-visual/tests/visual-actor.mjs
             node jit/arbitraria-visual/tests/visual-browser.mjs
             node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
+          elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="actor-terrain-qualification"?0:1)'; then
+            node jit/arbitraria-visual/tests/actor-pose.mjs
+            node jit/arbitraria-visual/tests/actor-terrain.mjs
+            node jit/arbitraria-visual/tests/visual-actor-terrain.mjs
+            node jit/arbitraria-visual/tests/visual-actor.mjs
+            node jit/arbitraria-visual/tests/visual-browser.mjs
+            node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
           else
             node jit/arbitraria-visual/tests/visual-browser.mjs
             node jit/arbitraria-visual/tests/visual-tree-shadow.mjs

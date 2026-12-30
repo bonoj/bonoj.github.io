@@ -22,12 +22,12 @@ function footTarget(r,phase,stride,side,idle){
  const q=(p-r.stance)/(1-r.stance),lift=r.stepLift*Math.sin(Math.PI*q);
  return {target:[side*r.hipX,r.ankle+lift,-span*.5+span*smooth(q)],stance:false,phase:p,lift};
 }
-export function evaluateActorPose({routeLength,cycle,motion='gait',rig=HUMAN_RIG}){
+export function evaluateActorPose({routeLength,cycle,motion='gait',rig=HUMAN_RIG,footGoals=null}){
  const gait=gaitSample(routeLength,cycle,rig.preferredStride),idle=motion==='idle',p=idle?0:gait.phase,legs={},arms={};
  // Adapt pelvis height to actual stride reach rather than force both knees into
  // permanent flexion. The support-foot trajectory itself is unchanged.
- const reach=rig.thigh+rig.shin-.018,feet={left:footTarget(rig,p,gait.stride,-1,idle),right:footTarget(rig,p,gait.stride,1,idle)};
- const limit=Math.min(...Object.values(feet).map(f=>f.target[1]+Math.sqrt(Math.max(.01,reach*reach-f.target[2]*f.target[2]))));
+ const reach=rig.thigh+rig.shin-.018,feet=footGoals??{left:footTarget(rig,p,gait.stride,-1,idle),right:footTarget(rig,p,gait.stride,1,idle)};
+ const limit=Math.min(...[['left',-1],['right',1]].map(([name,side])=>{const f=feet[name],dx=f.target[0]-side*rig.hipX;return f.target[1]+Math.sqrt(Math.max(.01,reach*reach-dx*dx-f.target[2]*f.target[2]));}));
  const pelvisY=Math.min(rig.pelvis,limit)-(idle?0:.004);
  for(const [name,side]of [['left',-1],['right',1]]){
   const foot=feet[name],origin=[side*rig.hipX,pelvisY,0];legs[name]={...twoBone(origin,foot.target,rig.thigh,rig.shin,[0,0,1]),...foot};
@@ -45,7 +45,7 @@ export function createArticulatedActor(T,{coat=0x68523c,skin=0xb29b79,inkStyle=n
  const pelvis=new T.Group();root.add(pelvis);mesh(pelvis,new T.BoxGeometry(.29,.17,.22),palette.pants,[0,.015,0],true);const torso=new T.Group();torso.position.y=.08;pelvis.add(torso);
  mesh(torso,new T.CylinderGeometry(.19,.135,.38,6,1),palette.coat,[0,.20,0],true);mesh(torso,new T.BoxGeometry(.28,.055,.23),palette.belt,[0,.015,0],true);mesh(torso,new T.CylinderGeometry(.06,.07,.09,7),palette.skin,[0,.405,0]);
  mesh(torso,new T.SphereGeometry(.145,10,6),palette.skin,[0,.555,.015]);mesh(torso,new T.SphereGeometry(.145,10,5,0,2*Math.PI,0,Math.PI*.47),palette.boot,[0,.58,.015]);mesh(torso,new T.BoxGeometry(.12,.055,.065),palette.skin,[0,.535,.14]); // forward face/nose
- const down=new T.Vector3(0,-1,0),qA=new T.Quaternion(),qB=new T.Quaternion(),v=new T.Vector3();
+ const down=new T.Vector3(0,-1,0),qA=new T.Quaternion(),qB=new T.Quaternion(),qFoot=new T.Quaternion(),basis=new T.Matrix4(),v=new T.Vector3(),vr=new T.Vector3(),vu=new T.Vector3(),vf=new T.Vector3();
  const joints={};function limb(side,kind){const leg=kind==='leg',upper=leg?rig.thigh:rig.upperArm,lower=leg?rig.shin:rig.forearm,base=new T.Group(),hinge=new T.Group(),end=new T.Group();pelvis.add(base);base.add(hinge);hinge.position.y=-upper;hinge.add(end);end.position.y=-lower;
   mesh(base,new T.CylinderGeometry(leg?.078:.065,leg?.068:.049,upper*.98,7),leg?palette.pants:palette.coat,[0,-upper*.5,0],true);
   mesh(hinge,new T.SphereGeometry(leg?.059:.047,7,4),leg?palette.pants:palette.coat);
@@ -55,7 +55,7 @@ export function createArticulatedActor(T,{coat=0x68523c,skin=0xb29b79,inkStyle=n
  }
  limb('left','leg');limb('right','leg');limb('left','arm');const right=limb('right','arm');const lampSocket=new T.Group();lampSocket.position.set(0,-.14,.015);lampSocket.name='actor-right-hand-lantern-socket';right.end.add(lampSocket);
  mesh(right.end,new T.BoxGeometry(.035,.105,.035),palette.boot,[0,-.08,.015]); // grip/handle
- function applyLimb(j,p,pelvisY){j.base.position.set(p.origin[0],p.origin[1]-pelvisY,p.origin[2]);v.fromArray(sub(p.mid,p.origin)).normalize();qA.setFromUnitVectors(down,v);v.fromArray(sub(p.end,p.mid)).normalize();qB.setFromUnitVectors(down,v);j.base.quaternion.copy(qA);j.hinge.quaternion.copy(qA).invert().multiply(qB);j.end.quaternion.copy(qB).invert();}
+ function applyLimb(j,p,pelvisY){j.base.position.set(p.origin[0],p.origin[1]-pelvisY,p.origin[2]);v.fromArray(sub(p.mid,p.origin)).normalize();qA.setFromUnitVectors(down,v);v.fromArray(sub(p.end,p.mid)).normalize();qB.setFromUnitVectors(down,v);j.base.quaternion.copy(qA);j.hinge.quaternion.copy(qA).invert().multiply(qB);j.end.quaternion.copy(qB).invert();if(p.axes){basis.makeBasis(vr.fromArray(p.axes.right),vu.fromArray(p.axes.up),vf.fromArray(p.axes.forward));qFoot.setFromRotationMatrix(basis);j.end.quaternion.multiply(qFoot);}}
  function applyPose(p){pelvis.position.set(0,p.pelvisY,0);for(const side of ['left','right']){applyLimb(joints['leg'+side],p.legs[side],p.pelvisY);applyLimb(joints['arm'+side],p.arms[side],p.pelvisY);}root.updateMatrixWorld(true);return p;}
  return {root,pelvis,joints,lampSocket,physical,applyPose,rig};
 }
