@@ -62,3 +62,6 @@ Measure cold and warm separately at representative facade, settlement, horizon a
 ## Current status
 
 L01 implemented, browser-qualified and live at [solar laboratory](https://bonoj.github.io/jit/arbitraria-visual/?v=06aaf2c1). [Evidence](evidence/L01.json) verifies actual terrain, vegetation and structure shadow draws, moving footprints, pause/day-night/history, mobile layout and exact V06 restoration. The submitted vegetation triangles dominate the single map; no real handset or GPU timing yet. L02 moving route-based emitter fixture is ready. V06 stays reproducible as the manual comparator. Human visual judgment remains a separate gate.
+
+### L01a correction and review gate
+Native PCF now uses projected receiver-plane gradient per depth tap and an additional 0.000015 normalized-depth guard; map UV coverage smoothly fades through the outer 12%. Actual terrain-only diagnostic at wide matched camera reproduced the high-frequency self-shadow issue (0.492193 to 0.001097), and reduced-bias 08:00 stress 0.450210 to 0.001223. Actual shadows remain. Model directly inspected six rendered frames; no routine screenshots surfaced to the human. Device-specific Android verification remains open. See [review gate](PROGRAM.md) and [evidence](evidence/L01a.json). L02 is next.

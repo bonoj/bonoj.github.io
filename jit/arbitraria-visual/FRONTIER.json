@@ -3,13 +3,19 @@
   "track": "arbitraria-visual",
   "sequence": 8,
   "milestone": "L02",
-  "status": "ready",
+  "status": "qualified-await-live",
   "question": "Can a moving portable emitter illuminate the same general scene through an actual admitted route without adding canonical actors or authored shadow assets?",
   "compare": "Frozen A007, L01 daylight/night and native casts, same camera at two route positions and with same light inactive; independently toggle emitter.",
   "next": "Execute LIGHTING.md L02: stable illustrative emitter record linked to existing visible route geometry, deterministic motion, limited-range pooled native lights; first demonstrate real moving illumination at night, optionally qualify one spot shadow map if affordable. Inactive and history route visibility gates, no canonical actor/energy changes. Public-only. Preserve L01 and V06 exact comparators. Measured vegetation shadow-map cost informs later spatial partition and L03/L04.",
   "privateCompute": false,
-  "inFlight": null,
-  "evidence": "evidence/L01.json",
+  "inFlight": {
+    "id": "L01a",
+    "source": "3cfbd96f05ce9463fac653bc92250c7db29e140b",
+    "workflow": 52736104141,
+    "expectedMaster": "06aaf2c15e8503baf5215f49cc034ba456d39593",
+    "candidate": "495985841f60d9b2476ab63c30b9879835feda58"
+  },
+  "evidence": "evidence/L01a.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "L01",
@@ -26,5 +32,11 @@
     "status": "favorable visual observation, preserve as comparator"
   },
   "lightingPlan": "LIGHTING.md",
-  "deferredMilestone": "V07 integrated art direction/performance after L01–L03"
+  "deferredMilestone": "V07 integrated art direction/performance after L01–L03",
+  "humanVisualObservationL01": {
+    "date": "2026-12-30",
+    "study": "L01",
+    "observed": "Shadows are smooth. Clear shadow coverage terminator and terrain crosshatch; model should inspect before surfacing releases.",
+    "status": "L01a correction browser-qualified, physical handset not retested."
+  }
 }
