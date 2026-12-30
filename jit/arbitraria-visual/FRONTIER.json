@@ -3,24 +3,20 @@
   "track": "arbitraria-visual",
   "sequence": 20,
   "milestone": "ACT05",
-  "status": "qualifying",
+  "status": "qualified-await-live",
   "question": "How far can the common actor appearance, pose, action and gear machinery scale in actual settlement rendering before measured costs warrant batching or LOD?",
   "compare": "ACT04 two native role specimens versus modest deterministic render-only cohorts in actual frozen settlement, matched camera/time/lighting; measure actual scene submissions, pose/update and shadow/ambient costs, legibility and deterministic receipts.",
   "next": "Execute ACT05 in ACTORS.md: measure one/two and modest cohort scales in actual visual lab, compare shared geometry/material and batched rigid segments only if measurement warrants, no preemptive simplification or artificial loss of shadows. Preserve actual semantic role/grounding/attachment and frozen world history; no private compute. ACT06 only after next human advancement.",
   "privateCompute": false,
   "inFlight": {
     "id": "ACT05",
-    "phase": "camera and local tile final observation",
-    "attempt": 3,
-    "request": {
-      "schema": 1,
-      "id": "ACT05",
-      "attempt": 3,
-      "role": "actor-cohort-final-observation",
-      "check": "Full regression 52807019852 passed, identical actor geometry/poses and 2160→224 color / 1263→218 solar draws. Actual camera witness was tree-obscured; remedy with real ray visibility and 12m tiles when native point shadows active (24m had 144392 vs 32420 local triangles). Repeat actual cohort native/batch, sunlight/AO/volume/night/canonical gates."
-    }
+    "source": "5d05677953d880208b0a2a4aee0db23fa09d0a08",
+    "workflow": 52807019852,
+    "observation": 52808917921,
+    "expectedMaster": "a061474d6e596d78d09a5f1aeddd5c2ca9b6defc",
+    "candidate": "a889f13b3c1c601bdc987b379e0238ecc6844c1b"
   },
-  "evidence": "evidence/ACT04.json",
+  "evidence": "evidence/ACT05.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "ACT04",
@@ -125,7 +121,7 @@
   "actorProgram": "ACTORS.md",
   "actorTrack": {
     "id": "ACT",
-    "status": "ACT05 native measurement warrants comparison; spatial batches qualifying",
+    "status": "ACT05 qualified; live pending",
     "frontier": "ACT05",
     "runtimeChanges": true,
     "canonicalAuthority": false,
