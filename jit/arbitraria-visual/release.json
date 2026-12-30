@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "V05",
+  "id": "V06",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "16900439fb3223530de7296a72526c567502a16f",
+  "sourceCommit": "ea842260b84fe4ea8345a1016f48e97b40f8f33f",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,23 +18,24 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "4e51af6346f22b832fe84207767e02a41bfea150",
+    "index.html": "a112bec49af807cea3f77867386de14494971812",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "093daca66f6a2d3dd0f26eb9859f95d91f183358",
+    "regional-view.mjs": "e472438ef71cb89b16512ee004f99d9c3cb2a6bf",
     "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "100051ec6276efeb6c20868195c1124e75575dfd",
+    "README.md": "fe82eac83a0dfbb9058bf28c8a59ad34a21657b0",
     "visual-terrain.mjs": "635f9d218218b1c541b78849f72e5ae226ea5e73",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
-    "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef"
+    "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
+    "visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14"
   },
   "qualification": {
-    "workflow": 52725358284,
-    "job": 163181171445,
-    "artifact": 18230431299,
+    "workflow": 52727026966,
+    "job": 163186782415,
+    "artifact": 18231410414,
     "previousReference": {
-      "id": "V04",
-      "aerialSHA256": "b3c3516f489164415472e7b676f4a19de455c6fc7d882a80d2168bf16b07681c"
+      "id": "V05",
+      "cohesiveSHA256": "1d4d06443a8d48cb67377e5d5e813ab4db908922df283700b8055b1ed33bb7a8"
     },
     "terrainGeometry": {
       "vertices": 15625,
@@ -42,66 +43,141 @@
       "waterVertices": 30666,
       "fnv32": "091cf16a"
     },
-    "vegetation": {
-      "geometry": {
-        "plantCount": 3401,
-        "vertices": 1768746,
-        "triangles": 589582,
-        "woodVertices": 1178442,
-        "crownVertices": 590304,
-        "segments": 785628,
-        "fnv32": "6a1f93c4"
+    "vegetationGeometry": {
+      "plantCount": 3401,
+      "vertices": 1768746,
+      "triangles": 589582,
+      "woodVertices": 1178442,
+      "crownVertices": 590304,
+      "segments": 785628,
+      "fnv32": "6a1f93c4"
+    },
+    "contact": {
+      "field": {
+        "sourceCount": 273,
+        "nonzero": 131789,
+        "max": 255,
+        "sum": 21656976,
+        "fnv32": "b3a50dbb",
+        "size": 2048,
+        "metresPerTexel": 0.24609375,
+        "reach": 1.55,
+        "buildMs": 95.29999999998836,
+        "textureBytes": 4194304,
+        "tick": 144
       },
       "detail": {
-        "x": 244.30758025085265,
-        "y": 18.08431137156054,
-        "z": 244.2926969924692,
-        "h": 5.13802608198906,
-        "cell": 15872,
-        "guild": 0
+        "id": "site:14727:B1",
+        "foundation": "site:14727:B1:fabric:ground-slab",
+        "bottom": 18.79383403915655
       },
-      "grove": {
+      "close": {
         "width": 900,
         "height": 476,
-        "changedPixels": 52963,
-        "pixelFraction": 0.1236297852474323,
-        "meanAbsoluteChannelChange": 0.3630034235916589
+        "changedPixels": 22708,
+        "pixelFraction": 0.053006535947712416,
+        "meanAbsoluteChannelChange": 0.7470634920634921
+      },
+      "originalGround": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 22614,
+        "pixelFraction": 0.05278711484593838,
+        "meanAbsoluteChannelChange": 0.7071483037659508
       },
       "town": {
         "width": 900,
         "height": 476,
-        "changedPixels": 9178,
-        "pixelFraction": 0.02142390289449113,
-        "meanAbsoluteChannelChange": 0.058550420168067226
+        "changedPixels": 9513,
+        "pixelFraction": 0.022205882352941176,
+        "meanAbsoluteChannelChange": 0.24442110177404294
       },
       "region": {
         "width": 900,
         "height": 476,
-        "changedPixels": 6758,
-        "pixelFraction": 0.0157749766573296,
-        "meanAbsoluteChannelChange": 0.04540771864301276
+        "changedPixels": 16,
+        "pixelFraction": 0.00003734827264239029,
+        "meanAbsoluteChannelChange": 0.00019763460939931527
       },
       "weather": {
         "width": 900,
         "height": 476,
-        "changedPixels": 339500,
-        "pixelFraction": 0.7924836601307189,
-        "meanAbsoluteChannelChange": 21.434540927482104
-      },
-      "ink": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 13436,
-        "pixelFraction": 0.03136321195144724,
-        "meanAbsoluteChannelChange": 0.4494981325863679
+        "changedPixels": 420335,
+        "pixelFraction": 0.9811741363211951,
+        "meanAbsoluteChannelChange": 27.90319716775599
       },
       "history": {
-        "earlierFarmCells": "0",
-        "restoredFarmCells": "534"
+        "early": {
+          "sourceCount": 0,
+          "nonzero": 0,
+          "max": 0,
+          "sum": 0,
+          "fnv32": "ce1c9dc5",
+          "size": 2048,
+          "metresPerTexel": 0.24609375,
+          "reach": 1.55,
+          "buildMs": 51.40000000002328,
+          "textureBytes": 4194304,
+          "tick": 0
+        },
+        "restored": {
+          "sourceCount": 273,
+          "nonzero": 131789,
+          "max": 255,
+          "sum": 21656976,
+          "fnv32": "b3a50dbb",
+          "size": 2048,
+          "metresPerTexel": 0.24609375,
+          "reach": 1.55,
+          "buildMs": 89.79999999998836,
+          "textureBytes": 4194304,
+          "tick": 144
+        }
       },
-      "attributeBytesPerVertex": 11,
-      "originalSHA256": "ae56b0b436247fc938d311bfd547fc0248258b7c36900f0d5b3a8d6b0ee7f132",
-      "cohesiveSHA256": "1d4d06443a8d48cb67377e5d5e813ab4db908922df283700b8055b1ed33bb7a8"
+      "negativeControls": {
+        "overlap": {
+          "sourceCount": 1,
+          "nonzero": 1484,
+          "max": 255,
+          "sum": 205808,
+          "fnv32": "9c8d9905",
+          "size": 64,
+          "metresPerTexel": 0.125,
+          "reach": 1.55
+        },
+        "raised": {
+          "sourceCount": 1,
+          "nonzero": 0,
+          "max": 0,
+          "sum": 0,
+          "fnv32": "76efddc5",
+          "size": 64,
+          "metresPerTexel": 0.125,
+          "reach": 1.55
+        },
+        "empty": {
+          "sourceCount": 0,
+          "nonzero": 0,
+          "max": 0,
+          "sum": 0,
+          "fnv32": "76efddc5",
+          "size": 64,
+          "metresPerTexel": 0.125,
+          "reach": 1.55
+        },
+        "reversed": {
+          "sourceCount": 1,
+          "nonzero": 1484,
+          "max": 255,
+          "sum": 205808,
+          "fnv32": "9c8d9905",
+          "size": 64,
+          "metresPerTexel": 0.125,
+          "reach": 1.55
+        }
+      },
+      "originalSHA256": "b5b7d833a352127c812be1939f367f64262f6d4c12c4de7253e491add8d485af",
+      "contactSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8"
     },
     "state": {
       "count": "271",
@@ -119,6 +195,6 @@
       "stratum-trees": "true"
     }
   },
-  "visualAcceptance": "awaiting human judgment of V05; selected V04 horizon screenshot exactly reproduced",
+  "visualAcceptance": "awaiting human judgment of V06; selected V05 grove screenshot exactly reproduced",
   "privateCompute": 0
 }
