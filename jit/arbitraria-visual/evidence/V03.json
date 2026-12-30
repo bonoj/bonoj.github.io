@@ -1,0 +1,187 @@
+{
+  "run": 52720926980,
+  "job": 163166221386,
+  "source": "6dfff451960ae188039c932e085d156de97c6ad3",
+  "conclusion": "success",
+  "proof": {
+    "status": "passed",
+    "frozenOrigin": {
+      "repo": "bonoj/bonoj.github.io",
+      "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
+      "specimen": "A007 civilizations, world tick 144",
+      "role": "read-only rendering input; no scientific authority"
+    },
+    "assets": 8,
+    "originalState": {
+      "count": "271",
+      "ink-faces": "56538",
+      "ink-segments": "225740",
+      "paid-components": "10966",
+      "occupation-components": "598",
+      "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+      "active-infrastructure": "9",
+      "farm-cells": "534",
+      "material-total": "78698",
+      "stored-material": "10874",
+      "reserved-material": "39"
+    },
+    "detail": "site:14727:B1",
+    "comparison": {
+      "color": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 122358,
+        "pixelFraction": 0.28561624649859946,
+        "meanAbsoluteChannelChange": 1.1855205415499532
+      },
+      "atA": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 16902,
+        "pixelFraction": 0.03945378151260504,
+        "meanAbsoluteChannelChange": 0.15605508870214752
+      },
+      "atB": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 18354,
+        "pixelFraction": 0.042843137254901964,
+        "meanAbsoluteChannelChange": 0.1700645813881108
+      },
+      "light": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 217945,
+        "pixelFraction": 0.5087418300653594,
+        "meanAbsoluteChannelChange": 11.020234204793029
+      },
+      "interaction": {
+        "changedPixels": 22943,
+        "pixelFraction": 0.05355508870214753,
+        "meanAbsoluteChannelChange": 0.23156940553999378
+      },
+      "settlement": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 1009,
+        "pixelFraction": 0.0023552754435107377,
+        "meanAbsoluteChannelChange": 0.008300653594771243
+      },
+      "overview": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 0,
+        "pixelFraction": 0,
+        "meanAbsoluteChannelChange": 0
+      },
+      "v01SHA256": "11888c9d171f23c7ffd874c099cf078b72a4a29e589c184a2def07933684c06d",
+      "v02SHA256": "cf4ee7c6f50fffa7bbb87c068f49cd912ea107f505c1b1e8fd02fee865a3f724"
+    },
+    "terrain": {
+      "geometry": {
+        "vertices": 15625,
+        "triangles": 30752,
+        "waterVertices": 30666,
+        "fnv32": "091cf16a"
+      },
+      "detail": {
+        "x": 188,
+        "y": 23.963766240353273,
+        "z": 204,
+        "slope": 0.23582103494253082,
+        "score": 0.4028508611216158
+      },
+      "ridge": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 327360,
+        "pixelFraction": 0.7641456582633053,
+        "meanAbsoluteChannelChange": 6.121061313414255
+      },
+      "town": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 40795,
+        "pixelFraction": 0.09522642390289449,
+        "meanAbsoluteChannelChange": 0.5195308123249299
+      },
+      "region": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 1577,
+        "pixelFraction": 0.003681139122315593,
+        "meanAbsoluteChannelChange": 0.04258481170245876
+      },
+      "weather": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 271943,
+        "pixelFraction": 0.6347875816993465,
+        "meanAbsoluteChannelChange": 10.006580298786181
+      },
+      "originalSHA256": "bd99df5dd55455da0172fb16fe18ec2afbca5e4fb6c1566d281ed52053f1e701",
+      "continuousSHA256": "08ff026e31fb0ff943fb8632c67b73f50d5680d6e7fb3856ead494c9f616a5ec"
+    },
+    "mobile": "no horizontal overflow; state unchanged",
+    "screenshots": 2
+  },
+  "artifacts": [
+    {
+      "id": 18227343523,
+      "name": "visual-comparison",
+      "digest": "sha256:e69fcdfe8cc178303d77246903bd081846b6352487d1559b0c3ef8b0a3623701",
+      "size": 479173
+    }
+  ],
+  "rejectedAttempts": [
+    {
+      "run": 52720182445,
+      "reason": "shared ground shader altered exact V01 output; separated materials"
+    },
+    {
+      "run": 52720361060,
+      "reason": "reserved GLSL patch token; renamed and asserted errors early"
+    },
+    {
+      "run": 52720625297,
+      "reason": "overview lower bound conflated distant readability with close-detail salience; scale-specific guard"
+    }
+  ],
+  "status": "qualified-await-live",
+  "relay": {
+    "schema": 1,
+    "id": "V03",
+    "source": "6dfff451960ae188039c932e085d156de97c6ad3",
+    "expectedMaster": "3307785e702c59340a3e75660267aa14b83dc879",
+    "candidate": "12e34b4a5ed9ee60ddef175c61842710c64e48f9",
+    "files": {
+      "regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+      "growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+      "civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+      "stratum-pack.mjs": "dfddb76da34ef9e684487804cfeee99d2b3b5871",
+      "family-grammar.mjs": "64b97d88a951249363d50f19d208dcb3cbbef76d",
+      "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
+      "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
+      "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
+      "index.html": "a990a5d2db6b828222770421144a5ce7937b886a",
+      "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
+      "regional-view.mjs": "6f0d42b66a5fd7ce52cbba8c424565fc79acd6ac",
+      "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
+      "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
+      "README.md": "dd6fdfd863ba676679f2b5c0264c372f75228b68",
+      "visual-terrain.mjs": "635f9d218218b1c541b78849f72e5ae226ea5e73",
+      "release.json": "549dae281c7499c8aba9cfeea06e68b0853ab972"
+    },
+    "changed": [
+      "jit/arbitraria-visual/README.md",
+      "jit/arbitraria-visual/index.html",
+      "jit/arbitraria-visual/regional-view.mjs",
+      "jit/arbitraria-visual/release.json",
+      "jit/arbitraria-visual/visual-terrain.mjs"
+    ],
+    "qualification": 52720926980,
+    "privateCompute": 0
+  },
+  "privateCompute": 0,
+  "visualAcceptance": "pending; V01/V02 exact screenshot parity"
+}
