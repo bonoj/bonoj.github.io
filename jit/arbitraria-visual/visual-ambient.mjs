@@ -46,7 +46,7 @@ export function createAmbientContact(T,renderer,scene,worldGroup){
   // represents information, not additional occluding geometry. Portable bodies
   // are physical-looking visual fixtures; their emissive bulb is not an occluder.
   const admit=o=>{const role=projectionRole(o);if(opaqueMesh(o)&&(role==='heightfield-receiver'||role==='physical'&&o.castShadow))allowed.add(o);};
-  worldGroup.traverseVisible(admit);scene.getObjectByName('illustrative-portable-emitters')?.traverseVisible(admit);
+  worldGroup.traverseVisible(admit);scene.getObjectByName('illustrative-portable-emitters')?.traverseVisible(admit);scene.getObjectByName('illustrative-cohort')?.traverseVisible(admit);
   const hidden=[],oldTarget=renderer.getRenderTarget(),oldBackground=scene.background,oldOverride=scene.overrideMaterial,oldShadowEnabled=renderer.shadowMap.enabled,oldShadowUpdate=renderer.shadowMap.needsUpdate;
   let normalCalls=0,normalTriangles=0,excluded=0;
   try{

@@ -3,12 +3,23 @@
   "track": "arbitraria-visual",
   "sequence": 20,
   "milestone": "ACT05",
-  "status": "ready",
+  "status": "qualifying",
   "question": "How far can the common actor appearance, pose, action and gear machinery scale in actual settlement rendering before measured costs warrant batching or LOD?",
   "compare": "ACT04 two native role specimens versus modest deterministic render-only cohorts in actual frozen settlement, matched camera/time/lighting; measure actual scene submissions, pose/update and shadow/ambient costs, legibility and deterministic receipts.",
   "next": "Execute ACT05 in ACTORS.md: measure one/two and modest cohort scales in actual visual lab, compare shared geometry/material and batched rigid segments only if measurement warrants, no preemptive simplification or artificial loss of shadows. Preserve actual semantic role/grounding/attachment and frozen world history; no private compute. ACT06 only after next human advancement.",
   "privateCompute": false,
-  "inFlight": null,
+  "inFlight": {
+    "id": "ACT05",
+    "phase": "native measurement",
+    "attempt": 1,
+    "request": {
+      "schema": 1,
+      "id": "ACT05-NATIVE",
+      "attempt": 1,
+      "role": "actor-cohort-native",
+      "check": "Measure native shared geometry/material cohort on admitted actual route intervals, 0/1/2/8/24/48 requested; actual CPU pose, scene, color and solar/local shadow submissions, AO depth and exact frozen canonical state. No new lights or canonical population."
+    }
+  },
   "evidence": "evidence/ACT04.json",
   "program": "PROGRAM.md",
   "last": {
@@ -114,7 +125,7 @@
   "actorProgram": "ACTORS.md",
   "actorTrack": {
     "id": "ACT",
-    "status": "ACT04 verified live; ACT05 ready",
+    "status": "ACT05 native cohort measurement",
     "frontier": "ACT05",
     "runtimeChanges": true,
     "canonicalAuthority": false,
@@ -164,6 +175,11 @@
   "humanVisualObservationACT03": {
     "date": "2026-12-30",
     "observed": "This is such an amazing foundation. Onwards. I'm truly thrilled.",
+    "status": "favorable, advancement authorized"
+  },
+  "humanVisualObservationACT04": {
+    "date": "2026-12-30",
+    "observed": "Amazing :). Onwards!",
     "status": "favorable, advancement authorized"
   }
 }
