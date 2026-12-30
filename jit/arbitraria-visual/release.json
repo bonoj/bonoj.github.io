@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "V07",
+  "id": "V08",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "9d43587e46754f714d50c6395bf108e171bc0da1",
+  "sourceCommit": "00f3a57ee374d0d5647fde603ec42a48365043ab",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,12 +18,12 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "60906fcf950691f8f6cd87d0fc8b574e13122fd5",
+    "index.html": "3032aa198ae293b0b0ca0f4e5b3e55dc53283b55",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "0a017608d75998ff4de5e9c6f6f1d6695d9935f3",
+    "regional-view.mjs": "9c121c2d2890696fe4331df4fa317f2f898e8462",
     "visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "9daaa80e8802c465733b475454c902935b3f83f6",
+    "README.md": "fa6bfde20b9b10f0dfc987cfa6e7db874e0e66d1",
     "visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
     "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
@@ -34,12 +34,31 @@
     "visual-volume.mjs": "2bfac10ba9dde92ebb24a127f4b2875c5e98f5c2",
     "visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
     "visual-spatial.mjs": "3bd8722e13ed7e105636f12453dacb39149015af",
-    "visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853"
+    "visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853",
+    "visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+    "portable/v1/README.md": "60b1363fee4563b07aee0c2f4fd86dd897d36ac2",
+    "portable/v1/index.html": "36dbfc79b41b6d94677090eaaaeca3042ec70abd",
+    "portable/v1/index.mjs": "4bd52cfd02418536e4e712a4b21e2311cb12ec33",
+    "portable/v1/manifest.json": "b8446eebe117e5efbbb75415697d10acf1143fd7",
+    "portable/v1/visual-ambient.mjs": "78f04e959d7195f93a4514eba6671fcc637106be",
+    "portable/v1/visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
+    "portable/v1/visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
+    "portable/v1/visual-emitters.mjs": "06f99bee2096a778e6f6459f87b64ee63939f9ce",
+    "portable/v1/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+    "portable/v1/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+    "portable/v1/visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
+    "portable/v1/visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853",
+    "portable/v1/visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+    "portable/v1/visual-spatial.mjs": "3bd8722e13ed7e105636f12453dacb39149015af",
+    "portable/v1/visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
+    "portable/v1/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
+    "portable/v1/visual-volume.mjs": "2bfac10ba9dde92ebb24a127f4b2875c5e98f5c2",
+    "portable/v1/witness.mjs": "4b99bde0dc6e85a0320edb7e2ea4dce7b24b3bb2"
   },
   "qualification": {
-    "workflow": 52773278218,
-    "job": 163343231468,
-    "artifact": 18251255183,
+    "workflow": 52776914720,
+    "job": 163355653375,
+    "artifact": 18252900325,
     "proof": {
       "status": "passed",
       "frozenOrigin": {
@@ -128,14 +147,14 @@
             "excluded": 2234,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 20.900000000023283
+            "submissionMs": 14.800000000017462
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 6.5
+          "submissionMs": 5.7999999999883585
         },
         "v2": {
           "active": true,
@@ -152,7 +171,7 @@
             "excluded": 2234,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 20.900000000023283
+            "submissionMs": 14.800000000017462
           },
           "occlusionRequested": false,
           "baseDensity": 0.0015,
@@ -203,7 +222,7 @@
             "excluded": 2234,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 20.900000000023283
+            "submissionMs": 14.800000000017462
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
@@ -249,7 +268,7 @@
             "excluded": 2234,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 20.900000000023283
+            "submissionMs": 14.800000000017462
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
@@ -286,7 +305,7 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.20000000001164153
+          "submissionMs": 0.10000000000582077
         },
         "local": {
           "active": true,
@@ -301,7 +320,7 @@
             "length": 393.4019255956958,
             "points": 99
           },
-          "cycle": 0.11029481488649916,
+          "cycle": 0.10546464025752983,
           "states": [
             {
               "id": "amber",
@@ -309,10 +328,10 @@
               "cast": true,
               "position": [
                 20,
-                6.917243141024172,
-                -156.61330050865354
+                6.921515552897067,
+                -158.5134957055997
               ],
-              "metres": 43.39019255956963,
+              "metres": 41.48999255956951,
               "segment": 10,
               "range": 19,
               "intensity": 62
@@ -323,11 +342,11 @@
               "cast": false,
               "position": [
                 20,
-                6.871920080834448,
-                -150.11347122059624
+                6.889722226989737,
+                -152.01358777441496
               ],
-              "metres": 49.890192559569535,
-              "segment": 12,
+              "metres": 47.989992559569586,
+              "segment": 11,
               "range": 17,
               "intensity": 46
             }
@@ -342,14 +361,14 @@
                 "width": 2048,
                 "height": 1024,
                 "draws": {
-                  "draws": 81,
-                  "triangles": 237076
+                  "draws": 85,
+                  "triangles": 236350
                 }
               }
             },
-            "submissionMs": 10.39999999999418
+            "submissionMs": 6.099999999976717
           },
-          "submissionMs": 1619.8999999999942
+          "submissionMs": 258.5999999999767
         }
       },
       "mobile": "no horizontal overflow; state and geometry unchanged; software renderer only",
@@ -445,12 +464,12 @@
                   "triangles": 110986
                 }
               },
-              "submissionMs": 35.10000000000582,
+              "submissionMs": 51.19999999999709,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 35.10000000000582
+            "submissionMs": 51.19999999999709
           },
           "ambient": {
             "active": true,
@@ -468,7 +487,7 @@
               "excluded": 2234,
               "normalCalls": 380,
               "normalTriangles": 199524,
-              "submissionMs": 54.5
+              "submissionMs": 36.89999999999418
             }
           },
           "volume": {
@@ -484,13 +503,13 @@
             "mistDensity": 0,
             "steps": 64,
             "occlusion": true,
-            "submissionMs": 0.10000000000582077
+            "submissionMs": 0.19999999999708962
           },
           "scene": {
             "calls": 690,
             "triangles": 225398,
             "lines": 811488,
-            "ms": 35.10000000000582
+            "ms": 51.19999999999709
           },
           "spatial": {
             "tileSize": 48,
@@ -576,12 +595,12 @@
                   "triangles": 110986
                 }
               },
-              "submissionMs": 24.69999999999709,
+              "submissionMs": 17,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 27.19999999999709
+            "submissionMs": 32.19999999999709
           },
           "ambient": {
             "active": true,
@@ -599,7 +618,7 @@
               "excluded": 2234,
               "normalCalls": 555,
               "normalTriangles": 230824,
-              "submissionMs": 15
+              "submissionMs": 19.89999999999418
             }
           },
           "volume": {
@@ -621,7 +640,7 @@
             "calls": 1016,
             "triangles": 257738,
             "lines": 844296,
-            "ms": 27.19999999999709
+            "ms": 32.19999999999709
           },
           "spatial": {
             "tileSize": 48,
@@ -707,12 +726,12 @@
                   "triangles": 110986
                 }
               },
-              "submissionMs": 24.69999999999709,
+              "submissionMs": 17,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 17.70000000001164
+            "submissionMs": 18.19999999999709
           },
           "ambient": {
             "active": true,
@@ -730,7 +749,7 @@
               "excluded": 2234,
               "normalCalls": 731,
               "normalTriangles": 277918,
-              "submissionMs": 17.90000000000873
+              "submissionMs": 12.900000000008731
             }
           },
           "volume": {
@@ -746,13 +765,13 @@
             "mistDensity": 0,
             "steps": 64,
             "occlusion": true,
-            "submissionMs": 0.09999999999126885
+            "submissionMs": 0.19999999999708962
           },
           "scene": {
             "calls": 1332,
             "triangles": 305148,
             "lines": 874320,
-            "ms": 17.70000000001164
+            "ms": 18.19999999999709
           },
           "spatial": {
             "tileSize": 48,
@@ -838,12 +857,12 @@
                   "triangles": 110986
                 }
               },
-              "submissionMs": 24.69999999999709,
+              "submissionMs": 17,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 30.5
+            "submissionMs": 22.69999999999709
           },
           "ambient": {
             "active": true,
@@ -861,7 +880,7 @@
               "excluded": 2234,
               "normalCalls": 1409,
               "normalTriangles": 669654,
-              "submissionMs": 17.80000000000291
+              "submissionMs": 12.60000000000582
             }
           },
           "volume": {
@@ -883,7 +902,7 @@
             "calls": 2502,
             "triangles": 698200,
             "lines": 941928,
-            "ms": 30.39999999999418
+            "ms": 22.60000000000582
           },
           "spatial": {
             "tileSize": 48,
@@ -969,12 +988,12 @@
                   "triangles": 110986
                 }
               },
-              "submissionMs": 45.5,
+              "submissionMs": 47.30000000000291,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 7
+            "submissionMs": 3.8000000000029104
           },
           "ambient": {
             "active": true,
@@ -992,7 +1011,7 @@
               "excluded": 2234,
               "normalCalls": 39,
               "normalTriangles": 132760,
-              "submissionMs": 11
+              "submissionMs": 7.80000000000291
             }
           },
           "volume": {
@@ -1008,13 +1027,13 @@
             "mistDensity": 0.013,
             "steps": 64,
             "occlusion": true,
-            "submissionMs": 0.10000000000582077
+            "submissionMs": 0
           },
           "scene": {
             "calls": 82,
             "triangles": 157058,
             "lines": 751360,
-            "ms": 7
+            "ms": 3.8000000000029104
           },
           "spatial": {
             "tileSize": 48,
@@ -1100,12 +1119,12 @@
                   "triangles": 110986
                 }
               },
-              "submissionMs": 45.5,
+              "submissionMs": 47.30000000000291,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 4.900000000008731
+            "submissionMs": 7.19999999999709
           },
           "ambient": {
             "active": true,
@@ -1123,7 +1142,7 @@
               "excluded": 2234,
               "normalCalls": 25,
               "normalTriangles": 108484,
-              "submissionMs": 13.39999999999418
+              "submissionMs": 15.10000000000582
             }
           },
           "volume": {
@@ -1145,7 +1164,7 @@
             "calls": 63,
             "triangles": 132782,
             "lines": 749516,
-            "ms": 4.900000000008731
+            "ms": 7.19999999999709
           },
           "spatial": {
             "tileSize": 48,
@@ -1220,20 +1239,20 @@
                   "triangles": 110986
                 }
               },
-              "submissionMs": 19.40000000000873,
+              "submissionMs": 32.40000000000873,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 8427.599999999991
+            "submissionMs": 13.10000000000582
           },
           "ambient": {
             "active": true,
             "reason": "active",
-            "refresh": true,
-            "generation": 18,
+            "refresh": false,
+            "generation": 17,
             "last": {
-              "generation": 18,
+              "generation": 17,
               "width": 420,
               "height": 442,
               "radius": 1.15,
@@ -1241,9 +1260,9 @@
               "strength": 0.72,
               "admitted": 1385,
               "excluded": 2230,
-              "normalCalls": 53,
-              "normalTriangles": 90480,
-              "submissionMs": 10
+              "normalCalls": 25,
+              "normalTriangles": 108484,
+              "submissionMs": 5.30000000000291
             }
           },
           "volume": {
@@ -1252,10 +1271,10 @@
             "mode": "shadow"
           },
           "scene": {
-            "calls": 88,
-            "triangles": 115114,
-            "lines": 752922,
-            "ms": 8427.599999999991
+            "calls": 63,
+            "triangles": 132782,
+            "lines": 749516,
+            "ms": 13.10000000000582
           },
           "spatial": {
             "tileSize": 48,
@@ -1268,13 +1287,13 @@
             "active": true
           },
           "aerial": {
-            "density": 0.003418380192304569,
+            "density": 0.003340120957546338,
             "tint": 0,
-            "eyeAltitude": 12.086740322670039,
-            "near": 0.0026257443931611,
-            "mid": 0.1548732418274391,
-            "far": 0.6977730607833491,
-            "regional": 0.9961642195072224
+            "eyeAltitude": 15.708215319115414,
+            "near": 0.0025070439055340232,
+            "mid": 0.1484118621911592,
+            "far": 0.6809527858248353,
+            "regional": 0.9950658055629255
           },
           "state": {
             "count": "271",
@@ -1304,7 +1323,7 @@
               "length": 393.4019255956958,
               "points": 99
             },
-            "cycle": 0.1128364902951437,
+            "cycle": 0.1048294120500888,
             "states": [
               {
                 "id": "amber",
@@ -1312,11 +1331,11 @@
                 "cast": true,
                 "position": [
                   20,
-                  6.913329027021305,
-                  -155.6134103712928
+                  6.922077428345459,
+                  -158.76339507393814
                 ],
-                "metres": 44.390092559569595,
-                "segment": 11,
+                "metres": 41.24009255956956,
+                "segment": 10,
                 "range": 19,
                 "intensity": 62
               },
@@ -1326,11 +1345,11 @@
                 "cast": false,
                 "position": [
                   20,
-                  6.8625322098735495,
-                  -149.11361529203518
+                  6.891360977879453,
+                  -152.2634824011989
                 ],
-                "metres": 50.890092559569496,
-                "segment": 12,
+                "metres": 47.74009255956964,
+                "segment": 11,
                 "range": 17,
                 "intensity": 46
               }
@@ -1345,14 +1364,14 @@
                   "width": 2048,
                   "height": 1024,
                   "draws": {
-                    "draws": 80,
-                    "triangles": 236884
+                    "draws": 85,
+                    "triangles": 236350
                   }
                 }
               },
-              "submissionMs": 8.799999999988358
+              "submissionMs": 6.399999999994179
             },
-            "submissionMs": 8427.699999999997
+            "submissionMs": 13.200000000011642
           }
         },
         "distort": {
@@ -1393,12 +1412,12 @@
                   "triangles": 110986
                 }
               },
-              "submissionMs": 27.59999999999127,
+              "submissionMs": 11.699999999982538,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 9.19999999999709
+            "submissionMs": 2.1000000000058208
           },
           "ambient": {
             "active": false,
@@ -1411,10 +1430,10 @@
             "mode": "shadow"
           },
           "scene": {
-            "calls": 80,
-            "triangles": 113930,
-            "lines": 752922,
-            "ms": 5
+            "calls": 83,
+            "triangles": 103304,
+            "lines": 753150,
+            "ms": 2.1000000000058208
           },
           "spatial": {
             "tileSize": 48,
@@ -1427,13 +1446,13 @@
             "active": true
           },
           "aerial": {
-            "density": 0.003418380192304569,
+            "density": 0.003414541535765404,
             "tint": 0,
-            "eyeAltitude": 12.086740322670039,
-            "near": 0.0026257443931611,
-            "mid": 0.1548732418274391,
-            "far": 0.6977730607833491,
-            "regional": 0.9961642195072224
+            "eyeAltitude": 12.261492487744189,
+            "near": 0.0026198582929037872,
+            "mid": 0.15455397627272993,
+            "far": 0.6969602261650357,
+            "regional": 0.9961160189421567
           },
           "state": {
             "count": "271",
@@ -1500,12 +1519,12 @@
                   "triangles": 69536
                 }
               },
-              "submissionMs": 45.80000000000291,
+              "submissionMs": 20,
               "radius": 369.5288389017046,
               "texel": 0.18043400336997295,
               "mapSize": 4096
             },
-            "submissionMs": 45.80000000000291
+            "submissionMs": 20
           },
           "ambient": {
             "active": true,
@@ -1521,9 +1540,9 @@
               "strength": 0.72,
               "admitted": 949,
               "excluded": 2625,
-              "normalCalls": 47,
-              "normalTriangles": 89632,
-              "submissionMs": 16.80000000000291
+              "normalCalls": 48,
+              "normalTriangles": 79006,
+              "submissionMs": 7.600000000005821
             }
           },
           "volume": {
@@ -1539,13 +1558,13 @@
             "mistDensity": 0,
             "steps": 64,
             "occlusion": true,
-            "submissionMs": 0.09999999999126885
+            "submissionMs": 0
           },
           "scene": {
-            "calls": 75,
-            "triangles": 114228,
-            "lines": 756955,
-            "ms": 45.69999999999709
+            "calls": 78,
+            "triangles": 103602,
+            "lines": 757183,
+            "ms": 20
           },
           "spatial": {
             "tileSize": 48,
@@ -1558,13 +1577,13 @@
             "active": true
           },
           "aerial": {
-            "density": 0.003418380192304569,
-            "tint": 0.0604337016133502,
-            "eyeAltitude": 12.086740322670039,
-            "near": 0.0026257443931611,
-            "mid": 0.1548732418274391,
-            "far": 0.6977730607833491,
-            "regional": 0.9961642195072224
+            "density": 0.003414541535765404,
+            "tint": 0.06130746243872094,
+            "eyeAltitude": 12.261492487744189,
+            "near": 0.0026198582929037872,
+            "mid": 0.15455397627272993,
+            "far": 0.6969602261650357,
+            "regional": 0.9961160189421567
           },
           "state": {
             "count": "174",
@@ -1613,7 +1632,686 @@
       },
       "mobile": "390 CSS px no horizontal overflow, explicit opt-in deep link; software only"
     },
-    "modelVisualInspection": "Actual grove/facade/settlement/overview share warm inked palette and depth, no legacy crown bands; mist horizon keeps visible foreground and fades distant grove; portable night remains native with visible light footprints. Internal inspection only. Full cold night render single sample 8.43 s; not a measured Android result."
+    "portable": {
+      "status": "passed",
+      "manifestVersion": "1.0.0",
+      "modules": 17,
+      "initial": {
+        "immutable": {
+          "pieces": 27,
+          "plantCount": 21,
+          "plantVertices": 2268,
+          "plantTriangles": 756,
+          "terrainTriangles": 1800,
+          "packageVersion": "1.0.0"
+        },
+        "ink": {
+          "style": {
+            "day": "#493b35",
+            "night": "#14182a",
+            "surfaceOpacity": 0.4,
+            "stockOpacity": 0.65,
+            "stockInitial": "#51483d",
+            "visibleNames": [
+              "polygon-ink",
+              "vegetation-ink"
+            ]
+          },
+          "registered": 1,
+          "night": 0
+        },
+        "inkOn": true,
+        "topology": {
+          "enabled": true,
+          "meshes": 28,
+          "closed": 1008,
+          "open": 12,
+          "reversed": 0,
+          "partitioned": 22
+        },
+        "spatial": {
+          "tileSize": 12,
+          "tiles": 8,
+          "triangles": 756,
+          "maxTileTriangles": 180,
+          "exactOrientedIndexPermutation": true,
+          "sourceIndexFNV32": "9ae0d469",
+          "sharesAllVertexAttributes": true,
+          "active": true
+        },
+        "shadow": {
+          "active": true,
+          "reason": "active",
+          "refresh": false,
+          "radius": 61.826194748129055,
+          "texel": 0.03018857165435989,
+          "generation": 1,
+          "mapSize": 4096,
+          "centre": [
+            0,
+            3.0429000635147094,
+            0
+          ],
+          "architecture": "native-object-only",
+          "comparison": "stock-PCFSoft",
+          "lastMap": {
+            "generation": 1,
+            "draws": {
+              "architecture": {
+                "draws": 27,
+                "triangles": 264
+              },
+              "vegetation": {
+                "draws": 8,
+                "triangles": 756
+              }
+            },
+            "submissionMs": 184.59999999999127,
+            "radius": 61.826194748129055,
+            "texel": 0.03018857165435989,
+            "mapSize": 4096
+          },
+          "submissionMs": 1.2999999999883585
+        },
+        "ambient": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "generation": 1,
+          "last": {
+            "generation": 1,
+            "width": 420,
+            "height": 455,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 36,
+            "excluded": 33,
+            "normalCalls": 35,
+            "normalTriangles": 2748,
+            "submissionMs": 24.90000000000873
+          }
+        },
+        "volume": {
+          "active": true,
+          "reason": "active",
+          "mode": "shadow",
+          "source": "ambient shared depth",
+          "refreshed": false,
+          "depthGeneration": 1,
+          "last": null,
+          "occlusionRequested": true,
+          "baseDensity": 0.0015,
+          "mistDensity": 0,
+          "steps": 64,
+          "occlusion": true,
+          "submissionMs": 0.10000000000582077
+        },
+        "local": {
+          "active": false,
+          "changed": false,
+          "casting": false,
+          "refresh": false,
+          "generation": 0,
+          "route": null,
+          "cycle": 0.42,
+          "states": [
+            {
+              "id": "amber",
+              "active": false,
+              "cast": false,
+              "position": null,
+              "metres": null,
+              "segment": null,
+              "range": 19,
+              "intensity": 0
+            },
+            {
+              "id": "cyan",
+              "active": false,
+              "cast": false,
+              "position": null,
+              "metres": null,
+              "segment": null,
+              "range": 17,
+              "intensity": 0
+            }
+          ],
+          "shadowMode": "both",
+          "distortionFallback": false,
+          "lastMap": null,
+          "submissionMs": 1.3999999999941792
+        },
+        "frame": {
+          "minute": 570,
+          "hour": 9,
+          "label": "09:30",
+          "direction": [
+            0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "elevation": 43.69901439529558,
+          "night": 0,
+          "beam": 1,
+          "warmth": 0.004042336337548358
+        },
+        "admission": {
+          "admission": {
+            "heightfield-receiver": {
+              "receivers": 1,
+              "casters": 0
+            },
+            "physical": {
+              "receivers": 36,
+              "casters": 36
+            }
+          },
+          "worldRadius": 61.826194748129055,
+          "worldCentre": [
+            0,
+            3.0429000635147094,
+            0
+          ],
+          "depthDistance": 85.82619474812905,
+          "architecture": "native-object-only"
+        }
+      },
+      "inkOff": {
+        "changed": 4384,
+        "mean": 0.2681144252572824
+      },
+      "inkStronger": {
+        "changed": 4422,
+        "mean": 0.26580847723704865
+      },
+      "restorationSHA256": "db8230036f70470945cf5895c036e997f44acd51fbe6365697f45d52a7cf34a9",
+      "globalDifference": {
+        "changed": 0,
+        "mean": 0
+      },
+      "mist": {
+        "immutable": {
+          "pieces": 27,
+          "plantCount": 21,
+          "plantVertices": 2268,
+          "plantTriangles": 756,
+          "terrainTriangles": 1800,
+          "packageVersion": "1.0.0"
+        },
+        "ink": {
+          "style": {
+            "day": "#493b35",
+            "night": "#14182a",
+            "surfaceOpacity": 0.4,
+            "stockOpacity": 0.65,
+            "stockInitial": "#51483d",
+            "visibleNames": [
+              "polygon-ink",
+              "vegetation-ink"
+            ]
+          },
+          "registered": 1,
+          "night": 0
+        },
+        "inkOn": true,
+        "topology": {
+          "enabled": true,
+          "meshes": 28,
+          "closed": 1008,
+          "open": 12,
+          "reversed": 0,
+          "partitioned": 22
+        },
+        "spatial": {
+          "tileSize": 12,
+          "tiles": 8,
+          "triangles": 756,
+          "maxTileTriangles": 180,
+          "exactOrientedIndexPermutation": true,
+          "sourceIndexFNV32": "9ae0d469",
+          "sharesAllVertexAttributes": true,
+          "active": true
+        },
+        "shadow": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "radius": 61.826194748129055,
+          "texel": 0.03018857165435989,
+          "generation": 4,
+          "mapSize": 4096,
+          "centre": [
+            0,
+            3.0429000635147094,
+            0
+          ],
+          "architecture": "native-object-only",
+          "comparison": "stock-PCFSoft",
+          "lastMap": {
+            "generation": 4,
+            "draws": {
+              "architecture": {
+                "draws": 27,
+                "triangles": 264
+              },
+              "vegetation": {
+                "draws": 8,
+                "triangles": 756
+              }
+            },
+            "submissionMs": 1.7000000000116415,
+            "radius": 61.826194748129055,
+            "texel": 0.03018857165435989,
+            "mapSize": 4096
+          },
+          "submissionMs": 1.7000000000116415
+        },
+        "ambient": {
+          "active": true,
+          "reason": "active",
+          "refresh": false,
+          "generation": 3,
+          "last": {
+            "generation": 3,
+            "width": 420,
+            "height": 455,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 36,
+            "excluded": 33,
+            "normalCalls": 35,
+            "normalTriangles": 2748,
+            "submissionMs": 0.8000000000029104
+          }
+        },
+        "volume": {
+          "active": true,
+          "reason": "active",
+          "mode": "shadow",
+          "source": "ambient shared depth",
+          "refreshed": false,
+          "depthGeneration": 3,
+          "last": null,
+          "occlusionRequested": true,
+          "baseDensity": 0.0015,
+          "mistDensity": 0.013,
+          "steps": 64,
+          "occlusion": true,
+          "submissionMs": 0
+        },
+        "local": {
+          "active": false,
+          "changed": true,
+          "casting": false,
+          "refresh": false,
+          "generation": 0,
+          "route": null,
+          "cycle": 0.42,
+          "states": [
+            {
+              "id": "amber",
+              "active": false,
+              "cast": false,
+              "position": null,
+              "metres": null,
+              "segment": null,
+              "range": 19,
+              "intensity": 0
+            },
+            {
+              "id": "cyan",
+              "active": false,
+              "cast": false,
+              "position": null,
+              "metres": null,
+              "segment": null,
+              "range": 17,
+              "intensity": 0
+            }
+          ],
+          "shadowMode": "both",
+          "distortionFallback": false,
+          "lastMap": null,
+          "submissionMs": 1.8000000000029104
+        },
+        "frame": {
+          "minute": 570,
+          "hour": 9,
+          "label": "09:30",
+          "direction": [
+            0.6093369845830258,
+            0.6908699744596603,
+            0.3891106752703834
+          ],
+          "elevation": 43.69901439529558,
+          "night": 0,
+          "beam": 1,
+          "warmth": 0.004042336337548358
+        },
+        "admission": {
+          "admission": {
+            "heightfield-receiver": {
+              "receivers": 1,
+              "casters": 0
+            },
+            "physical": {
+              "receivers": 36,
+              "casters": 36
+            }
+          },
+          "worldRadius": 61.826194748129055,
+          "worldCentre": [
+            0,
+            3.0429000635147094,
+            0
+          ],
+          "depthDistance": 85.82619474812905,
+          "architecture": "native-object-only"
+        }
+      },
+      "night": {
+        "immutable": {
+          "pieces": 27,
+          "plantCount": 21,
+          "plantVertices": 2268,
+          "plantTriangles": 756,
+          "terrainTriangles": 1800,
+          "packageVersion": "1.0.0"
+        },
+        "ink": {
+          "style": {
+            "day": "#493b35",
+            "night": "#14182a",
+            "surfaceOpacity": 0.4,
+            "stockOpacity": 0.65,
+            "stockInitial": "#51483d",
+            "visibleNames": [
+              "polygon-ink",
+              "vegetation-ink"
+            ]
+          },
+          "registered": 1,
+          "night": 1
+        },
+        "inkOn": true,
+        "topology": {
+          "enabled": true,
+          "meshes": 28,
+          "closed": 1008,
+          "open": 12,
+          "reversed": 0,
+          "partitioned": 22
+        },
+        "spatial": {
+          "tileSize": 12,
+          "tiles": 8,
+          "triangles": 756,
+          "maxTileTriangles": 180,
+          "exactOrientedIndexPermutation": true,
+          "sourceIndexFNV32": "9ae0d469",
+          "sharesAllVertexAttributes": true,
+          "active": true
+        },
+        "shadow": {
+          "active": false,
+          "reason": "below usable solar altitude",
+          "refresh": false,
+          "lastMap": {
+            "generation": 4,
+            "draws": {
+              "architecture": {
+                "draws": 27,
+                "triangles": 264
+              },
+              "vegetation": {
+                "draws": 8,
+                "triangles": 756
+              }
+            },
+            "submissionMs": 1.7000000000116415,
+            "radius": 61.826194748129055,
+            "texel": 0.03018857165435989,
+            "mapSize": 4096
+          },
+          "submissionMs": 295.8999999999942
+        },
+        "ambient": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "generation": 4,
+          "last": {
+            "generation": 4,
+            "width": 420,
+            "height": 455,
+            "radius": 1.15,
+            "thickness": 0.7,
+            "strength": 0.72,
+            "admitted": 42,
+            "excluded": 29,
+            "normalCalls": 41,
+            "normalTriangles": 3596,
+            "submissionMs": 1.2000000000116415
+          }
+        },
+        "volume": {
+          "active": false,
+          "reason": "no solar beam",
+          "mode": "shadow"
+        },
+        "local": {
+          "active": true,
+          "changed": true,
+          "casting": true,
+          "refresh": true,
+          "generation": 1,
+          "route": {
+            "id": "courtyard-path",
+            "from": "west",
+            "to": "east",
+            "length": 24,
+            "points": 3
+          },
+          "cycle": 0.42,
+          "states": [
+            {
+              "id": "amber",
+              "active": true,
+              "cast": true,
+              "position": [
+                -1.9200000000000017,
+                0,
+                2
+              ],
+              "metres": 10.079999999999998,
+              "segment": 0,
+              "range": 19,
+              "intensity": 62
+            },
+            {
+              "id": "cyan",
+              "active": true,
+              "cast": true,
+              "position": [
+                3.360000000000003,
+                0,
+                2
+              ],
+              "metres": 15.360000000000003,
+              "segment": 1,
+              "range": 17,
+              "intensity": 46
+            }
+          ],
+          "shadowMode": "both",
+          "distortionFallback": false,
+          "lastMap": {
+            "generation": 1,
+            "maps": {
+              "amber": {
+                "faceSize": 512,
+                "width": 2048,
+                "height": 1024,
+                "draws": {
+                  "draws": 84,
+                  "triangles": 4146
+                }
+              },
+              "cyan": {
+                "faceSize": 512,
+                "width": 2048,
+                "height": 1024,
+                "draws": {
+                  "draws": 80,
+                  "triangles": 3906
+                }
+              }
+            },
+            "submissionMs": 295.8999999999942
+          },
+          "submissionMs": 295.8999999999942
+        },
+        "frame": {
+          "minute": 0,
+          "hour": 0,
+          "label": "00:00",
+          "direction": [
+            1.2264879128891764e-16,
+            -0.8713079436099463,
+            -0.49073665789525717
+          ],
+          "elevation": -60.61098853367965,
+          "night": 1,
+          "beam": 0,
+          "warmth": 1
+        },
+        "admission": {
+          "admission": {
+            "heightfield-receiver": {
+              "receivers": 1,
+              "casters": 0
+            },
+            "physical": {
+              "receivers": 36,
+              "casters": 36
+            }
+          },
+          "worldRadius": 61.826194748129055,
+          "worldCentre": [
+            0,
+            3.0429000635147094,
+            0
+          ],
+          "depthDistance": 85.82619474812905,
+          "architecture": "native-object-only"
+        }
+      },
+      "independentRequests": [
+        "/",
+        "/witness.mjs",
+        "/index.mjs",
+        "/visual-materials.mjs",
+        "/visual-terrain.mjs",
+        "/visual-vegetation.mjs",
+        "/visual-atmosphere.mjs",
+        "/visual-contact.mjs",
+        "/visual-lighting.mjs",
+        "/visual-emitters.mjs",
+        "/visual-ambient.mjs",
+        "/visual-volume.mjs",
+        "/visual-shadow-topology.mjs",
+        "/visual-spatial.mjs",
+        "/visual-profile.mjs",
+        "/visual-ink.mjs",
+        "/visual-shadow-topology.mjs",
+        "/visual-lighting.mjs"
+      ]
+    },
+    "manifest": {
+      "schema": 1,
+      "name": "Arbitraria visual machinery",
+      "version": "1.0.0",
+      "three": "0.160.0",
+      "sourceRepository": "bonoj/bonoj.github.io",
+      "sourceCommit": "7eaf5cbb0c5c2186d7ea79142f24035ddbb4feed",
+      "sourceFrontier": "V07 verified",
+      "entry": "index.mjs",
+      "witness": "index.html",
+      "files": {
+        "README.md": {
+          "blob": "60b1363fee4563b07aee0c2f4fd86dd897d36ac2",
+          "origin": "V08 independent portable contract/consumer"
+        },
+        "index.html": {
+          "blob": "36dbfc79b41b6d94677090eaaaeca3042ec70abd",
+          "origin": "V08 independent portable contract/consumer"
+        },
+        "index.mjs": {
+          "blob": "4bd52cfd02418536e4e712a4b21e2311cb12ec33",
+          "origin": "V08 independent portable contract/consumer"
+        },
+        "visual-ambient.mjs": {
+          "blob": "78f04e959d7195f93a4514eba6671fcc637106be",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-ambient.mjs"
+        },
+        "visual-atmosphere.mjs": {
+          "blob": "0606806e76d3455fec982897a2079a7eaa72f36c",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-atmosphere.mjs"
+        },
+        "visual-contact.mjs": {
+          "blob": "770d50ba247334b229f2aa5f12b0b8739a500a14",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-contact.mjs"
+        },
+        "visual-emitters.mjs": {
+          "blob": "06f99bee2096a778e6f6459f87b64ee63939f9ce",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-emitters.mjs"
+        },
+        "visual-ink.mjs": {
+          "blob": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+          "origin": "V08 exact baseline ink extraction"
+        },
+        "visual-lighting.mjs": {
+          "blob": "af26f40c2170de395bd390ba68740a7345a3acec",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-lighting.mjs"
+        },
+        "visual-materials.mjs": {
+          "blob": "cc6e432738146b359d405e4536b07a7de02b5ecf",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-materials.mjs"
+        },
+        "visual-profile.mjs": {
+          "blob": "11bf620bfc88c0896b6393244c67f7f313517853",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-profile.mjs"
+        },
+        "visual-shadow-topology.mjs": {
+          "blob": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-shadow-topology.mjs"
+        },
+        "visual-spatial.mjs": {
+          "blob": "3bd8722e13ed7e105636f12453dacb39149015af",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-spatial.mjs"
+        },
+        "visual-terrain.mjs": {
+          "blob": "b64b4e525c826f643079487e0123ecabe6e4f711",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-terrain.mjs"
+        },
+        "visual-vegetation.mjs": {
+          "blob": "c1b72c4767f3db245803445053784bba1cee87ef",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-vegetation.mjs"
+        },
+        "visual-volume.mjs": {
+          "blob": "2bfac10ba9dde92ebb24a127f4b2875c5e98f5c2",
+          "origin": "V07 verified public source jit/arbitraria-visual/visual-volume.mjs"
+        },
+        "witness.mjs": {
+          "blob": "4b99bde0dc6e85a0320edb7e2ea4dce7b24b3bb2",
+          "origin": "V08 independent portable contract/consumer"
+        }
+      },
+      "adoption": "public rendering-only snapshot; no private Arbitraria change or scientific authority"
+    },
+    "modelVisualInspection": "Portable actual courtyard imagery inspected at baseline/strong ink/mist/portable night: open roofs remain legible, needle-free natural polygon edges, native cast shadows, independent local lights. Ink tweak/restoration and global/spatial exact; no arbitrary new art assets; full lab V07 restoration and V06 hash exact."
   },
   "humanVisualAcceptance": "pending",
   "privateCompute": 0
