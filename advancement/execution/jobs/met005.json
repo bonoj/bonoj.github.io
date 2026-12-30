@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "id": "arbitraria-met004-construction",
+  "id": "arbitraria-met005-season",
   "inputs": {
     "environment/region-genesis.mjs": "6d1996593d9bcdbc24ce9ad6b91560f2257df664",
     "civilization/regional-growth.mjs": "665992cd4180821e76eb0ce8e6ccdb05176dbdee",
@@ -43,23 +43,24 @@
     "metabolism/regional-custody.mjs": "0e060865d26dbbed51e29606dbc382fc7120e38e",
     "metabolism/mill.mjs": "310840809625b3c7d3596fc42472e248583c6505",
     "jit/metabolism-data.json": "81b57d3c89c6a07bfe97ddaa8d6be52bc62e42f0",
-    "metabolism/cargo.mjs": "d04e78e736b9feaee58d20b5885dcb180d47901b",
+    "metabolism/cargo.mjs": "f8466e27f25f5dce59bc184bbd59b9e5de1fbee2",
     "metabolism/construction.mjs": "b64f58cf5b43e07bf3d848a788c5cedcc4b78555",
     "construction/components.mjs": "f5e94eb518c4a7c7478ec966377383ff85b9dedb",
     "construction/span.mjs": "40d42cd776e2acb129b16c6600065af2ba2c85be",
     "jit/cargo-data.json": "82fade15c59d34ba2fca87669391538756962d4a",
+    "metabolism/season.mjs": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973",
+    "jit/component-cargo-data.json": "ac1d448475599da9dd264abed93735cc607f0f8a",
+    "tests/metabolism-season.mjs": "6ee9f51e156114e1c215f07ed7235c423077868a",
     "tests/metabolism-construction.mjs": "89b3eb43b452c2844467214cf8377feef2f46941",
+    "stages/met005-regress-construction.mjs": "5d9518b926bc1bf279771009538306fef947431c",
     "tests/metabolism-cargo.mjs": "2cccf92844fddcc04315f82bed1be91af691f924",
     "stages/met004-regress-cargo.mjs": "24bfb3d698453c0f970f7263aa2db85f3cddf34e",
-    "tests/components.mjs": "6435321d673b9087769b2087135398c28dae963e",
-    "tests/component-site.mjs": "885279fd7f55098be541ed80afcaa48044614b78",
-    "stages/met004-regress-geometry.mjs": "d04297c9e5d53b2b50c60b91b9dfbe419ee03fdd",
-    "stages/met004-verify.mjs": "a548b9156d315c5195b63fbab3dc1f41f6762ca7"
+    "stages/met005-verify.mjs": "885d1b8e0241b43266594d39b95ca5cec7633844"
   },
   "steps": [
     {
-      "id": "native-construction",
-      "script": "tests/metabolism-construction.mjs",
+      "id": "native-season",
+      "script": "tests/metabolism-season.mjs",
       "deps": [],
       "reads": [
         "environment/region-genesis.mjs",
@@ -108,13 +109,76 @@
         "construction/components.mjs",
         "construction/span.mjs",
         "jit/cargo-data.json",
-        "tests/metabolism-construction.mjs"
+        "metabolism/season.mjs",
+        "jit/component-cargo-data.json",
+        "tests/metabolism-season.mjs"
       ],
       "outputs": [
-        "out/met004-summary.json",
-        "jit/component-cargo-data.json"
+        "out/met005-summary.json",
+        "jit/season-cargo-data.json"
       ],
-      "timeoutMs": 240000
+      "timeoutMs": 480000
+    },
+    {
+      "id": "regress-construction",
+      "script": "stages/met005-regress-construction.mjs",
+      "deps": [],
+      "reads": [
+        "environment/region-genesis.mjs",
+        "civilization/regional-growth.mjs",
+        "architecture/relational-footprint.mjs",
+        "architecture/occupation.mjs",
+        "environment/ecology.mjs",
+        "civilization/cultivation.mjs",
+        "civilization/regional-contracts.mjs",
+        "civilization/regional-labor.mjs",
+        "civilization/regional-migration.mjs",
+        "civilization/regional-resources.mjs",
+        "civilization/regional-farmland.mjs",
+        "civilization/regional-economy.mjs",
+        "jit/engine.mjs",
+        "civilization/regional-network.mjs",
+        "civilization/regional-sites.mjs",
+        "architecture/stratum/catalog.mjs",
+        "qualification/sylva/ecology.mjs",
+        "environment/landscape.mjs",
+        "jit/network.mjs",
+        "jit/hydrology.mjs",
+        "jit/terrain.mjs",
+        "jit/journal.mjs",
+        "architecture/stratum/operators.mjs",
+        "qualification/sylva/hydrology.mjs",
+        "environment/geology.mjs",
+        "environment/hydrology.mjs",
+        "substrate/world.mjs",
+        "qualification/beyond/geological-history.mjs",
+        "civilization/functional-roles.mjs",
+        "civilization/depot-ledger.mjs",
+        "architecture/construction-lifecycle.mjs",
+        "architecture/family-grammar.mjs",
+        "architecture/component-grammar.mjs",
+        "jit/stratum-pack.mjs",
+        "architecture/route-blocker.mjs",
+        "jit/growth-data.json",
+        "jit/civilizations-data.json",
+        "metabolism/custody.mjs",
+        "metabolism/regional-custody.mjs",
+        "metabolism/mill.mjs",
+        "jit/metabolism-data.json",
+        "metabolism/cargo.mjs",
+        "metabolism/construction.mjs",
+        "construction/components.mjs",
+        "construction/span.mjs",
+        "jit/cargo-data.json",
+        "metabolism/season.mjs",
+        "jit/component-cargo-data.json",
+        "tests/metabolism-construction.mjs",
+        "stages/met005-regress-construction.mjs"
+      ],
+      "outputs": [
+        "out/met004-regression.json"
+      ],
+      "timeoutMs": 360000
     },
     {
       "id": "regress-cargo",
@@ -168,7 +232,8 @@
         "construction/span.mjs",
         "jit/cargo-data.json",
         "tests/metabolism-cargo.mjs",
-        "stages/met004-regress-cargo.mjs"
+        "stages/met004-regress-cargo.mjs",
+        "metabolism/season.mjs"
       ],
       "outputs": [
         "out/met003-regression.json"
@@ -176,40 +241,21 @@
       "timeoutMs": 300000
     },
     {
-      "id": "regress-geometry",
-      "script": "stages/met004-regress-geometry.mjs",
-      "deps": [],
-      "reads": [
-        "construction/components.mjs",
-        "construction/span.mjs",
-        "substrate/world.mjs",
-        "environment/geology.mjs",
-        "tests/components.mjs",
-        "tests/component-site.mjs",
-        "stages/met004-regress-geometry.mjs",
-        "qualification/beyond/geological-history.mjs"
-      ],
-      "outputs": [
-        "out/met004-geometry-regression.json"
-      ],
-      "timeoutMs": 90000
-    },
-    {
-      "id": "verify-construction",
-      "script": "stages/met004-verify.mjs",
+      "id": "verify-season",
+      "script": "stages/met005-verify.mjs",
       "deps": [
-        "native-construction",
-        "regress-cargo",
-        "regress-geometry"
+        "native-season",
+        "regress-construction",
+        "regress-cargo"
       ],
       "reads": [
-        "stages/met004-verify.mjs",
-        "jit/cargo-data.json",
-        "out/met004-summary.json",
-        "jit/component-cargo-data.json"
+        "stages/met005-verify.mjs",
+        "jit/component-cargo-data.json",
+        "out/met005-summary.json",
+        "jit/season-cargo-data.json"
       ],
       "outputs": [
-        "out/met004-verdict.json"
+        "out/met005-verdict.json"
       ],
       "timeoutMs": 30000
     }

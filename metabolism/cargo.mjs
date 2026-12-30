@@ -1,18 +1,20 @@
 import {createRegionLandscape} from '../environment/region-genesis.mjs';
 import {selectMillScenario,localMaterialPath,cargoAccess} from './regional-custody.mjs';
 import {MILL_CONTRACT} from './mill.mjs';
+import {validateCalendar,intervalWeather,seasonDiagnostics} from './season.mjs';
 import {COMPONENT_BILL,installedQuantity,reservedQuantity,verifyConstruction,constructionCommand} from './construction.mjs';
 const copy=x=>JSON.parse(JSON.stringify(x)),check=(ok,m)=>{if(!ok)throw Error(m);},pos=x=>Number.isSafeInteger(x)&&x>0,id=x=>typeof x==='string'&&/^[A-Za-z0-9][A-Za-z0-9:._-]*$/.test(x),sum=a=>a.reduce((s,v)=>s+v,0);
 const {scale,recipe,capacities,forcing:defaultForcing}=MILL_CONTRACT;
 const carrierCapacity=80,edgesPerInterval=8;
 const active=q=>q.status==='in-transit'||q.status==='stranded';
 const qty=alloc=>sum(alloc.map(x=>x.quantity));
-export function createCargoMill(world,{workerLimit=null,forcing=defaultForcing,blockedEdge=()=>false,construction=false}={}){
+export function createCargoMill(world,{workerLimit=null,forcing=defaultForcing,blockedEdge=()=>false,construction=false,calendar=null}={}){
  const {landscape}=createRegionLandscape(world.seed,{size:127,coupledMaterials:true}),initial=landscape.snapshot(),{binding}=selectMillScenario(initial,world);
  const ceiling=Math.min(4,Math.max(1,Math.floor(binding.actualPopulation/4))),workers=workerLimit??ceiling;
  check(Number.isSafeInteger(workers)&&workers>=0&&workers<=ceiling,'worker limit exceeds actual headcount fixture');
  check(['rain','evap','temperature','light','disturbance'].every(k=>Number.isFinite(forcing[k]))&&forcing.rain>=0&&forcing.evap>=0&&forcing.light>=0&&forcing.light<=1&&forcing.disturbance>=0&&forcing.disturbance<=1,'environment forcing');
  const names=[...binding.sources.map(s=>s.id),binding.depot.id,binding.workshop.id],holdings=Object.fromEntries(names.map(n=>[n,{}])),stockCap={[binding.depot.id]:capacities.rawLogs,[binding.workshop.id]:capacities.rawLogs},config={schema:1,world:'A007',worldTick:world.witnessTick,binding,startingDay:initial.day,unitsPerEquivalent:scale,workerCeiling:ceiling,workers,carrierCapacity,edgesPerInterval,forcing:{...forcing},recipe:{...recipe},stockCap,productCapacity:{timber:capacities.timber,residue:capacities.residue},qualification:'declared local worker/handling and grid-edge budget, not calibrated transport speed, vehicle capacity or concurrent A007 labor'};
+ const climate=calendar===null?null:validateCalendar(calendar,forcing);if(climate)config.calendar=climate.calendar;
  let state={interval:0,used:0,lots:[],holdings,shipments:[],products:[],events:[]};if(construction){state.construction={orders:[]};config.construction={...COMPONENT_BILL};}
  const amount=(s,account)=>sum(Object.values(s.holdings[account]??{})),product=(s,kind)=>sum(s.products.filter(p=>p.kind===kind).map(p=>p.quantity))-(kind==='timber'?installedQuantity(s):0),ongoing=s=>s.shipments.filter(active),transit=s=>sum(ongoing(s).map(q=>q.quantity)),incoming=(s,account)=>sum(ongoing(s).filter(q=>q.to===account).map(q=>q.quantity));
  const count=s=>({harvested:sum(s.lots.map(l=>l.quantity)),source:sum(binding.sources.map(a=>amount(s,a.id))),depot:amount(s,binding.depot.id),mill:amount(s,binding.workshop.id),transit:transit(s),timber:product(s,'timber'),residue:product(s,'residue'),arrived:s.shipments.filter(q=>q.status==='arrived').length,stranded:s.shipments.filter(q=>q.status==='stranded').length,...(s.construction?{installed:installedQuantity(s),reservedTimber:reservedQuantity(s),availableTimber:product(s,'timber')-reservedQuantity(s)}:{})});
@@ -41,13 +43,13 @@ export function createCargoMill(world,{workerLimit=null,forcing=defaultForcing,b
    const detail=constructionCommand(s,cmd,binding,face,work);return finish(s,cmd,detail,f,quanta);
   }
   if(cmd.kind==='advance'){
-   verify(s,quanta);s.interval++;s.used=0;const after=landscape.step(forcing),access=cargoAccess(after,world,binding,{blockedEdge}),movements=[];
+   verify(s,quanta);const scheduled=climate?intervalWeather(climate.calendar,s.interval+1):null,weather=scheduled?.forcing??forcing;s.interval++;s.used=0;const after=landscape.step(weather),access=cargoAccess(after,world,binding,{blockedEdge}),movements=[];
    for(const q of ongoing(s).sort((a,b)=>a.id.localeCompare(b.id))){work(s,1);const start=q.cell,was=q.status,visited=[start];q.obstruction=null;q.status='in-transit';for(let k=0;k<edgesPerInterval&&q.index<q.path.length-1;k++){const to=q.path[q.index+1],edge=access.edge(q.cell,to);if(!edge.accepted){q.status='stranded';q.obstruction={...edge,from:q.cell,to,environmentDay:after.day};break;}q.index++;q.cell=to;visited.push(to);}
     if(q.index===q.path.length-1){check(q.status!=='stranded','arrived through blocked edge');q.status='arrived';q.arrivedInterval=s.interval;q.arrivedDay=after.day;credit(s,q.to,q.allocations);}const movement={shipment:q.id,interval:s.interval,day:after.day,from:start,to:q.cell,visited,edges:visited.length-1,priorStatus:was,status:q.status,obstruction:q.obstruction,quantity:q.quantity,routeVersion:q.routeVersion};q.history.push({kind:'move',...movement});movements.push(movement);}
-   check(after.day===f.day+1&&Math.abs(after.poolError)<1e-8,'step ecology conservation');return finish(s,cmd,{movements,forcing:{...forcing}},after,quanta);
+   check(after.day===f.day+1&&Math.abs(after.poolError)<1e-8,'step ecology conservation');return finish(s,cmd,{movements,forcing:{...weather},...(scheduled?{weatherPhase:scheduled.phase}:{})},after,quanta);
   }
   throw Error('unsupported cargo operation; no instantaneous cancellation/teleport');
  }
- function snapshot(){const {f,quanta}=ecological(),counts=verify(state,quanta);return copy({config,state,counts,environmentDay:f.day,environmentEquivalent:f.environmentEquivalent,exportedEquivalent:f.exportedEquivalent,initialEquivalent:f.initialEquivalent,poolError:f.poolError,sourceCells:binding.sources.map(s=>({id:s.id,cell:s.cell,cover:f.cells[s.cell].cover,depth:f.land.water.depth[s.cell]})),destinationDepth:{depot:f.land.water.depth[binding.depot.workface],workshop:f.land.water.depth[binding.workshop.workface]},exports:f.materialExports});}
+ function snapshot(){const {f,quanta}=ecological(),counts=verify(state,quanta);return copy({config,state,counts,environmentDay:f.day,environmentEquivalent:f.environmentEquivalent,exportedEquivalent:f.exportedEquivalent,initialEquivalent:f.initialEquivalent,poolError:f.poolError,sourceCells:binding.sources.map(s=>({id:s.id,cell:s.cell,cover:f.cells[s.cell].cover,depth:f.land.water.depth[s.cell]})),destinationDepth:{depot:f.land.water.depth[binding.depot.workface],workshop:f.land.water.depth[binding.workshop.workface]},exports:f.materialExports,...(climate?{season:seasonDiagnostics(f,state,binding,climate.calendar)}:{})});}
  return {execute,snapshot,frame:()=>landscape.snapshot(),verify:()=>{const {quanta}=ecological();verify(state,quanta);return true;}};
 }
