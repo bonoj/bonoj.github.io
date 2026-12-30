@@ -100,3 +100,6 @@ Use plant root tiles with exact conservative bounds and shared attributes/triang
 
 ### V07 — integrated profile, independent controls
 Profile invokes previously qualified actual solar 4K object shadow topology, spatial partition, general AO indirect-only and actual volume. Camera motion invalidates real depth, and weather/night fallbacks operate unchanged; direct V06 and custom dynamic snapshots restore exactly. No new shader or shadow recipe. [Qualification](evidence/V07.json); software only, first portable-night scene submission 8.43s single transition sample, physical device latency not measured.
+
+### V08 — portable ownership
+Public v1 modules package native light and atmosphere with no dependency on lab data, and document the explicit order of topology, spatial membership, actual native shadows, AO and shared camera depth, main render and volume. Ink style is an independent module using original line opacity/tint, not a shadow policy. Independent courtyard renderer exercised the whole stack. [Evidence](evidence/V08.json), [contract](portable/v1/README.md). No private simulation adoption.

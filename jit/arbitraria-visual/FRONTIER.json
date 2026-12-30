@@ -3,13 +3,19 @@
   "track": "arbitraria-visual",
   "sequence": 14,
   "milestone": "V08",
-  "status": "ready",
+  "status": "qualified-await-live",
   "question": "What qualified rendering machinery should be portable beyond the visual laboratory, without changing canonical simulation ownership?",
   "compare": "V07 coherent opt-in profile; L01e corrected native shadows; L04 exact spatial renderer; independent controls and frozen receipts. Inspect explicit portable module dependencies, provenance, semantic inputs, performance and adoption constraints.",
   "next": "V08 public-only packaging and deliberate adoption proposal: identify standalone rendering modules and dependencies, semantic contracts, pinned Three r160 compatibility and evidence; qualify portability independently. Do not automatically modify private Arbitraria or its closure. Upstream adoption only after human selects it. GEO-LIGHT-01 stays deferred. Cold portable-night activation latency is a separate measured software observation; reopen if actual handset impact warrants.",
   "privateCompute": false,
-  "inFlight": null,
-  "evidence": "evidence/V07.json",
+  "inFlight": {
+    "id": "V08",
+    "source": "00f3a57ee374d0d5647fde603ec42a48365043ab",
+    "workflow": 52776914720,
+    "expectedMaster": "7eaf5cbb0c5c2186d7ea79142f24035ddbb4feed",
+    "candidate": "08ed0987f82194aa3eba07611b40ee4ee86621e1"
+  },
+  "evidence": "evidence/V08.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "V07",
@@ -77,5 +83,16 @@
       "date": "2026-12-30",
       "observed": "Solved. Quite a team we make. Onwards!"
     }
+  },
+  "humanInkObservation": {
+    "date": "2026-12-30",
+    "observed": "Ink is great now because it provides a beautifully legible baseline.",
+    "status": "Preserve exact defaults, adjustable as independent module."
+  },
+  "portability": {
+    "version": "1.0.0",
+    "path": "portable/v1/",
+    "manifest": "portable/v1/manifest.json",
+    "status": "public-only package qualified; deliberate private adoption not yet authorized"
   }
 }
