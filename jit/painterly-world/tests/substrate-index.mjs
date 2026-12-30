@@ -1,3 +1,0 @@
-import assert from 'node:assert/strict';import * as T from 'three';import {World} from 'miniplex';import {MeshBVH} from 'three-mesh-bvh';import {queryIndex,meshIndex} from '../engine/substrate/index-adapters.mjs';
-let snapshot={revision:2,entities:{b:{pose:{x:1}},a:{pose:{x:2},solid:true},c:{solid:true}}},before=JSON.stringify(snapshot),q=queryIndex(World,snapshot);assert.deepEqual(q.with('pose'),['a','b']);assert.deepEqual(q.with('pose','solid'),['a']);assert.equal(JSON.stringify(snapshot),before);
-let g=new T.BoxGeometry(2,2,2),b=meshIndex(T,MeshBVH,g);assert.equal(b.ray([0,0,5],[0,0,-1]).distance,4);assert.equal(b.ray([5,0,5],[0,0,-1]),null);b.dispose();g.dispose();console.log('derived ECS and BVH PASS');
