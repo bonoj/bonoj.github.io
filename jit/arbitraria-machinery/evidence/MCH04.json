@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "MCH04",
-  "status": "qualified-await-live",
+  "status": "complete",
   "source": "a8f5d7fad17372c7a2f4f66e6aa8ea1bbeca1afc",
-  "candidate": "fd14452f3f1db8a57de13a808aad8ae5d243b1c6",
+  "live": "fd14452f3f1db8a57de13a808aad8ae5d243b1c6",
   "proof": {
     "status": "passed",
     "workflow": 52827836348,
@@ -992,6 +992,906 @@
     },
     "inspection": "Actual close active press and exhausted-feed/output rack inspected on 430px browser. Front rack positions expose actual stock and output; tool and blank actual coordinate receipt exact. No handset FPS or calibrated material claim.",
     "privateCompute": 0
+  },
+  "publisher": {
+    "id": 52828167699,
+    "conclusion": "success"
+  },
+  "observer": {
+    "id": 52828184833,
+    "conclusion": "success",
+    "bytes": {
+      "status": "passed",
+      "commit": "fd14452f3f1db8a57de13a808aad8ae5d243b1c6",
+      "files": {
+        "index.html": {
+          "blob": "a86900dcf55b3f13bac2ce1264a7f9dd99d9b323",
+          "bytes": 7165
+        },
+        "linkage-view.mjs": {
+          "blob": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+          "bytes": 4047
+        },
+        "linkage.mjs": {
+          "blob": "110fce01c984d2039da432013c031da7c8d43f0d",
+          "bytes": 9151
+        },
+        "main.mjs": {
+          "blob": "18c256961fbc0bec47f9ac941390a45b518110a1",
+          "bytes": 16538
+        },
+        "mechanism.mjs": {
+          "blob": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+          "bytes": 19518
+        },
+        "power.mjs": {
+          "blob": "ce7b417ebf9aa569703192be194dac2cc60613c9",
+          "bytes": 12728
+        },
+        "process-view.mjs": {
+          "blob": "62c271236d4db8476c8ab1b1d49f3ff9a05f6d1e",
+          "bytes": 5410
+        },
+        "process.mjs": {
+          "blob": "7fd4caa49aa9acfa654585cc6870129ab86e786d",
+          "bytes": 11323
+        },
+        "projection.mjs": {
+          "blob": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+          "bytes": 6854
+        },
+        "README.md": {
+          "blob": "90193b9bf2cf035eef589cc47b5c7978ab6fba8d",
+          "bytes": 12249
+        },
+        "release.json": {
+          "blob": "1405f45201a2c36179a6591e8d1504a203d89fd1",
+          "bytes": 27157
+        },
+        "donor:jit/arbitraria-visual/portable/v2/visual-ink.mjs": {
+          "blob": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+          "bytes": 1944
+        },
+        "donor:jit/arbitraria-visual/portable/v2/visual-lighting.mjs": {
+          "blob": "af26f40c2170de395bd390ba68740a7345a3acec",
+          "bytes": 5444
+        }
+      },
+      "attempt": 2
+    },
+    "runtime": {
+      "status": "passed",
+      "live": true,
+      "url": "https://bonoj.github.io/jit/arbitraria-machinery/?layout=compound-crank&process=press&v=fd14452f3f1db8a57de13a808aad8ae5d243b1c6",
+      "canvas": {
+        "width": 430,
+        "height": 452,
+        "colorBins": 279
+      },
+      "initial": {
+        "feed": 12,
+        "workface": 0,
+        "product": 0,
+        "residue": 0
+      },
+      "admitted": {
+        "feed": 8,
+        "workface": 4,
+        "product": 0,
+        "residue": 0
+      },
+      "awaiting": {
+        "counts": {
+          "feed": 8,
+          "workface": 4,
+          "product": 0,
+          "residue": 0
+        },
+        "status": "awaiting-unload"
+      },
+      "first": {
+        "feed": 4,
+        "workface": 4,
+        "product": 3,
+        "residue": 1
+      },
+      "final": {
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 9,
+          "residue": 3
+        },
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 76.72514454037811,
+          "drawJ": 103.27485545962189,
+          "workJ": 36.00000000000007,
+          "lossJ": 67.27485545962182,
+          "idleLossJ": 60,
+          "transmissionLossJ": 7.274855459621823,
+          "lossResidualJ": -4.440892098500626e-15,
+          "balanceErrorJ": 0
+        },
+        "events": [
+          {
+            "type": "admit",
+            "at": 2.237349649001972,
+            "lot": "batch:0",
+            "inputs": [
+              "feed:0",
+              "feed:1",
+              "feed:2",
+              "feed:3"
+            ],
+            "stroke": -0.24749999999999983,
+            "sourceRemainingJ": 174.40662587749506
+          },
+          {
+            "type": "work-complete",
+            "at": 5.9070415931209785,
+            "lot": "batch:0",
+            "workJ": 12.00000000000001,
+            "stroke": 0.29285714285714315,
+            "sourceRemainingJ": 150.8074441973236
+          },
+          {
+            "type": "unload",
+            "at": 8.904016315668638,
+            "lot": "batch:0",
+            "inputs": [
+              "feed:0",
+              "feed:1",
+              "feed:2",
+              "feed:3"
+            ],
+            "outputs": [
+              "batch:0:tile:0",
+              "batch:0:tile:1",
+              "batch:0:tile:2"
+            ],
+            "residue": [
+              "batch:0:trim:0"
+            ],
+            "workJ": 12.00000000000001,
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 143.31500739095446
+          },
+          {
+            "type": "admit",
+            "at": 8.904016315668638,
+            "lot": "batch:1",
+            "inputs": [
+              "feed:4",
+              "feed:5",
+              "feed:6",
+              "feed:7"
+            ],
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 143.31500739095446
+          },
+          {
+            "type": "work-complete",
+            "at": 12.573708259787647,
+            "lot": "batch:1",
+            "workJ": 12.000000000000025,
+            "stroke": 0.2928571428571436,
+            "sourceRemainingJ": 119.71582571078298
+          },
+          {
+            "type": "unload",
+            "at": 15.570682982335306,
+            "lot": "batch:1",
+            "inputs": [
+              "feed:4",
+              "feed:5",
+              "feed:6",
+              "feed:7"
+            ],
+            "outputs": [
+              "batch:1:tile:0",
+              "batch:1:tile:1",
+              "batch:1:tile:2"
+            ],
+            "residue": [
+              "batch:1:trim:0"
+            ],
+            "workJ": 12.000000000000025,
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 112.22338890441384
+          },
+          {
+            "type": "admit",
+            "at": 15.570682982335306,
+            "lot": "batch:2",
+            "inputs": [
+              "feed:8",
+              "feed:9",
+              "feed:10",
+              "feed:11"
+            ],
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 112.22338890441384
+          },
+          {
+            "type": "work-complete",
+            "at": 19.240374926454315,
+            "lot": "batch:2",
+            "workJ": 12.000000000000039,
+            "stroke": 0.29285714285714404,
+            "sourceRemainingJ": 88.62420722424233
+          },
+          {
+            "type": "unload",
+            "at": 22.23734964900197,
+            "lot": "batch:2",
+            "inputs": [
+              "feed:8",
+              "feed:9",
+              "feed:10",
+              "feed:11"
+            ],
+            "outputs": [
+              "batch:2:tile:0",
+              "batch:2:tile:1",
+              "batch:2:tile:2"
+            ],
+            "residue": [
+              "batch:2:trim:0"
+            ],
+            "workJ": 12.000000000000039,
+            "stroke": -0.24750000000000028,
+            "sourceRemainingJ": 81.13177041787318
+          }
+        ],
+        "native": {
+          "tip": [
+            4.284187518255682,
+            2.23,
+            2.15
+          ],
+          "blank": {
+            "visible": false
+          },
+          "rackAnchors": {
+            "feed": [
+              4.110000000000001,
+              0.22,
+              2.77
+            ],
+            "output": [
+              5.620000000000001,
+              0.22,
+              2.77
+            ]
+          },
+          "visibleFeed": 0,
+          "visibleProduct": 9,
+          "visibleResidue": 3,
+          "parts": 50,
+          "ink": {
+            "style": {
+              "day": "#493b35",
+              "night": "#14182a",
+              "surfaceOpacity": 0.4,
+              "stockOpacity": 0.65,
+              "stockInitial": "#51483d",
+              "visibleNames": [
+                "polygon-ink",
+                "vegetation-ink"
+              ]
+            },
+            "registered": 2,
+            "night": 0
+          }
+        }
+      },
+      "nativeToolError": 0,
+      "depleted": {
+        "stock": {
+          "initial": 12,
+          "feedType": "fibre",
+          "counts": {
+            "feed": 8,
+            "workface": 4,
+            "product": 0,
+            "residue": 0
+          },
+          "feed": [
+            {
+              "id": "feed:4",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:5",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:6",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:7",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:8",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:9",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:10",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:11",
+              "type": "fibre"
+            }
+          ],
+          "active": {
+            "id": "batch:0",
+            "status": "awaiting-unload",
+            "inputs": [
+              {
+                "id": "feed:0",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:1",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:2",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:3",
+                "type": "fibre"
+              }
+            ],
+            "progressJ": 12.00000000000001,
+            "capacityReserved": {
+              "product": 3,
+              "residue": 1
+            }
+          },
+          "products": [],
+          "residue": [],
+          "outputCapacity": 9,
+          "residueCapacity": 8,
+          "balance": 0,
+          "workBalanceJ": 0
+        },
+        "energy": {
+          "initialJ": 30,
+          "remainingJ": 0,
+          "drawJ": 30,
+          "workJ": 12.00000000000001,
+          "lossJ": 17.99999999999999,
+          "idleLossJ": 15.57504818012605,
+          "transmissionLossJ": 2.424951819873938,
+          "lossResidualJ": 1.3322676295501878e-15,
+          "balanceErrorJ": 0
+        }
+      },
+      "jam": {
+        "before": 7.849228883712137,
+        "held": 7.849228883712137,
+        "resumed": {
+          "feed": 4,
+          "workface": 4,
+          "product": 3,
+          "residue": 1
+        }
+      },
+      "negative": {
+        "wrong": "wrong feed type",
+        "full": "output capacity full",
+        "one": {
+          "feed": 8,
+          "workface": 0,
+          "product": 3,
+          "residue": 1
+        },
+        "closed": "workface closed",
+        "power": "power-limit",
+        "disconnected": "disconnected"
+      },
+      "restoreSHA256": "c95389a5c084aadb5602ec86707161ed5b7aed8d7c6e31dd9e4a77d2e656bce8",
+      "motion": {
+        "changed": 32112,
+        "mean": 4.469549632983467
+      },
+      "authority": "fictional typed material custody and finite work; no canonical authority"
+    },
+    "priors": {
+      "MCH01_BROWSER": {
+        "status": "passed",
+        "live": true,
+        "url": "https://bonoj.github.io/jit/arbitraria-machinery/?v=fd14452f3f1db8a57de13a808aad8ae5d243b1c6",
+        "canvas": {
+          "width": 430,
+          "height": 452,
+          "colorBins": 269
+        },
+        "ratios": {
+          "reduction": -18,
+          "increase": -72,
+          "equal": -36,
+          "direct": 36,
+          "reverse": 18,
+          "separated": 0
+        },
+        "maxPose": 4.440892098500626e-16,
+        "maxCentre": 0,
+        "geometry": [
+          {
+            "id": "driver",
+            "kind": "support",
+            "point": [
+              -1.08,
+              0.2200000000000002,
+              -2.22
+            ],
+            "error": 1.942890293094024e-16
+          },
+          {
+            "id": "indicator",
+            "kind": "support",
+            "point": [
+              1.08,
+              0.2200000000000002,
+              2.12
+            ],
+            "error": 1.942890293094024e-16
+          },
+          {
+            "id": "shaft-a-bearing-1",
+            "kind": "support",
+            "point": [
+              -1.08,
+              0.2200000000000002,
+              -1.12
+            ],
+            "error": 1.942890293094024e-16
+          },
+          {
+            "id": "shaft-a-bearing-2",
+            "kind": "support",
+            "point": [
+              -1.08,
+              0.2200000000000002,
+              1.12
+            ],
+            "error": 1.942890293094024e-16
+          },
+          {
+            "id": "shaft-b-bearing-1",
+            "kind": "support",
+            "point": [
+              1.08,
+              0.2200000000000002,
+              -1.12
+            ],
+            "error": 1.942890293094024e-16
+          },
+          {
+            "id": "shaft-b-bearing-2",
+            "kind": "support",
+            "point": [
+              1.08,
+              0.2200000000000002,
+              1.12
+            ],
+            "error": 1.942890293094024e-16
+          },
+          {
+            "id": "mesh-ab",
+            "kind": "pitch",
+            "distance": 2.16,
+            "expected": 2.16,
+            "error": 0
+          }
+        ],
+        "shadow": {
+          "generation": 9,
+          "draws": {
+            "mechanical:bench": {
+              "draws": 10,
+              "triangles": 120
+            },
+            "coordinate:driver": {
+              "draws": 5,
+              "triangles": 280
+            },
+            "mechanical:driver": {
+              "draws": 7,
+              "triangles": 936
+            },
+            "coordinate:indicator": {
+              "draws": 5,
+              "triangles": 680
+            },
+            "mechanical:indicator": {
+              "draws": 5,
+              "triangles": 344
+            },
+            "coordinate:shaft-a": {
+              "draws": 5,
+              "triangles": 216
+            },
+            "mechanical:shaft-a-bearing-1": {
+              "draws": 7,
+              "triangles": 936
+            },
+            "mechanical:shaft-a-bearing-2": {
+              "draws": 7,
+              "triangles": 936
+            },
+            "coordinate:shaft-b": {
+              "draws": 5,
+              "triangles": 216
+            },
+            "mechanical:shaft-b-bearing-1": {
+              "draws": 7,
+              "triangles": 936
+            },
+            "mechanical:shaft-b-bearing-2": {
+              "draws": 7,
+              "triangles": 936
+            },
+            "coordinate:wheel-a": {
+              "draws": 4,
+              "triangles": 2352
+            },
+            "coordinate:wheel-b": {
+              "draws": 4,
+              "triangles": 3680
+            }
+          },
+          "submissionMs": 3.8000000000174623,
+          "radius": 12.546702729974594,
+          "texel": 0.012252639384740815,
+          "mapSize": 2048
+        },
+        "meshCount": 78,
+        "draws": 157,
+        "triangles": 12570,
+        "hold": {
+          "before": -1.6388641676226754,
+          "after": -1.6388641676226754
+        },
+        "movement": {
+          "changed": 11403,
+          "mean": 1.489262193867051
+        },
+        "restoredSHA256": "5ca5c84e7972958f22021fc3097a09a400072717f1ba82951a7b62ea127471bc",
+        "rejection": {
+          "accepted": false,
+          "error": {
+            "code": "port-domain",
+            "detail": "drive-link requires rotary"
+          },
+          "before": "785877bc",
+          "after": "785877bc",
+          "unchanged": true,
+          "assembly": "72719357"
+        },
+        "separated": {
+          "output": {
+            "id": "indicator",
+            "angle": 0,
+            "omega": 0,
+            "rpm": 0,
+            "root": "indicator",
+            "reason": "disconnected: no driver"
+          },
+          "driver": {
+            "id": "driver",
+            "angle": 3.7699111843077517,
+            "omega": 3.7699111843077517,
+            "rpm": 36,
+            "root": "driver",
+            "reason": "commanded"
+          },
+          "link": {
+            "id": "drive-link",
+            "kind": "coaxial",
+            "a": "shaft-a",
+            "b": "driver",
+            "delta": [
+              0,
+              0,
+              -2.62
+            ],
+            "transfer": null,
+            "engaged": false
+          }
+        },
+        "authority": "kinematic only; no physical power, work or production",
+        "renderer": "Three r160 software qualification; no handset FPS claim"
+      },
+      "MCH02_BROWSER": {
+        "status": "passed",
+        "live": true,
+        "url": "https://bonoj.github.io/jit/arbitraria-machinery/?layout=compound-crank&v=fd14452f3f1db8a57de13a808aad8ae5d243b1c6",
+        "canvas": {
+          "width": 430,
+          "height": 452,
+          "colorBins": 315
+        },
+        "compound": {
+          "rpm": 9,
+          "intermediate": -18,
+          "gears": [
+            {
+              "id": "mesh-ab",
+              "a": "wheel-a",
+              "b": "wheel-b",
+              "ratio": -0.5,
+              "offset": -0.13089969389957448,
+              "contactAngle": 0,
+              "pitchDistance": 2.16,
+              "teeth": [
+                12,
+                24
+              ]
+            },
+            {
+              "id": "mesh-cd",
+              "a": "wheel-c",
+              "b": "wheel-d",
+              "ratio": -0.5,
+              "offset": -0.13089969389957448,
+              "contactAngle": 0,
+              "pitchDistance": 2.16,
+              "teeth": [
+                12,
+                24
+              ]
+            }
+          ],
+          "axial": [
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-a",
+                "wheel-c"
+              ],
+              "axial": 0.76,
+              "radial": 0.5208000000000003
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-a",
+                "wheel-d"
+              ],
+              "axial": 0.76,
+              "radial": 1.9608000000000005
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-b",
+                "wheel-c"
+              ],
+              "axial": 0.76,
+              "radial": -2.3592
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-b",
+                "wheel-d"
+              ],
+              "axial": 0.76,
+              "radial": -0.9191999999999996
+            }
+          ]
+        },
+        "link": {
+          "mode": "compound-crank",
+          "stroke": 0.9,
+          "rodLength": 1.9,
+          "actual": {
+            "head": [
+              2.2593138457596758,
+              2.6689040442288308,
+              2.15
+            ],
+            "tail": [
+              4.107925010921127,
+              2.23,
+              2.15
+            ],
+            "carriage": [
+              4.107925010921126,
+              2.23,
+              2.15
+            ],
+            "guide": [
+              4.0600000000000005,
+              2.23,
+              2.15
+            ],
+            "rodLength": 1.9000000000000001,
+            "coincidentError": 8.881784197001252e-16,
+            "guideError": 0,
+            "parts": 16,
+            "ink": {
+              "style": {
+                "day": "#493b35",
+                "night": "#14182a",
+                "surfaceOpacity": 0.4,
+                "stockOpacity": 0.65,
+                "stockInitial": "#51483d",
+                "visibleNames": [
+                  "polygon-ink",
+                  "vegetation-ink"
+                ]
+              },
+              "registered": 1,
+              "night": 0
+            }
+          },
+          "crank": [
+            2.2593138457596753,
+            2.6689040442288308,
+            2.15
+          ],
+          "maxError": 8.881784197001252e-16,
+          "radii": [
+            1.24,
+            0.56
+          ],
+          "held": true,
+          "disconnected": true,
+          "reversal": [
+            -0.3763001675192377,
+            0.3763001675192377
+          ]
+        },
+        "movement": {
+          "changed": 33883,
+          "mean": 5.805210262742677
+        },
+        "restoreSHA256": "7e18bd810fcc30d84686e1355641c8e235a6fc1301bf12f43ca108bdaca98f40",
+        "rejection": {
+          "accepted": false,
+          "error": {
+            "code": "rod-reach",
+            "detail": "rod must exceed crank radius with clearance"
+          },
+          "before": "8c289414",
+          "after": "8c289414",
+          "unchanged": true,
+          "assembly": "8baaff19",
+          "linkage": "988f3f70"
+        },
+        "draws": 251,
+        "triangles": 22000,
+        "authority": "kinematic-only; no energy or work"
+      },
+      "MCH03_BROWSER": {
+        "status": "passed",
+        "live": true,
+        "url": "https://bonoj.github.io/jit/arbitraria-machinery/?layout=compound-crank&power=finite&v=fd14452f3f1db8a57de13a808aad8ae5d243b1c6",
+        "canvas": {
+          "width": 430,
+          "height": 452,
+          "colorBins": 309
+        },
+        "finite": {
+          "energy": {
+            "initialJ": 180,
+            "remainingJ": 149.2220741166822,
+            "drawJ": 30.777925883317806,
+            "workJ": 21.444446710291817,
+            "lossJ": 9.333479173025989,
+            "idleLossJ": 5,
+            "transmissionLossJ": 4.333479173025982,
+            "lossResidualJ": 7.105427357601002e-15,
+            "balanceErrorJ": 0
+          },
+          "ratio": 0.25,
+          "efficiency": 0.8318918600107235,
+          "instant": {
+            "outputPowerW": 13.525503649147405,
+            "outputTorqueNm": 14.351005090461854,
+            "reflectedTorqueNm": 4.312761604097456,
+            "sourcePowerW": 18.758728206540038,
+            "loadVelocity": -0.3864429614042116,
+            "boundPowerW": 22.518646396665247,
+            "boundTorqueNm": 5.310110880063388
+          },
+          "terminalRPM": 9,
+          "linkError": 4.440892098500626e-16,
+          "meter": {
+            "value": 149.2220741166822,
+            "max": 180
+          }
+        },
+        "depletion": {
+          "time": 1.9588708692777184,
+          "phase": 7.384769198704719,
+          "energy": {
+            "initialJ": 30,
+            "remainingJ": 0,
+            "drawJ": 30,
+            "workJ": 20.882833972911047,
+            "lossJ": 9.117166027088953,
+            "idleLossJ": 4.8971771731942955,
+            "transmissionLossJ": 4.219988853894658,
+            "lossResidualJ": -8.881784197001252e-16,
+            "balanceErrorJ": 0
+          },
+          "held": true
+        },
+        "jam": {
+          "reason": "jammed",
+          "held": {
+            "initialJ": 180,
+            "remainingJ": 169.28698192820838,
+            "drawJ": 10.713018071791623,
+            "workJ": 6.832342880044409,
+            "lossJ": 3.8806751917472146,
+            "idleLossJ": 2.5,
+            "transmissionLossJ": 1.3806751917472015,
+            "lossResidualJ": 1.3100631690576847e-14,
+            "balanceErrorJ": 0
+          },
+          "resumed": {
+            "initialJ": 180,
+            "remainingJ": 149.2220741166822,
+            "drawJ": 30.777925883317806,
+            "workJ": 21.444446710291817,
+            "lossJ": 9.333479173025989,
+            "idleLossJ": 5,
+            "transmissionLossJ": 4.333479173025982,
+            "lossResidualJ": 7.105427357601002e-15,
+            "balanceErrorJ": 0
+          },
+          "off": "off"
+        },
+        "comparators": {
+          "powerLimit": "power-limit",
+          "torqueLimit": "torque-limit",
+          "compoundRPM": 9,
+          "noLoad": {
+            "initialJ": 180,
+            "remainingJ": 175,
+            "drawJ": 5,
+            "workJ": 0,
+            "lossJ": 5,
+            "idleLossJ": 5,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          },
+          "disconnected": {
+            "initialJ": 180,
+            "remainingJ": 175,
+            "drawJ": 5,
+            "workJ": 0,
+            "lossJ": 5,
+            "idleLossJ": 5,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          }
+        },
+        "motion": {
+          "changed": 31120,
+          "mean": 5.170026411470124
+        },
+        "restoreSHA256": "7e18bd810fcc30d84686e1355641c8e235a6fc1301bf12f43ca108bdaca98f40",
+        "authority": "bounded quasi-static; finite source and work, no production or canonical world"
+      }
+    }
   },
   "privateCompute": 0
 }
