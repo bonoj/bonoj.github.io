@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';process.env.METABOLISM_EXPORT_PATH='out/met002-replayed-data.json';await import('./metabolism-mill.mjs');assert.deepEqual(readFileSync('out/met002-replayed-data.json'),readFileSync('jit/metabolism-data.json'),'MET002 exact prior witness parity');console.log('MET002_EXACT_WITNESS_REGRESSION_PASS');

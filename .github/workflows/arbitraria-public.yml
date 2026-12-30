@@ -1,0 +1,83 @@
+name: Arbitraria public deterministic executor
+on:
+  push:
+    branches: [execution/arbitraria]
+    paths: ['capsule.json']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: arbitraria-public-executor
+  cancel-in-progress: false
+jobs:
+  execute:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/browser-work/browsers
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - name: Admit capsule
+        id: admit
+        run: node public-execute.mjs admit
+      - name: Read exact public seed metadata
+        if: steps.admit.outputs.seedRun != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ steps.admit.outputs.seedRun }}
+          ARTIFACT: ${{ steps.admit.outputs.seedId }}
+        run: |
+          mkdir -p obs
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN" > obs/seed-run.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT" > obs/seed-artifact.json
+      - uses: actions/download-artifact@v4
+        if: steps.admit.outputs.seedRun != ''
+        with:
+          name: ${{ steps.admit.outputs.seedName }}
+          path: seed-packet
+          run-id: ${{ steps.admit.outputs.seedRun }}
+          github-token: ${{ github.token }}
+      - name: Run exact native graph
+        run: node public-execute.mjs execute
+      - name: Install exact browser runtime
+        if: steps.admit.outputs.browser == 'true'
+        working-directory: browser-work
+        run: |
+          npm install --save-exact --ignore-scripts playwright@1.51.1 three@0.160.0
+          npx playwright install --with-deps chromium
+      - name: Verify actual browser witness
+        if: steps.admit.outputs.browser == 'true'
+        run: node advancement/execution/browser.mjs
+      - name: Seal public packet
+        run: node public-execute.mjs seal
+      - name: Check absence of duplicate effect
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ steps.admit.outputs.name }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=$NAME" --jq '.total_count')" = 0
+      - uses: actions/upload-artifact@v4
+        id: publication
+        with:
+          name: ${{ steps.admit.outputs.name }}
+          path: packet
+          if-no-files-found: error
+          overwrite: false
+      - name: Confirm public artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISHED_ID: ${{ steps.publication.outputs.artifact-id }}
+          PUBLISHED_DIGEST: ${{ steps.publication.outputs.artifact-digest }}
+        run: |
+          mkdir -p obs
+          for attempt in 1 2 3 4 5; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$PUBLISHED_ID" > obs/published.json; then break; fi
+            sleep 2
+          done
+          unset GH_TOKEN
+          node public-execute.mjs confirm
