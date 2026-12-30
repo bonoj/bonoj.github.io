@@ -28,6 +28,8 @@ jobs:
       - if: ${{ !contains(github.event.head_commit.message, 'chain observation only') }}
         run: node jit/arbitraria-machinery/tests/process-native.mjs
       - run: node jit/arbitraria-machinery/tests/chain-native.mjs
+      - run: node jit/arbitraria-machinery/tests/operator-native.mjs
+      - run: node jit/arbitraria-machinery/tests/world-admission-native.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0 pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
       - if: ${{ !contains(github.event.head_commit.message, 'chain observation only') }}
@@ -39,6 +41,9 @@ jobs:
       - if: ${{ !contains(github.event.head_commit.message, 'chain observation only') }}
         run: node jit/arbitraria-machinery/tests/process-browser.mjs
       - run: node jit/arbitraria-machinery/tests/chain-browser.mjs
+      - run: node jit/arbitraria-machinery/tests/operator-browser.mjs
+      - run: node jit/arbitraria-machinery/tests/world-admission-browser.mjs
+      - run: node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
