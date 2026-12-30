@@ -3,13 +3,19 @@
   "track": "arbitraria-visual",
   "sequence": 9,
   "milestone": "L03",
-  "status": "ready",
+  "status": "qualified-await-live",
   "question": "Can a generic ambient/atmospheric contribution improve illumination without recreating shadow authorship, double-darkening or damaging the proven object-only/native lighting?",
   "compare": "Same frozen world, stock L01d object shadow map and L02 route fixtures; compare no ambient contact, existing optional V06, and actual generic AO only when justified; inspect real near, grove, settlement, mobile, horizon and night with local lights.",
   "next": "Execute LIGHTING.md L03. Evaluate and implement a discriminating generic ambient contact or atmospheric lighting comparison using pinned r160 stock object shadows and independently moving emitters. Compare no AO/V06/native GTAO/SSAO or supported extension based on real need, avoid double darkening and halos. Consider shadow-driven shafts later; no premature fidelity cuts. If point shadow interaction cost becomes material, deterministic spatial batching of existing vegetation is the measured optimization target. GEO-LIGHT-01 remains deferred.",
   "privateCompute": false,
-  "inFlight": null,
-  "evidence": "evidence/L02.json",
+  "inFlight": {
+    "id": "L03a",
+    "source": "78b576b795490165ff3fbedfc79bb3ebbdda3594",
+    "workflow": 52756935461,
+    "expectedMaster": "925dab491dccd6274f1a2aa5c7b99536156d85f1",
+    "candidate": "7a239467514d4f2c908306c5b1e31ef03557e67d"
+  },
+  "evidence": "evidence/L03a.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "L02",
