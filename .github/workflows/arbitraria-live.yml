@@ -1,0 +1,23 @@
+name: Arbitraria public live observation
+on:
+  push:
+    branches: [execution/arbitraria-live]
+    paths: ['advancement/execution/delivery-request.json']
+permissions:
+  contents: read
+concurrency:
+  group: arbitraria-public-live
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - name: Read exact live bytes
+        run: node advancement/execution/live-relay.mjs

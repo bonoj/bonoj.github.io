@@ -1,3 +1,0 @@
-import {basins,links,level} from '../../world/site.mjs';
-export function createState(){return {tick:0,upper:8,lower:2,energy:0,pumpInput:0,rotor:0,biomass:1,flow:0,pump:0}}
-export function step(s,dt=1/30){if(!(dt>0&&dt<=.1))throw Error('invalid step');const head=Math.max(0,level(basins[0],s.upper)-level(basins[1],s.lower));const flow=Math.min(s.upper,basins[1].capacity-s.lower,links[0].rate*Math.sqrt(head/3)*dt);const pump=Math.min(s.lower+flow,basins[0].capacity-s.upper+flow,links[1].rate*dt);return {...s,tick:s.tick+1,upper:s.upper-flow+pump,lower:s.lower+flow-pump,energy:s.energy+flow*9810*head*.65,pumpInput:s.pumpInput+pump*9810*head/.7,rotor:s.rotor+flow*30,biomass:s.biomass+dt*.0002*s.lower/(1+s.lower),flow:flow/dt,pump:pump/dt}}

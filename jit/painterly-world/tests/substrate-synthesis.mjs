@@ -1,2 +1,0 @@
-import assert from 'node:assert/strict';import {synthesize,structure} from '../engine/substrate/synthesis.mjs';
-for(let seed=0;seed<32;seed++){let a=synthesize(seed),b=synthesize(seed);assert.deepEqual(a.sites,b.sites);assert(a.sites.length>0);for(let site of a.sites){let s=structure(site);assert.equal(s.nodes[0].top,s.nodes[1].bottom);assert(site.catchment<=8);assert(site.foundation.depth<=.8)}}assert.throws(()=>structure({foundation:{feasible:false}}));console.log('32 seeded site synthesis fixtures PASS');

@@ -1,3 +1,0 @@
-// World-space vertex signature: distinguishes sectors sharing a transform.
-export function meshSignature(T,o){const p=o.geometry.attributes.position,v=new T.Vector3(),keys=new Set();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld);keys.add([v.x,v.y,v.z].map(x=>Math.round(x*1e5)).join(','))}return [...keys].sort().join(';')}
-export function duplicateMeshes(T,scene){scene.updateMatrixWorld(true);const seen=new Map(),duplicates=[];scene.traverse(o=>{if(!o.isMesh)return;const k=meshSignature(T,o);if(seen.has(k))duplicates.push([seen.get(k),o.name||o.uuid]);else seen.set(k,o.name||o.uuid)});return duplicates}
