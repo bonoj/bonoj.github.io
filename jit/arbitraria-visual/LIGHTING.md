@@ -97,3 +97,6 @@ At 09:30 independent human observation matched isolated source diagnostic. Nativ
 
 ### L04 — native spatial admission, not quality reduction
 Use plant root tiles with exact conservative bounds and shared attributes/triangle indices. Corrected winding and shadow-sidedness groups are preserved per tile. Actual local cube-map submissions drop from ~3.295M to ~237K per light; normal pass in combined scene 582,246 to 90,570; solar coverage remains entire region with unchanged vegetation triangles. Extra draw calls increase software CPU in local/combined scenes, so preserve global comparator and do not pretend GPU or handset FPS measured. Evidence and exact matched comparisons: [L04](evidence/L04.json). L01e actual Android confirmation received.
+
+### V07 — integrated profile, independent controls
+Profile invokes previously qualified actual solar 4K object shadow topology, spatial partition, general AO indirect-only and actual volume. Camera motion invalidates real depth, and weather/night fallbacks operate unchanged; direct V06 and custom dynamic snapshots restore exactly. No new shader or shadow recipe. [Qualification](evidence/V07.json); software only, first portable-night scene submission 8.43s single transition sample, physical device latency not measured.

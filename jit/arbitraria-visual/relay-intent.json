@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "id": "L04",
-  "source": "3055069cf385e27d022ec17cd954064257efc7b4",
-  "expectedMaster": "a96e761f8fdb4de1849ce5f281efb4bb4afd44c6",
-  "candidate": "a7d019d3971bd30255ae356a4ed84accb820fa4c",
+  "id": "V07",
+  "source": "9d43587e46754f714d50c6395bf108e171bc0da1",
+  "expectedMaster": "a7d019d3971bd30255ae356a4ed84accb820fa4c",
+  "candidate": "7eaf5cbb0c5c2186d7ea79142f24035ddbb4feed",
   "files": {
     "regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
     "growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
@@ -13,12 +13,12 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "9bbe39bc6ce0ce927db56c3748590850cf8beee5",
+    "index.html": "60906fcf950691f8f6cd87d0fc8b574e13122fd5",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "ab98f12ccc508d227a1afb8799c1c56f52dc8f54",
+    "regional-view.mjs": "0a017608d75998ff4de5e9c6f6f1d6695d9935f3",
     "visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "ddd6b125b6dc4004cbe2aa003b1f4243716f1150",
+    "README.md": "9daaa80e8802c465733b475454c902935b3f83f6",
     "visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
     "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
@@ -29,21 +29,20 @@
     "visual-volume.mjs": "2bfac10ba9dde92ebb24a127f4b2875c5e98f5c2",
     "visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
     "visual-spatial.mjs": "3bd8722e13ed7e105636f12453dacb39149015af",
-    "release.json": "eec0493abd0dac3abd71cac9964dd2e62a418139"
+    "visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853",
+    "release.json": "06cf6a469caa2d0ab9b171d9ff130ede881b8c03"
   },
   "changed": [
     "README.md",
     "index.html",
     "regional-view.mjs",
     "release.json",
-    "visual-ambient.mjs",
-    "visual-spatial.mjs",
-    "visual-volume.mjs"
+    "visual-profile.mjs"
   ],
   "qualification": {
-    "workflow": 52770726566,
-    "job": 163334517561,
-    "artifact": 18249277187,
+    "workflow": 52773278218,
+    "job": 163343231468,
+    "artifact": 18251255183,
     "proof": {
       "status": "passed",
       "frozenOrigin": {
@@ -132,14 +131,14 @@
             "excluded": 2234,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 17.60000000000582
+            "submissionMs": 20.900000000023283
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 9.599999999976717
+          "submissionMs": 6.5
         },
         "v2": {
           "active": true,
@@ -156,7 +155,7 @@
             "excluded": 2234,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 17.60000000000582
+            "submissionMs": 20.900000000023283
           },
           "occlusionRequested": false,
           "baseDensity": 0.0015,
@@ -207,14 +206,14 @@
             "excluded": 2234,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 17.60000000000582
+            "submissionMs": 20.900000000023283
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.10000000000582077
+          "submissionMs": 0.1999999999825377
         },
         "rotatedEffect": {
           "width": 420,
@@ -253,7 +252,7 @@
             "excluded": 2234,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 17.60000000000582
+            "submissionMs": 20.900000000023283
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
@@ -275,7 +274,7 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0
+          "submissionMs": 0.10000000000582077
         },
         "orthoVol": {
           "active": true,
@@ -290,14 +289,14 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0
+          "submissionMs": 0.20000000001164153
         },
         "local": {
           "active": true,
           "changed": false,
           "casting": true,
           "refresh": false,
-          "generation": 8,
+          "generation": 7,
           "route": {
             "id": "site:1847→site:12777:2",
             "from": "site:1847",
@@ -305,7 +304,7 @@
             "length": 393.4019255956958,
             "points": 99
           },
-          "cycle": 0.11054875365369936,
+          "cycle": 0.11029481488649916,
           "states": [
             {
               "id": "amber",
@@ -313,10 +312,10 @@
               "cast": true,
               "position": [
                 20,
-                6.917018525748883,
-                -156.5134007611665
+                6.917243141024172,
+                -156.61330050865354
               ],
-              "metres": 43.49009255956961,
+              "metres": 43.39019255956963,
               "segment": 10,
               "range": 19,
               "intensity": 62
@@ -327,10 +326,10 @@
               "cast": false,
               "position": [
                 20,
-                6.870982138731244,
-                -150.01357562377333
+                6.871920080834448,
+                -150.11347122059624
               ],
-              "metres": 49.99009255956951,
+              "metres": 49.890192559569535,
               "segment": 12,
               "range": 17,
               "intensity": 46
@@ -339,70 +338,164 @@
           "shadowMode": "primary",
           "distortionFallback": false,
           "lastMap": {
-            "generation": 8,
+            "generation": 7,
             "maps": {
               "amber": {
                 "faceSize": 512,
                 "width": 2048,
                 "height": 1024,
                 "draws": {
-                  "draws": 80,
-                  "triangles": 236884
+                  "draws": 81,
+                  "triangles": 237076
                 }
               }
             },
-            "submissionMs": 7.899999999965075
+            "submissionMs": 10.39999999999418
           },
-          "submissionMs": 3144.7999999999884
+          "submissionMs": 1619.8999999999942
         }
       },
       "mobile": "no horizontal overflow; state and geometry unchanged; software renderer only",
       "screenshots": 2
     },
-    "performance": {
+    "profile": {
       "status": "passed",
+      "frozenOrigin": {
+        "repo": "bonoj/bonoj.github.io",
+        "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
+        "specimen": "A007 civilizations, world tick 144",
+        "role": "read-only rendering input; no scientific authority"
+      },
+      "state": {
+        "count": "271",
+        "ink-faces": "56538",
+        "ink-segments": "225740",
+        "paid-components": "10966",
+        "occupation-components": "598",
+        "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+        "active-infrastructure": "9",
+        "farm-cells": "534",
+        "material-total": "78698",
+        "stored-material": "10874",
+        "reserved-material": "39",
+        "vegetation-segments": "785628",
+        "stratum-trees": "true"
+      },
       "geometry": {
-        "plantCount": 3401,
-        "vertices": 1768746,
-        "triangles": 589582,
-        "woodVertices": 1178442,
-        "crownVertices": 590304,
-        "segments": 785628,
-        "fnv32": "6a1f93c4"
-      },
-      "near": {
-        "global": {
-          "samples": 4,
-          "sceneCalls": 352,
-          "sceneTriangles": 619996,
-          "submitMs": 31.299999999995634,
-          "synchronizedMs": 31.39999999999418,
-          "solarVegetation": 557130,
-          "localAmber": 0,
-          "localCyan": 0,
-          "normalTriangles": 0,
-          "partition": {
-            "tileSize": 48,
-            "tiles": 103,
-            "triangles": 548786,
-            "maxTileTriangles": 11568,
-            "exactOrientedIndexPermutation": true,
-            "sourceIndexFNV32": "9aae6cee",
-            "sharesAllVertexAttributes": true,
-            "active": false
-          }
+        "vegetation": {
+          "plantCount": 3401,
+          "vertices": 1768746,
+          "triangles": 589582,
+          "woodVertices": 1178442,
+          "crownVertices": 590304,
+          "segments": 785628,
+          "fnv32": "6a1f93c4"
         },
-        "spatial": {
-          "samples": 4,
-          "sceneCalls": 383,
-          "sceneTriangles": 172764,
-          "submitMs": 19.89999999999418,
-          "synchronizedMs": 20,
-          "solarVegetation": 557130,
-          "localAmber": 0,
-          "localCyan": 0,
-          "normalTriangles": 0,
-          "partition": {
+        "terrain": {
+          "vertices": 15625,
+          "triangles": 30752,
+          "waterVertices": 30666,
+          "fnv32": "091cf16a"
+        }
+      },
+      "results": {
+        "grove": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "generation": 2,
+            "mapSize": 4096,
+            "centre": [
+              2.091278076171875,
+              15.557085990905762,
+              0.22314453125
+            ],
+            "architecture": "native-object-only",
+            "comparison": "stock-PCFSoft",
+            "lastMap": {
+              "generation": 2,
+              "draws": {
+                "vegetation": {
+                  "draws": 268,
+                  "triangles": 557130
+                },
+                "buildings": {
+                  "draws": 1475,
+                  "triangles": 110986
+                }
+              },
+              "submissionMs": 35.10000000000582,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 35.10000000000582
+          },
+          "ambient": {
+            "active": true,
+            "reason": "active",
+            "refresh": false,
+            "generation": 1,
+            "last": {
+              "generation": 1,
+              "width": 420,
+              "height": 442,
+              "radius": 1.15,
+              "thickness": 0.7,
+              "strength": 0.72,
+              "admitted": 1379,
+              "excluded": 2234,
+              "normalCalls": 380,
+              "normalTriangles": 199524,
+              "submissionMs": 54.5
+            }
+          },
+          "volume": {
+            "active": true,
+            "reason": "active",
+            "mode": "shadow",
+            "source": "ambient shared depth",
+            "refreshed": false,
+            "depthGeneration": 1,
+            "last": null,
+            "occlusionRequested": true,
+            "baseDensity": 0.0015,
+            "mistDensity": 0,
+            "steps": 64,
+            "occlusion": true,
+            "submissionMs": 0.10000000000582077
+          },
+          "scene": {
+            "calls": 690,
+            "triangles": 225398,
+            "lines": 811488,
+            "ms": 35.10000000000582
+          },
+          "spatial": {
             "tileSize": 48,
             "tiles": 103,
             "triangles": 548786,
@@ -411,148 +504,129 @@
             "sourceIndexFNV32": "9aae6cee",
             "sharesAllVertexAttributes": true,
             "active": true
+          },
+          "aerial": {
+            "density": 0.003549679908524946,
+            "tint": 0.03139029077236733,
+            "eyeAltitude": 6.278058154473466,
+            "near": 0.002831036214438143,
+            "mid": 0.16593444393910706,
+            "far": 0.7248016837407674,
+            "regional": 0.9975186891511575
+          },
+          "state": {
+            "count": "271",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "10966",
+            "occupation-components": "598",
+            "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+            "active-infrastructure": "9",
+            "farm-cells": "534",
+            "material-total": "78698",
+            "stored-material": "10874",
+            "reserved-material": "39",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
           }
         },
-        "diff": {
-          "changed": 0,
-          "pixelFraction": 0,
-          "mean": 0,
-          "max": 0
-        }
-      },
-      "overview": {
-        "global": {
-          "samples": 3,
-          "sceneCalls": 2329,
-          "sceneTriangles": 706342,
-          "submitMs": 43.69999999999709,
-          "synchronizedMs": 43.69999999999709,
-          "solarVegetation": 557130,
-          "localAmber": 0,
-          "localCyan": 0,
-          "normalTriangles": 0,
-          "partition": {
-            "tileSize": 48,
-            "tiles": 103,
-            "triangles": 548786,
-            "maxTileTriangles": 11568,
-            "exactOrientedIndexPermutation": true,
-            "sourceIndexFNV32": "9aae6cee",
-            "sharesAllVertexAttributes": true,
-            "active": false
-          }
-        },
-        "spatial": {
-          "samples": 3,
-          "sceneCalls": 2514,
-          "sceneTriangles": 685538,
-          "submitMs": 34.69999999999709,
-          "synchronizedMs": 34.80000000000291,
-          "solarVegetation": 557130,
-          "localAmber": 0,
-          "localCyan": 0,
-          "normalTriangles": 0,
-          "partition": {
-            "tileSize": 48,
-            "tiles": 103,
-            "triangles": 548786,
-            "maxTileTriangles": 11568,
-            "exactOrientedIndexPermutation": true,
-            "sourceIndexFNV32": "9aae6cee",
-            "sharesAllVertexAttributes": true,
-            "active": true
-          }
-        },
-        "diff": {
-          "changed": 3,
-          "pixelFraction": 0.000016160310277957337,
-          "mean": 0.000052072110895640305,
-          "max": 14
-        }
-      },
-      "local": {
-        "global": {
-          "samples": 4,
-          "sceneCalls": 73,
-          "sceneTriangles": 606880,
-          "submitMs": 12.5,
-          "synchronizedMs": 12.5,
-          "solarVegetation": 557130,
-          "localAmber": 3294768,
-          "localCyan": 3294156,
-          "normalTriangles": 0,
-          "partition": {
-            "tileSize": 48,
-            "tiles": 103,
-            "triangles": 548786,
-            "maxTileTriangles": 11568,
-            "exactOrientedIndexPermutation": true,
-            "sourceIndexFNV32": "9aae6cee",
-            "sharesAllVertexAttributes": true,
-            "active": false
-          }
-        },
-        "spatial": {
-          "samples": 4,
-          "sceneCalls": 91,
-          "sceneTriangles": 115204,
-          "submitMs": 19.60000000000582,
-          "synchronizedMs": 19.70000000001164,
-          "solarVegetation": 557130,
-          "localAmber": 236860,
-          "localCyan": 236542,
-          "normalTriangles": 0,
-          "partition": {
-            "tileSize": 48,
-            "tiles": 103,
-            "triangles": 548786,
-            "maxTileTriangles": 11568,
-            "exactOrientedIndexPermutation": true,
-            "sourceIndexFNV32": "9aae6cee",
-            "sharesAllVertexAttributes": true,
-            "active": true
-          }
-        },
-        "diff": {
-          "changed": 0,
-          "pixelFraction": 0,
-          "mean": 0,
-          "max": 0
-        }
-      },
-      "all": {
-        "global": {
-          "samples": 3,
-          "sceneCalls": 73,
-          "sceneTriangles": 606880,
-          "submitMs": 22.70000000001164,
-          "synchronizedMs": 22.70000000001164,
-          "solarVegetation": 557130,
-          "localAmber": 3294768,
-          "localCyan": 3294156,
-          "normalTriangles": 582246,
-          "partition": {
-            "tileSize": 48,
-            "tiles": 103,
-            "triangles": 548786,
-            "maxTileTriangles": 11568,
-            "exactOrientedIndexPermutation": true,
-            "sourceIndexFNV32": "9aae6cee",
-            "sharesAllVertexAttributes": true,
-            "active": false
-          }
-        },
-        "spatial": {
-          "samples": 3,
-          "sceneCalls": 91,
-          "sceneTriangles": 115204,
-          "submitMs": 33.69999999998254,
-          "synchronizedMs": 33.69999999998254,
-          "solarVegetation": 557130,
-          "localAmber": 236860,
-          "localCyan": 236248,
-          "normalTriangles": 90570,
-          "partition": {
+        "facade": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": true,
+            "reason": "active",
+            "refresh": false,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "generation": 3,
+            "mapSize": 4096,
+            "centre": [
+              2.091278076171875,
+              15.557085990905762,
+              0.22314453125
+            ],
+            "architecture": "native-object-only",
+            "comparison": "stock-PCFSoft",
+            "lastMap": {
+              "generation": 3,
+              "draws": {
+                "vegetation": {
+                  "draws": 268,
+                  "triangles": 557130
+                },
+                "buildings": {
+                  "draws": 1475,
+                  "triangles": 110986
+                }
+              },
+              "submissionMs": 24.69999999999709,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 27.19999999999709
+          },
+          "ambient": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "generation": 2,
+            "last": {
+              "generation": 2,
+              "width": 420,
+              "height": 442,
+              "radius": 1.15,
+              "thickness": 0.7,
+              "strength": 0.72,
+              "admitted": 1379,
+              "excluded": 2234,
+              "normalCalls": 555,
+              "normalTriangles": 230824,
+              "submissionMs": 15
+            }
+          },
+          "volume": {
+            "active": true,
+            "reason": "active",
+            "mode": "shadow",
+            "source": "ambient shared depth",
+            "refreshed": false,
+            "depthGeneration": 2,
+            "last": null,
+            "occlusionRequested": true,
+            "baseDensity": 0.0015,
+            "mistDensity": 0,
+            "steps": 64,
+            "occlusion": true,
+            "submissionMs": 0.09999999999126885
+          },
+          "scene": {
+            "calls": 1016,
+            "triangles": 257738,
+            "lines": 844296,
+            "ms": 27.19999999999709
+          },
+          "spatial": {
             "tileSize": 48,
             "tiles": 103,
             "triangles": 548786,
@@ -561,17 +635,988 @@
             "sourceIndexFNV32": "9aae6cee",
             "sharesAllVertexAttributes": true,
             "active": true
+          },
+          "aerial": {
+            "density": 0.0035673285829396577,
+            "tint": 0.02760610530496507,
+            "eyeAltitude": 5.521221060993014,
+            "near": 0.002859217104742351,
+            "mid": 0.1674416740235003,
+            "far": 0.7283186268528508,
+            "regional": 0.9976627241522336
+          },
+          "state": {
+            "count": "271",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "10966",
+            "occupation-components": "598",
+            "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+            "active-infrastructure": "9",
+            "farm-cells": "534",
+            "material-total": "78698",
+            "stored-material": "10874",
+            "reserved-material": "39",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
           }
         },
-        "diff": {
-          "changed": 0,
-          "pixelFraction": 0,
-          "mean": 0,
-          "max": 0
+        "settlement": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": true,
+            "reason": "active",
+            "refresh": false,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "generation": 3,
+            "mapSize": 4096,
+            "centre": [
+              2.091278076171875,
+              15.557085990905762,
+              0.22314453125
+            ],
+            "architecture": "native-object-only",
+            "comparison": "stock-PCFSoft",
+            "lastMap": {
+              "generation": 3,
+              "draws": {
+                "vegetation": {
+                  "draws": 268,
+                  "triangles": 557130
+                },
+                "buildings": {
+                  "draws": 1475,
+                  "triangles": 110986
+                }
+              },
+              "submissionMs": 24.69999999999709,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 17.70000000001164
+          },
+          "ambient": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "generation": 3,
+            "last": {
+              "generation": 3,
+              "width": 420,
+              "height": 442,
+              "radius": 1.15,
+              "thickness": 0.7,
+              "strength": 0.72,
+              "admitted": 1379,
+              "excluded": 2234,
+              "normalCalls": 731,
+              "normalTriangles": 277918,
+              "submissionMs": 17.90000000000873
+            }
+          },
+          "volume": {
+            "active": true,
+            "reason": "active",
+            "mode": "shadow",
+            "source": "ambient shared depth",
+            "refreshed": false,
+            "depthGeneration": 3,
+            "last": null,
+            "occlusionRequested": true,
+            "baseDensity": 0.0015,
+            "mistDensity": 0,
+            "steps": 64,
+            "occlusion": true,
+            "submissionMs": 0.09999999999126885
+          },
+          "scene": {
+            "calls": 1332,
+            "triangles": 305148,
+            "lines": 874320,
+            "ms": 17.70000000001164
+          },
+          "spatial": {
+            "tileSize": 48,
+            "tiles": 103,
+            "triangles": 548786,
+            "maxTileTriangles": 11568,
+            "exactOrientedIndexPermutation": true,
+            "sourceIndexFNV32": "9aae6cee",
+            "sharesAllVertexAttributes": true,
+            "active": true
+          },
+          "aerial": {
+            "density": 0.003265090095458281,
+            "tint": 0.09650830633100832,
+            "eyeAltitude": 19.301661266201663,
+            "near": 0.002395808458342641,
+            "mid": 0.14231271186657102,
+            "far": 0.6643436080031657,
+            "regional": 0.9937527457209182
+          },
+          "state": {
+            "count": "271",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "10966",
+            "occupation-components": "598",
+            "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+            "active-infrastructure": "9",
+            "farm-cells": "534",
+            "material-total": "78698",
+            "stored-material": "10874",
+            "reserved-material": "39",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
+          }
+        },
+        "overview": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": true,
+            "reason": "active",
+            "refresh": false,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "generation": 3,
+            "mapSize": 4096,
+            "centre": [
+              2.091278076171875,
+              15.557085990905762,
+              0.22314453125
+            ],
+            "architecture": "native-object-only",
+            "comparison": "stock-PCFSoft",
+            "lastMap": {
+              "generation": 3,
+              "draws": {
+                "vegetation": {
+                  "draws": 268,
+                  "triangles": 557130
+                },
+                "buildings": {
+                  "draws": 1475,
+                  "triangles": 110986
+                }
+              },
+              "submissionMs": 24.69999999999709,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 30.5
+          },
+          "ambient": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "generation": 4,
+            "last": {
+              "generation": 4,
+              "width": 420,
+              "height": 442,
+              "radius": 1.15,
+              "thickness": 0.7,
+              "strength": 0.72,
+              "admitted": 1379,
+              "excluded": 2234,
+              "normalCalls": 1409,
+              "normalTriangles": 669654,
+              "submissionMs": 17.80000000000291
+            }
+          },
+          "volume": {
+            "active": true,
+            "reason": "active",
+            "mode": "shadow",
+            "source": "ambient shared depth",
+            "refreshed": false,
+            "depthGeneration": 4,
+            "last": null,
+            "occlusionRequested": true,
+            "baseDensity": 0.0015,
+            "mistDensity": 0,
+            "steps": 64,
+            "occlusion": true,
+            "submissionMs": 0.10000000000582077
+          },
+          "scene": {
+            "calls": 2502,
+            "triangles": 698200,
+            "lines": 941928,
+            "ms": 30.39999999999418
+          },
+          "spatial": {
+            "tileSize": 48,
+            "tiles": 103,
+            "triangles": 548786,
+            "maxTileTriangles": 11568,
+            "exactOrientedIndexPermutation": true,
+            "sourceIndexFNV32": "9aae6cee",
+            "sharesAllVertexAttributes": true,
+            "active": true
+          },
+          "aerial": {
+            "density": 0.0011268147617492946,
+            "tint": 0.2,
+            "eyeAltitude": 528.901377746752,
+            "near": 0.0002856442850422969,
+            "mid": 0.018117710270595055,
+            "far": 0.12192077712012217,
+            "regional": 0.45365773935259546
+          },
+          "state": {
+            "count": "271",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "10966",
+            "occupation-components": "598",
+            "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+            "active-infrastructure": "9",
+            "farm-cells": "534",
+            "material-total": "78698",
+            "stored-material": "10874",
+            "reserved-material": "39",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
+          }
+        },
+        "mist": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": true,
+            "reason": "active",
+            "refresh": false,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "generation": 5,
+            "mapSize": 4096,
+            "centre": [
+              2.091278076171875,
+              15.557085990905762,
+              0.22314453125
+            ],
+            "architecture": "native-object-only",
+            "comparison": "stock-PCFSoft",
+            "lastMap": {
+              "generation": 5,
+              "draws": {
+                "vegetation": {
+                  "draws": 268,
+                  "triangles": 557130
+                },
+                "buildings": {
+                  "draws": 1475,
+                  "triangles": 110986
+                }
+              },
+              "submissionMs": 45.5,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 7
+          },
+          "ambient": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "generation": 5,
+            "last": {
+              "generation": 5,
+              "width": 420,
+              "height": 442,
+              "radius": 1.15,
+              "thickness": 0.7,
+              "strength": 0.72,
+              "admitted": 1379,
+              "excluded": 2234,
+              "normalCalls": 39,
+              "normalTriangles": 132760,
+              "submissionMs": 11
+            }
+          },
+          "volume": {
+            "active": true,
+            "reason": "active",
+            "mode": "shadow",
+            "source": "ambient shared depth",
+            "refreshed": false,
+            "depthGeneration": 5,
+            "last": null,
+            "occlusionRequested": true,
+            "baseDensity": 0.0015,
+            "mistDensity": 0.013,
+            "steps": 64,
+            "occlusion": true,
+            "submissionMs": 0.10000000000582077
+          },
+          "scene": {
+            "calls": 82,
+            "triangles": 157058,
+            "lines": 751360,
+            "ms": 7
+          },
+          "spatial": {
+            "tileSize": 48,
+            "tiles": 103,
+            "triangles": 548786,
+            "maxTileTriangles": 11568,
+            "exactOrientedIndexPermutation": true,
+            "sourceIndexFNV32": "9aae6cee",
+            "sharesAllVertexAttributes": true,
+            "active": true
+          },
+          "aerial": {
+            "density": 0.00331285250524595,
+            "tint": 0.05100000000000001,
+            "eyeAltitude": 17.000000000000004,
+            "near": 0.002466326743571945,
+            "mid": 0.14618426955619424,
+            "far": 0.6749704417359097,
+            "regional": 0.9946206813543195
+          },
+          "state": {
+            "count": "271",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "10966",
+            "occupation-components": "598",
+            "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+            "active-infrastructure": "9",
+            "farm-cells": "534",
+            "material-total": "78698",
+            "stored-material": "10874",
+            "reserved-material": "39",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
+          }
+        },
+        "moved": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": true,
+            "reason": "active",
+            "refresh": false,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "generation": 5,
+            "mapSize": 4096,
+            "centre": [
+              2.091278076171875,
+              15.557085990905762,
+              0.22314453125
+            ],
+            "architecture": "native-object-only",
+            "comparison": "stock-PCFSoft",
+            "lastMap": {
+              "generation": 5,
+              "draws": {
+                "vegetation": {
+                  "draws": 268,
+                  "triangles": 557130
+                },
+                "buildings": {
+                  "draws": 1475,
+                  "triangles": 110986
+                }
+              },
+              "submissionMs": 45.5,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 4.900000000008731
+          },
+          "ambient": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "generation": 12,
+            "last": {
+              "generation": 12,
+              "width": 420,
+              "height": 442,
+              "radius": 1.15,
+              "thickness": 0.7,
+              "strength": 0.72,
+              "admitted": 1379,
+              "excluded": 2234,
+              "normalCalls": 25,
+              "normalTriangles": 108484,
+              "submissionMs": 13.39999999999418
+            }
+          },
+          "volume": {
+            "active": true,
+            "reason": "active",
+            "mode": "shadow",
+            "source": "ambient shared depth",
+            "refreshed": false,
+            "depthGeneration": 12,
+            "last": null,
+            "occlusionRequested": true,
+            "baseDensity": 0.0015,
+            "mistDensity": 0.013,
+            "steps": 64,
+            "occlusion": true,
+            "submissionMs": 0.10000000000582077
+          },
+          "scene": {
+            "calls": 63,
+            "triangles": 132782,
+            "lines": 749516,
+            "ms": 4.900000000008731
+          },
+          "spatial": {
+            "tileSize": 48,
+            "tiles": 103,
+            "triangles": 548786,
+            "maxTileTriangles": 11568,
+            "exactOrientedIndexPermutation": true,
+            "sourceIndexFNV32": "9aae6cee",
+            "sharesAllVertexAttributes": true,
+            "active": true
+          },
+          "aerial": {
+            "density": 0.003340120957546338,
+            "tint": 0.047124645957346244,
+            "eyeAltitude": 15.708215319115414,
+            "near": 0.0025070439055340232,
+            "mid": 0.1484118621911592,
+            "far": 0.6809527858248353,
+            "regional": 0.9950658055629255
+          },
+          "state": {
+            "count": "271",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "10966",
+            "occupation-components": "598",
+            "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+            "active-infrastructure": "9",
+            "farm-cells": "534",
+            "material-total": "78698",
+            "stored-material": "10874",
+            "reserved-material": "39",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
+          }
+        },
+        "night": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": false,
+            "reason": "below usable solar altitude",
+            "refresh": false,
+            "lastMap": {
+              "generation": 6,
+              "draws": {
+                "vegetation": {
+                  "draws": 268,
+                  "triangles": 557130
+                },
+                "buildings": {
+                  "draws": 1475,
+                  "triangles": 110986
+                }
+              },
+              "submissionMs": 19.40000000000873,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 8427.599999999991
+          },
+          "ambient": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "generation": 18,
+            "last": {
+              "generation": 18,
+              "width": 420,
+              "height": 442,
+              "radius": 1.15,
+              "thickness": 0.7,
+              "strength": 0.72,
+              "admitted": 1385,
+              "excluded": 2230,
+              "normalCalls": 53,
+              "normalTriangles": 90480,
+              "submissionMs": 10
+            }
+          },
+          "volume": {
+            "active": false,
+            "reason": "no solar beam",
+            "mode": "shadow"
+          },
+          "scene": {
+            "calls": 88,
+            "triangles": 115114,
+            "lines": 752922,
+            "ms": 8427.599999999991
+          },
+          "spatial": {
+            "tileSize": 48,
+            "tiles": 103,
+            "triangles": 548786,
+            "maxTileTriangles": 11568,
+            "exactOrientedIndexPermutation": true,
+            "sourceIndexFNV32": "9aae6cee",
+            "sharesAllVertexAttributes": true,
+            "active": true
+          },
+          "aerial": {
+            "density": 0.003418380192304569,
+            "tint": 0,
+            "eyeAltitude": 12.086740322670039,
+            "near": 0.0026257443931611,
+            "mid": 0.1548732418274391,
+            "far": 0.6977730607833491,
+            "regional": 0.9961642195072224
+          },
+          "state": {
+            "count": "271",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "10966",
+            "occupation-components": "598",
+            "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+            "active-infrastructure": "9",
+            "farm-cells": "534",
+            "material-total": "78698",
+            "stored-material": "10874",
+            "reserved-material": "39",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
+          },
+          "local": {
+            "active": true,
+            "changed": false,
+            "casting": true,
+            "refresh": false,
+            "generation": 5,
+            "route": {
+              "id": "site:1847→site:12777:2",
+              "from": "site:1847",
+              "to": "site:12777",
+              "length": 393.4019255956958,
+              "points": 99
+            },
+            "cycle": 0.1128364902951437,
+            "states": [
+              {
+                "id": "amber",
+                "active": true,
+                "cast": true,
+                "position": [
+                  20,
+                  6.913329027021305,
+                  -155.6134103712928
+                ],
+                "metres": 44.390092559569595,
+                "segment": 11,
+                "range": 19,
+                "intensity": 62
+              },
+              {
+                "id": "cyan",
+                "active": true,
+                "cast": false,
+                "position": [
+                  20,
+                  6.8625322098735495,
+                  -149.11361529203518
+                ],
+                "metres": 50.890092559569496,
+                "segment": 12,
+                "range": 17,
+                "intensity": 46
+              }
+            ],
+            "shadowMode": "primary",
+            "distortionFallback": false,
+            "lastMap": {
+              "generation": 5,
+              "maps": {
+                "amber": {
+                  "faceSize": 512,
+                  "width": 2048,
+                  "height": 1024,
+                  "draws": {
+                    "draws": 80,
+                    "triangles": 236884
+                  }
+                }
+              },
+              "submissionMs": 8.799999999988358
+            },
+            "submissionMs": 8427.699999999997
+          }
+        },
+        "distort": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": false,
+            "reason": "spatial distortion",
+            "refresh": false,
+            "lastMap": {
+              "generation": 7,
+              "draws": {
+                "vegetation": {
+                  "draws": 268,
+                  "triangles": 557130
+                },
+                "buildings": {
+                  "draws": 1475,
+                  "triangles": 110986
+                }
+              },
+              "submissionMs": 27.59999999999127,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 9.19999999999709
+          },
+          "ambient": {
+            "active": false,
+            "reason": "spatial distortion",
+            "error": null
+          },
+          "volume": {
+            "active": false,
+            "reason": "legacy weather preview",
+            "mode": "shadow"
+          },
+          "scene": {
+            "calls": 80,
+            "triangles": 113930,
+            "lines": 752922,
+            "ms": 5
+          },
+          "spatial": {
+            "tileSize": 48,
+            "tiles": 103,
+            "triangles": 548786,
+            "maxTileTriangles": 11568,
+            "exactOrientedIndexPermutation": true,
+            "sourceIndexFNV32": "9aae6cee",
+            "sharesAllVertexAttributes": true,
+            "active": true
+          },
+          "aerial": {
+            "density": 0.003418380192304569,
+            "tint": 0,
+            "eyeAltitude": 12.086740322670039,
+            "near": 0.0026257443931611,
+            "mid": 0.1548732418274391,
+            "far": 0.6977730607833491,
+            "regional": 0.9961642195072224
+          },
+          "state": {
+            "count": "271",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "10966",
+            "occupation-components": "598",
+            "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+            "active-infrastructure": "9",
+            "farm-cells": "534",
+            "material-total": "78698",
+            "stored-material": "10874",
+            "reserved-material": "39",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
+          }
+        },
+        "history": {
+          "settings": {
+            "mode": "world",
+            "actual": {
+              "visual": 2,
+              "terrain": 1,
+              "aerial": true,
+              "vegetation": 1,
+              "ink": true,
+              "dynamic": true,
+              "topology": true,
+              "spatial": true,
+              "shadows": true,
+              "resolution": 4096,
+              "ambient": true,
+              "contact": false,
+              "volume": "shadow"
+            },
+            "diff": [],
+            "restorable": true,
+            "error": null
+          },
+          "solar": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "generation": 9,
+            "mapSize": 4096,
+            "centre": [
+              2.091278076171875,
+              15.557085990905762,
+              0.22314453125
+            ],
+            "architecture": "native-object-only",
+            "comparison": "stock-PCFSoft",
+            "lastMap": {
+              "generation": 9,
+              "draws": {
+                "vegetation": {
+                  "draws": 239,
+                  "triangles": 552982
+                },
+                "buildings": {
+                  "draws": 969,
+                  "triangles": 69536
+                }
+              },
+              "submissionMs": 45.80000000000291,
+              "radius": 369.5288389017046,
+              "texel": 0.18043400336997295,
+              "mapSize": 4096
+            },
+            "submissionMs": 45.80000000000291
+          },
+          "ambient": {
+            "active": true,
+            "reason": "active",
+            "refresh": true,
+            "generation": 21,
+            "last": {
+              "generation": 21,
+              "width": 420,
+              "height": 442,
+              "radius": 1.15,
+              "thickness": 0.7,
+              "strength": 0.72,
+              "admitted": 949,
+              "excluded": 2625,
+              "normalCalls": 47,
+              "normalTriangles": 89632,
+              "submissionMs": 16.80000000000291
+            }
+          },
+          "volume": {
+            "active": true,
+            "reason": "active",
+            "mode": "shadow",
+            "source": "ambient shared depth",
+            "refreshed": false,
+            "depthGeneration": 21,
+            "last": null,
+            "occlusionRequested": true,
+            "baseDensity": 0.0015,
+            "mistDensity": 0,
+            "steps": 64,
+            "occlusion": true,
+            "submissionMs": 0.09999999999126885
+          },
+          "scene": {
+            "calls": 75,
+            "triangles": 114228,
+            "lines": 756955,
+            "ms": 45.69999999999709
+          },
+          "spatial": {
+            "tileSize": 48,
+            "tiles": 103,
+            "triangles": 548786,
+            "maxTileTriangles": 11568,
+            "exactOrientedIndexPermutation": true,
+            "sourceIndexFNV32": "9aae6cee",
+            "sharesAllVertexAttributes": true,
+            "active": true
+          },
+          "aerial": {
+            "density": 0.003418380192304569,
+            "tint": 0.0604337016133502,
+            "eyeAltitude": 12.086740322670039,
+            "near": 0.0026257443931611,
+            "mid": 0.1548732418274391,
+            "far": 0.6977730607833491,
+            "regional": 0.9961642195072224
+          },
+          "state": {
+            "count": "174",
+            "ink-faces": "56538",
+            "ink-segments": "225740",
+            "paid-components": "6931",
+            "occupation-components": "394",
+            "family-counts": "{\"woodland\":32,\"industrial\":36,\"citadel\":42,\"tidemarrow\":33,\"glasswake\":31}",
+            "active-infrastructure": "0",
+            "farm-cells": "793",
+            "material-total": "84652",
+            "stored-material": "9334",
+            "reserved-material": "133",
+            "vegetation-segments": "785628",
+            "stratum-trees": "true"
+          }
+        },
+        "deepLink": {
+          "mode": "world",
+          "actual": {
+            "visual": 2,
+            "terrain": 1,
+            "aerial": true,
+            "vegetation": 1,
+            "ink": true,
+            "dynamic": true,
+            "topology": true,
+            "spatial": true,
+            "shadows": true,
+            "resolution": 4096,
+            "ambient": true,
+            "contact": false,
+            "volume": "shadow"
+          },
+          "diff": [],
+          "restorable": true,
+          "error": null
         }
-      }
+      },
+      "restore": {
+        "manual": "6b45197dab9a9cc1d7fb2b86d2215336baad8cb5a26ff5ecfe9dfa26a1738285",
+        "manualRestored": "6b45197dab9a9cc1d7fb2b86d2215336baad8cb5a26ff5ecfe9dfa26a1738285",
+        "custom": "6fd4003b2bbd99db56e327590c733dbd2a325841c042e452083c1551b4427473",
+        "customRestored": "6fd4003b2bbd99db56e327590c733dbd2a325841c042e452083c1551b4427473",
+        "customTime": "570"
+      },
+      "mobile": "390 CSS px no horizontal overflow, explicit opt-in deep link; software only"
     },
-    "modelVisualInspection": "Matched near solar, overview, midnight dual portable and integrated lighting/ambient/atmosphere captures inspected. Near/local/integrated pixel-identical; only three overview edge pixels differ at 420×442. Native topology shadow correction remains visible. No physical Android speed claim."
+    "modelVisualInspection": "Actual grove/facade/settlement/overview share warm inked palette and depth, no legacy crown bands; mist horizon keeps visible foreground and fades distant grove; portable night remains native with visible light footprints. Internal inspection only. Full cold night render single sample 8.43 s; not a measured Android result."
   },
   "privateCompute": 0
 }
