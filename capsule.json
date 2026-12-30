@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "operation": "met005-native-01",
+  "operation": "met005-season-browser-01",
   "purpose": "advancement",
-  "sourceCommit": "7b606aca9c90a9f2c8fcf9510f6d2a9703c24973",
+  "sourceCommit": "2cb0f54707621ed24a2b5e0b0dfab996224ee42a",
   "manifestPath": "advancement/execution/jobs/met005.json",
   "manifestBlob": "7acb547a0a8962e4e19a23d5c598f00bc64a7250",
   "files": {
@@ -61,9 +61,109 @@
     "advancement/execution/stages/met004-regress-cargo.mjs": "24bfb3d698453c0f970f7263aa2db85f3cddf34e",
     "advancement/execution/stages/met005-verify.mjs": "885d1b8e0241b43266594d39b95ca5cec7633844",
     "advancement/execution/jobs/met005.json": "7acb547a0a8962e4e19a23d5c598f00bc64a7250",
-    "advancement/execution/runner.mjs": "ba4c395daad91610282a5e6d723710f8293692fe"
+    "advancement/execution/runner.mjs": "ba4c395daad91610282a5e6d723710f8293692fe",
+    "advancement/execution/browser.mjs": "d19f2a30b58c0a090779286d4a3f879aa80053d6",
+    "jit/regional.html": "66aec9d4089f9e3bec112a151c540692dafd5dd1",
+    "jit/regional-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
+    "tests/regional-browser.mjs": "bac292299d6e9970db062278820e483caefe3797",
+    "jit/woodland.html": "fd7ab251865d820f5cd3f2effd44b279be616bfa",
+    "tests/woodland-browser.mjs": "6d89e678d2b264d50c39ddb86cf04cd24e90f508",
+    "jit/regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+    "jit/woodland-data.json": "5a3050b073e703b5984f8929b3fe2be503e96f1f",
+    "jit/civilizations.html": "bdf551583d89b82b9030fd3f1810be3bda7661e7",
+    "jit/family-grammar.mjs": "64b97d88a951249363d50f19d208dcb3cbbef76d",
+    "jit/component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
+    "jit/component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
+    "tests/civilizations-browser.mjs": "011d2a3dead5426b3b85d6e5321782dd7e438f3e",
+    "jit/metabolism.html": "8990bdabf4a4083ed96cc69c81fe6ad03c048201",
+    "tests/metabolism-browser.mjs": "30057d6956de37610a8b25c98dcd80c845e17a9d",
+    "jit/cargo.html": "5802f4216e88248a861ed203b6390c6359f08142",
+    "tests/cargo-browser.mjs": "61424bd9e6e179f1d728f4587b665fbeee8f7228",
+    "jit/component-cargo.html": "280696d543b745de25f7f84c9e2e22f41dd7df7a",
+    "tests/component-cargo-browser.mjs": "e6b1171e3e2b74bd6f2c25eb90d3299c718f7d6c",
+    "jit/season-cargo.html": "b124e6705fb5637cbecf8a84a351436dc11075f9",
+    "tests/season-cargo-browser.mjs": "46af362f0d42738309fc3e9819ceff49fec0e349",
+    "jit/season-cargo-data.json": "119aa44c74d80c023514889002a71be80fbc49c2"
   },
-  "exportText": [
-    "jit/season-cargo-data.json"
-  ]
+  "seed": {
+    "runId": 52709635578,
+    "artifactId": 18224166324,
+    "name": "arbitraria-public-50c864040f5c43d21c4b60407ca9db16f76c68434a808dae7d6e7fef92ef02a7",
+    "capsuleCommit": "f2e2f3e873778e1f53f7f6b812a1dfd20722b7c5",
+    "digest": "sha256:de9f7aac28482df8f06e042941468db491daeeb118e1a855948725578b45403e",
+    "size": 75756,
+    "receiptSHA256": "768bdd68adaf37c4d458e905afb65d868f545dbc5b6140eb66fde0216e628466"
+  },
+  "requireReuse": [
+    "native-season",
+    "regress-construction",
+    "regress-cargo",
+    "verify-season"
+  ],
+  "browser": {
+    "suite": "season",
+    "graphDependencies": [
+      "native-season",
+      "regress-construction",
+      "regress-cargo",
+      "verify-season"
+    ],
+    "sourceBlobs": {
+      "jit/regional.html": "66aec9d4089f9e3bec112a151c540692dafd5dd1",
+      "jit/regional-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
+      "jit/stratum-pack.mjs": "dfddb76da34ef9e684487804cfeee99d2b3b5871",
+      "tests/regional-browser.mjs": "bac292299d6e9970db062278820e483caefe3797",
+      "jit/woodland.html": "fd7ab251865d820f5cd3f2effd44b279be616bfa",
+      "tests/woodland-browser.mjs": "6d89e678d2b264d50c39ddb86cf04cd24e90f508",
+      "jit/regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+      "jit/growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+      "jit/woodland-data.json": "5a3050b073e703b5984f8929b3fe2be503e96f1f",
+      "jit/civilizations.html": "bdf551583d89b82b9030fd3f1810be3bda7661e7",
+      "jit/civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+      "jit/family-grammar.mjs": "64b97d88a951249363d50f19d208dcb3cbbef76d",
+      "jit/component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
+      "jit/component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
+      "tests/civilizations-browser.mjs": "011d2a3dead5426b3b85d6e5321782dd7e438f3e",
+      "jit/metabolism.html": "8990bdabf4a4083ed96cc69c81fe6ad03c048201",
+      "jit/metabolism-data.json": "81b57d3c89c6a07bfe97ddaa8d6be52bc62e42f0",
+      "tests/metabolism-browser.mjs": "30057d6956de37610a8b25c98dcd80c845e17a9d",
+      "jit/cargo.html": "5802f4216e88248a861ed203b6390c6359f08142",
+      "tests/cargo-browser.mjs": "61424bd9e6e179f1d728f4587b665fbeee8f7228",
+      "jit/cargo-data.json": "82fade15c59d34ba2fca87669391538756962d4a",
+      "jit/component-cargo.html": "280696d543b745de25f7f84c9e2e22f41dd7df7a",
+      "tests/component-cargo-browser.mjs": "e6b1171e3e2b74bd6f2c25eb90d3299c718f7d6c",
+      "jit/component-cargo-data.json": "ac1d448475599da9dd264abed93735cc607f0f8a",
+      "jit/season-cargo.html": "b124e6705fb5637cbecf8a84a351436dc11075f9",
+      "tests/season-cargo-browser.mjs": "46af362f0d42738309fc3e9819ceff49fec0e349"
+    },
+    "dataBlob": "119aa44c74d80c023514889002a71be80fbc49c2",
+    "publicObservation": {
+      "repository": "bonoj/bonoj.github.io",
+      "branch": "master",
+      "baseCommit": "bd2054166b3576f40655682cbb2a9e16fd35727c",
+      "files": {
+        "regional.html": "66aec9d4089f9e3bec112a151c540692dafd5dd1",
+        "regional-view.mjs": "7f6e6918ce834c50a3edd4822b9586ab40a8b758",
+        "stratum-pack.mjs": "dfddb76da34ef9e684487804cfeee99d2b3b5871",
+        "woodland.html": "fd7ab251865d820f5cd3f2effd44b279be616bfa",
+        "regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+        "growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+        "woodland-data.json": "5a3050b073e703b5984f8929b3fe2be503e96f1f",
+        "civilizations.html": "bdf551583d89b82b9030fd3f1810be3bda7661e7",
+        "civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+        "family-grammar.mjs": "64b97d88a951249363d50f19d208dcb3cbbef76d",
+        "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
+        "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
+        "metabolism.html": "8990bdabf4a4083ed96cc69c81fe6ad03c048201",
+        "metabolism-data.json": "81b57d3c89c6a07bfe97ddaa8d6be52bc62e42f0",
+        "cargo.html": "5802f4216e88248a861ed203b6390c6359f08142",
+        "cargo-data.json": "82fade15c59d34ba2fca87669391538756962d4a",
+        "component-cargo.html": "280696d543b745de25f7f84c9e2e22f41dd7df7a",
+        "component-cargo-data.json": "ac1d448475599da9dd264abed93735cc607f0f8a",
+        "season-cargo.html": null,
+        "season-cargo-data.json": null
+      }
+    }
+  },
+  "exportText": []
 }
