@@ -3,13 +3,19 @@
   "track": "arbitraria-visual",
   "sequence": 10,
   "milestone": "L03b",
-  "status": "ready",
+  "status": "qualified-await-live",
   "question": "Can actual illumination-aware atmospheric effects improve the world without replacing the existing gentle aerial palette or inventing authored shafts?",
   "compare": "Current L01d/L02 object lighting and L03a ambient contact; same camera/weather/solar and route with atmospheric mode off/on. Prefer actual geometry shadow-driven scattering or sky solar direction. No compulsory effect.",
   "next": "Execute L03b atmospheric extension only where meaningful: select from pinned native Sky or version-compatible shadow-driven volumetric model using actual light direction/occlusion and weather; compare reversible mode against existing aerial and weather. Preserve L01d stock shadows, L02 point lights, L03a ambient-only direct negative control; no external dependency until source compatibility tested; no authored shafts, no terrain casting, GEO-LIGHT-01 remains deferred. L04 integration/performance after atmospheric proof.",
   "privateCompute": false,
-  "inFlight": null,
-  "evidence": "evidence/L03a.json",
+  "inFlight": {
+    "id": "L03b",
+    "source": "dc5c1be2983ea79f9535257e22684eb30ac92e28",
+    "workflow": 52759871670,
+    "expectedMaster": "7a239467514d4f2c908306c5b1e31ef03557e67d",
+    "candidate": "e526285c9c9d45d9681714fe37c57d0fc4a810d9"
+  },
+  "evidence": "evidence/L03b.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "L03a",
@@ -59,5 +65,10 @@
     "blocks": [],
     "privateCompute": false
   },
-  "localLightPerformance": "Point shadow maps each submitted ~3.294M triangles due world-scale vegetation batch; observed software CPU submission 29.3ms primary, 693.4ms both (single samples, not GPU/phone). Default primary with both/off available; L04 or device-driven spatial chunking."
+  "localLightPerformance": "Point shadow maps each submitted ~3.294M triangles due world-scale vegetation batch; observed software CPU submission 29.3ms primary, 693.4ms both (single samples, not GPU/phone). Default primary with both/off available; L04 or device-driven spatial chunking.",
+  "humanVisualObservationL03a": {
+    "date": "2026-12-30",
+    "observed": "Subtle and elegant.",
+    "status": "Favorable human visual acceptance of L03a; preserve as comparator."
+  }
 }
