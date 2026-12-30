@@ -1,29 +1,23 @@
 {
   "schema": 1,
   "track": "arbitraria-visual",
-  "sequence": 11,
+  "sequence": 12,
   "milestone": "L04",
-  "status": "qualified-await-live",
+  "status": "ready",
   "question": "How can we retain the current lighting, shadows and atmosphere at world scale while eliminating unnecessary geometry submissions?",
   "compare": "Exact L03b output with native stock solar, independent local emitters, GTAO, atmosphere and V06 fallback; measure frame and shadow-pass submission across matched cameras, light counts and history.",
   "next": "Measure actual whole vegetation batch cost for dual local shadow emitters and combined render pipeline; use deterministic spatial partition only if measured benefit without visual or geometry receipt regression. Test close/far and shadow map coverage, preserve accepted fidelity. No speculative quality reduction. V07/V08 follow L04. GEO-LIGHT-01 stays deferred.",
   "privateCompute": false,
-  "inFlight": {
-    "id": "L01e",
-    "source": "4d212a285f306f44a6d843bdae6e513b90f454c2",
-    "workflow": 52769014321,
-    "expectedMaster": "e526285c9c9d45d9681714fe37c57d0fc4a810d9",
-    "candidate": "a96e761f8fdb4de1849ce5f281efb4bb4afd44c6"
-  },
+  "inFlight": null,
   "evidence": "evidence/L01e.json",
   "program": "PROGRAM.md",
   "last": {
-    "id": "L03b",
-    "source": "dc5c1be2983ea79f9535257e22684eb30ac92e28",
-    "live": "e526285c9c9d45d9681714fe37c57d0fc4a810d9",
-    "workflow": 52759871670,
-    "observer": 52760600859,
-    "evidence": "evidence/L03b.json"
+    "id": "L01e",
+    "source": "4d212a285f306f44a6d843bdae6e513b90f454c2",
+    "live": "a96e761f8fdb4de1849ce5f281efb4bb4afd44c6",
+    "workflow": 52769014321,
+    "observer": 52769596381,
+    "evidence": "evidence/L01e.json"
   },
   "humanVisualObservation": {
     "date": "2026-12-30",
@@ -73,9 +67,11 @@
   },
   "shadowArcDiagnostic": {
     "id": "L01-ARC-DIAG",
-    "status": "human independently confirmed 09:30 and authorized correction; whole-world qualification passed; Android pending",
+    "status": "L01e live, browser-qualified; Android human comparison pending",
     "evidence": "evidence/L01-ARC-DIAG.json",
     "recommendation": "Topology-aware render-only outward normals plus native back-face shadows for closed geometry, preserve open surfaces; confirm across actual world before relaying.",
-    "correction": "evidence/L01e.json"
+    "correction": "evidence/L01e.json",
+    "live": "a96e761f8fdb4de1849ce5f281efb4bb4afd44c6",
+    "humanRegression": "Dynamic lighting, Inspect grove, pause around 09:30, toggle Topology corrected/legacy. Confirm cast shadows remain behind trees and eaves/roof skins still cast with Shadows on/off; optional night portable lamps. Leave corrected on."
   }
 }
