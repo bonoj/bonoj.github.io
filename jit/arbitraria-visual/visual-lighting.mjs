@@ -38,7 +38,17 @@ export function installShadowSampling(THREE){
   float coverage=smoothstep(0.0,0.12,min(border.x,border.y));
   return mix(1.0,shadow,coverage);`);
  if(!block.includes('receiverPlane')||!block.includes('float coverage'))throw Error('Native shadow adapter patch failed');
- THREE.ShaderChunk[name]=source.slice(0,start)+helper+block+source.slice(end);
+ // The native sun comparator samples a real hardware depth attachment, avoiding
+ // packed-RGBA encode/decode/carry precision. Spot/point paths retain native r160 packing.
+ const nativeHelper=helper.replace('visualReceiverCompare','visualNativeReceiverCompare').replace('return texture2DCompare(map,uv,reference.z-0.000015+clamp(dot(plane,sampleCentre-reference.xy),-.001,.001));','return step(reference.z-0.000015+clamp(dot(plane,sampleCentre-reference.xy),-.001,.001),texture2D(map,uv).r);');
+ const nativeBlock=block.replace('float getShadow(','float getVisualSunShadow(').replaceAll('visualReceiverCompare(','visualNativeReceiverCompare(');
+ const nativeUniforms='uniform highp sampler2D visualSunDepth; uniform highp float visualNativeSunDepth;\n';
+ THREE.ShaderChunk[name]=(source.slice(0,start)+helper+block+nativeUniforms+nativeHelper+nativeBlock+source.slice(end)).replaceAll('varying vec4 vDirectionalShadowCoord','varying highp vec4 vDirectionalShadowCoord');
+ THREE.ShaderChunk.shadowmap_pars_vertex=THREE.ShaderChunk.shadowmap_pars_vertex.replaceAll('varying vec4 vDirectionalShadowCoord','varying highp vec4 vDirectionalShadowCoord');
+ const call='getShadow( directionalShadowMap[ i ], directionalLightShadow.shadowMapSize, directionalLightShadow.shadowBias, directionalLightShadow.shadowRadius, vDirectionalShadowCoord[ i ] )';
+ const lighting=THREE.ShaderChunk.lights_fragment_begin;
+ if(!lighting.includes(call))throw Error('Native directional shadow call missing');
+ THREE.ShaderChunk.lights_fragment_begin=lighting.replace(call,'( ( NUM_DIR_LIGHT_SHADOWS == 1 && visualNativeSunDepth > 0.5 ) ? getVisualSunShadow( visualSunDepth, directionalLightShadow.shadowMapSize, directionalLightShadow.shadowBias, directionalLightShadow.shadowRadius, vDirectionalShadowCoord[ i ] ) : '+call+' )');
 }
 export function createSolarShadows(THREE,renderer,scene,sun){
  installShadowSampling(THREE);
@@ -46,6 +56,9 @@ export function createSolarShadows(THREE,renderer,scene,sun){
  renderer.shadowMap.type=THREE.PCFShadowMap;renderer.shadowMap.autoUpdate=false;sun.shadow.autoUpdate=false;
  sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.00012;sun.shadow.normalBias=.045;scene.add(sun.target);
  let key='',generation=0,receipt=null,draws={},mapSize=2048,worldRadius=380,depthDistance=800;const worldCentre=new THREE.Vector3();
+ const depthSupport=renderer.capabilities.isWebGL2||renderer.extensions.has('WEBGL_depth_texture'),depthUniform={value:null},nativeUniform={value:0},bound=new WeakSet();
+ function bindMaterial(m){if(!m||bound.has(m))return;bound.add(m);const before=m.onBeforeCompile,key=m.customProgramCacheKey();m.onBeforeCompile=(shader,activeRenderer)=>{before?.call(m,shader,activeRenderer);shader.uniforms.visualSunDepth=depthUniform;shader.uniforms.visualNativeSunDepth=nativeUniform;};m.customProgramCacheKey=()=>key+'|native-sun-depth';m.needsUpdate=true;}
+ function makeMap(){if(!depthSupport)return;const depth=new THREE.DepthTexture(mapSize,mapSize,THREE.UnsignedIntType);depth.minFilter=depth.magFilter=THREE.NearestFilter;const map=new THREE.WebGLRenderTarget(mapSize,mapSize,{minFilter:THREE.NearestFilter,magFilter:THREE.NearestFilter,depthBuffer:true,stencilBuffer:false});map.depthTexture=depth;sun.shadow.map=map;depthUniform.value=depth;}
  function register(group,classification){
   const admission={},bounds=new THREE.Box3(),sphere=new THREE.Sphere();
   group.updateMatrixWorld(true);
@@ -60,13 +73,13 @@ export function createSolarShadows(THREE,renderer,scene,sun){
   sun.shadow.bias=-.084/(2*depthDistance-1);
   key='';return {admission,worldRadius,worldCentre:worldCentre.toArray(),depthDistance};
  }
- function prepare({enabled,requested,frame,target,distance,aspect,weather,tick,resolution=2048}){
+ function prepare({enabled,requested,frame,target,distance,aspect,weather,tick,resolution=2048,depthMode='native'}){
   const reason=!enabled?'manual':!requested?'disabled':weather==='distort'?'spatial distortion':frame.elevation<=0?'below usable solar altitude':'active';
   const active=reason==='active';renderer.shadowMap.enabled=active;sun.castShadow=active;
-  if(!enabled){key='';return {active,reason,refresh:false};}
+  if(!enabled){key='';nativeUniform.value=0;return {active,reason,refresh:false};}
   direction.fromArray(frame.direction);if(direction.y<=0)direction.set(-direction.x,.22,-direction.z).normalize();
   const regional=smooth(140,380,distance),localRadius=clamp(distance*Math.max(.75,.6*aspect)+4,24,worldRadius),radius=Math.max(localRadius,worldRadius*regional);
-  const nextSize=Math.max(512,Math.min(resolution,renderer.capabilities.maxTextureSize));if(nextSize!==mapSize){mapSize=nextSize;sun.shadow.map?.dispose();sun.shadow.map=null;sun.shadow.mapPass?.dispose();sun.shadow.mapPass=null;sun.shadow.mapSize.set(mapSize,mapSize);key='';}
+  const nextSize=Math.max(512,Math.min(resolution,renderer.capabilities.maxTextureSize));if(nextSize!==mapSize){mapSize=nextSize;sun.shadow.map?.dispose();sun.shadow.map=null;sun.shadow.mapPass?.dispose();sun.shadow.mapPass=null;depthUniform.value=null;sun.shadow.mapSize.set(mapSize,mapSize);key='';}if(active&&!sun.shadow.map)makeMap();nativeUniform.value=active&&depthMode==='native'&&depthSupport&&!!depthUniform.value?1:0;
   right.crossVectors(up,direction).normalize();vertical.crossVectors(direction,right).normalize();
   const texel=2*radius/mapSize;centre.copy(target).lerp(worldCentre,regional);
   // Keep soft filtering in a bounded world-space range rather than a fixed 1-texel blur.
@@ -79,9 +92,9 @@ export function createSolarShadows(THREE,renderer,scene,sun){
   const next=JSON.stringify([frame.minute,centre.x,centre.y,centre.z,radius,tick,mapSize]);
   const refresh=next!==key;
   if(refresh){key=next;draws={};sun.shadow.needsUpdate=true;renderer.shadowMap.needsUpdate=true;generation++;}
-  return {active,reason,refresh,radius,texel,generation,mapSize,regional,filterRadius:sun.shadow.radius,centre:centre.toArray()};
+  return {active,reason,refresh,radius,texel,generation,mapSize,regional,filterRadius:sun.shadow.radius,centre:centre.toArray(),depthMode:nativeUniform.value?'native':'packed',depthSupport};
  }
  function finish(state,submissionMs){if(state.refresh)receipt={generation,draws,submissionMs,radius:state.radius,texel:state.texel,mapSize:state.mapSize,filterRadius:state.filterRadius};return {...state,lastMap:receipt,submissionMs};}
- function restore(){renderer.shadowMap.enabled=false;sun.castShadow=false;sun.target.position.set(0,0,0);key='';}
- return {register,prepare,finish,restore,invalidate:()=>{key=''}};
+ function restore(){nativeUniform.value=0;renderer.shadowMap.enabled=false;sun.castShadow=false;sun.target.position.set(0,0,0);key='';}
+ return {register,prepare,finish,restore,bindMaterial,invalidate:()=>{key=''}};
 }

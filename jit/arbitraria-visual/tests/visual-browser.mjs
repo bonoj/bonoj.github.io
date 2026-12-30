@@ -1,1 +1,1 @@
-import './regional-shadow-probe.mjs';
+import './regional-native-probe.mjs';
