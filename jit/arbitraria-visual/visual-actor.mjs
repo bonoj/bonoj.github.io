@@ -44,7 +44,7 @@ export function createArticulatedActor(T,{coat=0x68523c,skin=0xb29b79,inkStyle=n
  const physical=[];function mesh(parent,geo,mat,position=[0,0,0],lined=false){const m=new T.Mesh(geo,mat);m.position.fromArray(position);m.castShadow=m.receiveShadow=true;parent.add(m);physical.push(m);if(lined&&inkMat){const e=new T.LineSegments(new T.EdgesGeometry(geo,32),inkMat);e.name='polygon-ink';m.add(e);}return m;}
  const pelvis=new T.Group();root.add(pelvis);mesh(pelvis,new T.BoxGeometry(.29,.17,.22),palette.pants,[0,.015,0],true);const torso=new T.Group();torso.position.y=.08;pelvis.add(torso);
  mesh(torso,new T.CylinderGeometry(.19,.135,.38,6,1),palette.coat,[0,.20,0],true);mesh(torso,new T.BoxGeometry(.28,.055,.23),palette.belt,[0,.015,0],true);mesh(torso,new T.CylinderGeometry(.06,.07,.09,7),palette.skin,[0,.405,0]);
- mesh(torso,new T.SphereGeometry(.145,10,6),palette.skin,[0,.555,.015]);mesh(torso,new T.SphereGeometry(.145,10,5,0,2*Math.PI,0,Math.PI*.47),palette.boot,[0,.58,.015]);mesh(torso,new T.BoxGeometry(.12,.055,.065),palette.skin,[0,.535,.14]); // forward face/nose
+ const headPivot=new T.Group();headPivot.position.set(0,.555,.015);torso.add(headPivot);mesh(headPivot,new T.SphereGeometry(.145,10,6),palette.skin,[0,0,0]);mesh(headPivot,new T.SphereGeometry(.145,10,5,0,2*Math.PI,0,Math.PI*.47),palette.boot,[0,.025,0]);mesh(headPivot,new T.BoxGeometry(.12,.055,.065),palette.skin,[0,-.02,.125]); // forward face/nose
  const down=new T.Vector3(0,-1,0),qA=new T.Quaternion(),qB=new T.Quaternion(),qFoot=new T.Quaternion(),basis=new T.Matrix4(),v=new T.Vector3(),vr=new T.Vector3(),vu=new T.Vector3(),vf=new T.Vector3();
  const joints={};function limb(side,kind){const leg=kind==='leg',upper=leg?rig.thigh:rig.upperArm,lower=leg?rig.shin:rig.forearm,base=new T.Group(),hinge=new T.Group(),end=new T.Group();pelvis.add(base);base.add(hinge);hinge.position.y=-upper;hinge.add(end);end.position.y=-lower;
   mesh(base,new T.CylinderGeometry(leg?.078:.065,leg?.068:.049,upper*.98,7),leg?palette.pants:palette.coat,[0,-upper*.5,0],true);
@@ -54,8 +54,8 @@ export function createArticulatedActor(T,{coat=0x68523c,skin=0xb29b79,inkStyle=n
   joints[kind+side]={base,hinge,end};return joints[kind+side];
  }
  limb('left','leg');limb('right','leg');limb('left','arm');const right=limb('right','arm');const lampSocket=new T.Group();lampSocket.position.set(0,-.14,.015);lampSocket.name='actor-right-hand-lantern-socket';right.end.add(lampSocket);
- mesh(right.end,new T.BoxGeometry(.035,.105,.035),palette.boot,[0,-.08,.015]); // grip/handle
+ const lampGrip=mesh(lampSocket,new T.BoxGeometry(.035,.105,.035),palette.boot,[0,.06,0]); // grip/handle
  function applyLimb(j,p,pelvisY){j.base.position.set(p.origin[0],p.origin[1]-pelvisY,p.origin[2]);v.fromArray(sub(p.mid,p.origin)).normalize();qA.setFromUnitVectors(down,v);v.fromArray(sub(p.end,p.mid)).normalize();qB.setFromUnitVectors(down,v);j.base.quaternion.copy(qA);j.hinge.quaternion.copy(qA).invert().multiply(qB);j.end.quaternion.copy(qB).invert();if(p.axes){basis.makeBasis(vr.fromArray(p.axes.right),vu.fromArray(p.axes.up),vf.fromArray(p.axes.forward));qFoot.setFromRotationMatrix(basis);j.end.quaternion.multiply(qFoot);}}
- function applyPose(p){pelvis.position.set(0,p.pelvisY,0);for(const side of ['left','right']){applyLimb(joints['leg'+side],p.legs[side],p.pelvisY);applyLimb(joints['arm'+side],p.arms[side],p.pelvisY);}root.updateMatrixWorld(true);return p;}
- return {root,pelvis,joints,lampSocket,physical,applyPose,rig};
+ function applyPose(p){pelvis.position.set(0,p.pelvisY,0);headPivot.rotation.set(p.action?.head.pitch??0,p.action?.head.yaw??0,0,'YXZ');for(const side of ['left','right']){applyLimb(joints['leg'+side],p.legs[side],p.pelvisY);applyLimb(joints['arm'+side],p.arms[side],p.pelvisY);}root.updateMatrixWorld(true);return p;}
+ return {root,pelvis,joints,lampSocket,lampGrip,headPivot,physical,applyPose,rig};
 }

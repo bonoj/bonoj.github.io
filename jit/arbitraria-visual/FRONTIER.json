@@ -3,12 +3,22 @@
   "track": "arbitraria-visual",
   "sequence": 18,
   "milestone": "ACT03",
-  "status": "ready",
+  "status": "qualifying",
   "question": "Can an actor express semantic actions and attach held objects without encoding gameplay meaning in its renderer?",
   "compare": "ACT02 actual-route terrain gait and attached lights vs semantic action/attachment recipes, deterministic state transitions and actual grounded idle/locomotion; preserve real-world authority.",
   "next": "Execute ACT03 in ACTORS.md: semantic action/attachment machinery; deterministic action timing and socket contracts, preserve ACT02 grounded gait and native light coupling; use actual world witnesses, distinguish visual projection from canonical simulation. Do not invent canonical jobs or production, no private compute. Follow ACT04 only after next human advancement.",
   "privateCompute": false,
-  "inFlight": null,
+  "inFlight": {
+    "id": "ACT03",
+    "attempt": 1,
+    "request": {
+      "schema": 1,
+      "id": "ACT03",
+      "attempt": 1,
+      "role": "actor-action-qualification",
+      "check": "Pure deterministic action state and grip/target contracts; actual admitted route look, reach, lift/set-down, haul, tool contact and night, same lantern/socket/light and no canonical changes; preserve ACT02 and ACT01 pose/route/grounding, V06/L03b/L01e real tree shadow."
+    }
+  },
   "evidence": "evidence/ACT02.json",
   "program": "PROGRAM.md",
   "last": {
@@ -113,7 +123,7 @@
   "actorProgram": "ACTORS.md",
   "actorTrack": {
     "id": "ACT",
-    "status": "ACT02 verified live; ACT03 ready",
+    "status": "ACT03 implementation qualifying",
     "frontier": "ACT03",
     "runtimeChanges": true,
     "canonicalAuthority": false,
@@ -153,6 +163,11 @@
   "humanVisualObservationACT01": {
     "date": "2026-12-30",
     "observed": "Haha. Excellent foundation! Onwards!",
+    "status": "favorable, advancement authorized"
+  },
+  "humanVisualObservationACT02": {
+    "date": "2026-12-30",
+    "observed": "Love it. Onwards!",
     "status": "favorable, advancement authorized"
   }
 }
