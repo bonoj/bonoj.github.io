@@ -61,6 +61,9 @@ jobs:
             node jit/arbitraria-visual/tests/visual-actor.mjs
             node jit/arbitraria-visual/tests/visual-browser.mjs
             node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
+          elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="actor-cohort-final-observation"?0:1)'; then
+            node jit/arbitraria-visual/tests/actor-cohort.mjs
+            node jit/arbitraria-visual/tests/visual-cohort.mjs
           elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="actor-cohort-native"?0:1)'; then
             node jit/arbitraria-visual/tests/actor-cohort.mjs
             node jit/arbitraria-visual/tests/visual-cohort-native.mjs

@@ -10,14 +10,14 @@
   "privateCompute": false,
   "inFlight": {
     "id": "ACT05",
-    "phase": "batched comparison",
-    "attempt": 2,
+    "phase": "camera and local tile final observation",
+    "attempt": 3,
     "request": {
       "schema": 1,
       "id": "ACT05",
-      "attempt": 2,
-      "role": "actor-cohort-qualification",
-      "check": "Native measurement run 52806214053 admitted 37 at requested 48, 1824 color / 1263 sun submissions; local control was out of range. Compare exact native geometry/ink/pose against 24m spatial InstancedMesh and merged native line batches, fix local fixture proximity, actual depth/shared volume and history gates, all previous actor/lighting regressions."
+      "attempt": 3,
+      "role": "actor-cohort-final-observation",
+      "check": "Full regression 52807019852 passed, identical actor geometry/poses and 2160→224 color / 1263→218 solar draws. Actual camera witness was tree-obscured; remedy with real ray visibility and 12m tiles when native point shadows active (24m had 144392 vs 32420 local triangles). Repeat actual cohort native/batch, sunlight/AO/volume/night/canonical gates."
     }
   },
   "evidence": "evidence/ACT04.json",
