@@ -30,7 +30,7 @@ function poseFor(config,kind,cycle,elevation,phase=.5){
  const hand=localToWorld(pose.arms.left.end,ground.root,ground.heading);return {root:ground.root,heading:ground.heading,grounding:footContactReceipt(ground,elevation),target:config.targets[kind],localTarget:target,hand,reachError:gap(hand,config.targets[kind]),action,pose};
 }
 export function validateOperatorAction(config,proposal,elevation=flatGround){
- require(proposal&&typeof proposal.id==='string'&&Number.isFinite(proposal.at)&&proposal.at>=0&&['admit','unload'].includes(proposal.kind),'operator-proposal','valid action id/time/name required');
+ require(proposal&&typeof proposal.id==='string'&&Number.isFinite(proposal.at)&&proposal.at>=0&&['admit','unload','repair'].includes(proposal.kind)&&Array.isArray(config.targets[proposal.kind]),'operator-proposal','valid action id/time/name required');
  const visible=proposal.present===true,cycle=proposal.cycle??config.stationCycle,permitted=Array.isArray(proposal.permits)&&proposal.permits.includes(proposal.kind),identity=proposal.actorId===config.id,routeOK=proposal.routeId===config.admittedRoute;
  let pose=null,reason='authorized reach';if(visible&&Number.isFinite(cycle)&&cycle>=0&&cycle<=2)pose=poseFor(config,proposal.kind,cycle,elevation);
  if(!identity)reason='wrong host identity';else if(!visible)reason='operator absent';else if(!routeOK||!pose)reason='route not admitted';else if(!permitted)reason='permission denied';else if(pose.reachError>.01)reason='out of reach';else if(Math.max(pose.grounding.left.error,pose.grounding.right.error)>.01)reason='unsupported footing';
