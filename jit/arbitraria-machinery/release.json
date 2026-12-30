@@ -1,16 +1,17 @@
 {
   "schema": 1,
-  "id": "MCH02",
+  "id": "MCH03",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "fd93179d9d095ce7d85d81fab52aa3f28263be80",
+  "sourceCommit": "afe7175b357dbaa203a0804c83555562cd6283a2",
   "files": {
-    "index.html": "8ab8c0f4cbd0f760eca185f92b838b889b420f9a",
+    "index.html": "03b8dd66a5b612096c67ac9e8ae05f9a1d02f67c",
     "linkage-view.mjs": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
     "linkage.mjs": "110fce01c984d2039da432013c031da7c8d43f0d",
-    "main.mjs": "f269dfcd1c19bad186f4a2a1a460cc8e1adacdf5",
-    "mechanism.mjs": "0e8719af52b275b3a1da4067bd6f33d77912dc3c",
+    "main.mjs": "06ed36ff883b1c13ac1f0757001ca456ea43ad4b",
+    "mechanism.mjs": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+    "power.mjs": "18c4d15cad753ae9a5dc44d526ef7eb524a0708b",
     "projection.mjs": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
-    "README.md": "c04dd212e91c6812a1b6086b7707f751fb81d333"
+    "README.md": "059c4be15b992576a37c315ae2eee1e993978ee8"
   },
   "donors": {
     "jit/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
@@ -18,427 +19,364 @@
   },
   "qualification": {
     "status": "passed",
-    "workflow": 52823456241,
-    "qualifiedSource": "fd93179d9d095ce7d85d81fab52aa3f28263be80",
-    "priorRelease": "dc1dc2b2781377841b559e5d05e97b9692d4debb",
+    "workflow": 52825432460,
+    "qualifiedSource": "afe7175b357dbaa203a0804c83555562cd6283a2",
+    "priorRelease": "5b219a4b2f24c93b524c17f9d8f529080974719d",
     "native": {
       "status": "passed",
-      "samples": 1206,
-      "compounds": [
-        {
-          "coupled": true,
-          "output": 9,
-          "intermediate": -18,
-          "components": 16,
-          "relations": 15,
-          "axial": [
-            {
-              "kind": "unmeshed-clearance",
-              "ids": [
-                "wheel-a",
-                "wheel-c"
-              ],
-              "axial": 0.76,
-              "radial": 0.5208000000000003
-            },
-            {
-              "kind": "unmeshed-clearance",
-              "ids": [
-                "wheel-a",
-                "wheel-d"
-              ],
-              "axial": 0.76,
-              "radial": 1.9608000000000005
-            },
-            {
-              "kind": "unmeshed-clearance",
-              "ids": [
-                "wheel-b",
-                "wheel-c"
-              ],
-              "axial": 0.76,
-              "radial": -2.3592
-            },
-            {
-              "kind": "unmeshed-clearance",
-              "ids": [
-                "wheel-b",
-                "wheel-d"
-              ],
-              "axial": 0.76,
-              "radial": -0.9191999999999996
-            }
-          ]
-        },
-        {
-          "coupled": false,
-          "output": 0,
-          "intermediate": 0,
-          "components": 16,
-          "relations": 15,
-          "axial": [
-            {
-              "kind": "unmeshed-clearance",
-              "ids": [
-                "wheel-a",
-                "wheel-c"
-              ],
-              "axial": 0.76,
-              "radial": 0.5208000000000003
-            },
-            {
-              "kind": "unmeshed-clearance",
-              "ids": [
-                "wheel-a",
-                "wheel-d"
-              ],
-              "axial": 0.76,
-              "radial": 1.9608000000000005
-            },
-            {
-              "kind": "unmeshed-clearance",
-              "ids": [
-                "wheel-b",
-                "wheel-c"
-              ],
-              "axial": 0.76,
-              "radial": -2.3592
-            },
-            {
-              "kind": "unmeshed-clearance",
-              "ids": [
-                "wheel-b",
-                "wheel-d"
-              ],
-              "axial": 0.76,
-              "radial": -0.9191999999999996
-            }
-          ]
-        }
-      ],
-      "clearances": [
-        {
-          "edge": "mesh-ab",
-          "samples": 41,
-          "min": 0.007104783118143082,
-          "max": 0.007434078395429369,
-          "crossings": 0
-        },
-        {
-          "edge": "mesh-cd",
-          "samples": 41,
-          "min": 0.007104782999501333,
-          "max": 0.0074340780521926254,
-          "crossings": 0
-        }
-      ],
-      "maxRod": 8.881784197001252e-16,
-      "maxGuide": 0,
-      "maxVelocity": 1.2103607005542472e-10,
+      "sampled": 1256,
+      "maxBalance": 0,
+      "maxPose": 8.881784197001252e-16,
+      "maxPartition": 1.4210854715202004e-14,
       "rows": [
         {
+          "mode": "direct",
+          "ratio": 1,
+          "efficiency": 0.9801,
+          "rpm": 36,
+          "work3": 56.548667764616276,
+          "draw3": 65.19683477667205,
+          "loss3": 8.648167012055772,
+          "depletion": 8.282610679640177,
+          "final": {
+            "initialJ": 180,
+            "remainingJ": 0,
+            "drawJ": 180,
+            "workJ": 156.12353318221164,
+            "lossJ": 23.876466817788355,
+            "idleLossJ": 20.706526699100444,
+            "transmissionLossJ": 3.169940118687891,
+            "lossResidualJ": 2.042810365310288e-14,
+            "balanceErrorJ": 0
+          }
+        },
+        {
+          "mode": "reduce",
+          "ratio": -0.5,
+          "efficiency": 0.9029602493999999,
+          "rpm": -18,
+          "work3": 28.274333882308138,
+          "draw3": 38.81293310098192,
+          "loss3": 10.538599218673784,
+          "depletion": 13.912888227103322,
+          "final": {
+            "initialJ": 180,
+            "remainingJ": 0,
+            "drawJ": 180,
+            "workJ": 131.12588233345116,
+            "lossJ": 48.87411766654884,
+            "idleLossJ": 34.7822205677583,
+            "transmissionLossJ": 14.09189709879058,
+            "lossResidualJ": -4.085620730620576e-14,
+            "balanceErrorJ": 0
+          }
+        },
+        {
+          "mode": "increase",
+          "ratio": -2,
+          "efficiency": 0.9029602493999999,
+          "rpm": -72,
+          "work3": 113.09733552923255,
+          "draw3": 132.75173240392763,
+          "loss3": 19.65439687469508,
+          "depletion": 4.067743525613104,
+          "final": {
+            "initialJ": 180,
+            "remainingJ": 0,
+            "drawJ": 180,
+            "workJ": 153.35031812104287,
+            "lossJ": 26.649681878957125,
+            "idleLossJ": 10.16935881403276,
+            "transmissionLossJ": 16.480323064924388,
+            "lossResidualJ": -2.4868995751603507e-14,
+            "balanceErrorJ": 0
+          }
+        },
+        {
+          "mode": "compound",
+          "ratio": 0.25,
+          "efficiency": 0.8318918600107235,
+          "rpm": 9,
+          "work3": 14.137166941154069,
+          "draw3": 24.493995999638514,
+          "loss3": 10.356829058484445,
+          "depletion": 22.046219000279482,
+          "final": {
+            "initialJ": 180,
+            "remainingJ": 0,
+            "drawJ": 180,
+            "workJ": 103.8903594760646,
+            "lossJ": 76.1096405239354,
+            "idleLossJ": 55.1155475006987,
+            "transmissionLossJ": 20.99409302323669,
+            "lossResidualJ": 3.552713678800501e-15,
+            "balanceErrorJ": 0
+          }
+        },
+        {
           "mode": "crank",
           "radius": 0.28,
-          "outputRPM": -18,
           "period": 3.3333333333333335,
-          "stroke": 0.5599999999999998,
-          "range": [
-            -0.27999672745064563,
-            0.27999559620791326
-          ],
-          "left": 2.7,
-          "right": 3.26,
-          "guideMargin": 0.13999999999999999,
-          "negative": {
-            "rod": "rod-reach",
-            "axis": "linkage-port",
-            "missing": "linkage-relations",
-            "offset": "linkage-schema",
-            "frame": "rod-frame"
-          },
-          "held": true,
-          "disconnected": true
+          "cycleWork": 39.2,
+          "cycleDraw": 51.74609710233392,
+          "efficiency": 0.9029602493999999,
+          "boundPower": 24.481838690312888
         },
         {
           "mode": "crank",
           "radius": 0.45,
-          "outputRPM": -18,
           "period": 3.3333333333333335,
-          "stroke": 0.9000000000000001,
-          "range": [
-            -0.4499952924597306,
-            0.4499923705629536
-          ],
-          "left": 2.5300000000000002,
-          "right": 3.43,
-          "guideMargin": 0.1400000000000001,
-          "negative": {
-            "rod": "rod-reach",
-            "axis": "linkage-port",
-            "missing": "linkage-relations",
-            "offset": "linkage-schema",
-            "frame": "rod-frame"
-          },
-          "held": true,
-          "disconnected": true
+          "cycleWork": 63,
+          "cycleDraw": 78.10384653351275,
+          "efficiency": 0.9029602493999999,
+          "boundPower": 39.386117626738624
         },
         {
           "mode": "crank",
           "radius": 0.62,
-          "outputRPM": -18,
           "period": 3.3333333333333335,
-          "stroke": 1.2400000000000002,
-          "range": [
-            -0.6199942744712046,
-            0.6199887279156049
-          ],
-          "left": 2.36,
-          "right": 3.6,
-          "guideMargin": 0.13999999999999987,
-          "negative": {
-            "rod": "rod-reach",
-            "axis": "linkage-port",
-            "missing": "linkage-relations",
-            "offset": "linkage-schema",
-            "frame": "rod-frame"
-          },
-          "held": true,
-          "disconnected": true
+          "cycleWork": 86.8,
+          "cycleDraw": 104.4615959646917,
+          "efficiency": 0.9029602493999999,
+          "boundPower": 55.618330650582465
         },
         {
           "mode": "compound-crank",
           "radius": 0.28,
-          "outputRPM": 9,
           "period": 6.666666666666667,
-          "stroke": 0.5599999999999998,
-          "range": [
-            -0.2799991818619707,
-            0.2799988990493807
-          ],
-          "left": 3.7800000000000002,
-          "right": 4.34,
-          "guideMargin": 0.13999999999999999,
-          "negative": {
-            "rod": "rod-reach",
-            "axis": "linkage-port",
-            "missing": "linkage-relations",
-            "offset": "linkage-schema",
-            "frame": "rod-frame"
-          },
-          "held": true,
-          "disconnected": true
+          "cycleWork": 39.2,
+          "cycleDraw": 63.78817594492148,
+          "efficiency": 0.8318918600107235,
+          "boundPower": 14.429871838041326
         },
         {
           "mode": "compound-crank",
           "radius": 0.45,
-          "outputRPM": 9,
           "period": 6.666666666666667,
-          "stroke": 0.9000000000000001,
-          "range": [
-            -0.4499988231146883,
-            0.4499980926356981
-          ],
-          "left": 3.6100000000000003,
-          "right": 4.51,
-          "guideMargin": 0.1400000000000001,
-          "negative": {
-            "rod": "rod-reach",
-            "axis": "linkage-port",
-            "missing": "linkage-relations",
-            "offset": "linkage-schema",
-            "frame": "rod-frame"
-          },
-          "held": true,
-          "disconnected": true
+          "cycleWork": 63,
+          "cycleDraw": 92.39766372100485,
+          "efficiency": 0.8318918600107235,
+          "boundPower": 22.518646396665247
         },
         {
           "mode": "compound-crank",
           "radius": 0.62,
-          "outputRPM": 9,
           "period": 6.666666666666667,
-          "stroke": 1.2400000000000002,
-          "range": [
-            -0.619998568618533,
-            0.6199971819708883
-          ],
-          "left": 3.44,
-          "right": 4.68,
-          "guideMargin": 0.13999999999999987,
-          "negative": {
-            "rod": "rod-reach",
-            "axis": "linkage-port",
-            "missing": "linkage-relations",
-            "offset": "linkage-schema",
-            "frame": "rod-frame"
-          },
-          "held": true,
-          "disconnected": true
+          "cycleWork": 86.8,
+          "cycleDraw": 121.0071514970881,
+          "efficiency": 0.8318918600107235,
+          "boundPower": 31.328110598018906
         }
       ],
-      "unsupportedGuide": "rejected",
-      "authority": "kinematic only; no power or work"
+      "torqueComparator": {
+        "direct": "torque-limit",
+        "compound": "driving",
+        "compoundRPM": 9,
+        "work": 22.61946710584651
+      },
+      "powerBound": "power-limit",
+      "noLoad": {
+        "initialJ": 180,
+        "remainingJ": 170,
+        "drawJ": 10,
+        "workJ": 0,
+        "lossJ": 10,
+        "idleLossJ": 10,
+        "transmissionLossJ": 0,
+        "lossResidualJ": 0,
+        "balanceErrorJ": 0
+      },
+      "disconnected": {
+        "reason": "driver-only: disconnected",
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 170,
+          "drawJ": 10,
+          "workJ": 0,
+          "lossJ": 10,
+          "idleLossJ": 10,
+          "transmissionLossJ": 0,
+          "lossResidualJ": 0,
+          "balanceErrorJ": 0
+        },
+        "driverRPM": 36,
+        "outputRPM": 0
+      },
+      "jam": {
+        "reason": "jammed",
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 169.28698192820838,
+          "drawJ": 10.713018071791623,
+          "workJ": 6.832342880044409,
+          "lossJ": 3.8806751917472146,
+          "idleLossJ": 2.5,
+          "transmissionLossJ": 1.3806751917472015,
+          "lossResidualJ": 1.3100631690576847e-14,
+          "balanceErrorJ": 0
+        },
+        "held": {
+          "initialJ": 180,
+          "remainingJ": 169.28698192820838,
+          "drawJ": 10.713018071791623,
+          "workJ": 6.832342880044409,
+          "lossJ": 3.8806751917472146,
+          "idleLossJ": 2.5,
+          "transmissionLossJ": 1.3806751917472015,
+          "lossResidualJ": 1.3100631690576847e-14,
+          "balanceErrorJ": 0
+        },
+        "resumed": {
+          "initialJ": 180,
+          "remainingJ": 159.28346148281503,
+          "drawJ": 20.716538517184972,
+          "workJ": 14.114325285004572,
+          "lossJ": 6.6022132321804,
+          "idleLossJ": 3.75,
+          "transmissionLossJ": 2.852213232180379,
+          "lossResidualJ": 2.1316282072803006e-14,
+          "balanceErrorJ": 0
+        },
+        "reverseRPM": -9,
+        "off": "off"
+      },
+      "depleted": {
+        "reason": "depleted",
+        "time": 1.3207404158784755,
+        "energy": {
+          "initialJ": 17,
+          "remainingJ": 0,
+          "drawJ": 17,
+          "workJ": 11.395378617291085,
+          "lossJ": 5.604621382708915,
+          "idleLossJ": 3.3018510396961886,
+          "transmissionLossJ": 2.3027703430127127,
+          "lossResidualJ": 1.3766765505351941e-14,
+          "balanceErrorJ": 0
+        },
+        "angle": 4.979074065387536
+      },
+      "negative": [
+        "linear without linkage",
+        "negative reserve",
+        "zero reserve"
+      ],
+      "idealPreserved": true
     },
     "browser": {
       "status": "passed",
       "live": false,
-      "url": "http://127.0.0.1:36459/jit/arbitraria-machinery/?layout=compound-crank",
+      "url": "http://127.0.0.1:34779/jit/arbitraria-machinery/?layout=compound-crank&power=finite",
       "canvas": {
         "width": 430,
         "height": 452,
-        "colorBins": 315
+        "colorBins": 309
       },
-      "compound": {
-        "rpm": 9,
-        "intermediate": -18,
-        "gears": [
-          {
-            "id": "mesh-ab",
-            "a": "wheel-a",
-            "b": "wheel-b",
-            "ratio": -0.5,
-            "offset": -0.13089969389957448,
-            "contactAngle": 0,
-            "pitchDistance": 2.16,
-            "teeth": [
-              12,
-              24
-            ]
-          },
-          {
-            "id": "mesh-cd",
-            "a": "wheel-c",
-            "b": "wheel-d",
-            "ratio": -0.5,
-            "offset": -0.13089969389957448,
-            "contactAngle": 0,
-            "pitchDistance": 2.16,
-            "teeth": [
-              12,
-              24
-            ]
-          }
-        ],
-        "axial": [
-          {
-            "kind": "unmeshed-clearance",
-            "ids": [
-              "wheel-a",
-              "wheel-c"
-            ],
-            "axial": 0.76,
-            "radial": 0.5208000000000003
-          },
-          {
-            "kind": "unmeshed-clearance",
-            "ids": [
-              "wheel-a",
-              "wheel-d"
-            ],
-            "axial": 0.76,
-            "radial": 1.9608000000000005
-          },
-          {
-            "kind": "unmeshed-clearance",
-            "ids": [
-              "wheel-b",
-              "wheel-c"
-            ],
-            "axial": 0.76,
-            "radial": -2.3592
-          },
-          {
-            "kind": "unmeshed-clearance",
-            "ids": [
-              "wheel-b",
-              "wheel-d"
-            ],
-            "axial": 0.76,
-            "radial": -0.9191999999999996
-          }
-        ]
-      },
-      "link": {
-        "mode": "compound-crank",
-        "stroke": 0.9,
-        "rodLength": 1.9,
-        "actual": {
-          "head": [
-            2.2593138457596758,
-            2.6689040442288308,
-            2.15
-          ],
-          "tail": [
-            4.107925010921127,
-            2.23,
-            2.15
-          ],
-          "carriage": [
-            4.107925010921126,
-            2.23,
-            2.15
-          ],
-          "guide": [
-            4.0600000000000005,
-            2.23,
-            2.15
-          ],
-          "rodLength": 1.9000000000000001,
-          "coincidentError": 8.881784197001252e-16,
-          "guideError": 0,
-          "parts": 16,
-          "ink": {
-            "style": {
-              "day": "#493b35",
-              "night": "#14182a",
-              "surfaceOpacity": 0.4,
-              "stockOpacity": 0.65,
-              "stockInitial": "#51483d",
-              "visibleNames": [
-                "polygon-ink",
-                "vegetation-ink"
-              ]
-            },
-            "registered": 1,
-            "night": 0
-          }
+      "finite": {
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 149.2220741166822,
+          "drawJ": 30.777925883317806,
+          "workJ": 21.444446710291817,
+          "lossJ": 9.333479173025989,
+          "idleLossJ": 5,
+          "transmissionLossJ": 4.333479173025982,
+          "lossResidualJ": 7.105427357601002e-15,
+          "balanceErrorJ": 0
         },
-        "crank": [
-          2.2593138457596753,
-          2.6689040442288308,
-          2.15
-        ],
-        "maxError": 8.881784197001252e-16,
-        "radii": [
-          1.24,
-          0.56
-        ],
-        "held": true,
-        "disconnected": true,
-        "reversal": [
-          -0.3763001675192377,
-          0.3763001675192377
-        ]
+        "ratio": 0.25,
+        "efficiency": 0.8318918600107235,
+        "instant": {
+          "outputPowerW": 13.525503649147405,
+          "outputTorqueNm": 14.351005090461854,
+          "reflectedTorqueNm": 4.312761604097456,
+          "sourcePowerW": 18.758728206540038,
+          "loadVelocity": -0.3864429614042116,
+          "boundPowerW": 22.518646396665247,
+          "boundTorqueNm": 5.310110880063388
+        },
+        "terminalRPM": 9,
+        "linkError": 4.440892098500626e-16,
+        "meter": {
+          "value": 149.2220741166822,
+          "max": 180
+        }
       },
-      "movement": {
-        "changed": 33883,
-        "mean": 5.805210262742677
+      "depletion": {
+        "time": 1.9588708692777184,
+        "phase": 7.384769198704719,
+        "energy": {
+          "initialJ": 30,
+          "remainingJ": 0,
+          "drawJ": 30,
+          "workJ": 20.882833972911047,
+          "lossJ": 9.117166027088953,
+          "idleLossJ": 4.8971771731942955,
+          "transmissionLossJ": 4.219988853894658,
+          "lossResidualJ": -8.881784197001252e-16,
+          "balanceErrorJ": 0
+        },
+        "held": true
+      },
+      "jam": {
+        "reason": "jammed",
+        "held": {
+          "initialJ": 180,
+          "remainingJ": 169.28698192820838,
+          "drawJ": 10.713018071791623,
+          "workJ": 6.832342880044409,
+          "lossJ": 3.8806751917472146,
+          "idleLossJ": 2.5,
+          "transmissionLossJ": 1.3806751917472015,
+          "lossResidualJ": 1.3100631690576847e-14,
+          "balanceErrorJ": 0
+        },
+        "resumed": {
+          "initialJ": 180,
+          "remainingJ": 149.2220741166822,
+          "drawJ": 30.777925883317806,
+          "workJ": 21.444446710291817,
+          "lossJ": 9.333479173025989,
+          "idleLossJ": 5,
+          "transmissionLossJ": 4.333479173025982,
+          "lossResidualJ": 7.105427357601002e-15,
+          "balanceErrorJ": 0
+        },
+        "off": "off"
+      },
+      "comparators": {
+        "powerLimit": "power-limit",
+        "torqueLimit": "torque-limit",
+        "compoundRPM": 9,
+        "noLoad": {
+          "initialJ": 180,
+          "remainingJ": 175,
+          "drawJ": 5,
+          "workJ": 0,
+          "lossJ": 5,
+          "idleLossJ": 5,
+          "transmissionLossJ": 0,
+          "lossResidualJ": 0,
+          "balanceErrorJ": 0
+        },
+        "disconnected": {
+          "initialJ": 180,
+          "remainingJ": 175,
+          "drawJ": 5,
+          "workJ": 0,
+          "lossJ": 5,
+          "idleLossJ": 5,
+          "transmissionLossJ": 0,
+          "lossResidualJ": 0,
+          "balanceErrorJ": 0
+        }
+      },
+      "motion": {
+        "changed": 31120,
+        "mean": 5.170026411470124
       },
       "restoreSHA256": "7e18bd810fcc30d84686e1355641c8e235a6fc1301bf12f43ca108bdaca98f40",
-      "rejection": {
-        "accepted": false,
-        "error": {
-          "code": "rod-reach",
-          "detail": "rod must exceed crank radius with clearance"
-        },
-        "before": "8c289414",
-        "after": "8c289414",
-        "unchanged": true,
-        "assembly": "8baaff19",
-        "linkage": "988f3f70"
-      },
-      "draws": 251,
-      "triangles": 22000,
-      "authority": "kinematic-only; no energy or work"
+      "authority": "bounded quasi-static; finite source and work, no production or canonical world"
     },
     "mch01": {
       "native": {
@@ -488,7 +426,168 @@
         "restoredSHA256": "5ca5c84e7972958f22021fc3097a09a400072717f1ba82951a7b62ea127471bc"
       }
     },
-    "inspection": "Actual overview and close linkage images reviewed internally; both compound gear planes, shared shaft, crank and rod joints and guide carriage visible and matches native receipt. No new observed artifact; no device FPS or calibrated contact-force claim.",
+    "mch02": {
+      "native": {
+        "status": "passed",
+        "samples": 1206,
+        "maxRod": 8.881784197001252e-16,
+        "maxGuide": 0,
+        "maxVelocity": 1.2103607005542472e-10,
+        "clearance": [
+          {
+            "edge": "mesh-ab",
+            "samples": 41,
+            "min": 0.007104783118143082,
+            "max": 0.007434078395429369,
+            "crossings": 0
+          },
+          {
+            "edge": "mesh-cd",
+            "samples": 41,
+            "min": 0.007104782999501333,
+            "max": 0.0074340780521926254,
+            "crossings": 0
+          }
+        ]
+      },
+      "browser": {
+        "status": "passed",
+        "compound": {
+          "rpm": 9,
+          "intermediate": -18,
+          "gears": [
+            {
+              "id": "mesh-ab",
+              "a": "wheel-a",
+              "b": "wheel-b",
+              "ratio": -0.5,
+              "offset": -0.13089969389957448,
+              "contactAngle": 0,
+              "pitchDistance": 2.16,
+              "teeth": [
+                12,
+                24
+              ]
+            },
+            {
+              "id": "mesh-cd",
+              "a": "wheel-c",
+              "b": "wheel-d",
+              "ratio": -0.5,
+              "offset": -0.13089969389957448,
+              "contactAngle": 0,
+              "pitchDistance": 2.16,
+              "teeth": [
+                12,
+                24
+              ]
+            }
+          ],
+          "axial": [
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-a",
+                "wheel-c"
+              ],
+              "axial": 0.76,
+              "radial": 0.5208000000000003
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-a",
+                "wheel-d"
+              ],
+              "axial": 0.76,
+              "radial": 1.9608000000000005
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-b",
+                "wheel-c"
+              ],
+              "axial": 0.76,
+              "radial": -2.3592
+            },
+            {
+              "kind": "unmeshed-clearance",
+              "ids": [
+                "wheel-b",
+                "wheel-d"
+              ],
+              "axial": 0.76,
+              "radial": -0.9191999999999996
+            }
+          ]
+        },
+        "link": {
+          "mode": "compound-crank",
+          "stroke": 0.9,
+          "rodLength": 1.9,
+          "actual": {
+            "head": [
+              2.2593138457596758,
+              2.6689040442288308,
+              2.15
+            ],
+            "tail": [
+              4.107925010921127,
+              2.23,
+              2.15
+            ],
+            "carriage": [
+              4.107925010921126,
+              2.23,
+              2.15
+            ],
+            "guide": [
+              4.0600000000000005,
+              2.23,
+              2.15
+            ],
+            "rodLength": 1.9000000000000001,
+            "coincidentError": 8.881784197001252e-16,
+            "guideError": 0,
+            "parts": 16,
+            "ink": {
+              "style": {
+                "day": "#493b35",
+                "night": "#14182a",
+                "surfaceOpacity": 0.4,
+                "stockOpacity": 0.65,
+                "stockInitial": "#51483d",
+                "visibleNames": [
+                  "polygon-ink",
+                  "vegetation-ink"
+                ]
+              },
+              "registered": 1,
+              "night": 0
+            }
+          },
+          "crank": [
+            2.2593138457596753,
+            2.6689040442288308,
+            2.15
+          ],
+          "maxError": 8.881784197001252e-16,
+          "radii": [
+            1.24,
+            0.56
+          ],
+          "held": true,
+          "disconnected": true,
+          "reversal": [
+            -0.3763001675192377,
+            0.3763001675192377
+          ]
+        },
+        "restoredSHA256": "7e18bd810fcc30d84686e1355641c8e235a6fc1301bf12f43ca108bdaca98f40"
+      }
+    },
+    "inspection": "Actual 430px overview and linkage close native canvas inspected internally; body, crank and guide coexist in original visual posture. Finite ledger and real browser controls, sprite-free rendered motion/stoppage and meter numeric receipts passed. No handset FPS or calibrated real-world model.",
     "privateCompute": 0
   },
   "humanVisualAcceptance": "pending",
