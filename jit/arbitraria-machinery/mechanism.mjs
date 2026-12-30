@@ -116,7 +116,7 @@ export function evaluate(assembly,{time=0,commands={driver:[{at:0,rpm:36,on:true
 export function gearOutline(g,{baseline=false}={}){
  const points=[],period=TAU/g.teeth,rb=g.pitchRadius*Math.cos(Math.PI/9),inv=a=>Math.tan(a)-a;
  const half=r=>period*.24+inv(Math.PI/9)-inv(Math.acos(Math.min(1,rb/r)));
- function append(angle,r){const p=[Math.cos(angle)*r,Math.sin(angle)*r];if(!points.length||Math.hypot(p[0]-points.at(-1)[0],p[1]-points.at(-1)[1])>1e-10)points.push(p);}
+ function append(angle,r){const p=[Math.cos(angle)*r,Math.sin(angle)*r].map(v=>Math.round(v*1e9)/1e9||0);if(!points.length||Math.hypot(p[0]-points.at(-1)[0],p[1]-points.at(-1)[1])>1e-10)points.push(p);}
  for(let i=0;i<g.teeth;i++){const a=i*period;if(baseline){for(const [v,r] of [[-.5,g.rootRadius],[-.31,g.rootRadius],[-.20,g.tipRadius],[.20,g.tipRadius],[.31,g.rootRadius],[.5,g.rootRadius]])append(a+v*period,r);continue;}
   const lo=Math.max(g.rootRadius,rb),h=half(lo);append(a-.5*period,g.rootRadius);append(a-h,g.rootRadius);
   for(let j=0;j<=8;j++){const r=lo+(g.tipRadius-lo)*j/8;append(a-half(r),r);}for(let j=8;j>=0;j--){const r=lo+(g.tipRadius-lo)*j/8;append(a+half(r),r);}
