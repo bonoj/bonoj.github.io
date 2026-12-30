@@ -1,29 +1,23 @@
 {
   "schema": 1,
   "track": "arbitraria-visual",
-  "sequence": 9,
-  "milestone": "L03",
-  "status": "qualified-await-live",
-  "question": "Can a generic ambient/atmospheric contribution improve illumination without recreating shadow authorship, double-darkening or damaging the proven object-only/native lighting?",
-  "compare": "Same frozen world, stock L01d object shadow map and L02 route fixtures; compare no ambient contact, existing optional V06, and actual generic AO only when justified; inspect real near, grove, settlement, mobile, horizon and night with local lights.",
-  "next": "Execute LIGHTING.md L03. Evaluate and implement a discriminating generic ambient contact or atmospheric lighting comparison using pinned r160 stock object shadows and independently moving emitters. Compare no AO/V06/native GTAO/SSAO or supported extension based on real need, avoid double darkening and halos. Consider shadow-driven shafts later; no premature fidelity cuts. If point shadow interaction cost becomes material, deterministic spatial batching of existing vegetation is the measured optimization target. GEO-LIGHT-01 remains deferred.",
+  "sequence": 10,
+  "milestone": "L03b",
+  "status": "ready",
+  "question": "Can actual illumination-aware atmospheric effects improve the world without replacing the existing gentle aerial palette or inventing authored shafts?",
+  "compare": "Current L01d/L02 object lighting and L03a ambient contact; same camera/weather/solar and route with atmospheric mode off/on. Prefer actual geometry shadow-driven scattering or sky solar direction. No compulsory effect.",
+  "next": "Execute L03b atmospheric extension only where meaningful: select from pinned native Sky or version-compatible shadow-driven volumetric model using actual light direction/occlusion and weather; compare reversible mode against existing aerial and weather. Preserve L01d stock shadows, L02 point lights, L03a ambient-only direct negative control; no external dependency until source compatibility tested; no authored shafts, no terrain casting, GEO-LIGHT-01 remains deferred. L04 integration/performance after atmospheric proof.",
   "privateCompute": false,
-  "inFlight": {
-    "id": "L03a",
-    "source": "78b576b795490165ff3fbedfc79bb3ebbdda3594",
-    "workflow": 52756935461,
-    "expectedMaster": "925dab491dccd6274f1a2aa5c7b99536156d85f1",
-    "candidate": "7a239467514d4f2c908306c5b1e31ef03557e67d"
-  },
+  "inFlight": null,
   "evidence": "evidence/L03a.json",
   "program": "PROGRAM.md",
   "last": {
-    "id": "L02",
-    "source": "5544f7ff45b5f66a96a835dfa235e6b97db49455",
-    "live": "925dab491dccd6274f1a2aa5c7b99536156d85f1",
-    "workflow": 52753862217,
-    "observer": 52754449574,
-    "evidence": "evidence/L02.json"
+    "id": "L03a",
+    "source": "78b576b795490165ff3fbedfc79bb3ebbdda3594",
+    "live": "7a239467514d4f2c908306c5b1e31ef03557e67d",
+    "workflow": 52756935461,
+    "observer": 52757521494,
+    "evidence": "evidence/L03a.json"
   },
   "humanVisualObservation": {
     "date": "2026-12-30",
@@ -39,7 +33,7 @@
     "observed": "Shadows are smooth. Clear shadow coverage terminator and terrain crosshatch; model should inspect before surfacing releases.",
     "status": "L01a correction browser-qualified, physical handset not retested."
   },
-  "visualReviewGate": "PROGRAM.md direct actual internal visual review, L01d stock object-only terrain, fixed volume and exact comparators, L02 actual admitted route, independent lights, native point shadow maps and movement.",
+  "visualReviewGate": "PROGRAM.md actual direct internal visual review; preserve native object-only and independent emitter checks; L03a ambient-only indirect, direct-only exact negative control, AO/V06 mutual exclusion, real depth and generic geometry.",
   "humanVisualObservationL01b": {
     "date": "2026-12-30",
     "observed": "Moving lined bar suspected fields/material-depletion; abrupt zoom shadow disappearance; desire shadow fidelity before premature optimization.",
