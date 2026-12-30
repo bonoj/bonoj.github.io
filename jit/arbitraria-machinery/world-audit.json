@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "MCH06-A007-admission",
+  "source": "bonoj/bonoj.github.io/jit/arbitraria-visual",
+  "visualRelease": "d33f07aefe1603c8dd24367061bd2edaee212331",
+  "auditSource": "3efb768f2551afc5f9cbf460fe4eba7814bf7b3e",
+  "workflow": 52832284571,
+  "audit": {
+    "schema": 1,
+    "tick": 144,
+    "authority": "read-only world geometry spot audit; illustrative scenario only",
+    "rules": {
+      "width": 10.88,
+      "depth": 6.4,
+      "controlX": 3.0500000000000003,
+      "maxRelief": 0.55,
+      "maxWater": 0.06,
+      "routeClearance": 0.65,
+      "conservativePlantRadius": "0.65*h trees or .55 shrubs",
+      "noCanonicalMutation": true
+    },
+    "counts": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "world": {
+      "facilities": 271,
+      "shops": 33,
+      "routes": 9,
+      "plants": 3401,
+      "farmPlots": 534
+    },
+    "selected": null,
+    "alternatives": [],
+    "status": "blocked:no-compatible-clear-pad"
+  },
+  "canonicalChanges": false,
+  "decision": "No compatible clear supported pad for tested single-stage press under declared conservative scope. Do not place it in the frozen world. Independent operator workface is explicitly a fixture; future host adaptation may use a different qualified envelope or prepared site."
+}
