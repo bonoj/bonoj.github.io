@@ -21,3 +21,7 @@ Human feedback on V01: “Off to a wonderful start, honestly. That subtly adds s
 ## 2026-12-30T09:12:08.871Z — V02 browser qualification passed
 
 [Public browser proof](https://github.com/bonoj/bonoj.github.io/actions/runs/52718474793), [evidence](evidence/V02.json). Three r160 Lambert is fragment-lit, so the prior Material Lab derivative perturbation can operate on the actual lighting normal rather than painting directional shadows. Filtered metric masonry joints/pits and anisotropic timber grain yield bounded relief; V01 mode reproduced the exact previous screenshot hash. Same camera: 3.95% and 4.28% of pixels changed under two sun directions, differential light interaction 5.36%; settlement 0.24%, overview zero. All eight frozen assets and structural attributes equal original; mobile passed. Two persisted screenshots. No private compute; scope-limited relay prepared. Human aesthetic judgment pending.
+
+## 2026-12-30T09:13:52.403Z — V02 live, V03 ready
+
+[Live V02](https://bonoj.github.io/jit/arbitraria-visual/?v=3307785e), [publisher](https://github.com/bonoj/bonoj.github.io/actions/runs/52718710318), [live observer](https://github.com/bonoj/bonoj.github.io/actions/runs/52718726178), [receipt](evidence/V02.json). All 15 exact lab bytes observed. Only five lab files changed on public master; no scientific paths or private execution. The three-mode comparator retains exact V01 color; the relief difference fades out completely at overview. V03 terrain surface continuity is ready, subject to human direction.
