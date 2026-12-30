@@ -105,3 +105,8 @@ These are discriminating experiments, not mandatory sequential feature factories
 ## MCH01 launch contract
 
 Begin immediately when next arrow arrives: read this program and frontier, inspect specific public donor sources and exact ACT06 release. Choose the smallest reusable mechanically meaningful relation graph with a valid drive and two ratio/control alternatives; implement deterministic pure engine and Three scene using actual derived component transforms, run native and browser gates, review internally, persist full receipt and deploy meaningful public runtime. MCH01 may narrow if source evidence warrants, but must not terminate after planning. No private compute or changes. 
+
+
+## Completion receipt — MCH01–08
+
+Completed and live verified on 2026-12-30. Public immutable portable version **1.0.0**: [contract](portable/v1/README.md), [manifest](portable/v1/manifest.json), [independent consumer](consumer/), [MCH08 evidence](evidence/MCH08.json), [adoption proposal (not executed)](ADOPTION.md). Latest public release `7b3721e052eb0fdfd851e2727e8cd2d45930d7ca`; actual frozen world and visual v1/v2 unchanged. Zero private compute in this public track. Program is now parked at the human's decision boundary, not at an unfinished MCH step. Recommended next: site admission/preparation first (0/1,188 tested existing pads), then narrow authoritative MET006/MET007 integration if selected; no private writes or surprise compute.
