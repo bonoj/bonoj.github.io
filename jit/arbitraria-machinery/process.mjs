@@ -26,11 +26,11 @@ export function compileWorkface(assembly,linkage){
  const data={schema:1,id:'fixture:press-workface',assembly:assembly.signature,linkage:linkage.signature,tool:{id:'ram',mount:'carriage',extension,face:[.36,.36],tipMin,tipMax},window,safe,chamber,racks,authority:'illustrative workface geometry'};
  return {...data,signature:fingerprint(data)};
 }
-export function compileProcess(assembly,linkage,workface,{source=DEFAULT_SOURCE,feedType='fibre',feedUnits=12,outputCapacity=9,residueCapacity=8,blocked=false}={}){
+export function compileProcess(assembly,linkage,workface,{source=DEFAULT_SOURCE,feedType='fibre',feedUnits=12,feedCapacity=feedUnits,outputCapacity=9,residueCapacity=8,blocked=false,recipe=RECIPE,namespace=''}={}){
  require(workface?.assembly===assembly.signature&&workface.linkage===linkage.signature,'workface-authority','workface mismatch');
- require(['fibre','stone'].includes(feedType),'process-feed','unknown fixture ingredient');integer(feedUnits,0,24,'feed quanta');integer(outputCapacity,0,24,'output capacity');integer(residueCapacity,0,24,'residue capacity');require(typeof blocked==='boolean','process-parameter','blocked boolean');
- const idle=compilePowerModel(assembly,linkage,{source,load:{kind:'none'}}),engaged=compilePowerModel(assembly,linkage,{source,load:{kind:'linear-window',magnitude:RECIPE.forceN,window:workface.window}});
- const data={schema:1,assembly:assembly.signature,linkage:linkage.signature,workface:workface.signature,recipe:RECIPE,feedType,feedUnits,outputCapacity,residueCapacity,blocked,idle,engaged,source:idle.source,authority:'finite typed fixture custody'};
+ require(recipe&&typeof recipe.id==='string'&&typeof recipe.inputType==='string'&&typeof recipe.outputType==='string'&&typeof recipe.residueType==='string','process-recipe','typed recipe required');integer(recipe.input,1,12,'recipe input');integer(recipe.output,1,12,'recipe output');integer(recipe.residue,0,12,'recipe residue');require(recipe.input===recipe.output+recipe.residue&&Number.isFinite(recipe.requiredWorkJ)&&recipe.requiredWorkJ>0&&Number.isFinite(recipe.forceN)&&recipe.forceN>0,'process-recipe','conserved units and finite work');require([recipe.inputType,'stone'].includes(feedType),'process-feed','unknown fixture ingredient');integer(feedUnits,0,24,'feed quanta');integer(feedCapacity,feedUnits,24,'feed capacity');require(typeof namespace==='string'&&/^[a-zA-Z0-9:_-]*$/.test(namespace),'process-namespace','invalid identity namespace');integer(outputCapacity,0,24,'output capacity');integer(residueCapacity,0,24,'residue capacity');require(typeof blocked==='boolean','process-parameter','blocked boolean');
+ const idle=compilePowerModel(assembly,linkage,{source,load:{kind:'none'}}),engaged=compilePowerModel(assembly,linkage,{source,load:{kind:'linear-window',magnitude:recipe.forceN,window:workface.window}});
+ const data={schema:1,assembly:assembly.signature,linkage:linkage.signature,workface:workface.signature,recipe:copy(recipe),namespace,feedType,feedUnits,feedCapacity,outputCapacity,residueCapacity,blocked,idle,engaged,source:idle.source,authority:'finite typed fixture custody'};
  return {...data,signature:fingerprint(data)};
 }
 function allowedShift(model,plan,angle){return model.idle.connected?sliderOffset(plan.radius,plan.rodLength,angle*model.idle.ratio+model.idle.offset):null;}
@@ -42,28 +42,36 @@ function timeToSafe(model,plan,workface,angle,rpm){
  const d=ω>0?(wrap<α?α-wrap:TAU-wrap+α):(wrap>β?wrap-β:wrap+TAU-β);
  return Math.max(0,d/Math.abs(ω));
 }
-export function evaluateProcess(assembly,plan,workface,model,{time=0,commands=[{at:0,rpm:36,on:true,jam:false}]}={}){
+export function evaluateProcess(assembly,plan,workface,model,{time=0,commands=[{at:0,rpm:36,on:true,jam:false}],external=[]}={}){
  require(model.assembly===assembly.signature&&model.linkage===plan.signature&&model.workface===workface.signature,'process-authority','fixture identity mismatch');driveState(commands,time);
  for(const c of commands)require(c.jam===undefined||typeof c.jam==='boolean','power-command','jam boolean');
- const feed=Array.from({length:model.feedUnits},(_,i)=>({id:'feed:'+i,type:model.feedType})),products=[],residue=[],events=[],segments=[];let active=null,batches=0,angle=0,remaining=model.source.capacityJ,work=0,idleLoss=0,transmissionLoss=0,motionSeconds=0,depletionTime=remaining===0?0:null;
+ const ns=model.namespace?model.namespace+':':'',feed=Array.from({length:model.feedUnits},(_,i)=>({id:ns+'feed:'+i,type:model.feedType})),products=[],residue=[],events=[],segments=[],externalReceipts=[],seen=new Set(feed.map(x=>x.id)),externalSeen=new Set();let arrivedUnits=0,dispatchedUnits=0,active=null,batches=0,angle=0,remaining=model.source.capacityJ,work=0,idleLoss=0,transmissionLoss=0,motionSeconds=0,depletionTime=remaining===0?0:null;
  const rec=model.recipe,shift=()=>allowedShift(model,plan,angle),safe=()=>shift()!==null&&shift()<=workface.safe+EPS;
  const waiting=()=>model.blocked?'workface closed':!model.idle.connected?'disconnected':model.feedType!==rec.inputType?'wrong feed type':feed.length<rec.input?'insufficient feed':products.length+rec.output>model.outputCapacity||residue.length+rec.residue>model.residueCapacity?'output capacity full':'awaiting safe retraction';
  function settle(t){
   if(model.blocked||!safe())return;
   if(active?.status==='awaiting-unload'){
    require(active.progressJ>=rec.requiredWorkJ-EPS,'process-work','unfunded output');const id=active.id;
-   const out=Array.from({length:rec.output},(_,i)=>({id:id+':tile:'+i,type:rec.outputType,origin:active.inputs.map(x=>x.id)})),waste=Array.from({length:rec.residue},(_,i)=>({id:id+':trim:'+i,type:rec.residueType,origin:active.inputs.map(x=>x.id)}));
-   products.push(...out);residue.push(...waste);events.push({type:'unload',at:t,lot:id,inputs:active.inputs.map(x=>x.id),outputs:out.map(x=>x.id),residue:waste.map(x=>x.id),workJ:active.progressJ,stroke:shift(),sourceRemainingJ:remaining});batches++;active=null;
+   const out=Array.from({length:rec.output},(_,i)=>({id:id+':'+rec.outputType+':'+i,type:rec.outputType,origin:active.inputs.map(x=>x.id)})),waste=Array.from({length:rec.residue},(_,i)=>({id:id+':'+rec.residueType+':'+i,type:rec.residueType,origin:active.inputs.map(x=>x.id)}));
+   for(const item of [...out,...waste]){require(!seen.has(item.id),'custody-id','duplicate output '+item.id);seen.add(item.id);}products.push(...out);residue.push(...waste);events.push({type:'unload',at:t,lot:id,inputs:active.inputs.map(x=>x.id),outputs:out.map(x=>x.id),residue:waste.map(x=>x.id),workJ:active.progressJ,stroke:shift(),sourceRemainingJ:remaining});batches++;active=null;
   }
   if(!active&&waiting()==='awaiting safe retraction'){
-   const inputs=feed.splice(0,rec.input);active={id:'batch:'+batches,status:'processing',inputs,progressJ:0,capacityReserved:{product:rec.output,residue:rec.residue}};
+   const inputs=feed.splice(0,rec.input);active={id:ns+'batch:'+batches,status:'processing',inputs,progressJ:0,capacityReserved:{product:rec.output,residue:rec.residue}};
    events.push({type:'admit',at:t,lot:active.id,inputs:inputs.map(x=>x.id),stroke:shift(),sourceRemainingJ:remaining});
   }
  }
  function apply(s,start,end,kind){angle=s.endAngle;remaining=s.sourceAfterJ;work+=s.workJ;idleLoss+=s.idleLossJ;transmissionLoss+=s.transmissionLossJ;motionSeconds+=s.acceptedSeconds;if(remaining===0&&depletionTime===null)depletionTime=start+s.acceptedSeconds;segments.push({start,end,kind,lot:active?.id??null,...s});}
+ require(Array.isArray(external),'process-external','external custody events array');for(const e of external){require(e&&typeof e.id==='string'&&!externalSeen.has(e.id)&&Number.isFinite(e.at)&&e.at>=0&&e.at<=3600&&['arrival','dispatch'].includes(e.kind),'process-external','invalid external event');externalSeen.add(e.id);}
+ const ext=external.slice().sort((a,b)=>a.at-b.at||a.id.localeCompare(b.id));let extIndex=0;
+ function boundary(t){settle(t);while(extIndex<ext.length&&ext[extIndex].at===t){const e=ext[extIndex++];if(e.kind==='arrival'){
+  require(Array.isArray(e.items)&&e.items.length>0&&feed.length+e.items.length<=model.feedCapacity,'arrival-capacity',e.id);
+  for(const item of e.items){require(typeof item.id==='string'&&item.type===rec.inputType&&!seen.has(item.id),'arrival-custody',e.id);seen.add(item.id);feed.push(copy(item));}
+  arrivedUnits+=e.items.length;externalReceipts.push({type:'arrival',id:e.id,at:t,items:copy(e.items)});events.push({type:'arrival',at:t,lot:e.id,items:e.items.map(x=>x.id)});
+ }else{require(Array.isArray(e.ids)&&e.ids.length>0&&new Set(e.ids).size===e.ids.length,'dispatch-custody',e.id);const items=e.ids.map(id=>products.find(x=>x.id===id));require(items.every(Boolean),'dispatch-custody',e.id+' output not owned');for(const item of items)products.splice(products.findIndex(x=>x.id===item.id),1);dispatchedUnits+=items.length;externalReceipts.push({type:'dispatch',id:e.id,at:t,items:copy(items)});events.push({type:'dispatch',at:t,lot:e.id,items:e.ids.slice()});}settle(t);}}
  let guard=0;
- for(let i=0;i<commands.length&&commands[i].at<time;i++){
-  const original=commands[i],cmd=model.blocked?{...original,on:false}:original,end=Math.min(time,commands[i+1]?.at??time);let t=original.at;
+ const boundaries=[...new Set([0,time,...commands.filter(c=>c.at<=time).map(c=>c.at),...ext.filter(e=>e.at<=time).map(e=>e.at)])].sort((a,b)=>a-b);boundary(0);
+ for(let i=0;i<boundaries.length-1;i++){
+  const start=boundaries[i],original=commands.filter(c=>c.at<=start).at(-1),cmd=model.blocked?{...original,on:false}:original,end=boundaries[i+1];let t=start;
   while(t<end-EPS){require(++guard<10000,'process-loop','too many event transitions');settle(t);const duration=end-t;
    if(active?.status==='processing'){
     const full=advancePowerInterval(model.engaged,{angle,remaining,command:cmd,duration}),needed=rec.requiredWorkJ-active.progressJ;
@@ -80,14 +88,14 @@ export function evaluateProcess(assembly,plan,workface,model,{time=0,commands=[{
     }else{apply(full,t,end,active?'retract':'idle');t=end;}
    }
   }
-  settle(end);
+  boundary(end);
  }
  settle(time);
  const current=commands.filter(c=>c.at<=time).at(-1),command=model.blocked?{...current,on:false}:current,power=observePower(assembly,active?.status==='processing'?model.engaged:model.idle,{time,angle,remaining,work,idleLoss,transmissionLoss,motionSeconds,depletionTime,segments,command}),link=evaluateLinkage(plan,power.observation);
  const count={feed:feed.length,workface:active?.inputs.length??0,product:products.length,residue:residue.length},total=count.feed+count.workface+count.product+count.residue,spentWork=batches*rec.requiredWorkJ+(active?.progressJ??0);
- require(total===model.feedUnits&&products.length<=model.outputCapacity&&residue.length<=model.residueCapacity,'process-custody','material invariant violated');require(Math.abs(spentWork-work)<1e-7,'process-work','unallocated productive work');
+ require(total===model.feedUnits+arrivedUnits-dispatchedUnits&&products.length<=model.outputCapacity&&residue.length<=model.residueCapacity,'process-custody','material invariant violated');require(Math.abs(spentWork-work)<1e-7,'process-work','unallocated productive work');
  const tip=[link.carriage[0]+workface.tool.extension,link.carriage[1],link.carriage[2]],contact=!!active&&active.status==='processing'&&link.stroke>=workface.window[0]-EPS&&link.stroke<=workface.window[1]+EPS&&link.velocity>0,front=Math.max(workface.chamber.contactX,tip[0]);
  require(tip[0]<=workface.chamber.stopX-.08+EPS,'workface-tool','ram intersects stop');
  const status=model.blocked?'workface closed':active?active.status:waiting();
- return {schema:1,model:model.signature,time,authority:model.authority,workface:workface.signature,recipe:rec,status,stock:{initial:model.feedUnits,feedType:model.feedType,counts:count,feed,active,products,residue,outputCapacity:model.outputCapacity,residueCapacity:model.residueCapacity,balance:total-model.feedUnits,workBalanceJ:work-spentWork},events,batches,power,link,tool:{tip,engaged:contact,blankFront:front,blankLength:Math.max(0,workface.chamber.stopX-front),safe:safe()},hash:fingerprint({model:model.signature,time,counts:count,active,events,energy:power.energy,angle})};
+ return {schema:1,model:model.signature,time,authority:model.authority,workface:workface.signature,recipe:rec,status,stock:{initial:model.feedUnits,arrivedUnits,dispatchedUnits,feedCapacity:model.feedCapacity,feedType:model.feedType,counts:count,feed,active,products,residue,outputCapacity:model.outputCapacity,residueCapacity:model.residueCapacity,balance:total-model.feedUnits-arrivedUnits+dispatchedUnits,workBalanceJ:work-spentWork},events,externalReceipts,batches,power,link,tool:{tip,engaged:contact,blankFront:front,blankLength:Math.max(0,workface.chamber.stopX-front),safe:safe()},hash:fingerprint({model:model.signature,time,counts:count,active,events,energy:power.energy,angle})};
 }
