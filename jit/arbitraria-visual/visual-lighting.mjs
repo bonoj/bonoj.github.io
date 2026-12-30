@@ -10,6 +10,9 @@ export function solarFrame(minute){
  const daylight=smooth(-7,12,elevation),night=1-daylight,beam=smooth(0,15,elevation);
  return {minute:m,hour:Math.floor(m/60),label:String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),direction,elevation,night,beam,warmth:1-smooth(10,45,elevation)};
 }
+// Render semantics, not an individual object's shadow recipe. Surface observations
+// and diagnostic representations can receive light without inventing physical mass.
+export function projectionRole(o){for(let p=o;p;p=p.parent)if(p.userData?.projectionRole)return p.userData.projectionRole;return 'physical';}
 export const opaqueMesh=o=>Boolean(o.isMesh&&o.geometry?.attributes?.position&&o.material&&(Array.isArray(o.material)?o.material:[o.material]).every(m=>!m.transparent&&m.depthWrite&&m.colorWrite));
 // r160 native PCF receiver-plane correction and smooth coverage boundary.
 // Operates on the existing projected triangle, independent of object kind.
@@ -37,32 +40,45 @@ export function installShadowSampling(THREE){
 export function createSolarShadows(THREE,renderer,scene,sun){
  installShadowSampling(THREE);
  const camera=sun.shadow.camera,up=new THREE.Vector3(0,1,0),right=new THREE.Vector3(),vertical=new THREE.Vector3(),direction=new THREE.Vector3(),centre=new THREE.Vector3();
- renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;sun.shadow.autoUpdate=false;
- sun.shadow.mapSize.set(1024,1024);sun.shadow.bias=-.00012;sun.shadow.normalBias=.045;scene.add(sun.target);
- let key='',generation=0,receipt=null,draws={};
+ renderer.shadowMap.type=THREE.PCFShadowMap;renderer.shadowMap.autoUpdate=false;sun.shadow.autoUpdate=false;
+ sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.00012;sun.shadow.normalBias=.045;scene.add(sun.target);
+ let key='',generation=0,receipt=null,draws={},mapSize=2048,worldRadius=380,depthDistance=800;const worldCentre=new THREE.Vector3();
  function register(group,classification){
-  group.traverse(o=>{if(!opaqueMesh(o))return;o.castShadow=true;o.receiveShadow=true;const kind=classification(o);o.onBeforeShadow=(_r,_o,_c,_sc,g,_m,part)=>{const count=part?.count??g.index?.count??g.attributes.position.count;const d=draws[kind]??(draws[kind]={draws:0,triangles:0});d.draws++;d.triangles+=count/3*(o.isInstancedMesh?o.count:1);};});
-  key='';
+  const admission={},bounds=new THREE.Box3(),sphere=new THREE.Sphere();
+  group.updateMatrixWorld(true);
+  group.traverse(o=>{if(!opaqueMesh(o))return;
+   const role=projectionRole(o),cast=role==='physical',kind=cast?classification(o):role;
+   o.castShadow=cast;o.receiveShadow=true;
+   const info=admission[role]??(admission[role]={receivers:0,casters:0});info.receivers++;if(cast){info.casters++;if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();if(!o.geometry.boundingBox.isEmpty())bounds.union(o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld));}
+   o.onBeforeShadow=(_r,_o,_c,_sc,g,_m,part)=>{const count=part?.count??g.index?.count??g.attributes.position.count;const d=draws[kind]??(draws[kind]={draws:0,triangles:0});d.draws++;d.triangles+=count/3*(o.isInstancedMesh?o.count:1);};
+  });
+  if(!bounds.isEmpty()){bounds.getBoundingSphere(sphere);worldCentre.copy(sphere.center);worldRadius=sphere.radius/.76+8;depthDistance=Math.max(350,sphere.radius*2.1);}
+  // Retain the calibrated depth bias in metres as the world depth range expands.
+  sun.shadow.bias=-.084/(2*depthDistance-1);
+  key='';return {admission,worldRadius,worldCentre:worldCentre.toArray(),depthDistance};
  }
- function prepare({enabled,requested,frame,target,distance,aspect,weather,tick}){
-  const reason=!enabled?'manual':!requested?'disabled':weather==='distort'?'spatial distortion':frame.elevation<5?'below usable solar altitude':distance>190?'regional overview':'active';
+ function prepare({enabled,requested,frame,target,distance,aspect,weather,tick,resolution=2048}){
+  const reason=!enabled?'manual':!requested?'disabled':weather==='distort'?'spatial distortion':frame.elevation<=0?'below usable solar altitude':'active';
   const active=reason==='active';renderer.shadowMap.enabled=active;sun.castShadow=active;
   if(!enabled){key='';return {active,reason,refresh:false};}
   direction.fromArray(frame.direction);if(direction.y<=0)direction.set(-direction.x,.22,-direction.z).normalize();
-  const radius=clamp(distance*Math.max(.75,.6*aspect),24,155);
+  const regional=smooth(140,380,distance),localRadius=clamp(distance*Math.max(.75,.6*aspect)+4,24,worldRadius),radius=Math.max(localRadius,worldRadius*regional);
+  const nextSize=Math.max(512,Math.min(resolution,renderer.capabilities.maxTextureSize));if(nextSize!==mapSize){mapSize=nextSize;sun.shadow.map?.dispose();sun.shadow.map=null;sun.shadow.mapPass?.dispose();sun.shadow.mapPass=null;sun.shadow.mapSize.set(mapSize,mapSize);key='';}
   right.crossVectors(up,direction).normalize();vertical.crossVectors(direction,right).normalize();
-  const texel=2*radius/1024;centre.copy(target);
+  const texel=2*radius/mapSize;centre.copy(target).lerp(worldCentre,regional);
+  // Keep soft filtering in a bounded world-space range rather than a fixed 1-texel blur.
+  sun.shadow.radius=clamp(.16/texel,1.25,6);
   centre.addScaledVector(right,Math.round(centre.dot(right)/texel)*texel-centre.dot(right));
   centre.addScaledVector(vertical,Math.round(centre.dot(vertical)/texel)*texel-centre.dot(vertical));
-  sun.target.position.copy(centre);sun.position.copy(centre).addScaledVector(direction,350);
+  sun.target.position.copy(centre);sun.position.copy(centre).addScaledVector(direction,depthDistance);
   if(!active){key='';return {active,reason,refresh:false};}
-  camera.left=camera.bottom=-radius;camera.right=camera.top=radius;camera.near=1;camera.far=700;camera.updateProjectionMatrix();
-  const next=JSON.stringify([frame.minute,centre.x,centre.y,centre.z,radius,tick]);
+  camera.left=camera.bottom=-radius;camera.right=camera.top=radius;camera.near=1;camera.far=2*depthDistance;camera.updateProjectionMatrix();
+  const next=JSON.stringify([frame.minute,centre.x,centre.y,centre.z,radius,tick,mapSize]);
   const refresh=next!==key;
   if(refresh){key=next;draws={};sun.shadow.needsUpdate=true;renderer.shadowMap.needsUpdate=true;generation++;}
-  return {active,reason,refresh,radius,texel,generation};
+  return {active,reason,refresh,radius,texel,generation,mapSize,regional,filterRadius:sun.shadow.radius,centre:centre.toArray()};
  }
- function finish(state,submissionMs){if(state.refresh)receipt={generation,draws,submissionMs,radius:state.radius,texel:state.texel,mapSize:1024};return {...state,lastMap:receipt,submissionMs};}
+ function finish(state,submissionMs){if(state.refresh)receipt={generation,draws,submissionMs,radius:state.radius,texel:state.texel,mapSize:state.mapSize,filterRadius:state.filterRadius};return {...state,lastMap:receipt,submissionMs};}
  function restore(){renderer.shadowMap.enabled=false;sun.castShadow=false;sun.target.position.set(0,0,0);key='';}
  return {register,prepare,finish,restore,invalidate:()=>{key=''}};
 }
