@@ -33,6 +33,10 @@ jobs:
           elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="profile-qualification"?0:1)'; then
             node jit/arbitraria-visual/tests/visual-profile.mjs
             node jit/arbitraria-visual/tests/visual-browser.mjs
+          elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="portable-qualification"?0:1)'; then
+            node jit/arbitraria-visual/tests/visual-portable.mjs
+            node jit/arbitraria-visual/tests/visual-profile.mjs
+            node jit/arbitraria-visual/tests/visual-browser.mjs
           else
             node jit/arbitraria-visual/tests/visual-browser.mjs
           fi
