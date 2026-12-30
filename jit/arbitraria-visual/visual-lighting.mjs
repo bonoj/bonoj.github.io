@@ -21,8 +21,11 @@ export function installShadowSampling(THREE){
  if(source.includes('visualReceiverCompare'))return;
  if(THREE.REVISION!=='160'||start<0||end<start)throw Error('Unsupported native shadow shader');
  let block=source.slice(start,end);
- const helper=`float visualReceiverCompare(sampler2D map, vec2 uv, vec3 reference, vec2 plane){
-  return texture2DCompare(map,uv,reference.z-0.000015+clamp(dot(plane,uv-reference.xy),-.001,.001));
+ const helper=`float visualReceiverCompare(sampler2D map, vec2 uv, vec3 reference, vec2 plane, vec2 mapSize){
+  // Native PCF fetches nearest depth texels: compare against the actual sample centre,
+  // not the fractional filter coordinate (important at grazing angles).
+  vec2 sampleCentre=(floor(clamp(uv,vec2(0.0),vec2(1.0)-0.5/mapSize)*mapSize)+0.5)/mapSize;
+  return texture2DCompare(map,uv,reference.z-0.000015+clamp(dot(plane,sampleCentre-reference.xy),-.001,.001));
  }
  `;
  block=block.replace('shadowCoord.z += shadowBias;',`shadowCoord.z += shadowBias;
@@ -30,7 +33,7 @@ export function installShadowSampling(THREE){
   float determinant=rx.x*ry.y-rx.y*ry.x;
   vec2 receiverPlane=abs(determinant)>1e-12?vec2(ry.y*rx.z-rx.y*ry.z,rx.x*ry.z-ry.x*rx.z)/determinant:vec2(0.0);
  `);
- block=block.replace(/texture2DCompare\( shadowMap, (.*?), shadowCoord\.z \)/g,'visualReceiverCompare( shadowMap, $1, shadowCoord.xyz, receiverPlane )');
+ block=block.replace(/texture2DCompare\( shadowMap, (.*?), shadowCoord\.z \)/g,'visualReceiverCompare( shadowMap, $1, shadowCoord.xyz, receiverPlane, shadowMapSize )');
  block=block.replace('return shadow;',`vec2 border=min(shadowCoord.xy,1.0-shadowCoord.xy);
   float coverage=smoothstep(0.0,0.12,min(border.x,border.y));
   return mix(1.0,shadow,coverage);`);
