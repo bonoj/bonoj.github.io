@@ -3,13 +3,19 @@
   "track": "arbitraria-visual",
   "sequence": 7,
   "milestone": "L01",
-  "status": "ready",
+  "status": "qualified-await-live",
   "question": "Can a single deterministic solar clock drive real dynamic shadows from actual buildings and trees without object-specific authoring?",
   "compare": "Frozen A007; selected exact V06 contact witness with dynamic lighting off; same camera and actual geometry under two solar phases, of which both trees and architecture cast shadows. V06 ambient proxy optional independently.",
   "next": "Execute LIGHTING.md L01: pinned r160 native directional shadow map, fitted local frustum, geometry-driven caster/receiver selection, deterministic solar phase/time scrub/play, day/night sky/ambient, preserve all modes, shadow invalidation and performance measurement; prove moving ground shadows from actual trees/buildings. Public-only; no private compute or actor authority. L02 is moving light emitter fixture on visible route.",
   "privateCompute": false,
-  "inFlight": null,
-  "evidence": "evidence/V06.json",
+  "inFlight": {
+    "id": "L01",
+    "source": "b6af4e49c020b44723b92bb55058913419c2a5e3",
+    "workflow": 52732056292,
+    "expectedMaster": "4bc8be496eeb1127ff04c160d4c5ddefb8451fde",
+    "candidate": "06aaf2c15e8503baf5215f49cc034ba456d39593"
+  },
+  "evidence": "evidence/L01.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "V06",
