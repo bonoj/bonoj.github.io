@@ -14,7 +14,7 @@ export const opaqueMesh=o=>Boolean(o.isMesh&&o.geometry?.attributes?.position&&o
 // r160 native PCF receiver-plane correction and smooth coverage boundary.
 // Operates on the existing projected triangle, independent of object kind.
 export function installShadowSampling(THREE){
- const name='shadowmap_pars_fragment',source=THREE.ShaderChunk[name],start=source.indexOf('float getShadow('),end=source.indexOf('// cubeToUV()',start);
+ const name='shadowmap_pars_fragment',source=THREE.ShaderChunk[name],start=source.indexOf('float getShadow('),end=source.indexOf('vec2 cubeToUV(',start);
  if(source.includes('visualReceiverCompare'))return;
  if(THREE.REVISION!=='160'||start<0||end<start)throw Error('Unsupported native shadow shader');
  let block=source.slice(start,end);
