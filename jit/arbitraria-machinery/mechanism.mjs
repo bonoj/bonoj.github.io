@@ -13,22 +13,24 @@ const number=(v,min,max,code)=>{assert(Number.isFinite(v)&&v>=min&&v<=max,'param
 const port=(domain,origin,ax=axis,trait={})=>({domain,origin,axis:ax.slice(),...trait});
 export const CATALOG=Object.freeze({
  base:{label:'Workbench',motion:false,geometry:'plinth',parameters:['width','depth','datumX','datumY']},
- shaft:{label:'Shaft',motion:true,geometry:'axle',parameters:[]},
+ shaft:{label:'Shaft',motion:true,geometry:'axle',parameters:['dualHub']},
  bearing:{label:'Bearing and pedestal',motion:false,geometry:'bearing',parameters:['height']},
  gear:{label:'External wheel',motion:true,geometry:'toothed-wheel',parameters:['teeth']},
  drive:{label:'Commanded driver',motion:true,geometry:'driver',parameters:['height']},
- load:{label:'Output indicator',motion:true,geometry:'output-drum',parameters:['height']}
+ load:{label:'Output indicator',motion:true,geometry:'output-drum',parameters:['height']},
+ crank:{label:'Crank disc',motion:true,geometry:'crank-disc',parameters:['radius']}
 });
 export function defineComponent(instance){
  const {id,type,params:p={}}=instance;assert(typeof id==='string'&&/^[a-zA-Z0-9:_-]+$/.test(id),'id','invalid component identity');assert(Object.hasOwn(CATALOG,type),'component-type',String(type));assert(p&&typeof p==='object'&&!Array.isArray(p),'parameter',id);
  const allowed=CATALOG[type].parameters;assert(Object.keys(p).every(k=>allowed.includes(k)),'parameter',id+' unknown parameter');
  let ports={},geometry={},moving=CATALOG[type].motion;
  if(type==='base'){const width=number(p.width,2,30,id+'.width'),depth=number(p.depth,3,30,id+'.depth'),x=number(p.datumX,-width/2,width/2,id+'.datumX'),y=number(p.datumY,.6,10,id+'.datumY');ports.mount=port('datum',[x,y,0]);geometry={width,depth,top:BASE_TOP};}
- if(type==='shaft'){ports={datum:port('datum',[0,0,0]),input:port('rotary',[0,0,-SHAFT_LENGTH/2]),output:port('rotary',[0,0,SHAFT_LENGTH/2]),hub:port('rotary',[0,0,0]),supportA:port('bearing',[0,0,-BEARING_Z]),supportB:port('bearing',[0,0,BEARING_Z])};geometry={radius:.115,length:SHAFT_LENGTH};}
+ if(type==='shaft'){ports={datum:port('datum',[0,0,0]),input:port('rotary',[0,0,-SHAFT_LENGTH/2]),output:port('rotary',[0,0,SHAFT_LENGTH/2]),hub:port('rotary',[0,0,0]),supportA:port('bearing',[0,0,-BEARING_Z]),supportB:port('bearing',[0,0,BEARING_Z])};if(p.dualHub!==undefined){assert(typeof p.dualHub==='boolean','parameter',id+'.dualHub');if(p.dualHub){ports.frontHub=port('rotary',[0,0,-.52]);ports.rearHub=port('rotary',[0,0,.52]);}}geometry={radius:.115,length:SHAFT_LENGTH};}
  if(type==='bearing'){const height=number(p.height,.35,9.8,id+'.height');ports={bore:port('bearing',[0,0,0]),foot:port('support',[0,-height,0],vertical)};geometry={height,width:.64,depth:.46,bore:.12,outer:.30};}
  if(type==='gear'){const teeth=number(p.teeth,8,48,id+'.teeth');assert(Number.isInteger(teeth),'parameter',id+'.teeth integer');const r=MODULE*teeth/2;ports={hub:port('rotary',[0,0,0]),mesh:port('tooth',[0,0,0],axis,{teeth,module:MODULE,pitchRadius:r})};geometry={teeth,module:MODULE,pitchRadius:r,rootRadius:r-MODULE*1.12,tipRadius:r+MODULE*.83,width:.28};}
  if(type==='drive'){const height=number(p.height,.35,9.8,id+'.height');ports={output:port('rotary',[0,0,.42]),foot:port('support',[0,-height,0],vertical)};geometry={radius:.36,length:.84,height};}
  if(type==='load'){const height=number(p.height,.35,9.8,id+'.height');ports={input:port('rotary',[0,0,-.32]),foot:port('support',[0,-height,0],vertical)};geometry={radius:.38,length:.64,height};}
+ if(type==='crank'){const radius=number(p.radius,.20,.68,id+'.radius');ports={input:port('rotary',[0,0,-.16]),pin:port('revolute',[radius,0,.19])};geometry={radius,discRadius:radius+.14,width:.16,pinRadius:.065,pinZ:.19};}
  return {id,type,params:copy(p),ports,geometry,moving};
 }
 const edge=(id,kind,a,ap,b,bp,extra={})=>({id,kind,a:{id:a,port:ap},b:{id:b,port:bp},...extra});
@@ -88,8 +90,10 @@ export function compileAssembly(spec){
   if(c.type==='shaft'){const supports=rels.filter(e=>e.kind==='bearing'&&(e.a===c.id||e.b===c.id));assert(supports.length===2,'support',c.id+' needs two bearing mounts');for(const e of supports){const other=by[e.a===c.id?e.b:e.a];assert(other.type==='bearing','support',e.id);}}
   if(c.ports.foot){const p=add(pos,c.ports.foot.origin);assert(Math.abs(p[1]-ground)<=EPS,'ground-contact',c.id);assert(Math.abs(p[0])+.5<=plinth.width/2+EPS&&Math.abs(p[2])+.30<=plinth.depth/2+EPS,'base-footprint',c.id);checks.push({id:c.id,kind:'support',point:p,error:Math.abs(p[1]-ground)});}
   if(c.type==='gear'){assert(pos[1]-c.geometry.tipRadius>ground+.1,'gear-clearance',c.id);assert(rels.some(e=>e.kind==='coaxial'&&e.engaged&&(e.a===c.id||e.b===c.id)),'gear-support',c.id);}
+  if(c.type==='crank'){assert(pos[1]-c.geometry.discRadius>ground+.1,'crank-clearance',c.id);assert(rels.some(e=>e.kind==='coaxial'&&e.engaged&&(e.a===c.id||e.b===c.id)&&by[e.a===c.id?e.b:e.a].type==='shaft'),'crank-support',c.id);}
  }
  for(const e of rels.filter(e=>e.kind==='mesh')){const d=sub(positions[e.b],positions[e.a]),dist=Math.hypot(d[0],d[1]),error=Math.abs(dist-e.transfer.pitchDistance);assert(error<=EPS&&Math.abs(d[2])<=EPS,'pitch-distance',e.id);checks.push({id:e.id,kind:'pitch',distance:dist,expected:e.transfer.pitchDistance,error});}
+ const gears=components.filter(c=>c.type==='gear');for(let i=0;i<gears.length;i++)for(let j=i+1;j<gears.length;j++){const a=gears[i],b=gears[j];if(rels.some(e=>e.kind==='mesh'&&[e.a,e.b].includes(a.id)&&[e.a,e.b].includes(b.id)))continue;const d=sub(positions[a.id],positions[b.id]),axial=Math.abs(d[2])-(a.geometry.width+b.geometry.width)/2,radial=Math.hypot(d[0],d[1])-a.geometry.tipRadius-b.geometry.tipRadius;assert(axial>EPS||radial>EPS,'gear-envelope',a.id+' '+b.id+' unmeshed overlap');checks.push({kind:'unmeshed-clearance',ids:[a.id,b.id],axial,radial});}
  const transfers=rels.filter(e=>e.transfer).map(e=>e.transfer),kin=resolveTransfers(components.filter(c=>c.moving).map(c=>c.id),transfers,components.filter(c=>c.type==='drive').map(c=>c.id));
  return {schema:SCHEMA,id:spec.id,mode:spec.mode,components:components.map(c=>({...c,position:positions[c.id]})),relations:rels,transfers,kin,checks,signature:fingerprint({components:components.map(c=>({...c,position:positions[c.id]})),rels,kin})};
 }
@@ -108,7 +112,7 @@ export function evaluate(assembly,{time=0,commands={driver:[{at:0,rpm:36,on:true
   if(sources.length){let first=true;for(const id of sources){assert(Array.isArray(commands[id]),'command','missing driver '+id);const s=driveState(commands[id],time),m=assembly.kin.nodes[id],a=(s.angle-m.offset)/m.factor,w=s.omega/m.factor;if(first){angle=a;omega=w;reason=s.on?'commanded':'driver off: hold phase';first=false;}else assert(Math.abs(a-angle)<EPS&&Math.abs(w-omega)<EPS,'conflicting-drive',id);}}
   for(const id of g.ids){const m=assembly.kin.nodes[id],a=(angle*m.factor+m.offset)||0,w=(omega*m.factor)||0;state[id]={id,angle:a,omega:w,rpm:w*60/TAU,root,reason};}}
  const checks=assembly.transfers.map(e=>{const a=state[e.a],b=state[e.b];return {id:e.id,ratio:e.ratio,angleError:Math.abs(wrap(b.angle-a.angle*e.ratio-e.offset+Math.PI,TAU)-Math.PI),velocityError:Math.abs(b.omega-a.omega*e.ratio)};});
- return {schema:SCHEMA,time,assembly:assembly.signature,authority:'kinematic-fixture',state,checks,output:state.indicator??null,energy:null,work:null,production:null,hash:fingerprint({time,assembly:assembly.signature,state})};
+ return {schema:SCHEMA,time,assembly:assembly.signature,authority:'kinematic-fixture',state,checks,output:state.indicator??state.crank??null,energy:null,work:null,production:null,hash:fingerprint({time,assembly:assembly.signature,state})};
 }
 
 // Shared tooth silhouette: bounded involute-style flank approximation. The renderer

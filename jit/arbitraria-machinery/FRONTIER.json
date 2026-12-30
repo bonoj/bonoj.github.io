@@ -3,14 +3,18 @@
   "track": "arbitraria-machinery",
   "sequence": 1,
   "milestone": "MCH02",
-  "status": "ready",
+  "status": "qualifying",
   "question": "Can compound rotary transmission and rotary-to-linear conversion reshape derived motion using the same validated mechanical components, without authored animation?",
   "comparator": "Exact MCH01 direct/reduction/increase/equal, disconnected and phase/geometry clearance controls preserved. Add one meaningful compound gear or pulley relation and crank/linkage conversion, with measured ratio/phase, stroke/contact, invalid or disengaged counterpart.",
   "next": "Execute MCH02 in PROGRAM.md. Recover MCH01 pure assembly graph and exact live source; reuse shared gear silhouette, stable ports and native projection. Extend only the needed validated component/port relationships for compound transmission and one rotary→linear mechanism, with actual joint axes and geometric stroke/clearance; compare changed topology, reversal/disengagement, pause/scrub, exact return. Keep MCH01 real tests and preserve kinematic-only scope (no energy/work until MCH03), implement/test/deploy and verify live. No private compute.",
   "program": "PROGRAM.md",
   "roadmap": "../arbitraria-visual/ROADMAP.md",
   "evidence": "evidence/MCH01.json",
-  "inFlight": null,
+  "inFlight": {
+    "attempt": 1,
+    "scope": "MCH02 compound and explicit planar slider-crank, preserving MCH01",
+    "request": "request.json"
+  },
   "privateCompute": false,
   "publication": {
     "branch": "master",
