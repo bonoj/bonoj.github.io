@@ -109,3 +109,7 @@ Human observed wavy bands/crosshatching persisted even using native depth; tree 
 ## 2026-12-30T12:27:58.508Z — L01d live, clean object-shadow baseline
 
 [Live object-only laboratory](https://bonoj.github.io/jit/arbitraria-visual/?v=b19c5cad), [publisher](https://github.com/bonoj/bonoj.github.io/actions/runs/52749715274), [independent live observer](https://github.com/bonoj/bonoj.github.io/actions/runs/52749734186), [evidence](evidence/L01d.json). All 20 exact runtime files verified; six lab paths only. L02 remains ready contingent on handset baseline; terrain illumination to be a separate heightfield operator. No private compute.
+
+## 2026-12-30T12:38:04.778Z — Terrain occlusion parked; L02 ready
+
+Human approved the clean direction and asked to defer terrain shadows until deep-time geology provides sharper peaks, depressions and holes. [GEO-LIGHT-01](LIGHTING.md#terrain-illumination-deferred-to-deep-time-geology--geo-light-01) records the why (low payoff on current A007 relief; proven terrain-only broad artifacts; separate representation and occlusion) and explicit reopen/qualification criteria for heightfields and true topology. L02 portable emitter, L03 ambient/atmosphere, L04 integration/performance, V07/V08 remain active sequence. No code, scientific or runtime change; no runner or private compute.

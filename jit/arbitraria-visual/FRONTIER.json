@@ -6,7 +6,7 @@
   "status": "ready",
   "question": "Can a moving portable emitter illuminate the same general scene through an actual admitted route without adding canonical actors or authored shadow assets?",
   "compare": "Frozen A007, L01 daylight/night and native casts, same camera at two route positions and with same light inactive; independently toggle emitter.",
-  "next": "If human finds L01d clean, execute L02 moving illustrative emitter on actual route with stock native object-shadow baseline, continuous solar phase, fixed world volume, no terrain caster in object map. If bands persist, isolate device object categories and actual geometry, not more custom shadow patches. Separate terrain heightfield occlusion operator before enabling terrain shadows, only after discriminating proof.",
+  "next": "Execute L02 moving illustrative emitter on an actual visible route; separate emitter transform/power from renderer, stock native object-shadow baseline, independent per-light contributions, continuous solar clock, fixed world volume, no terrain caster. L03 ambient/atmospheric extensions, L04 integration/performance, V07 unified direction, V08 deliberate reuse. GEO-LIGHT-01 geological occlusion explicitly deferred.",
   "privateCompute": false,
   "inFlight": null,
   "evidence": "evidence/L01d.json",
@@ -44,10 +44,19 @@
     "observed": "Long, moving, parallel bands on Android including submerged land, suspected invisible caster. Request smooth solar playback without five-minute increments.",
     "status": "Software isolation no bands; native depth route qualified against synthetic packed precision fault and full suite, physical handset cause still unconfirmed."
   },
-  "deviceBandStatus": "Stock Last Canopy style object-only baseline verified in software; broad terrain-only failure reproduced under positive control. Android observation still pending.",
+  "deviceBandStatus": "Human approved L01d direction and moved on; no explicit residual-band report. Stock object-only established, terrain occlusion deferred to GEO-LIGHT-01.",
   "humanVisualObservationL01d": {
     "date": "2026-12-30",
     "observed": "Native-depth version still wavy bands and crosshatch on Android; tree shadows okay. Last Canopy comparison and clean baseline approved.",
-    "status": "Stock object shadow map browser qualified; matched terrain-only reinsert reproduced broad self-shadow; actual Android remains untested."
+    "status": "Human endorsed baseline direction and requested terrain occlusion deferral; continue L02. No explicit device-by-device artifact claim."
+  },
+  "deferredTerrainOcclusion": {
+    "id": "GEO-LIGHT-01",
+    "status": "deferred",
+    "dependency": "deep-time geology yields meaningful high-relief, steep peaks/ridges/depressions, holes/overhangs or other topology",
+    "reason": "A007's rounded heightfield offers limited benefit; conflation of terrain self-occlusion with object shadows caused broad artifact failure. Terrain-only control 65.33% broad component vs object-only 1.58%. Preserve working object shadows; reopen on actual geology or concrete terrain perception requirement.",
+    "location": "LIGHTING.md#terrain-illumination-deferred-to-deep-time-geology--geo-light-01",
+    "blocks": [],
+    "privateCompute": false
   }
 }
