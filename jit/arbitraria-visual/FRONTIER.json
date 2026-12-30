@@ -3,23 +3,19 @@
   "track": "arbitraria-visual",
   "sequence": 18,
   "milestone": "ACT03",
-  "status": "qualifying",
+  "status": "qualified-await-live",
   "question": "Can an actor express semantic actions and attach held objects without encoding gameplay meaning in its renderer?",
   "compare": "ACT02 actual-route terrain gait and attached lights vs semantic action/attachment recipes, deterministic state transitions and actual grounded idle/locomotion; preserve real-world authority.",
   "next": "Execute ACT03 in ACTORS.md: semantic action/attachment machinery; deterministic action timing and socket contracts, preserve ACT02 grounded gait and native light coupling; use actual world witnesses, distinguish visual projection from canonical simulation. Do not invent canonical jobs or production, no private compute. Follow ACT04 only after next human advancement.",
   "privateCompute": false,
   "inFlight": {
     "id": "ACT03",
-    "attempt": 1,
-    "request": {
-      "schema": 1,
-      "id": "ACT03",
-      "attempt": 1,
-      "role": "actor-action-qualification",
-      "check": "Pure deterministic action state and grip/target contracts; actual admitted route look, reach, lift/set-down, haul, tool contact and night, same lantern/socket/light and no canonical changes; preserve ACT02 and ACT01 pose/route/grounding, V06/L03b/L01e real tree shadow."
-    }
+    "source": "0788000d4cd2e1e4423c80430ebef5f03f85aab1",
+    "workflow": 52797936276,
+    "expectedMaster": "57e173f5acec93fa830c0982fbbedb37dd28e3ca",
+    "candidate": "e67ebcc8aac2b90367233dfcc010631d01185459"
   },
-  "evidence": "evidence/ACT02.json",
+  "evidence": "evidence/ACT03.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "ACT02",
@@ -123,7 +119,7 @@
   "actorProgram": "ACTORS.md",
   "actorTrack": {
     "id": "ACT",
-    "status": "ACT03 implementation qualifying",
+    "status": "ACT03 qualified; live pending",
     "frontier": "ACT03",
     "runtimeChanges": true,
     "canonicalAuthority": false,
