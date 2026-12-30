@@ -86,5 +86,5 @@ export function createSolarVolume(T,renderer,scene,worldGroup){
   finally{renderer.autoClear=oldAuto;renderer.shadowMap.enabled=oldShadow;renderer.shadowMap.needsUpdate=oldNeeds;renderer.setRenderTarget(oldTarget);}
   return {...state,occlusion:canShadow,submissionMs:performance.now()-start};
  }
- return {prepare,render};
+ return {prepare,render,invalidate:()=>{key='';}};
 }

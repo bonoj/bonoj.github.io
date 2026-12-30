@@ -61,5 +61,5 @@ export function createAmbientContact(T,renderer,scene,worldGroup){
   return {active:true,reason,refresh:true,generation,last};
  }
  function depthSource(){return uniforms.visualAOEnabled.value>.5&&pass?{texture:pass.normalRenderTarget.depthTexture,width:pass.width,height:pass.height,generation}:null;}
- return {activate,bindMaterial,prepare,depthSource};
+ return {activate,bindMaterial,prepare,depthSource,invalidate:()=>{key='';}};
 }
