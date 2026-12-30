@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "V03",
+  "id": "V04",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "6dfff451960ae188039c932e085d156de97c6ad3",
+  "sourceCommit": "de9c8f9fd20b95935fca6cd516dfc245d19c6eb8",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,18 +18,19 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "a990a5d2db6b828222770421144a5ce7937b886a",
+    "index.html": "a93662fe7d94114e87b7f372eeefe2c5cd7c6a6b",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "6f0d42b66a5fd7ce52cbba8c424565fc79acd6ac",
+    "regional-view.mjs": "d8b98b96583d2ee5e2c2c43d366f1a8f6c0f7e4f",
     "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "dd6fdfd863ba676679f2b5c0264c372f75228b68",
-    "visual-terrain.mjs": "635f9d218218b1c541b78849f72e5ae226ea5e73"
+    "README.md": "4c4c10d916bc94e397f19697ec5e2bc4398b93b4",
+    "visual-terrain.mjs": "635f9d218218b1c541b78849f72e5ae226ea5e73",
+    "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c"
   },
   "qualification": {
-    "workflow": 52720926980,
-    "job": 163166221386,
-    "artifact": 18227343523,
+    "workflow": 52722366635,
+    "job": 163171066606,
+    "artifact": 18228018554,
     "comparison": {
       "color": {
         "width": 900,
@@ -126,6 +127,92 @@
       "originalSHA256": "bd99df5dd55455da0172fb16fe18ec2afbca5e4fb6c1566d281ed52053f1e701",
       "continuousSHA256": "08ff026e31fb0ff943fb8632c67b73f50d5680d6e7fb3856ead494c9f616a5ec"
     },
+    "atmosphere": {
+      "facadeAir": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 11639,
+        "pixelFraction": 0.027168534080298786,
+        "meanAbsoluteChannelChange": 0.29957438530967945
+      },
+      "horizonAir": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 339296,
+        "pixelFraction": 0.7920074696545285,
+        "meanAbsoluteChannelChange": 5.08103018985372
+      },
+      "regionAir": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 428400,
+        "pixelFraction": 1,
+        "meanAbsoluteChannelChange": 18.642482882041705
+      },
+      "facadeProfile": {
+        "density": 0.0035641112755072303,
+        "tint": 0.028293922601849958,
+        "eyeAltitude": 5.658784520369991,
+        "near": 0.0028540694441461234,
+        "mid": 0.16716655622168353,
+        "far": 0.7276795694249014,
+        "regional": 0.9976370525993673
+      },
+      "horizonProfile": {
+        "density": 0.00331285250524595,
+        "tint": 0.085,
+        "eyeAltitude": 17,
+        "near": 0.002466326743571945,
+        "mid": 0.14618426955619424,
+        "far": 0.6749704417359097,
+        "regional": 0.9946206813543195
+      },
+      "regionProfile": {
+        "density": 0.0011319171785653178,
+        "tint": 0.2,
+        "eyeAltitude": 501.0749536783342,
+        "near": 0.00028823666413324567,
+        "mid": 0.01828064981886668,
+        "far": 0.12295643911844822,
+        "regional": 0.4566473363630629
+      },
+      "horizonView": {
+        "site": "site:14727",
+        "eye": [
+          236,
+          35.75974777805936,
+          208
+        ],
+        "target": [
+          153.47703095275918,
+          21.428963472931333,
+          135.26789168717758
+        ]
+      },
+      "aerialMist": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 312320,
+        "pixelFraction": 0.7290382819794584,
+        "meanAbsoluteChannelChange": 11.277945845004668
+      },
+      "nightDelta": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 428400,
+        "pixelFraction": 1,
+        "meanAbsoluteChannelChange": 64.90768518518519
+      },
+      "inkDelta": {
+        "width": 900,
+        "height": 476,
+        "changedPixels": 68860,
+        "pixelFraction": 0.16073762838468722,
+        "meanAbsoluteChannelChange": 2.6923078120136945
+      },
+      "originalSHA256": "2d6db4b2b49b8f8fd9f26d4c07b78fe1038abc784cd07dc336aa82fd8a8caf7b",
+      "aerialSHA256": "b3c3516f489164415472e7b676f4a19de455c6fc7d882a80d2168bf16b07681c"
+    },
     "state": {
       "count": "271",
       "ink-faces": "56538",
@@ -140,6 +227,6 @@
       "reserved-material": "39"
     }
   },
-  "visualAcceptance": "awaiting human judgment of V03; V01 and V02 exact screenshot parity",
+  "visualAcceptance": "awaiting human judgment of V04; V01/V02/V03 exact screenshot parity",
   "privateCompute": 0
 }
