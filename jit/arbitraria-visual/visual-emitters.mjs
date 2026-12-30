@@ -53,5 +53,5 @@ export function createPortableRig(THREE,renderer,scene){
   if(state.refresh){const maps={};for(const a of actors)if(a.light.castShadow){maps[a.cfg.id]={faceSize:a.light.shadow.mapSize.x,width:a.light.shadow.map?.width??0,height:a.light.shadow.map?.height??0,draws:draws[a.cfg.id]??null};}last={generation,maps,submissionMs};}
   return {...state,lastMap:last,submissionMs};
  }
- return {prepare,finish,registerCasters};
+ return {prepare,finish,registerCasters,invalidate:()=>{key='';}};
 }
