@@ -1,0 +1,42 @@
+{
+  "sourceRepo": "bonoj/bonoj.github.io",
+  "commit": "d33f07aefe1603c8dd24367061bd2edaee212331",
+  "decision": "Use exact portable v2 ink and native solar controller; new pure fixed-axis graph, because audited public donor operators provide component geometry/relations or different physics, not compatible drivetrain authority. No new external library.",
+  "sources": [
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-ink.mjs",
+      "blob": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+      "disposition": "reuse exact public sibling module; native test rehashes donor"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+      "blob": "af26f40c2170de395bd390ba68740a7345a3acec",
+      "disposition": "reuse exact public sibling module; native test rehashes donor"
+    },
+    {
+      "path": "jit/patina/portable/relations.mjs",
+      "blob": "30d996bde727e0bd6906275b9763090d0b8e8a86",
+      "disposition": "read; generic interpolation only, no port or ratio solver; do not adopt"
+    },
+    {
+      "path": "jit/arbitraria-visual/component-operators.mjs",
+      "blob": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
+      "disposition": "read; existing procedural beam/pipe component geometry valuable for later host support; exact donor not imported into isolated gear fixture"
+    },
+    {
+      "path": "jit/material-lab/mechanics.mjs",
+      "blob": "6806482aa3744cd0205f74f382e13267d36fb72d",
+      "disposition": "read; dimensionless material coupon failure, not drivetrain; defer MCH07"
+    },
+    {
+      "path": "jit/last-canopy/specimen-physics.mjs",
+      "blob": "c864a43d2763d726ba7046e85b6ef124adbba9bc",
+      "disposition": "read; contact/debris solver tied to Three meshes, not fixed-axis transmission; keep only as later contact lead"
+    },
+    {
+      "path": "jit/material-lab/inertial.mjs",
+      "blob": "048a3687c7c63f14619c98f9ffb5662cbadcf0dc",
+      "disposition": "read; shallow film hydrostatics, no energy source authority; defer"
+    }
+  ]
+}
