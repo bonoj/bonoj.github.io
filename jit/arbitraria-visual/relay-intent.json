@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "id": "L03b",
-  "source": "dc5c1be2983ea79f9535257e22684eb30ac92e28",
-  "expectedMaster": "7a239467514d4f2c908306c5b1e31ef03557e67d",
-  "candidate": "e526285c9c9d45d9681714fe37c57d0fc4a810d9",
+  "id": "L01e",
+  "source": "4d212a285f306f44a6d843bdae6e513b90f454c2",
+  "expectedMaster": "e526285c9c9d45d9681714fe37c57d0fc4a810d9",
+  "candidate": "a96e761f8fdb4de1849ce5f281efb4bb4afd44c6",
   "files": {
     "regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
     "growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
@@ -13,34 +13,36 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "22031abcedab12d02bcbcc0ec04df54a634e2ccb",
+    "index.html": "14220c5a596a20b5e49f1ef3561d4b677d7480c5",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "a109e40b1163c3549b5f32e2c32167de348ba603",
-    "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
+    "regional-view.mjs": "6a106d3aeb176c4d2e77ea17f7f4d7755493caa7",
+    "visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "05e6b615ba9448473189c75df2be06cc865c591a",
+    "README.md": "74eb41383edd2bffdb29d656c9fd5be4ac5df277",
     "visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
     "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
     "visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
-    "visual-emitters.mjs": "b741daa799837f1db53bb277e6336b79a37da8c8",
+    "visual-emitters.mjs": "06f99bee2096a778e6f6459f87b64ee63939f9ce",
     "visual-ambient.mjs": "558eefff0bfc9c66e2922e464e37bb744576e90b",
     "visual-volume.mjs": "1f087ff1768dfc221b7c009fca8df320a998b2bf",
-    "release.json": "59940091fe346c3ae8fe030b35837185a240d1ec"
+    "visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+    "release.json": "dace74fea48d04648270302f8a16aeb254fcb840"
   },
   "changed": [
     "README.md",
     "index.html",
     "regional-view.mjs",
     "release.json",
-    "visual-ambient.mjs",
-    "visual-volume.mjs"
+    "visual-emitters.mjs",
+    "visual-materials.mjs",
+    "visual-shadow-topology.mjs"
   ],
   "qualification": {
-    "workflow": 52759871670,
-    "job": 163297613362,
-    "artifact": 18245380584,
+    "workflow": 52769014321,
+    "job": 163328689734,
+    "artifact": 18247953337,
     "proof": {
       "status": "passed",
       "frozenOrigin": {
@@ -85,6 +87,34 @@
         "contactSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8",
         "restoredSHA256": "160a2b591eacf5e2842e84286122843f71ffb3abca7ff5086a0e8d6d826f71c8"
       },
+      "topology": {
+        "admission": {
+          "enabled": true,
+          "meshes": 1303,
+          "closed": 302272,
+          "open": 397294,
+          "reversed": 196768,
+          "partitioned": 1275
+        },
+        "effect": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 50101,
+          "pixelFraction": 0.26988256841198016,
+          "meanAbsoluteChannelChange": 2.169543201896143,
+          "brighter": 50101,
+          "darker": 0
+        },
+        "direct": {
+          "width": 420,
+          "height": 442,
+          "changedPixels": 0,
+          "pixelFraction": 0,
+          "meanAbsoluteChannelChange": 0,
+          "brighter": 0,
+          "darker": 0
+        }
+      },
       "scattering": {
         "v1": {
           "active": true,
@@ -99,16 +129,16 @@
             "height": 442,
             "admitted": 1277,
             "excluded": 2234,
-            "calls": 187,
+            "calls": 228,
             "triangles": 597192,
-            "submissionMs": 13.699999999953434
+            "submissionMs": 15.399999999906868
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 4.599999999860302
+          "submissionMs": 6.2000000001862645
         },
         "v2": {
           "active": true,
@@ -123,33 +153,33 @@
             "height": 442,
             "admitted": 1277,
             "excluded": 2234,
-            "calls": 187,
+            "calls": 228,
             "triangles": 597192,
-            "submissionMs": 13.699999999953434
+            "submissionMs": 15.399999999906868
           },
           "occlusionRequested": false,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": false,
-          "submissionMs": 0.10000000009313226
+          "submissionMs": 0.09999999986030161
         },
         "mistEffect": {
           "width": 420,
           "height": 442,
           "changedPixels": 185640,
           "pixelFraction": 1,
-          "meanAbsoluteChannelChange": 26.901181498240323,
+          "meanAbsoluteChannelChange": 26.91185807656396,
           "brighter": 185640,
           "darker": 0
         },
         "occlusionEffect": {
           "width": 420,
           "height": 442,
-          "changedPixels": 78739,
-          "pixelFraction": 0.4241488903253609,
-          "meanAbsoluteChannelChange": 2.1987987502693387,
-          "brighter": 78739,
+          "changedPixels": 78357,
+          "pixelFraction": 0.4220911441499677,
+          "meanAbsoluteChannelChange": 2.1881221719457016,
+          "brighter": 78357,
           "darker": 0
         },
         "emptyControl": {
@@ -174,9 +204,9 @@
             "height": 442,
             "admitted": 1277,
             "excluded": 2234,
-            "calls": 187,
+            "calls": 228,
             "triangles": 597192,
-            "submissionMs": 13.699999999953434
+            "submissionMs": 15.399999999906868
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
@@ -188,23 +218,23 @@
         "rotatedEffect": {
           "width": 420,
           "height": 442,
-          "changedPixels": 27333,
-          "pixelFraction": 0.1472365869424693,
-          "meanAbsoluteChannelChange": 0.5455056381526969,
-          "brighter": 27333,
+          "changedPixels": 27222,
+          "pixelFraction": 0.14663865546218488,
+          "meanAbsoluteChannelChange": 0.5349242261006967,
+          "brighter": 27222,
           "darker": 0
         },
         "shaftMovement": {
-          "positive": 48065,
-          "negative": 1798
+          "positive": 48394,
+          "negative": 1796
         },
         "clearEffect": {
           "width": 420,
           "height": 442,
-          "changedPixels": 164703,
-          "pixelFraction": 0.8872171945701357,
-          "meanAbsoluteChannelChange": 9.218799827623357,
-          "brighter": 164703,
+          "changedPixels": 164710,
+          "pixelFraction": 0.8872549019607843,
+          "meanAbsoluteChannelChange": 9.220949148890325,
+          "brighter": 164710,
           "darker": 0
         },
         "depthBeforeAO": {
@@ -220,16 +250,16 @@
             "height": 442,
             "admitted": 1277,
             "excluded": 2234,
-            "calls": 187,
+            "calls": 228,
             "triangles": 597192,
-            "submissionMs": 13.699999999953434
+            "submissionMs": 15.399999999906868
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.10000000009313226
+          "submissionMs": 0
         },
         "reuse": {
           "active": true,
@@ -244,7 +274,7 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.20000000018626451
+          "submissionMs": 0.19999999995343387
         },
         "orthoVol": {
           "active": true,
@@ -259,7 +289,7 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0
+          "submissionMs": 0.09999999986030161
         },
         "local": {
           "active": true,
@@ -274,7 +304,7 @@
             "length": 393.4019255956958,
             "points": 99
           },
-          "cycle": 0.10686320992433276,
+          "cycle": 0.10686244734545229,
           "states": [
             {
               "id": "amber",
@@ -282,10 +312,10 @@
               "cast": true,
               "position": [
                 20,
-                6.920278482582117,
-                -157.96329709631655
+                6.920279157102463,
+                -157.96359709555827
               ],
-              "metres": 42.04019255956957,
+              "metres": 42.039892559569566,
               "segment": 10,
               "range": 19,
               "intensity": 62
@@ -296,10 +326,10 @@
               "cast": false,
               "position": [
                 20,
-                6.884594974120989,
-                -151.46341171820342
+                6.884597790763942,
+                -151.46371170498065
               ],
-              "metres": 48.54019255956965,
+              "metres": 48.539892559569644,
               "segment": 12,
               "range": 17,
               "intensity": 46
@@ -315,20 +345,296 @@
                 "width": 2048,
                 "height": 1024,
                 "draws": {
-                  "draws": 30,
+                  "draws": 39,
                   "triangles": 3295110
                 }
               }
             },
-            "submissionMs": 7.399999999906868
+            "submissionMs": 6.099999999860302
           },
-          "submissionMs": 775.4000000001397
+          "submissionMs": 50.699999999953434
         }
       },
       "mobile": "no horizontal overflow; state and geometry unchanged; software renderer only",
       "screenshots": 2
     },
-    "modelVisualInspection": "Compared actual shadowed and unoccluded mist, clear, orthographic and portable night render. Shadowed mist has subtle physically anchored variation; clear and night retain geometry legibility and local illumination. No broad false terrain bands observed in these captures; not an Android device test."
+    "isolated": {
+      "receipts": [
+        {
+          "type": "crown",
+          "minute": 450,
+          "legacy": {
+            "inside": 5230,
+            "dark": 4387,
+            "bright": 0,
+            "mean": 5.887571701720883
+          },
+          "corrected": {
+            "inside": 5230,
+            "dark": 77,
+            "bright": 0,
+            "mean": 0.07476099426386236
+          },
+          "direct": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0
+          },
+          "receipt": {
+            "enabled": true,
+            "meshes": 1,
+            "closed": 8,
+            "open": 0,
+            "reversed": 8,
+            "partitioned": 1
+          }
+        },
+        {
+          "type": "crown",
+          "minute": 570,
+          "legacy": {
+            "inside": 5230,
+            "dark": 3618,
+            "bright": 0,
+            "mean": 5.2163798597835775
+          },
+          "corrected": {
+            "inside": 5230,
+            "dark": 1,
+            "bright": 0,
+            "mean": 0.03843212237093683
+          },
+          "direct": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0
+          },
+          "receipt": {
+            "enabled": true,
+            "meshes": 1,
+            "closed": 8,
+            "open": 0,
+            "reversed": 8,
+            "partitioned": 1
+          }
+        },
+        {
+          "type": "crown",
+          "minute": 690,
+          "legacy": {
+            "inside": 5230,
+            "dark": 3823,
+            "bright": 0,
+            "mean": 7.2925430210325075
+          },
+          "corrected": {
+            "inside": 5230,
+            "dark": 25,
+            "bright": 0,
+            "mean": 0.019311663479923514
+          },
+          "direct": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0
+          },
+          "receipt": {
+            "enabled": true,
+            "meshes": 1,
+            "closed": 8,
+            "open": 0,
+            "reversed": 8,
+            "partitioned": 1
+          }
+        },
+        {
+          "type": "crown",
+          "minute": 930,
+          "legacy": {
+            "inside": 5230,
+            "dark": 670,
+            "bright": 0,
+            "mean": 1.0854047163798608
+          },
+          "corrected": {
+            "inside": 5230,
+            "dark": 32,
+            "bright": 0,
+            "mean": 0.028362014021669855
+          },
+          "direct": {
+            "inside": 5230,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0
+          },
+          "receipt": {
+            "enabled": true,
+            "meshes": 1,
+            "closed": 8,
+            "open": 0,
+            "reversed": 8,
+            "partitioned": 1
+          }
+        },
+        {
+          "type": "crown",
+          "ground": true,
+          "dark": 1385,
+          "bright": 0
+        },
+        {
+          "type": "tree",
+          "minute": 450,
+          "legacy": {
+            "inside": 16365,
+            "dark": 13573,
+            "bright": 0,
+            "mean": 8.02570526530179
+          },
+          "corrected": {
+            "inside": 16365,
+            "dark": 6321,
+            "bright": 0,
+            "mean": 4.267807312353587
+          },
+          "direct": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0
+          },
+          "receipt": {
+            "enabled": true,
+            "meshes": 1,
+            "closed": 128,
+            "open": 278,
+            "reversed": 128,
+            "partitioned": 1
+          }
+        },
+        {
+          "type": "tree",
+          "minute": 570,
+          "legacy": {
+            "inside": 16365,
+            "dark": 10627,
+            "bright": 0,
+            "mean": 6.759344128730096
+          },
+          "corrected": {
+            "inside": 16365,
+            "dark": 3949,
+            "bright": 0,
+            "mean": 2.814074753029825
+          },
+          "direct": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0
+          },
+          "receipt": {
+            "enabled": true,
+            "meshes": 1,
+            "closed": 128,
+            "open": 278,
+            "reversed": 128,
+            "partitioned": 1
+          }
+        },
+        {
+          "type": "tree",
+          "minute": 690,
+          "legacy": {
+            "inside": 16365,
+            "dark": 11247,
+            "bright": 0,
+            "mean": 8.206884611467544
+          },
+          "corrected": {
+            "inside": 16365,
+            "dark": 4688,
+            "bright": 0,
+            "mean": 3.3610143599144506
+          },
+          "direct": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0
+          },
+          "receipt": {
+            "enabled": true,
+            "meshes": 1,
+            "closed": 128,
+            "open": 278,
+            "reversed": 128,
+            "partitioned": 1
+          }
+        },
+        {
+          "type": "tree",
+          "minute": 930,
+          "legacy": {
+            "inside": 16365,
+            "dark": 2459,
+            "bright": 0,
+            "mean": 1.7791221101945298
+          },
+          "corrected": {
+            "inside": 16365,
+            "dark": 1904,
+            "bright": 0,
+            "mean": 1.4979325796924423
+          },
+          "direct": {
+            "inside": 16365,
+            "dark": 0,
+            "bright": 0,
+            "mean": 0
+          },
+          "receipt": {
+            "enabled": true,
+            "meshes": 1,
+            "closed": 128,
+            "open": 278,
+            "reversed": 128,
+            "partitioned": 1
+          }
+        },
+        {
+          "type": "tree",
+          "ground": true,
+          "dark": 2912,
+          "bright": 0
+        },
+        {
+          "type": "open",
+          "side": -1,
+          "ground": true,
+          "dark": 4501,
+          "bright": 0
+        },
+        {
+          "type": "open",
+          "side": 1,
+          "ground": true,
+          "dark": 931,
+          "bright": 0
+        }
+      ],
+      "prismSigns": [
+        1,
+        -1,
+        0,
+        0
+      ]
+    },
+    "modelVisualInspection": "Actual 09:30 grove legacy screenshot shows diagonal dark bands on front crowns; corrected screenshot removes bands while ground shadows and flat facet colors remain. Mist, orthographic, portable night inspected; no broad false bands in captures. Android not tested."
   },
   "privateCompute": 0
 }
