@@ -20,7 +20,7 @@ export function compileWorkface(assembly,linkage){
  const contactX=center[0]+window[0]+extension,stopX=center[0]+r+extension+.12,tipMax=center[0]+r+extension,tipMin=center[0]-r+extension;
  const base=assembly.components.find(x=>x.type==='base').geometry;
  const chamber={contactX,stopX,y:center[1],z:center[2],width:.36,height:.36,baseTop:base.top,foot:[(contactX+stopX)/2,base.top,center[2]],stopClearance:stopX-tipMax};
- const racks={feed:{center:[contactX-.52,base.top,center[2]-.98],width:1.10,depth:.70},output:{center:[stopX+.37,base.top,center[2]-.98],width:1.04,depth:.70}};
+ const racks={feed:{center:[contactX-.52,base.top,center[2]+.62],width:1.10,depth:.70},output:{center:[stopX+.37,base.top,center[2]+.62],width:1.04,depth:.70}};
  for(const rack of Object.values(racks))require(Math.abs(rack.center[0])+rack.width/2<=base.width/2+EPS&&Math.abs(rack.center[2])+rack.depth/2<=base.depth/2+EPS,'workface-support','stock rack outside plinth');
  require(Math.abs(chamber.foot[0])+.38<=base.width/2&&Math.abs(chamber.foot[2])+.36<=base.depth/2&&chamber.stopClearance>.08&&tipMin<contactX,'workface-clearance','invalid press bounds');
  const data={schema:1,id:'fixture:press-workface',assembly:assembly.signature,linkage:linkage.signature,tool:{id:'ram',mount:'carriage',extension,face:[.36,.36],tipMin,tipMax},window,safe,chamber,racks,authority:'illustrative workface geometry'};
