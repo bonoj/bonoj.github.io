@@ -1,4 +1,4 @@
-# Arbitraria · functional machinery — MCH04
+# Arbitraria · functional machinery — MCH05
 
 [Open workbench](./) · [world](../arbitraria-visual/?profile=world) · [public research program](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-machinery/jit/arbitraria-machinery/PROGRAM.md)
 
@@ -18,7 +18,7 @@ A bounded illustrative kinematic machine, not a canonical workshop, real industr
 
 `projection.mjs` consumes solver positions/angles, uses the exact shared gear outline and unchanged portable v2 native ink/solar style. No hidden pose clock. `main.mjs` controls time and projection; data-state contains solver, actual native transform receipt, profile fingerprint, rejection and shadow state. Physical support is a bounded footprint and bearing contact check, not stress analysis; an ideal specified drive does not imply energy sufficiency.
 
-Next: MCH05 linked machines and time-bound material transfer. Canonical integration, deep-time geology, materials/polish and power/production remain separately scoped. No private compute.
+Next: MCH06 actual workface and host-owned actor interaction. Canonical integration, deep-time geology, materials/polish and power/production remain separately scoped. No private compute.
 
 ## MCH02 — compound transmission and rotary-to-linear motion
 
@@ -57,3 +57,15 @@ One batch reserves four fibre quanta from the situated prepositioned feed rack a
 - Pure `process.mjs` exports `buildProcessFixture`, `compileWorkface`, `compileProcess`, `evaluateProcess`. Shared `power.mjs` interval accepts exact work and phase, including clipped contact-window work. Controller splits only at command/admission, exact completion or retraction events, not renderer time steps. `process-view.mjs` projects actual ram/blank and stock geometry; no independent animation or production. Source and recipe units are hypothetical; no canonical integrations and no real material manufacturing prescription.
 
 MCH01–03 ideal and finite-power regressions retained. Next, another machine can depend on the tiles from this one, subject to custody and finite transport/capacity.
+
+## MCH05 — machines that depend on one another
+
+[Open the linked workfaces](./chain.html). Press A consumes 4 fibre → 3 tiles + 1 trim, 12 J. Finisher B consumes exactly 3 received tiles → 2 finished + 1 shaving, 9 J. Same qualified workface/drive/custody machinery with separate fixture recipe and namespaced identities. A uses compound crank, B single reduction crank. Each has independent 180 J source; transport has a separate 120 J reserve and costs a declared 1.5 J/m. Single in-transit lot capacity 3, destination feed capacity reserved at dispatch. Explicit rack-to-rack 16.71 m supported fixture route, 2.5 modeled m/s (6.684 s when open). Cart geometry is the actual in-transit lot's projection, not an autonomous vehicle or unaccounted empty return. No material or energy passes through the renderer.
+
+At 8.904 s A unloads first tiles and three IDs dispatch. B accepts exactly those IDs only at arrival 15.588 s, never earlier. Next dispatch can wait for B's actual feed capacity; no fictitious infinite buffer. At 40 s 12 original fibre units account for 6 finished tiles, 3 A trim and 3 B shavings, zero in transit. Mechanical process work 63 J, actual transport draw 75.195 J; independent sources and losses accounted, material balance 0. 
+- **Close transfer** mid-trip: carrier and draw hold, reopen resumes exact distance; closing from the start fills A's 3-tile rack and prevents another admission.
+- **Jam finisher**: its feed fills, A's output backs up, clear jam and chain recovers. B's own energy can deplete while waiting; output remains 0 if unavailable. A continues operating only when its actual output capacity permits.
+- With 15 J transport reserve, one lot is stranded at 10 m, never credited to B; no invented recovery. B finished-output cap2 stops later batches even if source remains. Both material and energy conserved.
+- Use 2×/4× playback or scrub, inspect press/finisher or follow the carrier. Scenario settings reset, route/jam events change the same recorded timeline.
+
+`chain.mjs` orchestrates deterministic numerical events of existing local `evaluateProcess` solvers, explicit arrival/dispatch custody events and finite route advancement. Namespaced item IDs survive transfer; B output ancestry retains actual upstream tile IDs. `projectChain` replays a precomputed numerical event plan for current commands, checked against direct event solve at matched times; scheduling carries no hidden oracle or second world. `chain-view.mjs` composes original native projection with explicit station offsets, actual carrier sample and custody geometry, independent Three host. This is bounded fixture transfer, not a calibrated material handling or transportation model; return vehicles, labor and host canonical integration are later tasks. MCH01–04 interactive regression preserved.
