@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "id": "ACT01",
-  "source": "c782496675eb9b2513bea6b85b32bdedeb2b3d54",
-  "expectedMaster": "08ed0987f82194aa3eba07611b40ee4ee86621e1",
-  "candidate": "6d9dc576fd36d5fb76358aecd969b1913d42f9de",
+  "id": "ACT02",
+  "source": "d08fd2b99d9d2dd000515fc0f86fd2fc3df92501",
+  "expectedMaster": "6d9dc576fd36d5fb76358aecd969b1913d42f9de",
+  "candidate": "57e173f5acec93fa830c0982fbbedb37dd28e3ca",
   "files": {
     "regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
     "growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
@@ -13,18 +13,18 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "abb2cbf838f9e7103bcca953088492b2fafef7f3",
+    "index.html": "b48a1e2dc38fae3a7ef4f159d3d5d2ce0659de0d",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "f15ba9b32578ff0e3214e593db0d9d06f167dab0",
+    "regional-view.mjs": "ce132dead6cae2910f0ea81ff4688b52dc108324",
     "visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "8d26677c453d787a6f9e1a408e72683b39feb397",
+    "README.md": "15f8d4e77b4b2581d0be83e42367af1aab40160d",
     "visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
     "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
     "visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
-    "visual-emitters.mjs": "0fccf6ba389c48f5f7029cb7c8370a865e732e73",
+    "visual-emitters.mjs": "40bbbff9fa35a8dbc727a272d7ece03f36c492e4",
     "visual-ambient.mjs": "f5457b1c6a2ff89ee6e52b615deb7b7cd8d5f37c",
     "visual-volume.mjs": "ccad87f30d0589a002cc95edd2fb2fdbb3605730",
     "visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
@@ -49,8 +49,9 @@
     "portable/v1/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "portable/v1/visual-volume.mjs": "2bfac10ba9dde92ebb24a127f4b2875c5e98f5c2",
     "portable/v1/witness.mjs": "4b99bde0dc6e85a0320edb7e2ea4dce7b24b3bb2",
-    "visual-actor.mjs": "59ef10ce40eed8b6c7d6e6ff892307901dca6b89",
-    "release.json": "99b31a95b3d49d0908d99c909cfd4ec9893e25d3"
+    "visual-actor.mjs": "6862b0400c506d15c5aa02e4e70a14266793e80f",
+    "visual-route-motion.mjs": "ca30bc9933302a54a030fb5bc9e2e76357e4c37e",
+    "release.json": "b6df007625bc4da4b6b5dc3f0022e663087f95ec"
   },
   "changed": [
     "README.md",
@@ -58,14 +59,13 @@
     "regional-view.mjs",
     "release.json",
     "visual-actor.mjs",
-    "visual-ambient.mjs",
     "visual-emitters.mjs",
-    "visual-volume.mjs"
+    "visual-route-motion.mjs"
   ],
   "qualification": {
-    "workflow": 52790116422,
-    "job": 163400860917,
-    "artifact": 18256463973,
+    "workflow": 52793185161,
+    "job": 163411461241,
+    "artifact": 18258768422,
     "proof": {
       "status": "passed",
       "frozenOrigin": {
@@ -154,14 +154,14 @@
             "excluded": 2312,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 17.39999999999418
+            "submissionMs": 17.79999999993015
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 7.699999999982538
+          "submissionMs": 7.299999999930151
         },
         "v2": {
           "active": true,
@@ -178,14 +178,14 @@
             "excluded": 2312,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 17.39999999999418
+            "submissionMs": 17.79999999993015
           },
           "occlusionRequested": false,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": false,
-          "submissionMs": 0.3000000000174623
+          "submissionMs": 0.09999999997671694
         },
         "mistEffect": {
           "width": 420,
@@ -229,14 +229,14 @@
             "excluded": 2312,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 17.39999999999418
+            "submissionMs": 17.79999999993015
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.20000000001164153
+          "submissionMs": 0.19999999995343387
         },
         "rotatedEffect": {
           "width": 420,
@@ -275,14 +275,14 @@
             "excluded": 2312,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 17.39999999999418
+            "submissionMs": 17.79999999993015
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.10000000000582077
+          "submissionMs": 0.10000000009313226
         },
         "reuse": {
           "active": true,
@@ -297,7 +297,7 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.20000000001164153
+          "submissionMs": 0.09999999997671694
         },
         "orthoVol": {
           "active": true,
@@ -312,14 +312,14 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.20000000001164153
+          "submissionMs": 0.10000000009313226
         },
         "local": {
           "active": true,
           "changed": false,
           "casting": true,
           "refresh": false,
-          "generation": 7,
+          "generation": 6,
           "route": {
             "id": "site:1847→site:12777:2",
             "from": "site:1847",
@@ -327,7 +327,7 @@
             "length": 393.4019255956958,
             "points": 99
           },
-          "cycle": 0.11131056995530036,
+          "cycle": 0.11042216555953925,
           "states": [
             {
               "id": "amber",
@@ -335,53 +335,106 @@
               "cast": true,
               "position": [
                 20,
-                6.91634467992302,
-                -156.2137015187054
+                6.9171304961263544,
+                -156.56320063528935
               ],
-              "metres": 43.78979255956954,
+              "metres": 43.44029255956944,
               "segment": 10,
               "range": 19,
               "intensity": 62,
               "heading": 0,
+              "sampleHeading": 0,
+              "rootPosition": [
+                20,
+                6.9171304961263544,
+                -156.56320063528935
+              ],
               "forward": true,
+              "grounding": {
+                "turn": {
+                  "heading": 0,
+                  "turnWeight": 0.26471041656878413,
+                  "turnDelta": 0,
+                  "progress": 0.1687046712523576,
+                  "speedScale": 1
+                },
+                "pace": 3,
+                "contacts": {
+                  "left": {
+                    "stance": true,
+                    "center": [
+                      19.875,
+                      6.937645875071672,
+                      -156.23365773911434
+                    ],
+                    "expected": [
+                      19.875,
+                      6.937645875071672,
+                      -156.23365773911434
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.0007917595672521927,
+                    "clearance": 0.0007917595672521927
+                  },
+                  "right": {
+                    "stance": false,
+                    "center": [
+                      20.125,
+                      6.9272284696087,
+                      -156.99368133146066
+                    ],
+                    "expected": [
+                      20.125,
+                      6.9272284696087,
+                      -156.99368133146066
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.023814429071607357,
+                    "clearance": 0.0007682476014796435
+                  }
+                },
+                "projectedRootDelta": 0
+              },
               "pose": {
-                "phase": 0.27288476864627853,
-                "pelvisY": 0.906,
+                "phase": 0.04723005212295561,
+                "pelvisY": 0.7656945470765675,
                 "motion": "gait",
                 "stride": 1.5488264787232118,
-                "traveled": 43.78979255956954,
+                "traveled": 43.44029255956944,
                 "feet": {
                   "left": [
-                    -0.125,
-                    0.08,
-                    -0.019956270851578806
+                    -0.11294106656409397,
+                    0.09975448888540583,
+                    0.2637268982695673
                   ],
                   "right": [
-                    0.125,
-                    0.2095380164810008,
-                    0.03239778409281319
+                    0.13524846715213457,
+                    0.08958822286798185,
+                    -0.49630067166236813
                   ]
                 },
                 "stance": {
                   "left": true,
                   "right": false
                 },
-                "limbError": 1.1102230246251565e-16
+                "limbError": 0
               },
               "lampPosition": [
                 20.45,
-                8.01822084143385,
-                -155.95395951555784
+                8.010639521143435,
+                -156.32089016650377
               ],
               "lightPosition": [
                 20.45,
-                8.01822084143385,
-                -155.95395951555784
+                8.010639521143435,
+                -156.32089016650377
               ],
               "socketPosition": [
                 20.45,
-                8.01822084143385,
-                -155.95395951555784
+                8.010639521143435,
+                -156.32089016650377
               ],
               "socketError": 0
             },
@@ -391,53 +444,106 @@
               "cast": false,
               "position": [
                 20,
-                6.868168312421631,
-                -149.7138888333044
+                6.87144970146137,
+                -150.06337342879615
               ],
-              "metres": 50.28979255956963,
+              "metres": 49.94029255956953,
               "segment": 12,
               "range": 17,
               "intensity": 46,
               "heading": 0,
+              "sampleHeading": 0,
+              "rootPosition": [
+                20,
+                6.871449701461369,
+                -150.06337342879615
+              ],
               "forward": true,
+              "grounding": {
+                "turn": {
+                  "heading": 0,
+                  "turnWeight": 0,
+                  "turnDelta": 0,
+                  "progress": 0,
+                  "speedScale": 1
+                },
+                "pace": 3,
+                "contacts": {
+                  "left": {
+                    "stance": true,
+                    "center": [
+                      19.875,
+                      6.891441182625888,
+                      -150.0385248800241
+                    ],
+                    "expected": [
+                      19.875,
+                      6.891441182625888,
+                      -150.0385248800241
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.0008033464256183009,
+                    "clearance": 0.0008033464256183009
+                  },
+                  "right": {
+                    "stance": false,
+                    "center": [
+                      20.125,
+                      6.988470352294729,
+                      -150.11606091923935
+                    ],
+                    "expected": [
+                      20.125,
+                      6.988470352294729,
+                      -150.11606091923935
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.13009006177240323,
+                    "clearance": 0.0008061496630880072
+                  }
+                },
+                "projectedRootDelta": -8.881784197001252e-16
+              },
               "pose": {
-                "phase": 0.4696105408957365,
-                "pelvisY": 0.8461230977799812,
+                "phase": 0.2439558243724207,
+                "pelvisY": 0.906,
                 "motion": "gait",
                 "stride": 1.5488264787232118,
-                "traveled": 50.28979255956963,
+                "traveled": 49.94029255956953,
                 "feet": {
                   "left": [
-                    -0.125,
-                    0.08,
-                    -0.32465035595881137
+                    -0.1135384035336422,
+                    0.09980252669046763,
+                    -0.04038050011337191
                   ],
                   "right": [
-                    0.125,
-                    0.10568666242989783,
-                    0.3934188527806732
+                    0.1346238502499837,
+                    0.19703578664777233,
+                    -0.11796351626406931
                   ]
                 },
                 "stance": {
                   "left": true,
                   "right": false
                 },
-                "limbError": 1.5265566588595902e-16
+                "limbError": 1.3877787807814457e-17
               },
               "lampPosition": [
                 20.450000000000003,
-                7.960445725833811,
-                -149.47414422202903
+                7.973441049134039,
+                -149.80339145447812
               ],
               "lightPosition": [
                 20.450000000000003,
-                7.960445725833811,
-                -149.47414422202903
+                7.973441049134039,
+                -149.80339145447812
               ],
               "socketPosition": [
                 20.450000000000003,
-                7.960445725833811,
-                -149.47414422202903
+                7.973441049134039,
+                -149.80339145447812
               ],
               "socketError": 0
             }
@@ -445,43 +551,1345 @@
           "shadowMode": "primary",
           "actorMode": "articulated",
           "actorMotion": "gait",
-          "poseRevision": "[\"site:1847→site:12777:2\",0.11131056995530036,\"articulated\",\"gait\"]",
+          "locomotionMode": "terrain",
+          "poseRevision": "[\"site:1847→site:12777:2\",0.11042216555953925,\"articulated\",\"gait\",\"terrain\"]",
           "distortionFallback": false,
           "lastMap": {
-            "generation": 7,
+            "generation": 6,
             "maps": {
               "amber": {
                 "faceSize": 512,
                 "width": 2048,
                 "height": 1024,
                 "draws": {
-                  "draws": 132,
-                  "triangles": 237444
+                  "draws": 135,
+                  "triangles": 237594
                 }
               }
             },
-            "submissionMs": 10.800000000017462
+            "submissionMs": 18
           },
-          "submissionMs": 1561.8999999999942
+          "submissionMs": 133.40000000002328
         }
       },
       "mobile": "no horizontal overflow; state and geometry unchanged; software renderer only",
       "screenshots": 2
     },
-    "pose": {
-      "samples": 363,
-      "maxLimbError": 1.665695898455916e-16,
-      "maxSegmentError": 3.3306690738754696e-16,
-      "straightStanceDrift": 0,
-      "socketError": 3.597533769998862e-16,
-      "footError": 2.7755575615628914e-16,
-      "physicalSegments": 24,
-      "idleKneeFlex": 29.7296737990786,
-      "idleInvariant": true,
-      "wrapExact": true,
-      "routeUnchanged": true
+    "unit": {
+      "samples": 933,
+      "maxDrift": 2.50765443198608e-14,
+      "maxPenetration": 2.7755575615628914e-16,
+      "maxReachError": 2.0014830212433607e-16,
+      "maxCenterError": 9.036560719766055e-16,
+      "maxMeshError": 1.7850093837272237e-15,
+      "maxBoundaryJump": 0.000055439870372708804,
+      "headingStep": 0.11085322922497064,
+      "rawStep": 3.141592653589793,
+      "paceReplayError": 2.6645352591003757e-15,
+      "minTurnSpeed": 0.5999999999999999,
+      "nominal": 3,
+      "period": 16.614405586473765,
+      "rawCrossingSeconds": 12.439320936328938
     },
     "actor": {
+      "status": "passed",
+      "measure": {
+        "route": "site:1847→site:12777:2",
+        "length": 393.4019255956958,
+        "samples": 10491,
+        "maxDrift": 6.777918748593949e-13,
+        "maxPenetration": 1.7763568394002505e-15,
+        "maxReachError": 1.6653401838144757e-16,
+        "maxCenterError": 2.842170943040401e-14,
+        "maxRootProjection": 5.329070518200751e-15,
+        "maxClearance": 0.002628428686517026,
+        "maxHeadingStep": 0.2077590537517884,
+        "maxRawStep": 3.141592653589793,
+        "maxBoundaryJump": 0.00005543987021485798,
+        "minPelvis": 0.6259135165469178,
+        "maxPelvis": 0.906,
+        "paceReplayError": 2.6006974351844292e-14,
+        "minTurnSpeed": 0.5999999999999999,
+        "period": 274.2189992768369,
+        "nominalSeconds": 262.2679503971305,
+        "steep": {
+          "cycle": 1.5519969497664665,
+          "slope": 0.44098101670675866,
+          "side": "right",
+          "root": [
+            28,
+            8.047565442721789,
+            -40.42784965358697
+          ]
+        },
+        "turn": {
+          "at": 4.000001236611028,
+          "from": -1.5707963267948966,
+          "to": 0,
+          "delta": 1.5707963267948966,
+          "window": 0.85,
+          "cycle": 0.010167721549797091
+        }
+      },
+      "steep": {
+        "active": true,
+        "changed": false,
+        "casting": true,
+        "refresh": false,
+        "generation": 8,
+        "route": {
+          "id": "site:1847→site:12777:2",
+          "from": "site:1847",
+          "to": "site:12777",
+          "length": 393.4019255956958,
+          "points": 99
+        },
+        "cycle": 1.55199694976647,
+        "states": [
+          {
+            "id": "amber",
+            "active": true,
+            "cast": true,
+            "position": [
+              28,
+              8.047565442722023,
+              -40.42784965358834
+            ],
+            "metres": 176.24526263461598,
+            "segment": 43,
+            "range": 19,
+            "intensity": 62,
+            "heading": 3.141592653589793,
+            "sampleHeading": 3.141592653589793,
+            "rootPosition": [
+              28,
+              8.047565442722023,
+              -40.42784965358834
+            ],
+            "forward": false,
+            "grounding": {
+              "turn": {
+                "heading": 3.141592653589793,
+                "turnWeight": 0.4838500055627989,
+                "turnDelta": 0,
+                "progress": 0.755384163920232,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    28.125,
+                    8.108999877368737,
+                    -40.50840183867369
+                  ],
+                  "expected": [
+                    28.125,
+                    8.108999877368737,
+                    -40.50840183867369
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.001688425409360761,
+                  "clearance": 0.001688425409360761
+                },
+                "right": {
+                  "stance": false,
+                  "center": [
+                    27.875,
+                    8.084800647898316,
+                    -40.260538335339234
+                  ],
+                  "expected": [
+                    27.875,
+                    8.084800647898316,
+                    -40.260538335339234
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.12398823551507299,
+                  "clearance": 0.001666462489541054
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0.2072252406833286,
+              "pelvisY": 0.9012647991864773,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 610.5585885567756,
+              "feet": {
+                "left": [
+                  -0.10003724146668702,
+                  0.12527275343486188,
+                  0.0027220511993704243
+                ],
+                "right": [
+                  0.15265000376668778,
+                  0.10016396444202513,
+                  -0.24497371937717818
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": false
+              },
+              "limbError": 0
+            },
+            "lampPosition": [
+              27.55,
+              9.149134648007765,
+              -40.68695216460031
+            ],
+            "lightPosition": [
+              27.55,
+              9.149134648007765,
+              -40.68695216460031
+            ],
+            "socketPosition": [
+              27.55,
+              9.149134648007765,
+              -40.68695216460031
+            ],
+            "socketError": 0
+          },
+          {
+            "id": "cyan",
+            "active": true,
+            "cast": false,
+            "position": [
+              28,
+              9.155727078472374,
+              -46.83268773208478
+            ],
+            "metres": 169.7452626346159,
+            "segment": 42,
+            "range": 17,
+            "intensity": 46,
+            "heading": 3.141592653589793,
+            "sampleHeading": 3.141592653589793,
+            "rootPosition": [
+              28,
+              9.15572707847237,
+              -46.83268773208478
+            ],
+            "forward": false,
+            "grounding": {
+              "turn": {
+                "heading": 3.141592653589793,
+                "turnWeight": 0,
+                "turnDelta": 0,
+                "progress": 0,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    28.125,
+                    9.164113741550882,
+                    -46.61303084251045
+                  ],
+                  "expected": [
+                    28.125,
+                    9.164113741550882,
+                    -46.61303084251045
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0017316771887010418,
+                  "clearance": 0.0017316771887010418
+                },
+                "right": {
+                  "stance": false,
+                  "center": [
+                    27.875,
+                    9.243677351950288,
+                    -47.21714332277981
+                  ],
+                  "expected": [
+                    27.875,
+                    9.243677351950288,
+                    -47.21714332277981
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.07816591069929402,
+                  "clearance": 0.0017201115571090497
+                }
+              },
+              "projectedRootDelta": -3.552713678800501e-15
+            },
+            "pose": {
+              "phase": 0.4039510129327937,
+              "pelvisY": 0.8555120076047809,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 617.0585885567757,
+              "feet": {
+                "left": [
+                  -0.10050472286620508,
+                  0.07224618449711251,
+                  -0.2976180524846299
+                ],
+                "right": [
+                  0.15220086617597775,
+                  0.15090468519317035,
+                  0.30665549477694753
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": false
+              },
+              "limbError": 6.206335383118183e-17
+            },
+            "lampPosition": [
+              27.549999999999997,
+              10.25253734728821,
+              -47.081875792117785
+            ],
+            "lightPosition": [
+              27.549999999999997,
+              10.25253734728821,
+              -47.081875792117785
+            ],
+            "socketPosition": [
+              27.549999999999997,
+              10.25253734728821,
+              -47.081875792117785
+            ],
+            "socketError": 0
+          }
+        ],
+        "shadowMode": "primary",
+        "actorMode": "articulated",
+        "actorMotion": "gait",
+        "locomotionMode": "terrain",
+        "poseRevision": "[\"site:1847→site:12777:2\",1.55199694976647,\"articulated\",\"gait\",\"terrain\"]",
+        "distortionFallback": false,
+        "lastMap": {
+          "generation": 8,
+          "maps": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 120,
+                "triangles": 224384
+              }
+            }
+          },
+          "submissionMs": 40.39999999990687
+        },
+        "submissionMs": 3440.79999999993
+      },
+      "flat": {
+        "active": true,
+        "changed": true,
+        "casting": true,
+        "refresh": true,
+        "generation": 9,
+        "route": {
+          "id": "site:1847→site:12777:2",
+          "from": "site:1847",
+          "to": "site:12777",
+          "length": 393.4019255956958,
+          "points": 99
+        },
+        "cycle": 1.55199694976647,
+        "states": [
+          {
+            "id": "amber",
+            "active": true,
+            "cast": true,
+            "position": [
+              28,
+              8.047565442722023,
+              -40.42784965358834
+            ],
+            "metres": 176.24526263461598,
+            "segment": 43,
+            "range": 19,
+            "intensity": 62,
+            "heading": 3.141592653589793,
+            "sampleHeading": 3.141592653589793,
+            "rootPosition": [
+              28,
+              8.047565442722023,
+              -40.42784965358834
+            ],
+            "forward": false,
+            "grounding": null,
+            "pose": {
+              "phase": 0.2072252406833286,
+              "pelvisY": 0.906,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 610.5585885567756,
+              "feet": {
+                "left": [
+                  -0.125,
+                  0.08,
+                  0.08173894463790521
+                ],
+                "right": [
+                  0.125,
+                  0.20232177302553203,
+                  -0.1306849107010355
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": false
+              },
+              "limbError": 7.076311083754596e-17
+            },
+            "lampPosition": [
+              27.549999999999997,
+              9.149134648007767,
+              -40.68695216460031
+            ],
+            "lightPosition": [
+              27.549999999999997,
+              9.149134648007767,
+              -40.68695216460031
+            ],
+            "socketPosition": [
+              27.549999999999997,
+              9.149134648007767,
+              -40.68695216460031
+            ],
+            "socketError": 0
+          },
+          {
+            "id": "cyan",
+            "active": true,
+            "cast": false,
+            "position": [
+              28,
+              9.155727078472374,
+              -46.83268773208478
+            ],
+            "metres": 169.7452626346159,
+            "segment": 42,
+            "range": 17,
+            "intensity": 46,
+            "heading": 3.141592653589793,
+            "sampleHeading": 3.141592653589793,
+            "rootPosition": [
+              28,
+              9.155727078472374,
+              -46.83268773208478
+            ],
+            "forward": false,
+            "grounding": null,
+            "pose": {
+              "phase": 0.4039510129327937,
+              "pelvisY": 0.887945198482199,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 617.0585885567757,
+              "feet": {
+                "left": [
+                  -0.125,
+                  0.08,
+                  -0.22295514046933834
+                ],
+                "right": [
+                  0.125,
+                  0.1564457991421851,
+                  0.3188554260355431
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": false
+              },
+              "limbError": 1.7554167342883506e-16
+            },
+            "lampPosition": [
+              27.549999999999997,
+              10.252537347288216,
+              -47.081875792117785
+            ],
+            "lightPosition": [
+              27.549999999999997,
+              10.252537347288216,
+              -47.081875792117785
+            ],
+            "socketPosition": [
+              27.549999999999997,
+              10.252537347288216,
+              -47.081875792117785
+            ],
+            "socketError": 0
+          }
+        ],
+        "shadowMode": "primary",
+        "actorMode": "articulated",
+        "actorMotion": "gait",
+        "locomotionMode": "flat",
+        "poseRevision": "[\"site:1847→site:12777:2\",1.55199694976647,\"articulated\",\"gait\",\"flat\"]",
+        "distortionFallback": false,
+        "lastMap": {
+          "generation": 9,
+          "maps": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 120,
+                "triangles": 224384
+              }
+            }
+          },
+          "submissionMs": 28.600000000093132
+        },
+        "submissionMs": 28.600000000093132
+      },
+      "corner": {
+        "a": {
+          "active": true,
+          "changed": false,
+          "casting": true,
+          "refresh": false,
+          "generation": 11,
+          "route": {
+            "id": "site:1847→site:12777:2",
+            "from": "site:1847",
+            "to": "site:12777",
+            "length": 393.4019255956958,
+            "points": 99
+          },
+          "cycle": 0.00946772154979709,
+          "states": [
+            {
+              "id": "amber",
+              "active": true,
+              "cast": true,
+              "position": [
+                20.27538126278209,
+                6.452786607703221,
+                -196
+              ],
+              "metres": 3.724619888694059,
+              "segment": 0,
+              "range": 19,
+              "intensity": 62,
+              "heading": -1.153721963577701,
+              "sampleHeading": -1.5707963267948966,
+              "rootPosition": [
+                20.27538126278209,
+                6.45278660770322,
+                -196
+              ],
+              "forward": true,
+              "grounding": {
+                "turn": {
+                  "heading": -1.153721963577701,
+                  "turnWeight": 0.7531252845773855,
+                  "turnDelta": 1.5707963267948966,
+                  "progress": 0.3380109718135511,
+                  "speedScale": 0.6987498861690458
+                },
+                "pace": 2.096249658507137,
+                "contacts": {
+                  "left": {
+                    "stance": true,
+                    "center": [
+                      20.478179701925853,
+                      6.451382996849157,
+                      -196.12314173603133
+                    ],
+                    "expected": [
+                      20.478179701925853,
+                      6.451382996849157,
+                      -196.12314173603133
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.00006133891989001938,
+                    "clearance": 0.00006133891989001938
+                  },
+                  "right": {
+                    "stance": false,
+                    "center": [
+                      20.23301416566679,
+                      6.532675034992052,
+                      -195.69506943203623
+                    ],
+                    "expected": [
+                      20.23301416566679,
+                      6.532675034992052,
+                      -195.69506943203623
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.07591655732443314,
+                    "clearance": 0.00005707989048087114
+                  }
+                },
+                "projectedRootDelta": -8.881784197001252e-16
+              },
+              "pose": {
+                "phase": 0.40480127364847274,
+                "pelvisY": 0.8536006630693739,
+                "motion": "gait",
+                "stride": 1.5488264787232118,
+                "traveled": 3.724619888694059,
+                "feet": {
+                  "left": [
+                    -0.015250800441054035,
+                    0.07844220157984694,
+                    -0.29971854311244067
+                  ],
+                  "right": [
+                    0.22252797769425797,
+                    0.15907757620028562,
+                    0.10788792494889936
+                  ]
+                },
+                "stance": {
+                  "left": true,
+                  "right": false
+                },
+                "limbError": 1.3877787807814457e-17
+              },
+              "lampPosition": [
+                20.229944134143352,
+                7.549543995632194,
+                -195.48767660273566
+              ],
+              "lightPosition": [
+                20.229944134143352,
+                7.549543995632194,
+                -195.48767660273566
+              ],
+              "socketPosition": [
+                20.229944134143352,
+                7.549543995632194,
+                -195.48767660273566
+              ],
+              "socketError": 0
+            },
+            {
+              "id": "cyan",
+              "active": true,
+              "cast": false,
+              "position": [
+                20,
+                6.542347531694455,
+                -189.77602470974458
+              ],
+              "metres": 10.224619888693965,
+              "segment": 2,
+              "range": 17,
+              "intensity": 46,
+              "heading": 0,
+              "sampleHeading": 0,
+              "rootPosition": [
+                20,
+                6.542347531694455,
+                -189.77602470974458
+              ],
+              "forward": true,
+              "grounding": {
+                "turn": {
+                  "heading": 0,
+                  "turnWeight": 0,
+                  "turnDelta": 0,
+                  "progress": 0,
+                  "speedScale": 1
+                },
+                "pace": 3,
+                "contacts": {
+                  "left": {
+                    "stance": false,
+                    "center": [
+                      19.875,
+                      6.6069314951748055,
+                      -190.1860765443851
+                    ],
+                    "expected": [
+                      19.875,
+                      6.6069314951748055,
+                      -190.1860765443851
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.06640502065081932,
+                    "clearance": 0.0002830728579636954
+                  },
+                  "right": {
+                    "stance": true,
+                    "center": [
+                      20.125,
+                      6.543406554599747,
+                      -189.5306069478332
+                    ],
+                    "expected": [
+                      20.125,
+                      6.543406554599747,
+                      -189.5306069478332
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.0002870590851227206,
+                    "clearance": 0.0002870590851227206
+                  }
+                },
+                "projectedRootDelta": 0
+              },
+              "pose": {
+                "phase": 0.6015270458978188,
+                "pelvisY": 0.8330941193070316,
+                "motion": "gait",
+                "stride": 1.5488264787232118,
+                "traveled": 10.224619888693965,
+                "feet": {
+                  "left": [
+                    -0.12243210453159037,
+                    0.1434705105415599,
+                    -0.4773297552803797
+                  ],
+                  "right": [
+                    0.12721136066670624,
+                    0.08002996719901656,
+                    0.17822624577013357
+                  ]
+                },
+                "stance": {
+                  "left": false,
+                  "right": true
+                },
+                "limbError": 1.1102230246251565e-16
+              },
+              "lampPosition": [
+                20.450000000000003,
+                7.625201287333253,
+                -189.55591271883043
+              ],
+              "lightPosition": [
+                20.450000000000003,
+                7.625201287333253,
+                -189.55591271883043
+              ],
+              "socketPosition": [
+                20.450000000000003,
+                7.625201287333253,
+                -189.55591271883043
+              ],
+              "socketError": 0
+            }
+          ],
+          "shadowMode": "primary",
+          "actorMode": "articulated",
+          "actorMotion": "gait",
+          "locomotionMode": "terrain",
+          "poseRevision": "[\"site:1847→site:12777:2\",0.00946772154979709,\"articulated\",\"gait\",\"terrain\"]",
+          "distortionFallback": false,
+          "lastMap": {
+            "generation": 11,
+            "maps": {
+              "amber": {
+                "faceSize": 512,
+                "width": 2048,
+                "height": 1024,
+                "draws": {
+                  "draws": 313,
+                  "triangles": 161218
+                }
+              }
+            },
+            "submissionMs": 36.70000000006985
+          },
+          "submissionMs": 10.699999999953434
+        },
+        "b": {
+          "active": true,
+          "changed": true,
+          "casting": true,
+          "refresh": true,
+          "generation": 12,
+          "route": {
+            "id": "site:1847→site:12777:2",
+            "from": "site:1847",
+            "to": "site:12777",
+            "length": 393.4019255956958,
+            "points": 99
+          },
+          "cycle": 0.0108677215497971,
+          "states": [
+            {
+              "id": "amber",
+              "active": true,
+              "cast": true,
+              "position": [
+                20,
+                6.4567859030052,
+                -195.72464463409122
+              ],
+              "metres": 4.275382584527972,
+              "segment": 1,
+              "range": 19,
+              "intensity": 62,
+              "heading": -0.41707436321709207,
+              "sampleHeading": 0,
+              "rootPosition": [
+                20,
+                6.4567859030052,
+                -195.72464463409122
+              ],
+              "forward": true,
+              "grounding": {
+                "turn": {
+                  "heading": -0.41707436321709207,
+                  "turnWeight": 0.7531252845772562,
+                  "turnDelta": 1.5707963267948966,
+                  "progress": 0.661989028186498,
+                  "speedScale": 0.6987498861690975
+                },
+                "pace": 2.0962496585072925,
+                "contacts": {
+                  "left": {
+                    "stance": false,
+                    "center": [
+                      20.175833476293736,
+                      6.589120003515708,
+                      -195.53556388630363
+                    ],
+                    "expected": [
+                      20.175833476293736,
+                      6.589120003515708,
+                      -195.53556388630363
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.13016272627128167,
+                    "clearance": 0.00016317461558834623
+                  },
+                  "right": {
+                    "stance": true,
+                    "center": [
+                      20.114245664780515,
+                      6.457502545824717,
+                      -195.6745420402332
+                    ],
+                    "expected": [
+                      20.114245664780515,
+                      6.457502545824717,
+                      -195.6745420402332
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.00024926636590905105,
+                    "clearance": 0.00024926636590905105
+                  }
+                },
+                "projectedRootDelta": 0
+              },
+              "pose": {
+                "phase": 0.7604012736484336,
+                "pelvisY": 0.906,
+                "motion": "gait",
+                "stride": 1.5488264787232118,
+                "traveled": 4.275382584527972,
+                "feet": {
+                  "left": [
+                    0.2554471523656299,
+                    0.21151301748522044,
+                    0.03715127704651053
+                  ],
+                  "right": [
+                    0.12465614763446271,
+                    0.07979933921069016,
+                    -0.06756811284685076
+                  ]
+                },
+                "stance": {
+                  "left": false,
+                  "right": true
+                },
+                "limbError": 0
+              },
+              "lampPosition": [
+                20.326335133885024,
+                7.534811520075063,
+                -195.35030815687236
+              ],
+              "lightPosition": [
+                20.326335133885024,
+                7.534811520075063,
+                -195.35030815687236
+              ],
+              "socketPosition": [
+                20.326335133885024,
+                7.534811520075063,
+                -195.35030815687236
+              ],
+              "socketError": 0
+            },
+            {
+              "id": "cyan",
+              "active": true,
+              "cast": false,
+              "position": [
+                20,
+                6.550863985637599,
+                -189.22532786289082
+              ],
+              "metres": 10.775382584528053,
+              "segment": 2,
+              "range": 17,
+              "intensity": 46,
+              "heading": 0,
+              "sampleHeading": 0,
+              "rootPosition": [
+                20,
+                6.5508639856376,
+                -189.22532786289082
+              ],
+              "forward": true,
+              "grounding": {
+                "turn": {
+                  "heading": 0,
+                  "turnWeight": 0,
+                  "turnDelta": 0,
+                  "progress": 0,
+                  "speedScale": 1
+                },
+                "pace": 3,
+                "contacts": {
+                  "left": {
+                    "stance": false,
+                    "center": [
+                      19.875,
+                      6.599286497339853,
+                      -188.79114362557354
+                    ],
+                    "expected": [
+                      19.875,
+                      6.599286497339853,
+                      -188.79114362557354
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.03631376572051259,
+                    "clearance": 0.00031222223963833784
+                  },
+                  "right": {
+                    "stance": true,
+                    "center": [
+                      20.125,
+                      6.543406554599747,
+                      -189.5306069478332
+                    ],
+                    "expected": [
+                      20.125,
+                      6.543406554599747,
+                      -189.5306069478332
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.0002870590851227206,
+                    "clearance": 0.0002870590851227206
+                  }
+                },
+                "projectedRootDelta": 8.881784197001252e-16
+              },
+              "pose": {
+                "phase": 0.9571270458978924,
+                "pelvisY": 0.8226457938613355,
+                "motion": "gait",
+                "stride": 1.5488264787232118,
+                "traveled": 10.775382584528053,
+                "feet": {
+                  "left": [
+                    -0.12191563580397968,
+                    0.127290807910442,
+                    0.36690661436043115
+                  ],
+                  "right": [
+                    0.12721136066670624,
+                    0.07151351325587196,
+                    -0.37247060108362007
+                  ]
+                },
+                "stance": {
+                  "left": false,
+                  "right": true
+                },
+                "limbError": 1.1102230246251565e-16
+              },
+              "lampPosition": [
+                20.45,
+                7.637670394328079,
+                -188.996981178119
+              ],
+              "lightPosition": [
+                20.45,
+                7.637670394328079,
+                -188.996981178119
+              ],
+              "socketPosition": [
+                20.45,
+                7.637670394328079,
+                -188.996981178119
+              ],
+              "socketError": 0
+            }
+          ],
+          "shadowMode": "primary",
+          "actorMode": "articulated",
+          "actorMotion": "gait",
+          "locomotionMode": "terrain",
+          "poseRevision": "[\"site:1847→site:12777:2\",0.0108677215497971,\"articulated\",\"gait\",\"terrain\"]",
+          "distortionFallback": false,
+          "lastMap": {
+            "generation": 12,
+            "maps": {
+              "amber": {
+                "faceSize": 512,
+                "width": 2048,
+                "height": 1024,
+                "draws": {
+                  "draws": 325,
+                  "triangles": 161552
+                }
+              }
+            },
+            "submissionMs": 29.29999999993015
+          },
+          "submissionMs": 29.29999999993015
+        },
+        "followA": {
+          "target": [
+            20.27538126278209,
+            7.3027866077032195,
+            -196
+          ],
+          "distance": 7,
+          "follow": true,
+          "angle": -0.9207963267948965
+        },
+        "followB": {
+          "target": [
+            20,
+            7.3067859030052,
+            -195.72464463409122
+          ],
+          "distance": 7,
+          "follow": true,
+          "angle": -0.9207963267948965
+        }
+      },
+      "night": {
+        "active": true,
+        "changed": false,
+        "casting": true,
+        "refresh": false,
+        "generation": 13,
+        "route": {
+          "id": "site:1847→site:12777:2",
+          "from": "site:1847",
+          "to": "site:12777",
+          "length": 393.4019255956958,
+          "points": 99
+        },
+        "cycle": 0.0108677215497971,
+        "states": [
+          {
+            "id": "amber",
+            "active": true,
+            "cast": true,
+            "position": [
+              20,
+              6.4567859030052,
+              -195.72464463409122
+            ],
+            "metres": 4.275382584527972,
+            "segment": 1,
+            "range": 19,
+            "intensity": 62,
+            "heading": -0.41707436321709207,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.4567859030052,
+              -195.72464463409122
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": -0.41707436321709207,
+                "turnWeight": 0.7531252845772562,
+                "turnDelta": 1.5707963267948966,
+                "progress": 0.661989028186498,
+                "speedScale": 0.6987498861690975
+              },
+              "pace": 2.0962496585072925,
+              "contacts": {
+                "left": {
+                  "stance": false,
+                  "center": [
+                    20.175833476293736,
+                    6.589120003515708,
+                    -195.53556388630363
+                  ],
+                  "expected": [
+                    20.175833476293736,
+                    6.589120003515708,
+                    -195.53556388630363
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.13016272627128167,
+                  "clearance": 0.00016317461558834623
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    20.114245664780515,
+                    6.457502545824717,
+                    -195.6745420402332
+                  ],
+                  "expected": [
+                    20.114245664780515,
+                    6.457502545824717,
+                    -195.6745420402332
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.00024926636590905105,
+                  "clearance": 0.00024926636590905105
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0.7604012736484336,
+              "pelvisY": 0.906,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 4.275382584527972,
+              "feet": {
+                "left": [
+                  0.2554471523656299,
+                  0.21151301748522044,
+                  0.03715127704651053
+                ],
+                "right": [
+                  0.12465614763446271,
+                  0.07979933921069016,
+                  -0.06756811284685076
+                ]
+              },
+              "stance": {
+                "left": false,
+                "right": true
+              },
+              "limbError": 0
+            },
+            "lampPosition": [
+              20.326335133885024,
+              7.534811520075063,
+              -195.35030815687236
+            ],
+            "lightPosition": [
+              20.326335133885024,
+              7.534811520075063,
+              -195.35030815687236
+            ],
+            "socketPosition": [
+              20.326335133885024,
+              7.534811520075063,
+              -195.35030815687236
+            ],
+            "socketError": 0
+          },
+          {
+            "id": "cyan",
+            "active": true,
+            "cast": true,
+            "position": [
+              20,
+              6.550863985637599,
+              -189.22532786289082
+            ],
+            "metres": 10.775382584528053,
+            "segment": 2,
+            "range": 17,
+            "intensity": 46,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.5508639856376,
+              -189.22532786289082
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0,
+                "turnDelta": 0,
+                "progress": 0,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": false,
+                  "center": [
+                    19.875,
+                    6.599286497339853,
+                    -188.79114362557354
+                  ],
+                  "expected": [
+                    19.875,
+                    6.599286497339853,
+                    -188.79114362557354
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.03631376572051259,
+                  "clearance": 0.00031222223963833784
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    20.125,
+                    6.543406554599747,
+                    -189.5306069478332
+                  ],
+                  "expected": [
+                    20.125,
+                    6.543406554599747,
+                    -189.5306069478332
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0002870590851227206,
+                  "clearance": 0.0002870590851227206
+                }
+              },
+              "projectedRootDelta": 8.881784197001252e-16
+            },
+            "pose": {
+              "phase": 0.9571270458978924,
+              "pelvisY": 0.8226457938613355,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 10.775382584528053,
+              "feet": {
+                "left": [
+                  -0.12191563580397968,
+                  0.127290807910442,
+                  0.36690661436043115
+                ],
+                "right": [
+                  0.12721136066670624,
+                  0.07151351325587196,
+                  -0.37247060108362007
+                ]
+              },
+              "stance": {
+                "left": false,
+                "right": true
+              },
+              "limbError": 1.1102230246251565e-16
+            },
+            "lampPosition": [
+              20.45,
+              7.637670394328079,
+              -188.996981178119
+            ],
+            "lightPosition": [
+              20.45,
+              7.637670394328079,
+              -188.996981178119
+            ],
+            "socketPosition": [
+              20.45,
+              7.637670394328079,
+              -188.996981178119
+            ],
+            "socketError": 0
+          }
+        ],
+        "shadowMode": "both",
+        "actorMode": "articulated",
+        "actorMotion": "gait",
+        "locomotionMode": "terrain",
+        "poseRevision": "[\"site:1847→site:12777:2\",0.0108677215497971,\"articulated\",\"gait\",\"terrain\"]",
+        "distortionFallback": false,
+        "lastMap": {
+          "generation": 13,
+          "maps": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 325,
+                "triangles": 161552
+              }
+            },
+            "cyan": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 265,
+                "triangles": 162354
+              }
+            }
+          },
+          "submissionMs": 1726.3999999999069
+        },
+        "submissionMs": 19.099999999976717
+      },
+      "frozenState": {
+        "count": "271",
+        "ink-faces": "56538",
+        "ink-segments": "225740",
+        "paid-components": "10966",
+        "occupation-components": "598",
+        "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+        "active-infrastructure": "9",
+        "farm-cells": "534",
+        "material-total": "78698",
+        "stored-material": "10874",
+        "reserved-material": "39",
+        "vegetation-segments": "785628",
+        "stratum-trees": "true"
+      },
+      "geometry": {
+        "vegetation": {
+          "plantCount": 3401,
+          "vertices": 1768746,
+          "triangles": 589582,
+          "woodVertices": 1178442,
+          "crownVertices": 590304,
+          "segments": 785628,
+          "fnv32": "6a1f93c4"
+        },
+        "terrain": {
+          "vertices": 15625,
+          "triangles": 30752,
+          "waterVertices": 30666,
+          "fnv32": "091cf16a"
+        }
+      },
+      "limitations": "Pose replay and actual heightfield tests; no handset FPS claim."
+    },
+    "priorActor": {
       "status": "passed",
       "state": {
         "count": "271",
@@ -517,10 +1925,10 @@
       },
       "day": {
         "active": true,
-        "changed": true,
+        "changed": false,
         "casting": true,
-        "refresh": true,
-        "generation": 5,
+        "refresh": false,
+        "generation": 7,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -544,7 +1952,14 @@
             "range": 19,
             "intensity": 62,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.923033637100755,
+              -160.66328943978382
+            ],
             "forward": true,
+            "grounding": null,
             "pose": {
               "phase": 0.40000000000002345,
               "pelvisY": 0.8896008088495112,
@@ -600,7 +2015,14 @@
             "range": 17,
             "intensity": 46,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.903819812674858,
+              -154.16334155056657
+            ],
             "forward": true,
+            "grounding": null,
             "pose": {
               "phase": 0.5967257722493713,
               "pelvisY": 0.8791276125967926,
@@ -646,10 +2068,11 @@
         "shadowMode": "primary",
         "actorMode": "articulated",
         "actorMotion": "gait",
-        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"articulated\",\"gait\"]",
+        "locomotionMode": "flat",
+        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"articulated\",\"gait\",\"flat\"]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 5,
+          "generation": 7,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -661,9 +2084,9 @@
               }
             }
           },
-          "submissionMs": 30.10000000000582
+          "submissionMs": 35.5
         },
-        "submissionMs": 30.10000000000582
+        "submissionMs": 3355.3000000000466
       },
       "unlitDayHash": "de5df9f58c737ac446e2cc43a84e05c0ebd07fa048c6f8e33ec9f3c4140f5669",
       "legacy": {
@@ -671,7 +2094,7 @@
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 8,
+        "generation": 10,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -695,7 +2118,14 @@
             "range": 19,
             "intensity": 62,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.923033637100755,
+              -160.66328943978382
+            ],
             "forward": true,
+            "grounding": null,
             "pose": null,
             "lampPosition": [
               20.56,
@@ -728,7 +2158,14 @@
             "range": 17,
             "intensity": 46,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.903819812674858,
+              -154.16334155056657
+            ],
             "forward": true,
+            "grounding": null,
             "pose": null,
             "lampPosition": [
               20.56,
@@ -751,10 +2188,11 @@
         "shadowMode": "primary",
         "actorMode": "legacy",
         "actorMotion": "gait",
-        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"legacy\",\"gait\"]",
+        "locomotionMode": "flat",
+        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"legacy\",\"gait\",\"flat\"]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 8,
+          "generation": 10,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -766,9 +2204,9 @@
               }
             }
           },
-          "submissionMs": 34.89999999999418
+          "submissionMs": 41.79999999993015
         },
-        "submissionMs": 34.89999999999418
+        "submissionMs": 41.79999999993015
       },
       "legacyDifference": {
         "changed": 86335,
@@ -781,7 +2219,7 @@
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 10,
+        "generation": 12,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -805,7 +2243,14 @@
             "range": 19,
             "intensity": 62,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.924115569118945,
+              -160.26988900195303
+            ],
             "forward": true,
+            "grounding": null,
             "pose": {
               "phase": 0.6539999999999928,
               "pelvisY": 0.9018391914592203,
@@ -861,7 +2306,14 @@
             "range": 17,
             "intensity": 46,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.9012400297393395,
+              -153.7699480836883
+            ],
             "forward": true,
+            "grounding": null,
             "pose": {
               "phase": 0.8507257722494543,
               "pelvisY": 0.906,
@@ -907,10 +2359,11 @@
         "shadowMode": "primary",
         "actorMode": "articulated",
         "actorMotion": "gait",
-        "poseRevision": "[\"site:1847→site:12777:2\",0.101,\"articulated\",\"gait\"]",
+        "locomotionMode": "flat",
+        "poseRevision": "[\"site:1847→site:12777:2\",0.101,\"articulated\",\"gait\",\"flat\"]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 10,
+          "generation": 12,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -922,9 +2375,9 @@
               }
             }
           },
-          "submissionMs": 21.79999999998836
+          "submissionMs": 27.699999999953434
         },
-        "submissionMs": 21.79999999998836
+        "submissionMs": 27.699999999953434
       },
       "stepDifference": {
         "changed": 96114,
@@ -935,7 +2388,7 @@
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 11,
+        "generation": 13,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -959,7 +2412,14 @@
             "range": 19,
             "intensity": 62,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.924115569118945,
+              -160.26988900195303
+            ],
             "forward": true,
+            "grounding": null,
             "pose": {
               "phase": 0,
               "pelvisY": 0.91,
@@ -1015,7 +2475,14 @@
             "range": 17,
             "intensity": 46,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.9012400297393395,
+              -153.7699480836883
+            ],
             "forward": true,
+            "grounding": null,
             "pose": {
               "phase": 0,
               "pelvisY": 0.91,
@@ -1061,10 +2528,11 @@
         "shadowMode": "primary",
         "actorMode": "articulated",
         "actorMotion": "idle",
-        "poseRevision": "[\"site:1847→site:12777:2\",0.101,\"articulated\",\"idle\"]",
+        "locomotionMode": "flat",
+        "poseRevision": "[\"site:1847→site:12777:2\",0.101,\"articulated\",\"idle\",\"flat\"]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 11,
+          "generation": 13,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -1076,9 +2544,9 @@
               }
             }
           },
-          "submissionMs": 18.40000000000873
+          "submissionMs": 21.900000000023283
         },
-        "submissionMs": 18.40000000000873
+        "submissionMs": 21.900000000023283
       },
       "depth": {
         "before": {
@@ -1097,7 +2565,7 @@
             "excluded": 2266,
             "normalCalls": 76,
             "normalTriangles": 69744,
-            "submissionMs": 67.40000000000873
+            "submissionMs": 68.09999999997672
           }
         },
         "after": {
@@ -1116,7 +2584,7 @@
             "excluded": 2308,
             "normalCalls": 55,
             "normalTriangles": 69438,
-            "submissionMs": 25.5
+            "submissionMs": 14.399999999906868
           }
         },
         "volume": {
@@ -1132,7 +2600,7 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.09999999999126885
+          "submissionMs": 0.19999999995343387
         }
       },
       "night": {
@@ -1140,7 +2608,7 @@
         "changed": false,
         "casting": true,
         "refresh": false,
-        "generation": 16,
+        "generation": 18,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -1164,7 +2632,14 @@
             "range": 19,
             "intensity": 62,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.923033637100755,
+              -160.66328943978382
+            ],
             "forward": true,
+            "grounding": null,
             "pose": {
               "phase": 0.40000000000002345,
               "pelvisY": 0.8896008088495112,
@@ -1220,7 +2695,14 @@
             "range": 17,
             "intensity": 46,
             "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.903819812674858,
+              -154.16334155056657
+            ],
             "forward": true,
+            "grounding": null,
             "pose": {
               "phase": 0.5967257722493713,
               "pelvisY": 0.8791276125967926,
@@ -1266,10 +2748,11 @@
         "shadowMode": "both",
         "actorMode": "articulated",
         "actorMotion": "gait",
-        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"articulated\",\"gait\"]",
+        "locomotionMode": "flat",
+        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"articulated\",\"gait\",\"flat\"]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 16,
+          "generation": 18,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -1290,16 +2773,16 @@
               }
             }
           },
-          "submissionMs": 1384.300000000003
+          "submissionMs": 1423.0999999999767
         },
-        "submissionMs": 12.10000000000582
+        "submissionMs": 8.099999999976717
       },
       "historic": {
         "active": false,
         "changed": true,
         "casting": false,
         "refresh": false,
-        "generation": 16,
+        "generation": 18,
         "route": null,
         "cycle": 0.1,
         "states": [
@@ -1313,7 +2796,10 @@
             "range": 19,
             "intensity": 0,
             "heading": null,
+            "sampleHeading": null,
+            "rootPosition": null,
             "forward": null,
+            "grounding": null,
             "pose": null,
             "lampPosition": null,
             "lightPosition": null,
@@ -1330,7 +2816,10 @@
             "range": 17,
             "intensity": 0,
             "heading": null,
+            "sampleHeading": null,
+            "rootPosition": null,
             "forward": null,
+            "grounding": null,
             "pose": null,
             "lampPosition": null,
             "lightPosition": null,
@@ -1341,10 +2830,11 @@
         "shadowMode": "both",
         "actorMode": "articulated",
         "actorMotion": "gait",
+        "locomotionMode": "flat",
         "poseRevision": null,
         "distortionFallback": false,
         "lastMap": {
-          "generation": 16,
+          "generation": 18,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -1365,9 +2855,9 @@
               }
             }
           },
-          "submissionMs": 1384.300000000003
+          "submissionMs": 1423.0999999999767
         },
-        "submissionMs": 28.39999999999418
+        "submissionMs": 30.099999999976717
       },
       "historyRouteOptions": 0,
       "mobile": "no horizontal overflow; software browser only"
@@ -1411,7 +2901,7 @@
                 "color": "ffa34d",
                 "pos": [
                   16.45,
-                  8.0462842453822,
+                  8.046284245382202,
                   -130.0398786933818
                 ],
                 "intensity": 62,
@@ -1420,9 +2910,9 @@
               {
                 "color": "75d6e5",
                 "pos": [
-                  16.454586579374933,
-                  7.9654860709123065,
-                  -124.44999999999999
+                  16.631918118525363,
+                  7.965486070912308,
+                  -124.30933640881513
                 ],
                 "intensity": 0,
                 "range": 17
@@ -1436,8 +2926,8 @@
             "width": 2048,
             "height": 1024,
             "draws": {
-              "draws": 128,
-              "triangles": 266856
+              "draws": 130,
+              "triangles": 266912
             }
           },
           "offMap": {
@@ -1445,20 +2935,20 @@
             "width": 2048,
             "height": 1024,
             "draws": {
-              "draws": 64,
-              "triangles": 2000
+              "draws": 66,
+              "triangles": 2056
             }
           },
           "groundOnly": {
-            "dark": 5563,
+            "dark": 5577,
             "bright": 0,
-            "mean": 0.24112798965740295,
+            "mean": 0.24167744020685342,
             "max": 30
           },
           "visibleGround": {
-            "dark": 8246,
+            "dark": 8261,
             "bright": 0,
-            "mean": 0.3956887883358493,
+            "mean": 0.39623464770523803,
             "max": 40.333333333333336
           },
           "cutMap": {
@@ -1466,8 +2956,8 @@
             "width": 2048,
             "height": 1024,
             "draws": {
-              "draws": 128,
-              "triangles": 266856
+              "draws": 130,
+              "triangles": 266912
             }
           }
         },
@@ -1497,8 +2987,8 @@
                 "color": "ffa34d",
                 "pos": [
                   28.450000000000003,
-                  12.745239384671773,
-                  -93.12786567005807
+                  12.745239384671772,
+                  -93.12786567005809
                 ],
                 "intensity": 0,
                 "range": 19
@@ -1507,7 +2997,7 @@
                 "color": "75d6e5",
                 "pos": [
                   28.45,
-                  13.311804633667089,
+                  13.311804633667087,
                   -86.68317193870149
                 ],
                 "intensity": 46,
@@ -1522,8 +3012,8 @@
             "width": 2048,
             "height": 1024,
             "draws": {
-              "draws": 126,
-              "triangles": 286612
+              "draws": 128,
+              "triangles": 286664
             }
           },
           "offMap": {
@@ -1531,20 +3021,20 @@
             "width": 2048,
             "height": 1024,
             "draws": {
-              "draws": 64,
-              "triangles": 2004
+              "draws": 66,
+              "triangles": 2056
             }
           },
           "groundOnly": {
-            "dark": 313,
+            "dark": 226,
             "bright": 0,
-            "mean": 0.013953530130000634,
-            "max": 9.666666666666666
+            "mean": 0.010610141492494266,
+            "max": 7.666666666666667
           },
           "visibleGround": {
-            "dark": 4585,
+            "dark": 4018,
             "bright": 0,
-            "mean": 0.19680564533506267,
+            "mean": 0.1798696401637566,
             "max": 29.333333333333332
           },
           "cutMap": {
@@ -1552,8 +3042,8 @@
             "width": 2048,
             "height": 1024,
             "draws": {
-              "draws": 126,
-              "triangles": 286612
+              "draws": 128,
+              "triangles": 286664
             }
           }
         }
@@ -1561,7 +3051,7 @@
       "witnesses": [],
       "notes": "The independent courtyard is a portability specimen only, not the authoritative visual regression. Software renderer, not Android."
     },
-    "modelVisualInspection": "Initial candidate had unnecessarily crouched idle; corrected pelvis reach math and inspected actual refined day/lamps-off/stride/idle/night/settlement captures. Coherent low-poly articulated silhouette with visible joints and held lantern; glare from native lamps retained. Stance on straight flat path checked, real varied terrain and continuous turns deferred ACT02. Both actual tree shadow footprints verified; no device FPS claim."
+    "modelVisualInspection": "Reviewed actual steep terrain, flat comparator, corner before/after, and night views; no new obvious artifact. Physical handset untested."
   },
   "privateCompute": 0
 }

@@ -3,13 +3,19 @@
   "track": "arbitraria-visual",
   "sequence": 17,
   "milestone": "ACT02",
-  "status": "ready",
+  "status": "qualified-await-live",
   "question": "Can actor feet reliably plant on actual terrain while heading, speed, and gait transition continuously along real admitted routes?",
   "compare": "ACT01 articulated/legacy, actual native hand light/socket, flat straight stance exact; real terrain-derived foot samples and deterministic turn/ping-pong continuity under same route and history. Preserve actual-world visual/lighting authority.",
   "next": "Execute ACT02 in ACTORS.md: ground-aware stance and swing constraints using actual terrain heights, stable pelvis and joint reach, heading continuity and route reversal handling, speed transitions, deterministic pose replay at different sampling rates. Measure stance sliding, ground penetration, foot reach, turn continuity in real scene; no canonical route/population writes or visual haphazard fixes. ACT03 semantic actions follows.",
   "privateCompute": false,
-  "inFlight": null,
-  "evidence": "evidence/ACT01.json",
+  "inFlight": {
+    "id": "ACT02",
+    "source": "d08fd2b99d9d2dd000515fc0f86fd2fc3df92501",
+    "workflow": 52793185161,
+    "expectedMaster": "6d9dc576fd36d5fb76358aecd969b1913d42f9de",
+    "candidate": "57e173f5acec93fa830c0982fbbedb37dd28e3ca"
+  },
+  "evidence": "evidence/ACT02.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "ACT01",
@@ -113,7 +119,7 @@
   "actorProgram": "ACTORS.md",
   "actorTrack": {
     "id": "ACT",
-    "status": "ACT01 verified live; ACT02 ready",
+    "status": "ACT02 qualified; live pending",
     "frontier": "ACT02",
     "runtimeChanges": true,
     "canonicalAuthority": false,
@@ -149,5 +155,10 @@
         "status": "actual public origin and unmocked CDN, nonblank rendered canvas"
       }
     }
+  },
+  "humanVisualObservationACT01": {
+    "date": "2026-12-30",
+    "observed": "Haha. Excellent foundation! Onwards!",
+    "status": "favorable, advancement authorized"
   }
 }
