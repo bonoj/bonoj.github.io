@@ -1,15 +1,20 @@
 {
   "schema": 1,
   "track": "arbitraria-visual",
-  "sequence": 21,
+  "sequence": 22,
   "milestone": "ACT06",
-  "status": "ready",
-  "question": "Can the actor rig, grounded motion, semantic action, role and measured cohort machinery become a deliberate portable kit with an explicit host authority boundary?",
+  "status": "qualified-await-live",
+  "question": "Is the portable actor and visual kit independently live and exact?",
   "compare": "ACT05 actual frozen world with native and instanced cohort, ACT01–04 rig/action/role/lighting regressions; new versioned portable actor API and independent consumer only compatibility smoke.",
-  "next": "Execute ACT06 in ACTORS.md: package reusable actor rig plus terrain-route pose/action, apparel/role and cohort interfaces, document host motion/action/terrain/facility/admission contracts and performance/point-shadow tradeoff, qualify actual lab and independent consumer. Retain immutable portable/v1 and do not adopt into private Arbitraria until selected. No private compute.",
+  "next": "Verify public publisher and independent unmocked runtime on lab, world, v1 and actor v2, then close ACT track. Private adoption only on later selection.",
   "privateCompute": false,
-  "inFlight": null,
-  "evidence": "evidence/ACT05.json",
+  "inFlight": {
+    "source": "7aabdee888cc29a488f7dafe3b24cf5b737e9135",
+    "fullQualification": 52814390372,
+    "hostFinal": 52814891632,
+    "candidate": "d33f07aefe1603c8dd24367061bd2edaee212331"
+  },
+  "evidence": "evidence/ACT06.json",
   "program": "PROGRAM.md",
   "last": {
     "id": "ACT05",
@@ -114,12 +119,18 @@
   "actorProgram": "ACTORS.md",
   "actorTrack": {
     "id": "ACT",
-    "status": "ACT05 verified live; ACT06 ready",
+    "status": "ACT06 qualified, public publication and real-origin smoke pending",
     "frontier": "ACT06",
     "runtimeChanges": true,
     "canonicalAuthority": false,
     "primaryWitness": "actual frozen public A007 visual laboratory",
-    "portableV1": "preserved"
+    "portableV1": "preserved",
+    "portableV2": {
+      "version": "2.0.0",
+      "path": "portable/v2/",
+      "manifest": "portable/v2/manifest.json",
+      "candidate": "d33f07aefe1603c8dd24367061bd2edaee212331"
+    }
   },
   "parkedAdoption": {
     "milestone": "ADOPT",
@@ -170,5 +181,10 @@
     "date": "2026-12-30",
     "observed": "Amazing :). Onwards!",
     "status": "favorable, advancement authorized"
+  },
+  "humanVisualObservationACT05": {
+    "date": "2026-12-30",
+    "observed": "So awesome. Mythogenesis has been anxiously awaiting its meatbags. Let's do it.",
+    "status": "favorable, ACT06 authorized"
   }
 }
