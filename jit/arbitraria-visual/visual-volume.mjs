@@ -60,7 +60,7 @@ export function createSolarVolume(T,renderer,scene,worldGroup){
   camera.updateMatrixWorld(true);u.invProjection.value.copy(camera.projectionMatrixInverse);u.cameraWorld.value.copy(camera.matrixWorld);u.sunDirection.value.fromArray(frame.direction);u.sunTint.value.copy(sun.color).convertLinearToSRGB();u.lightPower.value=Math.min(2.3,sun.intensity);u.fogOrigin.value.copy(fogOrigin);
   u.baseDensity.value=weather==='cloud'?.0023:weather==='rain'||weather==='snow'?.0032:.0015;u.mistDensity.value=weather==='mist'||weather==='mixed'?.013:0;
   const useShared=sharedDepth&&sharedDepth.width===w&&sharedDepth.height===h;
-  const next=JSON.stringify([w,h,camera.matrixWorld.elements,camera.projectionMatrix.elements,tick,fixture?.active?fixture.route?.id:null,fixture?.active?fixture.cycle:null]);
+  const next=JSON.stringify([w,h,camera.matrixWorld.elements,camera.projectionMatrix.elements,tick,fixture?.active?fixture.route?.id:null,fixture?.active?fixture.cycle:null,fixture?.active?fixture.poseRevision:null]);
   let refreshed=false,source='ambient shared depth';
   if(useShared)u.cameraDepth.value=sharedDepth.texture;else{
    source='dedicated camera depth';
