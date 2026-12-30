@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "MCH01",
-  "status": "qualified-await-live",
+  "status": "complete",
   "source": "a4a337592e6388f7176f1271a20ddd5e8a85823b",
-  "candidate": "dc1dc2b2781377841b559e5d05e97b9692d4debb",
+  "live": "dc1dc2b2781377841b559e5d05e97b9692d4debb",
   "proof": {
     "status": "passed",
     "workflow": 52820650755,
@@ -891,6 +891,260 @@
     ],
     "inspection": "Actual front and oblique 430px mobile software captures reviewed. Corrected actual visible mesh profile and contacts align; no new obvious artifact. Not a device FPS or calibrated industrial claim.",
     "privateCompute": 0
+  },
+  "publisher": {
+    "id": 52820904335,
+    "conclusion": "success",
+    "rerunReason": "Pages artifact metadata race; same candidate"
+  },
+  "observer": {
+    "id": 52820923022,
+    "conclusion": "success",
+    "bytes": {
+      "status": "passed",
+      "commit": "dc1dc2b2781377841b559e5d05e97b9692d4debb",
+      "files": {
+        "index.html": {
+          "blob": "bce836a227853d3b5d49bae37e299da2f8906ad0",
+          "bytes": 2789
+        },
+        "main.mjs": {
+          "blob": "2cd67d81213ed505884cbdd60309647e39d95e57",
+          "bytes": 7125
+        },
+        "mechanism.mjs": {
+          "blob": "ddad5bafd973a585952d60ed4b2423b9f6c78096",
+          "bytes": 17744
+        },
+        "projection.mjs": {
+          "blob": "c9817c0a01f69c828bd219ea491f0a1f6ec5a6ed",
+          "bytes": 6249
+        },
+        "README.md": {
+          "blob": "a7fddef84896f3ad01170f132bff0fd4369533b6",
+          "bytes": 3441
+        },
+        "release.json": {
+          "blob": "e1f6b1276de90e7b7b689e00c450a0c39cfd33dd",
+          "bytes": 25254
+        },
+        "donor:jit/arbitraria-visual/portable/v2/visual-ink.mjs": {
+          "blob": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+          "bytes": 1944
+        },
+        "donor:jit/arbitraria-visual/portable/v2/visual-lighting.mjs": {
+          "blob": "af26f40c2170de395bd390ba68740a7345a3acec",
+          "bytes": 5444
+        }
+      },
+      "attempt": 7
+    },
+    "runtime": {
+      "status": "passed",
+      "live": true,
+      "url": "https://bonoj.github.io/jit/arbitraria-machinery/?v=dc1dc2b2781377841b559e5d05e97b9692d4debb",
+      "canvas": {
+        "width": 430,
+        "height": 452,
+        "colorBins": 267
+      },
+      "ratios": {
+        "reduction": -18,
+        "increase": -72,
+        "equal": -36,
+        "direct": 36,
+        "reverse": 18,
+        "separated": 0
+      },
+      "maxPose": 4.440892098500626e-16,
+      "maxCentre": 0,
+      "geometry": [
+        {
+          "id": "driver",
+          "kind": "support",
+          "point": [
+            -1.08,
+            0.2200000000000002,
+            -2.22
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "indicator",
+          "kind": "support",
+          "point": [
+            1.08,
+            0.2200000000000002,
+            2.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "shaft-a-bearing-1",
+          "kind": "support",
+          "point": [
+            -1.08,
+            0.2200000000000002,
+            -1.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "shaft-a-bearing-2",
+          "kind": "support",
+          "point": [
+            -1.08,
+            0.2200000000000002,
+            1.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "shaft-b-bearing-1",
+          "kind": "support",
+          "point": [
+            1.08,
+            0.2200000000000002,
+            -1.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "shaft-b-bearing-2",
+          "kind": "support",
+          "point": [
+            1.08,
+            0.2200000000000002,
+            1.12
+          ],
+          "error": 1.942890293094024e-16
+        },
+        {
+          "id": "mesh-ab",
+          "kind": "pitch",
+          "distance": 2.16,
+          "expected": 2.16,
+          "error": 0
+        }
+      ],
+      "shadow": {
+        "generation": 9,
+        "draws": {
+          "mechanical:bench": {
+            "draws": 10,
+            "triangles": 120
+          },
+          "coordinate:driver": {
+            "draws": 5,
+            "triangles": 280
+          },
+          "mechanical:driver": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "coordinate:indicator": {
+            "draws": 5,
+            "triangles": 680
+          },
+          "mechanical:indicator": {
+            "draws": 5,
+            "triangles": 344
+          },
+          "coordinate:shaft-a": {
+            "draws": 5,
+            "triangles": 216
+          },
+          "mechanical:shaft-a-bearing-1": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "mechanical:shaft-a-bearing-2": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "coordinate:shaft-b": {
+            "draws": 5,
+            "triangles": 216
+          },
+          "mechanical:shaft-b-bearing-1": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "mechanical:shaft-b-bearing-2": {
+            "draws": 7,
+            "triangles": 936
+          },
+          "coordinate:wheel-a": {
+            "draws": 4,
+            "triangles": 2352
+          },
+          "coordinate:wheel-b": {
+            "draws": 4,
+            "triangles": 3680
+          }
+        },
+        "submissionMs": 1.2000000000116415,
+        "radius": 12.454167590616036,
+        "texel": 0.012162273037710973,
+        "mapSize": 2048
+      },
+      "meshCount": 78,
+      "draws": 157,
+      "triangles": 12570,
+      "hold": {
+        "before": -1.6388641676226754,
+        "after": -1.6388641676226754
+      },
+      "movement": {
+        "changed": 11403,
+        "mean": 1.489464567469301
+      },
+      "restoredSHA256": "1afd273a26f3281f4026f2dcea06cf933fa701a0b51b02e58e6f4e30bad52c99",
+      "rejection": {
+        "accepted": false,
+        "error": {
+          "code": "port-domain",
+          "detail": "drive-link requires rotary"
+        },
+        "before": "785877bc",
+        "after": "785877bc",
+        "unchanged": true,
+        "assembly": "72719357"
+      },
+      "separated": {
+        "output": {
+          "id": "indicator",
+          "angle": 0,
+          "omega": 0,
+          "rpm": 0,
+          "root": "indicator",
+          "reason": "disconnected: no driver"
+        },
+        "driver": {
+          "id": "driver",
+          "angle": 3.7699111843077517,
+          "omega": 3.7699111843077517,
+          "rpm": 36,
+          "root": "driver",
+          "reason": "commanded"
+        },
+        "link": {
+          "id": "drive-link",
+          "kind": "coaxial",
+          "a": "shaft-a",
+          "b": "driver",
+          "delta": [
+            0,
+            0,
+            -2.62
+          ],
+          "transfer": null,
+          "engaged": false
+        }
+      },
+      "authority": "kinematic only; no physical power, work or production",
+      "renderer": "Three r160 software qualification; no handset FPS claim"
+    }
   },
   "privateCompute": 0
 }
