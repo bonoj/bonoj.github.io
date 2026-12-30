@@ -61,4 +61,4 @@ Measure cold and warm separately at representative facade, settlement, horizon a
 
 ## Current status
 
-Review and source evaluation complete; L01 ready for execution. No new rendering code or workflow triggered in this planning revision. V06 stays live and independently reproducible. Human visual judgment remains a separate acceptance gate.
+L01 implemented, browser-qualified and live at [solar laboratory](https://bonoj.github.io/jit/arbitraria-visual/?v=06aaf2c1). [Evidence](evidence/L01.json) verifies actual terrain, vegetation and structure shadow draws, moving footprints, pause/day-night/history, mobile layout and exact V06 restoration. The submitted vegetation triangles dominate the single map; no real handset or GPU timing yet. L02 moving route-based emitter fixture is ready. V06 stays reproducible as the manual comparator. Human visual judgment remains a separate gate.
