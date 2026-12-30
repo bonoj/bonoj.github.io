@@ -1,6 +1,6 @@
 // ACT01: renderer-only articulated actor. Rig dimensions and pure pose
 // evaluation are independent of Three, route authority, lighting and time.
-export const HUMAN_RIG=Object.freeze({hipX:.125,pelvis:.74,thigh:.43,shin:.43,ankle:.08,shoulderX:.225,shoulderY:.405,upperArm:.28,forearm:.255,preferredStride:1.55,stance:.52,stepLift:.13});
+export const HUMAN_RIG=Object.freeze({hipX:.125,pelvis:.91,thigh:.43,shin:.43,ankle:.08,shoulderX:.225,shoulderY:.405,upperArm:.28,forearm:.255,preferredStride:1.55,stance:.52,stepLift:.13});
 const wrap=x=>((x%1)+1)%1,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,s)=>a.map(x=>x*s),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),len=a=>Math.hypot(...a),norm=a=>mul(a,1/(len(a)||1)),smooth=x=>x*x*(3-2*x);
 export function gaitSample(routeLength,cycle,preferredStride=HUMAN_RIG.preferredStride){
  if(!(routeLength>0))return {phase:0,traveled:0,stride:preferredStride,cycles:0};
@@ -23,13 +23,18 @@ function footTarget(r,phase,stride,side,idle){
  return {target:[side*r.hipX,r.ankle+lift,-span*.5+span*smooth(q)],stance:false,phase:p,lift};
 }
 export function evaluateActorPose({routeLength,cycle,motion='gait',rig=HUMAN_RIG}){
- const gait=gaitSample(routeLength,cycle,rig.preferredStride),idle=motion==='idle',p=idle?0:gait.phase,pelvisY=rig.pelvis+(idle?0:.013*Math.cos(4*Math.PI*p)),legs={},arms={};
+ const gait=gaitSample(routeLength,cycle,rig.preferredStride),idle=motion==='idle',p=idle?0:gait.phase,legs={},arms={};
+ // Adapt pelvis height to actual stride reach rather than force both knees into
+ // permanent flexion. The support-foot trajectory itself is unchanged.
+ const reach=rig.thigh+rig.shin-.018,feet={left:footTarget(rig,p,gait.stride,-1,idle),right:footTarget(rig,p,gait.stride,1,idle)};
+ const limit=Math.min(...Object.values(feet).map(f=>f.target[1]+Math.sqrt(Math.max(.01,reach*reach-f.target[2]*f.target[2]))));
+ const pelvisY=Math.min(rig.pelvis,limit)-(idle?0:.004);
  for(const [name,side]of [['left',-1],['right',1]]){
-  const foot=footTarget(rig,p,gait.stride,side,idle),origin=[side*rig.hipX,pelvisY,0];legs[name]={...twoBone(origin,foot.target,rig.thigh,rig.shin,[0,0,1]),...foot};
+  const foot=feet[name],origin=[side*rig.hipX,pelvisY,0];legs[name]={...twoBone(origin,foot.target,rig.thigh,rig.shin,[0,0,1]),...foot};
   const shoulder=[side*rig.shoulderX,pelvisY+rig.shoulderY,0];
   // Right hand carries an upright lantern near the original fixture light.
   // Left hand counter-swings with the opposite leg; arms use the same IK solver.
-  const desired=name==='right'?[.45,pelvisY+.48,.22+(idle?0:.025*Math.sin(2*Math.PI*p))]:[-.27,pelvisY-.055,.045+(idle?0:.20*Math.sin(2*Math.PI*p))];
+  const desired=name==='right'?[.45,1.23+(idle?0:.012*Math.sin(2*Math.PI*p)),.22+(idle?0:.025*Math.sin(2*Math.PI*p))]:[-.27,pelvisY-.055,.045+(idle?0:.20*Math.sin(2*Math.PI*p))];
   arms[name]=twoBone(shoulder,desired,rig.upperArm,rig.forearm,[side*.25,-1,-.45]);
  }
  return {motion,idle,phase:p,gait,pelvisY,legs,arms,lampAnchor:add(arms.right.end,[0,-.14,.015])};
