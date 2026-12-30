@@ -1,4 +1,4 @@
-# Arbitraria · functional machinery — MCH03
+# Arbitraria · functional machinery — MCH04
 
 [Open workbench](./) · [world](../arbitraria-visual/?profile=world) · [public research program](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-machinery/jit/arbitraria-machinery/PROGRAM.md)
 
@@ -18,7 +18,7 @@ A bounded illustrative kinematic machine, not a canonical workshop, real industr
 
 `projection.mjs` consumes solver positions/angles, uses the exact shared gear outline and unchanged portable v2 native ink/solar style. No hidden pose clock. `main.mjs` controls time and projection; data-state contains solver, actual native transform receipt, profile fingerprint, rejection and shadow state. Physical support is a bounded footprint and bearing contact check, not stress analysis; an ideal specified drive does not imply energy sufficiency.
 
-Next: MCH04 actual workface and finite material processing. Canonical integration, deep-time geology, materials/polish and power/production remain separately scoped. No private compute.
+Next: MCH05 linked machines and time-bound material transfer. Canonical integration, deep-time geology, materials/polish and power/production remain separately scoped. No private compute.
 
 ## MCH02 — compound transmission and rotary-to-linear motion
 
@@ -43,3 +43,17 @@ Source cap compares conservative entire-cycle requested power/torque envelope (f
 At the default compound crank (36 commanded rpm, 35 N opposing carriage resistance, 180 J reserve) at two seconds: 149.222 J remains, 21.444 J work, 9.333 J loss (5 J idle plus 4.333 J transmission). 30 J reserve empties about 1.959 s and the joint holds. Same 8 N·m rotary resistance and 4 N·m source torque cap stalls direct drive but passes compound 1:4, with slower +9 rpm output; source does not create additional energy. Try cap 10 W with default slider load to see a rejected demand, or Jam output then Clear jam without resetting the reserve. These are simulated comparisons, not real-world equipment instructions.
 
 Pure `power.mjs`: `compilePowerModel(assembly,linkage,{source,load})`, `evaluatePower(assembly,model,{time,commands})` with source and load units, connected path, explicit efficiency, conservative demand envelope, actual draw/work/loss/remaining and segment receipts. `evaluateCoordinates` maps accepted driver angle/velocity into ordinary MCH01–02 graph. Same native projection and exact gear/rod/guide geometry. No material stock, products or canonical energy authority; the next task is an admitted process that spends completed mechanical work and actual typed fixture materials. 
+
+## MCH04 — actual fixture press: finite work and typed lots
+
+[See the press](./?layout=compound-crank&process=press). **Press workface** mode uses the same crank/slider, actual ram face and fixed supported chamber. The feed and output racks are on the viewer-facing side of the plinth, actual visible piece counts come from custody. This is a fictional recipe with declared material equivalence quanta, not calibrated fibre physics, real machine design or a canonical workshop claim.
+
+One batch reserves four fibre quanta from the situated prepositioned feed rack at safe retraction. The power model's `linear-window` load consumes only positive actual carriage travel through the admitted contact window; opposing 35 modeled N and 12 J per batch. No timer independently creates product. At work completion the blank is still in process: wait for retraction before atomic unload and the next admission. Four becomes three tile quanta plus one trim quantum, with exact lot IDs and ancestry. Product and residue capacity is reserved at admission, no duplicate stock. Blank visual compression is an illustrative contact envelope, not actual material mass/volume model. Feed loading/unloading is explicit bounded fixture custody transfer, not an animated or physically modeled transport device; time-bound inter-machine transfer is MCH05.
+
+- Default 12 fibre / 180 J: first admission 2.237 s, accepted 12 J completed 5.907 s, unload 8.904 s; three batches unloaded by 22.237 s. At time 24 seconds: feed 0, workface 0, tiles 9, trim 3, 36 J productive work, 76.725 J reserve; modeled idle/transmission losses accounted separately.
+- Set reserve to 30 J: first batch reaches 12 J then depletes before safe unloading; **zero tiles** appear and the lot remains in the press. A 17 J native control retains only 3.146 J partial progress with zero product.
+- Jam and clear during stroke: source/phase, actual work progress and lot hold until released. Wrong type, no/incomplete input, full output/residue capacity, disconnected driver, closed workface and low power cap reject admission or processing without inventing output. Source may rotate unloaded with idle loss where applicable; closed workface interlocks the driver.
+- Change fibre/stone, feed count, tile capacity, source limits or layout to start a new fixture scenario; drive, reverse, jam preserve timeline. Use time scrub and **Inspect press** to inspect custody and actual motion. Progress bar is derived from accepted work; product geometry appears only on unloading event.
+- Pure `process.mjs` exports `buildProcessFixture`, `compileWorkface`, `compileProcess`, `evaluateProcess`. Shared `power.mjs` interval accepts exact work and phase, including clipped contact-window work. Controller splits only at command/admission, exact completion or retraction events, not renderer time steps. `process-view.mjs` projects actual ram/blank and stock geometry; no independent animation or production. Source and recipe units are hypothetical; no canonical integrations and no real material manufacturing prescription.
+
+MCH01–03 ideal and finite-power regressions retained. Next, another machine can depend on the tiles from this one, subject to custody and finite transport/capacity.
