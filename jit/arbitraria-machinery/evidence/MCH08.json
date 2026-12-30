@@ -1,0 +1,1088 @@
+{
+  "schema": 1,
+  "id": "MCH08",
+  "source": "1cc59a4d182336b6fe87708f100139b543947ed9",
+  "qualification": {
+    "run": 52838770400,
+    "status": "passed",
+    "regression": "MCH01–07 native/browser; actual A007 audit/browser and isolated actual tree shadow"
+  },
+  "native": {
+    "status": "passed",
+    "version": "1.0.0",
+    "files": 24,
+    "pinnedFiles": 23,
+    "copied": 19,
+    "bytes": 166372,
+    "isolated": true,
+    "baseline": [
+      {
+        "time": 0,
+        "hash": "58445041"
+      },
+      {
+        "time": 3,
+        "hash": "a6f462b7"
+      },
+      {
+        "time": 9,
+        "hash": "e509132c"
+      },
+      {
+        "time": 12,
+        "hash": "e861a879"
+      },
+      {
+        "time": 16,
+        "hash": "c381af1d"
+      },
+      {
+        "time": 23,
+        "hash": "b5a47be1"
+      },
+      {
+        "time": 40,
+        "hash": "ddff0000"
+      },
+      {
+        "time": 60,
+        "hash": "b0cbe3c6"
+      }
+    ],
+    "operatorControls": 3,
+    "samples": 76,
+    "energyError": 9.947598300641403e-14,
+    "materialError": 0,
+    "workError": 1.8829382497642655e-13,
+    "maxReplay": 0,
+    "rows": [
+      {
+        "layout": "workshop",
+        "installation": "2d2569c1",
+        "graph": {
+          "components": 27,
+          "relations": 25,
+          "linkageParts": 6
+        },
+        "ratios": [
+          0.25,
+          -0.5
+        ],
+        "radii": [
+          0.45,
+          0.45
+        ],
+        "placement": {
+          "authority": "host surface/occupancy admission",
+          "revision": "consumer-site:workshop:1",
+          "boxes": [
+            {
+              "id": "workshop:A",
+              "x0": -8.52,
+              "x1": 4.5200000000000005,
+              "z0": -9.2,
+              "z1": -2.8,
+              "y": 0,
+              "width": 13.040000000000001,
+              "depth": 6.4
+            },
+            {
+              "id": "workshop:B",
+              "x0": -3.4400000000000004,
+              "x1": 7.44,
+              "z0": 2.8,
+              "z1": 9.2,
+              "y": 0,
+              "width": 10.88,
+              "depth": 6.4
+            },
+            {
+              "id": "workshop:service-envelope",
+              "x0": -0.6399999999999988,
+              "x1": 4.860000000000001,
+              "z0": -10.68,
+              "z1": -9.38,
+              "y": 0,
+              "width": 5.5,
+              "depth": 1.3
+            }
+          ],
+          "footprintSamples": 762,
+          "routeSamples": 50,
+          "approachSamples": 12,
+          "maxRelief": 0,
+          "maxWater": 0,
+          "routeLength": 21.550000000000004
+        },
+        "counts": {
+          "a": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 3
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 6,
+            "residue": 3
+          },
+          "inTransit": 0
+        },
+        "work": 63.000000000000256,
+        "transport": 96.97500000000001,
+        "service": [
+          {
+            "at": 18,
+            "accepted": true,
+            "reason": "repair accepted",
+            "reach": 0
+          },
+          {
+            "at": 37,
+            "accepted": true,
+            "reason": "repair accepted",
+            "reach": 0
+          }
+        ],
+        "planMs": 25.937399999999997
+      },
+      {
+        "layout": "longhall",
+        "installation": "a4537411",
+        "graph": {
+          "components": 27,
+          "relations": 25,
+          "linkageParts": 6
+        },
+        "ratios": [
+          -0.5,
+          0.25
+        ],
+        "radii": [
+          0.62,
+          0.45
+        ],
+        "placement": {
+          "authority": "host surface/occupancy admission",
+          "revision": "consumer-site:longhall:1",
+          "boxes": [
+            {
+              "id": "longhall:A",
+              "x0": -8.61,
+              "x1": 2.6100000000000003,
+              "z0": -10.2,
+              "z1": -3.8,
+              "y": 0,
+              "width": 11.22,
+              "depth": 6.4
+            },
+            {
+              "id": "longhall:B",
+              "x0": -3.5200000000000005,
+              "x1": 9.52,
+              "z0": 3.8,
+              "z1": 10.2,
+              "y": 0,
+              "width": 13.040000000000001,
+              "depth": 6.4
+            },
+            {
+              "id": "longhall:service-envelope",
+              "x0": -2.7199999999999998,
+              "x1": 2.7800000000000002,
+              "z0": -11.68,
+              "z1": -10.38,
+              "y": 0,
+              "width": 5.5,
+              "depth": 1.3
+            }
+          ],
+          "footprintSamples": 776,
+          "routeSamples": 62,
+          "approachSamples": 12,
+          "maxRelief": 0,
+          "maxWater": 0,
+          "routeLength": 27.54
+        },
+        "counts": {
+          "a": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 3
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 6,
+            "residue": 3
+          },
+          "inTransit": 0
+        },
+        "work": 63.000000000000135,
+        "transport": 123.93,
+        "service": [],
+        "planMs": 20.794179999999983
+      },
+      {
+        "layout": "no-service",
+        "installation": "d98e9a35",
+        "graph": {
+          "components": 27,
+          "relations": 25,
+          "linkageParts": 6
+        },
+        "ratios": [
+          0.25,
+          -0.5
+        ],
+        "radii": [
+          0.45,
+          0.45
+        ],
+        "placement": {
+          "authority": "host surface/occupancy admission",
+          "revision": "consumer-site:no-service:1",
+          "boxes": [
+            {
+              "id": "no-service:A",
+              "x0": -8.52,
+              "x1": 4.5200000000000005,
+              "z0": -9.2,
+              "z1": -2.8,
+              "y": 0,
+              "width": 13.040000000000001,
+              "depth": 6.4
+            },
+            {
+              "id": "no-service:B",
+              "x0": -3.4400000000000004,
+              "x1": 7.44,
+              "z0": 2.8,
+              "z1": 9.2,
+              "y": 0,
+              "width": 10.88,
+              "depth": 6.4
+            },
+            {
+              "id": "no-service:service-envelope",
+              "x0": -0.6399999999999988,
+              "x1": 4.860000000000001,
+              "z0": -10.68,
+              "z1": -9.38,
+              "y": 0,
+              "width": 5.5,
+              "depth": 1.3
+            }
+          ],
+          "footprintSamples": 762,
+          "routeSamples": 50,
+          "approachSamples": 12,
+          "maxRelief": 0,
+          "maxWater": 0,
+          "routeLength": 21.550000000000004
+        },
+        "counts": {
+          "a": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 2,
+            "residue": 1
+          },
+          "inTransit": 0
+        },
+        "work": 26.63706439406895,
+        "transport": 32.325,
+        "service": [],
+        "planMs": 3.3329550000000268
+      },
+      {
+        "layout": "no-authority",
+        "installation": "61b2425a",
+        "graph": {
+          "components": 27,
+          "relations": 25,
+          "linkageParts": 6
+        },
+        "ratios": [
+          0.25,
+          -0.5
+        ],
+        "radii": [
+          0.45,
+          0.45
+        ],
+        "placement": {
+          "authority": "host surface/occupancy admission",
+          "revision": "consumer-site:no-authority:1",
+          "boxes": [
+            {
+              "id": "no-authority:A",
+              "x0": -8.52,
+              "x1": 4.5200000000000005,
+              "z0": -9.2,
+              "z1": -2.8,
+              "y": 0,
+              "width": 13.040000000000001,
+              "depth": 6.4
+            },
+            {
+              "id": "no-authority:B",
+              "x0": -3.4400000000000004,
+              "x1": 7.44,
+              "z0": 2.8,
+              "z1": 9.2,
+              "y": 0,
+              "width": 10.88,
+              "depth": 6.4
+            },
+            {
+              "id": "no-authority:service-envelope",
+              "x0": -0.6399999999999988,
+              "x1": 4.860000000000001,
+              "z0": -10.68,
+              "z1": -9.38,
+              "y": 0,
+              "width": 5.5,
+              "depth": 1.3
+            }
+          ],
+          "footprintSamples": 762,
+          "routeSamples": 50,
+          "approachSamples": 12,
+          "maxRelief": 0,
+          "maxWater": 0,
+          "routeLength": 21.550000000000004
+        },
+        "counts": {
+          "a": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 2,
+            "residue": 1
+          },
+          "inTransit": 0
+        },
+        "work": 26.63706439406895,
+        "transport": 32.325,
+        "service": [
+          {
+            "at": 18,
+            "accepted": false,
+            "reason": "permission denied",
+            "reach": 0
+          },
+          {
+            "at": 37,
+            "accepted": false,
+            "reason": "permission denied",
+            "reach": 0
+          }
+        ],
+        "planMs": 4.089759999999956
+      }
+    ],
+    "negative": [
+      "occupied",
+      "wet",
+      "unsupported",
+      "unordered",
+      "overlapping",
+      "route obstruction",
+      "stale revision",
+      "wrong plan",
+      "changed schedule",
+      "intruder permission"
+    ],
+    "stats": [
+      {
+        "installations": 1,
+        "components": 27,
+        "finished": 6,
+        "elapsedMs": 9.103742000000011,
+        "heapUsedBefore": 19450168,
+        "heapUsedAfter": 26131000,
+        "rssAfter": 121905152
+      },
+      {
+        "installations": 4,
+        "components": 108,
+        "finished": 24,
+        "elapsedMs": 45.717839000000026,
+        "heapUsedBefore": 26134928,
+        "heapUsedAfter": 20234408,
+        "rssAfter": 125267968
+      },
+      {
+        "installations": 16,
+        "components": 432,
+        "finished": 96,
+        "elapsedMs": 151.81295899999998,
+        "heapUsedBefore": 20235272,
+        "heapUsedAfter": 16869792,
+        "rssAfter": 126652416
+      }
+    ],
+    "authority": "independent host / public package; not canonical data"
+  },
+  "browser": {
+    "status": "passed",
+    "live": false,
+    "url": "http://127.0.0.1:39057/jit/arbitraria-machinery/consumer/",
+    "version": "1.0.0",
+    "canvas": {
+      "width": 430,
+      "height": 422,
+      "colorBins": 337
+    },
+    "workshop": {
+      "counts": {
+        "a": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 3
+        },
+        "b": {
+          "feed": 0,
+          "workface": 0,
+          "product": 6,
+          "residue": 3
+        },
+        "inTransit": 0
+      },
+      "placement": {
+        "authority": "host surface/occupancy admission",
+        "revision": "consumer-site:workshop:1",
+        "boxes": [
+          {
+            "id": "workshop:A",
+            "x0": -8.52,
+            "x1": 4.5200000000000005,
+            "z0": -9.2,
+            "z1": -2.8,
+            "y": 0,
+            "width": 13.040000000000001,
+            "depth": 6.4
+          },
+          {
+            "id": "workshop:B",
+            "x0": -3.4400000000000004,
+            "x1": 7.44,
+            "z0": 2.8,
+            "z1": 9.2,
+            "y": 0,
+            "width": 10.88,
+            "depth": 6.4
+          },
+          {
+            "id": "workshop:service-envelope",
+            "x0": -0.6399999999999988,
+            "x1": 4.860000000000001,
+            "z0": -10.68,
+            "z1": -9.38,
+            "y": 0,
+            "width": 5.5,
+            "depth": 1.3
+          }
+        ],
+        "footprintSamples": 762,
+        "routeSamples": 50,
+        "approachSamples": 12,
+        "maxRelief": 0,
+        "maxWater": 0,
+        "routeLength": 21.550000000000004
+      },
+      "metrics": {
+        "calls": 541,
+        "triangles": 31614,
+        "geometries": 940,
+        "textures": 1,
+        "solveMs": 1.3999999999068677,
+        "planMs": 51.09999999997672
+      },
+      "route": 21.550000000000004,
+      "service": {
+        "visible": true,
+        "hand": [
+          1.7300000000000013,
+          1.12,
+          -9.819999999999999
+        ],
+        "target": [
+          1.7300000000000013,
+          1.12,
+          -9.82
+        ],
+        "reachError": 1.7763568394002505e-15,
+        "spares": 1
+      },
+      "energy": {
+        "initialJ": 860,
+        "remainingJ": 433.56644474396484,
+        "workJ": 159.97500000000025,
+        "processWorkJ": 63.000000000000256,
+        "transportWorkJ": 96.97500000000001,
+        "lossJ": 266.45855525603486,
+        "balanceErrorJ": 5.684341886080802e-14
+      }
+    },
+    "longhall": {
+      "counts": {
+        "a": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 3
+        },
+        "b": {
+          "feed": 0,
+          "workface": 0,
+          "product": 6,
+          "residue": 3
+        },
+        "inTransit": 0
+      },
+      "placement": {
+        "authority": "host surface/occupancy admission",
+        "revision": "consumer-site:longhall:1",
+        "boxes": [
+          {
+            "id": "longhall:A",
+            "x0": -8.61,
+            "x1": 2.6100000000000003,
+            "z0": -10.2,
+            "z1": -3.8,
+            "y": 0,
+            "width": 11.22,
+            "depth": 6.4
+          },
+          {
+            "id": "longhall:B",
+            "x0": -3.5200000000000005,
+            "x1": 9.52,
+            "z0": 3.8,
+            "z1": 10.2,
+            "y": 0,
+            "width": 13.040000000000001,
+            "depth": 6.4
+          },
+          {
+            "id": "longhall:service-envelope",
+            "x0": -2.7199999999999998,
+            "x1": 2.7800000000000002,
+            "z0": -11.68,
+            "z1": -10.38,
+            "y": 0,
+            "width": 5.5,
+            "depth": 1.3
+          }
+        ],
+        "footprintSamples": 776,
+        "routeSamples": 62,
+        "approachSamples": 12,
+        "maxRelief": 0,
+        "maxWater": 0,
+        "routeLength": 27.54
+      },
+      "metrics": {
+        "calls": 843,
+        "triangles": 39598,
+        "geometries": 874,
+        "textures": 1,
+        "solveMs": 0.8000000000465661,
+        "planMs": 11.5
+      },
+      "route": 27.54,
+      "energy": {
+        "initialJ": 860,
+        "remainingJ": 363.7449937194666,
+        "workJ": 186.93000000000015,
+        "processWorkJ": 63.000000000000135,
+        "transportWorkJ": 123.93,
+        "lossJ": 309.3250062805332,
+        "balanceErrorJ": 0
+      }
+    },
+    "denied": {
+      "service": {
+        "visible": true,
+        "hand": [
+          1.7300000000000013,
+          1.12,
+          -9.819999999999999
+        ],
+        "target": [
+          1.7300000000000013,
+          1.12,
+          -9.82
+        ],
+        "reachError": 1.7763568394002505e-15,
+        "spares": 2
+      },
+      "receipt": {
+        "kind": "repair",
+        "id": "no-authority:service:18",
+        "at": 18,
+        "hostAccepted": false,
+        "accepted": false,
+        "reason": "permission denied",
+        "part": null,
+        "serviceWorkJ": 0,
+        "wearBefore": 40,
+        "wearAfter": 40,
+        "host": {
+          "schema": 1,
+          "authority": "host-operator-validator",
+          "id": "no-authority:service:18",
+          "at": 18,
+          "kind": "repair",
+          "actorId": "no-authority:artisan",
+          "present": true,
+          "cycle": 0.5,
+          "routeId": "no-authority:service-route",
+          "permitted": false,
+          "accepted": false,
+          "reason": "permission denied",
+          "reachError": 0,
+          "hand": [
+            1.7300000000000013,
+            1.12,
+            -9.82
+          ],
+          "target": [
+            1.7300000000000013,
+            1.12,
+            -9.82
+          ],
+          "root": [
+            2.110000000000001,
+            0,
+            -9.58
+          ],
+          "heading": -1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                2.110000000000001,
+                6.938893903907228e-17,
+                -9.705
+              ],
+              "expected": [
+                2.110000000000001,
+                0,
+                -9.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                2.110000000000001,
+                6.938893903907228e-17,
+                -9.455
+              ],
+              "expected": [
+                2.110000000000001,
+                0,
+                -9.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          }
+        }
+      }
+    },
+    "stopped": {
+      "a": {
+        "feed": 4,
+        "workface": 4,
+        "product": 0,
+        "residue": 1
+      },
+      "b": {
+        "feed": 0,
+        "workface": 0,
+        "product": 2,
+        "residue": 1
+      },
+      "inTransit": 0
+    },
+    "negatives": [
+      {
+        "code": "host-occupied",
+        "message": "host-occupied: blocked-pad:A"
+      },
+      {
+        "code": "host-water",
+        "message": "host-water: wet pad or route"
+      }
+    ],
+    "requestCount": 26,
+    "worldDataRequests": 0,
+    "restoreSHA256": "4aa6cea41d7409cd1b1d52d24c4fad1f7b22024d4573857ae1e0358e5add36e3"
+  },
+  "pack": {
+    "manifest": {
+      "schema": 1,
+      "version": "1.0.0",
+      "sourceRepository": "bonoj/bonoj.github.io",
+      "sourceCommit": "502357b6e283d2837d9725666fe2b3da03ee06c7",
+      "sourceMilestone": "MCH07",
+      "sourceQualification": 52836474789,
+      "sourceLiveObserver": 52837230152,
+      "nativeEntry": "index.mjs",
+      "projectionEntry": "projection.mjs",
+      "hostContract": "host.mjs",
+      "threeRevision": "160",
+      "copied": {
+        "arbitraria-machinery/mechanism.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/mechanism.mjs",
+          "blob": "e400efb47cb5177a5684995e82b3a7bb9f08534e"
+        },
+        "arbitraria-machinery/linkage.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/linkage.mjs",
+          "blob": "110fce01c984d2039da432013c031da7c8d43f0d"
+        },
+        "arbitraria-machinery/power.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/power.mjs",
+          "blob": "ce7b417ebf9aa569703192be194dac2cc60613c9"
+        },
+        "arbitraria-machinery/process.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/process.mjs",
+          "blob": "4c13f36e218f3eddae02ae096beaf7e0474eec7f"
+        },
+        "arbitraria-machinery/condition.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/condition.mjs",
+          "blob": "b9541e9c6b869667bfc9babb01a73c78cd34ebac"
+        },
+        "arbitraria-machinery/chain.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/chain.mjs",
+          "blob": "3af7265473fc7a568dc413f33e3ab4b90fe9915c"
+        },
+        "arbitraria-machinery/operator.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/operator.mjs",
+          "blob": "c54c7e23732b2ed3e586391903e7c8706637a0e7"
+        },
+        "arbitraria-visual/portable/v2/visual-route-motion.mjs": {
+          "sourcePath": "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+          "blob": "ae75b2e97d22005c32c3470dfe356069c9074e8d"
+        },
+        "arbitraria-visual/portable/v2/visual-actor.mjs": {
+          "sourcePath": "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+          "blob": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf"
+        },
+        "arbitraria-visual/portable/v2/visual-actions.mjs": {
+          "sourcePath": "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+          "blob": "9458f2d5ec167463069e93ec9b17dc29bdf5c927"
+        },
+        "arbitraria-machinery/projection.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/projection.mjs",
+          "blob": "4d23a357b4e88cb275f15bde556f960cc43fdd9c"
+        },
+        "arbitraria-visual/portable/v2/visual-ink.mjs": {
+          "sourcePath": "jit/arbitraria-visual/portable/v2/visual-ink.mjs",
+          "blob": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a"
+        },
+        "arbitraria-machinery/linkage-view.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/linkage-view.mjs",
+          "blob": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0"
+        },
+        "arbitraria-machinery/process-view.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/process-view.mjs",
+          "blob": "e16a5104921e3f04ce2d64f7f34a9f70ba494c12"
+        },
+        "arbitraria-machinery/chain-view.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/chain-view.mjs",
+          "blob": "4f2afaa80ba425fe03e518b735b00516642f1972"
+        },
+        "arbitraria-machinery/operator-view.mjs": {
+          "sourcePath": "jit/arbitraria-machinery/operator-view.mjs",
+          "blob": "b977490b711d5662b34248d27ca60bbabf85182d"
+        },
+        "arbitraria-visual/portable/v2/host-actor.mjs": {
+          "sourcePath": "jit/arbitraria-visual/portable/v2/host-actor.mjs",
+          "blob": "88eec1ab2a382d3727471748f8835732577f36cc"
+        },
+        "arbitraria-visual/portable/v2/visual-roles.mjs": {
+          "sourcePath": "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+          "blob": "d7449708affe73c45a0610d0c8053a7b317b1eef"
+        },
+        "arbitraria-visual/portable/v2/visual-lighting.mjs": {
+          "sourcePath": "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+          "blob": "af26f40c2170de395bd390ba68740a7345a3acec"
+        }
+      },
+      "files": {
+        "arbitraria-machinery/mechanism.mjs": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+        "arbitraria-machinery/linkage.mjs": "110fce01c984d2039da432013c031da7c8d43f0d",
+        "arbitraria-machinery/power.mjs": "ce7b417ebf9aa569703192be194dac2cc60613c9",
+        "arbitraria-machinery/process.mjs": "4c13f36e218f3eddae02ae096beaf7e0474eec7f",
+        "arbitraria-machinery/condition.mjs": "b9541e9c6b869667bfc9babb01a73c78cd34ebac",
+        "arbitraria-machinery/chain.mjs": "3af7265473fc7a568dc413f33e3ab4b90fe9915c",
+        "arbitraria-machinery/operator.mjs": "c54c7e23732b2ed3e586391903e7c8706637a0e7",
+        "arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+        "arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+        "arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+        "arbitraria-machinery/projection.mjs": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+        "arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+        "arbitraria-machinery/linkage-view.mjs": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+        "arbitraria-machinery/process-view.mjs": "e16a5104921e3f04ce2d64f7f34a9f70ba494c12",
+        "arbitraria-machinery/chain-view.mjs": "4f2afaa80ba425fe03e518b735b00516642f1972",
+        "arbitraria-machinery/operator-view.mjs": "b977490b711d5662b34248d27ca60bbabf85182d",
+        "arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+        "arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+        "arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+        "index.mjs": "9971de3f49a3fe40af785293397ccbd78f96c365",
+        "projection.mjs": "4f3257e7cdf07b5c71d09bdb2ea0d1e5393d2de8",
+        "host.mjs": "2b18de496b43d906ab88d14815e6b167b663d7d6",
+        "README.md": "b0e6b6a708e3c6efaefd529d692260b69b3201b6"
+      },
+      "excluded": [
+        "canonical world/history",
+        "lab UI/demo scenes",
+        "actual frozen world adapter/data",
+        "private repository adoption"
+      ],
+      "authority": "immutable portable bounded illustrative mechanical package"
+    },
+    "sha": "23812be193c005864d439e7a494bf4e838ecdb65",
+    "visualTree": "fd6627b5b16d7ea834c20a6040e1e336143123bd",
+    "visualVersions": [
+      {
+        "path": "portable/v1",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4859c2955e1cb8d809a3919896f40914dd33e2fe",
+        "url": "https://api.github.com/repos/bonoj/bonoj.github.io/git/trees/4859c2955e1cb8d809a3919896f40914dd33e2fe"
+      },
+      {
+        "path": "portable/v2",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "dd9a59c7f28583dd31f4271d0cd76f950319e9d6",
+        "url": "https://api.github.com/repos/bonoj/bonoj.github.io/git/trees/dd9a59c7f28583dd31f4271d0cd76f950319e9d6"
+      }
+    ]
+  },
+  "world": {
+    "status": "passed",
+    "worldAudit": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "unchanged": true,
+    "base": {
+      "count": 271,
+      "roles": {
+        "home": 166,
+        "warehouse": 28,
+        "market": 44,
+        "workshop": 33
+      },
+      "farms": 534,
+      "routes": 9,
+      "vegetation": {
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
+      },
+      "terrain": {
+        "vertices": 15625,
+        "triangles": 30752,
+        "waterVertices": 30666,
+        "fnv32": "091cf16a"
+      },
+      "profile": "world",
+      "paid": 10966,
+      "history": 144,
+      "ambient": true,
+      "volume": true
+    },
+    "actualRoleContext": {
+      "role": "artisan",
+      "authority": "render-specimen",
+      "route": "site:1847→site:12777:2",
+      "available": true,
+      "facility": {
+        "id": "site:1847:B28",
+        "role": "workshop",
+        "site": "site:1847",
+        "distance": 2.483722195222813,
+        "size": [
+          3.1,
+          3.7
+        ]
+      },
+      "parkCycle": 0.057755775577557754,
+      "position": [
+        20,
+        6.753126512269228,
+        -177.28119144656253
+      ],
+      "clearance": 2.483722195222813,
+      "context": "compatible visible facility",
+      "endpoints": [
+        "site:1847",
+        "site:12777"
+      ]
+    }
+  },
+  "treeShadow": {
+    "status": "observed",
+    "geometry": {
+      "plantCount": 3401,
+      "vertices": 1768746,
+      "triangles": 589582,
+      "woodVertices": 1178442,
+      "crownVertices": 590304,
+      "segments": 785628,
+      "fnv32": "6a1f93c4"
+    },
+    "pairs": [
+      {
+        "which": "amber",
+        "groundOnly": {
+          "dark": 5577,
+          "bright": 0,
+          "mean": 0.24167744020685342,
+          "max": 30
+        },
+        "visibleGround": {
+          "dark": 8261,
+          "bright": 0,
+          "mean": 0.39623464770523803,
+          "max": 40.333333333333336
+        }
+      },
+      {
+        "which": "cyan",
+        "groundOnly": {
+          "dark": 226,
+          "bright": 0,
+          "mean": 0.010610141492494266,
+          "max": 7.666666666666667
+        },
+        "visibleGround": {
+          "dark": 4018,
+          "bright": 0,
+          "mean": 0.1798696401637566,
+          "max": 29.333333333333332
+        }
+      }
+    ]
+  },
+  "visualInspection": "Actual independent stone-yard service actor at rear socket, paid spare, two offset connected machine groups and longer alternate layout; no canonical data. All three internal captures inspected.",
+  "publication": {
+    "candidate": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+    "files": {
+      "ADOPTION.md": "e6f059eeed6b4306b523e5897411ba6b82408026",
+      "chain-main.mjs": "011f291c3fed81ec74bcb7939cf2c62697ac5392",
+      "chain-view.mjs": "4f2afaa80ba425fe03e518b735b00516642f1972",
+      "chain.html": "8f61b8f5d882069cfa0d16a7596e6749d0151a30",
+      "chain.mjs": "3af7265473fc7a568dc413f33e3ab4b90fe9915c",
+      "condition-lab.mjs": "a63b1ab104dd2abef52a61162217e689377b2b06",
+      "condition-main.mjs": "7bbe9e05c3451c96de044819b8a1619da1ac0b1e",
+      "condition-view.mjs": "ab9283c785e3df282aadc4da0c33b1e4dfd7dbcb",
+      "condition.html": "0069ef3bc31f096ba38dc9d57db1fdc586ef0fe4",
+      "condition.mjs": "b9541e9c6b869667bfc9babb01a73c78cd34ebac",
+      "consumer/consumer.mjs": "c1f8698c927edd1b2731da2f73ff9a80f26f5c00",
+      "consumer/index.html": "ebcb4f3b0256a22dba116b216f81ecbfb973c156",
+      "consumer/main.mjs": "387061d351d1687152a5a5d687a8989d5c75d06d",
+      "index.html": "9c350d67e63c98b98822d971101b04eb11a41d17",
+      "linkage-view.mjs": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+      "linkage.mjs": "110fce01c984d2039da432013c031da7c8d43f0d",
+      "main.mjs": "18c256961fbc0bec47f9ac941390a45b518110a1",
+      "mechanism.mjs": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+      "operator-main.mjs": "38711c4dd4ccb76d95053b8ac68c384c717e34c8",
+      "operator-view.mjs": "b977490b711d5662b34248d27ca60bbabf85182d",
+      "operator.html": "47ea7dceb037c1bd572c939c6c34afe7ffc0fa32",
+      "operator.mjs": "c54c7e23732b2ed3e586391903e7c8706637a0e7",
+      "portable/v1/README.md": "b0e6b6a708e3c6efaefd529d692260b69b3201b6",
+      "portable/v1/arbitraria-machinery/chain-view.mjs": "4f2afaa80ba425fe03e518b735b00516642f1972",
+      "portable/v1/arbitraria-machinery/chain.mjs": "3af7265473fc7a568dc413f33e3ab4b90fe9915c",
+      "portable/v1/arbitraria-machinery/condition.mjs": "b9541e9c6b869667bfc9babb01a73c78cd34ebac",
+      "portable/v1/arbitraria-machinery/linkage-view.mjs": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+      "portable/v1/arbitraria-machinery/linkage.mjs": "110fce01c984d2039da432013c031da7c8d43f0d",
+      "portable/v1/arbitraria-machinery/mechanism.mjs": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+      "portable/v1/arbitraria-machinery/operator-view.mjs": "b977490b711d5662b34248d27ca60bbabf85182d",
+      "portable/v1/arbitraria-machinery/operator.mjs": "c54c7e23732b2ed3e586391903e7c8706637a0e7",
+      "portable/v1/arbitraria-machinery/power.mjs": "ce7b417ebf9aa569703192be194dac2cc60613c9",
+      "portable/v1/arbitraria-machinery/process-view.mjs": "e16a5104921e3f04ce2d64f7f34a9f70ba494c12",
+      "portable/v1/arbitraria-machinery/process.mjs": "4c13f36e218f3eddae02ae096beaf7e0474eec7f",
+      "portable/v1/arbitraria-machinery/projection.mjs": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+      "portable/v1/arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+      "portable/v1/arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+      "portable/v1/arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+      "portable/v1/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+      "portable/v1/arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+      "portable/v1/arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+      "portable/v1/arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+      "portable/v1/host.mjs": "2b18de496b43d906ab88d14815e6b167b663d7d6",
+      "portable/v1/index.mjs": "9971de3f49a3fe40af785293397ccbd78f96c365",
+      "portable/v1/manifest.json": "23812be193c005864d439e7a494bf4e838ecdb65",
+      "portable/v1/projection.mjs": "4f3257e7cdf07b5c71d09bdb2ea0d1e5393d2de8",
+      "power.mjs": "ce7b417ebf9aa569703192be194dac2cc60613c9",
+      "process-view.mjs": "e16a5104921e3f04ce2d64f7f34a9f70ba494c12",
+      "process.mjs": "4c13f36e218f3eddae02ae096beaf7e0474eec7f",
+      "projection.mjs": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+      "world-admission.mjs": "8e3982284f97f246bb3d4522ee530ae1d08359db",
+      "world-audit.json": "53adf82915c774600b7ccb49a518f9bfbe8e378c",
+      "README.md": "57fbd0bc574f03e13125bd6f6b33fcca83597d02",
+      "release.json": "f9a8b4dee1140fbc0753f1a0b829ab6a8feafdc6"
+    },
+    "donors": {
+      "jit/arbitraria-visual/FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
+      "jit/arbitraria-visual/civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+      "jit/arbitraria-visual/growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+      "jit/arbitraria-visual/index.html": "ebb30914acacb4118027a6e53e1ef734250f1e37",
+      "jit/arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+      "jit/arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+      "jit/arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+      "jit/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+      "jit/arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+      "jit/arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+      "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+      "jit/arbitraria-visual/regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+      "jit/arbitraria-visual/regional-view.mjs": "08551c74bb9762df38dda0783dfa3a46e7027669"
+    },
+    "status": "awaiting live"
+  },
+  "adoption": "ADOPTION.md (proposal only)",
+  "privateCompute": 0
+}
