@@ -19,7 +19,7 @@ export function installShadowSampling(THREE){
  if(THREE.REVISION!=='160'||start<0||end<start)throw Error('Unsupported native shadow shader');
  let block=source.slice(start,end);
  const helper=`float visualReceiverCompare(sampler2D map, vec2 uv, vec3 reference, vec2 plane){
-  return texture2DCompare(map,uv,reference.z+clamp(dot(plane,uv-reference.xy),-.001,.001));
+  return texture2DCompare(map,uv,reference.z-0.000015+clamp(dot(plane,uv-reference.xy),-.001,.001));
  }
  `;
  block=block.replace('shadowCoord.z += shadowBias;',`shadowCoord.z += shadowBias;
