@@ -1,29 +1,23 @@
 {
   "schema": 1,
   "track": "arbitraria-visual",
-  "sequence": 18,
-  "milestone": "ACT03",
-  "status": "qualified-await-live",
-  "question": "Can an actor express semantic actions and attach held objects without encoding gameplay meaning in its renderer?",
-  "compare": "ACT02 actual-route terrain gait and attached lights vs semantic action/attachment recipes, deterministic state transitions and actual grounded idle/locomotion; preserve real-world authority.",
-  "next": "Execute ACT03 in ACTORS.md: semantic action/attachment machinery; deterministic action timing and socket contracts, preserve ACT02 grounded gait and native light coupling; use actual world witnesses, distinguish visual projection from canonical simulation. Do not invent canonical jobs or production, no private compute. Follow ACT04 only after next human advancement.",
+  "sequence": 19,
+  "milestone": "ACT04",
+  "status": "ready",
+  "question": "Can visitors infer occupation and activity from modular appearance, silhouette, equipment and motion in the actual inhabited settlement, without labels or invented simulation events?",
+  "compare": "ACT03 shared rig and semantic grip/action recipes versus coherent role recipe variation in actual settlement and route context; preserve grounded movement and native lighting.",
+  "next": "Execute ACT04 in ACTORS.md: occupation legibility through body/appearance recipe and meaningful equipment/action choice, use actual admitted route and structures as context; clearly separate illustrative from canonical actor data, no private compute, keep actual visual regression authority. ACT05 only after next human advancement.",
   "privateCompute": false,
-  "inFlight": {
-    "id": "ACT03",
-    "source": "0788000d4cd2e1e4423c80430ebef5f03f85aab1",
-    "workflow": 52797936276,
-    "expectedMaster": "57e173f5acec93fa830c0982fbbedb37dd28e3ca",
-    "candidate": "e67ebcc8aac2b90367233dfcc010631d01185459"
-  },
+  "inFlight": null,
   "evidence": "evidence/ACT03.json",
   "program": "PROGRAM.md",
   "last": {
-    "id": "ACT02",
-    "source": "d08fd2b99d9d2dd000515fc0f86fd2fc3df92501",
-    "live": "57e173f5acec93fa830c0982fbbedb37dd28e3ca",
-    "workflow": 52793185161,
-    "observer": 52794523810,
-    "evidence": "evidence/ACT02.json"
+    "id": "ACT03",
+    "source": "0788000d4cd2e1e4423c80430ebef5f03f85aab1",
+    "live": "e67ebcc8aac2b90367233dfcc010631d01185459",
+    "workflow": 52797936276,
+    "observer": 52798970036,
+    "evidence": "evidence/ACT03.json"
   },
   "humanVisualObservation": {
     "date": "2026-12-30",
@@ -119,8 +113,8 @@
   "actorProgram": "ACTORS.md",
   "actorTrack": {
     "id": "ACT",
-    "status": "ACT03 qualified; live pending",
-    "frontier": "ACT03",
+    "status": "ACT03 verified live; ACT04 ready",
+    "frontier": "ACT04",
     "runtimeChanges": true,
     "canonicalAuthority": false,
     "primaryWitness": "actual frozen public A007 visual laboratory",
