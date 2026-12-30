@@ -3,14 +3,18 @@
   "track": "arbitraria-machinery",
   "sequence": 2,
   "milestone": "MCH03",
-  "status": "ready",
+  "status": "qualifying",
   "question": "Can finite source capacity and compatible load constrain real simulated mechanical work, instead of assuming every commanded shaft rotates indefinitely?",
   "comparator": "Preserve exact unpowered-command MCH01–02 kinematic controls as reference. Same graph, commanded speed and load: finite source vs depletion, insufficient supply/overload, no load and disengagement. Matched steps, explicit modeled work accounting and stoppage; no output/material production until MCH04.",
   "next": "Execute MCH03 in PROGRAM.md. Recover verified MCH02 graph, two-stage reduction and planar linkage. Choose smallest explicit finite source / compatible load model with units, source/store budget and nonnegative conversion loss; couple actual solved time and phase to accepted work only, avoid free energy from ratios; compare powered/no load/insufficient or depleted/disconnected/jammed controls and deterministic replay. Maintain current ideal command comparator and all MCH01–02 browser gates. Expose power/work/stall visibly without pretending calibrated industrial dynamics. Implement/test/deploy and independently verify. No private compute or adoption.",
   "program": "PROGRAM.md",
   "roadmap": "../arbitraria-visual/ROADMAP.md",
   "evidence": "evidence/MCH02.json",
-  "inFlight": null,
+  "inFlight": {
+    "attempt": 1,
+    "scope": "MCH03 finite source, actual accepted mechanical work and explicit load, MCH01–02 controls retained",
+    "request": "request.json"
+  },
   "privateCompute": false,
   "publication": {
     "branch": "master",

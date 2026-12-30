@@ -106,13 +106,18 @@ export function driveState(commands,time){
  angle+=(on?rpm:0)*TAU/60*(time-last);
  return {angle,omega:(on?rpm:0)*TAU/60,rpm:on?rpm:0,on,commandedRPM:rpm};
 }
-export function evaluate(assembly,{time=0,commands={driver:[{at:0,rpm:36,on:true}]}}={}){
- const by=Object.fromEntries(assembly.components.map(c=>[c.id,c])),state={};
+export function evaluateCoordinates(assembly,{time=0,drives={}}={}){
+ assert(Number.isFinite(time)&&time>=0&&time<=3600,'clock','time outside fixture');const by=Object.fromEntries(assembly.components.map(c=>[c.id,c])),state={};
  for(const g of assembly.kin.groups){const sources=g.ids.filter(id=>by[id].type==='drive'),root=g.root;let angle=0,omega=0,reason='disconnected: no driver';
-  if(sources.length){let first=true;for(const id of sources){assert(Array.isArray(commands[id]),'command','missing driver '+id);const s=driveState(commands[id],time),m=assembly.kin.nodes[id],a=(s.angle-m.offset)/m.factor,w=s.omega/m.factor;if(first){angle=a;omega=w;reason=s.on?'commanded':'driver off: hold phase';first=false;}else assert(Math.abs(a-angle)<EPS&&Math.abs(w-omega)<EPS,'conflicting-drive',id);}}
+  if(sources.length){let first=true;for(const id of sources){assert(drives[id]&&Number.isFinite(drives[id].angle)&&Number.isFinite(drives[id].omega),'command','missing resolved driver '+id);const s=drives[id],m=assembly.kin.nodes[id],a=(s.angle-m.offset)/m.factor,w=s.omega/m.factor;if(first){angle=a;omega=w;reason=s.reason??(s.on?'commanded':'driver off: hold phase');first=false;}else assert(Math.abs(a-angle)<EPS&&Math.abs(w-omega)<EPS,'conflicting-drive',id);}}
   for(const id of g.ids){const m=assembly.kin.nodes[id],a=(angle*m.factor+m.offset)||0,w=(omega*m.factor)||0;state[id]={id,angle:a,omega:w,rpm:w*60/TAU,root,reason};}}
  const checks=assembly.transfers.map(e=>{const a=state[e.a],b=state[e.b];return {id:e.id,ratio:e.ratio,angleError:Math.abs(wrap(b.angle-a.angle*e.ratio-e.offset+Math.PI,TAU)-Math.PI),velocityError:Math.abs(b.omega-a.omega*e.ratio)};});
  return {schema:SCHEMA,time,assembly:assembly.signature,authority:'kinematic-fixture',state,checks,output:state.indicator??state.crank??null,energy:null,work:null,production:null,hash:fingerprint({time,assembly:assembly.signature,state})};
+}
+
+export function evaluate(assembly,{time=0,commands={driver:[{at:0,rpm:36,on:true}]}}={}){
+ const drives={};for(const c of assembly.components.filter(c=>c.type==='drive')){assert(Array.isArray(commands[c.id]),'command','missing driver '+c.id);drives[c.id]=driveState(commands[c.id],time);}
+ return evaluateCoordinates(assembly,{time,drives});
 }
 
 // Shared tooth silhouette: bounded involute-style flank approximation. The renderer
