@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "ACT03",
+  "id": "ACT04",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "0788000d4cd2e1e4423c80430ebef5f03f85aab1",
+  "sourceCommit": "9e0951d03e91ca42851bb6715c2866e64c9e3184",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,18 +18,18 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "ec69f1963e02809ed3123fcf026b9319164e5135",
+    "index.html": "eada48c5526d945f3588d2d5801f002a22771aa5",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "6ede482718b30c71f6fd38f66bc6d435132f5383",
+    "regional-view.mjs": "810e913b7763d0288ce20ccd153a0aaa4bffc4f0",
     "visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "fd7bacd98219a031527604ab1033ebf48bbe3f77",
+    "README.md": "46a3517145b232ad0be984b10155d999f0809521",
     "visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
     "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
     "visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
-    "visual-emitters.mjs": "1648c3bffdf151aca98d787f3582cea06b54893f",
+    "visual-emitters.mjs": "ba31f18127aa12e3fca5325015146b24eee3800f",
     "visual-ambient.mjs": "f5457b1c6a2ff89ee6e52b615deb7b7cd8d5f37c",
     "visual-volume.mjs": "ccad87f30d0589a002cc95edd2fb2fdbb3605730",
     "visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
@@ -54,14 +54,29 @@
     "portable/v1/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "portable/v1/visual-volume.mjs": "2bfac10ba9dde92ebb24a127f4b2875c5e98f5c2",
     "portable/v1/witness.mjs": "4b99bde0dc6e85a0320edb7e2ea4dce7b24b3bb2",
-    "visual-actor.mjs": "1698d7c49d76a91ee3ee6bf9b4011977e47c0e10",
+    "visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
     "visual-route-motion.mjs": "ca30bc9933302a54a030fb5bc9e2e76357e4c37e",
-    "visual-actions.mjs": "0a16638d5102dad8d5942ed2692f11e86a5d7af8"
+    "visual-actions.mjs": "0a16638d5102dad8d5942ed2692f11e86a5d7af8",
+    "visual-roles.mjs": "e787e92d130422c05c8525b3b00cc533418e3756"
   },
   "qualification": {
-    "workflow": 52797936276,
-    "job": 163427728647,
-    "artifact": 18261201037,
+    "workflow": 52801807164,
+    "job": 163440899276,
+    "artifact": 18262391886,
+    "fullSource": "a15d8e243dc637c6a78f461412029c6db06e9fae",
+    "observation": {
+      "workflow": 52803350538,
+      "job": 163446237760,
+      "artifact": 18262619004,
+      "source": "9e0951d03e91ca42851bb6715c2866e64c9e3184",
+      "identicalRuntime": [
+        "regional-view.mjs",
+        "index.html",
+        "visual-actor.mjs",
+        "visual-emitters.mjs",
+        "visual-roles.mjs"
+      ]
+    },
     "proof": {
       "status": "passed",
       "frozenOrigin": {
@@ -147,17 +162,17 @@
             "width": 420,
             "height": 442,
             "admitted": 1379,
-            "excluded": 2356,
+            "excluded": 2404,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 14.89999999999418
+            "submissionMs": 18.699999999953434
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 6.199999999982538
+          "submissionMs": 7.899999999906868
         },
         "v2": {
           "active": true,
@@ -171,17 +186,17 @@
             "width": 420,
             "height": 442,
             "admitted": 1379,
-            "excluded": 2356,
+            "excluded": 2404,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 14.89999999999418
+            "submissionMs": 18.699999999953434
           },
           "occlusionRequested": false,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": false,
-          "submissionMs": 0.10000000000582077
+          "submissionMs": 0.10000000009313226
         },
         "mistEffect": {
           "width": 420,
@@ -222,17 +237,17 @@
             "width": 420,
             "height": 442,
             "admitted": 1379,
-            "excluded": 2356,
+            "excluded": 2404,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 14.89999999999418
+            "submissionMs": 18.699999999953434
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0.013,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.1999999999825377
+          "submissionMs": 0.19999999995343387
         },
         "rotatedEffect": {
           "width": 420,
@@ -268,17 +283,17 @@
             "width": 420,
             "height": 442,
             "admitted": 1379,
-            "excluded": 2356,
+            "excluded": 2404,
             "calls": 258,
             "triangles": 129856,
-            "submissionMs": 14.89999999999418
+            "submissionMs": 18.699999999953434
           },
           "occlusionRequested": true,
           "baseDensity": 0.0015,
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.10000000000582077
+          "submissionMs": 0.09999999986030161
         },
         "reuse": {
           "active": true,
@@ -308,14 +323,14 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0.10000000000582077
+          "submissionMs": 0.09999999986030161
         },
         "local": {
           "active": true,
           "changed": false,
           "casting": true,
           "refresh": false,
-          "generation": 8,
+          "generation": 10,
           "route": {
             "id": "site:1847→site:12777:2",
             "from": "site:1847",
@@ -323,7 +338,7 @@
             "length": 393.4019255956958,
             "points": 99
           },
-          "cycle": 0.10559199093057037,
+          "cycle": 0.12389235890436359,
           "states": [
             {
               "id": "amber",
@@ -331,137 +346,27 @@
               "cast": true,
               "position": [
                 20,
-                6.92140290799925,
-                -158.46339583223514
+                6.882723784319501,
+                -151.26412050251955
               ],
-              "metres": 41.54009255956967,
-              "segment": 10,
+              "metres": 48.73949255956972,
+              "segment": 12,
               "range": 19,
               "intensity": 62,
               "heading": 0,
               "sampleHeading": 0,
               "rootPosition": [
                 20,
-                6.92140290799925,
-                -158.46339583223514
+                6.882723784319501,
+                -151.26412050251955
               ],
               "forward": true,
               "grounding": {
                 "turn": {
                   "heading": 0,
-                  "turnWeight": 0,
+                  "turnWeight": 0.04920995123117422,
                   "turnDelta": 0,
-                  "progress": 0,
-                  "speedScale": 1
-                },
-                "pace": 3,
-                "contacts": {
-                  "left": {
-                    "stance": false,
-                    "center": [
-                      19.875,
-                      7.062035219878495,
-                      -158.2708787464603
-                    ],
-                    "expected": [
-                      19.875,
-                      7.062035219878495,
-                      -158.2708787464603
-                    ],
-                    "error": 0,
-                    "maxPenetration": 0,
-                    "centerGap": 0.12074520125083144,
-                    "clearance": 0.0007602786580482856
-                  },
-                  "right": {
-                    "stance": true,
-                    "center": [
-                      20.125,
-                      6.907714860844364,
-                      -158.55689158484583
-                    ],
-                    "expected": [
-                      20.125,
-                      6.907714860844364,
-                      -158.55689158484583
-                    ],
-                    "error": 0,
-                    "maxPenetration": 0,
-                    "centerGap": 0.0007572800299833204,
-                    "clearance": 0.0007572800299833204
-                  }
-                },
-                "projectedRootDelta": 0
-              },
-              "pose": {
-                "phase": 0.8203656963649024,
-                "pelvisY": 0.88853352784623,
-                "motion": "gait",
-                "stride": 1.5488264787232118,
-                "traveled": 41.54009255956967,
-                "feet": {
-                  "left": [
-                    -0.11301551430616641,
-                    0.2198730691788695,
-                    0.1266894738992903
-                  ],
-                  "right": [
-                    0.1352175997488807,
-                    0.06580618324893273,
-                    -0.1593157190941099
-                  ]
-                },
-                "stance": {
-                  "left": false,
-                  "right": true
-                },
-                "limbError": 1.1102230246251565e-16
-              },
-              "lampPosition": [
-                20.450000000000003,
-                8.000556751973294,
-                -158.25099199062257
-              ],
-              "lightPosition": [
-                20.450000000000003,
-                8.000556751973294,
-                -158.25099199062257
-              ],
-              "socketPosition": [
-                20.450000000000003,
-                8.000556751973294,
-                -158.25099199062257
-              ],
-              "socketError": 0,
-              "action": null
-            },
-            {
-              "id": "cyan",
-              "active": true,
-              "cast": false,
-              "position": [
-                20,
-                6.8892903179229155,
-                -151.96348967587267
-              ],
-              "metres": 48.04009255956958,
-              "segment": 12,
-              "range": 17,
-              "intensity": 46,
-              "heading": 0,
-              "sampleHeading": 0,
-              "rootPosition": [
-                20,
-                6.8892903179229155,
-                -151.96348967587267
-              ],
-              "forward": true,
-              "grounding": {
-                "turn": {
-                  "heading": 0,
-                  "turnWeight": 0.9946230659904689,
-                  "turnDelta": 0,
-                  "progress": 0.5214776078951635,
+                  "progress": 0.9328893726010944,
                   "speedScale": 1
                 },
                 "pace": 3,
@@ -484,66 +389,178 @@
                     "clearance": 0.0008030343353730984
                   },
                   "right": {
-                    "stance": true,
+                    "stance": false,
                     "center": [
                       20.125,
-                      6.8786049456041845,
-                      -152.36167036401213
+                      6.892166443138678,
+                      -150.8318499955957
                     ],
                     "expected": [
                       20.125,
-                      6.8786049456041845,
-                      -152.36167036401213
+                      6.892166443138678,
+                      -150.8318499955957
                     ],
                     "error": 0,
                     "maxPenetration": 0,
-                    "centerGap": 0.00079445077623852,
-                    "clearance": 0.00079445077623852
+                    "centerGap": 0.027285718726629327,
+                    "clearance": 0.0008060393383013675
                   }
                 },
                 "projectedRootDelta": 0
               },
               "pose": {
-                "phase": 0.017091468614246708,
-                "pelvisY": 0.7678712089134645,
+                "phase": 0.4686591617083735,
+                "pelvisY": 0.8431900253804943,
                 "motion": "gait",
                 "stride": 1.5488264787232118,
-                "traveled": 48.04009255956958,
+                "traveled": 48.73949255956972,
                 "feet": {
                   "left": [
                     -0.1132399238473134,
-                    0.09693737326398466,
-                    0.310977112828823
+                    0.10350390686739885,
+                    -0.3883920605242963
                   ],
                   "right": [
-                    0.134998425753178,
-                    0.06910933150055154,
-                    -0.46366989889094157
+                    0.134762876198522,
+                    0.08944082586376911,
+                    0.3669943281306871
                   ]
                 },
                 "stance": {
                   "left": true,
-                  "right": true
+                  "right": false
                 },
-                "limbError": 1.1102230246251565e-16
+                "limbError": 1.2412670766236366e-16
               },
               "lampPosition": [
                 20.45,
-                7.9805765088285945,
-                -151.72581011148583
+                7.9750715852453515,
+                -151.0242292505907
               ],
               "lightPosition": [
                 20.45,
-                7.9805765088285945,
-                -151.72581011148583
+                7.9750715852453515,
+                -151.0242292505907
               ],
               "socketPosition": [
                 20.45,
-                7.9805765088285945,
-                -151.72581011148583
+                7.9750715852453515,
+                -151.0242292505907
               ],
               "socketError": 0,
-              "action": null
+              "action": null,
+              "role": null
+            },
+            {
+              "id": "cyan",
+              "active": true,
+              "cast": false,
+              "position": [
+                20,
+                6.819672724302565,
+                -144.7644266303761
+              ],
+              "metres": 55.23949255956963,
+              "segment": 13,
+              "range": 17,
+              "intensity": 46,
+              "heading": 0,
+              "sampleHeading": 0,
+              "rootPosition": [
+                20,
+                6.819672724302564,
+                -144.7644266303761
+              ],
+              "forward": true,
+              "grounding": {
+                "turn": {
+                  "heading": 0,
+                  "turnWeight": 0.028340855834784295,
+                  "turnDelta": 0,
+                  "progress": 0.05031472724305569,
+                  "speedScale": 1
+                },
+                "pace": 3,
+                "contacts": {
+                  "left": {
+                    "stance": false,
+                    "center": [
+                      19.875,
+                      6.946524729672632,
+                      -145.05208986499963
+                    ],
+                    "expected": [
+                      19.875,
+                      6.946524729672632,
+                      -145.05208986499963
+                    ],
+                    "error": 0,
+                    "maxPenetration": 0,
+                    "centerGap": 0.10666725570262692,
+                    "clearance": 0.000806749002322249
+                  },
+                  "right": {
+                    "stance": true,
+                    "center": [
+                      20.125,
+                      6.807715600813381,
+                      -144.61789165901783
+                    ],
+                    "expected": [
+                      20.125,
+                      6.80771560081338,
+                      -144.61789165901783
+                    ],
+                    "error": 8.881784197001252e-16,
+                    "maxPenetration": 0,
+                    "centerGap": 0.0008062702445537084,
+                    "clearance": 0.0008062702445528203
+                  }
+                },
+                "projectedRootDelta": -8.881784197001252e-16
+              },
+              "pose": {
+                "phase": 0.6653849339577178,
+                "pelvisY": 0.9022759422921783,
+                "motion": "gait",
+                "stride": 1.5488264787232118,
+                "traveled": 55.23949255956963,
+                "feet": {
+                  "left": [
+                    -0.11484810976705262,
+                    0.20689517987003736,
+                    -0.35282479799232647
+                  ],
+                  "right": [
+                    0.13317664894847425,
+                    0.06824971619845233,
+                    0.08129690517529298
+                  ]
+                },
+                "stance": {
+                  "left": false,
+                  "right": true
+                },
+                "limbError": 5.551115123125783e-17
+              },
+              "lampPosition": [
+                20.45,
+                7.899329076122927,
+                -144.55097589741703
+              ],
+              "lightPosition": [
+                20.45,
+                7.899329076122927,
+                -144.55097589741703
+              ],
+              "socketPosition": [
+                20.45,
+                7.899329076122927,
+                -144.55097589741703
+              ],
+              "socketError": 0,
+              "action": null,
+              "role": null
             }
           ],
           "shadowMode": "primary",
@@ -552,91 +569,2615 @@
           "locomotionMode": "terrain",
           "actorAction": "lantern",
           "actionPhase": 0,
-          "poseRevision": "[\"site:1847→site:12777:2\",0.10559199093057037,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+          "roleMode": false,
+          "roleAssignments": null,
+          "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.12389235890436359,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
           "distortionFallback": false,
           "lastMap": {
-            "generation": 8,
+            "generation": 10,
             "maps": {
               "amber": {
                 "faceSize": 512,
                 "width": 2048,
                 "height": 1024,
                 "draws": {
-                  "draws": 136,
-                  "triangles": 236868
+                  "draws": 121,
+                  "triangles": 236770
                 }
               }
             },
-            "submissionMs": 7
+            "submissionMs": 8.199999999953434
           },
-          "submissionMs": 1696.3999999999942
+          "submissionMs": 4343.600000000093
         }
       },
       "mobile": "no horizontal overflow; state and geometry unchanged; software renderer only",
       "screenshots": 2
     },
     "unit": {
-      "samples": 6006,
-      "maxArmError": 1.2412670766236366e-16,
-      "maxGripError": 4.070144838902081e-15,
-      "maxToolError": 0,
-      "maxReachError": 8.881784197001252e-16,
-      "maxStep": 0.0031674525177278422,
-      "maxLampStep": 0.00428196377055273,
-      "maxClosure": 0,
-      "contacts": {
-        "grip": 1602,
-        "reach": 601,
-        "tool": 1
-      },
-      "byKind": {
-        "lantern": {
-          "maxGrip": 0,
-          "maxTool": 0,
-          "maxReach": 0,
-          "steps": 1001
+      "samples": 404,
+      "maxGrip": 3.5652682413747997e-16,
+      "maxContact": 5.551115123125783e-17,
+      "bodyMeshCount": 24,
+      "receipts": {
+        "porter": {
+          "role": "porter",
+          "parts": [
+            "workCap",
+            "shoulderHarness",
+            "waistWrap"
+          ],
+          "visibleParts": 5,
+          "bodyMeshCount": 24,
+          "appearance": {
+            "coat": 9532236,
+            "pants": 4735289,
+            "belt": 6967866
+          },
+          "authoredCharacterMesh": false,
+          "context": {
+            "role": "porter",
+            "authority": "render-specimen",
+            "route": "fixture-route",
+            "available": true,
+            "facility": null,
+            "parkCycle": null,
+            "context": "admitted route",
+            "endpoints": [
+              "a",
+              "b"
+            ]
+          }
         },
-        "look": {
-          "maxGrip": 0,
-          "maxTool": 0,
-          "maxReach": 0,
-          "steps": 1001
+        "artisan": {
+          "role": "artisan",
+          "parts": [
+            "apron",
+            "sleeveBands",
+            "headWrap"
+          ],
+          "visibleParts": 6,
+          "bodyMeshCount": 24,
+          "appearance": {
+            "coat": 9136713,
+            "pants": 5262148,
+            "belt": 7884083
+          },
+          "authoredCharacterMesh": false,
+          "context": {
+            "role": "artisan",
+            "authority": "render-specimen",
+            "route": "fixture-route",
+            "available": true,
+            "facility": {
+              "id": "workshop",
+              "role": "workshop",
+              "site": "a",
+              "distance": 1.9611473606920014,
+              "size": [
+                4,
+                3
+              ]
+            },
+            "parkCycle": 0.25925925925925924,
+            "position": [
+              9.074074074074067,
+              0,
+              0
+            ],
+            "clearance": 1.9611473606920014,
+            "context": "compatible visible facility",
+            "endpoints": [
+              "a",
+              "b"
+            ]
+          }
         },
-        "reach": {
-          "maxGrip": 0,
-          "maxTool": 0,
-          "maxReach": 8.881784197001252e-16,
-          "steps": 1001
+        "surveyor": {
+          "role": "surveyor",
+          "parts": [
+            "brimHat",
+            "trailPack",
+            "roll",
+            "packStraps"
+          ],
+          "visibleParts": 8,
+          "bodyMeshCount": 24,
+          "appearance": {
+            "coat": 5729382,
+            "pants": 4279112,
+            "belt": 7758663
+          },
+          "authoredCharacterMesh": false,
+          "context": {
+            "role": "surveyor",
+            "authority": "render-specimen",
+            "route": "fixture-route",
+            "available": true,
+            "facility": null,
+            "parkCycle": null,
+            "context": "admitted route",
+            "endpoints": [
+              "a",
+              "b"
+            ]
+          }
         },
-        "carry": {
-          "maxGrip": 4.070144838902081e-15,
-          "maxTool": 0,
-          "maxReach": 0,
-          "steps": 1001
-        },
-        "haul": {
-          "maxGrip": 4.070144838902081e-15,
-          "maxTool": 0,
-          "maxReach": 0,
-          "steps": 1001
-        },
-        "work": {
-          "maxGrip": 0,
-          "maxTool": 0,
-          "maxReach": 0,
-          "steps": 1001
+        "resident": {
+          "role": "resident",
+          "parts": [
+            "shawl",
+            "softCap",
+            "satchel"
+          ],
+          "visibleParts": 5,
+          "bodyMeshCount": 24,
+          "appearance": {
+            "coat": 9008765,
+            "pants": 5589587,
+            "belt": 7889749
+          },
+          "authoredCharacterMesh": false,
+          "context": {
+            "role": "resident",
+            "authority": "render-specimen",
+            "route": "fixture-route",
+            "available": true,
+            "facility": {
+              "id": "home",
+              "role": "home",
+              "site": "a",
+              "distance": 2.5,
+              "size": [
+                4,
+                3
+              ]
+            },
+            "parkCycle": 0.4629629629629629,
+            "position": [
+              16.2037037037037,
+              0,
+              0
+            ],
+            "clearance": 2.5,
+            "context": "compatible visible facility",
+            "endpoints": [
+              "a",
+              "b"
+            ]
+          }
         }
       },
-      "explicitTargetError": 0,
-      "unreachableTargetError": 3.017442921496217
+      "pair": [
+        {
+          "role": "artisan",
+          "authority": "render-specimen",
+          "route": "fixture-route",
+          "available": true,
+          "facility": {
+            "id": "workshop",
+            "role": "workshop",
+            "site": "a",
+            "distance": 1.9611473606920014,
+            "size": [
+              4,
+              3
+            ]
+          },
+          "parkCycle": 0.25925925925925924,
+          "position": [
+            9.074074074074067,
+            0,
+            0
+          ],
+          "clearance": 1.9611473606920014,
+          "context": "compatible visible facility",
+          "endpoints": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "role": "resident",
+          "authority": "render-specimen",
+          "route": "fixture-route",
+          "available": true,
+          "facility": {
+            "id": "home",
+            "role": "home",
+            "site": "a",
+            "distance": 2.5,
+            "size": [
+              4,
+              3
+            ]
+          },
+          "parkCycle": 0.4629629629629629,
+          "position": [
+            16.2037037037037,
+            0,
+            0
+          ],
+          "clearance": 2.5,
+          "context": "compatible visible facility",
+          "endpoints": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "unmatched": {
+        "role": "artisan",
+        "authority": "render-specimen",
+        "route": "fixture-route",
+        "available": true,
+        "facility": null,
+        "parkCycle": 0.24074074074074073,
+        "position": [
+          8.425925925925933,
+          0,
+          0
+        ],
+        "clearance": null,
+        "context": "unmatched clear route specimen",
+        "endpoints": [
+          "a",
+          "b"
+        ]
+      },
+      "blocked": false,
+      "restore": {
+        "role": null,
+        "parts": [],
+        "visibleParts": 0,
+        "bodyMeshCount": 24,
+        "appearance": {
+          "coat": 6836796,
+          "pants": 4539204,
+          "belt": 8477504
+        },
+        "authoredCharacterMesh": false
+      }
     },
     "actor": {
       "status": "passed",
-      "base": {
+      "chosen": {
+        "id": "site:1847→site:12777:2",
+        "pair": [
+          {
+            "role": "artisan",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": {
+              "id": "site:1847:B28",
+              "role": "workshop",
+              "site": "site:1847",
+              "distance": 2.483722195222813,
+              "size": [
+                3.1,
+                3.7
+              ]
+            },
+            "parkCycle": 0.057755775577557754,
+            "position": [
+              20,
+              6.753126512269228,
+              -177.28119144656253
+            ],
+            "clearance": 2.483722195222813,
+            "context": "compatible visible facility",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          },
+          {
+            "role": "resident",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": {
+              "id": "site:1847:B51",
+              "role": "home",
+              "site": "site:1847",
+              "distance": 1.4544241450054534,
+              "size": [
+                2.8,
+                3.1
+              ]
+            },
+            "parkCycle": 0.0363036303630363,
+            "position": [
+              20,
+              6.608249022564526,
+              -185.7192627126737
+            ],
+            "clearance": 1.4544241450054534,
+            "context": "compatible visible facility",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          }
+        ],
+        "score": 2
+      },
+      "initial": {
+        "active": true,
+        "changed": true,
+        "casting": true,
+        "refresh": true,
+        "generation": 20,
+        "route": {
+          "id": "site:1847→site:12777:2",
+          "from": "site:1847",
+          "to": "site:12777",
+          "length": 393.4019255956958,
+          "points": 99
+        },
+        "cycle": 0.06080609109948389,
+        "states": [
+          {
+            "id": "amber",
+            "active": true,
+            "cast": true,
+            "position": [
+              20,
+              6.7734559355738035,
+              -176.08136366119152
+            ],
+            "metres": 23.921233326484256,
+            "segment": 5,
+            "range": 19,
+            "intensity": 62,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.7734559355738035,
+              -176.08136366119152
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0.9742589280366283,
+                "turnDelta": 0,
+                "progress": 0.4521321532089857,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    19.875,
+                    6.782431921391654,
+                    -176.36746385760017
+                  ],
+                  "expected": [
+                    19.875,
+                    6.782431921391654,
+                    -176.36746385760017
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0005523487038479047,
+                  "clearance": 0.0005523487038479047
+                },
+                "right": {
+                  "stance": false,
+                  "center": [
+                    20.125,
+                    6.816902751505444,
+                    -175.64998483163606
+                  ],
+                  "expected": [
+                    20.125,
+                    6.816902751505444,
+                    -175.64998483163606
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.046548871020799076,
+                  "clearance": 0.0005550711307824585
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0.4447471392689035,
+              "pelvisY": 0.847597123098153,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 23.921233326484256,
+              "feet": {
+                "left": [
+                  -0.11727185709794341,
+                  0.087430659438823,
+                  -0.35348817749067507
+                ],
+                "right": [
+                  0.1317723184540185,
+                  0.12218302978436224,
+                  0.3642167544617223
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": false
+              },
+              "limbError": 5.551115123125783e-17
+            },
+            "lampPosition": [
+              20.23,
+              7.536053058671957,
+              -176.16136366119153
+            ],
+            "lightPosition": [
+              20.23,
+              7.536053058671957,
+              -176.16136366119153
+            ],
+            "socketPosition": [
+              20.23,
+              7.536053058671957,
+              -176.16136366119153
+            ],
+            "socketError": 0,
+            "action": {
+              "kind": "haul",
+              "phase": 0.25,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": 0,
+                "pitch": 0.42
+              },
+              "gripWeight": 1,
+              "beltWeight": 1,
+              "hand": {
+                "left": [
+                  19.775999999999996,
+                  7.914053058671957,
+                  -175.69136366119153
+                ],
+                "right": [
+                  20.224000000000004,
+                  7.914053058671957,
+                  -175.69136366119153
+                ]
+              },
+              "grips": {
+                "left": [
+                  19.776,
+                  7.914053058671957,
+                  -175.69136366119153
+                ],
+                "right": [
+                  20.224,
+                  7.914053058671957,
+                  -175.69136366119153
+                ]
+              },
+              "gripError": 3.552713678800501e-15,
+              "toolPosition": null,
+              "worldTarget": null,
+              "toolError": null,
+              "reachError": null,
+              "crateCenter": [
+                20,
+                7.879053058671957,
+                -175.69136366119153
+              ],
+              "visible": {
+                "crate": true,
+                "stand": false,
+                "tool": false
+              },
+              "lampFrame": [
+                20.23,
+                7.536053058671957,
+                -176.16136366119153
+              ]
+            },
+            "role": {
+              "role": "porter",
+              "parts": [
+                "workCap",
+                "shoulderHarness",
+                "waistWrap"
+              ],
+              "visibleParts": 5,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 9532236,
+                "pants": 4735289,
+                "belt": 6967866
+              },
+              "authoredCharacterMesh": false,
+              "context": {
+                "role": "porter",
+                "authority": "render-specimen",
+                "route": "site:1847→site:12777:2",
+                "available": true,
+                "facility": null,
+                "parkCycle": null,
+                "context": "admitted route",
+                "endpoints": [
+                  "site:1847",
+                  "site:12777"
+                ]
+              },
+              "motion": "gait",
+              "action": "haul",
+              "specimenOnly": true
+            }
+          },
+          {
+            "id": "cyan",
+            "active": true,
+            "cast": false,
+            "position": [
+              20,
+              6.753126512269228,
+              -177.28119144656253
+            ],
+            "metres": 22.721233326484157,
+            "segment": 5,
+            "range": 17,
+            "intensity": 46,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.753126512269228,
+              -177.28119144656253
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0,
+                "turnDelta": 0,
+                "progress": 0,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    19.875,
+                    6.766367400601666,
+                    -177.28119144656253
+                  ],
+                  "expected": [
+                    19.875,
+                    6.766367400601666,
+                    -177.28119144656253
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0005356381126313536,
+                  "clearance": 0.0005356381126313536
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    20.125,
+                    6.744654800499392,
+                    -177.28119144656253
+                  ],
+                  "expected": [
+                    20.125,
+                    6.744654800499392,
+                    -177.28119144656253
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0005278823354561979,
+                  "clearance": 0.0005278823354561979
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0,
+              "pelvisY": 0.9094694378830024,
+              "motion": "idle",
+              "stride": 1.5488264787232118,
+              "traveled": 22.721233326484157,
+              "feet": {
+                "left": [
+                  -0.11760418967635289,
+                  0.09172710509026416,
+                  -0.06738854330447452
+                ],
+                "right": [
+                  0.13124612821330572,
+                  0.07018690064806687,
+                  -0.06730385260021876
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": true
+              },
+              "limbError": 1.1188630228279524e-16
+            },
+            "lampPosition": [
+              20.45,
+              7.843126512269228,
+              -177.04619144656252
+            ],
+            "lightPosition": [
+              20.45,
+              7.843126512269228,
+              -177.04619144656252
+            ],
+            "socketPosition": [
+              20.45,
+              7.843126512269228,
+              -177.04619144656252
+            ],
+            "socketError": 0,
+            "action": {
+              "kind": "work",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": -0.2984989315861793,
+                "pitch": 0.42
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  19.9,
+                  7.953126512269227,
+                  -177.04119144656252
+                ],
+                "right": [
+                  20.45,
+                  7.983126512269227,
+                  -177.06119144656253
+                ]
+              },
+              "grips": {
+                "left": [
+                  19.776,
+                  7.708126512269228,
+                  -176.94119144656253
+                ],
+                "right": [
+                  20.224,
+                  7.708126512269228,
+                  -176.94119144656253
+                ]
+              },
+              "gripError": null,
+              "toolPosition": [
+                19.9,
+                7.833126512269228,
+                -176.94119144656253
+              ],
+              "worldTarget": [
+                19.9,
+                7.833126512269228,
+                -176.94119144656253
+              ],
+              "toolError": 0,
+              "reachError": null,
+              "crateCenter": [
+                20,
+                7.673126512269228,
+                -176.94119144656253
+              ],
+              "visible": {
+                "crate": true,
+                "stand": true,
+                "tool": true
+              },
+              "lampFrame": [
+                20.45,
+                7.843126512269228,
+                -177.04619144656252
+              ]
+            },
+            "role": {
+              "role": "artisan",
+              "parts": [
+                "apron",
+                "sleeveBands",
+                "headWrap"
+              ],
+              "visibleParts": 6,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 8808526,
+                "pants": 5196612,
+                "belt": 7884340
+              },
+              "authoredCharacterMesh": false,
+              "context": {
+                "role": "artisan",
+                "authority": "render-specimen",
+                "route": "site:1847→site:12777:2",
+                "available": true,
+                "facility": {
+                  "id": "site:1847:B28",
+                  "role": "workshop",
+                  "site": "site:1847",
+                  "distance": 2.483722195222813,
+                  "size": [
+                    3.1,
+                    3.7
+                  ]
+                },
+                "parkCycle": 0.057755775577557754,
+                "position": [
+                  20,
+                  6.753126512269228,
+                  -177.28119144656253
+                ],
+                "clearance": 2.483722195222813,
+                "context": "compatible visible facility",
+                "endpoints": [
+                  "site:1847",
+                  "site:12777"
+                ]
+              },
+              "motion": "idle",
+              "action": "work",
+              "specimenOnly": true
+            }
+          }
+        ],
+        "shadowMode": "primary",
+        "actorMode": "articulated",
+        "actorMotion": "gait",
+        "locomotionMode": "terrain",
+        "actorAction": "roles",
+        "actionPhase": 0.25,
+        "roleMode": true,
+        "roleAssignments": [
+          {
+            "role": "porter",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": null,
+            "parkCycle": null,
+            "context": "admitted route",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          },
+          {
+            "role": "artisan",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": {
+              "id": "site:1847:B28",
+              "role": "workshop",
+              "site": "site:1847",
+              "distance": 2.483722195222813,
+              "size": [
+                3.1,
+                3.7
+              ]
+            },
+            "parkCycle": 0.057755775577557754,
+            "position": [
+              20,
+              6.753126512269228,
+              -177.28119144656253
+            ],
+            "clearance": 2.483722195222813,
+            "context": "compatible visible facility",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          }
+        ],
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[{\"role\":\"porter\",\"motion\":\"gait\",\"action\":\"haul\",\"cycle\":0.06080609109948389,\"phase\":0.25,\"available\":true,\"context\":{\"role\":\"porter\",\"authority\":\"render-specimen\",\"route\":\"site:1847→site:12777:2\",\"available\":true,\"facility\":null,\"parkCycle\":null,\"context\":\"admitted route\",\"endpoints\":[\"site:1847\",\"site:12777\"]}},{\"role\":\"artisan\",\"motion\":\"idle\",\"action\":\"work\",\"cycle\":0.057755775577557754,\"phase\":0.5,\"available\":true,\"context\":{\"role\":\"artisan\",\"authority\":\"render-specimen\",\"route\":\"site:1847→site:12777:2\",\"available\":true,\"facility\":{\"id\":\"site:1847:B28\",\"role\":\"workshop\",\"site\":\"site:1847\",\"distance\":2.483722195222813,\"size\":[3.1,3.7]},\"parkCycle\":0.057755775577557754,\"position\":[20,6.753126512269228,-177.28119144656253],\"clearance\":2.483722195222813,\"context\":\"compatible visible facility\",\"endpoints\":[\"site:1847\",\"site:12777\"]}}]]",
+        "distortionFallback": false,
+        "lastMap": {
+          "generation": 20,
+          "maps": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 256,
+                "triangles": 199106
+              }
+            }
+          },
+          "submissionMs": 29.10000000000582
+        },
+        "submissionMs": 29.10000000000582
+      },
+      "moved": {
+        "active": true,
+        "changed": true,
+        "casting": true,
+        "refresh": true,
+        "generation": 23,
+        "route": {
+          "id": "site:1847→site:12777:2",
+          "from": "site:1847",
+          "to": "site:12777",
+          "length": 393.4019255956958,
+          "points": 99
+        },
+        "cycle": 0.0728060910994839,
+        "states": [
+          {
+            "id": "amber",
+            "active": true,
+            "cast": true,
+            "position": [
+              20,
+              6.842912780611201,
+              -171.36105448411902
+            ],
+            "metres": 28.642056433632607,
+            "segment": 7,
+            "range": 19,
+            "intensity": 62,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.842912780611201,
+              -171.36105448411902
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0.15428101823340468,
+                "turnDelta": 0,
+                "progress": 0.8758771595636917,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    19.875,
+                    6.855141827411244,
+                    -171.72151365992306
+                  ],
+                  "expected": [
+                    19.875,
+                    6.855141827411244,
+                    -171.72151365992306
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0006236502757275275,
+                  "clearance": 0.0006236502757275275
+                },
+                "right": {
+                  "stance": false,
+                  "center": [
+                    20.125,
+                    6.842876989018261,
+                    -170.9482058410478
+                  ],
+                  "expected": [
+                    20.125,
+                    6.842876989018261,
+                    -170.9482058410478
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.006798475739773657,
+                  "clearance": 0.000629710996523869
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0.4927471392689071,
+              "pelvisY": 0.8122334807916173,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 28.642056433632607,
+              "feet": {
+                "left": [
+                  -0.11568650673637038,
+                  0.09085771390206254,
+                  -0.427442692828663
+                ],
+                "right": [
+                  0.1331341658263412,
+                  0.07878000610320601,
+                  0.34593148996506784
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": false
+              },
+              "limbError": 5.551115123125783e-17
+            },
+            "lampPosition": [
+              20.23,
+              7.570146261402818,
+              -171.44105448411904
+            ],
+            "lightPosition": [
+              20.23,
+              7.570146261402818,
+              -171.44105448411904
+            ],
+            "socketPosition": [
+              20.23,
+              7.570146261402818,
+              -171.44105448411904
+            ],
+            "socketError": 0,
+            "action": {
+              "kind": "haul",
+              "phase": 0.25,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": 0,
+                "pitch": 0.42
+              },
+              "gripWeight": 1,
+              "beltWeight": 1,
+              "hand": {
+                "left": [
+                  19.775999999999996,
+                  7.948146261402817,
+                  -170.97105448411904
+                ],
+                "right": [
+                  20.224000000000004,
+                  7.948146261402817,
+                  -170.97105448411904
+                ]
+              },
+              "grips": {
+                "left": [
+                  19.776,
+                  7.948146261402818,
+                  -170.97105448411904
+                ],
+                "right": [
+                  20.224,
+                  7.948146261402818,
+                  -170.97105448411904
+                ]
+              },
+              "gripError": 3.66205343881779e-15,
+              "toolPosition": null,
+              "worldTarget": null,
+              "toolError": null,
+              "reachError": null,
+              "crateCenter": [
+                20,
+                7.913146261402818,
+                -170.97105448411904
+              ],
+              "visible": {
+                "crate": true,
+                "stand": false,
+                "tool": false
+              },
+              "lampFrame": [
+                20.23,
+                7.570146261402818,
+                -171.44105448411904
+              ]
+            },
+            "role": {
+              "role": "porter",
+              "parts": [
+                "workCap",
+                "shoulderHarness",
+                "waistWrap"
+              ],
+              "visibleParts": 5,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 9532236,
+                "pants": 4735289,
+                "belt": 6967866
+              },
+              "authoredCharacterMesh": false,
+              "context": {
+                "role": "porter",
+                "authority": "render-specimen",
+                "route": "site:1847→site:12777:2",
+                "available": true,
+                "facility": null,
+                "parkCycle": null,
+                "context": "admitted route",
+                "endpoints": [
+                  "site:1847",
+                  "site:12777"
+                ]
+              },
+              "motion": "gait",
+              "action": "haul",
+              "specimenOnly": true
+            }
+          },
+          {
+            "id": "cyan",
+            "active": true,
+            "cast": false,
+            "position": [
+              20,
+              6.753126512269228,
+              -177.28119144656253
+            ],
+            "metres": 22.721233326484157,
+            "segment": 5,
+            "range": 17,
+            "intensity": 46,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.753126512269228,
+              -177.28119144656253
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0,
+                "turnDelta": 0,
+                "progress": 0,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    19.875,
+                    6.766367400601666,
+                    -177.28119144656253
+                  ],
+                  "expected": [
+                    19.875,
+                    6.766367400601666,
+                    -177.28119144656253
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0005356381126313536,
+                  "clearance": 0.0005356381126313536
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    20.125,
+                    6.744654800499392,
+                    -177.28119144656253
+                  ],
+                  "expected": [
+                    20.125,
+                    6.744654800499392,
+                    -177.28119144656253
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0005278823354561979,
+                  "clearance": 0.0005278823354561979
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0,
+              "pelvisY": 0.9094694378830024,
+              "motion": "idle",
+              "stride": 1.5488264787232118,
+              "traveled": 22.721233326484157,
+              "feet": {
+                "left": [
+                  -0.11760418967635289,
+                  0.09172710509026416,
+                  -0.06738854330447452
+                ],
+                "right": [
+                  0.13124612821330572,
+                  0.07018690064806687,
+                  -0.06730385260021876
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": true
+              },
+              "limbError": 1.1188630228279524e-16
+            },
+            "lampPosition": [
+              20.45,
+              7.843126512269228,
+              -177.04619144656252
+            ],
+            "lightPosition": [
+              20.45,
+              7.843126512269228,
+              -177.04619144656252
+            ],
+            "socketPosition": [
+              20.45,
+              7.843126512269228,
+              -177.04619144656252
+            ],
+            "socketError": 0,
+            "action": {
+              "kind": "work",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": -0.2984989315861793,
+                "pitch": 0.42
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  19.9,
+                  7.953126512269227,
+                  -177.04119144656252
+                ],
+                "right": [
+                  20.45,
+                  7.983126512269227,
+                  -177.06119144656253
+                ]
+              },
+              "grips": {
+                "left": [
+                  19.776,
+                  7.708126512269228,
+                  -176.94119144656253
+                ],
+                "right": [
+                  20.224,
+                  7.708126512269228,
+                  -176.94119144656253
+                ]
+              },
+              "gripError": null,
+              "toolPosition": [
+                19.9,
+                7.833126512269228,
+                -176.94119144656253
+              ],
+              "worldTarget": [
+                19.9,
+                7.833126512269228,
+                -176.94119144656253
+              ],
+              "toolError": 0,
+              "reachError": null,
+              "crateCenter": [
+                20,
+                7.673126512269228,
+                -176.94119144656253
+              ],
+              "visible": {
+                "crate": true,
+                "stand": true,
+                "tool": true
+              },
+              "lampFrame": [
+                20.45,
+                7.843126512269228,
+                -177.04619144656252
+              ]
+            },
+            "role": {
+              "role": "artisan",
+              "parts": [
+                "apron",
+                "sleeveBands",
+                "headWrap"
+              ],
+              "visibleParts": 6,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 8808526,
+                "pants": 5196612,
+                "belt": 7884340
+              },
+              "authoredCharacterMesh": false,
+              "context": {
+                "role": "artisan",
+                "authority": "render-specimen",
+                "route": "site:1847→site:12777:2",
+                "available": true,
+                "facility": {
+                  "id": "site:1847:B28",
+                  "role": "workshop",
+                  "site": "site:1847",
+                  "distance": 2.483722195222813,
+                  "size": [
+                    3.1,
+                    3.7
+                  ]
+                },
+                "parkCycle": 0.057755775577557754,
+                "position": [
+                  20,
+                  6.753126512269228,
+                  -177.28119144656253
+                ],
+                "clearance": 2.483722195222813,
+                "context": "compatible visible facility",
+                "endpoints": [
+                  "site:1847",
+                  "site:12777"
+                ]
+              },
+              "motion": "idle",
+              "action": "work",
+              "specimenOnly": true
+            }
+          }
+        ],
+        "shadowMode": "primary",
+        "actorMode": "articulated",
+        "actorMotion": "gait",
+        "locomotionMode": "terrain",
+        "actorAction": "roles",
+        "actionPhase": 0.25,
+        "roleMode": true,
+        "roleAssignments": [
+          {
+            "role": "porter",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": null,
+            "parkCycle": null,
+            "context": "admitted route",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          },
+          {
+            "role": "artisan",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": {
+              "id": "site:1847:B28",
+              "role": "workshop",
+              "site": "site:1847",
+              "distance": 2.483722195222813,
+              "size": [
+                3.1,
+                3.7
+              ]
+            },
+            "parkCycle": 0.057755775577557754,
+            "position": [
+              20,
+              6.753126512269228,
+              -177.28119144656253
+            ],
+            "clearance": 2.483722195222813,
+            "context": "compatible visible facility",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          }
+        ],
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[{\"role\":\"porter\",\"motion\":\"gait\",\"action\":\"haul\",\"cycle\":0.0728060910994839,\"phase\":0.25,\"available\":true,\"context\":{\"role\":\"porter\",\"authority\":\"render-specimen\",\"route\":\"site:1847→site:12777:2\",\"available\":true,\"facility\":null,\"parkCycle\":null,\"context\":\"admitted route\",\"endpoints\":[\"site:1847\",\"site:12777\"]}},{\"role\":\"artisan\",\"motion\":\"idle\",\"action\":\"work\",\"cycle\":0.057755775577557754,\"phase\":0.5,\"available\":true,\"context\":{\"role\":\"artisan\",\"authority\":\"render-specimen\",\"route\":\"site:1847→site:12777:2\",\"available\":true,\"facility\":{\"id\":\"site:1847:B28\",\"role\":\"workshop\",\"site\":\"site:1847\",\"distance\":2.483722195222813,\"size\":[3.1,3.7]},\"parkCycle\":0.057755775577557754,\"position\":[20,6.753126512269228,-177.28119144656253],\"clearance\":2.483722195222813,\"context\":\"compatible visible facility\",\"endpoints\":[\"site:1847\",\"site:12777\"]}}]]",
+        "distortionFallback": false,
+        "lastMap": {
+          "generation": 23,
+          "maps": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 260,
+                "triangles": 256144
+              }
+            }
+          },
+          "submissionMs": 57.30000000000291
+        },
+        "submissionMs": 57.30000000000291
+      },
+      "camera": {
+        "target": [
+          20,
+          7.553126512269228,
+          -177.28119144656253
+        ],
+        "distance": 7,
+        "follow": false
+      },
+      "follow": {
+        "target": [
+          20,
+          7.6031265122692275,
+          -177.28119144656253
+        ],
+        "distance": 7,
+        "follow": true
+      },
+      "alternate": {
         "active": true,
         "changed": false,
         "casting": true,
         "refresh": false,
+        "generation": 26,
+        "route": {
+          "id": "site:1847→site:12777:2",
+          "from": "site:1847",
+          "to": "site:12777",
+          "length": 393.4019255956958,
+          "points": 99
+        },
+        "cycle": 0.0828060910994839,
+        "states": [
+          {
+            "id": "amber",
+            "active": true,
+            "cast": true,
+            "position": [
+              20,
+              6.887497699056846,
+              -167.427292327808
+            ],
+            "metres": 32.57607568958966,
+            "segment": 8,
+            "range": 19,
+            "intensity": 62,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.887497699056846,
+              -167.427292327808
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0.24980812079533965,
+                "turnDelta": 0,
+                "progress": 0.8368968295213732,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    19.875,
+                    6.908976661979376,
+                    -167.07532748920377
+                  ],
+                  "expected": [
+                    19.875,
+                    6.908976661979376,
+                    -167.07532748920377
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0006856628932156994,
+                  "clearance": 0.0006856628932156994
+                },
+                "right": {
+                  "stance": false,
+                  "center": [
+                    20.125,
+                    6.882958796153481,
+                    -167.84649900806656
+                  ],
+                  "expected": [
+                    20.125,
+                    6.882958796153481,
+                    -167.84649900806656
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.011599139119886637,
+                  "clearance": 0.0007658388459237386
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0.03274713926896666,
+              "pelvisY": 0.758040422170021,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 32.57607568958966,
+              "feet": {
+                "left": [
+                  -0.11438528857457797,
+                  0.10023654515834934,
+                  0.28532722803990396
+                ],
+                "right": [
+                  0.13392772995146274,
+                  0.07441647344599467,
+                  -0.4858575931063456
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": false
+              },
+              "limbError": 1.1188630228279524e-16
+            },
+            "lampPosition": [
+              20.45,
+              7.979949390362566,
+              -167.18718463758776
+            ],
+            "lightPosition": [
+              20.45,
+              7.979949390362566,
+              -167.18718463758776
+            ],
+            "socketPosition": [
+              20.45,
+              7.979949390362566,
+              -167.18718463758776
+            ],
+            "socketError": 0,
+            "action": {
+              "kind": "look",
+              "phase": 0.25,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": 0.5471108502163884,
+                "pitch": 0.11651974218113796
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  19.73,
+                  7.590538121226866,
+                  -167.341430806046
+                ],
+                "right": [
+                  20.45,
+                  8.119949390362565,
+                  -167.20218463758775
+                ]
+              },
+              "grips": null,
+              "gripError": null,
+              "toolPosition": null,
+              "worldTarget": null,
+              "toolError": null,
+              "reachError": null,
+              "crateCenter": null,
+              "visible": {
+                "crate": false,
+                "stand": false,
+                "tool": false
+              },
+              "lampFrame": [
+                20.45,
+                7.979949390362566,
+                -167.18718463758776
+              ]
+            },
+            "role": {
+              "role": "surveyor",
+              "parts": [
+                "brimHat",
+                "trailPack",
+                "roll",
+                "packStraps"
+              ],
+              "visibleParts": 8,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 5729382,
+                "pants": 4279112,
+                "belt": 7758663
+              },
+              "authoredCharacterMesh": false,
+              "context": {
+                "role": "surveyor",
+                "authority": "render-specimen",
+                "route": "site:1847→site:12777:2",
+                "available": true,
+                "facility": null,
+                "parkCycle": null,
+                "context": "admitted route",
+                "endpoints": [
+                  "site:1847",
+                  "site:12777"
+                ]
+              },
+              "motion": "gait",
+              "action": "look",
+              "specimenOnly": true
+            }
+          },
+          {
+            "id": "cyan",
+            "active": true,
+            "cast": false,
+            "position": [
+              20,
+              6.608249022564526,
+              -185.7192627126737
+            ],
+            "metres": 14.281918090932805,
+            "segment": 3,
+            "range": 17,
+            "intensity": 46,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.608249022564527,
+              -185.7192627126737
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0,
+                "turnDelta": 0,
+                "progress": 0,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    19.875,
+                    6.615977126554998,
+                    -185.7192627126737
+                  ],
+                  "expected": [
+                    19.875,
+                    6.615977126554998,
+                    -185.7192627126737
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.00037548019434296975,
+                  "clearance": 0.00037548019434296975
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    20.125,
+                    6.603751210403147,
+                    -185.7192627126737
+                  ],
+                  "expected": [
+                    20.125,
+                    6.603751210403147,
+                    -185.7192627126737
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.000366299453424368,
+                  "clearance": 0.000366299453424368
+                }
+              },
+              "projectedRootDelta": 8.881784197001252e-16
+            },
+            "pose": {
+              "phase": 0,
+              "pelvisY": 0.91,
+              "motion": "idle",
+              "stride": 1.5488264787232118,
+              "traveled": 14.281918090932805,
+              "feet": {
+                "left": [
+                  -0.12076134741361955,
+                  0.08644913627621342,
+                  -0.06738718646835196
+                ],
+                "right": [
+                  0.128460051746643,
+                  0.07433696267959533,
+                  -0.06729863533300318
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": true
+              },
+              "limbError": 5.551115123125783e-17
+            },
+            "lampPosition": [
+              20.45,
+              7.698249022564527,
+              -185.48426271267368
+            ],
+            "lightPosition": [
+              20.45,
+              7.698249022564527,
+              -185.48426271267368
+            ],
+            "socketPosition": [
+              20.45,
+              7.698249022564527,
+              -185.48426271267368
+            ],
+            "socketError": 0,
+            "action": {
+              "kind": "look",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": 7.459777456735147e-17,
+                "pitch": 0.13620721557967436
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  19.73,
+                  7.463249022564527,
+                  -185.67426271267368
+                ],
+                "right": [
+                  20.450000000000003,
+                  7.838249022564527,
+                  -185.49926271267367
+                ]
+              },
+              "grips": null,
+              "gripError": null,
+              "toolPosition": null,
+              "worldTarget": null,
+              "toolError": null,
+              "reachError": null,
+              "crateCenter": null,
+              "visible": {
+                "crate": false,
+                "stand": false,
+                "tool": false
+              },
+              "lampFrame": [
+                20.45,
+                7.698249022564527,
+                -185.48426271267368
+              ]
+            },
+            "role": {
+              "role": "resident",
+              "parts": [
+                "shawl",
+                "softCap",
+                "satchel"
+              ],
+              "visibleParts": 5,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 8680572,
+                "pants": 5523794,
+                "belt": 7889491
+              },
+              "authoredCharacterMesh": false,
+              "context": {
+                "role": "resident",
+                "authority": "render-specimen",
+                "route": "site:1847→site:12777:2",
+                "available": true,
+                "facility": {
+                  "id": "site:1847:B51",
+                  "role": "home",
+                  "site": "site:1847",
+                  "distance": 1.4544241450054534,
+                  "size": [
+                    2.8,
+                    3.1
+                  ]
+                },
+                "parkCycle": 0.0363036303630363,
+                "position": [
+                  20,
+                  6.608249022564526,
+                  -185.7192627126737
+                ],
+                "clearance": 1.4544241450054534,
+                "context": "compatible visible facility",
+                "endpoints": [
+                  "site:1847",
+                  "site:12777"
+                ]
+              },
+              "motion": "idle",
+              "action": "look",
+              "specimenOnly": true
+            }
+          }
+        ],
+        "shadowMode": "primary",
+        "actorMode": "articulated",
+        "actorMotion": "gait",
+        "locomotionMode": "terrain",
+        "actorAction": "roles",
+        "actionPhase": 0.25,
+        "roleMode": true,
+        "roleAssignments": [
+          {
+            "role": "surveyor",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": null,
+            "parkCycle": null,
+            "context": "admitted route",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          },
+          {
+            "role": "resident",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": {
+              "id": "site:1847:B51",
+              "role": "home",
+              "site": "site:1847",
+              "distance": 1.4544241450054534,
+              "size": [
+                2.8,
+                3.1
+              ]
+            },
+            "parkCycle": 0.0363036303630363,
+            "position": [
+              20,
+              6.608249022564526,
+              -185.7192627126737
+            ],
+            "clearance": 1.4544241450054534,
+            "context": "compatible visible facility",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          }
+        ],
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[{\"role\":\"surveyor\",\"motion\":\"gait\",\"action\":\"look\",\"cycle\":0.0828060910994839,\"phase\":0.25,\"available\":true,\"context\":{\"role\":\"surveyor\",\"authority\":\"render-specimen\",\"route\":\"site:1847→site:12777:2\",\"available\":true,\"facility\":null,\"parkCycle\":null,\"context\":\"admitted route\",\"endpoints\":[\"site:1847\",\"site:12777\"]}},{\"role\":\"resident\",\"motion\":\"idle\",\"action\":\"look\",\"cycle\":0.0363036303630363,\"phase\":0.5,\"available\":true,\"context\":{\"role\":\"resident\",\"authority\":\"render-specimen\",\"route\":\"site:1847→site:12777:2\",\"available\":true,\"facility\":{\"id\":\"site:1847:B51\",\"role\":\"home\",\"site\":\"site:1847\",\"distance\":1.4544241450054534,\"size\":[2.8,3.1]},\"parkCycle\":0.0363036303630363,\"position\":[20,6.608249022564526,-185.7192627126737],\"clearance\":1.4544241450054534,\"context\":\"compatible visible facility\",\"endpoints\":[\"site:1847\",\"site:12777\"]}}]]",
+        "distortionFallback": false,
+        "lastMap": {
+          "generation": 26,
+          "maps": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 202,
+                "triangles": 272922
+              }
+            }
+          },
+          "submissionMs": 27.19999999999709
+        },
+        "submissionMs": 8.80000000000291
+      },
+      "night": {
+        "active": true,
+        "changed": true,
+        "casting": true,
+        "refresh": true,
+        "generation": 29,
+        "route": {
+          "id": "site:1847→site:12777:2",
+          "from": "site:1847",
+          "to": "site:12777",
+          "length": 393.4019255956958,
+          "points": 99
+        },
+        "cycle": 0.0828060910994839,
+        "states": [
+          {
+            "id": "amber",
+            "active": true,
+            "cast": true,
+            "position": [
+              20,
+              6.887497699056846,
+              -167.427292327808
+            ],
+            "metres": 32.57607568958966,
+            "segment": 8,
+            "range": 19,
+            "intensity": 62,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.887497699056846,
+              -167.427292327808
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0.24980812079533965,
+                "turnDelta": 0,
+                "progress": 0.8368968295213732,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    19.875,
+                    6.908976661979376,
+                    -167.07532748920377
+                  ],
+                  "expected": [
+                    19.875,
+                    6.908976661979376,
+                    -167.07532748920377
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0006856628932156994,
+                  "clearance": 0.0006856628932156994
+                },
+                "right": {
+                  "stance": false,
+                  "center": [
+                    20.125,
+                    6.882958796153481,
+                    -167.84649900806656
+                  ],
+                  "expected": [
+                    20.125,
+                    6.882958796153481,
+                    -167.84649900806656
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.011599139119886637,
+                  "clearance": 0.0007658388459237386
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0.03274713926896666,
+              "pelvisY": 0.758040422170021,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 32.57607568958966,
+              "feet": {
+                "left": [
+                  -0.11438528857457797,
+                  0.10023654515834934,
+                  0.28532722803990396
+                ],
+                "right": [
+                  0.13392772995146274,
+                  0.07441647344599467,
+                  -0.4858575931063456
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": false
+              },
+              "limbError": 1.1188630228279524e-16
+            },
+            "lampPosition": [
+              20.45,
+              7.979949390362566,
+              -167.18718463758776
+            ],
+            "lightPosition": [
+              20.45,
+              7.979949390362566,
+              -167.18718463758776
+            ],
+            "socketPosition": [
+              20.45,
+              7.979949390362566,
+              -167.18718463758776
+            ],
+            "socketError": 0,
+            "action": {
+              "kind": "look",
+              "phase": 0.25,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": 0.5471108502163884,
+                "pitch": 0.11651974218113796
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  19.73,
+                  7.590538121226866,
+                  -167.341430806046
+                ],
+                "right": [
+                  20.45,
+                  8.119949390362565,
+                  -167.20218463758775
+                ]
+              },
+              "grips": null,
+              "gripError": null,
+              "toolPosition": null,
+              "worldTarget": null,
+              "toolError": null,
+              "reachError": null,
+              "crateCenter": null,
+              "visible": {
+                "crate": false,
+                "stand": false,
+                "tool": false
+              },
+              "lampFrame": [
+                20.45,
+                7.979949390362566,
+                -167.18718463758776
+              ]
+            },
+            "role": {
+              "role": "surveyor",
+              "parts": [
+                "brimHat",
+                "trailPack",
+                "roll",
+                "packStraps"
+              ],
+              "visibleParts": 8,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 5729382,
+                "pants": 4279112,
+                "belt": 7758663
+              },
+              "authoredCharacterMesh": false,
+              "context": {
+                "role": "surveyor",
+                "authority": "render-specimen",
+                "route": "site:1847→site:12777:2",
+                "available": true,
+                "facility": null,
+                "parkCycle": null,
+                "context": "admitted route",
+                "endpoints": [
+                  "site:1847",
+                  "site:12777"
+                ]
+              },
+              "motion": "gait",
+              "action": "look",
+              "specimenOnly": true
+            }
+          },
+          {
+            "id": "cyan",
+            "active": true,
+            "cast": true,
+            "position": [
+              20,
+              6.608249022564526,
+              -185.7192627126737
+            ],
+            "metres": 14.281918090932805,
+            "segment": 3,
+            "range": 17,
+            "intensity": 46,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.608249022564527,
+              -185.7192627126737
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0,
+                "turnDelta": 0,
+                "progress": 0,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    19.875,
+                    6.615977126554998,
+                    -185.7192627126737
+                  ],
+                  "expected": [
+                    19.875,
+                    6.615977126554998,
+                    -185.7192627126737
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.00037548019434296975,
+                  "clearance": 0.00037548019434296975
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    20.125,
+                    6.603751210403147,
+                    -185.7192627126737
+                  ],
+                  "expected": [
+                    20.125,
+                    6.603751210403147,
+                    -185.7192627126737
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.000366299453424368,
+                  "clearance": 0.000366299453424368
+                }
+              },
+              "projectedRootDelta": 8.881784197001252e-16
+            },
+            "pose": {
+              "phase": 0,
+              "pelvisY": 0.91,
+              "motion": "idle",
+              "stride": 1.5488264787232118,
+              "traveled": 14.281918090932805,
+              "feet": {
+                "left": [
+                  -0.12076134741361955,
+                  0.08644913627621342,
+                  -0.06738718646835196
+                ],
+                "right": [
+                  0.128460051746643,
+                  0.07433696267959533,
+                  -0.06729863533300318
+                ]
+              },
+              "stance": {
+                "left": true,
+                "right": true
+              },
+              "limbError": 5.551115123125783e-17
+            },
+            "lampPosition": [
+              20.45,
+              7.698249022564527,
+              -185.48426271267368
+            ],
+            "lightPosition": [
+              20.45,
+              7.698249022564527,
+              -185.48426271267368
+            ],
+            "socketPosition": [
+              20.45,
+              7.698249022564527,
+              -185.48426271267368
+            ],
+            "socketError": 0,
+            "action": {
+              "kind": "look",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": 7.459777456735147e-17,
+                "pitch": 0.13620721557967436
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  19.73,
+                  7.463249022564527,
+                  -185.67426271267368
+                ],
+                "right": [
+                  20.450000000000003,
+                  7.838249022564527,
+                  -185.49926271267367
+                ]
+              },
+              "grips": null,
+              "gripError": null,
+              "toolPosition": null,
+              "worldTarget": null,
+              "toolError": null,
+              "reachError": null,
+              "crateCenter": null,
+              "visible": {
+                "crate": false,
+                "stand": false,
+                "tool": false
+              },
+              "lampFrame": [
+                20.45,
+                7.698249022564527,
+                -185.48426271267368
+              ]
+            },
+            "role": {
+              "role": "resident",
+              "parts": [
+                "shawl",
+                "softCap",
+                "satchel"
+              ],
+              "visibleParts": 5,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 8680572,
+                "pants": 5523794,
+                "belt": 7889491
+              },
+              "authoredCharacterMesh": false,
+              "context": {
+                "role": "resident",
+                "authority": "render-specimen",
+                "route": "site:1847→site:12777:2",
+                "available": true,
+                "facility": {
+                  "id": "site:1847:B51",
+                  "role": "home",
+                  "site": "site:1847",
+                  "distance": 1.4544241450054534,
+                  "size": [
+                    2.8,
+                    3.1
+                  ]
+                },
+                "parkCycle": 0.0363036303630363,
+                "position": [
+                  20,
+                  6.608249022564526,
+                  -185.7192627126737
+                ],
+                "clearance": 1.4544241450054534,
+                "context": "compatible visible facility",
+                "endpoints": [
+                  "site:1847",
+                  "site:12777"
+                ]
+              },
+              "motion": "idle",
+              "action": "look",
+              "specimenOnly": true
+            }
+          }
+        ],
+        "shadowMode": "both",
+        "actorMode": "articulated",
+        "actorMotion": "gait",
+        "locomotionMode": "terrain",
+        "actorAction": "roles",
+        "actionPhase": 0.25,
+        "roleMode": true,
+        "roleAssignments": [
+          {
+            "role": "surveyor",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": null,
+            "parkCycle": null,
+            "context": "admitted route",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          },
+          {
+            "role": "resident",
+            "authority": "render-specimen",
+            "route": "site:1847→site:12777:2",
+            "available": true,
+            "facility": {
+              "id": "site:1847:B51",
+              "role": "home",
+              "site": "site:1847",
+              "distance": 1.4544241450054534,
+              "size": [
+                2.8,
+                3.1
+              ]
+            },
+            "parkCycle": 0.0363036303630363,
+            "position": [
+              20,
+              6.608249022564526,
+              -185.7192627126737
+            ],
+            "clearance": 1.4544241450054534,
+            "context": "compatible visible facility",
+            "endpoints": [
+              "site:1847",
+              "site:12777"
+            ]
+          }
+        ],
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[{\"role\":\"surveyor\",\"motion\":\"gait\",\"action\":\"look\",\"cycle\":0.0828060910994839,\"phase\":0.25,\"available\":true,\"context\":{\"role\":\"surveyor\",\"authority\":\"render-specimen\",\"route\":\"site:1847→site:12777:2\",\"available\":true,\"facility\":null,\"parkCycle\":null,\"context\":\"admitted route\",\"endpoints\":[\"site:1847\",\"site:12777\"]}},{\"role\":\"resident\",\"motion\":\"idle\",\"action\":\"look\",\"cycle\":0.0363036303630363,\"phase\":0.5,\"available\":true,\"context\":{\"role\":\"resident\",\"authority\":\"render-specimen\",\"route\":\"site:1847→site:12777:2\",\"available\":true,\"facility\":{\"id\":\"site:1847:B51\",\"role\":\"home\",\"site\":\"site:1847\",\"distance\":1.4544241450054534,\"size\":[2.8,3.1]},\"parkCycle\":0.0363036303630363,\"position\":[20,6.608249022564526,-185.7192627126737],\"clearance\":1.4544241450054534,\"context\":\"compatible visible facility\",\"endpoints\":[\"site:1847\",\"site:12777\"]}}]]",
+        "distortionFallback": false,
+        "lastMap": {
+          "generation": 29,
+          "maps": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 202,
+                "triangles": 272922
+              }
+            },
+            "cyan": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 222,
+                "triangles": 157926
+              }
+            }
+          },
+          "submissionMs": 1415.800000000003
+        },
+        "submissionMs": 1415.800000000003
+      },
+      "restored": {
+        "active": true,
+        "changed": false,
+        "casting": true,
+        "refresh": false,
+        "generation": 31,
+        "route": {
+          "id": "site:1847→site:12777:2",
+          "from": "site:1847",
+          "to": "site:12777",
+          "length": 393.4019255956958,
+          "points": 99
+        },
+        "cycle": 0.01,
+        "states": [
+          {
+            "id": "amber",
+            "active": true,
+            "cast": true,
+            "position": [
+              20.065981960255648,
+              6.452951263423869,
+              -196
+            ],
+            "metres": 3.934019255956874,
+            "segment": 0,
+            "range": 19,
+            "intensity": 62,
+            "heading": -0.8766652874227592,
+            "sampleHeading": -1.5707963267948966,
+            "rootPosition": [
+              20.065981960255648,
+              6.45295126342387,
+              -196
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": -0.8766652874227592,
+                "turnWeight": 0.9828581895523053,
+                "turnDelta": 1.5707963267948966,
+                "progress": 0.46118707020349464,
+                "speedScale": 0.6068567241790779
+              },
+              "pace": 1.8205701725372336,
+              "contacts": {
+                "left": {
+                  "stance": false,
+                  "center": [
+                    20.47512540656004,
+                    6.468417431579424,
+                    -196.1172060366535
+                  ],
+                  "expected": [
+                    20.47512540656004,
+                    6.468417431579424,
+                    -196.1172060366535
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.01703161227623795,
+                  "clearance": 0.00006320728767672534
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    20.114245664780515,
+                    6.457502545824717,
+                    -195.6745420402332
+                  ],
+                  "expected": [
+                    20.114245664780515,
+                    6.457502545824717,
+                    -195.6745420402332
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.00024926636590905105,
+                  "clearance": 0.00024926636590905105
+                }
+              },
+              "projectedRootDelta": 8.881784197001252e-16
+            },
+            "pose": {
+              "phase": 0.5399999999999459,
+              "pelvisY": 0.7244082217032309,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 3.934019255956874,
+              "feet": {
+                "left": [
+                  0.2034697369099246,
+                  0.0953053617275108,
+                  -0.44749569900155306
+                ],
+                "right": [
+                  0.25118013712005915,
+                  0.08363397879202061,
+                  0.11101210749065679
+                ]
+              },
+              "stance": {
+                "left": false,
+                "right": true
+              },
+              "limbError": 5.551115123125783e-17
+            },
+            "lampPosition": [
+              20.178010280961235,
+              7.539966984777896,
+              -195.5077691564437
+            ],
+            "lightPosition": [
+              20.178010280961235,
+              7.539966984777896,
+              -195.5077691564437
+            ],
+            "socketPosition": [
+              20.178010280961235,
+              7.539966984777896,
+              -195.5077691564437
+            ],
+            "socketError": 0,
+            "action": null,
+            "role": null
+          },
+          {
+            "id": "cyan",
+            "active": true,
+            "cast": false,
+            "position": [
+              20,
+              6.545585478055942,
+              -189.566650378191
+            ],
+            "metres": 10.434019255956954,
+            "segment": 2,
+            "range": 17,
+            "intensity": 46,
+            "heading": 0,
+            "sampleHeading": 0,
+            "rootPosition": [
+              20,
+              6.545585478055942,
+              -189.566650378191
+            ],
+            "forward": true,
+            "grounding": {
+              "turn": {
+                "heading": 0,
+                "turnWeight": 0,
+                "turnDelta": 0,
+                "progress": 0,
+                "speedScale": 1
+              },
+              "pace": 3,
+              "contacts": {
+                "left": {
+                  "stance": false,
+                  "center": [
+                    19.875,
+                    6.678056113461947,
+                    -189.64288957969902
+                  ],
+                  "expected": [
+                    19.875,
+                    6.678056113461947,
+                    -189.64288957969902
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.12878906503955712,
+                  "clearance": 0.0002944280279928435
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    20.125,
+                    6.543406554599747,
+                    -189.5306069478332
+                  ],
+                  "expected": [
+                    20.125,
+                    6.543406554599747,
+                    -189.5306069478332
+                  ],
+                  "error": 0,
+                  "maxPenetration": 0,
+                  "centerGap": 0.0002870590851227206,
+                  "clearance": 0.0002870590851227206
+                }
+              },
+              "projectedRootDelta": 0
+            },
+            "pose": {
+              "phase": 0.7367257722494047,
+              "pelvisY": 0.906,
+              "motion": "gait",
+              "stride": 1.5488264787232118,
+              "traveled": 10.434019255956954,
+              "feet": {
+                "left": [
+                  -0.12223094924251754,
+                  0.21135047111594218,
+                  -0.1435170126813432
+                ],
+                "right": [
+                  0.12721136066670624,
+                  0.07679202083752923,
+                  -0.031148085783428314
+                ]
+              },
+              "stance": {
+                "left": false,
+                "right": true
+              },
+              "limbError": 1.1102230246251565e-16
+            },
+            "lampPosition": [
+              20.450000000000003,
+              7.623627191662933,
+              -189.35656347484314
+            ],
+            "lightPosition": [
+              20.450000000000003,
+              7.623627191662933,
+              -189.35656347484314
+            ],
+            "socketPosition": [
+              20.450000000000003,
+              7.623627191662933,
+              -189.35656347484314
+            ],
+            "socketError": 0,
+            "action": null,
+            "role": null
+          }
+        ],
+        "shadowMode": "primary",
+        "actorMode": "articulated",
+        "actorMotion": "gait",
+        "locomotionMode": "terrain",
+        "actorAction": "lantern",
+        "actionPhase": 0,
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
+        "distortionFallback": false,
+        "lastMap": {
+          "generation": 31,
+          "maps": {
+            "amber": {
+              "faceSize": 512,
+              "width": 2048,
+              "height": 1024,
+              "draws": {
+                "draws": 310,
+                "triangles": 160848
+              }
+            }
+          },
+          "submissionMs": 63
+        },
+        "submissionMs": 6.699999999982538
+      },
+      "baseImage": "2c845ab54f45a690afadc4eff6def13cf93346be1477ba32228599d386956059",
+      "restoredImage": "2c845ab54f45a690afadc4eff6def13cf93346be1477ba32228599d386956059",
+      "historic": {
+        "active": false,
+        "route": null,
+        "states": [
+          {
+            "active": false,
+            "role": null
+          },
+          {
+            "active": false,
+            "role": null
+          }
+        ]
+      },
+      "frozenState": {
+        "count": "271",
+        "ink-faces": "56538",
+        "ink-segments": "225740",
+        "paid-components": "10966",
+        "occupation-components": "598",
+        "family-counts": "{\"woodland\":53,\"industrial\":83,\"citadel\":56,\"tidemarrow\":39,\"glasswake\":40}",
+        "active-infrastructure": "9",
+        "farm-cells": "534",
+        "material-total": "78698",
+        "stored-material": "10874",
+        "reserved-material": "39",
+        "vegetation-segments": "785628",
+        "stratum-trees": "true"
+      },
+      "geometry": {
+        "vegetation": {
+          "plantCount": 3401,
+          "vertices": 1768746,
+          "triangles": 589582,
+          "woodVertices": 1178442,
+          "crownVertices": 590304,
+          "segments": 785628,
+          "fnv32": "6a1f93c4"
+        },
+        "terrain": {
+          "vertices": 15625,
+          "triangles": 30752,
+          "waterVertices": 30666,
+          "fnv32": "091cf16a"
+        }
+      },
+      "limitations": "Role illustrations only. Contextual facility association is spatial proximity to an actual visible occupied footprint, not employment or ownership; no canonical population, route or economy change."
+    },
+    "priorActions": {
+      "status": "passed",
+      "base": {
+        "active": true,
+        "changed": true,
+        "casting": true,
+        "refresh": true,
         "generation": 8,
         "route": {
           "id": "site:1847→site:12777:2",
@@ -755,7 +3296,8 @@
               -195.503791872822
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -865,7 +3407,8 @@
               -189.331650378191
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -874,7 +3417,9 @@
         "locomotionMode": "terrain",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 8,
@@ -889,9 +3434,9 @@
               }
             }
           },
-          "submissionMs": 31.29999999998836
+          "submissionMs": 32.0999999998603
         },
-        "submissionMs": 3408.300000000003
+        "submissionMs": 32.0999999998603
       },
       "look": {
         "active": true,
@@ -1055,7 +3600,8 @@
                 7.54295126342387,
                 -195.503791872822
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -1204,7 +3750,8 @@
                 7.635585478055942,
                 -189.331650378191
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -1213,7 +3760,9 @@
         "locomotionMode": "terrain",
         "actorAction": "look",
         "actionPhase": 0.24,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"look\",\"phase\":0.24,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"look\",\"phase\":0.24,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 9,
@@ -1228,9 +3777,9 @@
               }
             }
           },
-          "submissionMs": 23.19999999999709
+          "submissionMs": 30.199999999953434
         },
-        "submissionMs": 23.19999999999709
+        "submissionMs": 30.199999999953434
       },
       "reach": {
         "active": true,
@@ -1413,7 +3962,8 @@
                 7.54295126342387,
                 -195.503791872822
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -1581,7 +4131,8 @@
                 7.635585478055942,
                 -189.331650378191
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -1590,7 +4141,9 @@
         "locomotionMode": "terrain",
         "actorAction": "reach",
         "actionPhase": 0.5,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"reach\",\"phase\":0.5,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"reach\",\"phase\":0.5,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 10,
@@ -1605,9 +4158,9 @@
               }
             }
           },
-          "submissionMs": 19.40000000000873
+          "submissionMs": 43.800000000046566
         },
-        "submissionMs": 19.40000000000873
+        "submissionMs": 43.800000000046566
       },
       "carryStart": {
         "active": true,
@@ -1786,7 +4339,8 @@
                 7.54295126342387,
                 -195.503791872822
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -1950,7 +4504,8 @@
                 7.635585478055942,
                 -189.331650378191
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -1959,7 +4514,9 @@
         "locomotionMode": "terrain",
         "actorAction": "carry",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"carry\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"carry\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 11,
@@ -1974,9 +4531,9 @@
               }
             }
           },
-          "submissionMs": 21.69999999999709
+          "submissionMs": 30.399999999906868
         },
-        "submissionMs": 21.69999999999709
+        "submissionMs": 30.399999999906868
       },
       "carry": {
         "active": true,
@@ -2155,7 +4712,8 @@
                 7.27795126342387,
                 -195.87439715041268
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -2319,7 +4877,8 @@
                 7.3705854780559426,
                 -189.64665037819103
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -2328,7 +4887,9 @@
         "locomotionMode": "terrain",
         "actorAction": "carry",
         "actionPhase": 0.5,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"carry\",\"phase\":0.5,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"carry\",\"phase\":0.5,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 12,
@@ -2343,9 +4904,9 @@
               }
             }
           },
-          "submissionMs": 15.099999999991269
+          "submissionMs": 29.700000000186265
         },
-        "submissionMs": 15.099999999991269
+        "submissionMs": 29.700000000186265
       },
       "carryEnd": {
         "active": true,
@@ -2524,7 +5085,8 @@
                 7.54295126342387,
                 -195.503791872822
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -2688,7 +5250,8 @@
                 7.635585478055942,
                 -189.331650378191
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -2697,7 +5260,9 @@
         "locomotionMode": "terrain",
         "actorAction": "carry",
         "actionPhase": 1,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"carry\",\"phase\":1,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"carry\",\"phase\":1,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 13,
@@ -2712,16 +5277,16 @@
               }
             }
           },
-          "submissionMs": 14.700000000011642
+          "submissionMs": 21.5
         },
-        "submissionMs": 14.700000000011642
+        "submissionMs": 21.5
       },
       "haulA": {
         "active": true,
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 30,
+        "generation": 28,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -2893,7 +5458,8 @@
                 7.185886260738164,
                 -195.35327894361336
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -3057,7 +5623,8 @@
                 7.37875184083186,
                 -188.85994059697146
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -3066,10 +5633,12 @@
         "locomotionMode": "terrain",
         "actorAction": "haul",
         "actionPhase": 0.25,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.012,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"haul\",\"phase\":0.25,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.012,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"haul\",\"phase\":0.25,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 30,
+          "generation": 28,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -3081,16 +5650,16 @@
               }
             }
           },
-          "submissionMs": 31.30000000000291
+          "submissionMs": 29.699999999953434
         },
-        "submissionMs": 31.30000000000291
+        "submissionMs": 29.699999999953434
       },
       "haulB": {
         "active": true,
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 31,
+        "generation": 29,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -3262,7 +5831,8 @@
                 7.1668720678806075,
                 -194.57251652154275
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -3426,7 +5996,8 @@
                 7.390927592344067,
                 -188.07323096746032
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -3435,10 +6006,12 @@
         "locomotionMode": "terrain",
         "actorAction": "haul",
         "actionPhase": 0.25,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.014,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"haul\",\"phase\":0.25,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.014,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"haul\",\"phase\":0.25,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 31,
+          "generation": 29,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -3450,16 +6023,16 @@
               }
             }
           },
-          "submissionMs": 14.900000000008731
+          "submissionMs": 27.300000000046566
         },
-        "submissionMs": 14.900000000008731
+        "submissionMs": 27.300000000046566
       },
       "work": {
         "active": true,
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 33,
+        "generation": 32,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -3639,7 +6212,8 @@
                 7.54295126342387,
                 -195.503791872822
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -3811,7 +6385,8 @@
                 7.635585478055942,
                 -189.331650378191
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -3820,10 +6395,12 @@
         "locomotionMode": "terrain",
         "actorAction": "work",
         "actionPhase": 0.5,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"work\",\"phase\":0.5,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"work\",\"phase\":0.5,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 33,
+          "generation": 32,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -3835,16 +6412,16 @@
               }
             }
           },
-          "submissionMs": 43.10000000000582
+          "submissionMs": 37.800000000046566
         },
-        "submissionMs": 43.10000000000582
+        "submissionMs": 37.800000000046566
       },
       "raised": {
         "active": true,
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 34,
+        "generation": 33,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -4024,7 +6601,8 @@
                 7.54295126342387,
                 -195.503791872822
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -4196,7 +6774,8 @@
                 7.635585478055942,
                 -189.331650378191
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -4205,10 +6784,12 @@
         "locomotionMode": "terrain",
         "actorAction": "work",
         "actionPhase": 0.3333333333,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"work\",\"phase\":0.3333333333,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"work\",\"phase\":0.3333333333,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 34,
+          "generation": 33,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -4220,16 +6801,16 @@
               }
             }
           },
-          "submissionMs": 22.40000000000873
+          "submissionMs": 24.800000000046566
         },
-        "submissionMs": 22.40000000000873
+        "submissionMs": 24.800000000046566
       },
       "night": {
         "active": true,
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 36,
+        "generation": 35,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -4409,7 +6990,8 @@
                 7.54295126342387,
                 -195.503791872822
               ]
-            }
+            },
+            "role": null
           },
           {
             "id": "cyan",
@@ -4581,7 +7163,8 @@
                 7.635585478055942,
                 -189.331650378191
               ]
-            }
+            },
+            "role": null
           }
         ],
         "shadowMode": "both",
@@ -4590,10 +7173,12 @@
         "locomotionMode": "terrain",
         "actorAction": "work",
         "actionPhase": 0.5,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"work\",\"phase\":0.5,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"work\",\"phase\":0.5,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 36,
+          "generation": 35,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -4614,16 +7199,16 @@
               }
             }
           },
-          "submissionMs": 18.59999999999127
+          "submissionMs": 14.299999999813735
         },
-        "submissionMs": 18.59999999999127
+        "submissionMs": 14.299999999813735
       },
       "restored": {
         "active": true,
         "changed": true,
         "casting": true,
         "refresh": true,
-        "generation": 38,
+        "generation": 37,
         "route": {
           "id": "site:1847→site:12777:2",
           "from": "site:1847",
@@ -4741,7 +7326,8 @@
               -195.503791872822
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -4851,7 +7437,8 @@
               -189.331650378191
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -4860,10 +7447,12 @@
         "locomotionMode": "terrain",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.01,\"articulated\",\"idle\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
-          "generation": 38,
+          "generation": 37,
           "maps": {
             "amber": {
               "faceSize": 512,
@@ -4875,9 +7464,9 @@
               }
             }
           },
-          "submissionMs": 14.69999999999709
+          "submissionMs": 58.800000000046566
         },
-        "submissionMs": 14.69999999999709
+        "submissionMs": 58.800000000046566
       },
       "baseImage": "c193036a139e89bfcbf45454024f9e62d1b952af371035210c88bf73c1fb8111",
       "restoredImage": "c193036a139e89bfcbf45454024f9e62d1b952af371035210c88bf73c1fb8111",
@@ -5078,7 +7667,8 @@
               -40.68695216460031
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -5188,7 +7778,8 @@
               -47.081875792117785
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -5197,7 +7788,9 @@
         "locomotionMode": "terrain",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",1.55199694976647,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[1.55199694976647,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 6,
@@ -5212,9 +7805,9 @@
               }
             }
           },
-          "submissionMs": 36.39999999999418
+          "submissionMs": 29.800000000046566
         },
-        "submissionMs": 1178.3999999999942
+        "submissionMs": 2414.9000000001397
       },
       "flat": {
         "active": true,
@@ -5293,7 +7886,8 @@
               -40.68695216460031
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -5357,7 +7951,8 @@
               -47.081875792117785
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -5366,7 +7961,9 @@
         "locomotionMode": "flat",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",1.55199694976647,\"articulated\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"flat\",[1.55199694976647,\"articulated\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 7,
@@ -5381,9 +7978,9 @@
               }
             }
           },
-          "submissionMs": 21.89999999999418
+          "submissionMs": 29.800000000046566
         },
-        "submissionMs": 21.89999999999418
+        "submissionMs": 29.800000000046566
       },
       "corner": {
         "a": {
@@ -5509,7 +8106,8 @@
                 -195.48767660273566
               ],
               "socketError": 0,
-              "action": null
+              "action": null,
+              "role": null
             },
             {
               "id": "cyan",
@@ -5619,7 +8217,8 @@
                 -189.55591271883043
               ],
               "socketError": 0,
-              "action": null
+              "action": null,
+              "role": null
             }
           ],
           "shadowMode": "primary",
@@ -5628,7 +8227,9 @@
           "locomotionMode": "terrain",
           "actorAction": "lantern",
           "actionPhase": 0,
-          "poseRevision": "[\"site:1847→site:12777:2\",0.00946772154979709,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+          "roleMode": false,
+          "roleAssignments": null,
+          "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.00946772154979709,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
           "distortionFallback": false,
           "lastMap": {
             "generation": 9,
@@ -5643,9 +8244,9 @@
                 }
               }
             },
-            "submissionMs": 34
+            "submissionMs": 44.300000000046566
           },
-          "submissionMs": 16
+          "submissionMs": 21.5
         },
         "b": {
           "active": true,
@@ -5770,7 +8371,8 @@
                 -195.35030815687236
               ],
               "socketError": 0,
-              "action": null
+              "action": null,
+              "role": null
             },
             {
               "id": "cyan",
@@ -5880,7 +8482,8 @@
                 -188.996981178119
               ],
               "socketError": 0,
-              "action": null
+              "action": null,
+              "role": null
             }
           ],
           "shadowMode": "primary",
@@ -5889,7 +8492,9 @@
           "locomotionMode": "terrain",
           "actorAction": "lantern",
           "actionPhase": 0,
-          "poseRevision": "[\"site:1847→site:12777:2\",0.0108677215497971,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+          "roleMode": false,
+          "roleAssignments": null,
+          "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.0108677215497971,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
           "distortionFallback": false,
           "lastMap": {
             "generation": 10,
@@ -5904,9 +8509,9 @@
                 }
               }
             },
-            "submissionMs": 25.199999999982538
+            "submissionMs": 34.9000000001397
           },
-          "submissionMs": 25.199999999982538
+          "submissionMs": 34.9000000001397
         },
         "followA": {
           "target": [
@@ -6052,7 +8657,8 @@
               -195.35030815687236
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -6162,7 +8768,8 @@
               -188.996981178119
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "both",
@@ -6171,7 +8778,9 @@
         "locomotionMode": "terrain",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.0108677215497971,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"terrain\",[0.0108677215497971,\"articulated\",\"gait\",\"terrain\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 11,
@@ -6195,9 +8804,9 @@
               }
             }
           },
-          "submissionMs": 1091.3999999999942
+          "submissionMs": 1703.5
         },
-        "submissionMs": 12.39999999999418
+        "submissionMs": 8.800000000046566
       },
       "frozenState": {
         "count": "271",
@@ -6232,22 +8841,6 @@
         }
       },
       "limitations": "Pose replay and actual heightfield tests; no handset FPS claim."
-    },
-    "terrainUnit": {
-      "samples": 933,
-      "maxDrift": 2.50765443198608e-14,
-      "maxPenetration": 2.7755575615628914e-16,
-      "maxReachError": 2.0014830212433607e-16,
-      "maxCenterError": 9.036560719766055e-16,
-      "maxMeshError": 1.7850093837272237e-15,
-      "maxBoundaryJump": 0.000055439870372708804,
-      "headingStep": 0.11085322922497064,
-      "rawStep": 3.141592653589793,
-      "paceReplayError": 2.6645352591003757e-15,
-      "minTurnSpeed": 0.5999999999999999,
-      "nominal": 3,
-      "period": 16.614405586473765,
-      "rawCrossingSeconds": 12.439320936328938
     },
     "priorActor": {
       "status": "passed",
@@ -6360,7 +8953,8 @@
               -160.41359480847652
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -6424,7 +9018,8 @@
               -153.94261701255644
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -6433,7 +9028,9 @@
         "locomotionMode": "flat",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"articulated\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"flat\",[0.1,\"articulated\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 7,
@@ -6448,9 +9045,9 @@
               }
             }
           },
-          "submissionMs": 31.199999999982538
+          "submissionMs": 33.699999999953434
         },
-        "submissionMs": 2314.5999999999767
+        "submissionMs": 138.39999999990687
       },
       "unlitDayHash": "de5df9f58c737ac446e2cc43a84e05c0ebd07fa048c6f8e33ec9f3c4140f5669",
       "legacy": {
@@ -6507,7 +9104,8 @@
               -160.47328943978383
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -6548,7 +9146,8 @@
               -153.97334155056657
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -6557,7 +9156,9 @@
         "locomotionMode": "flat",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"legacy\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"flat\",[0.1,\"legacy\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 10,
@@ -6572,9 +9173,9 @@
               }
             }
           },
-          "submissionMs": 22.70000000001164
+          "submissionMs": 40.4000000001397
         },
-        "submissionMs": 22.70000000001164
+        "submissionMs": 40.4000000001397
       },
       "legacyDifference": {
         "changed": 86335,
@@ -6659,7 +9260,8 @@
               -160.05547731689376
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -6723,7 +9325,8 @@
               -153.55510628859324
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -6732,7 +9335,9 @@
         "locomotionMode": "flat",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.101,\"articulated\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"flat\",[0.101,\"articulated\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 12,
@@ -6747,9 +9352,9 @@
               }
             }
           },
-          "submissionMs": 17.199999999982538
+          "submissionMs": 20.399999999906868
         },
-        "submissionMs": 17.199999999982538
+        "submissionMs": 20.399999999906868
       },
       "stepDifference": {
         "changed": 96114,
@@ -6832,7 +9437,8 @@
               -160.03488900195302
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -6896,7 +9502,8 @@
               -153.53494808368828
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "primary",
@@ -6905,7 +9512,9 @@
         "locomotionMode": "flat",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.101,\"articulated\",\"idle\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"flat\",[0.101,\"articulated\",\"idle\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 13,
@@ -6920,9 +9529,9 @@
               }
             }
           },
-          "submissionMs": 15.89999999999418
+          "submissionMs": 17.5
         },
-        "submissionMs": 15.89999999999418
+        "submissionMs": 17.5
       },
       "depth": {
         "before": {
@@ -6938,10 +9547,10 @@
             "thickness": 0.7,
             "strength": 0.72,
             "admitted": 1427,
-            "excluded": 2310,
+            "excluded": 2358,
             "normalCalls": 76,
             "normalTriangles": 69744,
-            "submissionMs": 55
+            "submissionMs": 54.699999999953434
           }
         },
         "after": {
@@ -6957,10 +9566,10 @@
             "thickness": 0.7,
             "strength": 0.72,
             "admitted": 1385,
-            "excluded": 2352,
+            "excluded": 2400,
             "normalCalls": 55,
             "normalTriangles": 69438,
-            "submissionMs": 15.400000000023283
+            "submissionMs": 19.5999999998603
           }
         },
         "volume": {
@@ -6976,7 +9585,7 @@
           "mistDensity": 0,
           "steps": 64,
           "occlusion": true,
-          "submissionMs": 0
+          "submissionMs": 0.09999999986030161
         }
       },
       "night": {
@@ -7056,7 +9665,8 @@
               -160.41359480847652
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -7120,7 +9730,8 @@
               -153.94261701255644
             ],
             "socketError": 0,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "both",
@@ -7129,7 +9740,9 @@
         "locomotionMode": "flat",
         "actorAction": "lantern",
         "actionPhase": 0,
-        "poseRevision": "[\"site:1847→site:12777:2\",0.1,\"articulated\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]",
+        "roleMode": false,
+        "roleAssignments": null,
+        "poseRevision": "[\"site:1847→site:12777:2\",\"flat\",[0.1,\"articulated\",\"gait\",\"flat\",{\"kind\":\"lantern\",\"phase\":0,\"target\":null,\"authority\":\"render-specimen\"}]]",
         "distortionFallback": false,
         "lastMap": {
           "generation": 18,
@@ -7153,9 +9766,9 @@
               }
             }
           },
-          "submissionMs": 736.8999999999942
+          "submissionMs": 1324.0999999998603
         },
-        "submissionMs": 3.5
+        "submissionMs": 6
       },
       "historic": {
         "active": false,
@@ -7185,7 +9798,8 @@
             "lightPosition": null,
             "socketPosition": null,
             "socketError": null,
-            "action": null
+            "action": null,
+            "role": null
           },
           {
             "id": "cyan",
@@ -7206,7 +9820,8 @@
             "lightPosition": null,
             "socketPosition": null,
             "socketError": null,
-            "action": null
+            "action": null,
+            "role": null
           }
         ],
         "shadowMode": "both",
@@ -7215,6 +9830,8 @@
         "locomotionMode": "flat",
         "actorAction": "lantern",
         "actionPhase": 0,
+        "roleMode": false,
+        "roleAssignments": null,
         "poseRevision": null,
         "distortionFallback": false,
         "lastMap": {
@@ -7239,9 +9856,9 @@
               }
             }
           },
-          "submissionMs": 736.8999999999942
+          "submissionMs": 1324.0999999998603
         },
-        "submissionMs": 19.199999999982538
+        "submissionMs": 30.699999999953434
       },
       "historyRouteOptions": 0,
       "mobile": "no horizontal overflow; software browser only"
@@ -7435,7 +10052,7 @@
       "witnesses": [],
       "notes": "The independent courtyard is a portability specimen only, not the authoritative visual regression. Software renderer, not Android."
     },
-    "modelVisualInspection": "Actual frozen settlement images: reach, carry rest/lift, haul, gaze, mallet contact/raise, night. Coherent visible bodies, stand/crate, carried lamp and native shadows; work motion is deliberately small. No new obvious artifact. Handset untested."
+    "modelVisualInspection": "Reviewed actual two-role settlement pair, porter/artisan/surveyor/resident close views in day and natural daylight (both lamps off); native lights at night. Outfit and equipment distinguish roles in close views; at settlement scale silhouette/activity dominates. Lamps can wash out colors at close range; existing native lighting not retuned. No new obvious artifact. Handset untested."
   },
   "humanVisualAcceptance": "pending",
   "privateCompute": 0
