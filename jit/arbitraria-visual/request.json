@@ -1,7 +1,12 @@
 {
   "schema": 1,
-  "id": "L01c-native-probe",
+  "id": "L01c",
   "attempt": 1,
-  "role": "diagnostic-only",
-  "check": "Native depth texture sun shadow vs packed at reported three phases; synthetic packed-depth precision perturbation independence, empty map, fractional timeline. No claim of physical handset reproduction."
+  "role": "visual-only",
+  "check": "Full L01b geometry, overlay, zoom, 2K/4K, day-night, history, weather and exact V06 checks against same native-depth runtime as independent regional diagnostic; review native prior/candidate internally.",
+  "regionalProbe": {
+    "run": 52744832114,
+    "nativeRun": 52745811786,
+    "source": "786c0bcf90f470b53b560832b87f06059193d07b"
+  }
 }
