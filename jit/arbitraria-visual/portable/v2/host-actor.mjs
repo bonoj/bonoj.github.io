@@ -6,7 +6,7 @@ import {ACTOR_ROLES,createRoleAppearance} from './visual-roles.mjs';
 export function createHostActor(T,{id,inkStyle=null,coat,skin,variant=0}={}){
  if(typeof id!=='string'||!id.trim())throw Error('host actor id required');
  const rig=createArticulatedActor(T,{coat,skin,inkStyle}),appearance=createRoleAppearance(T,rig,{inkStyle,variant}),attachments=createActionAttachments(T,rig,{inkStyle});
- const root=rig.root;root.name='host-actor:'+id;root.visible=false;
+ attachments.lampFrame.add(rig.lampGrip);const root=rig.root;root.name='host-actor:'+id;root.visible=false;
  function project({visible=true,route,cycle,motion,role=null,action=null,elevation,lantern=false}={}){
   if(!visible){root.visible=false;return {id,visible:false,authority:'host-projection'};}
   if(!route||!(route.length>0)||!Number.isFinite(cycle)||!['idle','gait'].includes(motion)||typeof elevation!=='function')throw Error('host route, cycle, motion and elevation required');
