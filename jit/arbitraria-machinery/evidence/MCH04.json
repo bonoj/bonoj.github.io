@@ -1,0 +1,997 @@
+{
+  "schema": 1,
+  "id": "MCH04",
+  "status": "qualified-await-live",
+  "source": "a8f5d7fad17372c7a2f4f66e6aa8ea1bbeca1afc",
+  "candidate": "fd14452f3f1db8a57de13a808aad8ae5d243b1c6",
+  "proof": {
+    "status": "passed",
+    "workflow": 52827836348,
+    "qualifiedSource": "a8f5d7fad17372c7a2f4f66e6aa8ea1bbeca1afc",
+    "priorRelease": "5dc565dcbe7a7c3ad64e620c06553a47a34b50e9",
+    "native": {
+      "status": "passed",
+      "samples": 119,
+      "maxMaterial": 0,
+      "maxWork": 7.105427357601002e-14,
+      "maxEnergy": 0,
+      "maxTip": 3.3306690738754696e-16,
+      "default": {
+        "initial": {
+          "feed": 12,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "at3": {
+          "feed": 8,
+          "workface": 4,
+          "product": 0,
+          "residue": 0
+        },
+        "at6": {
+          "counts": {
+            "feed": 8,
+            "workface": 4,
+            "product": 0,
+            "residue": 0
+          },
+          "status": "awaiting-unload"
+        },
+        "at10": {
+          "feed": 4,
+          "workface": 4,
+          "product": 3,
+          "residue": 1
+        },
+        "final": {
+          "feed": 0,
+          "workface": 0,
+          "product": 9,
+          "residue": 3
+        },
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 76.72514454037811,
+          "drawJ": 103.27485545962189,
+          "workJ": 36.00000000000007,
+          "lossJ": 67.27485545962182,
+          "idleLossJ": 60,
+          "transmissionLossJ": 7.274855459621823,
+          "lossResidualJ": -4.440892098500626e-15,
+          "balanceErrorJ": 0
+        },
+        "events": [
+          {
+            "type": "admit",
+            "at": 2.237349649001972,
+            "lot": "batch:0",
+            "inputs": [
+              "feed:0",
+              "feed:1",
+              "feed:2",
+              "feed:3"
+            ],
+            "stroke": -0.24749999999999983,
+            "sourceRemainingJ": 174.40662587749506
+          },
+          {
+            "type": "work-complete",
+            "at": 5.9070415931209785,
+            "lot": "batch:0",
+            "workJ": 12.00000000000001,
+            "stroke": 0.29285714285714315,
+            "sourceRemainingJ": 150.8074441973236
+          },
+          {
+            "type": "unload",
+            "at": 8.904016315668638,
+            "lot": "batch:0",
+            "inputs": [
+              "feed:0",
+              "feed:1",
+              "feed:2",
+              "feed:3"
+            ],
+            "outputs": [
+              "batch:0:tile:0",
+              "batch:0:tile:1",
+              "batch:0:tile:2"
+            ],
+            "residue": [
+              "batch:0:trim:0"
+            ],
+            "workJ": 12.00000000000001,
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 143.31500739095446
+          },
+          {
+            "type": "admit",
+            "at": 8.904016315668638,
+            "lot": "batch:1",
+            "inputs": [
+              "feed:4",
+              "feed:5",
+              "feed:6",
+              "feed:7"
+            ],
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 143.31500739095446
+          },
+          {
+            "type": "work-complete",
+            "at": 12.573708259787647,
+            "lot": "batch:1",
+            "workJ": 12.000000000000025,
+            "stroke": 0.2928571428571436,
+            "sourceRemainingJ": 119.71582571078298
+          },
+          {
+            "type": "unload",
+            "at": 15.570682982335306,
+            "lot": "batch:1",
+            "inputs": [
+              "feed:4",
+              "feed:5",
+              "feed:6",
+              "feed:7"
+            ],
+            "outputs": [
+              "batch:1:tile:0",
+              "batch:1:tile:1",
+              "batch:1:tile:2"
+            ],
+            "residue": [
+              "batch:1:trim:0"
+            ],
+            "workJ": 12.000000000000025,
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 112.22338890441384
+          },
+          {
+            "type": "admit",
+            "at": 15.570682982335306,
+            "lot": "batch:2",
+            "inputs": [
+              "feed:8",
+              "feed:9",
+              "feed:10",
+              "feed:11"
+            ],
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 112.22338890441384
+          },
+          {
+            "type": "work-complete",
+            "at": 19.240374926454315,
+            "lot": "batch:2",
+            "workJ": 12.000000000000039,
+            "stroke": 0.29285714285714404,
+            "sourceRemainingJ": 88.62420722424233
+          },
+          {
+            "type": "unload",
+            "at": 22.23734964900197,
+            "lot": "batch:2",
+            "inputs": [
+              "feed:8",
+              "feed:9",
+              "feed:10",
+              "feed:11"
+            ],
+            "outputs": [
+              "batch:2:tile:0",
+              "batch:2:tile:1",
+              "batch:2:tile:2"
+            ],
+            "residue": [
+              "batch:2:trim:0"
+            ],
+            "workJ": 12.000000000000039,
+            "stroke": -0.24750000000000028,
+            "sourceRemainingJ": 81.13177041787318
+          }
+        ]
+      },
+      "capacity": {
+        "counts": {
+          "feed": 8,
+          "workface": 0,
+          "product": 3,
+          "residue": 1
+        },
+        "status": "output capacity full",
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 90.57504818012606,
+          "drawJ": 89.42495181987394,
+          "workJ": 12.00000000000001,
+          "lossJ": 77.42495181987393,
+          "idleLossJ": 75,
+          "transmissionLossJ": 2.424951819873938,
+          "lossResidualJ": -1.2878587085651816e-14,
+          "balanceErrorJ": 0
+        }
+      },
+      "controls": {
+        "wrong": {
+          "status": "wrong feed type",
+          "counts": {
+            "feed": 12,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "energy": {
+            "initialJ": 180,
+            "remainingJ": 120,
+            "drawJ": 60,
+            "workJ": 0,
+            "lossJ": 60,
+            "idleLossJ": 60,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          },
+          "rpm": 9
+        },
+        "empty": {
+          "status": "insufficient feed",
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "energy": {
+            "initialJ": 180,
+            "remainingJ": 120,
+            "drawJ": 60,
+            "workJ": 0,
+            "lossJ": 60,
+            "idleLossJ": 60,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          },
+          "rpm": 9
+        },
+        "incomplete": {
+          "status": "insufficient feed",
+          "counts": {
+            "feed": 3,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "energy": {
+            "initialJ": 180,
+            "remainingJ": 120,
+            "drawJ": 60,
+            "workJ": 0,
+            "lossJ": 60,
+            "idleLossJ": 60,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          },
+          "rpm": 9
+        },
+        "full": {
+          "status": "output capacity full",
+          "counts": {
+            "feed": 12,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "energy": {
+            "initialJ": 180,
+            "remainingJ": 120,
+            "drawJ": 60,
+            "workJ": 0,
+            "lossJ": 60,
+            "idleLossJ": 60,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          },
+          "rpm": 9
+        },
+        "residueFull": {
+          "status": "output capacity full",
+          "counts": {
+            "feed": 12,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "energy": {
+            "initialJ": 180,
+            "remainingJ": 120,
+            "drawJ": 60,
+            "workJ": 0,
+            "lossJ": 60,
+            "idleLossJ": 60,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          },
+          "rpm": 9
+        },
+        "closed": {
+          "status": "workface closed",
+          "counts": {
+            "feed": 12,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "energy": {
+            "initialJ": 180,
+            "remainingJ": 180,
+            "drawJ": 0,
+            "workJ": 0,
+            "lossJ": 0,
+            "idleLossJ": 0,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          },
+          "rpm": 0
+        },
+        "disconnected": {
+          "status": "disconnected",
+          "counts": {
+            "feed": 12,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "energy": {
+            "initialJ": 180,
+            "remainingJ": 120,
+            "drawJ": 60,
+            "workJ": 0,
+            "lossJ": 60,
+            "idleLossJ": 60,
+            "transmissionLossJ": 0,
+            "lossResidualJ": 0,
+            "balanceErrorJ": 0
+          },
+          "rpm": 0
+        }
+      },
+      "low": {
+        "reason": "power-limit",
+        "stock": {
+          "initial": 12,
+          "feedType": "fibre",
+          "counts": {
+            "feed": 8,
+            "workface": 4,
+            "product": 0,
+            "residue": 0
+          },
+          "feed": [
+            {
+              "id": "feed:4",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:5",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:6",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:7",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:8",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:9",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:10",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:11",
+              "type": "fibre"
+            }
+          ],
+          "active": {
+            "id": "batch:0",
+            "status": "processing",
+            "inputs": [
+              {
+                "id": "feed:0",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:1",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:2",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:3",
+                "type": "fibre"
+              }
+            ],
+            "progressJ": 0,
+            "capacityReserved": {
+              "product": 3,
+              "residue": 1
+            }
+          },
+          "products": [],
+          "residue": [],
+          "outputCapacity": 9,
+          "residueCapacity": 8,
+          "balance": 0,
+          "workBalanceJ": 0
+        },
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 174.40662587749506,
+          "drawJ": 5.59337412250494,
+          "workJ": 0,
+          "lossJ": 5.59337412250494,
+          "idleLossJ": 5.5933741225049305,
+          "transmissionLossJ": 0,
+          "lossResidualJ": 9.769962616701378e-15,
+          "balanceErrorJ": 0
+        }
+      },
+      "depleted": {
+        "reason": "depleted",
+        "stock": {
+          "initial": 12,
+          "feedType": "fibre",
+          "counts": {
+            "feed": 8,
+            "workface": 4,
+            "product": 0,
+            "residue": 0
+          },
+          "feed": [
+            {
+              "id": "feed:4",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:5",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:6",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:7",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:8",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:9",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:10",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:11",
+              "type": "fibre"
+            }
+          ],
+          "active": {
+            "id": "batch:0",
+            "status": "awaiting-unload",
+            "inputs": [
+              {
+                "id": "feed:0",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:1",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:2",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:3",
+                "type": "fibre"
+              }
+            ],
+            "progressJ": 12.00000000000001,
+            "capacityReserved": {
+              "product": 3,
+              "residue": 1
+            }
+          },
+          "products": [],
+          "residue": [],
+          "outputCapacity": 9,
+          "residueCapacity": 8,
+          "balance": 0,
+          "workBalanceJ": 0
+        },
+        "energy": {
+          "initialJ": 30,
+          "remainingJ": 0,
+          "drawJ": 30,
+          "workJ": 12.00000000000001,
+          "lossJ": 17.99999999999999,
+          "idleLossJ": 15.57504818012605,
+          "transmissionLossJ": 2.424951819873938,
+          "lossResidualJ": 1.3322676295501878e-15,
+          "balanceErrorJ": 0
+        }
+      },
+      "partial": {
+        "reason": "depleted",
+        "progress": 3.1463522393590577,
+        "energy": {
+          "initialJ": 17,
+          "remainingJ": 0,
+          "drawJ": 17,
+          "workJ": 3.1463522393590577,
+          "lossJ": 13.853647760640943,
+          "idleLossJ": 13.217835044907751,
+          "transmissionLossJ": 0.6358127157331818,
+          "lossResidualJ": 9.658940314238862e-15,
+          "balanceErrorJ": 0
+        }
+      },
+      "jam": {
+        "progress": 7.849228883712137,
+        "held": 7.849228883712137,
+        "resume": {
+          "feed": 4,
+          "workface": 4,
+          "product": 3,
+          "residue": 1
+        },
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 141.57504818012606,
+          "drawJ": 38.42495181987394,
+          "workJ": 12.00000000000001,
+          "lossJ": 26.42495181987393,
+          "idleLossJ": 24,
+          "transmissionLossJ": 2.4249518198739377,
+          "lossResidualJ": -8.881784197001252e-15,
+          "balanceErrorJ": 0
+        }
+      },
+      "reversal": {
+        "feed": 0,
+        "workface": 4,
+        "product": 6,
+        "residue": 2
+      },
+      "recipe": {
+        "id": "fixture:fibre-press",
+        "inputType": "fibre",
+        "input": 4,
+        "outputType": "tile",
+        "output": 3,
+        "residueType": "trim",
+        "residue": 1,
+        "requiredWorkJ": 12,
+        "forceN": 35,
+        "unit": "integer material quanta (declared fictional equivalence)"
+      }
+    },
+    "browser": {
+      "status": "passed",
+      "live": false,
+      "url": "http://127.0.0.1:35297/jit/arbitraria-machinery/?layout=compound-crank&process=press",
+      "canvas": {
+        "width": 430,
+        "height": 452,
+        "colorBins": 279
+      },
+      "initial": {
+        "feed": 12,
+        "workface": 0,
+        "product": 0,
+        "residue": 0
+      },
+      "admitted": {
+        "feed": 8,
+        "workface": 4,
+        "product": 0,
+        "residue": 0
+      },
+      "awaiting": {
+        "counts": {
+          "feed": 8,
+          "workface": 4,
+          "product": 0,
+          "residue": 0
+        },
+        "status": "awaiting-unload"
+      },
+      "first": {
+        "feed": 4,
+        "workface": 4,
+        "product": 3,
+        "residue": 1
+      },
+      "final": {
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 9,
+          "residue": 3
+        },
+        "energy": {
+          "initialJ": 180,
+          "remainingJ": 76.72514454037811,
+          "drawJ": 103.27485545962189,
+          "workJ": 36.00000000000007,
+          "lossJ": 67.27485545962182,
+          "idleLossJ": 60,
+          "transmissionLossJ": 7.274855459621823,
+          "lossResidualJ": -4.440892098500626e-15,
+          "balanceErrorJ": 0
+        },
+        "events": [
+          {
+            "type": "admit",
+            "at": 2.237349649001972,
+            "lot": "batch:0",
+            "inputs": [
+              "feed:0",
+              "feed:1",
+              "feed:2",
+              "feed:3"
+            ],
+            "stroke": -0.24749999999999983,
+            "sourceRemainingJ": 174.40662587749506
+          },
+          {
+            "type": "work-complete",
+            "at": 5.9070415931209785,
+            "lot": "batch:0",
+            "workJ": 12.00000000000001,
+            "stroke": 0.29285714285714315,
+            "sourceRemainingJ": 150.8074441973236
+          },
+          {
+            "type": "unload",
+            "at": 8.904016315668638,
+            "lot": "batch:0",
+            "inputs": [
+              "feed:0",
+              "feed:1",
+              "feed:2",
+              "feed:3"
+            ],
+            "outputs": [
+              "batch:0:tile:0",
+              "batch:0:tile:1",
+              "batch:0:tile:2"
+            ],
+            "residue": [
+              "batch:0:trim:0"
+            ],
+            "workJ": 12.00000000000001,
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 143.31500739095446
+          },
+          {
+            "type": "admit",
+            "at": 8.904016315668638,
+            "lot": "batch:1",
+            "inputs": [
+              "feed:4",
+              "feed:5",
+              "feed:6",
+              "feed:7"
+            ],
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 143.31500739095446
+          },
+          {
+            "type": "work-complete",
+            "at": 12.573708259787647,
+            "lot": "batch:1",
+            "workJ": 12.000000000000025,
+            "stroke": 0.2928571428571436,
+            "sourceRemainingJ": 119.71582571078298
+          },
+          {
+            "type": "unload",
+            "at": 15.570682982335306,
+            "lot": "batch:1",
+            "inputs": [
+              "feed:4",
+              "feed:5",
+              "feed:6",
+              "feed:7"
+            ],
+            "outputs": [
+              "batch:1:tile:0",
+              "batch:1:tile:1",
+              "batch:1:tile:2"
+            ],
+            "residue": [
+              "batch:1:trim:0"
+            ],
+            "workJ": 12.000000000000025,
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 112.22338890441384
+          },
+          {
+            "type": "admit",
+            "at": 15.570682982335306,
+            "lot": "batch:2",
+            "inputs": [
+              "feed:8",
+              "feed:9",
+              "feed:10",
+              "feed:11"
+            ],
+            "stroke": -0.2474999999999996,
+            "sourceRemainingJ": 112.22338890441384
+          },
+          {
+            "type": "work-complete",
+            "at": 19.240374926454315,
+            "lot": "batch:2",
+            "workJ": 12.000000000000039,
+            "stroke": 0.29285714285714404,
+            "sourceRemainingJ": 88.62420722424233
+          },
+          {
+            "type": "unload",
+            "at": 22.23734964900197,
+            "lot": "batch:2",
+            "inputs": [
+              "feed:8",
+              "feed:9",
+              "feed:10",
+              "feed:11"
+            ],
+            "outputs": [
+              "batch:2:tile:0",
+              "batch:2:tile:1",
+              "batch:2:tile:2"
+            ],
+            "residue": [
+              "batch:2:trim:0"
+            ],
+            "workJ": 12.000000000000039,
+            "stroke": -0.24750000000000028,
+            "sourceRemainingJ": 81.13177041787318
+          }
+        ],
+        "native": {
+          "tip": [
+            4.284187518255682,
+            2.23,
+            2.15
+          ],
+          "blank": {
+            "visible": false
+          },
+          "rackAnchors": {
+            "feed": [
+              4.110000000000001,
+              0.22,
+              2.77
+            ],
+            "output": [
+              5.620000000000001,
+              0.22,
+              2.77
+            ]
+          },
+          "visibleFeed": 0,
+          "visibleProduct": 9,
+          "visibleResidue": 3,
+          "parts": 50,
+          "ink": {
+            "style": {
+              "day": "#493b35",
+              "night": "#14182a",
+              "surfaceOpacity": 0.4,
+              "stockOpacity": 0.65,
+              "stockInitial": "#51483d",
+              "visibleNames": [
+                "polygon-ink",
+                "vegetation-ink"
+              ]
+            },
+            "registered": 2,
+            "night": 0
+          }
+        }
+      },
+      "nativeToolError": 0,
+      "depleted": {
+        "stock": {
+          "initial": 12,
+          "feedType": "fibre",
+          "counts": {
+            "feed": 8,
+            "workface": 4,
+            "product": 0,
+            "residue": 0
+          },
+          "feed": [
+            {
+              "id": "feed:4",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:5",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:6",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:7",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:8",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:9",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:10",
+              "type": "fibre"
+            },
+            {
+              "id": "feed:11",
+              "type": "fibre"
+            }
+          ],
+          "active": {
+            "id": "batch:0",
+            "status": "awaiting-unload",
+            "inputs": [
+              {
+                "id": "feed:0",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:1",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:2",
+                "type": "fibre"
+              },
+              {
+                "id": "feed:3",
+                "type": "fibre"
+              }
+            ],
+            "progressJ": 12.00000000000001,
+            "capacityReserved": {
+              "product": 3,
+              "residue": 1
+            }
+          },
+          "products": [],
+          "residue": [],
+          "outputCapacity": 9,
+          "residueCapacity": 8,
+          "balance": 0,
+          "workBalanceJ": 0
+        },
+        "energy": {
+          "initialJ": 30,
+          "remainingJ": 0,
+          "drawJ": 30,
+          "workJ": 12.00000000000001,
+          "lossJ": 17.99999999999999,
+          "idleLossJ": 15.57504818012605,
+          "transmissionLossJ": 2.424951819873938,
+          "lossResidualJ": 1.3322676295501878e-15,
+          "balanceErrorJ": 0
+        }
+      },
+      "jam": {
+        "before": 7.849228883712137,
+        "held": 7.849228883712137,
+        "resumed": {
+          "feed": 4,
+          "workface": 4,
+          "product": 3,
+          "residue": 1
+        }
+      },
+      "negative": {
+        "wrong": "wrong feed type",
+        "full": "output capacity full",
+        "one": {
+          "feed": 8,
+          "workface": 0,
+          "product": 3,
+          "residue": 1
+        },
+        "closed": "workface closed",
+        "power": "power-limit",
+        "disconnected": "disconnected"
+      },
+      "restoreSHA256": "c95389a5c084aadb5602ec86707161ed5b7aed8d7c6e31dd9e4a77d2e656bce8",
+      "motion": {
+        "changed": 32112,
+        "mean": 4.469549632983467
+      },
+      "authority": "fictional typed material custody and finite work; no canonical authority"
+    },
+    "priorGates": {
+      "MCH01_NATIVE": {
+        "status": "passed",
+        "samples": 808,
+        "balanceError": null,
+        "restoredSHA256": null
+      },
+      "MCH01_BROWSER": {
+        "status": "passed",
+        "samples": null,
+        "balanceError": null,
+        "restoredSHA256": "5ca5c84e7972958f22021fc3097a09a400072717f1ba82951a7b62ea127471bc"
+      },
+      "MCH02_NATIVE": {
+        "status": "passed",
+        "samples": 1206,
+        "balanceError": null,
+        "restoredSHA256": null
+      },
+      "MCH02_BROWSER": {
+        "status": "passed",
+        "samples": null,
+        "balanceError": null,
+        "restoredSHA256": "7e18bd810fcc30d84686e1355641c8e235a6fc1301bf12f43ca108bdaca98f40"
+      },
+      "MCH03_NATIVE": {
+        "status": "passed",
+        "samples": 1256,
+        "balanceError": 0,
+        "restoredSHA256": null
+      },
+      "MCH03_BROWSER": {
+        "status": "passed",
+        "samples": null,
+        "balanceError": null,
+        "restoredSHA256": "7e18bd810fcc30d84686e1355641c8e235a6fc1301bf12f43ca108bdaca98f40"
+      }
+    },
+    "firstQualification": {
+      "workflow": 52827593009,
+      "source": "d441fef6bb8da0e80e2b965990af42cb38780bd6",
+      "status": "passed, visual review found rear feed rack obscured by actual press support; moved bounded rack anchors to front and repeated full gates; same mechanical and custody observations."
+    },
+    "inspection": "Actual close active press and exhausted-feed/output rack inspected on 430px browser. Front rack positions expose actual stock and output; tool and blank actual coordinate receipt exact. No handset FPS or calibrated material claim.",
+    "privateCompute": 0
+  },
+  "privateCompute": 0
+}
