@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "id": "V04",
+  "id": "V05",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "de9c8f9fd20b95935fca6cd516dfc245d19c6eb8",
+  "sourceCommit": "16900439fb3223530de7296a72526c567502a16f",
   "frozen": {
     "repo": "bonoj/bonoj.github.io",
     "commit": "ac8af845ed75a480f573450c2814d3933d0f4144",
@@ -18,200 +18,90 @@
     "component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
     "component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
     "baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
-    "index.html": "a93662fe7d94114e87b7f372eeefe2c5cd7c6a6b",
+    "index.html": "4e51af6346f22b832fe84207767e02a41bfea150",
     "baseline.html": "a5475bf10140cf7554b3ab9c7235bae5986e9e64",
-    "regional-view.mjs": "d8b98b96583d2ee5e2c2c43d366f1a8f6c0f7e4f",
+    "regional-view.mjs": "093daca66f6a2d3dd0f26eb9859f95d91f183358",
     "visual-materials.mjs": "02c296e738d6def6c1336218d8c3e2d36b5c1903",
     "FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
-    "README.md": "4c4c10d916bc94e397f19697ec5e2bc4398b93b4",
+    "README.md": "100051ec6276efeb6c20868195c1124e75575dfd",
     "visual-terrain.mjs": "635f9d218218b1c541b78849f72e5ae226ea5e73",
-    "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c"
+    "visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
+    "visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef"
   },
   "qualification": {
-    "workflow": 52722366635,
-    "job": 163171066606,
-    "artifact": 18228018554,
-    "comparison": {
-      "color": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 122358,
-        "pixelFraction": 0.28561624649859946,
-        "meanAbsoluteChannelChange": 1.1855205415499532
-      },
-      "atA": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 16902,
-        "pixelFraction": 0.03945378151260504,
-        "meanAbsoluteChannelChange": 0.15605508870214752
-      },
-      "atB": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 18354,
-        "pixelFraction": 0.042843137254901964,
-        "meanAbsoluteChannelChange": 0.1700645813881108
-      },
-      "light": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 217945,
-        "pixelFraction": 0.5087418300653594,
-        "meanAbsoluteChannelChange": 11.020234204793029
-      },
-      "interaction": {
-        "changedPixels": 22943,
-        "pixelFraction": 0.05355508870214753,
-        "meanAbsoluteChannelChange": 0.23156940553999378
-      },
-      "settlement": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 1009,
-        "pixelFraction": 0.0023552754435107377,
-        "meanAbsoluteChannelChange": 0.008300653594771243
-      },
-      "overview": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 0,
-        "pixelFraction": 0,
-        "meanAbsoluteChannelChange": 0
-      },
-      "v01SHA256": "11888c9d171f23c7ffd874c099cf078b72a4a29e589c184a2def07933684c06d",
-      "v02SHA256": "cf4ee7c6f50fffa7bbb87c068f49cd912ea107f505c1b1e8fd02fee865a3f724"
+    "workflow": 52725358284,
+    "job": 163181171445,
+    "artifact": 18230431299,
+    "previousReference": {
+      "id": "V04",
+      "aerialSHA256": "b3c3516f489164415472e7b676f4a19de455c6fc7d882a80d2168bf16b07681c"
     },
-    "terrain": {
+    "terrainGeometry": {
+      "vertices": 15625,
+      "triangles": 30752,
+      "waterVertices": 30666,
+      "fnv32": "091cf16a"
+    },
+    "vegetation": {
       "geometry": {
-        "vertices": 15625,
-        "triangles": 30752,
-        "waterVertices": 30666,
-        "fnv32": "091cf16a"
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
       },
       "detail": {
-        "x": 188,
-        "y": 23.963766240353273,
-        "z": 204,
-        "slope": 0.23582103494253082,
-        "score": 0.4028508611216158
+        "x": 244.30758025085265,
+        "y": 18.08431137156054,
+        "z": 244.2926969924692,
+        "h": 5.13802608198906,
+        "cell": 15872,
+        "guild": 0
       },
-      "ridge": {
+      "grove": {
         "width": 900,
         "height": 476,
-        "changedPixels": 327360,
-        "pixelFraction": 0.7641456582633053,
-        "meanAbsoluteChannelChange": 6.121061313414255
+        "changedPixels": 52963,
+        "pixelFraction": 0.1236297852474323,
+        "meanAbsoluteChannelChange": 0.3630034235916589
       },
       "town": {
         "width": 900,
         "height": 476,
-        "changedPixels": 40795,
-        "pixelFraction": 0.09522642390289449,
-        "meanAbsoluteChannelChange": 0.5195308123249299
+        "changedPixels": 9178,
+        "pixelFraction": 0.02142390289449113,
+        "meanAbsoluteChannelChange": 0.058550420168067226
       },
       "region": {
         "width": 900,
         "height": 476,
-        "changedPixels": 1577,
-        "pixelFraction": 0.003681139122315593,
-        "meanAbsoluteChannelChange": 0.04258481170245876
+        "changedPixels": 6758,
+        "pixelFraction": 0.0157749766573296,
+        "meanAbsoluteChannelChange": 0.04540771864301276
       },
       "weather": {
         "width": 900,
         "height": 476,
-        "changedPixels": 271943,
-        "pixelFraction": 0.6347875816993465,
-        "meanAbsoluteChannelChange": 10.006580298786181
+        "changedPixels": 339500,
+        "pixelFraction": 0.7924836601307189,
+        "meanAbsoluteChannelChange": 21.434540927482104
       },
-      "originalSHA256": "bd99df5dd55455da0172fb16fe18ec2afbca5e4fb6c1566d281ed52053f1e701",
-      "continuousSHA256": "08ff026e31fb0ff943fb8632c67b73f50d5680d6e7fb3856ead494c9f616a5ec"
-    },
-    "atmosphere": {
-      "facadeAir": {
+      "ink": {
         "width": 900,
         "height": 476,
-        "changedPixels": 11639,
-        "pixelFraction": 0.027168534080298786,
-        "meanAbsoluteChannelChange": 0.29957438530967945
+        "changedPixels": 13436,
+        "pixelFraction": 0.03136321195144724,
+        "meanAbsoluteChannelChange": 0.4494981325863679
       },
-      "horizonAir": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 339296,
-        "pixelFraction": 0.7920074696545285,
-        "meanAbsoluteChannelChange": 5.08103018985372
+      "history": {
+        "earlierFarmCells": "0",
+        "restoredFarmCells": "534"
       },
-      "regionAir": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 428400,
-        "pixelFraction": 1,
-        "meanAbsoluteChannelChange": 18.642482882041705
-      },
-      "facadeProfile": {
-        "density": 0.0035641112755072303,
-        "tint": 0.028293922601849958,
-        "eyeAltitude": 5.658784520369991,
-        "near": 0.0028540694441461234,
-        "mid": 0.16716655622168353,
-        "far": 0.7276795694249014,
-        "regional": 0.9976370525993673
-      },
-      "horizonProfile": {
-        "density": 0.00331285250524595,
-        "tint": 0.085,
-        "eyeAltitude": 17,
-        "near": 0.002466326743571945,
-        "mid": 0.14618426955619424,
-        "far": 0.6749704417359097,
-        "regional": 0.9946206813543195
-      },
-      "regionProfile": {
-        "density": 0.0011319171785653178,
-        "tint": 0.2,
-        "eyeAltitude": 501.0749536783342,
-        "near": 0.00028823666413324567,
-        "mid": 0.01828064981886668,
-        "far": 0.12295643911844822,
-        "regional": 0.4566473363630629
-      },
-      "horizonView": {
-        "site": "site:14727",
-        "eye": [
-          236,
-          35.75974777805936,
-          208
-        ],
-        "target": [
-          153.47703095275918,
-          21.428963472931333,
-          135.26789168717758
-        ]
-      },
-      "aerialMist": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 312320,
-        "pixelFraction": 0.7290382819794584,
-        "meanAbsoluteChannelChange": 11.277945845004668
-      },
-      "nightDelta": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 428400,
-        "pixelFraction": 1,
-        "meanAbsoluteChannelChange": 64.90768518518519
-      },
-      "inkDelta": {
-        "width": 900,
-        "height": 476,
-        "changedPixels": 68860,
-        "pixelFraction": 0.16073762838468722,
-        "meanAbsoluteChannelChange": 2.6923078120136945
-      },
-      "originalSHA256": "2d6db4b2b49b8f8fd9f26d4c07b78fe1038abc784cd07dc336aa82fd8a8caf7b",
-      "aerialSHA256": "b3c3516f489164415472e7b676f4a19de455c6fc7d882a80d2168bf16b07681c"
+      "attributeBytesPerVertex": 11,
+      "originalSHA256": "ae56b0b436247fc938d311bfd547fc0248258b7c36900f0d5b3a8d6b0ee7f132",
+      "cohesiveSHA256": "1d4d06443a8d48cb67377e5d5e813ab4db908922df283700b8055b1ed33bb7a8"
     },
     "state": {
       "count": "271",
@@ -224,9 +114,11 @@
       "farm-cells": "534",
       "material-total": "78698",
       "stored-material": "10874",
-      "reserved-material": "39"
+      "reserved-material": "39",
+      "vegetation-segments": "785628",
+      "stratum-trees": "true"
     }
   },
-  "visualAcceptance": "awaiting human judgment of V04; V01/V02/V03 exact screenshot parity",
+  "visualAcceptance": "awaiting human judgment of V05; selected V04 horizon screenshot exactly reproduced",
   "privateCompute": 0
 }
