@@ -1,4 +1,0 @@
-export function culture(){return {knowledge:{},reports:[]}}
-export function observe(c,event){if(event.type!=='sword-loss')return;for(const id of event.witnesses)(c.knowledge[id]??={})[event.id]={event:event.id,subject:event.subject,x:event.x,z:event.z,tick:event.tick,kind:'direct',source:id}}
-export function exchange(c,w){const pending=[];for(const a of w.people)for(const b of w.people){if(a===b||Math.hypot(a.x-b.x,a.z-b.z)>3)continue;for(const k of Object.values(c.knowledge[a.id]??{})){if(c.knowledge[b.id]?.[k.event]||pending.some(p=>p.holder===b.id&&p.event===k.event))continue;pending.push({...k,holder:b.id,kind:'heard',source:a.id,tick:w.tick})}}for(const p of pending){(c.knowledge[p.holder]??={})[p.event]=p;c.reports.push(p)}}
-export function prepare(c,w,feedback=true){for(const p of w.people)p.avoid=feedback?Object.values(c.knowledge[p.id]??{}).map(k=>({x:k.x,z:k.z,weight:k.kind==='direct'?12:6})):[]}

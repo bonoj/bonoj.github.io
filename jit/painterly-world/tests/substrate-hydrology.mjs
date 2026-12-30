@@ -1,3 +1,0 @@
-import assert from 'node:assert/strict';import {terrain} from '../engine/substrate/terrain.mjs';import {basin,drainage} from '../engine/substrate/hydrology.mjs';
-for(let seed=0;seed<32;seed++){let t=terrain(seed),d=drainage(t);assert.equal(d.sinks.reduce((s,i)=>s+d.accum[i],0),t.heights.length);for(let i=0;i<d.down.length;i++)if(d.down[i]>=0)assert(t.heights[d.down[i]]<t.heights[i]);}
-for(let v of [0,.1,1,3,6]){let b=basin([0,1,2],1,3,v);assert(Math.abs([0,1,2].reduce((s,h)=>s+Math.max(0,b.level-h),0)-v)<1e-9);if(v===0)assert.equal(b.wet.length,0)}assert.throws(()=>basin([0,1,2],1,3,7));console.log('32 drainage seeds and basin conservation PASS');

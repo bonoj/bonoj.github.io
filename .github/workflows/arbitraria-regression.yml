@@ -1,0 +1,47 @@
+name: Arbitraria public broad regression
+on:
+  push:
+    branches: [execution/arbitraria-regression]
+    paths: ['regression.json']
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node verify-capsule.mjs
+      - run: |
+          set -o pipefail
+          node tests/verify.mjs | tee native-results.txt
+      - run: node tests/store.mjs
+      - run: node tests/specimens.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-results
+          path: native-results.txt
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node verify-capsule.mjs
+      - run: npm install --no-save --no-package-lock esbuild@0.25.12 playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: authored-witness
+          path: authored-witness.png

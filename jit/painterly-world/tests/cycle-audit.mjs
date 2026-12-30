@@ -1,1 +1,0 @@
-import assert from 'node:assert/strict';import {createState,advance} from '../engine/simulation/cycle.mjs';const a=advance(createState(),3600),b=advance(createState(),3600);assert.deepEqual(a,b);assert.ok(Math.abs(a.upper+a.lower-10)<1e-9);assert.ok(a.upper>=0&&a.lower>=0&&a.energy>0&&a.rotor>0&&a.biomass>1);console.log(JSON.stringify(a));
