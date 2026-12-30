@@ -1,5 +1,6 @@
 // Three adapter. It consumes resolved geometry and immutable kinematic observations;
 // it never computes an independent animation, clock or product.
+import {gearOutline,fingerprint} from './mechanism.mjs';
 import {createInkStyle} from '../arbitraria-visual/portable/v2/visual-ink.mjs';
 const TAU=2*Math.PI,wrap=(v,m)=>((v%m)+m)%m;
 export function createMachineProjection(T,assembly,{inkStyle=createInkStyle(T)}={}){
@@ -12,7 +13,7 @@ export function createMachineProjection(T,assembly,{inkStyle=createInkStyle(T)}=
  function circPath(radius,x=0,y=0){const p=new T.Path();p.absarc(x,y,radius,0,TAU,true);return p;}
  function plate(shape,depth){const g=new T.ExtrudeGeometry(shape,{depth,bevelEnabled:false,curveSegments:18,steps:1});g.translate(0,0,-depth/2);g.computeVertexNormals();return g;}
  function annulus(parent,r,inner,depth,mat,pos){const s=new T.Shape();s.absarc(0,0,r,0,TAU,false);s.holes.push(circPath(inner));return mesh(parent,plate(s,depth),mat,pos);}
- function wheelGeometry(g){const s=new T.Shape(),n=g.teeth,p=TAU/n;let first=true;for(let i=0;i<n;i++){const a=i*p;for(const [f,r] of [[-.5,g.rootRadius],[-.31,g.rootRadius],[-.20,g.tipRadius],[.20,g.tipRadius],[.31,g.rootRadius],[.5,g.rootRadius]]){const x=Math.cos(a+f*p)*r,y=Math.sin(a+f*p)*r;if(first){s.moveTo(x,y);first=false;}else s.lineTo(x,y);}}s.closePath();s.holes.push(circPath(.122));const holeRadius=Math.min(g.pitchRadius*.19,(g.rootRadius-.24)*.28);if(holeRadius>.045){const count=g.teeth>=18?6:4;for(let j=0;j<count;j++){const a=(j+.5)*TAU/count,r=g.pitchRadius*.54;s.holes.push(circPath(holeRadius,r*Math.cos(a),r*Math.sin(a)));}}return plate(s,g.width);}
+ function wheelGeometry(g){const s=new T.Shape(),points=gearOutline(g);for(let i=0;i<points.length;i++){const [x,y]=points[i];if(i===0)s.moveTo(x,y);else s.lineTo(x,y);}s.closePath();s.holes.push(circPath(.122));const holeRadius=Math.min(g.pitchRadius*.19,(g.rootRadius-.24)*.28);if(holeRadius>.045){const count=g.teeth>=18?6:4;for(let j=0;j<count;j++){const a=(j+.5)*TAU/count,r=g.pitchRadius*.54;s.holes.push(circPath(holeRadius,r*Math.cos(a),r*Math.sin(a)));}}return plate(s,g.width);}
  function pedestal(group,g,centerY,height,width=.60,depth=.46){const bottom=-height,top=-.20;box(group,width,.12,depth+.17,mats.dark,[0,bottom+.06,0]);box(group,width*.65,Math.max(.09,top-bottom-.12),depth,mats.woodDark,[0,(top+bottom+.12)/2,0]);for(const x of [-width*.32,width*.32])box(group,.08,Math.max(.10,top-bottom-.12),depth*.84,mats.steel,[x,(top+bottom+.12)/2,0]);}
  for(const c of assembly.components){const frame=new T.Group();frame.name='mechanical:'+c.id;frame.position.fromArray(c.position);root.add(frame);const rotor=new T.Group();rotor.name='coordinate:'+c.id;frame.add(rotor);records.set(c.id,{c,frame,rotor});const g=c.geometry;
   if(c.type==='base'){
@@ -42,7 +43,7 @@ export function createMachineProjection(T,assembly,{inkStyle=createInkStyle(T)}=
  }
  function apply(observation){for(const [id,{rotor,c}] of records){if(c.moving)rotor.rotation.z=wrap(observation.state[id].angle,TAU);}
   root.updateMatrixWorld(true);}
- function receipt(){const parts={};for(const [id,{frame,rotor,c}] of records){const world=new T.Vector3();frame.getWorldPosition(world);const mark=new T.Vector3(1,0,0).applyQuaternion(rotor.getWorldQuaternion(new T.Quaternion()));parts[id]={type:c.type,position:world.toArray(),angle:Math.atan2(mark.y,mark.x),axis:new T.Vector3(0,0,1).applyQuaternion(frame.getWorldQuaternion(new T.Quaternion())).toArray()};}return {parts,meshCount,ink:inkStyle.receipt()};}
+ function receipt(){const parts={};for(const [id,{frame,rotor,c}] of records){const world=new T.Vector3();frame.getWorldPosition(world);const mark=new T.Vector3(1,0,0).applyQuaternion(rotor.getWorldQuaternion(new T.Quaternion()));parts[id]={type:c.type,profile:c.type==='gear'?{points:gearOutline(c.geometry).length,fingerprint:fingerprint(gearOutline(c.geometry))}:null,position:world.toArray(),angle:Math.atan2(mark.y,mark.x),axis:new T.Vector3(0,0,1).applyQuaternion(frame.getWorldQuaternion(new T.Quaternion())).toArray()};}return {parts,meshCount,ink:inkStyle.receipt()};}
  function dispose(){root.traverse(o=>{if(o.geometry)o.geometry.dispose();});for(const m of Object.values(mats))m.dispose();ink.dispose();inkStyle.clear();}
  return {root,apply,receipt,dispose,records};
 }

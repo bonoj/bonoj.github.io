@@ -110,4 +110,31 @@ export function evaluate(assembly,{time=0,commands={driver:[{at:0,rpm:36,on:true
  const checks=assembly.transfers.map(e=>{const a=state[e.a],b=state[e.b];return {id:e.id,ratio:e.ratio,angleError:Math.abs(wrap(b.angle-a.angle*e.ratio-e.offset+Math.PI,TAU)-Math.PI),velocityError:Math.abs(b.omega-a.omega*e.ratio)};});
  return {schema:SCHEMA,time,assembly:assembly.signature,authority:'kinematic-fixture',state,checks,output:state.indicator??null,energy:null,work:null,production:null,hash:fingerprint({time,assembly:assembly.signature,state})};
 }
+
+// Shared tooth silhouette: bounded involute-style flank approximation. The renderer
+// uses these exact points. Not a certified manufacturing or contact-force model.
+export function gearOutline(g,{baseline=false}={}){
+ const points=[],period=TAU/g.teeth,rb=g.pitchRadius*Math.cos(Math.PI/9),inv=a=>Math.tan(a)-a;
+ const half=r=>period*.24+inv(Math.PI/9)-inv(Math.acos(Math.min(1,rb/r)));
+ function append(angle,r){const p=[Math.cos(angle)*r,Math.sin(angle)*r];if(!points.length||Math.hypot(p[0]-points.at(-1)[0],p[1]-points.at(-1)[1])>1e-10)points.push(p);}
+ for(let i=0;i<g.teeth;i++){const a=i*period;if(baseline){for(const [v,r] of [[-.5,g.rootRadius],[-.31,g.rootRadius],[-.20,g.tipRadius],[.20,g.tipRadius],[.31,g.rootRadius],[.5,g.rootRadius]])append(a+v*period,r);continue;}
+  const lo=Math.max(g.rootRadius,rb),h=half(lo);append(a-.5*period,g.rootRadius);append(a-h,g.rootRadius);
+  for(let j=0;j<=8;j++){const r=lo+(g.tipRadius-lo)*j/8;append(a-half(r),r);}for(let j=8;j>=0;j--){const r=lo+(g.tipRadius-lo)*j/8;append(a+half(r),r);}
+  append(a+h,g.rootRadius);append(a+.5*period,g.rootRadius);
+ }
+ if(Math.hypot(points[0][0]-points.at(-1)[0],points[0][1]-points.at(-1)[1])<1e-10)points.pop();return points;
+}
+const cross2=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
+const pointSegment=(p,a,b)=>{const x=b[0]-a[0],y=b[1]-a[1],q=((p[0]-a[0])*x+(p[1]-a[1])*y)/(x*x+y*y||1),t=Math.max(0,Math.min(1,q));return Math.hypot(p[0]-a[0]-x*t,p[1]-a[1]-y*t);};
+export function gearContactReceipt(assembly,observation,{baseline=false}={}){
+ const by=Object.fromEntries(assembly.components.map(c=>[c.id,c])),rows=[];
+ const poly=(c)=>{const angle=observation.state[c.id].angle,co=Math.cos(angle),si=Math.sin(angle);return gearOutline(c.geometry,{baseline}).map(([x,y])=>[c.position[0]+co*x-si*y,c.position[1]+si*x+co*y]);};
+ for(const e of assembly.transfers.filter(e=>e.contactAngle!==undefined)){const pa=poly(by[e.a]),pb=poly(by[e.b]);let crossings=0,clearance=Infinity;
+  for(let i=0;i<pa.length;i++)for(let j=0;j<pb.length;j++){const a=pa[i],b=pa[(i+1)%pa.length],c=pb[j],d=pb[(j+1)%pb.length];if(Math.max(a[0],b[0])+.08<Math.min(c[0],d[0])||Math.max(c[0],d[0])+.08<Math.min(a[0],b[0])||Math.max(a[1],b[1])+.08<Math.min(c[1],d[1])||Math.max(c[1],d[1])+.08<Math.min(a[1],b[1]))continue;
+   if(cross2(a,b,c)*cross2(a,b,d)<-1e-13&&cross2(c,d,a)*cross2(c,d,b)<-1e-13)crossings++;clearance=Math.min(clearance,pointSegment(a,c,d),pointSegment(b,c,d),pointSegment(c,a,b),pointSegment(d,a,b));}
+  rows.push({edge:e.id,crossings,clearance:crossings?0:Number.isFinite(clearance)?clearance:null,outlinePoints:[pa.length,pb.length],profile:baseline?'original radial comparator':'bounded involute-style flank'});
+ }
+ return rows;
+}
+
 export function invalidCandidate(spec,kind='occupied-port'){const p=copy(spec);if(kind==='occupied-port'){p.relations.push(edge('invalid','coaxial','shaft-a','input','driver','output',{engaged:true}));}else if(kind==='port-domain'){p.relations.find(e=>e.id==='drive-link').a.port='supportA';}else if(kind==='unsupported'){p.relations=p.relations.filter(e=>e.id!=='support-shaft-a-bearing-2');p.components=p.components.filter(c=>c.id!=='shaft-a-bearing-2');}else if(kind==='duplicate-id'){p.components.push(copy(p.components[0]));}else if(kind==='separation'){p.relations.find(e=>e.id==='drive-link').gap=.4;}return p;}
