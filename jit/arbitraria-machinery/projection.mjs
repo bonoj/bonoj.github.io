@@ -36,6 +36,15 @@ export function createMachineProjection(T,assembly,{inkStyle=createInkStyle(T)}=
    cyl(rotor,.16,g.length,mats.steel,[0,0,0],16);cyl(rotor,.26,.075,mats.bronze,[0,0,.38]);box(rotor,.18,.075,.06,mats.mark,[.13,0,.43]);
    cyl(rotor,.23,.07,mats.bronze,[0,0,-.42]);box(rotor,.17,.05,.05,mats.cream,[.12,0,-.48]);
   }
+  if(c.type==='crank'){
+   annulus(rotor,g.discRadius,.122,g.width,mats.copper,[0,0,0]);
+   annulus(rotor,.23,.122,.075,mats.dark,[0,0,-.105]);
+   box(rotor,g.radius+.05,.13,.04,mats.bronze,[g.radius*.50,0,.105]);
+   cyl(rotor,g.pinRadius,.24,mats.steel,[g.radius,0,.14],20);
+   cyl(rotor,.096,.035,mats.bronze,[g.radius,0,.28],20);
+   const pin=new T.Object3D();pin.name='crank-pin:'+c.id;pin.position.fromArray(c.ports.pin.origin);rotor.add(pin);records.get(c.id).pin=pin;
+   box(rotor,.18,.16,.065,mats.dark,[-g.radius*.78,0,.105]);
+  }
   if(c.type==='load'){
    pedestal(frame,g,c.position[1],g.height,.72,.46);annulus(frame,.43,.40,.45,mats.dark,[0,0,0]);cyl(rotor,.26,g.length,mats.steel,[0,0,0],16);
    for(const z of [-.31,.31]){annulus(rotor,.37,.119,.09,mats.bronze,[0,0,z]);box(rotor,.27,.065,.04,mats.cream,[.18,0,z+(z<0?-.055:.055)]);}
@@ -43,7 +52,7 @@ export function createMachineProjection(T,assembly,{inkStyle=createInkStyle(T)}=
  }
  function apply(observation){for(const [id,{rotor,c}] of records){if(c.moving)rotor.rotation.z=wrap(observation.state[id].angle,TAU);}
   root.updateMatrixWorld(true);}
- function receipt(){const parts={};for(const [id,{frame,rotor,c}] of records){const world=new T.Vector3();frame.getWorldPosition(world);const mark=new T.Vector3(1,0,0).applyQuaternion(rotor.getWorldQuaternion(new T.Quaternion()));parts[id]={type:c.type,profile:c.type==='gear'?{points:gearOutline(c.geometry).length,fingerprint:fingerprint(gearOutline(c.geometry))}:null,position:world.toArray(),angle:Math.atan2(mark.y,mark.x),axis:new T.Vector3(0,0,1).applyQuaternion(frame.getWorldQuaternion(new T.Quaternion())).toArray()};}return {parts,meshCount,ink:inkStyle.receipt()};}
+ function receipt(){const parts={};for(const [id,{frame,rotor,c,pin}] of records){const world=new T.Vector3();frame.getWorldPosition(world);const mark=new T.Vector3(1,0,0).applyQuaternion(rotor.getWorldQuaternion(new T.Quaternion()));parts[id]={type:c.type,pin:pin?pin.getWorldPosition(new T.Vector3()).toArray():null,profile:c.type==='gear'?{points:gearOutline(c.geometry).length,fingerprint:fingerprint(gearOutline(c.geometry))}:null,position:world.toArray(),angle:Math.atan2(mark.y,mark.x),axis:new T.Vector3(0,0,1).applyQuaternion(frame.getWorldQuaternion(new T.Quaternion())).toArray()};}return {parts,meshCount,ink:inkStyle.receipt()};}
  function dispose(){root.traverse(o=>{if(o.geometry)o.geometry.dispose();});for(const m of Object.values(mats))m.dispose();ink.dispose();inkStyle.clear();}
  return {root,apply,receipt,dispose,records};
 }
