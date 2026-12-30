@@ -24,6 +24,9 @@ jobs:
       - run: |
           if node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="shadow-arc-diagnostic"?0:1)'; then
             node jit/arbitraria-visual/tests/shadow-arc-diagnostic.mjs
+          elif node -e 'process.exit(require("./jit/arbitraria-visual/request.json").role==="shadow-topology-qualification"?0:1)'; then
+            node jit/arbitraria-visual/tests/shadow-topology-qualification.mjs
+            node jit/arbitraria-visual/tests/visual-browser.mjs
           else
             node jit/arbitraria-visual/tests/visual-browser.mjs
           fi
