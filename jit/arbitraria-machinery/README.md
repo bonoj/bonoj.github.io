@@ -1,4 +1,4 @@
-# Arbitraria · functional machinery — MCH07
+# Arbitraria · functional machinery — MCH08
 
 [Open workbench](./) · [world](../arbitraria-visual/?profile=world) · [public research program](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-machinery/jit/arbitraria-machinery/PROGRAM.md)
 
@@ -90,3 +90,17 @@ Authorized: 12 fibre -> 9 tile + 3 trim, 36 J productive. Unauthorized: 12 fibre
 - Actual frozen A007 workshop placement remains blocked by MCH06's 0/1188 conservative audit. No invented wet weather effects, site changes, jobs or stock. Actual frozen geometry, role context and isolated tree lighting regression retained.
 
 `condition.mjs` exposes pure policy compilation, accepted interval clipping, exposure and explicit service receipt. `process.mjs` admits optional model condition and separate repair actions; unconditioned signatures and MCH01–06 behavior remain intact. `chain.mjs` includes optional per-station condition/repair schedules in replay and actual dependency flow. `condition-lab.mjs` is an independent host, `condition-view.mjs` projects native receipts only. Next MCH08: pin and independently consume the portable machinery contract; private adoption remains a human choice.
+
+## MCH08 — portable machinery v1.0.0
+
+[Open the independent stone-yard consumer](./consumer/). [Portable API contract](./portable/v1/README.md) · [Pinned manifest](./portable/v1/manifest.json) · [Canonical adoption proposal (not executed)](./ADOPTION.md).
+
+The bounded functional machinery development program MCH01–08 now has a versioned package: 24 files total (19 original exact source module copies, 4 contract/entry/docs files, one manifest), 166,372 pinned bytes excluding the manifest. Native ESM has no external runtime dependency or canonical scene/history; the projection entry accepts the host's own Three.js namespace. Separate physical directory copy imported into an isolated Node temp tree with only the independent consumer. Original chain and operator fixtures replayed exactly across the copy; all earlier browser controls remain available above.
+
+- **Workshop:** 27 components, 25 relations, six linkage parts, actual 21.55m route, 0.25/-0.5 ratios. Paid service yields six finished, 3 trim +3 shavings, 63 J productive +96.975 J transport. Same host without service or authority yields two finished and retains partially worked input.
+- **Longhall:** different station offsets, 27.54m route, -0.5/0.25 ratios, .62/.45m radii, explicitly different source caps. Six finished, 63 J work +123.93 J transport; no invented equal cost. Both independently built by host and exact native/renderer projection checks.
+- **Negative controls:** occupied or wet pad (no installed machine or stock), unsupported site, unordered/overlapping placement, blocked route, stale revision, wrong plan, altered schedule and forged actor authority. Host controls actual identity, support and permissions, not a template that assumes a world exists.
+- 76 replay/direct observations, exact material and replay work, worst energy residual 9.95e-14 J. 1/4/16 independent installations (27/108/432 component graphs) qualified in 9.1/45.7/151.8 ms on one public runner, observations rather than performance promises. Browser qualification at 430 × 422 canvas: workshop 541 draws /31,614 triangles, longhall 843 /39,598; solve 1.4 and .8 ms on that run. Renderer geometry counts and process memory samples persisted, not calibrated device memory/fps. No preemptive optimization. No world-data network requests. Actual service socket contact within 1.78e-15m, matched denied reach, bitwise scrub restoration.
+- Original portable visual v1/v2 remain byte-identical. Actual frozen A007 browser, role, geometry and tree caster regression remain primary, with 0/1,188 admitted press pads. Independent yard does not overturn the negative real-world admission finding.
+
+Recommended next is site preparation or explicit selection of a small real admitted facility before any canonical machinery adoption. The pack is immutable; future changes get a new version. Private MET006/MET007 or Mythogenesis adoption remains an explicit human choice, not an unapproved merge.
