@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {buildConditionLab,observeConditionLab,CONDITION_CASES} from '../condition-lab.mjs';
+import {buildChain,evaluateChain} from '../chain.mjs';
+import {buildProcessFixture,compileProcess,evaluateProcess} from '../process.mjs';
+import {DEFAULT_CONDITION} from '../condition.mjs';
+import {DEFAULT_SOURCE} from '../power.mjs';
+const rows=[],max={energy:0,material:0,work:0,wear:0,service:0};let samples=0;
+const close=(a,b,e=1e-7)=>assert.ok(Math.abs(a-b)<e,`${a} != ${b}`);
+function check(s){samples++;const c=s.a.condition;assert.equal(s.materialBalance,0);max.energy=Math.max(max.energy,Math.abs(s.energy.balanceErrorJ));max.work=Math.max(max.work,Math.abs(s.a.stock.workBalanceJ),Math.abs(s.b.stock.workBalanceJ));if(!c)return;max.wear=Math.max(max.wear,Math.abs(c.totalWear-(c.turns*c.policy.wearPerTurn+c.workJ*c.policy.wearPerJ)));max.service=Math.max(max.service,Math.abs(c.serviceBalanceJ));assert.equal(c.partBalance,0);assert.ok(c.health>=0&&c.health<=1);close(c.workJ,s.a.power.energy.workJ);if(c.failed){assert.equal(s.a.power.actualRPM,0);assert.equal(s.a.status,'condition failed');close(c.wear,c.policy.limit);}}
+const labs=Object.fromEntries(CONDITION_CASES.map(k=>[k,buildConditionLab(k)]));
+for(const [scenario,l]of Object.entries(labs)){
+ for(const time of [0,1,3,6,8.9,10,12,12.12,13,15,16,18,18.5,19,20,22.5,25,27.4,30,34,37,38,40,45,50,55,60,70,90]){const s=observeConditionLab(l,time);check(s);const d=evaluateChain(l.chain,{...l.options,time});check(d);assert.equal(s.hash,d.hash);}
+ const s=observeConditionLab(l,60),c=s.a.condition;rows.push({scenario,counts:s.counts,wear:c?.wear??null,turns:c?.turns??null,work:s.a.power.energy.workJ,failed:c?.failed??false,repairs:c?.repairs.map(x=>({at:x.at,reason:x.reason,accepted:x.accepted,part:x.part,serviceWorkJ:x.serviceWorkJ,reach:x.host.reachError}))??[],failures:c?.failures??[],service:c?{parts:c.parts,installed:c.installedPart,retired:c.retiredParts,spent:c.serviceSpentJ}:null});
+}
+const at=(k,t)=>observeConditionLab(labs[k],t),failed=at('failed',60),trip=failed.a.condition.failures[0],pre=at('failed',trip.at-.001),post=at('failed',trip.at+.001);
+assert.equal(pre.a.condition.failed,false);assert.equal(post.a.condition.failed,true);close(trip.at,12.117618491954447,1e-6);
+assert.equal(failed.counts.b.product,2);assert.equal(failed.counts.a.workface,4);assert.equal(failed.counts.a.feed,4);assert.equal(failed.transport.delivered.length,1);
+const frozen=at('failed',20);close(frozen.a.power.driverAngle,failed.a.power.driverAngle);close(frozen.a.power.energy.remainingJ,failed.a.power.energy.remainingJ);close(frozen.a.stock.active.progressJ,failed.a.stock.active.progressJ);
+const repaired=at('repair',60);assert.equal(repaired.counts.b.product,6);assert.equal(repaired.transport.delivered.length,3);assert.equal(repaired.a.condition.repairs.filter(x=>x.accepted).length,2);assert.equal(repaired.a.condition.serviceSpentJ,12);assert.equal(repaired.a.condition.parts.length,0);assert.equal(repaired.a.condition.retiredParts.length,1);
+const before=at('repair',17.99),after=at('repair',18);assert.ok(before.a.condition.failed);assert.equal(after.a.condition.failed,false);close(after.a.condition.wear,0);close(before.a.power.driverAngle,after.a.power.driverAngle);close(before.a.stock.active.progressJ,after.a.stock.active.progressJ);assert.equal(after.a.condition.repairs[0].host.reachError,0);
+for(const [k,reason]of [['no-part','no replacement part'],['no-work','insufficient service work'],['denied','permission denied'],['running','requires uninterrupted stopped service window']]){const s=at(k,60);assert.equal(s.counts.b.product,2);assert.ok(s.a.condition.failed);assert.equal(s.a.condition.repairs[0].reason,reason);assert.equal(s.a.condition.serviceSpentJ,0);}
+const idle=at('idle',12),loaded=at('failed',12);close(idle.a.condition.turns,loaded.a.condition.turns);assert.ok(loaded.a.condition.wear>idle.a.condition.wear*5);assert.equal(at('off',60).a.condition.wear,0);assert.equal(at('jam',60).a.condition.wear,0);
+const f=buildProcessFixture(),model=compileProcess(f.assembly,f.plan,f.workface,{feedUnits:0,source:{...DEFAULT_SOURCE,capacityJ:260},condition:DEFAULT_CONDITION});const reverse=evaluateProcess(f.assembly,f.plan,f.workface,model,{time:10,commands:[{at:0,rpm:36,on:true},{at:5,rpm:-36,on:true}]});close(reverse.power.driverAngle,0);close(reverse.condition.turns,6);close(reverse.condition.wear,3.9);
+// Duplicate proposal IDs, unknown config, attempted host repair with wrong authority.
+assert.throws(()=>evaluateChain(labs.repair.chain,{...labs.repair.options,time:60,repairActionsA:[labs.repair.options.repairActionsA[0],labs.repair.options.repairActionsA[0]]}));
+const wrong={...labs.repair.options.repairActionsA[0],actorId:'other'};const refused=evaluateChain(labs.repair.chain,{...labs.repair.options,repairActionsA:[wrong],time:25});assert.ok(refused.a.condition.failed);assert.equal(refused.a.condition.repairs[0].accepted,false);
+console.log('MCH07_NATIVE '+JSON.stringify({status:'passed',samples,max,rows,firstTrip:trip,heldProgress:failed.a.stock.active.progressJ,matched:{time:12,turns:idle.a.condition.turns,idleWear:idle.a.condition.wear,loadedWear:loaded.a.condition.wear},reverse:{angle:reverse.power.driverAngle,turns:reverse.condition.turns,wear:reverse.condition.wear},authority:'illustrative finite use exposure and host-approved service; not calibrated failure'}));
