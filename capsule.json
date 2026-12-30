@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "operation": "public-qualification-met003-seed",
-  "purpose": "administrative",
-  "sourceCommit": "77018095c9d820697b96de6f5cac5bea00704a48",
-  "manifestPath": "advancement/execution/jobs/met003.json",
-  "manifestBlob": "389f992a8475aad40e6e517778099ecaa33e5ed0",
+  "operation": "met004-native-01",
+  "purpose": "advancement",
+  "sourceCommit": "4510b729bddaee7fa37a78b7211261f15a824c46",
+  "manifestPath": "advancement/execution/jobs/met004.json",
+  "manifestBlob": "346e7211e2cec2743e0df302dd884791e17a79ed",
   "files": {
     "environment/region-genesis.mjs": "6d1996593d9bcdbc24ce9ad6b91560f2257df664",
     "civilization/regional-growth.mjs": "665992cd4180821e76eb0ce8e6ccdb05176dbdee",
@@ -45,31 +45,24 @@
     "jit/civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
     "metabolism/custody.mjs": "60508726cf3ceee07c9799d3e3da9a0002a30565",
     "metabolism/regional-custody.mjs": "0e060865d26dbbed51e29606dbc382fc7120e38e",
-    "tests/metabolism-materials.mjs": "93b70c339ff349b99441ca43c99d1c9e31d6c806",
     "metabolism/mill.mjs": "310840809625b3c7d3596fc42472e248583c6505",
-    "tests/metabolism-mill.mjs": "b8bcc74fa7811089105eaa5ab9b58791406df1e0",
     "jit/metabolism-data.json": "81b57d3c89c6a07bfe97ddaa8d6be52bc62e42f0",
-    "metabolism/cargo.mjs": "2c3ce80a398087e9184b0efe9bc5716c1eb22954",
+    "metabolism/cargo.mjs": "d04e78e736b9feaee58d20b5885dcb180d47901b",
+    "metabolism/construction.mjs": "b64f58cf5b43e07bf3d848a788c5cedcc4b78555",
+    "construction/components.mjs": "f5e94eb518c4a7c7478ec966377383ff85b9dedb",
+    "construction/span.mjs": "40d42cd776e2acb129b16c6600065af2ba2c85be",
+    "jit/cargo-data.json": "82fade15c59d34ba2fca87669391538756962d4a",
+    "tests/metabolism-construction.mjs": "89b3eb43b452c2844467214cf8377feef2f46941",
     "tests/metabolism-cargo.mjs": "2cccf92844fddcc04315f82bed1be91af691f924",
-    "tests/metabolism-mill-regression.mjs": "0b6b5214cb288499271fa1cf802cbd872b7eea76",
-    "advancement/execution/stages/met003-verify.mjs": "f8ef052e647f798cad3f5152dadc04fd26d3b29b",
-    "advancement/execution/jobs/met003.json": "389f992a8475aad40e6e517778099ecaa33e5ed0",
+    "advancement/execution/stages/met004-regress-cargo.mjs": "24bfb3d698453c0f970f7263aa2db85f3cddf34e",
+    "tests/components.mjs": "6435321d673b9087769b2087135398c28dae963e",
+    "tests/component-site.mjs": "885279fd7f55098be541ed80afcaa48044614b78",
+    "advancement/execution/stages/met004-regress-geometry.mjs": "d04297c9e5d53b2b50c60b91b9dfbe419ee03fdd",
+    "advancement/execution/stages/met004-verify.mjs": "a548b9156d315c5195b63fbab3dc1f41f6762ca7",
+    "advancement/execution/jobs/met004.json": "346e7211e2cec2743e0df302dd884791e17a79ed",
     "advancement/execution/runner.mjs": "ba4c395daad91610282a5e6d723710f8293692fe"
   },
-  "seed": {
-    "runId": 52705034512,
-    "artifactId": 18221293038,
-    "name": "arbitraria-public-b1e6873dd39ceceea59757611a8ff48ff7617cba52d1001cf30f2478bd69b5e8",
-    "capsuleCommit": "6b0de487ba8fe8d40ae7c91b06402756a037a9dc",
-    "digest": "sha256:d686265f33420e73d2af6528ba415459c0e0ac2eab635e66b970f7c07eb6f703",
-    "size": 22276904,
-    "receiptSHA256": "20a9a4a0cc66d0310c050ec36ae56c68e6a5dfdca228e5aeec22e5a82ba02c57"
-  },
-  "requireReuse": [
-    "native-cargo",
-    "regress-mill",
-    "regress-met001",
-    "verify-cargo"
-  ],
-  "exportText": []
+  "exportText": [
+    "jit/component-cargo-data.json"
+  ]
 }
