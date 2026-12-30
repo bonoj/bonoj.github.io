@@ -2,13 +2,13 @@
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)};
 export function solarFrame(minute){
- const m=((Math.round(minute)%1440)+1440)%1440,h=(m-720)*Math.PI/720;
+ const m=((minute%1440)+1440)%1440,h=(m-720)*Math.PI/720;
  // Fixed obliquity approximation: sun moves east to west, crosses zenith's south side.
  const y=.87*Math.cos(h),x=-Math.sin(h),z=.49*Math.cos(h);
  const length=Math.hypot(x,y,z),direction=[x/length,y/length,z/length];
  const elevation=Math.asin(direction[1])*180/Math.PI;
  const daylight=smooth(-7,12,elevation),night=1-daylight,beam=smooth(0,15,elevation);
- return {minute:m,hour:Math.floor(m/60),label:String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),direction,elevation,night,beam,warmth:1-smooth(10,45,elevation)};
+ return {minute:m,hour:Math.floor(m/60),label:String(Math.floor(m/60)).padStart(2,'0')+':'+String(Math.floor(m%60)).padStart(2,'0'),direction,elevation,night,beam,warmth:1-smooth(10,45,elevation)};
 }
 // Render semantics, not an individual object's shadow recipe. Surface observations
 // and diagnostic representations can receive light without inventing physical mass.
