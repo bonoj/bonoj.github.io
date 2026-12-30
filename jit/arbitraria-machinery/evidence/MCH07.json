@@ -1,0 +1,1641 @@
+{
+  "schema": 1,
+  "id": "MCH07",
+  "source": "61a8c52587ffc26a09dea287aa484665f21f2e58",
+  "qualification": {
+    "run": 52836474789,
+    "status": "passed",
+    "regression": "MCH01–06 native/browser; actual A007 audit and browser; isolated actual tree shadow"
+  },
+  "native": {
+    "status": "passed",
+    "samples": 580,
+    "max": {
+      "energy": 1.1368683772161603e-13,
+      "material": 0,
+      "work": 1.8829382497642655e-13,
+      "wear": 1.4210854715202004e-14,
+      "service": 0
+    },
+    "rows": [
+      {
+        "scenario": "repair",
+        "counts": {
+          "a": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 3
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 6,
+            "residue": 3
+          },
+          "inTransit": 0
+        },
+        "wear": 8.58,
+        "turns": 25.507692307692096,
+        "work": 36.00000000000007,
+        "failed": false,
+        "repairs": [
+          {
+            "at": 18,
+            "reason": "repair accepted",
+            "accepted": true,
+            "part": "press:service-part:0",
+            "serviceWorkJ": 6,
+            "reach": 0
+          },
+          {
+            "at": 37,
+            "reason": "repair accepted",
+            "accepted": true,
+            "part": "press:service-part:1",
+            "serviceWorkJ": 6,
+            "reach": 0
+          }
+        ],
+        "failures": [
+          {
+            "kind": "condition-failed",
+            "at": 12.117618491954447,
+            "wear": 40,
+            "workJ": 17.637064394068886,
+            "turns": 7.270571095172669,
+            "reason": "declared use exposure exhausted service life"
+          },
+          {
+            "kind": "condition-failed",
+            "at": 27.395202020865707,
+            "wear": 40,
+            "workJ": 36.00000000000007,
+            "turns": 12.307692307692097,
+            "reason": "declared use exposure exhausted service life"
+          }
+        ],
+        "service": {
+          "parts": [],
+          "installed": "press:service-part:1",
+          "retired": [
+            "press:service-part:0"
+          ],
+          "spent": 12
+        }
+      },
+      {
+        "scenario": "failed",
+        "counts": {
+          "a": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 2,
+            "residue": 1
+          },
+          "inTransit": 0
+        },
+        "wear": 40,
+        "turns": 7.270571095172669,
+        "work": 17.637064394068886,
+        "failed": true,
+        "repairs": [],
+        "failures": [
+          {
+            "kind": "condition-failed",
+            "at": 12.117618491954447,
+            "wear": 40,
+            "workJ": 17.637064394068886,
+            "turns": 7.270571095172669,
+            "reason": "declared use exposure exhausted service life"
+          }
+        ],
+        "service": {
+          "parts": [
+            "press:service-part:0",
+            "press:service-part:1"
+          ],
+          "installed": null,
+          "retired": [],
+          "spent": 0
+        }
+      },
+      {
+        "scenario": "no-part",
+        "counts": {
+          "a": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 2,
+            "residue": 1
+          },
+          "inTransit": 0
+        },
+        "wear": 40,
+        "turns": 7.270571095172669,
+        "work": 17.637064394068886,
+        "failed": true,
+        "repairs": [
+          {
+            "at": 18,
+            "reason": "no replacement part",
+            "accepted": false,
+            "part": null,
+            "serviceWorkJ": 0,
+            "reach": 0
+          },
+          {
+            "at": 37,
+            "reason": "no replacement part",
+            "accepted": false,
+            "part": null,
+            "serviceWorkJ": 0,
+            "reach": 0
+          }
+        ],
+        "failures": [
+          {
+            "kind": "condition-failed",
+            "at": 12.117618491954447,
+            "wear": 40,
+            "workJ": 17.637064394068886,
+            "turns": 7.270571095172669,
+            "reason": "declared use exposure exhausted service life"
+          }
+        ],
+        "service": {
+          "parts": [],
+          "installed": null,
+          "retired": [],
+          "spent": 0
+        }
+      },
+      {
+        "scenario": "no-work",
+        "counts": {
+          "a": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 2,
+            "residue": 1
+          },
+          "inTransit": 0
+        },
+        "wear": 40,
+        "turns": 7.270571095172669,
+        "work": 17.637064394068886,
+        "failed": true,
+        "repairs": [
+          {
+            "at": 18,
+            "reason": "insufficient service work",
+            "accepted": false,
+            "part": null,
+            "serviceWorkJ": 0,
+            "reach": 0
+          },
+          {
+            "at": 37,
+            "reason": "insufficient service work",
+            "accepted": false,
+            "part": null,
+            "serviceWorkJ": 0,
+            "reach": 0
+          }
+        ],
+        "failures": [
+          {
+            "kind": "condition-failed",
+            "at": 12.117618491954447,
+            "wear": 40,
+            "workJ": 17.637064394068886,
+            "turns": 7.270571095172669,
+            "reason": "declared use exposure exhausted service life"
+          }
+        ],
+        "service": {
+          "parts": [
+            "press:service-part:0",
+            "press:service-part:1"
+          ],
+          "installed": null,
+          "retired": [],
+          "spent": 0
+        }
+      },
+      {
+        "scenario": "denied",
+        "counts": {
+          "a": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 2,
+            "residue": 1
+          },
+          "inTransit": 0
+        },
+        "wear": 40,
+        "turns": 7.270571095172669,
+        "work": 17.637064394068886,
+        "failed": true,
+        "repairs": [
+          {
+            "at": 18,
+            "reason": "permission denied",
+            "accepted": false,
+            "part": null,
+            "serviceWorkJ": 0,
+            "reach": 0
+          },
+          {
+            "at": 37,
+            "reason": "permission denied",
+            "accepted": false,
+            "part": null,
+            "serviceWorkJ": 0,
+            "reach": 0
+          }
+        ],
+        "failures": [
+          {
+            "kind": "condition-failed",
+            "at": 12.117618491954447,
+            "wear": 40,
+            "workJ": 17.637064394068886,
+            "turns": 7.270571095172669,
+            "reason": "declared use exposure exhausted service life"
+          }
+        ],
+        "service": {
+          "parts": [
+            "press:service-part:0",
+            "press:service-part:1"
+          ],
+          "installed": null,
+          "retired": [],
+          "spent": 0
+        }
+      },
+      {
+        "scenario": "running",
+        "counts": {
+          "a": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 2,
+            "residue": 1
+          },
+          "inTransit": 0
+        },
+        "wear": 40,
+        "turns": 7.270571095172669,
+        "work": 17.637064394068886,
+        "failed": true,
+        "repairs": [
+          {
+            "at": 18,
+            "reason": "requires uninterrupted stopped service window",
+            "accepted": false,
+            "part": null,
+            "serviceWorkJ": 0,
+            "reach": 0
+          },
+          {
+            "at": 37,
+            "reason": "requires uninterrupted stopped service window",
+            "accepted": false,
+            "part": null,
+            "serviceWorkJ": 0,
+            "reach": 0
+          }
+        ],
+        "failures": [
+          {
+            "kind": "condition-failed",
+            "at": 12.117618491954447,
+            "wear": 40,
+            "workJ": 17.637064394068886,
+            "turns": 7.270571095172669,
+            "reason": "declared use exposure exhausted service life"
+          }
+        ],
+        "service": {
+          "parts": [
+            "press:service-part:0",
+            "press:service-part:1"
+          ],
+          "installed": null,
+          "retired": [],
+          "spent": 0
+        }
+      },
+      {
+        "scenario": "healthy",
+        "counts": {
+          "a": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 3
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 6,
+            "residue": 3
+          },
+          "inTransit": 0
+        },
+        "wear": null,
+        "turns": null,
+        "work": 36.00000000000007,
+        "failed": false,
+        "repairs": [],
+        "failures": [],
+        "service": null
+      },
+      {
+        "scenario": "idle",
+        "counts": {
+          "a": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "inTransit": 0
+        },
+        "wear": 23.400000000000002,
+        "turns": 36,
+        "work": 0,
+        "failed": false,
+        "repairs": [],
+        "failures": [],
+        "service": {
+          "parts": [
+            "press:service-part:0",
+            "press:service-part:1"
+          ],
+          "installed": null,
+          "retired": [],
+          "spent": 0
+        }
+      },
+      {
+        "scenario": "off",
+        "counts": {
+          "a": {
+            "feed": 12,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "inTransit": 0
+        },
+        "wear": 0,
+        "turns": 0,
+        "work": 0,
+        "failed": false,
+        "repairs": [],
+        "failures": [],
+        "service": {
+          "parts": [
+            "press:service-part:0",
+            "press:service-part:1"
+          ],
+          "installed": null,
+          "retired": [],
+          "spent": 0
+        }
+      },
+      {
+        "scenario": "jam",
+        "counts": {
+          "a": {
+            "feed": 12,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "b": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "inTransit": 0
+        },
+        "wear": 0,
+        "turns": 0,
+        "work": 0,
+        "failed": false,
+        "repairs": [],
+        "failures": [],
+        "service": {
+          "parts": [
+            "press:service-part:0",
+            "press:service-part:1"
+          ],
+          "installed": null,
+          "retired": [],
+          "spent": 0
+        }
+      }
+    ],
+    "firstTrip": {
+      "kind": "condition-failed",
+      "at": 12.117618491954447,
+      "wear": 40,
+      "workJ": 17.637064394068886,
+      "turns": 7.270571095172669,
+      "reason": "declared use exposure exhausted service life"
+    },
+    "heldProgress": 5.637064394068878,
+    "matched": {
+      "time": 12,
+      "turns": 7.2,
+      "idleWear": 4.680000000000001,
+      "loadedWear": 36.38216537473089
+    },
+    "reverse": {
+      "angle": 0,
+      "turns": 6,
+      "wear": 3.9000000000000004
+    },
+    "authority": "illustrative finite use exposure and host-approved service; not calibrated failure"
+  },
+  "browser": {
+    "status": "passed",
+    "live": false,
+    "url": "http://127.0.0.1:46097/jit/arbitraria-machinery/condition.html",
+    "canvas": {
+      "width": 430,
+      "height": 422,
+      "colorBins": 381
+    },
+    "failed": {
+      "counts": {
+        "a": {
+          "feed": 4,
+          "workface": 4,
+          "product": 0,
+          "residue": 1
+        },
+        "b": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "inTransit": 3
+      },
+      "wear": 40
+    },
+    "repair": {
+      "receipt": {
+        "kind": "repair",
+        "id": "service:18",
+        "at": 18,
+        "hostAccepted": true,
+        "accepted": true,
+        "reason": "repair accepted",
+        "part": "press:service-part:0",
+        "serviceWorkJ": 6,
+        "wearBefore": 40,
+        "wearAfter": 0,
+        "host": {
+          "schema": 1,
+          "authority": "host-operator-validator",
+          "id": "service:18",
+          "at": 18,
+          "kind": "repair",
+          "actorId": "fixture:operator-01",
+          "present": true,
+          "cycle": 0.5,
+          "routeId": "fixture:press-service-approach",
+          "permitted": true,
+          "accepted": true,
+          "reason": "authorized reach",
+          "reachError": 0,
+          "hand": [
+            3.7300000000000013,
+            1.12,
+            -3.8200000000000003
+          ],
+          "target": [
+            3.7300000000000013,
+            1.12,
+            -3.8200000000000003
+          ],
+          "root": [
+            4.110000000000001,
+            0,
+            -3.58
+          ],
+          "heading": -1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                -3.705
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                -3.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                -3.455
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                -3.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          }
+        }
+      },
+      "rendered": {
+        "visible": true,
+        "spares": 1,
+        "retired": 0,
+        "health": 1,
+        "failed": false,
+        "actor": {
+          "visible": true,
+          "hand": [
+            3.7300000000000013,
+            1.12,
+            -8.319999999999999
+          ],
+          "target": [
+            3.7300000000000013,
+            1.12,
+            -8.32
+          ],
+          "reachError": 1.7763568394002505e-15,
+          "proposal": "service:18"
+        },
+        "host": {
+          "id": "fixture:operator-01",
+          "visible": true,
+          "authority": "host-projection",
+          "route": "fixture:press-service-approach",
+          "cycle": 0.5,
+          "motion": "idle",
+          "role": "artisan",
+          "root": [
+            4.110000000000001,
+            0,
+            -3.58
+          ],
+          "heading": -1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                -3.705
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                -3.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                -3.455
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                -3.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          },
+          "appearance": {
+            "role": "artisan",
+            "parts": [
+              "apron",
+              "sleeveBands",
+              "headWrap"
+            ],
+            "visibleParts": 6,
+            "bodyMeshCount": 24,
+            "appearance": {
+              "coat": 9136713,
+              "pants": 5262148,
+              "belt": 7884083
+            },
+            "authoredCharacterMesh": false
+          },
+          "action": {
+            "kind": "reach",
+            "phase": 0.5,
+            "authority": "render-specimen",
+            "head": {
+              "yaw": -0.5816534825135913,
+              "pitch": 0.42
+            },
+            "gripWeight": 0,
+            "beltWeight": 0,
+            "hand": {
+              "left": [
+                3.7300000000000013,
+                1.12,
+                -8.319999999999999
+              ],
+              "right": [
+                4.065000000000001,
+                0.855,
+                -7.8100000000000005
+              ]
+            },
+            "grips": {
+              "left": [
+                3.7700000000000014,
+                0.9550000000000001,
+                -8.304
+              ],
+              "right": [
+                3.7700000000000014,
+                0.9550000000000001,
+                -7.856
+              ]
+            },
+            "gripError": null,
+            "toolPosition": null,
+            "worldTarget": [
+              3.7300000000000013,
+              1.12,
+              -8.32
+            ],
+            "toolError": null,
+            "reachError": 0,
+            "crateCenter": [
+              3.7700000000000014,
+              0.92,
+              -8.08
+            ],
+            "visible": {
+              "crate": true,
+              "stand": true,
+              "tool": false
+            },
+            "lampFrame": [
+              4.050000000000002,
+              0.715,
+              -7.8100000000000005
+            ]
+          }
+        }
+      }
+    },
+    "done": {
+      "counts": {
+        "a": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 3
+        },
+        "b": {
+          "feed": 0,
+          "workface": 0,
+          "product": 6,
+          "residue": 3
+        },
+        "inTransit": 0
+      },
+      "condition": {
+        "schema": 1,
+        "policy": {
+          "limit": 40,
+          "wearPerTurn": 0.65,
+          "wearPerJ": 2,
+          "repairJ": 6,
+          "stoppedSeconds": 2,
+          "parts": 2,
+          "serviceJ": 12,
+          "hostId": "fixture:operator-01",
+          "signature": "2e16f813"
+        },
+        "wear": 8.58,
+        "failed": false,
+        "totalWear": 88.58000000000001,
+        "turns": 25.507692307692096,
+        "workJ": 36.00000000000007,
+        "parts": [],
+        "installed": [
+          {
+            "part": "press:service-part:0",
+            "at": 18,
+            "replacedConditionWear": 40
+          },
+          {
+            "part": "press:service-part:1",
+            "at": 37,
+            "replacedConditionWear": 40
+          }
+        ],
+        "installedPart": "press:service-part:1",
+        "retiredParts": [
+          "press:service-part:0"
+        ],
+        "serviceRemainingJ": 0,
+        "serviceSpentJ": 12,
+        "failures": [
+          {
+            "kind": "condition-failed",
+            "at": 12.117618491954447,
+            "wear": 40,
+            "workJ": 17.637064394068886,
+            "turns": 7.270571095172669,
+            "reason": "declared use exposure exhausted service life"
+          },
+          {
+            "kind": "condition-failed",
+            "at": 27.395202020865707,
+            "wear": 40,
+            "workJ": 36.00000000000007,
+            "turns": 12.307692307692097,
+            "reason": "declared use exposure exhausted service life"
+          }
+        ],
+        "repairs": [
+          {
+            "kind": "repair",
+            "id": "service:18",
+            "at": 18,
+            "hostAccepted": true,
+            "accepted": true,
+            "reason": "repair accepted",
+            "part": "press:service-part:0",
+            "serviceWorkJ": 6,
+            "wearBefore": 40,
+            "wearAfter": 0,
+            "host": {
+              "schema": 1,
+              "authority": "host-operator-validator",
+              "id": "service:18",
+              "at": 18,
+              "kind": "repair",
+              "actorId": "fixture:operator-01",
+              "present": true,
+              "cycle": 0.5,
+              "routeId": "fixture:press-service-approach",
+              "permitted": true,
+              "accepted": true,
+              "reason": "authorized reach",
+              "reachError": 0,
+              "hand": [
+                3.7300000000000013,
+                1.12,
+                -3.8200000000000003
+              ],
+              "target": [
+                3.7300000000000013,
+                1.12,
+                -3.8200000000000003
+              ],
+              "root": [
+                4.110000000000001,
+                0,
+                -3.58
+              ],
+              "heading": -1.5707963267948966,
+              "grounding": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    4.110000000000001,
+                    6.938893903907228e-17,
+                    -3.705
+                  ],
+                  "expected": [
+                    4.110000000000001,
+                    0,
+                    -3.705
+                  ],
+                  "error": 6.938893903907228e-17,
+                  "maxPenetration": 0,
+                  "centerGap": 6.938893903907228e-17,
+                  "clearance": 0
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    4.110000000000001,
+                    6.938893903907228e-17,
+                    -3.455
+                  ],
+                  "expected": [
+                    4.110000000000001,
+                    0,
+                    -3.455
+                  ],
+                  "error": 6.938893903907228e-17,
+                  "maxPenetration": 0,
+                  "centerGap": 6.938893903907228e-17,
+                  "clearance": 0
+                }
+              }
+            }
+          },
+          {
+            "kind": "repair",
+            "id": "service:37",
+            "at": 37,
+            "hostAccepted": true,
+            "accepted": true,
+            "reason": "repair accepted",
+            "part": "press:service-part:1",
+            "serviceWorkJ": 6,
+            "wearBefore": 40,
+            "wearAfter": 0,
+            "host": {
+              "schema": 1,
+              "authority": "host-operator-validator",
+              "id": "service:37",
+              "at": 37,
+              "kind": "repair",
+              "actorId": "fixture:operator-01",
+              "present": true,
+              "cycle": 0.5,
+              "routeId": "fixture:press-service-approach",
+              "permitted": true,
+              "accepted": true,
+              "reason": "authorized reach",
+              "reachError": 0,
+              "hand": [
+                3.7300000000000013,
+                1.12,
+                -3.8200000000000003
+              ],
+              "target": [
+                3.7300000000000013,
+                1.12,
+                -3.8200000000000003
+              ],
+              "root": [
+                4.110000000000001,
+                0,
+                -3.58
+              ],
+              "heading": -1.5707963267948966,
+              "grounding": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    4.110000000000001,
+                    6.938893903907228e-17,
+                    -3.705
+                  ],
+                  "expected": [
+                    4.110000000000001,
+                    0,
+                    -3.705
+                  ],
+                  "error": 6.938893903907228e-17,
+                  "maxPenetration": 0,
+                  "centerGap": 6.938893903907228e-17,
+                  "clearance": 0
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    4.110000000000001,
+                    6.938893903907228e-17,
+                    -3.455
+                  ],
+                  "expected": [
+                    4.110000000000001,
+                    0,
+                    -3.455
+                  ],
+                  "error": 6.938893903907228e-17,
+                  "maxPenetration": 0,
+                  "centerGap": 6.938893903907228e-17,
+                  "clearance": 0
+                }
+              }
+            }
+          }
+        ],
+        "events": [
+          {
+            "kind": "condition-failed",
+            "at": 12.117618491954447,
+            "wear": 40,
+            "workJ": 17.637064394068886,
+            "turns": 7.270571095172669,
+            "reason": "declared use exposure exhausted service life"
+          },
+          {
+            "kind": "repair",
+            "id": "service:18",
+            "at": 18,
+            "hostAccepted": true,
+            "accepted": true,
+            "reason": "repair accepted",
+            "part": "press:service-part:0",
+            "serviceWorkJ": 6,
+            "wearBefore": 40,
+            "wearAfter": 0,
+            "host": {
+              "schema": 1,
+              "authority": "host-operator-validator",
+              "id": "service:18",
+              "at": 18,
+              "kind": "repair",
+              "actorId": "fixture:operator-01",
+              "present": true,
+              "cycle": 0.5,
+              "routeId": "fixture:press-service-approach",
+              "permitted": true,
+              "accepted": true,
+              "reason": "authorized reach",
+              "reachError": 0,
+              "hand": [
+                3.7300000000000013,
+                1.12,
+                -3.8200000000000003
+              ],
+              "target": [
+                3.7300000000000013,
+                1.12,
+                -3.8200000000000003
+              ],
+              "root": [
+                4.110000000000001,
+                0,
+                -3.58
+              ],
+              "heading": -1.5707963267948966,
+              "grounding": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    4.110000000000001,
+                    6.938893903907228e-17,
+                    -3.705
+                  ],
+                  "expected": [
+                    4.110000000000001,
+                    0,
+                    -3.705
+                  ],
+                  "error": 6.938893903907228e-17,
+                  "maxPenetration": 0,
+                  "centerGap": 6.938893903907228e-17,
+                  "clearance": 0
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    4.110000000000001,
+                    6.938893903907228e-17,
+                    -3.455
+                  ],
+                  "expected": [
+                    4.110000000000001,
+                    0,
+                    -3.455
+                  ],
+                  "error": 6.938893903907228e-17,
+                  "maxPenetration": 0,
+                  "centerGap": 6.938893903907228e-17,
+                  "clearance": 0
+                }
+              }
+            }
+          },
+          {
+            "kind": "condition-failed",
+            "at": 27.395202020865707,
+            "wear": 40,
+            "workJ": 36.00000000000007,
+            "turns": 12.307692307692097,
+            "reason": "declared use exposure exhausted service life"
+          },
+          {
+            "kind": "repair",
+            "id": "service:37",
+            "at": 37,
+            "hostAccepted": true,
+            "accepted": true,
+            "reason": "repair accepted",
+            "part": "press:service-part:1",
+            "serviceWorkJ": 6,
+            "wearBefore": 40,
+            "wearAfter": 0,
+            "host": {
+              "schema": 1,
+              "authority": "host-operator-validator",
+              "id": "service:37",
+              "at": 37,
+              "kind": "repair",
+              "actorId": "fixture:operator-01",
+              "present": true,
+              "cycle": 0.5,
+              "routeId": "fixture:press-service-approach",
+              "permitted": true,
+              "accepted": true,
+              "reason": "authorized reach",
+              "reachError": 0,
+              "hand": [
+                3.7300000000000013,
+                1.12,
+                -3.8200000000000003
+              ],
+              "target": [
+                3.7300000000000013,
+                1.12,
+                -3.8200000000000003
+              ],
+              "root": [
+                4.110000000000001,
+                0,
+                -3.58
+              ],
+              "heading": -1.5707963267948966,
+              "grounding": {
+                "left": {
+                  "stance": true,
+                  "center": [
+                    4.110000000000001,
+                    6.938893903907228e-17,
+                    -3.705
+                  ],
+                  "expected": [
+                    4.110000000000001,
+                    0,
+                    -3.705
+                  ],
+                  "error": 6.938893903907228e-17,
+                  "maxPenetration": 0,
+                  "centerGap": 6.938893903907228e-17,
+                  "clearance": 0
+                },
+                "right": {
+                  "stance": true,
+                  "center": [
+                    4.110000000000001,
+                    6.938893903907228e-17,
+                    -3.455
+                  ],
+                  "expected": [
+                    4.110000000000001,
+                    0,
+                    -3.455
+                  ],
+                  "error": 6.938893903907228e-17,
+                  "maxPenetration": 0,
+                  "centerGap": 6.938893903907228e-17,
+                  "clearance": 0
+                }
+              }
+            }
+          }
+        ],
+        "health": 0.7855,
+        "partBalance": 0,
+        "serviceBalanceJ": 0
+      },
+      "energy": {
+        "initialJ": 740,
+        "remainingJ": 335.3464447439648,
+        "workJ": 138.19500000000028,
+        "processWorkJ": 63.000000000000256,
+        "transportWorkJ": 75.19500000000001,
+        "lossJ": 266.4585552560349,
+        "balanceErrorJ": 0
+      }
+    },
+    "denied": {
+      "receipt": {
+        "kind": "repair",
+        "id": "service:18",
+        "at": 18,
+        "hostAccepted": false,
+        "accepted": false,
+        "reason": "permission denied",
+        "part": null,
+        "serviceWorkJ": 0,
+        "wearBefore": 40,
+        "wearAfter": 40,
+        "host": {
+          "schema": 1,
+          "authority": "host-operator-validator",
+          "id": "service:18",
+          "at": 18,
+          "kind": "repair",
+          "actorId": "fixture:operator-01",
+          "present": true,
+          "cycle": 0.5,
+          "routeId": "fixture:press-service-approach",
+          "permitted": false,
+          "accepted": false,
+          "reason": "permission denied",
+          "reachError": 0,
+          "hand": [
+            3.7300000000000013,
+            1.12,
+            -3.8200000000000003
+          ],
+          "target": [
+            3.7300000000000013,
+            1.12,
+            -3.8200000000000003
+          ],
+          "root": [
+            4.110000000000001,
+            0,
+            -3.58
+          ],
+          "heading": -1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                -3.705
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                -3.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                -3.455
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                -3.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          }
+        }
+      },
+      "rendered": {
+        "visible": true,
+        "spares": 2,
+        "retired": 0,
+        "health": 0,
+        "failed": true,
+        "actor": {
+          "visible": true,
+          "hand": [
+            3.7300000000000013,
+            1.12,
+            -8.319999999999999
+          ],
+          "target": [
+            3.7300000000000013,
+            1.12,
+            -8.32
+          ],
+          "reachError": 1.7763568394002505e-15,
+          "proposal": "service:18"
+        },
+        "host": {
+          "id": "fixture:operator-01",
+          "visible": true,
+          "authority": "host-projection",
+          "route": "fixture:press-service-approach",
+          "cycle": 0.5,
+          "motion": "idle",
+          "role": "artisan",
+          "root": [
+            4.110000000000001,
+            0,
+            -3.58
+          ],
+          "heading": -1.5707963267948966,
+          "grounding": {
+            "left": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                -3.705
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                -3.705
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                4.110000000000001,
+                6.938893903907228e-17,
+                -3.455
+              ],
+              "expected": [
+                4.110000000000001,
+                0,
+                -3.455
+              ],
+              "error": 6.938893903907228e-17,
+              "maxPenetration": 0,
+              "centerGap": 6.938893903907228e-17,
+              "clearance": 0
+            }
+          },
+          "appearance": {
+            "role": "artisan",
+            "parts": [
+              "apron",
+              "sleeveBands",
+              "headWrap"
+            ],
+            "visibleParts": 6,
+            "bodyMeshCount": 24,
+            "appearance": {
+              "coat": 9136713,
+              "pants": 5262148,
+              "belt": 7884083
+            },
+            "authoredCharacterMesh": false
+          },
+          "action": {
+            "kind": "reach",
+            "phase": 0.5,
+            "authority": "render-specimen",
+            "head": {
+              "yaw": -0.5816534825135913,
+              "pitch": 0.42
+            },
+            "gripWeight": 0,
+            "beltWeight": 0,
+            "hand": {
+              "left": [
+                3.7300000000000013,
+                1.12,
+                -8.319999999999999
+              ],
+              "right": [
+                4.065000000000001,
+                0.855,
+                -7.8100000000000005
+              ]
+            },
+            "grips": {
+              "left": [
+                3.7700000000000014,
+                0.9550000000000001,
+                -8.304
+              ],
+              "right": [
+                3.7700000000000014,
+                0.9550000000000001,
+                -7.856
+              ]
+            },
+            "gripError": null,
+            "toolPosition": null,
+            "worldTarget": [
+              3.7300000000000013,
+              1.12,
+              -8.32
+            ],
+            "toolError": null,
+            "reachError": 0,
+            "crateCenter": [
+              3.7700000000000014,
+              0.92,
+              -8.08
+            ],
+            "visible": {
+              "crate": true,
+              "stand": true,
+              "tool": false
+            },
+            "lampFrame": [
+              4.050000000000002,
+              0.715,
+              -7.8100000000000005
+            ]
+          }
+        }
+      }
+    },
+    "rows": [
+      {
+        "scenario": "failed",
+        "done": 2,
+        "wear": 40
+      },
+      {
+        "scenario": "no-part",
+        "reason": "no replacement part",
+        "done": 2,
+        "wear": 40
+      },
+      {
+        "scenario": "no-work",
+        "reason": "insufficient service work",
+        "done": 2,
+        "wear": 40
+      },
+      {
+        "scenario": "denied",
+        "reason": "permission denied",
+        "done": 2,
+        "wear": 40
+      },
+      {
+        "scenario": "running",
+        "reason": "requires uninterrupted stopped service window",
+        "done": 2,
+        "wear": 40
+      }
+    ],
+    "comparator": [
+      {
+        "scenario": "healthy",
+        "done": 6,
+        "wear": null
+      },
+      {
+        "scenario": "idle",
+        "done": 0,
+        "wear": 23.400000000000002
+      },
+      {
+        "scenario": "off",
+        "done": 0,
+        "wear": 0
+      },
+      {
+        "scenario": "jam",
+        "done": 0,
+        "wear": 0
+      }
+    ],
+    "restoreSHA256": "09c7f13dcc63de6d36487a5ef3a83925675e5ab531736ac6342a31161a58122a"
+  },
+  "world": {
+    "status": "passed",
+    "worldAudit": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "unchanged": true,
+    "base": {
+      "count": 271,
+      "roles": {
+        "home": 166,
+        "warehouse": 28,
+        "market": 44,
+        "workshop": 33
+      },
+      "farms": 534,
+      "routes": 9,
+      "vegetation": {
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
+      },
+      "terrain": {
+        "vertices": 15625,
+        "triangles": 30752,
+        "waterVertices": 30666,
+        "fnv32": "091cf16a"
+      },
+      "profile": "world",
+      "paid": 10966,
+      "history": 144,
+      "ambient": true,
+      "volume": true
+    },
+    "actualRoleContext": {
+      "role": "artisan",
+      "authority": "render-specimen",
+      "route": "site:1847→site:12777:2",
+      "available": true,
+      "facility": {
+        "id": "site:1847:B28",
+        "role": "workshop",
+        "site": "site:1847",
+        "distance": 2.483722195222813,
+        "size": [
+          3.1,
+          3.7
+        ]
+      },
+      "parkCycle": 0.057755775577557754,
+      "position": [
+        20,
+        6.753126512269228,
+        -177.28119144656253
+      ],
+      "clearance": 2.483722195222813,
+      "context": "compatible visible facility",
+      "endpoints": [
+        "site:1847",
+        "site:12777"
+      ]
+    }
+  },
+  "treeShadow": {
+    "status": "observed",
+    "geometry": {
+      "plantCount": 3401,
+      "vertices": 1768746,
+      "triangles": 589582,
+      "woodVertices": 1178442,
+      "crownVertices": 590304,
+      "segments": 785628,
+      "fnv32": "6a1f93c4"
+    },
+    "pairs": [
+      {
+        "which": "amber",
+        "groundOnly": {
+          "dark": 5577,
+          "bright": 0,
+          "mean": 0.24167744020685342,
+          "max": 30
+        },
+        "visibleGround": {
+          "dark": 8261,
+          "bright": 0,
+          "mean": 0.39623464770523803,
+          "max": 40.333333333333336
+        }
+      },
+      {
+        "which": "cyan",
+        "groundOnly": {
+          "dark": 226,
+          "bright": 0,
+          "mean": 0.010610141492494266,
+          "max": 7.666666666666667
+        },
+        "visibleGround": {
+          "dark": 4018,
+          "bright": 0,
+          "mean": 0.1798696401637566,
+          "max": 29.333333333333332
+        }
+      }
+    ]
+  },
+  "visualInspection": "Internal 430px service socket, actual reachable actor, spare on table and healthy gauge; two linked workfaces with rear service approach visibly separate from transport. No canonical placement.",
+  "publication": {
+    "candidate": "502357b6e283d2837d9725666fe2b3da03ee06c7",
+    "files": {
+      "chain-main.mjs": "011f291c3fed81ec74bcb7939cf2c62697ac5392",
+      "chain-view.mjs": "4f2afaa80ba425fe03e518b735b00516642f1972",
+      "chain.html": "8f61b8f5d882069cfa0d16a7596e6749d0151a30",
+      "chain.mjs": "3af7265473fc7a568dc413f33e3ab4b90fe9915c",
+      "condition-lab.mjs": "a63b1ab104dd2abef52a61162217e689377b2b06",
+      "condition-main.mjs": "7bbe9e05c3451c96de044819b8a1619da1ac0b1e",
+      "condition-view.mjs": "ab9283c785e3df282aadc4da0c33b1e4dfd7dbcb",
+      "condition.html": "0069ef3bc31f096ba38dc9d57db1fdc586ef0fe4",
+      "condition.mjs": "b9541e9c6b869667bfc9babb01a73c78cd34ebac",
+      "index.html": "31ff1107669dc50d9a02bd1d4ae8b98655946b93",
+      "linkage-view.mjs": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+      "linkage.mjs": "110fce01c984d2039da432013c031da7c8d43f0d",
+      "main.mjs": "18c256961fbc0bec47f9ac941390a45b518110a1",
+      "mechanism.mjs": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+      "operator-main.mjs": "38711c4dd4ccb76d95053b8ac68c384c717e34c8",
+      "operator-view.mjs": "b977490b711d5662b34248d27ca60bbabf85182d",
+      "operator.html": "47ea7dceb037c1bd572c939c6c34afe7ffc0fa32",
+      "operator.mjs": "c54c7e23732b2ed3e586391903e7c8706637a0e7",
+      "power.mjs": "ce7b417ebf9aa569703192be194dac2cc60613c9",
+      "process-view.mjs": "e16a5104921e3f04ce2d64f7f34a9f70ba494c12",
+      "process.mjs": "4c13f36e218f3eddae02ae096beaf7e0474eec7f",
+      "projection.mjs": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+      "world-admission.mjs": "8e3982284f97f246bb3d4522ee530ae1d08359db",
+      "world-audit.json": "53adf82915c774600b7ccb49a518f9bfbe8e378c",
+      "README.md": "f1c8f3aacf2ba88e14b2fdce19aeba0591c75ec9",
+      "release.json": "a465cd978b6a86ec8fe9e4d0a4771e3e4412929f"
+    },
+    "donors": {
+      "jit/arbitraria-visual/FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
+      "jit/arbitraria-visual/civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+      "jit/arbitraria-visual/growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+      "jit/arbitraria-visual/index.html": "ebb30914acacb4118027a6e53e1ef734250f1e37",
+      "jit/arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+      "jit/arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+      "jit/arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+      "jit/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+      "jit/arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+      "jit/arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+      "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+      "jit/arbitraria-visual/regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+      "jit/arbitraria-visual/regional-view.mjs": "08551c74bb9762df38dda0783dfa3a46e7027669"
+    },
+    "status": "awaiting live"
+  },
+  "privateCompute": 0
+}
