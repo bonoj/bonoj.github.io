@@ -39,7 +39,7 @@ export function createAmbientContact(T,renderer,scene,worldGroup){
   camera.updateMatrixWorld(true);pass.camera=camera;
   if(pass.gtaoMaterial.defines.PERSPECTIVE_CAMERA!==perspective){pass.gtaoMaterial.defines.PERSPECTIVE_CAMERA=perspective;pass.gtaoMaterial.needsUpdate=true;}
   uniforms.visualAOSize.value.set(w,h);uniforms.visualAONear.value=camera.near;uniforms.visualAOFar.value=camera.far;uniforms.visualAOPerspective.value=perspective;
-  const next=JSON.stringify([w,h,camera.matrixWorld.elements,camera.projectionMatrix.elements,tick,fixture?.active?fixture.route?.id:null,fixture?.active?fixture.cycle:null]);
+  const next=JSON.stringify([w,h,camera.matrixWorld.elements,camera.projectionMatrix.elements,tick,fixture?.active?fixture.route?.id:null,fixture?.active?fixture.cycle:null,fixture?.active?fixture.poseRevision:null]);
   if(next===key){uniforms.visualAOEnabled.value=1;return {active:true,reason,refresh:false,generation,last};}
   const start=performance.now(),allowed=new Set();
   // Actual opaque volume and terrain only. A rendered field/extraction surface
