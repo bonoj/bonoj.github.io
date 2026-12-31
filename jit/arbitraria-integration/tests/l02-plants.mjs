@@ -1,0 +1,6 @@
+import {readFileSync} from 'node:fs';import {gunzipSync} from 'node:zlib';import {createHash} from 'node:crypto';import assert from 'node:assert/strict';import {frozenSnapshot} from '../../arbitraria-machinery/world-admission.mjs';
+const read=f=>JSON.parse(readFileSync('jit/arbitraria-integration/'+f)),a=read('l01-anchor.json'),r=read('l01b-owner-anchor.json'),g=read('capsule/jit/growth-data.json').frame,wrap=read('capsule/jit/civilizations-data.json'),raw=gunzipSync(Buffer.from(wrap.data,'base64')),world=JSON.parse(raw);
+assert.equal(createHash('sha256').update(raw).digest('hex'),wrap.rawSHA256);
+const site=r.world.sites.find(x=>x.id===a.binding.site),snap=frozenSnapshot({...world,cultivationFrames:[{tick:144,plots:a.plots}]},g,144);assert.equal(snap.plantCount,3401);
+const plants=snap.obstacles.filter(x=>x.kind==='plant'&&Math.abs(x.x-site.x)<52&&Math.abs(x.z-site.z)<52);
+const data=JSON.stringify({schema:1,site:site.id,source:a.revision,referencePlants:snap.plantCount,mask:'native anchor cultivation mask fixed throughout L01B; conservative original root/canopy obstruction',plants})+'\n';console.log('L02_PLANTS '+JSON.stringify({count:plants.length,sha:createHash('sha256').update(data).digest('hex'),bytes:Buffer.byteLength(data)}));for(let i=0,j=0;i<data.length;i+=12000,j++)console.log('L02_PLANT_CHUNK '+JSON.stringify({j,value:data.slice(i,i+12000)}));
