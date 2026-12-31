@@ -8,6 +8,7 @@ const state=()=>page.locator('body').getAttribute('data-temporal-state').then(JS
 
 import {createDailyOwner} from '../daily-owner.mjs';import {createTemporalWorld} from '../temporal-world-v2.mjs';
 const anchor=JSON.parse(readFileSync('jit/arbitraria-integration/l01-anchor.json')),recipe=JSON.parse(readFileSync('jit/arbitraria-integration/l01b-owner-anchor.json'));
+recipe.initialHeights=JSON.parse(readFileSync('jit/arbitraria-integration/l01b-owner-terrain.json'));
 const carrier=s=>s.actors.find(a=>a.id===anchor.availableSlots[1]),distance=(a,b)=>Math.hypot(...a.root.map((x,i)=>x-b.root[i]));
 try{
  assert.equal((await page.goto(url,{waitUntil:'domcontentloaded',timeout:90000})).status(),200);await wait(()=>document.body.dataset.temporalState||document.body.dataset.temporalError);assert.equal(await page.locator('body').getAttribute('data-temporal-error'),null);

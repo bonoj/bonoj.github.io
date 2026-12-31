@@ -1,4 +1,4 @@
-import {createRegionLandscape} from './capsule/environment/region-genesis-site.mjs';
+import {livingLandscape} from './capsule/environment/ecology-site.mjs';
 import {intervalWeather} from './capsule/metabolism/season.mjs';
 import {advanceDailyCivic} from './daily-civic.mjs';
 const req=(v,m)=>{if(!v)throw Error(m)},cp=x=>JSON.parse(JSON.stringify(x)),sum=q=>q.reduce((a,b)=>a+b,0),sha=async x=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',typeof x==='string'?new TextEncoder().encode(x):x)),v=>v.toString(16).padStart(2,'0')).join(''),digest=x=>sha(JSON.stringify(x));
@@ -18,7 +18,9 @@ function checkLane(anchor,physical,plots){
 }
 export async function createDailyOwner(recipe,anchor,{wetControl=false}={}){
  req(recipe.anchorRevision===anchor.revision&&recipe.environmentDigest===anchor.environmentDigest&&recipe.terrainEpoch===0,'exact owner anchor');
- const {landscape}=createRegionLandscape(recipe.seed,{size:127,coupledMaterials:true});
+ req(recipe.initialHeights?.length===127**2,'exact native initial elevations');
+ // Transcendental terrain genesis is not bit-identical across V8 versions. Use its actual paid-for source heights, then execute unchanged live environmental operators.
+ const landscape=livingLandscape({size:127,spacing:4,heights:recipe.initialHeights,ancestry:'generated'},{erosion:0,coupledMaterials:true});
  let f=landscape.snapshot(),n=f.day;
  req(JSON.stringify(f.history)===JSON.stringify(recipe.weatherHistory.slice(0,n)),'genesis weather prefix');
  function harvestAtDay(){for(const e of recipe.exports.filter(x=>x.day===n)){const plan=landscape.planHarvest({id:e.id,cell:e.cell,quantity:e.quantity});req(JSON.stringify(e)===JSON.stringify(plan),'native historical harvest plan identity');landscape.commitHarvest(plan);}}
