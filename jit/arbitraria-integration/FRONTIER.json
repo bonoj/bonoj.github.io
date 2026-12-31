@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 18,
-  "milestone": "AGR04-native-crop-lifecycle",
+  "sequence": 19,
+  "milestone": "AGR04B-cyclic-production-and-reserve-planning",
   "status": "ready",
-  "question": "Can native crop capacity become a bounded, persistent growth and harvest state feeding the one existing food lot ledger, with visible establishment, maturity and actual depletion in continuous time?",
+  "question": "Can a staggered, time-dimensional crop production policy and actual food reserve/labor planning sustain a coherent ongoing settlement without minting food or retaining nonexistent worker reservations?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Execute AGR04 in CULTIVATION.md from temporal-host-v14/main-v14. Inspect the actual warm bridge, farm-planner-v4, farm-domain-v4, daily-owner-v5 and temporal-world-v5 before changing ownership. Model available generic harvest quanta per admitted parcel; initialize existing warm crop explicitly, use finite establishment/development and actual work events, once-only debit into the existing lot. No invented species mass or second credit; preserve previous stocks and exact historical witnesses; compare changed native owner deterministically, show any real economic divergence. Plant age and morphology projection use T, not wall/render time; do not reopen shadows. Use targeted causal/restore/browser qualification on the same integrated world.",
+  "next": "Execute AGR04B in CULTIVATION.md before AGR05. Recover exact AGR04 outcome and preserve it as negative comparator; investigate old daily productivity vs whole-cycle lot yield and explicit growth/establishment cadence, crop scheduling/rotation, and reserve demand. Compare real native inputs/food stocks, permit failure rather than force baseline production. Treat crop output as earned generic quanta, one custody/credit path. Handle invalidated workforce reservations explicitly (admitted successor or blocked work) before claiming ongoing construction. Then proceed AGR05 situated planting/tending/harvest tools. Current integrated world only, targeted qualification, no shadow work/private compute.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -126,38 +126,39 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v3.html?v=b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72"
   },
   "last": {
-    "id": "AGR03-botanical-structure",
+    "id": "AGR04-native-crop-lifecycle",
     "status": "complete",
-    "at": "2026-12-31T16:07:05.643Z",
-    "source": "6b82a754170887a7535c82d68d8059e9a079cb6c",
-    "run": 52995827172,
-    "published": "7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
-    "evidence": "evidence/AGR03-botanical-structure.json",
+    "at": "2026-12-31T16:28:47.983Z",
+    "source": "ff1b48159bbba7b687ccf16f5d1299537830fb7b",
+    "nativeRun": 52998176895,
+    "browserRun": 52998858832,
+    "published": "4c40c46c685754b41ff68843ad8160f20d002c02",
+    "evidence": "evidence/AGR04-native-crop-lifecycle.json",
     "live": {
-      "publisher": 52996189376,
-      "observer": 52996211533,
+      "publisher": 52999372386,
+      "observer": 52999392164,
       "bytes": {
-        "commit": "7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
-        "count": 5,
-        "attempt": 1
+        "commit": "4c40c46c685754b41ff68843ad8160f20d002c02",
+        "count": 11,
+        "attempt": 2
       },
       "boot": {
         "day": 87,
-        "time": 24000,
+        "time": 24014,
         "choice": "off",
         "crops": {
           "updates": 1,
           "day": 87,
           "sourceTick": 189,
           "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
-          "planDigest": "a6f0ae3caad7a4b5ec72ba21dcc31071ebfc45dd83ee20e2c3e5242536ceea92",
+          "planDigest": "b733f8be652eeb38d2a2cd2ac5bffc073694da5ec526ef39b934340cce44a5b3",
           "sourceCells": 509,
           "representedCells": 509,
           "weightedCells": 505.3857518462175,
-          "instances": 10389,
+          "instances": 10192,
           "types": {
-            "cereal": 4827,
-            "broadleaf": 5562
+            "cereal": 4709,
+            "broadleaf": 5483
           },
           "batches": 148,
           "rebuilt": 148,
@@ -165,11 +166,12 @@
           "removed": 0,
           "shared": 0,
           "stable": 0,
-          "triangles": 1293480,
+          "triangles": 1268582,
           "rejected": {
-            "edge": 6827,
+            "edge": 6693,
+            "boundary": 340,
             "water": 10,
-            "route": 589,
+            "route": 580,
             "structure": 0
           },
           "routeSegments": 782,
@@ -192,16 +194,66 @@
               "form": "cupped broadleaf rosette with petioles and emergent central leaves"
             }
           },
-          "seconds": 0.068,
+          "seconds": 0.10159999999999127,
           "authority": "generic native food; morphology representatives only",
           "foodCredit": 0,
           "physicalCollision": false,
-          "temporalGrowth": false
+          "temporalGrowth": true,
+          "lifecycleScope": "local operational crop owner; remote standing representatives unchanged"
+        },
+        "life": {
+          "site": "site:11300",
+          "day": 87,
+          "revision": 15,
+          "time": 24043,
+          "counts": {
+            "growing": 0,
+            "mature": 56,
+            "residue": 15,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 21406,
+            "initial": 26512,
+            "grown": 0,
+            "harvested": 5106,
+            "lost": 0,
+            "residual": 0
+          },
+          "harvests": 15,
+          "established": 0,
+          "losses": 0,
+          "available": 21406,
+          "policy": "illustrative accelerated generic-food development; continuing admitted cultivation establishes a new epoch at the daily boundary; no physical seed stock or species calibration",
+          "scope": "local operational farm site only; other regional sites retain original aggregate food owner"
+        },
+        "projection": {
+          "day": 87,
+          "time": 24043,
+          "revision": 15,
+          "localCells": 71,
+          "visualLocal": 893,
+          "stageInstances": {
+            "growing": 0,
+            "mature": 741,
+            "residue": 152
+          },
+          "activeHarvests": 4,
+          "changedInstances": 49,
+          "changedBatches": 2,
+          "minimumGrowingDevelopment": null,
+          "maximumGrowingDevelopment": null,
+          "available": 21406,
+          "standing": 21406,
+          "transferred": 5106,
+          "seconds": 0.00029999999998835846,
+          "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
         },
         "errors": []
       }
     },
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-crops.html?v=7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a"
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-lifecycle.html?v=4c40c46c685754b41ff68843ad8160f20d002c02",
+    "knownIssue": "Native food reserve falls to zero on day91; reserved slots 026/027 no longer admitted; actual world pauses at the authority boundary. Conservative cycle capacity model not calibrated to daily productivity."
   },
   "priorConstruction": {
     "id": "L04",
@@ -363,7 +415,7 @@
     "knownIssue": "Pullback reveals edge flicker beyond center; keep fine variant."
   },
   "cultivationPlan": "CULTIVATION.md",
-  "cultivationSequence": 3,
+  "cultivationSequence": 4,
   "qualification": "Impact-directed targeted native + actual-world browser checks; broad suites only on shared contract/release gate or observed regressions. See CULTIVATION.md.",
   "priorViewportShadow": {
     "id": "L07-viewport-shadows",
@@ -872,7 +924,7 @@
     "map": "L07 AGR01 native map modes; L08 split remains historical comparator",
     "humanDecision": "Sentinel_e323af445844819186b7bf72d4ef861e"
   },
-  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-crops.html?v=7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
+  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-lifecycle.html?v=4c40c46c685754b41ff68843ad8160f20d002c02",
   "priorShadowChoice": {
     "id": "CHOICE01-optional-shadow-renderers",
     "status": "complete",
@@ -990,5 +1042,88 @@
       }
     },
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-tilth.html?v=9c9709e5c25c03ccb56a7d62b628bbd07d1a6772"
+  },
+  "priorCrop": {
+    "id": "AGR03-botanical-structure",
+    "status": "human-accepted-baseline",
+    "at": "2026-12-31T16:07:05.643Z",
+    "source": "6b82a754170887a7535c82d68d8059e9a079cb6c",
+    "run": 52995827172,
+    "published": "7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
+    "evidence": "evidence/AGR03-botanical-structure.json",
+    "live": {
+      "publisher": 52996189376,
+      "observer": 52996211533,
+      "bytes": {
+        "commit": "7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
+        "count": 5,
+        "attempt": 1
+      },
+      "boot": {
+        "day": 87,
+        "time": 24000,
+        "choice": "off",
+        "crops": {
+          "updates": 1,
+          "day": 87,
+          "sourceTick": 189,
+          "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+          "planDigest": "a6f0ae3caad7a4b5ec72ba21dcc31071ebfc45dd83ee20e2c3e5242536ceea92",
+          "sourceCells": 509,
+          "representedCells": 509,
+          "weightedCells": 505.3857518462175,
+          "instances": 10389,
+          "types": {
+            "cereal": 4827,
+            "broadleaf": 5562
+          },
+          "batches": 148,
+          "rebuilt": 148,
+          "reused": 0,
+          "removed": 0,
+          "shared": 0,
+          "stable": 0,
+          "triangles": 1293480,
+          "rejected": {
+            "edge": 6827,
+            "water": 10,
+            "route": 589,
+            "structure": 0
+          },
+          "routeSegments": 782,
+          "structures": 274,
+          "grammar": {
+            "cereal": {
+              "type": "cereal",
+              "stems": 3,
+              "leaves": 6,
+              "heads": 3,
+              "triangles": 132,
+              "form": "tillering cereal with culms, blades and grain heads"
+            },
+            "broadleaf": {
+              "type": "broadleaf",
+              "stems": 1,
+              "leaves": 11,
+              "heads": 0,
+              "triangles": 118,
+              "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+            }
+          },
+          "seconds": 0.068,
+          "authority": "generic native food; morphology representatives only",
+          "foodCredit": 0,
+          "physicalCollision": false,
+          "temporalGrowth": false
+        },
+        "errors": []
+      }
+    },
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-crops.html?v=7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
+    "humanAcceptance": {
+      "message": "Sentinel_5c0b8aa0c0f88191af4ad9663ffb6575",
+      "quote": "Beautiful crop baseline.",
+      "at": "2026-12-31T16:10:49Z"
+    }
   }
 }

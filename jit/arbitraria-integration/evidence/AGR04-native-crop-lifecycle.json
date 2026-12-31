@@ -1,0 +1,868 @@
+{
+  "id": "AGR04-native-crop-lifecycle",
+  "status": "complete",
+  "nativeSource": "ddc373172f091c8db40e0719ba676cc101f171af",
+  "nativeRun": 52998176895,
+  "nativeProof": {
+    "initial": {
+      "stock": 26512,
+      "initial": 26512,
+      "grown": 0,
+      "harvested": 0,
+      "lost": 0,
+      "residual": 0
+    },
+    "firstJob": {
+      "kind": "harvest",
+      "at": 19767,
+      "end": 20535,
+      "from": [
+        251.6,
+        15.047752078177542,
+        107.6
+      ],
+      "to": [
+        251.6,
+        15.047752078177542,
+        107.6
+      ],
+      "fromHeading": 3.141592653589793,
+      "toHeading": 3.141592653589793,
+      "plot": 11556,
+      "area": 1.5980500079399684,
+      "quantity": 235,
+      "lot": "crop:87:11556",
+      "cropEpoch": 1,
+      "heading": 3.141592653589793,
+      "station": [
+        251.6,
+        15.047752078177542,
+        107.6
+      ],
+      "row": 107.38666666666667
+    },
+    "receipt": {
+      "cell": 11556,
+      "epoch": 1,
+      "lot": "crop:87:11556",
+      "at": 20535,
+      "quantity": 235,
+      "standing": 0
+    },
+    "restore": "ebfaa2590008c8fd1eccc5d824a8ec17383dd99759dcf20fb22635cf8de0d7dd",
+    "negative": {
+      "duplicate": true,
+      "wet": true,
+      "immature": true,
+      "continuousDevelopment": true
+    },
+    "trace": [
+      {
+        "day": 88,
+        "counts": {
+          "growing": 70,
+          "mature": 1,
+          "residue": 0,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 121,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 26336,
+          "lost": 55,
+          "residual": 0
+        },
+        "available": 121,
+        "established": 70,
+        "harvests": 70,
+        "paid": 37,
+        "population": 27,
+        "food": 51,
+        "halted": null,
+        "workforceGate": null,
+        "sha": "795de8836cc9266b8c1d95da42f566b0d80d67bce104197f7e4a4a1c39ee30eb"
+      },
+      {
+        "day": 89,
+        "counts": {
+          "growing": 42,
+          "mature": 29,
+          "residue": 0,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 10538,
+          "initial": 26512,
+          "grown": 10538,
+          "harvested": 26457,
+          "lost": 55,
+          "residual": 0
+        },
+        "available": 10538,
+        "established": 71,
+        "harvests": 71,
+        "paid": 37,
+        "population": 27,
+        "food": 24,
+        "halted": null,
+        "workforceGate": null,
+        "sha": "b691d70a72c843bcfa3dc892cfa3b607c135db39aa84e5d6f320a4016f9e1ea5"
+      },
+      {
+        "day": 90,
+        "counts": {
+          "growing": 29,
+          "mature": 42,
+          "residue": 0,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 15966,
+          "initial": 26512,
+          "grown": 26504,
+          "harvested": 36995,
+          "lost": 55,
+          "residual": 0
+        },
+        "available": 15966,
+        "established": 100,
+        "harvests": 100,
+        "paid": 37,
+        "population": 27,
+        "food": 8,
+        "halted": null,
+        "workforceGate": null,
+        "sha": "d4bc7b388ada84391c93527b7a4dcbe67a12331b81e9fc4e66942a300832b629"
+      },
+      {
+        "day": 91,
+        "counts": {
+          "growing": 37,
+          "mature": 24,
+          "residue": 0,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 8457,
+          "initial": 26512,
+          "grown": 34961,
+          "harvested": 52916,
+          "lost": 100,
+          "residual": 0
+        },
+        "available": 8457,
+        "established": 137,
+        "harvests": 141,
+        "paid": 43,
+        "population": 25,
+        "food": 0,
+        "halted": "native workforce reconciliation required",
+        "workforceGate": {
+          "day": 91,
+          "site": "site:11300",
+          "unavailableReservedSlots": [
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "population": 25,
+          "food": 0,
+          "reason": "native roster no longer supports already reserved operational identities; no fabricated successor or work"
+        },
+        "sha": "be17ed73e20201017fe424e6a161a06177b98bd5fb326bb313a99fc8ea07f07e"
+      }
+    ],
+    "seals": [
+      {
+        "day": 87,
+        "units": 26,
+        "harvested": 70,
+        "totalHarvest": 261345,
+        "credit": 235000,
+        "available": 176,
+        "counts": {
+          "growing": 0,
+          "mature": 1,
+          "residue": 70,
+          "wet": 0
+        },
+        "stock": 176,
+        "paid": 37
+      },
+      {
+        "day": 88,
+        "units": 0,
+        "harvested": 1,
+        "totalHarvest": 261466,
+        "credit": 261000,
+        "available": 0,
+        "counts": {
+          "growing": 70,
+          "mature": 0,
+          "residue": 1,
+          "wet": 0
+        },
+        "stock": 0,
+        "paid": 37
+      },
+      {
+        "day": 89,
+        "units": 11,
+        "harvested": 29,
+        "totalHarvest": 272004,
+        "credit": 261000,
+        "available": 0,
+        "counts": {
+          "growing": 42,
+          "mature": 0,
+          "residue": 29,
+          "wet": 0
+        },
+        "stock": 0,
+        "paid": 37
+      },
+      {
+        "day": 90,
+        "units": 15,
+        "harvested": 41,
+        "totalHarvest": 287925,
+        "credit": 272000,
+        "available": 45,
+        "counts": {
+          "growing": 29,
+          "mature": 1,
+          "residue": 41,
+          "wet": 0
+        },
+        "stock": 45,
+        "paid": 43
+      }
+    ]
+  },
+  "initialBrowserRun": 52998177041,
+  "initialBrowserProof": {
+    "opening": {
+      "target": 24341,
+      "sha": "f47e1e0779f9d3a7c768eb6abd7852cebdcd147d31a56bd7cb439594977d7835"
+    },
+    "harvest": {
+      "kind": "harvest",
+      "at": 25001,
+      "end": 25970,
+      "from": [
+        240,
+        14.574776491652296,
+        91.6
+      ],
+      "to": [
+        240,
+        14.574776491652296,
+        91.6
+      ],
+      "fromHeading": 3.141592653589793,
+      "toHeading": 3.141592653589793,
+      "plot": 11045,
+      "area": 2.7131918425234405,
+      "quantity": 400,
+      "lot": "crop:87:11045",
+      "cropEpoch": 1,
+      "heading": 3.141592653589793,
+      "station": [
+        240,
+        14.574776491652296,
+        91.6
+      ],
+      "row": 91.38666666666667
+    },
+    "growth": {
+      "cell": 10410,
+      "early": 0.4729305555555556,
+      "later": 0.785875,
+      "earlyScale": 0.5124607363647082,
+      "laterScale": 0.8019343629767702
+    },
+    "maturityProof": {
+      "target": 173728,
+      "sha": "6efdf703ba8ee743706d9bdbb174c13b72fd9aae37fcbe36c5c1ceca5ac72540"
+    }
+  },
+  "implementation": {
+    "authority": "Local detailed operational farm only: 71 existing admitted plots at warm anchor; remote sites continue native aggregate model. Existing warm crop assumed mature, initial standing quanta 26512 not credited. At accepted harvest lease end, standing amount consumed once, existing dated food lot receives exact quantity and epoch; prior lots and whole-food credit unchanged. Daily owner independently replays harvested lot identities and crop seal, then commits next state; scheduler independently reconciles same next crop state from actual admitted plots and depth. No crop growth/food authored by display.",
+    "policy": "Conservative exploratory generic crop-cycle policy, not biologically calibrated. Broadleaf +1000 development/day, cereal +620/day, wet >0.1m blocks progress/availability. Continuing cultivation establishes new epoch at day boundary; no seed inventory or establishment work yet. Readiness only committed at plan gate; a T-relative interpolation projects actual development. Revocation/capacity shrink debits standing loss. No stock minted before readiness.",
+    "visual": "Existing botanical meshes, stable representative identities, actual root position; physical per-instance growth scales and color from native T, actual active harvest lease projects progressive cutting, accepted completion leaves stubble. No new mesh per frame, no shadow tuning. World edge crop admission restricted to actual heightfield extent. Remote plots stay representative, not falsely growing.",
+    "consequence": "Warm crop yields 26 units; next three days 0,11,15. Actual food reserve 51→24→8→0 and population 27→25, unavailable reserved slot IDs 026/027. At actual day91 boundary explicit roster reconciliation gate, rather than letting invalid identities perform labor. 43 warehouse parts paid. This is a real model outcome, not a prediction of agriculture: old daily productivity quantity has been used conservatively as whole-cycle yield, all warm parcels begin mature, sowing only at boundaries. Next resolve dimensional calibration and crop scheduling without forcing a desired outcome; keep this witness."
+  },
+  "next": "AGR04B cyclic production and workforce viability, then AGR05 actual establishment/tending/tool work; compare cold/mature/continuing crop policies on native area/time/food constraints, allow no-build/decline, correct roster policy explicitly rather than letting missing slots act. No arbitrary increased yield or donated food; retain old evidence.",
+  "source": "ff1b48159bbba7b687ccf16f5d1299537830fb7b",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-lifecycle.html?v=4c40c46c685754b41ff68843ad8160f20d002c02",
+  "published": "4c40c46c685754b41ff68843ad8160f20d002c02",
+  "browserRun": 52998858832,
+  "browserProof": {
+    "opening": {
+      "target": 24218,
+      "sha": "e2027dbb6286ed610d17666e413929d56971c7411908d7eac1939ea38d1abbff"
+    },
+    "first": {
+      "boundary": 0,
+      "rejectedBoundary": 340,
+      "day": 87,
+      "time": 24218,
+      "v": {
+        "site": "site:11300",
+        "day": 87,
+        "revision": 15,
+        "time": 24218,
+        "counts": {
+          "growing": 0,
+          "mature": 56,
+          "residue": 15,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 21406,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 5106,
+          "lost": 0,
+          "residual": 0
+        },
+        "harvests": 15,
+        "established": 0,
+        "losses": 0,
+        "available": 21406,
+        "policy": "illustrative accelerated generic-food development; continuing admitted cultivation establishes a new epoch at the daily boundary; no physical seed stock or species calibration",
+        "scope": "local operational farm site only; other regional sites retain original aggregate food owner"
+      },
+      "life": {
+        "day": 87,
+        "time": 24218,
+        "revision": 15,
+        "localCells": 71,
+        "visualLocal": 893,
+        "stageInstances": {
+          "growing": 0,
+          "mature": 741,
+          "residue": 152
+        },
+        "activeHarvests": 9,
+        "changedInstances": 115,
+        "changedBatches": 6,
+        "minimumGrowingDevelopment": null,
+        "maximumGrowingDevelopment": null,
+        "available": 21406,
+        "standing": 21406,
+        "transferred": 5106,
+        "seconds": 0.00019999999995343388,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "cropInstances": 10192,
+      "paid": 0
+    },
+    "cutProof": {
+      "target": 31160,
+      "sha": "f9e38300610cac3bf212edd73dc65e66b6d86641c8b3d0a0ed2c160e7913f9b5"
+    },
+    "harvest": {
+      "job": {
+        "kind": "harvest",
+        "at": 25001,
+        "end": 25970,
+        "from": [
+          240,
+          14.574776491652296,
+          91.6
+        ],
+        "to": [
+          240,
+          14.574776491652296,
+          91.6
+        ],
+        "fromHeading": 3.141592653589793,
+        "toHeading": 3.141592653589793,
+        "plot": 11045,
+        "area": 2.7131918425234405,
+        "quantity": 400,
+        "lot": "crop:87:11045",
+        "cropEpoch": 1,
+        "heading": 3.141592653589793,
+        "station": [
+          240,
+          14.574776491652296,
+          91.6
+        ],
+        "row": 91.38666666666667
+      },
+      "before": [
+        {
+          "id": "crop:11045:0:-1",
+          "ratio": 0.9999999674509592,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:0:0",
+          "ratio": 1.0000000256110895,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:3:-1",
+          "ratio": 1.000000022386902,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:3:0",
+          "ratio": 0.9999999710911487,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:4:0",
+          "ratio": 1.0000000054575107,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:0:1",
+          "ratio": 1.000000008205229,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:0:2",
+          "ratio": 1.0000000131327311,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:3:1",
+          "ratio": 1.0000000300338447,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:3:2",
+          "ratio": 0.999999974115797,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:4:1",
+          "ratio": 1.0000000237705025,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:11045:4:2",
+          "ratio": 0.9999999928710108,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        }
+      ],
+      "after": [
+        {
+          "id": "crop:11045:0:-1",
+          "ratio": 0.044999999062581036,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:0:0",
+          "ratio": 0.045000000640490576,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:3:-1",
+          "ratio": 0.044999998559639987,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:3:0",
+          "ratio": 0.04499999854774645,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:4:0",
+          "ratio": 0.044999998859553546,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:0:1",
+          "ratio": 0.04499999884445409,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:0:2",
+          "ratio": 0.04499999798828467,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:3:1",
+          "ratio": 0.044999999837211514,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:3:2",
+          "ratio": 0.04500000097392775,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:4:1",
+          "ratio": 0.044999999284932875,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:11045:4:2",
+          "ratio": 0.04500000063771504,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        }
+      ]
+    },
+    "firstGrowthProof": {
+      "target": 102151,
+      "sha": "ce62e672769d40d39909d7310d0457154324eeb3305b30cf09cd5f64623fbcc4"
+    },
+    "g1": {
+      "boundary": 0,
+      "rejectedBoundary": 340,
+      "day": 88,
+      "time": 102151,
+      "v": {
+        "site": "site:11300",
+        "day": 88,
+        "revision": 72,
+        "time": 102151,
+        "counts": {
+          "growing": 70,
+          "mature": 0,
+          "residue": 1,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 0,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 26457,
+          "lost": 55,
+          "residual": 0
+        },
+        "harvests": 71,
+        "established": 70,
+        "losses": 1,
+        "available": 0,
+        "policy": "illustrative accelerated generic-food development; continuing admitted cultivation establishes a new epoch at the daily boundary; no physical seed stock or species calibration",
+        "scope": "local operational farm site only; other regional sites retain original aggregate food owner"
+      },
+      "life": {
+        "day": 88,
+        "time": 102151,
+        "revision": 72,
+        "localCells": 71,
+        "visualLocal": 1460,
+        "stageInstances": {
+          "growing": 1453,
+          "mature": 0,
+          "residue": 7
+        },
+        "activeHarvests": 0,
+        "changedInstances": 1453,
+        "changedBatches": 18,
+        "minimumGrowingDevelopment": 0.2596336111111111,
+        "maximumGrowingDevelopment": 0.4187638888888889,
+        "available": 0,
+        "standing": 0,
+        "transferred": 26457,
+        "seconds": 0.0005,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "cropInstances": 11273,
+      "paid": 37
+    },
+    "secondGrowthProof": {
+      "target": 119065,
+      "sha": "77c695b638e16ee95c7de5dab1e6ac1cb0ee7f5c1e4d355a92a6969cc75cefff"
+    },
+    "g2": {
+      "boundary": 0,
+      "rejectedBoundary": 340,
+      "day": 88,
+      "time": 119065,
+      "v": {
+        "site": "site:11300",
+        "day": 88,
+        "revision": 72,
+        "time": 119065,
+        "counts": {
+          "growing": 70,
+          "mature": 0,
+          "residue": 1,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 0,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 26457,
+          "lost": 55,
+          "residual": 0
+        },
+        "harvests": 71,
+        "established": 70,
+        "losses": 1,
+        "available": 0,
+        "policy": "illustrative accelerated generic-food development; continuing admitted cultivation establishes a new epoch at the daily boundary; no physical seed stock or species calibration",
+        "scope": "local operational farm site only; other regional sites retain original aggregate food owner"
+      },
+      "life": {
+        "day": 88,
+        "time": 119065,
+        "revision": 72,
+        "localCells": 71,
+        "visualLocal": 1460,
+        "stageInstances": {
+          "growing": 1453,
+          "mature": 0,
+          "residue": 7
+        },
+        "activeHarvests": 0,
+        "changedInstances": 1453,
+        "changedBatches": 18,
+        "minimumGrowingDevelopment": 0.4052819444444445,
+        "maximumGrowingDevelopment": 0.6536805555555556,
+        "available": 0,
+        "standing": 0,
+        "transferred": 26457,
+        "seconds": 0.0005,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "cropInstances": 11273,
+      "paid": 37
+    },
+    "growth": {
+      "cell": 10410,
+      "early": 0.4187638888888889,
+      "later": 0.6536805555555556,
+      "earlyScale": 0.4623565853123848,
+      "laterScale": 0.6796545182436454
+    },
+    "maturityProof": {
+      "target": 170593,
+      "sha": "3b50c3f256a6abfdb5ae20111ad5a93fb85319d27e872245abc0fe5e86638575"
+    },
+    "mature": {
+      "boundary": 0,
+      "rejectedBoundary": 340,
+      "day": 89,
+      "time": 170593,
+      "v": {
+        "site": "site:11300",
+        "day": 89,
+        "revision": 93,
+        "time": 170593,
+        "counts": {
+          "growing": 42,
+          "mature": 9,
+          "residue": 20,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 3675,
+          "initial": 26512,
+          "grown": 10538,
+          "harvested": 33320,
+          "lost": 55,
+          "residual": 0
+        },
+        "harvests": 91,
+        "established": 71,
+        "losses": 1,
+        "available": 3675,
+        "policy": "illustrative accelerated generic-food development; continuing admitted cultivation establishes a new epoch at the daily boundary; no physical seed stock or species calibration",
+        "scope": "local operational farm site only; other regional sites retain original aggregate food owner"
+      },
+      "life": {
+        "day": 89,
+        "time": 170593,
+        "revision": 93,
+        "localCells": 71,
+        "visualLocal": 1146,
+        "stageInstances": {
+          "growing": 768,
+          "mature": 137,
+          "residue": 241
+        },
+        "activeHarvests": 3,
+        "changedInstances": 811,
+        "changedBatches": 14,
+        "minimumGrowingDevelopment": 0.3693472222222222,
+        "maximumGrowingDevelopment": 0.7603519444444445,
+        "available": 3675,
+        "standing": 3675,
+        "transferred": 33320,
+        "seconds": 0.00029999999998835846,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "cropInstances": 10630,
+      "paid": 37
+    },
+    "errors": []
+  },
+  "correctiveEdge": {
+    "observation": "Crops at perimeter may have roots beyond the finite terrain because SDF source support is half-cell padded and height query clamps. Initial browser pass visually revealed this.",
+    "fix": "Crop admission requires full morphology radius inside native world heightfield; no floating edge cohorts.",
+    "proof": "Actual first day 340 candidate sites rejected at boundary, zero boundary violations; matched field/harvest/growth browser requalification through day89. Native files byte-identical to prior qualified native source."
+  },
+  "live": {
+    "publisher": 52999372386,
+    "observer": 52999392164,
+    "bytes": {
+      "commit": "4c40c46c685754b41ff68843ad8160f20d002c02",
+      "count": 11,
+      "attempt": 2
+    },
+    "boot": {
+      "day": 87,
+      "time": 24014,
+      "choice": "off",
+      "crops": {
+        "updates": 1,
+        "day": 87,
+        "sourceTick": 189,
+        "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+        "planDigest": "b733f8be652eeb38d2a2cd2ac5bffc073694da5ec526ef39b934340cce44a5b3",
+        "sourceCells": 509,
+        "representedCells": 509,
+        "weightedCells": 505.3857518462175,
+        "instances": 10192,
+        "types": {
+          "cereal": 4709,
+          "broadleaf": 5483
+        },
+        "batches": 148,
+        "rebuilt": 148,
+        "reused": 0,
+        "removed": 0,
+        "shared": 0,
+        "stable": 0,
+        "triangles": 1268582,
+        "rejected": {
+          "edge": 6693,
+          "boundary": 340,
+          "water": 10,
+          "route": 580,
+          "structure": 0
+        },
+        "routeSegments": 782,
+        "structures": 274,
+        "grammar": {
+          "cereal": {
+            "type": "cereal",
+            "stems": 3,
+            "leaves": 6,
+            "heads": 3,
+            "triangles": 132,
+            "form": "tillering cereal with culms, blades and grain heads"
+          },
+          "broadleaf": {
+            "type": "broadleaf",
+            "stems": 1,
+            "leaves": 11,
+            "heads": 0,
+            "triangles": 118,
+            "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+          }
+        },
+        "seconds": 0.10159999999999127,
+        "authority": "generic native food; morphology representatives only",
+        "foodCredit": 0,
+        "physicalCollision": false,
+        "temporalGrowth": true,
+        "lifecycleScope": "local operational crop owner; remote standing representatives unchanged"
+      },
+      "life": {
+        "site": "site:11300",
+        "day": 87,
+        "revision": 15,
+        "time": 24043,
+        "counts": {
+          "growing": 0,
+          "mature": 56,
+          "residue": 15,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 21406,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 5106,
+          "lost": 0,
+          "residual": 0
+        },
+        "harvests": 15,
+        "established": 0,
+        "losses": 0,
+        "available": 21406,
+        "policy": "illustrative accelerated generic-food development; continuing admitted cultivation establishes a new epoch at the daily boundary; no physical seed stock or species calibration",
+        "scope": "local operational farm site only; other regional sites retain original aggregate food owner"
+      },
+      "projection": {
+        "day": 87,
+        "time": 24043,
+        "revision": 15,
+        "localCells": 71,
+        "visualLocal": 893,
+        "stageInstances": {
+          "growing": 0,
+          "mature": 741,
+          "residue": 152
+        },
+        "activeHarvests": 4,
+        "changedInstances": 49,
+        "changedBatches": 2,
+        "minimumGrowingDevelopment": null,
+        "maximumGrowingDevelopment": null,
+        "available": 21406,
+        "standing": 21406,
+        "transferred": 5106,
+        "seconds": 0.00029999999998835846,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "errors": []
+    }
+  },
+  "at": "2026-12-31T16:28:47.983Z",
+  "humanAcceptance": "pending ordinary integrated world observation"
+}
