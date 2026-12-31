@@ -9,8 +9,17 @@ export function createPaidSupportProjection(T,host){
  const q=host.proposal,g=q.geometry,p=g.pad,root=new T.Group();root.name='paid-support:'+q.id;root.userData.projectionRole='physical';
  const style=createInkStyle(T),ink=style.create(),mat={stone:new T.MeshLambertMaterial({color:0x88877c,flatShading:true}),wood:new T.MeshLambertMaterial({color:0x9c805a,flatShading:true}),beam:new T.MeshLambertMaterial({color:0x6b5941,flatShading:true}),deck:new T.MeshLambertMaterial({color:0xb4a076,flatShading:true}),steel:new T.MeshLambertMaterial({color:0x596765,flatShading:true})};let parts=0;
  function box(w,h,d,position,angle,m){if(!(w>1e-8&&h>1e-8&&d>1e-8))return null;const geo=new T.BoxGeometry(w,h,d),o=new T.Mesh(geo,m);o.position.fromArray(position);o.rotation.y=angle;o.castShadow=o.receiveShadow=true;root.add(o);const l=new T.LineSegments(new T.EdgesGeometry(geo,28),ink);l.name='polygon-ink';o.add(l);parts++;return o;}
- const footings=[...g.grid.feet,...g.ramp.footings];let footError=0;
- for(const f of footings){const [x,y,z]=f.point;if(f.lowShoeHeight!==undefined){const h=f.lowShoeHeight;if(h>1e-8){const o=box(.46,h,.46,[x,y+h/2,z],p.angle,mat.stone);footError=Math.max(footError,Math.abs(o.position.y-h/2-y));}continue;}
+ const footings=[...g.grid.feet,...g.ramp.footings];let footError=0,shoeTopIntrusion=0,shoeCount=0;
+ for(const f of footings){const [x,y,z]=f.point;if(f.lowShoeHeight!==undefined){const h=f.lowShoeHeight;if(h>1e-8){
+   // A low shoe's nominal height is measured at its centre. A horizontal
+   // box at that height breaks through the inclined walking surface at its
+   // uphill corners. Conform its top to the actual ramp and bury it 8mm
+   // beneath the deck surface; the ramp skins the shoe, not vice versa.
+   const corners=[[-.23,-.23],[.23,-.23],[.23,.23],[-.23,.23]].map(([u,v])=>[x+u*Math.cos(p.angle)+v*Math.sin(p.angle),z-u*Math.sin(p.angle)+v*Math.cos(p.angle)]),
+    low=corners.map(([a,b])=>[a,host.order.snapshot.elevation(a,b),b]),high=corners.map(([a,b])=>{const surface=host.surface(a,b).height,top=surface-.008;shoeTopIntrusion=Math.max(shoeTopIntrusion,top-surface);return [a,top,b];});
+   const gq=new T.BufferGeometry();gq.setAttribute('position',new T.Float32BufferAttribute([...low,...high].flat(),3));gq.setIndex([0,1,2,0,2,3,4,6,5,4,7,6,0,4,5,0,5,1,1,5,6,1,6,2,2,6,7,2,7,3,3,7,4,3,4,0]);gq.computeVertexNormals();const o=new T.Mesh(gq,mat.stone);o.castShadow=o.receiveShadow=true;root.add(o);const lines=new T.LineSegments(new T.EdgesGeometry(gq,28),ink);lines.name='polygon-ink';o.add(lines);parts++;shoeCount++;
+   footError=Math.max(footError,Math.abs(host.order.snapshot.elevation(x,z)-y));
+ }continue;}
   const a=box(SUPPORT_POLICY.footSize,SUPPORT_POLICY.footThickness,SUPPORT_POLICY.footSize,[x,y+SUPPORT_POLICY.footThickness/2,z],p.angle,mat.stone);const b=box(.18,f.column,.18,[x,f.baseTop+f.column/2,z],p.angle,mat.beam);footError=Math.max(footError,Math.abs(a.position.y-SUPPORT_POLICY.footThickness/2-y),Math.abs(b.position.y+f.column/2-f.underside));}
  for(const b of g.grid.beams){const a=b.a,c=b.b;box(.13,.12,b.length,[(a[0]+c[0])/2,a[1]+.06,(a[2]+c[2])/2],Math.atan2(c[0]-a[0],c[2]-a[2]),mat.beam);}
  // Deck exact admitted rectangular surface; segmented planks are a visual
@@ -23,7 +32,7 @@ export function createPaidSupportProjection(T,host){
  const i0=geo.index.array[0],i1=geo.index.array[1],i2=geo.index.array[2],norm=new T.Vector3().subVectors(new T.Vector3(...pts[i1]),new T.Vector3(...pts[i0])).cross(new T.Vector3().subVectors(new T.Vector3(...pts[i2]),new T.Vector3(...pts[i0])));
  if(norm.y<0){for(let i=0;i<geo.index.count;i+=3){const v=geo.index.array[i+1];geo.index.array[i+1]=geo.index.array[i+2];geo.index.array[i+2]=v;}geo.index.needsUpdate=true;geo.computeVertexNormals();}
  let rampError=0;for(const [x,y,z]of top)rampError=Math.max(rampError,Math.abs(host.surface(x,z).height-y));
- return {root,receipt:{level:g.level,parts,footings:footings.length,beams:g.grid.beams.length,area:g.area,footError,rampError,paid:host.paid.installed,stockMount:host.paid.installedSupport.stockMount},dispose(){root.traverse(o=>o.geometry?.dispose());for(const m of Object.values(mat))m.dispose();ink.dispose();style.clear();}};
+ return {root,receipt:{level:g.level,parts,footings:footings.length,beams:g.grid.beams.length,area:g.area,footError,rampError,shoeTopIntrusion,shoeCount,paid:host.paid.installed,stockMount:host.paid.installedSupport.stockMount},dispose(){root.traverse(o=>o.geometry?.dispose());for(const m of Object.values(mat))m.dispose();ink.dispose();style.clear();}};
 }
 export function createUsefulProjection(T,host){
  const root=new T.Group();root.name='independent-useful-workface';
