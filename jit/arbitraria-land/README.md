@@ -59,3 +59,7 @@ The human observed a freeze on changing terrain and correctly identified the ful
 ## LND04: conserved surface water
 
 [Run the native surface-water study](hydrology.html) · [Numerical and rendering contract](HYDROLOGY.md). Original, balanced and route-datum ground; sealed/open boundaries and declared rain versus no rain. No new world renderer or canonical state.
+
+## LND05: staged site work and custody
+
+[Work-order laboratory](site-work.html) · [Contract](SITE-WORK.md). Actual road/approach, declared crew and exact kit custody, authorized reach, conserved soil/work; independent paid support receipt. No canonical work or invented site installation.
