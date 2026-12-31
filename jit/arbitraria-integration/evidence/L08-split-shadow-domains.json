@@ -1,0 +1,1885 @@
+{
+  "id": "L08",
+  "source": "fcf1e68980de86269a835425a45ebcf9dd67f57d",
+  "published": "f38f4793cfe3f6282a70fb8d1d82d21ba0636f73",
+  "run": 52979812648,
+  "metrics": {
+    "fixedCached": 7,
+    "fixedSamples": 8,
+    "slowCached": 14,
+    "slowSamples": 16,
+    "morningCached": 7,
+    "morningSamples": 8,
+    "movingTriangles": 51418,
+    "staticHeight": 29.757389127463384,
+    "mapSize": 1536,
+    "width": 64,
+    "cachedComparedHome": 0.9532677493119858,
+    "slowSubmittedTriangles": 2545856,
+    "slowCombinedEstimated": 15429376,
+    "slowEstimatedReduction": 0.8349994192895422
+  },
+  "summary": {
+    "native": {
+      "cached": 221,
+      "refreshed": 19,
+      "max": 0.0385781482436337
+    },
+    "initial": {
+      "mode": "split",
+      "split": true,
+      "supported": true,
+      "reason": "static revision",
+      "actualMinute": 570,
+      "sampledMinute": 570,
+      "projectedError": 0,
+      "errorBudget": 0.040625,
+      "proposalError": 25.264680891787552,
+      "height": 29.757389127463384,
+      "staticCount": 1250,
+      "movingMeshCount": 1989,
+      "static": {
+        "passes": 2,
+        "draws": 2633,
+        "triangles": 997432
+      },
+      "moving": {
+        "casters": 1078,
+        "width": 64,
+        "mapSize": 1536,
+        "pitch": 0.041666666666666664,
+        "coverage": [
+          20.662132101568233,
+          -178.36318834780525,
+          67.25291018142457,
+          -143.66442386656527
+        ],
+        "centre": [
+          43.95833333333333,
+          -161
+        ],
+        "refresh": true,
+        "passes": 1,
+        "draws": 1078,
+        "triangles": 51418,
+        "generation": 9,
+        "lastMap": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            20.662132101568233,
+            -178.36318834780525,
+            67.25291018142457,
+            -143.66442386656527
+          ],
+          "centre": [
+            43.95833333333333,
+            -161
+          ],
+          "refresh": true,
+          "generation": 9,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418
+        }
+      },
+      "history": {
+        "staticPasses": 22,
+        "movingPasses": 9,
+        "staticTriangles": 10852696,
+        "movingTriangles": 463110,
+        "combinedPasses": 0
+      }
+    },
+    "comparison": [
+      {
+        "label": "HOME",
+        "t": 26000,
+        "m": 570,
+        "sha": "28435c6c39a6c30f70a1cb804ed44e55b91b72eb02ac94c25931e68c4ae98cd4",
+        "d": {
+          "mean": 0.024414676304211187,
+          "over8": 0.00010999371464487743,
+          "max": 14
+        },
+        "combined": {
+          "pixels": 35337,
+          "contrast": 3.6739773203434694
+        },
+        "split": {
+          "pixels": 35340,
+          "contrast": 3.6740768384662297
+        },
+        "bodyRatio": 1.0000848968503269,
+        "static": {
+          "passes": 2,
+          "draws": 2633,
+          "triangles": 997432
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            20.662132101568233,
+            -178.36318834780525,
+            67.25291018142457,
+            -143.66442386656527
+          ],
+          "centre": [
+            43.95833333333333,
+            -161
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 11,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              20.662132101568233,
+              -178.36318834780525,
+              67.25291018142457,
+              -143.66442386656527
+            ],
+            "centre": [
+              43.95833333333333,
+              -161
+            ],
+            "refresh": true,
+            "generation": 11,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "combinedDraw": {
+          "passes": 2,
+          "draws": 4789,
+          "triangles": 1100268
+        },
+        "height": 29.757389127463384
+      },
+      {
+        "label": "NEAR",
+        "t": 26000,
+        "m": 570,
+        "sha": "28435c6c39a6c30f70a1cb804ed44e55b91b72eb02ac94c25931e68c4ae98cd4",
+        "d": {
+          "mean": 0.013815996228786926,
+          "over8": 0,
+          "max": 8
+        },
+        "combined": {
+          "pixels": 11121,
+          "contrast": 1.2528637649277525
+        },
+        "split": {
+          "pixels": 11138,
+          "contrast": 1.2538746595432995
+        },
+        "bodyRatio": 1.0015286395108354,
+        "static": {
+          "passes": 2,
+          "draws": 1767,
+          "triangles": 737144
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            20.662132101568233,
+            -178.36318834780525,
+            67.25291018142457,
+            -143.66442386656527
+          ],
+          "centre": [
+            43.95833333333333,
+            -161
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 13,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              20.662132101568233,
+              -178.36318834780525,
+              67.25291018142457,
+              -143.66442386656527
+            ],
+            "centre": [
+              43.95833333333333,
+              -161
+            ],
+            "refresh": true,
+            "generation": 13,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "combinedDraw": {
+          "passes": 2,
+          "draws": 3854,
+          "triangles": 838352
+        },
+        "height": 29.757389127463384
+      },
+      {
+        "label": "PULLBACK",
+        "t": 26144,
+        "m": 721,
+        "sha": "18c2279454e024e084feed82cc01c741cc3dc5fdfac3c355bd9a5890b8e0e0ff",
+        "d": {
+          "mean": 0.0036258642363293527,
+          "over8": 0.000007856693903205531,
+          "max": 12
+        },
+        "combined": {
+          "pixels": 16664,
+          "contrast": 1.77885370835949
+        },
+        "split": {
+          "pixels": 16673,
+          "contrast": 1.777722344437434
+        },
+        "bodyRatio": 1.0005400864138263,
+        "static": {
+          "passes": 3,
+          "draws": 4812,
+          "triangles": 1872790
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.61939975492288,
+            -99.23022326211519,
+            252.51770902660465,
+            -48.29789606364661
+          ],
+          "centre": [
+            230.58333333333331,
+            -73.75
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 50,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.61939975492288,
+              -99.23022326211519,
+              252.51770902660465,
+              -48.29789606364661
+            ],
+            "centre": [
+              230.58333333333331,
+              -73.75
+            ],
+            "refresh": true,
+            "generation": 50,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "combinedDraw": {
+          "passes": 3,
+          "draws": 8046,
+          "triangles": 2027044
+        },
+        "height": 29.757389127463384
+      }
+    ],
+    "fixed": [
+      {
+        "time": 26012,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.93820328283138,
+            -100.34879921513934,
+            250.9260176225816,
+            -50.074887445125384
+          ],
+          "centre": [
+            229.41666666666666,
+            -75.20833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 15,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.93820328283138,
+              -100.34879921513934,
+              250.9260176225816,
+              -50.074887445125384
+            ],
+            "centre": [
+              229.41666666666666,
+              -75.20833333333333
+            ],
+            "refresh": true,
+            "generation": 15,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "reason": "cached",
+        "sampled": 720,
+        "actual": 720,
+        "paid": 6,
+        "paidChanged": false
+      },
+      {
+        "time": 26024,
+        "static": {
+          "passes": 2,
+          "draws": 2105,
+          "triangles": 861548
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.93565198970177,
+            -100.34879921513934,
+            251.11971991869777,
+            -50.074887445125384
+          ],
+          "centre": [
+            229.54166666666666,
+            -75.20833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 16,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.93565198970177,
+              -100.34879921513934,
+              251.11971991869777,
+              -50.074887445125384
+            ],
+            "centre": [
+              229.54166666666666,
+              -75.20833333333333
+            ],
+            "refresh": true,
+            "generation": 16,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "reason": "static revision",
+        "sampled": 720,
+        "actual": 720,
+        "paid": 8,
+        "paidChanged": true
+      },
+      {
+        "time": 26036,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.93206793644555,
+            -100.34879921513934,
+            251.29273508461003,
+            -50.074887445125384
+          ],
+          "centre": [
+            229.625,
+            -75.20833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 17,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.93206793644555,
+              -100.34879921513934,
+              251.29273508461003,
+              -50.074887445125384
+            ],
+            "centre": [
+              229.625,
+              -75.20833333333333
+            ],
+            "refresh": true,
+            "generation": 17,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "reason": "cached",
+        "sampled": 720,
+        "actual": 720,
+        "paid": 8,
+        "paidChanged": false
+      },
+      {
+        "time": 26048,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.9277307205579,
+            -100.34879921513934,
+            251.395070551475,
+            -50.074887445125384
+          ],
+          "centre": [
+            229.66666666666666,
+            -75.20833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 18,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.9277307205579,
+              -100.34879921513934,
+              251.395070551475,
+              -50.074887445125384
+            ],
+            "centre": [
+              229.66666666666666,
+              -75.20833333333333
+            ],
+            "refresh": true,
+            "generation": 18,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "reason": "cached",
+        "sampled": 720,
+        "actual": 720,
+        "paid": 8,
+        "paidChanged": false
+      },
+      {
+        "time": 26060,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.9218192789431,
+            -100.5551510609087,
+            251.40355743339694,
+            -50.074887445125384
+          ],
+          "centre": [
+            229.66666666666666,
+            -75.33333333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 19,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.9218192789431,
+              -100.5551510609087,
+              251.40355743339694,
+              -50.074887445125384
+            ],
+            "centre": [
+              229.66666666666666,
+              -75.33333333333333
+            ],
+            "refresh": true,
+            "generation": 19,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "reason": "cached",
+        "sampled": 720,
+        "actual": 720,
+        "paid": 8,
+        "paidChanged": false
+      },
+      {
+        "time": 26072,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.91536241639082,
+            -100.80510145050599,
+            251.41620577528596,
+            -50.074887445125384
+          ],
+          "centre": [
+            229.66666666666666,
+            -75.45833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 20,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.91536241639082,
+              -100.80510145050599,
+              251.41620577528596,
+              -50.074887445125384
+            ],
+            "centre": [
+              229.66666666666666,
+              -75.45833333333333
+            ],
+            "refresh": true,
+            "generation": 20,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "reason": "cached",
+        "sampled": 720,
+        "actual": 720,
+        "paid": 8,
+        "paidChanged": false
+      },
+      {
+        "time": 26084,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.90636950921305,
+            -100.9580864706443,
+            251.46137731144483,
+            -50.074887445125384
+          ],
+          "centre": [
+            229.66666666666666,
+            -75.5
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 21,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.90636950921305,
+              -100.9580864706443,
+              251.46137731144483,
+              -50.074887445125384
+            ],
+            "centre": [
+              229.66666666666666,
+              -75.5
+            ],
+            "refresh": true,
+            "generation": 21,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "reason": "cached",
+        "sampled": 720,
+        "actual": 720,
+        "paid": 8,
+        "paidChanged": false
+      },
+      {
+        "time": 26096,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.89606063017078,
+            -100.97843354080636,
+            251.5406934265401,
+            -50.074887445125384
+          ],
+          "centre": [
+            229.70833333333331,
+            -75.54166666666666
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 22,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.89606063017078,
+              -100.97843354080636,
+              251.5406934265401,
+              -50.074887445125384
+            ],
+            "centre": [
+              229.70833333333331,
+              -75.54166666666666
+            ],
+            "refresh": true,
+            "generation": 22,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "reason": "cached",
+        "sampled": 720,
+        "actual": 720,
+        "paid": 8,
+        "paidChanged": false
+      }
+    ],
+    "slow": [
+      {
+        "time": 26098,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.92614635421762,
+            -100.90337948349634,
+            251.59211736720692,
+            -50.00392410326176
+          ],
+          "centre": [
+            229.75,
+            -75.45833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 23,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.92614635421762,
+              -100.90337948349634,
+              251.59211736720692,
+              -50.00392410326176
+            ],
+            "centre": [
+              229.75,
+              -75.45833333333333
+            ],
+            "refresh": true,
+            "generation": 23,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.04,
+        "sampled": 720,
+        "error": 0.005969706003959861,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26100,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.95593261838005,
+            -100.82830765038207,
+            251.63844307344615,
+            -49.93295084439784
+          ],
+          "centre": [
+            229.79166666666666,
+            -75.375
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 24,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.95593261838005,
+              -100.82830765038207,
+              251.63844307344615,
+              -49.93295084439784
+            ],
+            "centre": [
+              229.79166666666666,
+              -75.375
+            ],
+            "refresh": true,
+            "generation": 24,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.0799999999999,
+        "sampled": 720,
+        "error": 0.01193941237161503,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26102,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            207.9854365422719,
+            -100.75321807235626,
+            251.68342261403535,
+            -49.861967697734826
+          ],
+          "centre": [
+            229.83333333333331,
+            -75.29166666666666
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 25,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              207.9854365422719,
+              -100.75321807235626,
+              251.68342261403535,
+              -49.861967697734826
+            ],
+            "centre": [
+              229.83333333333331,
+              -75.29166666666666
+            ],
+            "refresh": true,
+            "generation": 25,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.1199999999999,
+        "sampled": 720,
+        "error": 0.0179091194666609,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26104,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.01490453641162,
+            -100.67811078032686,
+            251.7279015198272,
+            -49.79097469248226
+          ],
+          "centre": [
+            229.875,
+            -75.25
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 26,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.01490453641162,
+              -100.67811078032686,
+              251.7279015198272,
+              -49.79097469248226
+            ],
+            "centre": [
+              229.875,
+              -75.25
+            ],
+            "refresh": true,
+            "generation": 26,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.1599999999999,
+        "sampled": 720,
+        "error": 0.02387882765279304,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26106,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.04433659157846,
+            -100.60298580521683,
+            251.77186949984133,
+            -49.71997185785782
+          ],
+          "centre": [
+            229.91666666666666,
+            -75.16666666666666
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 27,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.04433659157846,
+              -100.60298580521683,
+              251.77186949984133,
+              -49.71997185785782
+            ],
+            "centre": [
+              229.91666666666666,
+              -75.16666666666666
+            ],
+            "refresh": true,
+            "generation": 27,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.1999999999998,
+        "sampled": 720,
+        "error": 0.029848537293707293,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26108,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.0737326985816,
+            -100.52784317796441,
+            251.8153186986438,
+            -49.64895922308744
+          ],
+          "centre": [
+            229.95833333333331,
+            -75.08333333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 28,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.0737326985816,
+              -100.52784317796441,
+              251.8153186986438,
+              -49.64895922308744
+            ],
+            "centre": [
+              229.95833333333331,
+              -75.08333333333333
+            ],
+            "refresh": true,
+            "generation": 28,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.2399999999998,
+        "sampled": 720,
+        "error": 0.03581824875309986,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26110,
+        "static": {
+          "passes": 2,
+          "draws": 2106,
+          "triangles": 861596
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.10309284825996,
+            -100.45268292952278,
+            251.85824380377431,
+            -49.577936817405174
+          ],
+          "centre": [
+            230,
+            -75
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 29,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.10309284825996,
+              -100.45268292952278,
+              251.85824380377431,
+              -49.577936817405174
+            ],
+            "centre": [
+              230,
+              -75
+            ],
+            "refresh": true,
+            "generation": 29,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.2799999999997,
+        "sampled": 720.2799999999997,
+        "error": 0,
+        "budget": 0.040625,
+        "reason": "projected displacement"
+      },
+      {
+        "time": 26112,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.13241703148282,
+            -100.3775050908593,
+            251.90064213418503,
+            -49.5069046700524
+          ],
+          "centre": [
+            230,
+            -74.95833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 30,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.13241703148282,
+              -100.3775050908593,
+              251.90064213418503,
+              -49.5069046700524
+            ],
+            "centre": [
+              230,
+              -74.95833333333333
+            ],
+            "refresh": true,
+            "generation": 30,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.3200000000002,
+        "sampled": 720.2799999999997,
+        "error": 0.005969716187507479,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26114,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.16170523914818,
+            -100.30230969295889,
+            251.9425137079757,
+            -49.43586281028094
+          ],
+          "centre": [
+            230.04166666666666,
+            -74.875
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 31,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.16170523914818,
+              -100.30230969295889,
+              251.9425137079757,
+              -49.43586281028094
+            ],
+            "centre": [
+              230.04166666666666,
+              -74.875
+            ],
+            "refresh": true,
+            "generation": 31,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.3600000000001,
+        "sampled": 720.2799999999997,
+        "error": 0.011939435284516983,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26116,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.19095746218497,
+            -100.22709676681886,
+            251.98386128791347,
+            -49.36481126734827
+          ],
+          "centre": [
+            230.08333333333331,
+            -74.79166666666666
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 32,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.19095746218497,
+              -100.22709676681886,
+              251.98386128791347,
+              -49.36481126734827
+            ],
+            "centre": [
+              230.08333333333331,
+              -74.79166666666666
+            ],
+            "refresh": true,
+            "generation": 32,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.4000000000001,
+        "sampled": 720.2799999999997,
+        "error": 0.017909157654794883,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26118,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.21985203761966,
+            -100.15186634345214,
+            252.02469040343018,
+            -49.29375007052059
+          ],
+          "centre": [
+            230.125,
+            -74.70833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 33,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.21985203761966,
+              -100.15186634345214,
+              252.02469040343018,
+              -49.29375007052059
+            ],
+            "centre": [
+              230.125,
+              -74.70833333333333
+            ],
+            "refresh": true,
+            "generation": 33,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.44,
+        "sampled": 720.2799999999997,
+        "error": 0.02387888366204046,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26120,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.24857619348322,
+            -100.07661845388661,
+            252.06500934804563,
+            -49.222679249072044
+          ],
+          "centre": [
+            230.16666666666666,
+            -74.66666666666666
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 34,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.24857619348322,
+              -100.07661845388661,
+              252.06500934804563,
+              -49.222679249072044
+            ],
+            "centre": [
+              230.16666666666666,
+              -74.66666666666666
+            ],
+            "refresh": true,
+            "generation": 34,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.48,
+        "sampled": 720.2799999999997,
+        "error": 0.02984861366995392,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26122,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.27726244133197,
+            -100.00135312916485,
+            252.1021531489358,
+            -49.151598832284684
+          ],
+          "centre": [
+            230.20833333333331,
+            -74.58333333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 35,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.27726244133197,
+              -100.00135312916485,
+              252.1021531489358,
+              -49.151598832284684
+            ],
+            "centre": [
+              230.20833333333331,
+              -74.58333333333333
+            ],
+            "refresh": true,
+            "generation": 35,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.52,
+        "sampled": 720.2799999999997,
+        "error": 0.035818348042236416,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26124,
+        "static": {
+          "passes": 2,
+          "draws": 2105,
+          "triangles": 861572
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.30591077239546,
+            -99.92607040034429,
+            252.13839185124715,
+            -49.0805088494484
+          ],
+          "centre": [
+            230.20833333333331,
+            -74.5
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 36,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.30591077239546,
+              -99.92607040034429,
+              252.13839185124715,
+              -49.0805088494484
+            ],
+            "centre": [
+              230.20833333333331,
+              -74.5
+            ],
+            "refresh": true,
+            "generation": 36,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.56,
+        "sampled": 720.56,
+        "error": 0,
+        "budget": 0.040625,
+        "reason": "projected displacement"
+      },
+      {
+        "time": 26126,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.33452117793408,
+            -99.85077029849688,
+            252.17439239220562,
+            -49.00940932986086
+          ],
+          "centre": [
+            230.25,
+            -74.41666666666666
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 37,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.33452117793408,
+              -99.85077029849688,
+              252.17439239220562,
+              -49.00940932986086
+            ],
+            "centre": [
+              230.25,
+              -74.41666666666666
+            ],
+            "refresh": true,
+            "generation": 37,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.5999999999999,
+        "sampled": 720.56,
+        "error": 0.005969744192128327,
+        "budget": 0.040625,
+        "reason": "cached"
+      },
+      {
+        "time": 26128,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.36309364923974,
+            -99.77545285470936,
+            252.21016004343505,
+            -48.938300302827514
+          ],
+          "centre": [
+            230.29166666666666,
+            -74.375
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 38,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.36309364923974,
+              -99.77545285470936,
+              252.21016004343505,
+              -48.938300302827514
+            ],
+            "centre": [
+              230.29166666666666,
+              -74.375
+            ],
+            "refresh": true,
+            "generation": 38,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.6399999999999,
+        "sampled": 720.56,
+        "error": 0.011939493839735924,
+        "budget": 0.040625,
+        "reason": "cached"
+      }
+    ],
+    "morning": [
+      {
+        "static": 0,
+        "moving": 1,
+        "error": 0.009483343373895487,
+        "actual": 570.04,
+        "sampled": 570
+      },
+      {
+        "static": 0,
+        "moving": 1,
+        "error": 0.01896414791426251,
+        "actual": 570.0799999999999,
+        "sampled": 570
+      },
+      {
+        "static": 0,
+        "moving": 1,
+        "error": 0.028442415217835287,
+        "actual": 570.1199999999999,
+        "sampled": 570
+      },
+      {
+        "static": 0,
+        "moving": 1,
+        "error": 0.03791814688022807,
+        "actual": 570.1599999999999,
+        "sampled": 570
+      },
+      {
+        "static": 2,
+        "moving": 1,
+        "error": 0,
+        "actual": 570.2,
+        "sampled": 570.2
+      },
+      {
+        "static": 0,
+        "moving": 1,
+        "error": 0.009470665162180942,
+        "actual": 570.24,
+        "sampled": 570.2
+      },
+      {
+        "static": 0,
+        "moving": 1,
+        "error": 0.018938799463010816,
+        "actual": 570.28,
+        "sampled": 570.2
+      },
+      {
+        "static": 0,
+        "moving": 1,
+        "error": 0.028404404493488564,
+        "actual": 570.3200000000002,
+        "sampled": 570.2
+      }
+    ],
+    "cached": {
+      "heldDiff": {
+        "mean": 0.30569610307982403,
+        "over8": 0.0020663104965430545,
+        "max": 15
+      },
+      "last": {
+        "time": 26128,
+        "static": {
+          "passes": 0,
+          "draws": 0,
+          "triangles": 0
+        },
+        "moving": {
+          "casters": 1078,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            208.36309364923974,
+            -99.77545285470936,
+            252.21016004343505,
+            -48.938300302827514
+          ],
+          "centre": [
+            230.29166666666666,
+            -74.375
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1078,
+          "triangles": 51418,
+          "generation": 38,
+          "lastMap": {
+            "casters": 1078,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              208.36309364923974,
+              -99.77545285470936,
+              252.21016004343505,
+              -48.938300302827514
+            ],
+            "centre": [
+              230.29166666666666,
+              -74.375
+            ],
+            "refresh": true,
+            "generation": 38,
+            "passes": 1,
+            "draws": 1078,
+            "triangles": 51418
+          }
+        },
+        "actual": 720.6399999999999,
+        "sampled": 720.56,
+        "error": 0.011939493839735924,
+        "budget": 0.040625,
+        "reason": "cached"
+      }
+    },
+    "pass": {
+      "fixedCached": 7,
+      "slowCached": 14,
+      "night": {
+        "mode": "split",
+        "split": false,
+        "supported": true,
+        "reason": "combined or night",
+        "actualMinute": 1300,
+        "sampledMinute": 1300,
+        "projectedError": 0,
+        "errorBudget": 0.052000000000000005,
+        "proposalError": null,
+        "height": 29.757389127463384,
+        "staticCount": 1250,
+        "movingMeshCount": 1989
+      },
+      "dawn": {
+        "mode": "split",
+        "split": true,
+        "supported": true,
+        "reason": "grazing solar direction",
+        "actualMinute": 570,
+        "sampledMinute": 570,
+        "projectedError": 0,
+        "errorBudget": 0.026000000000000002,
+        "proposalError": null,
+        "height": 29.757389127463384,
+        "staticCount": 1250,
+        "movingMeshCount": 1989,
+        "static": {
+          "passes": 3,
+          "draws": 4757,
+          "triangles": 1836630
+        },
+        "moving": {
+          "casters": 1071,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            20.845185276901475,
+            -178.2442134146597,
+            67.25291018142457,
+            -143.90445188915209
+          ],
+          "centre": [
+            44.041666666666664,
+            -161.08333333333331
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1071,
+          "triangles": 51334,
+          "generation": 52,
+          "lastMap": {
+            "casters": 1071,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              20.845185276901475,
+              -178.2442134146597,
+              67.25291018142457,
+              -143.90445188915209
+            ],
+            "centre": [
+              44.041666666666664,
+              -161.08333333333331
+            ],
+            "refresh": true,
+            "generation": 52,
+            "passes": 1,
+            "draws": 1071,
+            "triangles": 51334
+          }
+        },
+        "history": {
+          "staticPasses": 61,
+          "movingPasses": 52,
+          "staticTriangles": 29973072,
+          "movingTriangles": 2673916,
+          "combinedPasses": 9
+        }
+      },
+      "final": "5f7389b9b719019deeef04621c23e623ffda2861b72aaa6ca6edd6dcd0d6a1fb",
+      "errors": []
+    }
+  },
+  "scope": [
+    {
+      "path": "jit/arbitraria-integration/shadow-cadence-v1.mjs",
+      "blob": "fbdc2190ebff06a1fcc9190a0256a719e0f63447"
+    },
+    {
+      "path": "jit/arbitraria-integration/regional-static-shadow-v1.mjs",
+      "blob": "b43f7257abbe0e1c146eed16812db306b943230f"
+    },
+    {
+      "path": "jit/arbitraria-integration/viewport-sun-split-v1.mjs",
+      "blob": "f43c9e63df083bf3ca85bf2257abbf7d9a848b1e"
+    },
+    {
+      "path": "jit/arbitraria-integration/solar-volume-split-v1.mjs",
+      "blob": "389976a4603ad05d692255e5bf843f768ed583a8"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v10.mjs",
+      "blob": "07a49c27c2b6240b3e0473a88cb4bcd8f5f44f1b"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v10.mjs",
+      "blob": "813931e1c545375492f43ff9dded23cfab8c19f5"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-split-shadows.html",
+      "blob": "f0706a412c84ea15b17b656d8137e3da4dc401df"
+    }
+  ],
+  "diagnostic": "Initial A/B near exact but fixed sun still redrew all maps because inactive illustrative emitter invalidate() changed its fixture key. Corrected guard to only invalidate static solar for active emitter; combined fallback retained.",
+  "authority": "actual integrated world; projection only, no private compute or canonical adoption",
+  "limitation": "practical estimated displacement budget, not a mathematical bound over all terrain; independent PCF visibility union approximates partial overlaps; actual handset FPS and residual edge motion await human; portable/cohort combined fallback",
+  "live": null,
+  "handsetAcceptance": false
+}
