@@ -7,7 +7,7 @@ for(const scenario of USE_CASES){const h=compileWorkfaceHost(study,scenario),pla
  if(h.admitted){const earlier=observeUse(plan,20);assert.deepEqual(earlier.process.events,end.process.events.filter(e=>e.at<=20+1e-8));}
  console.log('LND06_CASE '+JSON.stringify({scenario,admitted:h.admitted,reasons:h.reasons,end:compact(end),arrival:plan.arrival,placement:h.placement?{level:h.placement.level,probes:h.placement.probes,route:h.placement.route.count,operator:h.placement.operator.count}:null}));
  if(['actual','unpaid','occupied','stale'].includes(scenario))assert.equal(h.admitted,false);
- if(['wet-route','no-permit','no-feed','low-transport'].includes(scenario)){assert.equal(end.counts.product,0);assert.equal(end.delivered,0);}
+ if(scenario==='wet-route'){assert.ok(h.placement.operationalAccess.maxWater>.02);assert.equal(plan.inbound,null);}if(['wet-route','no-permit','no-feed','low-transport'].includes(scenario)){assert.equal(end.counts.product,0);assert.equal(end.delivered,0);}
  if(scenario==='productive'){assert.ok(end.counts.product+end.delivered>=6,'paid workface productive');assert.ok(end.delivered===3,'actual outbound custody');assert.ok(end.process.condition.repairs.some(x=>x.accepted),'paid service accepted');}
  if(scenario==='no-repair'){assert.equal(end.process.condition.failed,true);assert.ok(end.process.condition.repairs.every(x=>!x.accepted));}
  rows.push({scenario,admitted:h.admitted,reasons:h.reasons,placement:h.placement??null,arrival:plan.arrival??null,states});

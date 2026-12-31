@@ -21,7 +21,9 @@ function inspectRoute(route,surface,water){let maxWater=0,maxError=0,maxPenetrat
 export function compileWorkfaceHost(study,scenario){
  req(USE_CASES.includes(scenario),'use scenario');
  const input=USE_POLICY.feed,actual=scenario==='actual',order=actual?study.cases.dry:study.cases.control,paid=actual?study.actual:scenario==='unpaid'?study.unpaid:study.paid,proposal=order.support;
- const reasons=[];if(!paid.installed)reasons.push('no paid commissioned support');if(actual)reasons.push(...study.actual.afterSupport.reasons);if(scenario==='stale')reasons.push('stale support revision');if(scenario==='occupied')reasons.push('declared overlapping occupancy');
+ const reqRevision=scenario==='stale'?'declared-prior-support':paid.revision,occupancy=scenario==='occupied'?[{id:'declared-stockpile',x0:-.6,x1:.6,z0:-.6,z1:.6}]:[];
+ const reasons=[];if(!paid.installed)reasons.push('no paid commissioned support');if(actual)reasons.push(...study.actual.afterSupport.reasons);if(reqRevision!==paid.revision)reasons.push('stale support revision');
+ const pad=proposal.geometry.pad,footprint={x0:pad.x-pad.width/2,x1:pad.x+pad.width/2,z0:pad.z-pad.depth/2,z1:pad.z+pad.depth/2};if(occupancy.some(o=>o.x0<footprint.x1&&o.x1>footprint.x0&&o.z0<footprint.z1&&o.z1>footprint.z0))reasons.push('declared overlapping occupancy');
  if(reasons.length)return {schema:1,admitted:false,scenario,reasons,order,paid,proposal,input,authority:'no installation or cargo authority'};
  req(paid.installedSupport.proposal===proposal.hash&&paid.order===order.signature&&paid.installedSupport.contact.unsupported===0&&close(paid.installedSupport.level,proposal.geometry.level)&&paid.lots.filter(l=>l.type!=='tool-kit').every(l=>close(l.installed,l.quantity)),'paid support/custody identity');
  const g=proposal.geometry,p=g.pad,f=process.buildProcessFixture({mode:order.profile.mode}),base=f.assembly.components.find(c=>c.type==='base').geometry;
@@ -32,6 +34,7 @@ export function compileWorkfaceHost(study,scenario){
  req(maxContact<.01&&!order.snapshot.buildings.length&&!order.snapshot.obstacles.length,'support/occupancy');
  const route=makeCargoRoute(proposal),reverse=motion.makeRoute({id:'paid-support:outbound',from:route.to,to:route.from,points:route.points.slice().reverse()}),returnRoute={...reverse,speed:route.speed,joulesPerMetre:route.joulesPerMetre,capacity:route.capacity},water=(x,z)=>order.snapshot.waterDepth(x,z),routeReceipt=inspectRoute(route,surface,water);
  req(routeReceipt.maxError<.01&&routeReceipt.maxPenetration<.02&&routeReceipt.maxWater<=.02,'actual support approach');
+ const accessWater=(x,z)=>scenario==='wet-route'&&surface(x,z).kind!=='deck'?Math.max(.08,water(x,z)):water(x,z),operationalAccess=inspectRoute(route,surface,accessWater);
  // Existing qualified front service envelope on deck, with named control
  // sockets at a compact supported stand outside the machine plinth.
  const x=f.workface.racks.feed.center[0],z=order.profile.frontZ,y=g.level,serviceRoute=motion.makeRoute({id:'paid-support:operator-approach',from:'deck east',to:'deck west',points:[[x+2.5,y,z],[x,y,z],[x-2.5,y,z]]}),station=motion.evaluateTerrainMotion({route:serviceRoute,cycle:.5,motion:'idle',elevation});
@@ -42,17 +45,17 @@ export function compileWorkfaceHost(study,scenario){
  const actor={id:'paid-support:artisan',route:serviceRoute,admittedRoute:serviceRoute.id,stationCycle:.5,station:station.root,heading:station.heading,targets,workface:f.workface.id,role:'artisan'};
  const model=process.compileProcess(f.assembly,f.plan,f.workface,{source:{...power.DEFAULT_SOURCE,capacityJ:scenario==='low-power'?35:USE_POLICY.sourceJ},feedUnits:0,feedCapacity:12,outputCapacity:9,residueCapacity:8,namespace:'paid-support:press',operatorId:actor.id,condition:{...condition.DEFAULT_CONDITION,parts:2,serviceJ:12,hostId:actor.id}});
  const revision=fp({support:proposal.hash,paid:paid.revision,fixture:f.assembly.signature,model:model.signature,route:route.id,actor:actor.id});
- return {schema:1,admitted:true,scenario,reasons:[],order,paid,proposal,fixture:f,model,actor,berth,standHalf,route,returnRoute,surface,elevation,offset,revision,recordedRevision:study.recordedRevision,placement:{base,probes,maxContact,level:g.level,route:routeReceipt,operator:serviceReceipt,load:proposal.geometry.grid.totalLoad},input,authority:'paid independent support; native single workface'};
+ return {schema:1,admitted:true,scenario,reasons:[],order,paid,proposal,fixture:f,model,actor,berth,standHalf,route,returnRoute,surface,elevation,offset,revision,recordedRevision:study.recordedRevision,placement:{base,probes,maxContact,level:g.level,route:routeReceipt,operationalAccess,operator:serviceReceipt,load:proposal.geometry.grid.totalLoad},input,authority:'paid independent support; native single workface'};
 }
 const action=(host,id,kind,at,permit)=>operator.validateOperatorAction(host.actor,{id,kind,at,actorId:host.actor.id,routeId:host.actor.admittedRoute,cycle:host.actor.stationCycle,present:true,permits:permit?[kind]:[]},host.elevation);
 function sampleProcess(h,time,s){return process.evaluateProcess(h.fixture.assembly,h.fixture.plan,h.fixture.workface,h.model,{time,commands:s.commands,external:s.external,operatorActions:s.actions,repairActions:s.repairs});}
 export function planUse(host){
  if(!host.admitted)return {host,source:USE_POLICY.feed,options:null};
- const scenario=host.scenario,source=scenario==='no-feed'?0:USE_POLICY.feed,open=scenario!=='wet-route',routeCommands=scenario==='interrupted'?[{at:0,open:true},{at:2,open:false},{at:12,open:true}]:[{at:0,open}],transport=scenario==='low-transport'?host.route.length*host.route.joulesPerMetre*.30:host.route.length*host.route.joulesPerMetre+2,outTransport=host.returnRoute.length*host.returnRoute.joulesPerMetre+2,
+ const scenario=host.scenario,source=scenario==='no-feed'?0:USE_POLICY.feed,open=host.placement.operationalAccess.maxWater<=USE_POLICY.waterLimit,routeCommands=scenario==='interrupted'?[{at:0,open:true},{at:2,open:false},{at:12,open:true}]:[{at:0,open}],transport=scenario==='low-transport'?host.route.length*host.route.joulesPerMetre*.30:host.route.length*host.route.joulesPerMetre+2,outTransport=host.returnRoute.length*host.returnRoute.joulesPerMetre+2,
  inbound=source>0&&open?{dispatchedAt:0,energyAvailableJ:transport}:null,inboundEnd=inbound?chain.travel(host.route,inbound,USE_POLICY.duration,routeCommands):null,arrival=inboundEnd?.arrival??null,items=Array.from({length:source},(_,i)=>({id:'staging:fibre:'+i,type:'fibre'}));
  const s={commands:[cmd(0,false)],external:[],actions:[],repairs:[]};if(arrival!==null){s.external.push({id:'cargo:inbound',kind:'arrival',at:arrival,items});s.commands.push(cmd(arrival,true));}
  let outgoing=null,stoppedAt=null,attemptedRepair=false;
- const allowed=t=>scenario!=='no-permit'&&scenario!=='wet-route'&&chain.routeStatus(routeCommands,t);
+ const allowed=t=>scenario!=='no-permit'&&open&&chain.routeStatus(routeCommands,t);
  // Explicit deterministic authoring schedule generated by observing native
  // safe retraction; no UI-driven action or fabricated production times.
  for(let i=0;i<=Math.round(USE_POLICY.duration/USE_POLICY.step);i++){
