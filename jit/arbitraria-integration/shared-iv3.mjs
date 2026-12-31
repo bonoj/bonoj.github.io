@@ -1,6 +1,7 @@
 // IV002: source-recovered ownership seam; only this coordinator advances time.
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {registerRegionalConstruction,regionalConstructionHost} from './regional-build-host.mjs';
 import {recoverMET,frameView} from './recovery-iv3.mjs';
 import {roleAt} from './capsule/architecture/occupation.mjs';
 import {coveredCells} from './capsule/architecture/relational-footprint.mjs';
@@ -110,7 +111,7 @@ export function createSharedSession(recovered){
  const {world,history}=recovered,physical=activeFabric(world),active=physical.filter(b=>roleAt(b,144)).map(b=>({...b,role:roleAt(b,144)})),frozen=hash({world,legacy:history.balances,resources:history.resources,depotLedger:history.depotLedger,projects:history.fabric});let mode='prefix',fixedCap=4,pendingLimits=[],replayLimits=null,replayingCmd=null,physicalEvents=[],sitePlans=new Map();
  const workerLimitFor=(frame,stock)=>{let v;if(mode==='replay')v=replayLimits.shift();else if(mode==='prefix')v=4;else if(mode==='act')v=fixedCap;else{const land=farmland(frame,world.sites,physical,{radius:36,corridors:world.infrastructure});v=allocateLabor(world.sites,population,land,active,{},1.18)[stockBindingSite].extraction;}req(Number.isSafeInteger(v)&&v>=0,'worker limit');pendingLimits.push(v);return v;};
  const stockBindingSite='site:11300',validateRebind=(frame,binding,cmd,stock)=>mode==='replay'?JSON.stringify(cmd)===JSON.stringify(replayingCmd):last().needs.reuse.chosen?.id===cmd.workshop&&last().needs.reuse.chosen?.selected.cell===cmd.cell&&binding.workshop.workface===cmd.oldCell;
- const generalHost=()=>({plan:id=>sitePlans.get(id)??null,check:()=>false}); // Actual survey has no measured bearing authority. No general installation bypass.
+ const generalHost=(physical,binding,state,limit,landscape)=>regionalConstructionHost({world,civic:last(),physical,binding,state,plans:sitePlans,limit,landscape});
  const factoryOptions={workerLimitFor,validateRebind,generalHost};let met=recoverMET(world,{factoryOptions}),book=met.book;
  let population=cp(history.population),plots=cp(history.cultivationHistory.at(-1).plots),frames=[receiptFrame(world,history,population,plots,book.frame(),book.snapshot(),144,{anchor:true,routes:checkPaidRoutes(world,graph(book.frame(),physical)),slots:null,events:[],productions:[]})],commands=[];
  const last=()=>frames.at(-1),snapshot=()=>cp(last()),frame=()=>book.frame();
@@ -133,10 +134,10 @@ export function createSharedSession(recovered){
  const out=additional(result,st);commands.push(cp(input));frames.push(out);return cp(out);
  }catch(e){if(physicalEvents.length!==held||JSON.stringify(book.snapshot())!==JSON.stringify(prior)){physicalEvents.length=held;restorePhysical();req(JSON.stringify(book.snapshot())===JSON.stringify(prior),'rollback divergence');}throw e;}
  }
- function registerDeniedPlan(p){req(p&&p.id&&!p.authorized,'observed unknown substrate only');sitePlans.set(p.id,cp(p));}
+ function registerPlan(input){const stock=book.snapshot();return registerRegionalConstruction({world,civic:last(),physical:book.frame(),binding:stock.config.binding,state:stock.state,plans:sitePlans,input});}
  function verify(){req(hash({world,legacy:history.balances,resources:history.resources,depotLedger:history.depotLedger,projects:history.fabric})===frozen,'legacy state mutated');return book.verify();}
  function observe(){const current=last(),stock=book.snapshot(),f=book.frame(),actual=current.needs,control=openNeeds(world,history,population,active,f,stock,plots,true),actualProposals=actual.needs.filter(n=>n.role!=='workshop'||!n.reuse).map(n=>proposalForNeed(world,physical,current,f,n,false)),controlProposals=control.needs.filter(n=>n.role==='workshop'&&!n.reuse).map(n=>proposalForNeed(world,physical,current,f,n,true));return {actual:actualProposals,matchedClosure:{needs:control.needs,available:control.reuse.available,proposals:controlProposals,authority:'counterfactual closure, not actual world state'},sourceUnchanged:verify()};}
- return {snapshot,frame,step,act,registerDeniedPlan,verify,observe,history:()=>cp(frames),commands:()=>cp(commands),prefix:met.source,legacy:{authority:'A007 proxy accounts, legacy reserved projects and extraction are frozen; never spent by new typed owner',balances:cp(history.balances),remaining:history.remaining,pending:physical.filter(b=>['reserved','foundation','frame','shell'].includes(b.stage)).map(b=>({id:b.id,stage:b.stage,reserved:b.reserved,spent:b.spent})),source:recovered.source}};
+ return {snapshot,frame,step,act,registerPlan,verify,observe,history:()=>cp(frames),commands:()=>cp(commands),prefix:met.source,legacy:{authority:'A007 proxy accounts, legacy reserved projects and extraction are frozen; never spent by new typed owner',balances:cp(history.balances),remaining:history.remaining,pending:physical.filter(b=>['reserved','foundation','frame','shell'].includes(b.stage)).map(b=>({id:b.id,stage:b.stage,reserved:b.reserved,spent:b.spent})),source:recovered.source}};
 }
 
 export function resumeSharedSession(recovered,commands){const session=createSharedSession(recovered);for(const c of commands)c.kind==='typed'?session.act(c):session.step(c);return session;}
