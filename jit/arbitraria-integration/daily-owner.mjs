@@ -1,0 +1,50 @@
+import {createRegionLandscape} from './capsule/environment/region-genesis-site.mjs';
+import {intervalWeather} from './capsule/metabolism/season.mjs';
+import {advanceDailyCivic} from './daily-civic.mjs';
+const req=(v,m)=>{if(!v)throw Error(m)},cp=x=>JSON.parse(JSON.stringify(x)),sum=q=>q.reduce((a,b)=>a+b,0),sha=async x=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',typeof x==='string'?new TextEncoder().encode(x):x)),v=>v.toString(16).padStart(2,'0')).join(''),digest=x=>sha(JSON.stringify(x));
+export {digest};
+function quantized(depth){return depth.map(x=>Math.round(x*10000)/10000);}
+function waterReceipt(frame){const w=frame.land.water;return {input:w.input,exported:w.exported,evaporated:w.evaporated,storage:w.storage,residual:w.input-w.exported-w.evaporated-w.storage};}
+function ecologyReceipt(frame){return {poolError:frame.poolError,environmentEquivalent:frame.environmentEquivalent,exportedEquivalent:frame.exportedEquivalent,initialEquivalent:frame.initialEquivalent,guilds:frame.guilds};}
+function checkLane(anchor,physical,plots){
+ const {water:w,geology:g}=physical.land,n=g.entities.region.data.size,sp=g.entities.region.data.spacing,half=(n-1)*sp/2,H=g.entities.region.data.heights;
+ const blocked=[];const dry=i=>!w.ocean[i]&&w.depth[i]<=.1;
+ for(const l of anchor.lanes)for(const i of l.cells)if(!dry(i))blocked.push({cell:i,reason:'wet route',depth:w.depth[i]});
+ const farm=plots.map(p=>({cell:p.cell,x:p.cell%n*sp-half,z:Math.floor(p.cell/n)*sp-half,r:sp*.46*Math.sqrt(Math.max(0,Math.min(1,p.coverage)))}));
+ // Revalidate exact approved microlane against actual new five-row cultivated surface.
+ for(const l of anchor.lanes)for(let i=1;i<l.route.points.length;i++){const a=l.route.points[i-1],b=l.route.points[i],steps=Math.ceil(Math.hypot(b[0]-a[0],b[2]-a[2])/.1);for(let j=0;j<=steps;j++){const x=a[0]+(b[0]-a[0])*j/steps,z=a[2]+(b[2]-a[2])*j/steps;const hit=farm.find(p=>Math.abs(x-p.x)<p.r+.13&&Array.from({length:5},(_,k)=>p.z-p.r+2*p.r*(k+1)/6).some(zz=>Math.abs(z-zz)<.13));if(hit&&!blocked.some(q=>q.cell===hit.cell&&q.reason==='cultivated row'))blocked.push({cell:hit.cell,reason:'cultivated row'});}}
+ const face=anchor.placement.cell,origin=anchor.placement.originCell,workface=dry(face)&&dry(origin);
+ return {open:blocked.length===0&&workface,workface,blocked,originDepth:w.depth[origin],stationDepth:w.depth[face]};
+}
+export async function createDailyOwner(recipe,anchor,{wetControl=false}={}){
+ req(recipe.anchorRevision===anchor.revision&&recipe.environmentDigest===anchor.environmentDigest&&recipe.terrainEpoch===0,'exact owner anchor');
+ const {landscape}=createRegionLandscape(recipe.seed,{size:127,coupledMaterials:true});
+ let f=landscape.snapshot(),n=f.day;
+ req(JSON.stringify(f.history)===JSON.stringify(recipe.weatherHistory.slice(0,n)),'genesis weather prefix');
+ function harvestAtDay(){for(const e of recipe.exports.filter(x=>x.day===n)){const plan=landscape.planHarvest({id:e.id,cell:e.cell,quantity:e.quantity});req(JSON.stringify(e)===JSON.stringify(plan),'native historical harvest plan identity');landscape.commitHarvest(plan);}}
+ harvestAtDay();while(n<recipe.day){landscape.step(recipe.weatherHistory[n]);n++;harvestAtDay();}
+ f=landscape.snapshot();req(await digest(f)===recipe.environmentDigest,'exact environment owner reconstruction');
+ const reserved=[anchor.operator.slot,...anchor.lanes.map((_,i)=>anchor.availableSlots[i+1])];
+ req(reserved.every(id=>recipe.slots[anchor.binding.site].some(s=>s.id===id&&s.kind==='available-industry')),'actual stable worker reservations');
+ let population=cp(recipe.population),environmentDigest=recipe.environmentDigest,day=recipe.day,interval=recipe.interval,tick=recipe.tick,priorRevision=recipe.anchorRevision;
+ const history=[],checkpoint=()=>cp({day,interval,tick,population,environmentDigest,priorRevision,history,reserved});
+ async function advance(){const weather=intervalWeather(recipe.calendar,interval+1);
+ // Optional matched control uses the already declared wet forcing instead of summer.
+ // It is a new explicit counterfactual, never a recorded weather or arbitrary route closure.
+ if(wetControl){weather.phase='matched-native-wet-control';weather.forcing=cp(recipe.calendar.segments[0].forcing);}
+ const before=f;const next=landscape.step(weather.forcing);
+ req(next.day===day+1&&next.land.geology.entities.region.data.epoch===recipe.terrainEpoch,'daily owner terrain identity');
+ req(next.land.geology.entities.region.data.heights.every((x,i)=>x===before.land.geology.entities.region.data.heights[i]),'ambient daily horizon must not regenerate terrain');
+ const w=waterReceipt(next),e=ecologyReceipt(next);
+ req(Math.abs(w.residual)<=1e-8*Math.max(1,w.input)&&Math.abs(e.poolError)<1e-8&&next.exportedEquivalent===before.exportedEquivalent,'native water/ecological custody balance');
+ const civic=advanceDailyCivic(recipe.world,recipe.active,recipe.physical,population,next,anchor.binding.site,reserved,tick+1);
+ const delta={production:0,consumption:0,imports:0,exports:0,births:0,deaths:0,food:0,population:0};
+ for(const [id,p]of Object.entries(civic.population)){const q=population[id];for(const [field,key]of [['produced','production'],['consumed','consumption'],['imports','imports'],['exports','exports'],['births','births'],['deaths','deaths'],['food','food'],['population','population']])delta[key]+=p[field]-q[field];}
+ req(delta.food===delta.production-delta.consumption+delta.imports-delta.exports&&delta.imports===delta.exports&&delta.population===delta.births-delta.deaths,'regional balance');
+ const env=await digest(next),depth=quantized(next.land.water.depth),depthDigest=await digest(depth);
+ const report={schema:1,day:day+1,tick:tick+1,interval:interval+1,priorRevision,priorEnvironmentDigest:environmentDigest,environmentDigest:env,weather,water:w,ecology:e,delta,food:sum(Object.values(civic.population).map(x=>x.food)),population:sum(Object.values(civic.population).map(x=>x.population)),populationBySite:civic.population,plots:civic.plots.map(p=>[p.cell,p.coverage]),slots:civic.slots,route:checkLane(anchor,next,civic.plots),regionalRoutes:{open:civic.routes.filter(x=>x.status==='open').length,total:civic.routes.length,foodRoutes:civic.foodRoutes},reserved,depthDigest,foodAuthority:civic.foodAuthority,authority:'native living landscape and original regional economy advanced once; local typed custody remains in temporal owner'};
+ const revision=await digest(report);const packet={...report,revision,depth};
+ day++;interval++;tick++;f=next;population=civic.population;environmentDigest=env;priorRevision=revision;history.push({day,revision,environmentDigest:env});
+ return packet;}
+ return {advance,checkpoint,initial:{day,environmentDigest,water:waterReceipt(f),ecology:ecologyReceipt(f),population:cp(population),reserved}};
+}
