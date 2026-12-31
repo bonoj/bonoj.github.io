@@ -14,7 +14,12 @@ export function createPhysicalTilth(T,{source,mesh,field,size,spacing,divisions=
  function locate(x,z){let u=clamp((x+half)/step,0,side-1e-8),v=clamp((z+half)/step,0,side-1e-8),i=Math.floor(u),j=Math.floor(v);return {i,j,u:u-i,v:v-j};}
  function interp(i,j,u,v,k){let a=j*n+i,b=a+n,c=b+1,d=a+1,attr=source.attributes[k],out=[0,0,0];let ids,weights;if(u+v<=1){ids=[a,b,d];weights=[1-u-v,v,u];}else{ids=[b,c,d];weights=[1-u,u+v-1,1-v];}for(let l=0;l<3;l++){out[0]+=attr.getX(ids[l])*weights[l];out[1]+=attr.getY(ids[l])*weights[l];out[2]+=attr.getZ(ids[l])*weights[l];}return out;}
  function base(x,z,k='position'){const {i,j,u,v}=locate(x,z);return interp(i,j,u,v,k);}
- function relief(x,z){const p=base(x,z),env=base(x,z,'terrainEnv'),edge=smooth(.10,.65,-field.sample(x,z)),dry=1-smooth(.025,.13,env[2]),slope=1-smooth(.20,.72,env[1]);const phase=(.89*x+.46*z+.58*p[1]+.11*Math.sin(z*.57)+.07*Math.sin(x*.72))/1.02;
+ function relief(x,z){const fieldD=field.sample(x,z);if(fieldD>=-.10)return 0;
+  const loc=locate(x,z);if(!selected.has(index(loc.i,loc.j)))return 0;
+  // A refinement may meet unrefined source triangles at a cropped support edge.
+  // Force the shared edge onto the exact source plane, including diagonal corners.
+  let seam=1;for(let dj=-1;dj<=1;dj++)for(let di=-1;di<=1;di++){let i=loc.i+di,j=loc.j+dj;if(i>=0&&j>=0&&i<side&&j<side&&selected.has(index(i,j)))continue;const dx=Math.max(world(i)-x,0,x-world(i+1)),dz=Math.max(world(j)-z,0,z-world(j+1));seam=Math.min(seam,smooth(0,.55,Math.hypot(dx,dz)));}if(seam<1e-10)return 0;
+  const p=base(x,z),env=base(x,z,'terrainEnv'),edge=smooth(.10,.65,-fieldD)*seam,dry=1-smooth(.025,.13,env[2]),slope=1-smooth(.20,.72,env[1]);const phase=(.89*x+.46*z+.58*p[1]+.11*Math.sin(z*.57)+.07*Math.sin(x*.72))/1.02;
   // Shallow contour-biased tillage marks, not seeded crop rows. No bulk soil moved.
   return edge*dry*slope*(.050*Math.cos(phase*Math.PI*2)+.009*Math.sin(x*11.7+z*9.3)*Math.sin(z*15.3-x*4.1));}
  function yAtVertex(i,j,u,v){const x=world(i+u),z=world(j+v);return interp(i,j,u,v,'position')[1]+relief(x,z);}
