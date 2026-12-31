@@ -1,0 +1,1778 @@
+{
+  "schema": 1,
+  "id": "L01B",
+  "status": "qualified-await-live",
+  "source": "effbe08687f26b111b05659c00a1298f3c6c042d",
+  "candidate": "132dae461c29f2d1b9b18bebed946de6baa6ef8d",
+  "anchorRun": 52943273690,
+  "terrainRun": 52944063703,
+  "firstNative": 52943634636,
+  "fullInitial": 52943897071,
+  "failedCrossEngine": 52943897140,
+  "exactTerrainNative": 52944171231,
+  "exactTerrainBrowser": 52944171075,
+  "visualStableBrowser": 52944661923,
+  "native": {
+    "target": 97200,
+    "sha": "0e483f6110c9625f232a183ec7f13aecc50067c1c3ad360ca4a8552a1bc2e4c0",
+    "events": 124,
+    "day": 81,
+    "counts": {
+      "rawAtMill": 0,
+      "transit": 0,
+      "buffer": 0,
+      "active": 0,
+      "timber": 51,
+      "residue": 20,
+      "installed": 9,
+      "harvested": 80
+    },
+    "actor": [
+      {
+        "id": "site:11300:slot:021",
+        "route": {
+          "id": "iv5:saw:operator:9dd127db",
+          "from": "service stance",
+          "to": "service stance",
+          "points": [
+            [
+              227.344,
+              14.682587885641272,
+              67.70240000000001
+            ],
+            [
+              227.524,
+              14.691996669320135,
+              67.70240000000001
+            ]
+          ]
+        },
+        "cycle": 0.5,
+        "blend": 0,
+        "phase": "idle",
+        "since": 36373,
+        "end": 36373,
+        "attached": false
+      },
+      {
+        "id": "site:11300:slot:022",
+        "route": {
+          "id": "l01:qualified-continuous-footpath",
+          "from": 10788,
+          "to": 10280,
+          "points": [
+            [
+              226,
+              14.117679397391756,
+              82
+            ],
+            [
+              226,
+              14.47815802964789,
+              70.8
+            ],
+            [
+              227.2,
+              14.591633590236752,
+              69.6
+            ]
+          ]
+        },
+        "cycle": 0,
+        "blend": 0,
+        "phase": "idle",
+        "since": 37640,
+        "end": 37640,
+        "attached": false,
+        "ticket": null
+      }
+    ],
+    "finished": true,
+    "daily": {
+      "day": 81,
+      "revision": "51f5d53c7807133f69414103b601a7a831547d0cbefad93d87900e2d92aded38",
+      "environmentDigest": "816e31e4114addd5ad51de8e5e3695ebd138c82237d485acb93e291b740d5bc3",
+      "route": {
+        "open": true,
+        "workface": true,
+        "blocked": [],
+        "originDepth": 0,
+        "stationDepth": 0
+      },
+      "history": [
+        {
+          "day": 79,
+          "revision": "c9a3124fd13092da164de2c3fbab79c593409b23942a1edd7d517a4440bf2762",
+          "environmentDigest": "e5c1b4ce20a8afb5f06fa2b5f3899fca4255cc81a83048d558dc2ab4082c690d",
+          "delta": {
+            "production": 196,
+            "consumption": 187,
+            "imports": 0,
+            "exports": 0,
+            "births": 0,
+            "deaths": 0,
+            "food": 9,
+            "population": 0
+          },
+          "route": {
+            "open": true,
+            "workface": true,
+            "blocked": [],
+            "originDepth": 0.00047701239753563177,
+            "stationDepth": 0
+          }
+        },
+        {
+          "day": 80,
+          "revision": "0c0d2b56a0323fb9b8be3a86ecdbe389b8ebe9b8b7a01280ae37584626062952",
+          "environmentDigest": "2970e5ecc0c396783215fc514dc53021cd31a5d885e0a2f35dad51d53fe83dc8",
+          "delta": {
+            "production": 193,
+            "consumption": 187,
+            "imports": 0,
+            "exports": 0,
+            "births": 0,
+            "deaths": 0,
+            "food": 6,
+            "population": 0
+          },
+          "route": {
+            "open": true,
+            "workface": true,
+            "blocked": [],
+            "originDepth": 0,
+            "stationDepth": 0
+          }
+        },
+        {
+          "day": 81,
+          "revision": "51f5d53c7807133f69414103b601a7a831547d0cbefad93d87900e2d92aded38",
+          "environmentDigest": "816e31e4114addd5ad51de8e5e3695ebd138c82237d485acb93e291b740d5bc3",
+          "delta": {
+            "production": 193,
+            "consumption": 187,
+            "imports": 0,
+            "exports": 0,
+            "births": 5,
+            "deaths": 0,
+            "food": 6,
+            "population": 5
+          },
+          "route": {
+            "open": true,
+            "workface": true,
+            "blocked": [],
+            "originDepth": 0,
+            "stationDepth": 0
+          }
+        }
+      ]
+    },
+    "owner": [
+      {
+        "day": 79,
+        "revision": "c9a3124fd13092da164de2c3fbab79c593409b23942a1edd7d517a4440bf2762",
+        "environmentDigest": "e5c1b4ce20a8afb5f06fa2b5f3899fca4255cc81a83048d558dc2ab4082c690d"
+      },
+      {
+        "day": 80,
+        "revision": "0c0d2b56a0323fb9b8be3a86ecdbe389b8ebe9b8b7a01280ae37584626062952",
+        "environmentDigest": "2970e5ecc0c396783215fc514dc53021cd31a5d885e0a2f35dad51d53fe83dc8"
+      },
+      {
+        "day": 81,
+        "revision": "51f5d53c7807133f69414103b601a7a831547d0cbefad93d87900e2d92aded38",
+        "environmentDigest": "816e31e4114addd5ad51de8e5e3695ebd138c82237d485acb93e291b740d5bc3"
+      },
+      {
+        "day": 82,
+        "revision": "13daeac720bf66c3f2389d2b6529aa7d96f8e3d1374f6a790120bc3132a6a91f",
+        "environmentDigest": "37471bae4ba4c1bb2e7d6ecb5adfff5be90bbc33ff88b3ec4ffce071b4fee67a"
+      },
+      {
+        "day": 83,
+        "revision": "0d7533fa45e0870c0cc221d29147708d03751d3d264f3e8d713fa733ebf222cb",
+        "environmentDigest": "6b2acd4df76d447e359762618a23bbbb2afa6f596b57262bb8b01cb97872b1d4"
+      },
+      {
+        "day": 84,
+        "revision": "b64c6370195f6a5b8b01becd02fb6ada76274d0d1b0fbaa63cbf25926e0688e4",
+        "environmentDigest": "67a786cf03d7b825c56abd33c68d227bca0a80d8ea08b6c9910bc4870f0b6e3c"
+      },
+      {
+        "day": 85,
+        "revision": "8aac76a0bf66c6101c4b1bcc0832e1049a3c3b2a35bb06657e0d76ea6562617b",
+        "environmentDigest": "06a1ea399626a5d012a1797ac0c5058b30550248c5ef5a6ace39f23a2193b7b8"
+      },
+      {
+        "day": 86,
+        "revision": "ebcf4e03f8f2a56d1de879dc7775685fddb92c48f3b24ddb225a296a5572bf45",
+        "environmentDigest": "263944e9c65ed6a1d1f4ecb2c3db34be8b7a49e21eecaa157a82c3f1e43effc3"
+      },
+      {
+        "day": 87,
+        "revision": "52fb61e598f8b046914912e73433c0fb67783b734610caa8fe66f2003d1b4d80",
+        "environmentDigest": "680e2ca708207a6f1c3af0cf90fa89b994b5fcef5641b66dd05b492161457213"
+      },
+      {
+        "day": 88,
+        "revision": "58390a2adef54167e04990377e85e6a8f7897bc51163b13a5ce34bc04758ec84",
+        "environmentDigest": "bfdbe5487ba81741aaf74ff384472c6ad6133fea791d2ce9e854753c5c305f9a"
+      },
+      {
+        "day": 89,
+        "revision": "3a3a349bc980378ae8ea505d42cef86bac5737678b000f526858cbb768542f15",
+        "environmentDigest": "4a5a41113b6f43cbd4fc9a513c29c4d55e5bd2a889436f854910870f33cf55e2"
+      },
+      {
+        "day": 90,
+        "revision": "c5547e4211f5667a0defacbc57ddc8765c9e4871ab2b9582b6acaeb87632fc05",
+        "environmentDigest": "93b373ced812533574cab100708c630bb659b4d2108bd78f4e73f773442e2ebe"
+      },
+      {
+        "day": 91,
+        "revision": "2ba21065e8b872933e0591d935b2e12c7735ec1576f3f01f9e0ef7d0c787f384",
+        "environmentDigest": "39a1e52f40c3d05ebf92430bd2972611188bf73773bdec1baadd98e835b7508c"
+      },
+      {
+        "day": 92,
+        "revision": "2a200aba3d144f9e86c9c2a53a24a0f48705211b8b33e164ee90791f8ecd6397",
+        "environmentDigest": "1bc520f29ba0a8b10c1ac6cc4dd7fe124028574d991d31dc2d1e63673f319e3f"
+      },
+      {
+        "day": 93,
+        "revision": "5caa9951491b6037707ae9c1ee4f99b2c220298b0e2eebe9749d92a02a61dd5c",
+        "environmentDigest": "3f3aa6bf44f516ecbd322164d85a07c128710654c0a3f96fa046b9c1d28348cf"
+      },
+      {
+        "day": 94,
+        "revision": "7ca41e76e14a43c20533e9a697263282bb84d831da2bfb689612ce649526e231",
+        "environmentDigest": "3816868557486ecc328d0f05fd41d31f717e3b41817bf47f25a7844fbc0d4cd3"
+      },
+      {
+        "day": 95,
+        "revision": "7d314cb4c2c07a5b5d3c83e5e978d321a0777d2143439f1be3c717bebea66ebf",
+        "environmentDigest": "b1d8854fa788d5dd53d2446a7cb07a07bf4b4b50e410ff9bb1f50457537e0d8b"
+      },
+      {
+        "day": 96,
+        "revision": "5ac893aaf64acbe141deb3cbd7a97edce677fd8dd1c9c5cfc7efe857d52250d6",
+        "environmentDigest": "37cb1a85a60ed03b5fcd35675e3ac92b3ee9ee6171612342cb08906c39cc60a6"
+      },
+      {
+        "day": 97,
+        "revision": "443ca4e1beaeae6a374d99ae669bbfd647d873391e06d594b2659f228660b30f",
+        "environmentDigest": "815035113861b86c17ff44dcdad3d30b700f7828eea562d810a29664cae79e4d"
+      },
+      {
+        "day": 98,
+        "revision": "43a5248bba4a185f18ba4d7fd3521e4719717966d1dae89e9afb575b814b9412",
+        "environmentDigest": "6bcfbcabef90b777744673cef668e5c8e431ae2f1869f857cfeab2eacd545d11"
+      },
+      {
+        "day": 99,
+        "revision": "e56e460674bf857248878da68dd47f5282e365601ce8907bfcfaff99fcbca6bf",
+        "environmentDigest": "1387d493c78266b8a0efd080b6c25964e614b8bb5ae29adc423bcf7310877a6c"
+      },
+      {
+        "day": 100,
+        "revision": "b3ce407fae38dfaeb04dbf33fbc639cefa18481f3d101553fbe950b7feb4ac36",
+        "environmentDigest": "8b0cabb3191343a380af79ed8ca1833bef9b2ae04f6719dbd12aa4fd721cf320"
+      },
+      {
+        "day": 101,
+        "revision": "c5af0e0231f92587801e4c24254f1c9e9a4d0d99b3eaa54a48894cc5145ca282",
+        "environmentDigest": "1a3d0be37dab70259865093945db39a7c13e4f2b2f1a6ea2e05e186a01dec51f"
+      },
+      {
+        "day": 102,
+        "revision": "482a0fda59cc9f1aa61f37fae37b83624e29e1255bbf832f56b352589e2ac754",
+        "environmentDigest": "e83c0be9771af956ecf483c12cf4d33b79eeadd5690132bfc9363aa469ee5a16"
+      },
+      {
+        "day": 103,
+        "revision": "4a989e9922611dc3b74b55a142bb17be0ca1d544e70734b80ea4ea3b4240c9aa",
+        "environmentDigest": "7b0611b2f79c970934ed91fc389a72f24a128c2d3f99c0e6c86b31f44a87dac0"
+      },
+      {
+        "day": 104,
+        "revision": "e5b21738506e7f18d4c933f3e551bac830d88a9a5ea217d6e48d1d38c60008ec",
+        "environmentDigest": "fc380539a95d46c36061b0bf364173aed44c47a368baffe38c7e7d95da7328f5"
+      },
+      {
+        "day": 105,
+        "revision": "a90be7792c0b706601c8d40516d0baf05a61922a38346b3c414c1edec25b0d3f",
+        "environmentDigest": "b4c26ae833b8505316696b47f3e06fb0ddd27468e905f4a35f2a4df996ce337d"
+      },
+      {
+        "day": 106,
+        "revision": "d955c4b7473e69bb2167e826c07e0e68e2ab58dd6b4efb4b977aad28fa3c14dc",
+        "environmentDigest": "13593d91f93b6b658c242de211be6d60a00b1414a1059f8ebdcfc9665123f199"
+      },
+      {
+        "day": 107,
+        "revision": "ba60e4ab5036c8380f9ef3cebd510f3d423d2df89a593896be54d909f5c4cccd",
+        "environmentDigest": "61255d1b5193dac7449298d0a8479a886f54f6b0420d0de0c73876638a30ce91"
+      },
+      {
+        "day": 108,
+        "revision": "207c4628b7c8c44359f8823d037668cd88f042b4cd94d029da892ce4ab2fe94f",
+        "environmentDigest": "5116c7470921e1429f14609235d79a45babad43165749ae325b8915bef78e5e5"
+      },
+      {
+        "day": 109,
+        "revision": "7e9d85674521f8df151ba58bd93de3aae752d096e673ce01cff19addea65dda2",
+        "environmentDigest": "baa9a0d2427c703d36a35ea83d2d868dc6517c31f16dd1cac6ace6dcbefafc1d"
+      },
+      {
+        "day": 110,
+        "revision": "3c2110d4fce4111169b99a13ce71ad56e7c722391a92cc66ab7938e823d6b0f3",
+        "environmentDigest": "a8912ff22100b6e861b7c7be0beae36b65f81536043d4646f7396e649c9b0501"
+      },
+      {
+        "day": 111,
+        "revision": "53846950040d8fcaa6a0485e7010a87f0838d4ee6f0ec57f235b7f67dba83bf8",
+        "environmentDigest": "a10fe8221c6c757e0f66bb8c99651b3fc296e208e48a2f5f055d9a1e9e355322"
+      },
+      {
+        "day": 112,
+        "revision": "14feae162409e2d457217c8c7c22c184238b13ef5cee8f1add3270f827feb91e",
+        "environmentDigest": "62a9ee6aa6927cbd12e2d0d7a5fae8f50da57ef2450ccdb4a42347a647cfd1db"
+      },
+      {
+        "day": 113,
+        "revision": "a670aa4d353dcdb2b5357b2c8c3ebc45b0b320944246d230304d6923dc9ea359",
+        "environmentDigest": "023677a42fe70ddb3ca9b6edb98a46c4a9ef9e935d4fde68b8b842ab4d6d8144"
+      },
+      {
+        "day": 114,
+        "revision": "2d93e93687a033362d115111ecd944093a7339ad1dc289fe413ee874bcd8c7a8",
+        "environmentDigest": "4a76986245c7a69a4202b6752f942e5101a2586ebafce7dcbe28fd777bac596c"
+      },
+      {
+        "day": 115,
+        "revision": "b99d00a8ad5f918d2a7afe37ee8ebef81cc94ad478b740ccaf4763fd4ccf89a6",
+        "environmentDigest": "07c908cbae764d29aaf9995ae552e3c9d6aa10e9703a78245e4ac70b77752c6c"
+      },
+      {
+        "day": 116,
+        "revision": "8e203d14794d648dd725bab5781fdc9bcc302918ec91e4ed3aa783a8416dbdb8",
+        "environmentDigest": "9fe34619193bc04878d8fc2f5cca6359f7ac801ac19c8aceb78eaccf0d16ca59"
+      },
+      {
+        "day": 117,
+        "revision": "71ea1ce5fdd5b9d7f48bfc5e0acacca33cf53098d852ec3a87baef5fe30737e2",
+        "environmentDigest": "fa0a9738a8dcb485084db3992cd1e287d108037822b384779258f7ca2eef11b5"
+      },
+      {
+        "day": 118,
+        "revision": "8b6ff921aa9d66743d1aed5035cae9b1bd50d6ca3d21b0bdf1256f655ffe74b0",
+        "environmentDigest": "3a6334e8ef64adc43bbf6fdebf84a24f6bb18ded6421ea26c4261853dd11f382"
+      },
+      {
+        "day": 119,
+        "revision": "b100a011194d113e9eb7ece2fae6a12bd6226530bbf4f447cc22ae7f223d83e7",
+        "environmentDigest": "760fa47785b951911e68a117a6c2c0f51d7b9eb668c1be276535e9cf29d561d6"
+      },
+      {
+        "day": 120,
+        "revision": "d28a03a1315416cb84cc3fa7564afc512934a7a92ee938cf981a82e62aa525bc",
+        "environmentDigest": "6b0ce013f8b56d53a93e045462f4a78f17b96bbab203c2fdc34b3b590dc039b7"
+      },
+      {
+        "day": 121,
+        "revision": "d7d6ec577739665ac7ad790b0938701e4acd722b5b8d71bdde6faf717d98b4b3",
+        "environmentDigest": "d3869edd0fe58106bd64f57e382ef6473c49b3f402d4e6ac3fa0a55d0f346e9f"
+      },
+      {
+        "day": 122,
+        "revision": "67e429562d6f99f25b093181926b2becf87785d7087d66c6516b2eb071b98f92",
+        "environmentDigest": "cc5ec7e8d643a4445f80afb423f4ac93e29c47ce220b035e6303d57745eb8ecd"
+      },
+      {
+        "day": 123,
+        "revision": "0efe3651e70dca2e44b92a8712a5819aab7a1ef79457225e6dd46da59c123639",
+        "environmentDigest": "7e54ad2cb23b704406b744e43ebff695ee8561ab2a802e9a47ec4dfab7b2a8f2"
+      },
+      {
+        "day": 124,
+        "revision": "74cf74b6ee701a4b861abfe82c348f00ee5c89f1f2ed94e6312996c3b39b3e00",
+        "environmentDigest": "d982a19cd5163f74ebe9909bb2fc8be683b2c68e20a56cebed14b4ef8ce47854"
+      },
+      {
+        "day": 125,
+        "revision": "d65040a226ccd4621579b2589f477cec061b4321c2e6dcf3607662ad143bab69",
+        "environmentDigest": "96c31b08d1f3fefc9fe21ba8687b0e7ef70d07c3aa159c7cceb8ae3622b15dea"
+      },
+      {
+        "day": 126,
+        "revision": "9bf67180152e14b8eccf1bc786de5456e996d935f49dd6f4614b6e06b7af855a",
+        "environmentDigest": "196fda822e29efa7acd8688549e9f66915428e2aa52a7571f2eb778f914fbbf5"
+      },
+      {
+        "day": 127,
+        "revision": "1fb9909ac9ca998eccddd9470001b23b59f08a9fa153500a5b9fc027f7388aa6",
+        "environmentDigest": "cd8a598f17b2c3b7deb6b2c075b7acef3e19f4e9ab12b601361bee20282bbeb6"
+      },
+      {
+        "day": 128,
+        "revision": "c293640c2fbb44c39404b98d8e451cdebb83d72d9f64750d666ad12af93847ee",
+        "environmentDigest": "d75e58ee765411022f71b4686cf7fad48babc4e2eaf8f4a0617b98c5cffaf028"
+      },
+      {
+        "day": 129,
+        "revision": "e8029c2e76f7e6559185cdab03943ec52dfdf6910d8453a93854103b01eed068",
+        "environmentDigest": "e7e08a1c90c921d40ac09dafee701a64f4d16877ed7bf9692ad424b4fd3274cd"
+      },
+      {
+        "day": 130,
+        "revision": "884ff794ac87eadd7090b05ae0bb7a93aa06c7979c52f6cd58d09a513e234ce8",
+        "environmentDigest": "0297d121b2bc1ba35c3c211f54fb58507eb4fcea01a4200ddf19fba20a565576"
+      },
+      {
+        "day": 131,
+        "revision": "d42e48f5da370f1deb1af4a05e335d8ad33b17aa138146a3b19c986d38b1de47",
+        "environmentDigest": "dcbaa150953071f454aa2f5e4e1e214325ab33765a1560b2b71fbf91ba6c13df"
+      },
+      {
+        "day": 132,
+        "revision": "e3a84f4ac6071465bcc916dd14afecfb31ba998e2c5f1ea8b8a6219cd3785907",
+        "environmentDigest": "96d7a1f9a84ce74eacd54be16bad0cd2aa8ba3c49ec53291df2bef5778d85064"
+      }
+    ]
+  },
+  "full": {
+    "day": 132,
+    "events": 225,
+    "counts": {
+      "rawAtMill": 0,
+      "transit": 0,
+      "buffer": 0,
+      "active": 0,
+      "timber": 51,
+      "residue": 20,
+      "installed": 9,
+      "harvested": 80
+    },
+    "weather": {
+      "phase": "iv005-summer-final",
+      "offset": 18,
+      "forcing": {
+        "rain": 0.004,
+        "evap": 0.016,
+        "temperature": 20,
+        "light": 0.88,
+        "disturbance": 0
+      }
+    },
+    "regionalRoutes": {
+      "open": 9,
+      "total": 9,
+      "foodRoutes": []
+    },
+    "population": 259,
+    "food": 505,
+    "finalSHA": "5f1750d56194831f92f987cad511b874ee9a71ad2e6793f3d1fb393da7571b98"
+  },
+  "control": {
+    "blocked": 9,
+    "held": 9,
+    "continuous": 10,
+    "counts": {
+      "rawAtMill": 24,
+      "transit": 4,
+      "buffer": 0,
+      "active": 0,
+      "timber": 30,
+      "residue": 13,
+      "installed": 9,
+      "harvested": 80
+    },
+    "phase": "blocked",
+    "daily": [
+      {
+        "day": 79,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.01666350681869393,
+          "stationDepth": 0.014690739271157431
+        }
+      },
+      {
+        "day": 80,
+        "route": {
+          "open": true,
+          "workface": true,
+          "blocked": [],
+          "originDepth": 0.019406117041922993,
+          "stationDepth": 0.01785505485809753
+        }
+      },
+      {
+        "day": 81,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.02234114869319606,
+          "stationDepth": 0.021000271349191132
+        }
+      },
+      {
+        "day": 82,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.025528559510299892,
+          "stationDepth": 0.02416753530610894
+        }
+      },
+      {
+        "day": 83,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.028985258720445294,
+          "stationDepth": 0.02738832418431865
+        }
+      },
+      {
+        "day": 84,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.0327103402066638,
+          "stationDepth": 0.030684345013022807
+        }
+      },
+      {
+        "day": 85,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.03669143563057001,
+          "stationDepth": 0.034067849001311205
+        }
+      },
+      {
+        "day": 86,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.04090395423479268,
+          "stationDepth": 0.03754196471526767
+        }
+      },
+      {
+        "day": 87,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.04535843400929568,
+          "stationDepth": 0.041101258403445064
+        }
+      },
+      {
+        "day": 88,
+        "route": {
+          "open": false,
+          "workface": true,
+          "blocked": [
+            {
+              "cell": 10407,
+              "reason": "cultivated row"
+            }
+          ],
+          "originDepth": 0.050237042443087174,
+          "stationDepth": 0.04473271878248498
+        }
+      }
+    ]
+  },
+  "browser": {
+    "exactSHA": "bf809a709f8cf5e0ce30689f7625e16462dd9288ad186388c9c3569317d00861",
+    "target": 102653,
+    "day": 81,
+    "counts": {
+      "rawAtMill": 0,
+      "transit": 0,
+      "buffer": 0,
+      "active": 0,
+      "timber": 51,
+      "residue": 20,
+      "installed": 9,
+      "harvested": 80
+    },
+    "maxCarrierSpeed": 1.2497653833769686,
+    "samples": 40,
+    "changes": 1,
+    "environment": {
+      "tick": 183,
+      "revision": "51f5d53c7807133f69414103b601a7a831547d0cbefad93d87900e2d92aded38",
+      "environmentDigest": "816e31e4114addd5ad51de8e5e3695ebd138c82237d485acb93e291b740d5bc3",
+      "depthDigest": "7e84a1292663265f587749bc69514e4b79cad80e048a90119f9cec8fc875efae",
+      "farms": 510,
+      "locality": {
+        "sourceNodes": 1708,
+        "renderVertices": 15625,
+        "renderTriangles": 30752,
+        "dirtyChunks": 94,
+        "totalChunks": 169,
+        "dirtyCells": 8476,
+        "totalCells": 15376,
+        "evaluatedVertices": 8877,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 5072,
+        "waterPositionVertices": 32640,
+        "waterNormalVertices": 32640,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 4,
+        "setupMs": 14.900000000023283,
+        "updateMs": 31.29999999998836,
+        "worldObjectsPreserved": true,
+        "groundGeometryPreserved": true,
+        "waterGeometryPreserved": true,
+        "fullBuilds": 0
+      },
+      "plantVisibilityChanged": 0,
+      "plantVisibilityPreserved": true,
+      "sourceUnchanged": true,
+      "authority": "current native accepted cultivation and quantized water; original vegetation and architecture reference"
+    },
+    "daily": {
+      "day": 81,
+      "revision": "51f5d53c7807133f69414103b601a7a831547d0cbefad93d87900e2d92aded38",
+      "environmentDigest": "816e31e4114addd5ad51de8e5e3695ebd138c82237d485acb93e291b740d5bc3",
+      "route": {
+        "open": true,
+        "workface": true,
+        "blocked": [],
+        "originDepth": 0,
+        "stationDepth": 0
+      },
+      "history": [
+        {
+          "day": 79,
+          "revision": "c9a3124fd13092da164de2c3fbab79c593409b23942a1edd7d517a4440bf2762",
+          "environmentDigest": "e5c1b4ce20a8afb5f06fa2b5f3899fca4255cc81a83048d558dc2ab4082c690d",
+          "delta": {
+            "production": 196,
+            "consumption": 187,
+            "imports": 0,
+            "exports": 0,
+            "births": 0,
+            "deaths": 0,
+            "food": 9,
+            "population": 0
+          },
+          "route": {
+            "open": true,
+            "workface": true,
+            "blocked": [],
+            "originDepth": 0.00047701239753563177,
+            "stationDepth": 0
+          }
+        },
+        {
+          "day": 80,
+          "revision": "0c0d2b56a0323fb9b8be3a86ecdbe389b8ebe9b8b7a01280ae37584626062952",
+          "environmentDigest": "2970e5ecc0c396783215fc514dc53021cd31a5d885e0a2f35dad51d53fe83dc8",
+          "delta": {
+            "production": 193,
+            "consumption": 187,
+            "imports": 0,
+            "exports": 0,
+            "births": 0,
+            "deaths": 0,
+            "food": 6,
+            "population": 0
+          },
+          "route": {
+            "open": true,
+            "workface": true,
+            "blocked": [],
+            "originDepth": 0,
+            "stationDepth": 0
+          }
+        },
+        {
+          "day": 81,
+          "revision": "51f5d53c7807133f69414103b601a7a831547d0cbefad93d87900e2d92aded38",
+          "environmentDigest": "816e31e4114addd5ad51de8e5e3695ebd138c82237d485acb93e291b740d5bc3",
+          "delta": {
+            "production": 193,
+            "consumption": 187,
+            "imports": 0,
+            "exports": 0,
+            "births": 5,
+            "deaths": 0,
+            "food": 6,
+            "population": 5
+          },
+          "route": {
+            "open": true,
+            "workface": true,
+            "blocked": [],
+            "originDepth": 0,
+            "stationDepth": 0
+          }
+        }
+      ]
+    },
+    "actors": [
+      {
+        "id": "site:11300:slot:021",
+        "phase": "idle",
+        "root": [
+          227.434,
+          14.687292277480704,
+          67.70240000000001
+        ]
+      },
+      {
+        "id": "site:11300:slot:022",
+        "phase": "idle",
+        "root": [
+          226,
+          14.117679397391756,
+          82
+        ]
+      },
+      {
+        "id": "site:11300:slot:001",
+        "phase": "awaiting actual assignment",
+        "root": [
+          231.26265126329025,
+          14.696158807645345,
+          72
+        ]
+      },
+      {
+        "id": "site:11300:slot:002",
+        "phase": "awaiting actual assignment",
+        "root": [
+          236.47277581742406,
+          14.965794031566178,
+          72
+        ]
+      },
+      {
+        "id": "site:11300:slot:003",
+        "phase": "assigned field row",
+        "root": [
+          239.75808608803803,
+          15.137371290235969,
+          72
+        ]
+      },
+      {
+        "id": "site:11300:slot:004",
+        "phase": "assigned field row",
+        "root": [
+          243.51016048145667,
+          15.334901063749477,
+          72
+        ]
+      },
+      {
+        "id": "site:11300:slot:005",
+        "phase": "assigned field row",
+        "root": [
+          248.81971896503987,
+          15.616932719737234,
+          72
+        ]
+      },
+      {
+        "id": "site:11300:slot:007",
+        "phase": "awaiting actual assignment",
+        "root": [
+          224.26817659828384,
+          14.193880700782826,
+          76
+        ]
+      },
+      {
+        "id": "site:11300:slot:008",
+        "phase": "awaiting actual assignment",
+        "root": [
+          228.7487278306461,
+          14.415043875099634,
+          76
+        ]
+      },
+      {
+        "id": "site:11300:slot:009",
+        "phase": "assigned field row",
+        "root": [
+          231.30961529102413,
+          14.542592360580787,
+          76
+        ]
+      },
+      {
+        "id": "site:11300:slot:010",
+        "phase": "assigned field row",
+        "root": [
+          235.62114858563146,
+          14.759544806628973,
+          76
+        ]
+      },
+      {
+        "id": "site:11300:slot:011",
+        "phase": "assigned field row",
+        "root": [
+          240.6264350401351,
+          15.015266763822387,
+          76
+        ]
+      },
+      {
+        "id": "site:11300:slot:012",
+        "phase": "assigned field row",
+        "root": [
+          243.238247829062,
+          15.15028691854706,
+          76
+        ]
+      },
+      {
+        "id": "site:11300:slot:013",
+        "phase": "assigned field row",
+        "root": [
+          248.34730656549416,
+          15.417205260898838,
+          76
+        ]
+      },
+      {
+        "id": "site:11300:slot:015",
+        "phase": "assigned field row",
+        "root": [
+          223.28563729367792,
+          14.033149996616537,
+          80
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "daySamples": [
+    {
+      "day": 79,
+      "revision": "c9a3124fd13092da164de2c3fbab79c593409b23942a1edd7d517a4440bf2762",
+      "environmentDigest": "e5c1b4ce20a8afb5f06fa2b5f3899fca4255cc81a83048d558dc2ab4082c690d",
+      "route": {
+        "open": true,
+        "workface": true,
+        "blocked": [],
+        "originDepth": 0.00047701239753563177,
+        "stationDepth": 0
+      },
+      "delta": {
+        "production": 196,
+        "consumption": 187,
+        "imports": 0,
+        "exports": 0,
+        "births": 0,
+        "deaths": 0,
+        "food": 9,
+        "population": 0
+      },
+      "weather": {
+        "phase": "iv005-summer",
+        "offset": 1,
+        "forcing": {
+          "rain": 0.004,
+          "evap": 0.016,
+          "temperature": 20,
+          "light": 0.88,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 129438.39999999909,
+        "exported": 2907.323831205819,
+        "evaporated": 121532.91105264016,
+        "storage": 4998.1651161553655,
+        "residual": -2.2610038286074996e-9
+      },
+      "ecology": {
+        "poolError": -1.1641532182693481e-10,
+        "environmentEquivalent": 20161.241999999882,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 464.1118862859609
+          },
+          {
+            "id": "chestnut",
+            "cover": 361.8498810901405
+          },
+          {
+            "id": "rye",
+            "cover": 289.13335111339836
+          },
+          {
+            "id": "sedge",
+            "cover": 512.0402900151339
+          },
+          {
+            "id": "moss",
+            "cover": 240.48145078680395
+          }
+        ]
+      },
+      "plots": 526,
+      "population": 187,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "aef823683f2951ab2b0c5ceb83a664e519be003bfdd6fcb5db09316ddc82973c"
+    },
+    {
+      "day": 80,
+      "revision": "0c0d2b56a0323fb9b8be3a86ecdbe389b8ebe9b8b7a01280ae37584626062952",
+      "environmentDigest": "2970e5ecc0c396783215fc514dc53021cd31a5d885e0a2f35dad51d53fe83dc8",
+      "route": {
+        "open": true,
+        "workface": true,
+        "blocked": [],
+        "originDepth": 0,
+        "stationDepth": 0
+      },
+      "delta": {
+        "production": 193,
+        "consumption": 187,
+        "imports": 0,
+        "exports": 0,
+        "births": 0,
+        "deaths": 0,
+        "food": 6,
+        "population": 0
+      },
+      "weather": {
+        "phase": "iv005-summer",
+        "offset": 2,
+        "forcing": {
+          "rain": 0.004,
+          "evap": 0.016,
+          "temperature": 20,
+          "light": 0.88,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 130178.04799999903,
+        "exported": 2919.673720457995,
+        "evaporated": 122666.9358502048,
+        "storage": 4591.438429338527,
+        "residual": -2.2891981643624604e-9
+      },
+      "ecology": {
+        "poolError": -4.729372449219227e-11,
+        "environmentEquivalent": 20161.24199999995,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 466.93847703992014
+          },
+          {
+            "id": "chestnut",
+            "cover": 364.5640017829499
+          },
+          {
+            "id": "rye",
+            "cover": 288.47646673700035
+          },
+          {
+            "id": "sedge",
+            "cover": 516.1008304039512
+          },
+          {
+            "id": "moss",
+            "cover": 240.1193128290463
+          }
+        ]
+      },
+      "plots": 511,
+      "population": 187,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "c349a1874d4635ad61dd6766bd4697aa441aa73cd21ab1dda0e0059ceaaf52fe"
+    },
+    {
+      "day": 81,
+      "revision": "51f5d53c7807133f69414103b601a7a831547d0cbefad93d87900e2d92aded38",
+      "environmentDigest": "816e31e4114addd5ad51de8e5e3695ebd138c82237d485acb93e291b740d5bc3",
+      "route": {
+        "open": true,
+        "workface": true,
+        "blocked": [],
+        "originDepth": 0,
+        "stationDepth": 0
+      },
+      "delta": {
+        "production": 193,
+        "consumption": 187,
+        "imports": 0,
+        "exports": 0,
+        "births": 5,
+        "deaths": 0,
+        "food": 6,
+        "population": 5
+      },
+      "weather": {
+        "phase": "iv005-summer",
+        "offset": 3,
+        "forcing": {
+          "rain": 0.004,
+          "evap": 0.016,
+          "temperature": 20,
+          "light": 0.88,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 130917.69599999898,
+        "exported": 2929.943688403282,
+        "evaporated": 123681.90529802699,
+        "storage": 4305.847013571018,
+        "residual": -2.308297553099692e-9
+      },
+      "ecology": {
+        "poolError": -2.1827872842550278e-11,
+        "environmentEquivalent": 20161.241999999977,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 469.6782735915048
+          },
+          {
+            "id": "chestnut",
+            "cover": 367.20913120374337
+          },
+          {
+            "id": "rye",
+            "cover": 287.7640096126659
+          },
+          {
+            "id": "sedge",
+            "cover": 520.016264515408
+          },
+          {
+            "id": "moss",
+            "cover": 239.74569600429243
+          }
+        ]
+      },
+      "plots": 510,
+      "population": 192,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "7e84a1292663265f587749bc69514e4b79cad80e048a90119f9cec8fc875efae"
+    },
+    {
+      "day": 82,
+      "revision": "13daeac720bf66c3f2389d2b6529aa7d96f8e3d1374f6a790120bc3132a6a91f",
+      "environmentDigest": "37471bae4ba4c1bb2e7d6ecb5adfff5be90bbc33ff88b3ec4ffce071b4fee67a",
+      "route": {
+        "open": true,
+        "workface": true,
+        "blocked": [],
+        "originDepth": 0,
+        "stationDepth": 0
+      },
+      "delta": {
+        "production": 202,
+        "consumption": 192,
+        "imports": 0,
+        "exports": 0,
+        "births": 0,
+        "deaths": 0,
+        "food": 10,
+        "population": 0
+      },
+      "weather": {
+        "phase": "iv005-summer",
+        "offset": 4,
+        "forcing": {
+          "rain": 0.004,
+          "evap": 0.016,
+          "temperature": 20,
+          "light": 0.88,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 131657.3439999989,
+        "exported": 2938.9259989809666,
+        "evaporated": 124648.14071223697,
+        "storage": 4070.277288783334,
+        "residual": -2.364231477258727e-9
+      },
+      "ecology": {
+        "poolError": -1.6370904631912708e-10,
+        "environmentEquivalent": 20161.241999999835,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 472.3012032161198
+          },
+          {
+            "id": "chestnut",
+            "cover": 369.760332883176
+          },
+          {
+            "id": "rye",
+            "cover": 286.9792069641823
+          },
+          {
+            "id": "sedge",
+            "cover": 523.7357919935574
+          },
+          {
+            "id": "moss",
+            "cover": 239.35712170728743
+          }
+        ]
+      },
+      "plots": 529,
+      "population": 192,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "1598200b3e66d2bd663ea3cc4884e5bdb5be57b87a1b4c38f56f339c2d42db22"
+    },
+    {
+      "day": 94,
+      "revision": "7ca41e76e14a43c20533e9a697263282bb84d831da2bfb689612ce649526e231",
+      "environmentDigest": "3816868557486ecc328d0f05fd41d31f717e3b41817bf47f25a7844fbc0d4cd3",
+      "route": {
+        "open": false,
+        "workface": true,
+        "blocked": [
+          {
+            "cell": 10407,
+            "reason": "cultivated row"
+          }
+        ],
+        "originDepth": 0,
+        "stationDepth": 0
+      },
+      "delta": {
+        "production": 221,
+        "consumption": 212,
+        "imports": 0,
+        "exports": 0,
+        "births": 0,
+        "deaths": 0,
+        "food": 9,
+        "population": 0
+      },
+      "weather": {
+        "phase": "iv005-summer",
+        "offset": 16,
+        "forcing": {
+          "rain": 0.004,
+          "evap": 0.016,
+          "temperature": 20,
+          "light": 0.88,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 140533.11999999805,
+        "exported": 3010.635937612839,
+        "evaporated": 135071.62436246607,
+        "storage": 2450.859699922214,
+        "residual": -3.0927367333788425e-9
+      },
+      "ecology": {
+        "poolError": -8.731149137020111e-11,
+        "environmentEquivalent": 20161.24199999991,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 487.84799079418923
+          },
+          {
+            "id": "chestnut",
+            "cover": 387.3406682363231
+          },
+          {
+            "id": "rye",
+            "cover": 268.7079301176391
+          },
+          {
+            "id": "sedge",
+            "cover": 541.5028603596315
+          },
+          {
+            "id": "moss",
+            "cover": 232.82798737446043
+          }
+        ]
+      },
+      "plots": 569,
+      "population": 212,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "580a6fee537e06123f2e9e6c156e8ced4f1662742d72745a06656899cc596b87"
+    },
+    {
+      "day": 95,
+      "revision": "7d314cb4c2c07a5b5d3c83e5e978d321a0777d2143439f1be3c717bebea66ebf",
+      "environmentDigest": "b1d8854fa788d5dd53d2446a7cb07a07bf4b4b50e410ff9bb1f50457537e0d8b",
+      "route": {
+        "open": true,
+        "workface": true,
+        "blocked": [],
+        "originDepth": 0.004278898066435428,
+        "stationDepth": 0.0040852622563345015
+      },
+      "delta": {
+        "production": 211,
+        "consumption": 212,
+        "imports": 0,
+        "exports": 0,
+        "births": 0,
+        "deaths": 0,
+        "food": -1,
+        "population": 0
+      },
+      "weather": {
+        "phase": "iv005-wet",
+        "offset": 1,
+        "forcing": {
+          "rain": 0.012,
+          "evap": 0.008,
+          "temperature": 15,
+          "light": 0.8,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 142752.06399999812,
+        "exported": 3022.867389073911,
+        "evaporated": 136550.03643117164,
+        "storage": 3179.1601797554617,
+        "residual": -2.89628587779589e-9
+      },
+      "ecology": {
+        "poolError": -3.637978807091713e-12,
+        "environmentEquivalent": 20161.241999999995,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 488.76237522060774
+          },
+          {
+            "id": "chestnut",
+            "cover": 387.50451578500395
+          },
+          {
+            "id": "rye",
+            "cover": 267.5936908895418
+          },
+          {
+            "id": "sedge",
+            "cover": 541.4636953374646
+          },
+          {
+            "id": "moss",
+            "cover": 232.48591966469633
+          }
+        ]
+      },
+      "plots": 538,
+      "population": 212,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "50dae7d84995b36beee1febe1f4c8bc592ae2a6623c504bb54e798d51c3bd541"
+    },
+    {
+      "day": 102,
+      "revision": "482a0fda59cc9f1aa61f37fae37b83624e29e1255bbf832f56b352589e2ac754",
+      "environmentDigest": "e83c0be9771af956ecf483c12cf4d33b79eeadd5690132bfc9363aa469ee5a16",
+      "route": {
+        "open": true,
+        "workface": true,
+        "blocked": [],
+        "originDepth": 0.03622358572001854,
+        "stationDepth": 0.03323438919156466
+      },
+      "delta": {
+        "production": 220,
+        "consumption": 221,
+        "imports": 0,
+        "exports": 0,
+        "births": 3,
+        "deaths": 0,
+        "food": -1,
+        "population": 3
+      },
+      "weather": {
+        "phase": "iv005-wet",
+        "offset": 8,
+        "forcing": {
+          "rain": 0.012,
+          "evap": 0.008,
+          "temperature": 15,
+          "light": 0.8,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 158284.67199999865,
+        "exported": 3220.9635498584703,
+        "evaporated": 146899.18389409545,
+        "storage": 8164.524556046261,
+        "residual": -1.5388650353997946e-9
+      },
+      "ecology": {
+        "poolError": -4.729372449219227e-11,
+        "environmentEquivalent": 20161.24199999995,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 513.6870735401075
+          },
+          {
+            "id": "chestnut",
+            "cover": 395.72475769600817
+          },
+          {
+            "id": "rye",
+            "cover": 274.40694308702507
+          },
+          {
+            "id": "sedge",
+            "cover": 564.6626462540114
+          },
+          {
+            "id": "moss",
+            "cover": 234.20376688583292
+          }
+        ]
+      },
+      "plots": 547,
+      "population": 224,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "4c075acf7753b81166dd449bbe36f57bca6c6bef15730cfdaa1870fce54bb52c"
+    },
+    {
+      "day": 103,
+      "revision": "4a989e9922611dc3b74b55a142bb17be0ca1d544e70734b80ea4ea3b4240c9aa",
+      "environmentDigest": "7b0611b2f79c970934ed91fc389a72f24a128c2d3f99c0e6c86b31f44a87dac0",
+      "route": {
+        "open": false,
+        "workface": true,
+        "blocked": [
+          {
+            "cell": 10407,
+            "reason": "cultivated row"
+          }
+        ],
+        "originDepth": 0.03489742079071318,
+        "stationDepth": 0.03141872540560132
+      },
+      "delta": {
+        "production": 225,
+        "consumption": 224,
+        "imports": 0,
+        "exports": 0,
+        "births": 0,
+        "deaths": 0,
+        "food": 1,
+        "population": 0
+      },
+      "weather": {
+        "phase": "iv005-shoulder",
+        "offset": 1,
+        "forcing": {
+          "rain": 0.008,
+          "evap": 0.01,
+          "temperature": 17,
+          "light": 0.76,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 159763.96799999854,
+        "exported": 3261.307039780775,
+        "evaporated": 148735.73958773733,
+        "storage": 7766.921372482333,
+        "residual": -1.9044819055125117e-9
+      },
+      "ecology": {
+        "poolError": -4.729372449219227e-11,
+        "environmentEquivalent": 20161.24199999995,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 517.2083277290079
+          },
+          {
+            "id": "chestnut",
+            "cover": 397.5646197294407
+          },
+          {
+            "id": "rye",
+            "cover": 274.9013886514909
+          },
+          {
+            "id": "sedge",
+            "cover": 569.479853070928
+          },
+          {
+            "id": "moss",
+            "cover": 234.2612763859332
+          }
+        ]
+      },
+      "plots": 551,
+      "population": 224,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "99e74abaf8ade328417eab1130b0665e6a148a51da0f78c509c9c0395057e695"
+    },
+    {
+      "day": 114,
+      "revision": "2d93e93687a033362d115111ecd944093a7339ad1dc289fe413ee874bcd8c7a8",
+      "environmentDigest": "4a76986245c7a69a4202b6752f942e5101a2586ebafce7dcbe28fd777bac596c",
+      "route": {
+        "open": false,
+        "workface": true,
+        "blocked": [
+          {
+            "cell": 10407,
+            "reason": "cultivated row"
+          }
+        ],
+        "originDepth": 0.007003260961685501,
+        "stationDepth": 0.005773482099164383
+      },
+      "delta": {
+        "production": 235,
+        "consumption": 235,
+        "imports": 0,
+        "exports": 0,
+        "births": 2,
+        "deaths": 0,
+        "food": 0,
+        "population": 2
+      },
+      "weather": {
+        "phase": "iv005-shoulder",
+        "offset": 12,
+        "forcing": {
+          "rain": 0.008,
+          "evap": 0.01,
+          "temperature": 17,
+          "light": 0.76,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 176036.22399999728,
+        "exported": 3576.605403853561,
+        "evaporated": 167801.38063172955,
+        "storage": 4658.2379644198045,
+        "residual": -5.62795321457088e-9
+      },
+      "ecology": {
+        "poolError": -9.458744898438454e-11,
+        "environmentEquivalent": 20161.241999999904,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 555.2849522154108
+          },
+          {
+            "id": "chestnut",
+            "cover": 417.23165318019954
+          },
+          {
+            "id": "rye",
+            "cover": 279.0341203370144
+          },
+          {
+            "id": "sedge",
+            "cover": 621.3441444667313
+          },
+          {
+            "id": "moss",
+            "cover": 234.5489329741107
+          }
+        ]
+      },
+      "plots": 548,
+      "population": 237,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "de15595357e7bd5a57d19e759a5b14ac86d4a53f61185872bec40880c498368f"
+    },
+    {
+      "day": 115,
+      "revision": "b99d00a8ad5f918d2a7afe37ee8ebef81cc94ad478b740ccaf4763fd4ccf89a6",
+      "environmentDigest": "07c908cbae764d29aaf9995ae552e3c9d6aa10e9703a78245e4ac70b77752c6c",
+      "route": {
+        "open": false,
+        "workface": true,
+        "blocked": [
+          {
+            "cell": 10407,
+            "reason": "cultivated row"
+          }
+        ],
+        "originDepth": 0,
+        "stationDepth": 0
+      },
+      "delta": {
+        "production": 243,
+        "consumption": 237,
+        "imports": 0,
+        "exports": 0,
+        "births": 0,
+        "deaths": 0,
+        "food": 6,
+        "population": 0
+      },
+      "weather": {
+        "phase": "iv005-summer-final",
+        "offset": 1,
+        "forcing": {
+          "rain": 0.004,
+          "evap": 0.016,
+          "temperature": 20,
+          "light": 0.88,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 176775.8719999972,
+        "exported": 3590.7058193488565,
+        "evaporated": 169132.11701391888,
+        "storage": 4053.0491667352017,
+        "residual": -5.731635610572994e-9
+      },
+      "ecology": {
+        "poolError": 2.1827872842550278e-11,
+        "environmentEquivalent": 20161.24200000002,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 558.218368630542
+          },
+          {
+            "id": "chestnut",
+            "cover": 420.004438716296
+          },
+          {
+            "id": "rye",
+            "cover": 278.2994676528044
+          },
+          {
+            "id": "sedge",
+            "cover": 625.4598292854545
+          },
+          {
+            "id": "moss",
+            "cover": 234.1718298972247
+          }
+        ]
+      },
+      "plots": 565,
+      "population": 237,
+      "regionalRoutes": {
+        "open": 6,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "7de524cb10a9961f531a21f6ea5bff3ef8c543ac8d95b5273a8d588753932fc7"
+    },
+    {
+      "day": 132,
+      "revision": "e3a84f4ac6071465bcc916dd14afecfb31ba998e2c5f1ea8b8a6219cd3785907",
+      "environmentDigest": "96d7a1f9a84ce74eacd54be16bad0cd2aa8ba3c49ec53291df2bef5778d85064",
+      "route": {
+        "open": false,
+        "workface": true,
+        "blocked": [
+          {
+            "cell": 10407,
+            "reason": "cultivated row"
+          }
+        ],
+        "originDepth": 0,
+        "stationDepth": 0
+      },
+      "delta": {
+        "production": 256,
+        "consumption": 256,
+        "imports": 0,
+        "exports": 0,
+        "births": 3,
+        "deaths": 0,
+        "food": 0,
+        "population": 3
+      },
+      "weather": {
+        "phase": "iv005-summer-final",
+        "offset": 18,
+        "forcing": {
+          "rain": 0.004,
+          "evap": 0.016,
+          "temperature": 20,
+          "light": 0.88,
+          "disturbance": 0
+        }
+      },
+      "water": {
+        "input": 189349.887999996,
+        "exported": 3687.3880655510015,
+        "evaporated": 183728.65213228337,
+        "storage": 1933.8478021683065,
+        "residual": -6.689106157864444e-9
+      },
+      "ecology": {
+        "poolError": 1.0913936421275139e-11,
+        "environmentEquivalent": 20161.24200000001,
+        "exportedEquivalent": 0.008,
+        "initialEquivalent": 20161.25,
+        "guilds": [
+          {
+            "id": "willow",
+            "cover": 577.947579817698
+          },
+          {
+            "id": "chestnut",
+            "cover": 443.36172601948556
+          },
+          {
+            "id": "rye",
+            "cover": 251.75610163730062
+          },
+          {
+            "id": "sedge",
+            "cover": 644.4118535390227
+          },
+          {
+            "id": "moss",
+            "cover": 224.74355084165973
+          }
+        ]
+      },
+      "plots": 584,
+      "population": 259,
+      "regionalRoutes": {
+        "open": 9,
+        "total": 9,
+        "foodRoutes": []
+      },
+      "depthDigest": "a85b46f64eb1b3ddaaa0412feeb0f50611812ada429379f33d31ba15b34b6cb1"
+    }
+  ],
+  "privateCompute": false,
+  "canonicalAdoption": false
+}

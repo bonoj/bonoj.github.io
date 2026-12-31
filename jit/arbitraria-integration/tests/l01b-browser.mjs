@@ -17,7 +17,7 @@ try{
  // Advance briskly to before the first midnight, then observe the actual carrier at 1x.
  await page.selectOption('#tm-rate','16');await wait(()=>JSON.parse(document.body.dataset.temporalState).seconds>=165);await page.selectOption('#tm-rate','1');
  await wait(()=>JSON.parse(document.body.dataset.temporalState).seconds>=191);let samples=[];
- while(samples.length<40){const b=await state();if(!samples.length||b.time!==samples.at(-1).time)samples.push(b);if(b.seconds>208)break;await page.waitForTimeout(90);}
+ while(samples.length<300){const b=await state();if(!samples.length||b.time!==samples.at(-1).time)samples.push(b);if(b.seconds>208)break;await page.waitForTimeout(90);}
  assert.ok(samples.some(x=>x.calendar.day===78)&&samples.some(x=>x.calendar.day===79),'actual renderer midnight samples');
  let max=0,changes=0;
  for(let i=1;i<samples.length;i++){const q=samples[i-1],b=samples[i],dt=(b.time-q.time)/120;if(dt<=0)continue;const speed=distance(carrier(q),carrier(b))/dt;max=Math.max(max,speed);assert.ok(speed<=1.6,'carrier continuity '+speed);if(q.calendar.day!==b.calendar.day){changes++;assert.equal(q.environment.locality.fullBuilds,0);assert.equal(b.environment.locality.fullBuilds,0);assert.ok(b.environment.locality.groundGeometryPreserved&&b.environment.locality.waterGeometryPreserved);assert.equal(b.environment.plantVisibilityChanged,0);assert.equal(q.actors.length,b.actors.length);assert.equal(carrier(q).id,carrier(b).id);}}
