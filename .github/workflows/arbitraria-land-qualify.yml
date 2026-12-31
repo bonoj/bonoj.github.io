@@ -30,6 +30,7 @@ jobs:
       - run: node jit/arbitraria-land/tests/earth-browser.mjs
       - run: node jit/arbitraria-land/tests/hydrology-browser.mjs
       - run: node jit/arbitraria-land/tests/site-work-browser.mjs
+      - run: node jit/arbitraria-land/tests/site-use-browser.mjs
       - run: node jit/arbitraria-machinery/tests/world-admission-browser.mjs
       - run: node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
       - uses: actions/upload-artifact@v4
