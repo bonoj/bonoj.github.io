@@ -45,6 +45,21 @@ function facts(snapshot,pad,profile,idx,step){
  for(const k of ['plant','cultivation','extraction'])if(obs.some(o=>o.kind===k))reasons.push(k);if(roads.length)reasons.push('route');
  return {reasons,low,high,relief,water,level:(low+high)/2,samples:pts.length,collisions:{buildings:bs.map(o=>o.id),plant:obs.filter(o=>o.kind==='plant').map(o=>o.cell),cultivation:obs.filter(o=>o.kind==='cultivation').length,extraction:obs.filter(o=>o.kind==='extraction').length,road:roads.length}};
 }
+// LND07: reusable native parcel and approach probes for non-rigid ground uses.
+// Same indexed occupation, native samples and access rules; no new landscape.
+export function inspectGroundFootprint(snapshot,pad,{waterLimit=.02,reliefLimit=1e6,directLimit=1e6}={}){
+ const profile={waterLimit,reliefLimit,directLimit},idx=indices(snapshot),coarse=facts(snapshot,pad,profile,idx,.55),refined=facts(snapshot,pad,profile,idx,.275);
+ return {coarse,refined,reasons:[...new Set([...coarse.reasons,...refined.reasons])],water:Math.max(coarse.water,refined.water),relief:Math.max(coarse.relief,refined.relief)};
+}
+export function inspectGroundApproach(snapshot,paths,{waterLimit=.02,gradeLimit=.25,radius=.4}={}){
+ const idx=indices(snapshot),all=paths.map(p=>samplePath(p,.35));let maxWater=0,maxGrade=0,hit=0,bounds=false;
+ for(const path of all){let prev=null;for(const [x,z]of path.samples){const y=snapshot.elevation(x,z);maxWater=Math.max(maxWater,snapshot.waterDepth(x,z));bounds||=Math.max(Math.abs(x),Math.abs(z))>snapshot.half-1;if(prev){const d=hypot(x-prev[0],z-prev[1]);if(d>EPS)maxGrade=Math.max(maxGrade,Math.abs(y-prev[2])/d);}prev=[x,z,y];if(idx.build(x,z,radius).some(b=>clearance(x,z,b)<radius)||idx.ob(x,z,radius).some(o=>hypot(x-o.x,z-o.z)<o.r+radius))hit++;}}
+ const reasons=[];if(bounds)reasons.push('access bounds');if(maxWater>waterLimit)reasons.push('wet access');if(maxGrade>gradeLimit)reasons.push('access grade');if(hit)reasons.push('occupied access');
+ return {maxWater,maxGrade,hit,bounds,length:all.reduce((a,b)=>a+b.length,0),samples:all.reduce((a,b)=>a+b.samples.length,0),reasons};
+}
+export function parcelOverlap(a,b,margin=.05){return rectHit(a,b,margin);}
+export function parcelClearance(x,z,b){return clearance(x,z,b);}
+export function parcelPathSamples(points,step=.35){return samplePath(points,step).samples;}
 function access(snapshot,pad,profile,anchor,idx){
  if(!profile.actual)return null;
  const x=profile.controlX,front=profile.frontZ,rear=profile.serviceZ,frontPath=[[x-2.5,front],[x,front],[x+2.5,front]],rearPath=[[x+2.5,rear],[x,rear],[x-2.5,rear]],approach=[[x,profile.anchorZ],[x,front]];
