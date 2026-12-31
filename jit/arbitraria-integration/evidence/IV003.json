@@ -1,0 +1,1731 @@
+{
+  "id": "IV003",
+  "status": "qualified-await-live",
+  "source": "0d568ade8c08a762c2ef04fba61e04bb78a7c0d9",
+  "actualPilot": 52900882088,
+  "controlPilot": 52901070765,
+  "qualification": 52901580155,
+  "nativeSHA256": "d685f1e2dd5d55d0f2fa9098ee59db0c4fbfbf9fe8addc2422b03e7e4ca43e89",
+  "actual": {
+    "status": "passed",
+    "prefixRevision": "0bf52ea72ef5d742c4c7c6f9124c5f3a931ea4b5e4449f7eac6e7f8576edc36e",
+    "source": {
+      "transportSHA256": "31a94ea8ac19f271aef80e2590ef53ed5c83663fa783191baefda1d9a1c12ee7",
+      "rawSHA256": "b1b0dc5364cb5fe90094f24c5adb167aa63c2839766e77e436c7d8e46cc72e43",
+      "frameSHA256": "b8f64a67a0b1e7426c45fee96390d3170cd417e633dd21b605f94a307365c03d",
+      "regionalTicks": 144,
+      "projects": 274,
+      "depotFrames": 145,
+      "cultivationFrames": 116
+    },
+    "initialPop": 19,
+    "finalPop": 22,
+    "tick": 169,
+    "day": 67,
+    "counts": {
+      "harvested": 80,
+      "source": 0,
+      "depot": 40,
+      "mill": 0,
+      "transit": 0,
+      "timber": 30,
+      "residue": 10,
+      "arrived": 2,
+      "stranded": 0,
+      "installed": 0,
+      "reservedTimber": 0,
+      "availableTimber": 30
+    },
+    "products": [
+      {
+        "id": "timber:iv3:action:5:raw:harvest",
+        "kind": "timber",
+        "quantity": 30,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv3:action:5",
+        "custody": "site:11300:B43"
+      },
+      {
+        "id": "residue:iv3:action:5:raw:harvest",
+        "kind": "residue",
+        "quantity": 10,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv3:action:5",
+        "custody": "site:11300:B43"
+      }
+    ],
+    "shipments": [
+      {
+        "id": "cargo:forest",
+        "quantity": 80,
+        "cell": 11803,
+        "status": "arrived",
+        "path": [
+          11299,
+          11300,
+          11301,
+          11428,
+          11555,
+          11682,
+          11809,
+          11810,
+          11937,
+          12064,
+          12191,
+          12318,
+          12445,
+          12572,
+          12699,
+          12826,
+          12953,
+          13080,
+          13207,
+          13334,
+          13461,
+          13588,
+          13715,
+          13842,
+          13969,
+          14096,
+          14223,
+          14350,
+          14477,
+          14604,
+          14731,
+          14730,
+          14729,
+          14728,
+          14727,
+          14726,
+          14725,
+          14724,
+          14723,
+          14722,
+          14721,
+          14594,
+          14467,
+          14468,
+          14341,
+          14214,
+          14087,
+          13960,
+          13961,
+          13834,
+          13707,
+          13580,
+          13453,
+          13454,
+          13327,
+          13200,
+          13073,
+          12946,
+          12819,
+          12692,
+          12565,
+          12438,
+          12311,
+          12184,
+          12057,
+          11930,
+          11803
+        ],
+        "index": 66,
+        "arrivedInterval": 28,
+        "routeVersion": 2,
+        "obstruction": null
+      },
+      {
+        "id": "cargo:iv3:mill",
+        "quantity": 40,
+        "cell": 10788,
+        "status": "arrived",
+        "path": [
+          11803,
+          11802,
+          11801,
+          11800,
+          11799,
+          11798,
+          11797,
+          11796,
+          11795,
+          11794,
+          11793,
+          11792,
+          11791,
+          11790,
+          11789,
+          11788,
+          11787,
+          11786,
+          11785,
+          11784,
+          11783,
+          11782,
+          11781,
+          11780,
+          11779,
+          11778,
+          11777,
+          11776,
+          11775,
+          11774,
+          11773,
+          11772,
+          11771,
+          11770,
+          11897,
+          11896,
+          11895,
+          12022,
+          12021,
+          12148,
+          12147,
+          12274,
+          12273,
+          12272,
+          12271,
+          12270,
+          12143,
+          12016,
+          11889,
+          11762,
+          11635,
+          11508,
+          11381,
+          11254,
+          11127,
+          11000,
+          10873,
+          10746,
+          10619,
+          10618,
+          10491,
+          10364,
+          10363,
+          10362,
+          10361,
+          10360,
+          10233,
+          10232,
+          10105,
+          9978,
+          9851,
+          9724,
+          9723,
+          9596,
+          9469,
+          9342,
+          9215,
+          9216,
+          9089,
+          9090,
+          8963,
+          8836,
+          8837,
+          8838,
+          8711,
+          8584,
+          8585,
+          8586,
+          8587,
+          8588,
+          8589,
+          8716,
+          8843,
+          8844,
+          8845,
+          8846,
+          8847,
+          8974,
+          9101,
+          9102,
+          9103,
+          9230,
+          9231,
+          9358,
+          9485,
+          9612,
+          9739,
+          9866,
+          9993,
+          10120,
+          10121,
+          10122,
+          10249,
+          10250,
+          10251,
+          10252,
+          10253,
+          10254,
+          10255,
+          10256,
+          10257,
+          10258,
+          10259,
+          10260,
+          10261,
+          10262,
+          10263,
+          10264,
+          10265,
+          10266,
+          10267,
+          10268,
+          10395,
+          10396,
+          10397,
+          10398,
+          10399,
+          10400,
+          10401,
+          10528,
+          10529,
+          10530,
+          10531,
+          10658,
+          10659,
+          10660,
+          10661,
+          10788
+        ],
+        "index": 147,
+        "arrivedInterval": 55,
+        "routeVersion": 1,
+        "obstruction": null
+      }
+    ],
+    "refusals": [
+      {
+        "tick": 150,
+        "kind": "general-reserve",
+        "reason": "site not authorized"
+      },
+      {
+        "tick": 150,
+        "kind": "harvest",
+        "reason": "unsupported IV003 typed command"
+      },
+      {
+        "tick": 169,
+        "kind": "general-reserve",
+        "reason": "site not authorized"
+      }
+    ],
+    "survey": {
+      "registration": {
+        "id": "iv3:observed-denied",
+        "site": "iv3:closure-workshop:site:1847→site:11300:1:0.67692308:-1",
+        "authorized": false,
+        "bill": {
+          "connector": 3,
+          "stone": 74,
+          "timber": 261
+        },
+        "reasons": [
+          "unknown substrate",
+          "raised road conflict",
+          "ramp unknown substrate",
+          "ramp occupied footing"
+        ],
+        "hard": [],
+        "authority": {
+          "mode": "observed",
+          "permission": false,
+          "capacity": null
+        },
+        "source": "site:11300:B43",
+        "registration": "0bf52ea72ef5d742c4c7c6f9124c5f3a931ea4b5e4449f7eac6e7f8576edc36e",
+        "preparation": null
+      },
+      "examined": 370,
+      "clear": 42,
+      "offers": [
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.67692308:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          },
+          "direct": [
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.67692308:1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 5,
+            "stone": 74,
+            "timber": 259
+          },
+          "direct": [
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.66923077:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          },
+          "direct": [
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.66153846:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 2,
+            "stone": 72,
+            "timber": 242
+          },
+          "direct": [
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.70769231:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          },
+          "direct": [
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.71538462:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          },
+          "direct": [
+            "expanded support occupied",
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "expanded support occupied",
+            "occupied footing",
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.61538462:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          },
+          "direct": [
+            "expanded support occupied",
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "expanded support occupied",
+            "unknown substrate",
+            "occupied footing",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.56923077:1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 3,
+            "stone": 73,
+            "timber": 251
+          },
+          "direct": [
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.75384615:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 2,
+            "stone": 72,
+            "timber": 242
+          },
+          "direct": [
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.58461538:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 3,
+            "stone": 73,
+            "timber": 257
+          },
+          "direct": [
+            "expanded support occupied",
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "expanded support occupied",
+            "unknown substrate",
+            "raised road conflict",
+            "occupied approach",
+            "ramp occupied footing",
+            "ramp unknown substrate"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.57692308:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 3,
+            "stone": 73,
+            "timber": 251
+          },
+          "direct": [
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "unknown substrate",
+            "raised road conflict",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.56153846:-1",
+          "hard": [],
+          "verdict": "blocked",
+          "bill": {
+            "connector": 4,
+            "stone": 74,
+            "timber": 260
+          },
+          "direct": [
+            "expanded support occupied",
+            "direct contact tolerance",
+            "unknown substrate"
+          ],
+          "pier": [
+            "expanded support occupied",
+            "unknown substrate",
+            "occupied footing",
+            "raised road conflict",
+            "occupied approach",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "receipt": {
+            "changed": 0,
+            "cut": 0,
+            "fill": 0,
+            "spent": 0
+          }
+        }
+      ]
+    },
+    "finalSurvey": {
+      "examined": 370,
+      "clear": 31,
+      "registration": {
+        "id": "iv3:observed-final",
+        "site": "iv3:closure-workshop:site:1847→site:11300:1:0.67692308:-1",
+        "authorized": false,
+        "bill": {
+          "connector": 3,
+          "stone": 74,
+          "timber": 261
+        },
+        "reasons": [
+          "wet footing",
+          "unknown substrate",
+          "wet access",
+          "raised road conflict",
+          "ramp wet footing",
+          "ramp unknown substrate",
+          "ramp occupied footing"
+        ],
+        "hard": [],
+        "authority": {
+          "mode": "observed",
+          "permission": false,
+          "capacity": null
+        },
+        "source": "site:11300:B43",
+        "registration": "f0b95a1e9775ec4755b2411d2cd4e6b8d3503e43b182ba2d9180b6727ae397d4",
+        "preparation": null
+      },
+      "offers": [
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.67692308:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "wet footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.67692308:1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "wet footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 5,
+            "stone": 74,
+            "timber": 259
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.66923077:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "wet footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.66153846:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "wet footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 2,
+            "stone": 72,
+            "timber": 242
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.71538462:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "expanded support occupied",
+            "wet footing",
+            "occupied footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.61538462:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "expanded support occupied",
+            "wet footing",
+            "unknown substrate",
+            "occupied footing",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 3,
+            "stone": 74,
+            "timber": 261
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.56923077:1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "wet footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 3,
+            "stone": 73,
+            "timber": 251
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.75384615:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "wet footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 2,
+            "stone": 72,
+            "timber": 242
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.58461538:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "expanded support occupied",
+            "wet footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "occupied approach",
+            "ramp wet footing",
+            "ramp occupied footing",
+            "ramp unknown substrate"
+          ],
+          "bill": {
+            "connector": 3,
+            "stone": 73,
+            "timber": 257
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.57692308:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "expanded support occupied",
+            "wet footing",
+            "unknown substrate",
+            "occupied footing",
+            "wet access",
+            "raised road conflict",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 3,
+            "stone": 73,
+            "timber": 251
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.56153846:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "expanded support occupied",
+            "wet footing",
+            "unknown substrate",
+            "occupied footing",
+            "wet access",
+            "raised road conflict",
+            "occupied approach",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 4,
+            "stone": 74,
+            "timber": 260
+          }
+        },
+        {
+          "candidate": "iv3:closure-workshop:site:1847→site:11300:1:0.55384615:-1",
+          "verdict": "blocked",
+          "hard": [],
+          "pier": [
+            "wet footing",
+            "unknown substrate",
+            "wet access",
+            "raised road conflict",
+            "occupied approach",
+            "ramp wet footing",
+            "ramp unknown substrate",
+            "ramp occupied footing"
+          ],
+          "bill": {
+            "connector": 4,
+            "stone": 74,
+            "timber": 260
+          }
+        }
+      ]
+    },
+    "actions": 22,
+    "sourceUnchanged": true,
+    "endRevision": "f0b95a1e9775ec4755b2411d2cd4e6b8d3503e43b182ba2d9180b6727ae397d4"
+  },
+  "controls": {
+    "status": "passed",
+    "cases": [
+      {
+        "role": "home",
+        "extent": [
+          3,
+          3.561109609582189,
+          3.5
+        ],
+        "initial": {
+          "timber": 600,
+          "stone": 240,
+          "connector": 80
+        },
+        "remaining": {
+          "timber": 351,
+          "stone": 171,
+          "connector": 76
+        },
+        "installed": {
+          "timber": 249,
+          "stone": 69,
+          "connector": 4
+        },
+        "stageRows": [
+          {
+            "phase": "support",
+            "interval": 16,
+            "paid": 156,
+            "paidParts": 43,
+            "visibleParts": 0,
+            "faces": 0,
+            "crew": 5
+          },
+          {
+            "phase": "foundation",
+            "interval": 17,
+            "paid": 56,
+            "paidParts": 44,
+            "visibleParts": 1,
+            "faces": 6,
+            "crew": 1
+          },
+          {
+            "phase": "frame",
+            "interval": 18,
+            "paid": 26,
+            "paidParts": 60,
+            "visibleParts": 17,
+            "faces": 102,
+            "crew": 2
+          },
+          {
+            "phase": "shell",
+            "interval": 19,
+            "paid": 78,
+            "paidParts": 72,
+            "visibleParts": 29,
+            "faces": 144,
+            "crew": 2
+          },
+          {
+            "phase": "commissioned",
+            "interval": 20,
+            "paid": 6,
+            "paidParts": 74,
+            "visibleParts": 31,
+            "faces": 156,
+            "crew": 1
+          }
+        ],
+        "soil": {
+          "cut": 2.931555136878408,
+          "fill": 2.9315551368784076,
+          "changed": 9,
+          "work": 7.3288878421960195,
+          "water": {
+            "before": 0,
+            "after": 0,
+            "epoch": 1,
+            "residual": 0
+          }
+        },
+        "negatives": [
+          "insufficient arrived timber",
+          "site not authorized",
+          "unshipped cancellation returns claims",
+          "one stage per interval",
+          "phase out of order",
+          "insufficient crew",
+          "site not authorized"
+        ],
+        "deliveryTrips": 4,
+        "day": 20,
+        "parts": 29,
+        "occupation": 2,
+        "revision": "d1061add270b857cb659843e0e4db117876e896c5bccafe986969893448348fb"
+      },
+      {
+        "role": "warehouse",
+        "extent": [
+          3.4,
+          3.562874646285627,
+          3.8
+        ],
+        "initial": {
+          "timber": 600,
+          "stone": 240,
+          "connector": 80
+        },
+        "remaining": {
+          "timber": 321,
+          "stone": 158,
+          "connector": 76
+        },
+        "installed": {
+          "timber": 279,
+          "stone": 82,
+          "connector": 4
+        },
+        "stageRows": [
+          {
+            "phase": "support",
+            "interval": 16,
+            "paid": 169,
+            "paidParts": 43,
+            "visibleParts": 0,
+            "faces": 0,
+            "crew": 5
+          },
+          {
+            "phase": "foundation",
+            "interval": 17,
+            "paid": 69,
+            "paidParts": 44,
+            "visibleParts": 1,
+            "faces": 6,
+            "crew": 1
+          },
+          {
+            "phase": "frame",
+            "interval": 18,
+            "paid": 26,
+            "paidParts": 60,
+            "visibleParts": 17,
+            "faces": 102,
+            "crew": 2
+          },
+          {
+            "phase": "shell",
+            "interval": 19,
+            "paid": 81,
+            "paidParts": 72,
+            "visibleParts": 29,
+            "faces": 144,
+            "crew": 2
+          },
+          {
+            "phase": "commissioned",
+            "interval": 20,
+            "paid": 20,
+            "paidParts": 76,
+            "visibleParts": 33,
+            "faces": 168,
+            "crew": 1
+          }
+        ],
+        "soil": {
+          "cut": 3.395011168411687,
+          "fill": 3.395011168411687,
+          "changed": 9,
+          "work": 8.487527921029217,
+          "water": {
+            "before": 0,
+            "after": 0,
+            "epoch": 1,
+            "residual": 0
+          }
+        },
+        "negatives": [
+          "insufficient arrived timber",
+          "site not authorized",
+          "unshipped cancellation returns claims",
+          "one stage per interval",
+          "phase out of order",
+          "insufficient crew",
+          "site not authorized"
+        ],
+        "deliveryTrips": 4,
+        "day": 20,
+        "parts": 29,
+        "occupation": 4,
+        "revision": "f2b40add247f008d6fdf8f65fe836b5ce6c922484754f38b1dd0833bf3b2f25b"
+      },
+      {
+        "role": "workshop",
+        "extent": [
+          3.1,
+          3.5616025147168924,
+          3.7
+        ],
+        "initial": {
+          "timber": 600,
+          "stone": 240,
+          "connector": 80
+        },
+        "remaining": {
+          "timber": 340,
+          "stone": 166,
+          "connector": 76
+        },
+        "installed": {
+          "timber": 260,
+          "stone": 74,
+          "connector": 4
+        },
+        "stageRows": [
+          {
+            "phase": "support",
+            "interval": 16,
+            "paid": 161,
+            "paidParts": 43,
+            "visibleParts": 0,
+            "faces": 0,
+            "crew": 5
+          },
+          {
+            "phase": "foundation",
+            "interval": 17,
+            "paid": 61,
+            "paidParts": 44,
+            "visibleParts": 1,
+            "faces": 6,
+            "crew": 1
+          },
+          {
+            "phase": "frame",
+            "interval": 18,
+            "paid": 26,
+            "paidParts": 60,
+            "visibleParts": 17,
+            "faces": 102,
+            "crew": 2
+          },
+          {
+            "phase": "shell",
+            "interval": 19,
+            "paid": 76,
+            "paidParts": 72,
+            "visibleParts": 29,
+            "faces": 144,
+            "crew": 2
+          },
+          {
+            "phase": "commissioned",
+            "interval": 20,
+            "paid": 14,
+            "paidParts": 74,
+            "visibleParts": 31,
+            "faces": 156,
+            "crew": 1
+          }
+        ],
+        "soil": {
+          "cut": 3.112517553929118,
+          "fill": 3.112517553929118,
+          "changed": 9,
+          "work": 7.781293884822794,
+          "water": {
+            "before": 0,
+            "after": 0,
+            "epoch": 1,
+            "residual": 0
+          }
+        },
+        "negatives": [
+          "insufficient arrived timber",
+          "site not authorized",
+          "unshipped cancellation returns claims",
+          "one stage per interval",
+          "phase out of order",
+          "insufficient crew",
+          "site not authorized"
+        ],
+        "deliveryTrips": 4,
+        "day": 20,
+        "parts": 29,
+        "occupation": 2,
+        "revision": "302597b80eaa568dedccbde35a9bf78fef9d09e14d1945691fb214a3e7cb492e"
+      }
+    ],
+    "deterministic": true
+  },
+  "browser": {
+    "status": "passed",
+    "live": false,
+    "rows": [
+      {
+        "idx": 0,
+        "mode": "cargo",
+        "role": "home",
+        "tick": 150,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 80,
+          "mill": 0,
+          "transit": 0,
+          "timber": 0,
+          "residue": 0,
+          "arrived": 1,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 0
+        },
+        "cell": 10788,
+        "control": null,
+        "overlay": {
+          "lines": 4,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": false,
+          "volume": true,
+          "submission": {
+            "calls": 554,
+            "triangles": 77778,
+            "lines": 787866,
+            "ms": 584.0999999999767
+          }
+        }
+      },
+      {
+        "idx": 11,
+        "mode": "cargo",
+        "role": "home",
+        "tick": 160,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 40,
+          "timber": 0,
+          "residue": 0,
+          "arrived": 1,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 0
+        },
+        "cell": 8963,
+        "control": null,
+        "overlay": {
+          "lines": 8,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 81,
+            "triangles": 133030,
+            "lines": 753145,
+            "ms": 30.29999999998836
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "mode": "cargo",
+        "role": "home",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "cell": 10788,
+        "control": null,
+        "overlay": {
+          "lines": 8,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 222,
+            "triangles": 147026,
+            "lines": 767122,
+            "ms": 14.799999999988358
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "mode": "survey",
+        "role": "home",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "cell": 10788,
+        "control": null,
+        "overlay": {
+          "lines": 12,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 220,
+            "triangles": 147026,
+            "lines": 767558,
+            "ms": 8
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "mode": "control",
+        "role": "home",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "cell": 10788,
+        "control": {
+          "role": "home",
+          "installed": {
+            "timber": 249,
+            "stone": 69,
+            "connector": 4
+          },
+          "paidParts": 74,
+          "deliveryTrips": 4
+        },
+        "overlay": {
+          "lines": 0,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 417,
+            "triangles": 200738,
+            "lines": 784588,
+            "ms": 19.199999999953434
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "mode": "control",
+        "role": "warehouse",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "cell": 10788,
+        "control": {
+          "role": "warehouse",
+          "installed": {
+            "timber": 279,
+            "stone": 82,
+            "connector": 4
+          },
+          "paidParts": 76,
+          "deliveryTrips": 4
+        },
+        "overlay": {
+          "lines": 0,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 406,
+            "triangles": 200738,
+            "lines": 784544,
+            "ms": 7.2999999999883585
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "mode": "control",
+        "role": "workshop",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "cell": 10788,
+        "control": {
+          "role": "workshop",
+          "installed": {
+            "timber": 260,
+            "stone": 74,
+            "connector": 4
+          },
+          "paidParts": 74,
+          "deliveryTrips": 4
+        },
+        "overlay": {
+          "lines": 0,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 406,
+            "triangles": 200738,
+            "lines": 784544,
+            "ms": 10.099999999976717
+          }
+        }
+      }
+    ],
+    "errors": []
+  },
+  "candidate": "ee92a1f4520571cf733e7ea4f55e4638b61188da",
+  "receipt": "iv003-data.json",
+  "privateCompute": false,
+  "canonicalChanges": false
+}
