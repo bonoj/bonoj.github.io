@@ -1880,6 +1880,214 @@
   "diagnostic": "Initial A/B near exact but fixed sun still redrew all maps because inactive illustrative emitter invalidate() changed its fixture key. Corrected guard to only invalidate static solar for active emitter; combined fallback retained.",
   "authority": "actual integrated world; projection only, no private compute or canonical adoption",
   "limitation": "practical estimated displacement budget, not a mathematical bound over all terrain; independent PCF visibility union approximates partial overlaps; actual handset FPS and residual edge motion await human; portable/cohort combined fallback",
-  "live": null,
-  "handsetAcceptance": false
+  "live": {
+    "publisher": 52980331043,
+    "observer": 52980367393,
+    "bytes": {
+      "commit": "f38f4793cfe3f6282a70fb8d1d82d21ba0636f73",
+      "count": 8,
+      "attempt": 1
+    },
+    "boot": {
+      "time": 25117,
+      "day": 87,
+      "sourceCells": 509,
+      "split": {
+        "mode": "split",
+        "split": true,
+        "supported": true,
+        "reason": "projected displacement",
+        "actualMinute": 491.72,
+        "sampledMinute": 491.72,
+        "projectedError": 0,
+        "errorBudget": 0.040625,
+        "proposalError": 0.16195681036743995,
+        "height": 29.757389127463384,
+        "staticCount": 1250,
+        "movingMeshCount": 1989,
+        "static": {
+          "passes": 2,
+          "draws": 2614,
+          "triangles": 1093096
+        },
+        "moving": {
+          "casters": 1079,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            -45.406862499723985,
+            -116.09480850499274,
+            5.792004806552939,
+            -93.15497956603004
+          ],
+          "centre": [
+            -19.791666666666664,
+            -104.625
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1079,
+          "triangles": 51430,
+          "generation": 7,
+          "lastMap": {
+            "casters": 1079,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              -45.406862499723985,
+              -116.09480850499274,
+              5.792004806552939,
+              -93.15497956603004
+            ],
+            "centre": [
+              -19.791666666666664,
+              -104.625
+            ],
+            "refresh": true,
+            "generation": 7,
+            "passes": 1,
+            "draws": 1079,
+            "triangles": 51430
+          }
+        },
+        "history": {
+          "staticPasses": 18,
+          "movingPasses": 7,
+          "staticTriangles": 8757012,
+          "movingTriangles": 360226,
+          "combinedPasses": 0
+        }
+      },
+      "combined": {
+        "mode": "combined",
+        "split": false,
+        "supported": true,
+        "reason": "combined or night",
+        "actualMinute": 502.3399999999999,
+        "sampledMinute": 502.3399999999999,
+        "projectedError": 0,
+        "errorBudget": 0.040625,
+        "proposalError": 5.008590397835135,
+        "height": 29.757389127463384,
+        "staticCount": 1250,
+        "movingMeshCount": 1989,
+        "static": {
+          "passes": 2,
+          "draws": 4771,
+          "triangles": 1185794
+        },
+        "moving": null,
+        "history": {
+          "staticPasses": 18,
+          "movingPasses": 7,
+          "staticTriangles": 8757012,
+          "movingTriangles": 360226,
+          "combinedPasses": 2
+        }
+      },
+      "restored": {
+        "mode": "split",
+        "split": true,
+        "supported": true,
+        "reason": "static revision",
+        "actualMinute": 502.3399999999999,
+        "sampledMinute": 502.3399999999999,
+        "projectedError": 0,
+        "errorBudget": 0.040625,
+        "proposalError": 0,
+        "height": 29.757389127463384,
+        "staticCount": 1250,
+        "movingMeshCount": 1989,
+        "static": {
+          "passes": 2,
+          "draws": 2601,
+          "triangles": 1082790
+        },
+        "moving": {
+          "casters": 1085,
+          "width": 64,
+          "mapSize": 1536,
+          "pitch": 0.041666666666666664,
+          "coverage": [
+            -37.60262666230307,
+            -126.1117565432427,
+            12.93589250402028,
+            -102.29490454502285
+          ],
+          "centre": [
+            -12.333333333333332,
+            -114.20833333333333
+          ],
+          "refresh": true,
+          "passes": 1,
+          "draws": 1085,
+          "triangles": 51502,
+          "generation": 8,
+          "lastMap": {
+            "casters": 1085,
+            "width": 64,
+            "mapSize": 1536,
+            "pitch": 0.041666666666666664,
+            "coverage": [
+              -37.60262666230307,
+              -126.1117565432427,
+              12.93589250402028,
+              -102.29490454502285
+            ],
+            "centre": [
+              -12.333333333333332,
+              -114.20833333333333
+            ],
+            "refresh": true,
+            "generation": 8,
+            "passes": 1,
+            "draws": 1085,
+            "triangles": 51502
+          }
+        },
+        "history": {
+          "staticPasses": 20,
+          "movingPasses": 8,
+          "staticTriangles": 9839802,
+          "movingTriangles": 411728,
+          "combinedPasses": 2
+        }
+      },
+      "coverage": {
+        "vertices": 198,
+        "fullFraction": 1,
+        "partialFraction": 1,
+        "meanWeight": 1,
+        "minWeight": 1
+      },
+      "volume": {
+        "active": true,
+        "reason": "active",
+        "mode": "shadow",
+        "source": "ambient shared depth",
+        "refreshed": false,
+        "depthGeneration": 10,
+        "last": null,
+        "occlusionRequested": true,
+        "baseDensity": 0.0015,
+        "mistDensity": 0,
+        "steps": 64,
+        "occlusion": true,
+        "localBlend": 1,
+        "localWeights": [
+          1,
+          0
+        ],
+        "localViewport": true,
+        "submissionMs": 0.19999999999708962
+      },
+      "sha": "e2429163cc624fd55b136feab401ec4871bc4b34443e156e64833f5f49e2929f",
+      "errors": []
+    }
+  },
+  "handsetAcceptance": false,
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-split-shadows.html?v=f38f4793cfe3f6282a70fb8d1d82d21ba0636f73",
+  "combined": "https://bonoj.github.io/jit/arbitraria-integration/settlement-split-shadows.html?v=f38f4793cfe3f6282a70fb8d1d82d21ba0636f73&cadence=combined"
 }
