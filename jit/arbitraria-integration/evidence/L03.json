@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "L03",
-  "status": "qualified-await-live",
+  "status": "complete",
   "source": "0cea87a3118a449a9f3c00c1280e5af8007ea4d6",
   "candidate": "324eabcf778a9088cb32ae9e71174003657b2159",
   "originalRejected": 52949546919,
@@ -817,5 +817,115 @@
     "errors": []
   },
   "privateCompute": false,
-  "canonicalAdoption": false
+  "canonicalAdoption": false,
+  "publication": {
+    "commit": "324eabcf778a9088cb32ae9e71174003657b2159",
+    "publisher": 52952840350,
+    "observer": 52952829683,
+    "verifiedFiles": 288,
+    "attempt": 3
+  },
+  "liveBrowser": {
+    "sha": "7d271d509dcdc0cdf03f7d9f4a0c2361d8021540ccb030029d89c4ceb34d7eea",
+    "target": 78254,
+    "day": 87,
+    "both": 1,
+    "farms": 26,
+    "cargo": 31,
+    "samples": 41,
+    "maxSpeed": 1.1996602010776376,
+    "footMax": 0,
+    "window": {
+      "start": 30852,
+      "end": 31092
+    },
+    "counts": {
+      "rawSource": 0,
+      "rawOrigin": 0,
+      "rawStage": 0,
+      "rough": 2,
+      "primaryResidue": 24,
+      "secondaryIn": 0,
+      "sized": 39,
+      "trim": 13,
+      "installed": 18
+    },
+    "harvested": 96,
+    "harvestReceipts": 2,
+    "environment": {
+      "tick": 189,
+      "revision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+      "environmentDigest": "10f55aaa3f7f1c42adad7ee78278ce5863114748ee0518b201863ef3627071c0",
+      "depthDigest": "7793a80eb573df80df14ae0c3bc8082ed105b5911806d6da95e2e4ecb7be1d20",
+      "farms": 509,
+      "locality": {
+        "sourceNodes": 788,
+        "renderVertices": 15625,
+        "renderTriangles": 30752,
+        "dirtyChunks": 61,
+        "totalChunks": 169,
+        "dirtyCells": 5536,
+        "totalCells": 15376,
+        "evaluatedVertices": 5960,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 2494,
+        "waterPositionVertices": 31353,
+        "waterNormalVertices": 31353,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 3,
+        "setupMs": 16.10000000000582,
+        "updateMs": 72.39999999999418,
+        "worldObjectsPreserved": true,
+        "groundGeometryPreserved": true,
+        "waterGeometryPreserved": true,
+        "fullBuilds": 0
+      },
+      "plantVisibilityChanged": 0,
+      "plantVisibilityPreserved": true,
+      "sourceUnchanged": true,
+      "authority": "current native accepted cultivation and quantized water; original vegetation and architecture reference"
+    },
+    "farmCredit": 235000,
+    "machines": {
+      "primary": {
+        "processed": 56,
+        "angle": 84,
+        "energy": {
+          "grantedJ": 340,
+          "drawJ": 241.75893194930853,
+          "workJ": 168,
+          "lossJ": 73.7589319493085,
+          "unusedJ": 98.2410680506915
+        },
+        "condition": {
+          "wear": 15.07380304394383,
+          "failed": false,
+          "repairs": 2
+        },
+        "rackPaid": 9
+      },
+      "secondary": {
+        "processed": 52,
+        "angle": 78,
+        "energy": {
+          "grantedJ": 320,
+          "drawJ": 224.4904368100722,
+          "workJ": 156,
+          "lossJ": 68.49043681007218,
+          "unusedJ": 95.50956318992782
+        },
+        "condition": {
+          "wear": 8.282817112233554,
+          "failed": false,
+          "repairs": 2
+        },
+        "rackPaid": 9
+      }
+    },
+    "errors": []
+  }
 }
