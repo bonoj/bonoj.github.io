@@ -1,0 +1,1466 @@
+{
+  "schema": 1,
+  "id": "AGR05C",
+  "source": "916f133e963907c261a6afdf06ce07906dd01bc7",
+  "previous": "e5645112c9715ddc865e1347949f1db7f860826c",
+  "scope": [
+    {
+      "path": "jit/arbitraria-integration/cultivation-work-v2.mjs",
+      "blob": "456615f51f59dadfcc37638f69db905b50492099"
+    },
+    {
+      "path": "jit/arbitraria-integration/seed-expansion-v1.mjs",
+      "blob": "9f7c7bb682a2ee27eeb2e4ac7428d2d834fc6393"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-planner-v9.mjs",
+      "blob": "608a99701af8f41dca995cc7ab589bdda39eea71"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-domain-v9.mjs",
+      "blob": "eff4839c99e30824df248a3a1c97b90d4177b9ba"
+    },
+    {
+      "path": "jit/arbitraria-integration/daily-owner-v10.mjs",
+      "blob": "b426784e80c547d266127226511baab1635df277"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-world-v10.mjs",
+      "blob": "96b76679a38d76e68bfc318d1f51721743540bfa"
+    },
+    {
+      "path": "jit/arbitraria-integration/reserve-policy-v4.mjs",
+      "blob": "b727ad99fff6a632669a5e639b8ef5e9e43c39c3"
+    },
+    {
+      "path": "jit/arbitraria-integration/construction-worker-v6.mjs",
+      "blob": "543826ff9526eb4326422a582804f33e85be232f"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v19.mjs",
+      "blob": "be01d176943cf5231391a7ef1d560c3f5aa8bcd6"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-seeds.html",
+      "blob": "13015e62dd9d4f9d919d69af3a57e427ddf814c6"
+    }
+  ],
+  "run": 53009975531,
+  "nativeRun": 53009975626,
+  "proof": {
+    "initial": {
+      "target": 24153,
+      "sha": "c27beda331556e91a3a63a4069d588f696673bf420efea8cd63272dbf4881d4e"
+    },
+    "boundary": 648000,
+    "actor": "site:11300:slot:001",
+    "pickup": {
+      "kind": "seed-pickup",
+      "at": 671169,
+      "end": 671409,
+      "from": [
+        220,
+        13.81010061937439,
+        91.6
+      ],
+      "to": [
+        220,
+        13.81010061937439,
+        91.6
+      ],
+      "fromHeading": 0,
+      "toHeading": 3.141592653589793,
+      "plot": 11040,
+      "seedId": "seed:crop:95:11040",
+      "seedSource": "local",
+      "heading": 3.141592653589793,
+      "station": [
+        220,
+        13.81010061937439,
+        91.6
+      ],
+      "row": 91.38666666666667
+    },
+    "carry": {
+      "kind": "seed-carry",
+      "at": 671409,
+      "end": 672970,
+      "from": [
+        220,
+        13.81010061937439,
+        91.6
+      ],
+      "to": [
+        216,
+        13.76716016993347,
+        95.6
+      ],
+      "fromHeading": 3.141592653589793,
+      "toHeading": 0,
+      "startHeading": 3.141592654,
+      "route": {
+        "id": "96:farm:path:10969:12229",
+        "from": 10969,
+        "to": 12229,
+        "points": [
+          [
+            220,
+            13.81010061937439,
+            91.6
+          ],
+          [
+            218,
+            13.741835092855991,
+            91.6
+          ],
+          [
+            218,
+            13.823199673958456,
+            95.6
+          ],
+          [
+            216,
+            13.76716016993347,
+            95.6
+          ]
+        ]
+      },
+      "travelTicks": 1483,
+      "turnTicks": 78,
+      "edges": 20
+    },
+    "place": {
+      "kind": "seed-place",
+      "at": 672970,
+      "end": 673210,
+      "from": [
+        216,
+        13.76716016993347,
+        95.6
+      ],
+      "to": [
+        216,
+        13.76716016993347,
+        95.6
+      ],
+      "fromHeading": 0,
+      "toHeading": 3.141592653589793,
+      "plot": 11166,
+      "seedId": "seed:crop:95:11040",
+      "seedSource": "local",
+      "heading": 3.141592653589793,
+      "station": [
+        216,
+        13.76716016993347,
+        95.6
+      ],
+      "row": 95.38666666666667
+    },
+    "plant": {
+      "kind": "plant",
+      "toolId": "site:11300:slot:001:cultivator-kit",
+      "toolKind": "dibber",
+      "at": 673210,
+      "end": 673709,
+      "from": [
+        216,
+        13.76716016993347,
+        95.6
+      ],
+      "to": [
+        216,
+        13.76716016993347,
+        95.6
+      ],
+      "fromHeading": 3.141592653589793,
+      "toHeading": 3.141592653589793,
+      "plot": 11166,
+      "area": 2.9461389902672677,
+      "seedId": "seed:crop:95:11040",
+      "cropEpoch": 1,
+      "readyAt": 673210,
+      "heading": 3.141592653589793,
+      "station": [
+        216,
+        13.76716016993347,
+        95.6
+      ],
+      "row": 95.38666666666667
+    },
+    "empty": {
+      "cell": 11166,
+      "epoch": 0,
+      "form": "broadleaf",
+      "stage": "unplanted",
+      "development": 0,
+      "committedDevelopment": 0,
+      "available": 0,
+      "standing": 0,
+      "wet": false,
+      "harvestedAt": null,
+      "establishedAt": null,
+      "seed": null,
+      "plantingEligibleAt": null,
+      "careCount": 0,
+      "readyAt": null,
+      "latentQuanta": 0
+    },
+    "carried": {
+      "root": [
+        218,
+        13.787452875313603,
+        93.95056821828005
+      ],
+      "seedCarry": 1,
+      "phase": "seed-carry"
+    },
+    "custody": {
+      "actor": "site:11300:slot:001",
+      "seed": {
+        "id": "seed:crop:95:11040",
+        "originHarvestLot": "crop:95:11040",
+        "cell": 11040,
+        "epoch": 7,
+        "issuedAt": 634250,
+        "readyAt": 637130,
+        "originCell": 11040,
+        "form": "broadleaf",
+        "extra": false
+      },
+      "source": "local",
+      "pickedAt": 671409
+    },
+    "received": {
+      "cell": 11166,
+      "epoch": 0,
+      "form": "broadleaf",
+      "stage": "unplanted",
+      "development": 0,
+      "committedDevelopment": 0,
+      "available": 0,
+      "standing": 0,
+      "wet": false,
+      "harvestedAt": null,
+      "establishedAt": null,
+      "seed": "seed:crop:95:11040",
+      "plantingEligibleAt": 673210,
+      "careCount": 0,
+      "readyAt": null,
+      "latentQuanta": 0
+    },
+    "germinated": {
+      "cell": 11166,
+      "epoch": 1,
+      "form": "broadleaf",
+      "stage": "growing",
+      "development": 0.016666666666666666,
+      "committedDevelopment": 0,
+      "available": 0,
+      "standing": 0,
+      "wet": false,
+      "harvestedAt": null,
+      "establishedAt": 673709,
+      "seed": null,
+      "plantingEligibleAt": null,
+      "careCount": 0,
+      "readyAt": 745709,
+      "latentQuanta": 7.233333333333333
+    },
+    "barren": [
+      {
+        "id": "crop:11166:1:-1",
+        "cell": 11166,
+        "type": "broadleaf",
+        "base": 0.951510937679559,
+        "actualY": 0.007612087298184633,
+        "visual": {
+          "stage": "unplanted",
+          "development": 0,
+          "cut": 0,
+          "sx": 0.008,
+          "sy": 0.008
+        }
+      },
+      {
+        "id": "crop:11166:2:-1",
+        "cell": 11166,
+        "type": "broadleaf",
+        "base": 0.837860075905919,
+        "actualY": 0.006702880375087261,
+        "visual": {
+          "stage": "unplanted",
+          "development": 0,
+          "cut": 0,
+          "sx": 0.008,
+          "sy": 0.008
+        }
+      },
+      {
+        "id": "crop:11166:3:-1",
+        "cell": 11166,
+        "type": "broadleaf",
+        "base": 0.9539809260610491,
+        "actualY": 0.007631847634911537,
+        "visual": {
+          "stage": "unplanted",
+          "development": 0,
+          "cut": 0,
+          "sx": 0.008,
+          "sy": 0.008
+        }
+      }
+    ],
+    "grown": [
+      {
+        "id": "crop:11166:1:-1",
+        "cell": 11166,
+        "type": "broadleaf",
+        "base": 0.951510937679559,
+        "actualY": 0.0860324501991272,
+        "visual": {
+          "stage": "growing",
+          "development": 0.016666666666666666,
+          "cut": 0,
+          "sx": 0.33811557810392123,
+          "sy": 0.09041666666666666
+        }
+      },
+      {
+        "id": "crop:11166:2:-1",
+        "cell": 11166,
+        "type": "broadleaf",
+        "base": 0.837860075905919,
+        "actualY": 0.0757565125823021,
+        "visual": {
+          "stage": "growing",
+          "development": 0.016666666666666666,
+          "cut": 0,
+          "sx": 0.33811557810392123,
+          "sy": 0.09041666666666666
+        }
+      },
+      {
+        "id": "crop:11166:3:-1",
+        "cell": 11166,
+        "type": "broadleaf",
+        "base": 0.9539809260610491,
+        "actualY": 0.08625577390193939,
+        "visual": {
+          "stage": "growing",
+          "development": 0.016666666666666666,
+          "cut": 0,
+          "sx": 0.33811557810392123,
+          "sy": 0.09041666666666666
+        }
+      }
+    ],
+    "proof": {
+      "target": 674909,
+      "sha": "cdcf6516df912f585ee3f6db6e6831faea987f4e077de99e3443b18db9400f14"
+    },
+    "errors": []
+  },
+  "nativeProof": {
+    "trace": [
+      {
+        "day": 88,
+        "people": 27,
+        "food": 51,
+        "plots": 71,
+        "unplanted": 0,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 120,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 26336,
+          "lost": 56,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 70,
+        "seedUsed": 70,
+        "paid": 37,
+        "newPlots": [],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 0
+        },
+        "plannedMoves": 0,
+        "plannedNursery": 0,
+        "sha": "11b2b6bfad8eeca1f3852374a364f86b7d41c1083334762b7d32e4b574b6bf57"
+      },
+      {
+        "day": 89,
+        "people": 27,
+        "food": 34,
+        "plots": 71,
+        "unplanted": 0,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 5038,
+          "initial": 26512,
+          "grown": 14739,
+          "harvested": 36152,
+          "lost": 61,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 98,
+        "seedUsed": 96,
+        "paid": 37,
+        "newPlots": [],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 0
+        },
+        "plannedMoves": 0,
+        "plannedNursery": 0,
+        "sha": "5531c4164379738f60aa39f1471a33760582475788cf69d3bfbb36595bf5b722"
+      },
+      {
+        "day": 90,
+        "people": 27,
+        "food": 40,
+        "plots": 71,
+        "unplanted": 0,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 1665,
+          "initial": 26512,
+          "grown": 45029,
+          "harvested": 69815,
+          "lost": 61,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 163,
+        "seedUsed": 157,
+        "paid": 37,
+        "newPlots": [],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 0
+        },
+        "plannedMoves": 0,
+        "plannedNursery": 0,
+        "sha": "da001840448505786818ebe957040ae639579486701fbdaeeb95c9ec8a6c6094"
+      },
+      {
+        "day": 91,
+        "people": 27,
+        "food": 22,
+        "plots": 71,
+        "unplanted": 0,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 2899,
+          "initial": 26512,
+          "grown": 55205,
+          "harvested": 78753,
+          "lost": 65,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 188,
+        "seedUsed": 183,
+        "paid": 43,
+        "newPlots": [],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 0
+        },
+        "plannedMoves": 0,
+        "plannedNursery": 0,
+        "sha": "e1615a76844000204f2234b46fc0aef4bad8dff5db347bf3420bdfcb1bf181b0"
+      },
+      {
+        "day": 92,
+        "people": 27,
+        "food": 16,
+        "plots": 71,
+        "unplanted": 0,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 598,
+          "initial": 26512,
+          "grown": 86995,
+          "harvested": 112842,
+          "lost": 67,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 253,
+        "seedUsed": 244,
+        "paid": 59,
+        "newPlots": [],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 0
+        },
+        "plannedMoves": 0,
+        "plannedNursery": 0,
+        "sha": "200d736fc3f016f9b3fbbd88927b78604c635acadbd7f480506bca722fd85f90"
+      },
+      {
+        "day": 93,
+        "people": 27,
+        "food": 14,
+        "plots": 71,
+        "unplanted": 0,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 2987,
+          "initial": 26512,
+          "grown": 96790,
+          "harvested": 120243,
+          "lost": 72,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 273,
+        "seedUsed": 267,
+        "paid": 65,
+        "newPlots": [],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 0
+        },
+        "plannedMoves": 0,
+        "plannedNursery": 0,
+        "sha": "5e827c4dbd68bee1acc46f09f0baa141b1d22072538e024168922f8576e47d7d"
+      },
+      {
+        "day": 94,
+        "people": 27,
+        "food": 15,
+        "plots": 71,
+        "unplanted": 0,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 1446,
+          "initial": 26512,
+          "grown": 127244,
+          "harvested": 152234,
+          "lost": 76,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 333,
+        "seedUsed": 329,
+        "paid": 66,
+        "newPlots": [],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 0
+        },
+        "plannedMoves": 0,
+        "plannedNursery": 0,
+        "sha": "bbc762603232d9a21f0efa638426a8beb8ca2d475db4fd6b4e799b15fa017301"
+      },
+      {
+        "day": 95,
+        "people": 27,
+        "food": 5,
+        "plots": 71,
+        "unplanted": 0,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 1916,
+          "initial": 26512,
+          "grown": 137549,
+          "harvested": 162065,
+          "lost": 80,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 358,
+        "seedUsed": 354,
+        "paid": 69,
+        "newPlots": [],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 0
+        },
+        "plannedMoves": 0,
+        "plannedNursery": 0,
+        "sha": "283060a8cf484cf2e5fe53bf61b009ff05c3a311045976255701e6b702a1ae43"
+      },
+      {
+        "day": 96,
+        "people": 27,
+        "food": 11,
+        "plots": 72,
+        "unplanted": 1,
+        "seedSurplus": 0,
+        "transfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "balance": {
+          "stock": 779,
+          "initial": 26512,
+          "grown": 169045,
+          "harvested": 194697,
+          "lost": 81,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedIssued": 420,
+        "seedUsed": 418,
+        "paid": 72,
+        "newPlots": [
+          {
+            "cell": 11166,
+            "source": 10660,
+            "seedId": "seed:crop:89:10660",
+            "sourceKind": "local",
+            "form": "broadleaf"
+          }
+        ],
+        "target": {
+          "cereal": 5,
+          "broadleaf": 20
+        },
+        "plannedMoves": 1,
+        "plannedNursery": 3,
+        "sha": "58d3170d7d451ec3cc4189d9dc5a48f516532bbf47263fb029cbcbdc32d91300"
+      },
+      {
+        "day": 97,
+        "people": 24,
+        "food": 0,
+        "plots": 75,
+        "unplanted": 3,
+        "seedSurplus": 3,
+        "transfers": 1,
+        "retainedTransfers": 1,
+        "propagations": 3,
+        "propagated": 396,
+        "balance": {
+          "stock": 1169,
+          "initial": 26512,
+          "grown": 181077,
+          "harvested": 205941,
+          "lost": 83,
+          "propagated": 396,
+          "residual": 0
+        },
+        "seedIssued": 454,
+        "seedUsed": 445,
+        "paid": 72,
+        "newPlots": [
+          {
+            "cell": 12188,
+            "source": 10661,
+            "seedId": "seed:surplus:crop:96:10661",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 12190,
+            "source": 10920,
+            "seedId": "seed:surplus:crop:96:10920",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 10534,
+            "source": 11425,
+            "seedId": "seed:surplus:crop:96:11425",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          }
+        ],
+        "target": {
+          "cereal": 5,
+          "broadleaf": 17
+        },
+        "plannedMoves": 3,
+        "plannedNursery": 3,
+        "sha": "475d3a8dca46d43c1e579e9336289a23910ccfc0fe076dc4319bcad1cae05225"
+      },
+      {
+        "day": 98,
+        "people": 24,
+        "food": 7,
+        "plots": 78,
+        "unplanted": 3,
+        "seedSurplus": 3,
+        "transfers": 4,
+        "retainedTransfers": 1,
+        "propagations": 6,
+        "propagated": 1066,
+        "balance": {
+          "stock": 1445,
+          "initial": 26512,
+          "grown": 212619,
+          "harvested": 236536,
+          "lost": 84,
+          "propagated": 1066,
+          "residual": 0
+        },
+        "seedIssued": 515,
+        "seedUsed": 508,
+        "paid": 72,
+        "newPlots": [
+          {
+            "cell": 10413,
+            "source": 10538,
+            "seedId": "seed:surplus:crop:97:10538",
+            "sourceKind": "cache",
+            "form": "cereal"
+          },
+          {
+            "cell": 10285,
+            "source": 11297,
+            "seedId": "seed:surplus:crop:97:11297",
+            "sourceKind": "cache",
+            "form": "cereal"
+          },
+          {
+            "cell": 12185,
+            "source": 12062,
+            "seedId": "seed:surplus:crop:97:12062",
+            "sourceKind": "cache",
+            "form": "cereal"
+          }
+        ],
+        "target": {
+          "cereal": 1,
+          "broadleaf": 17
+        },
+        "plannedMoves": 3,
+        "plannedNursery": 3,
+        "sha": "862dbcd333ab1c98e4bb880651a232b0879bfe939c77b3abdb542ce0ff1df31b"
+      },
+      {
+        "day": 99,
+        "people": 23,
+        "food": 0,
+        "plots": 81,
+        "unplanted": 3,
+        "seedSurplus": 3,
+        "transfers": 7,
+        "retainedTransfers": 1,
+        "propagations": 9,
+        "propagated": 1464,
+        "balance": {
+          "stock": 1757,
+          "initial": 26512,
+          "grown": 223575,
+          "harvested": 246779,
+          "lost": 87,
+          "propagated": 1464,
+          "residual": 0
+        },
+        "seedIssued": 546,
+        "seedUsed": 537,
+        "paid": 72,
+        "newPlots": [
+          {
+            "cell": 10409,
+            "source": 10534,
+            "seedId": "seed:surplus:crop:98:10534",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 10408,
+            "source": 11047,
+            "seedId": "seed:surplus:crop:98:11047",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 10912,
+            "source": 11424,
+            "seedId": "seed:surplus:crop:98:11424",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          }
+        ],
+        "target": {
+          "cereal": 1,
+          "broadleaf": 14
+        },
+        "plannedMoves": 3,
+        "plannedNursery": 3,
+        "sha": "59e1d36aa18b7de9de27bb21420904af5d8c1180e27152b145bb6c2b9de2f308"
+      },
+      {
+        "day": 100,
+        "people": 23,
+        "food": 12,
+        "plots": 84,
+        "unplanted": 3,
+        "seedSurplus": 3,
+        "transfers": 10,
+        "retainedTransfers": 1,
+        "propagations": 12,
+        "propagated": 1972,
+        "balance": {
+          "stock": 1399,
+          "initial": 26512,
+          "grown": 256333,
+          "harvested": 279386,
+          "lost": 88,
+          "propagated": 1972,
+          "residual": 0
+        },
+        "seedIssued": 610,
+        "seedUsed": 606,
+        "paid": 72,
+        "newPlots": [
+          {
+            "cell": 10533,
+            "source": 11173,
+            "seedId": "seed:surplus:crop:99:11173",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 10659,
+            "source": 11678,
+            "seedId": "seed:surplus:crop:99:11678",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 10286,
+            "source": 11041,
+            "seedId": "seed:surplus:crop:99:11041",
+            "sourceKind": "cache",
+            "form": "cereal"
+          }
+        ],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 11
+        },
+        "plannedMoves": 3,
+        "plannedNursery": 3,
+        "sha": "be00708bf07409f004c4988a042325a8319b0ecd308ba822d1197837ad1fc714"
+      },
+      {
+        "day": 101,
+        "people": 23,
+        "food": 4,
+        "plots": 87,
+        "unplanted": 3,
+        "seedSurplus": 3,
+        "transfers": 13,
+        "retainedTransfers": 1,
+        "propagations": 15,
+        "propagated": 2396,
+        "balance": {
+          "stock": 1650,
+          "initial": 26512,
+          "grown": 271091,
+          "harvested": 293469,
+          "lost": 88,
+          "propagated": 2396,
+          "residual": 0
+        },
+        "seedIssued": 650,
+        "seedUsed": 643,
+        "paid": 72,
+        "newPlots": [
+          {
+            "cell": 10284,
+            "source": 10408,
+            "seedId": "seed:surplus:crop:100:10408",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 12316,
+            "source": 10535,
+            "seedId": "seed:surplus:crop:100:10535",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 10283,
+            "source": 11166,
+            "seedId": "seed:surplus:crop:100:11166",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          }
+        ],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 8
+        },
+        "plannedMoves": 2,
+        "plannedNursery": 3,
+        "sha": "58abf001f5a1d10218a8a37b19105deed6c6fe9e37b0a25dd1e2fe47581489fb"
+      },
+      {
+        "day": 102,
+        "people": 23,
+        "food": 18,
+        "plots": 89,
+        "unplanted": 4,
+        "seedSurplus": 4,
+        "transfers": 15,
+        "retainedTransfers": 1,
+        "propagations": 18,
+        "propagated": 2724,
+        "balance": {
+          "stock": 1921,
+          "initial": 26512,
+          "grown": 306751,
+          "harvested": 328529,
+          "lost": 89,
+          "propagated": 2724,
+          "residual": 0
+        },
+        "seedIssued": 719,
+        "seedUsed": 712,
+        "paid": 72,
+        "newPlots": [
+          {
+            "cell": 10407,
+            "source": 11175,
+            "seedId": "seed:surplus:crop:101:11175",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 12315,
+            "source": 11679,
+            "seedId": "seed:surplus:crop:101:11679",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          }
+        ],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 7
+        },
+        "plannedMoves": 2,
+        "plannedNursery": 3,
+        "sha": "af3599917fbcf49ca78f19dc403f69d03d9aabe661b48dd488e910602183fde1"
+      },
+      {
+        "day": 103,
+        "people": 23,
+        "food": 13,
+        "plots": 92,
+        "unplanted": 5,
+        "seedSurplus": 5,
+        "transfers": 17,
+        "retainedTransfers": 1,
+        "propagations": 21,
+        "propagated": 3125,
+        "balance": {
+          "stock": 2432,
+          "initial": 26512,
+          "grown": 322970,
+          "harvested": 343707,
+          "lost": 218,
+          "propagated": 3125,
+          "residual": 0
+        },
+        "seedIssued": 760,
+        "seedUsed": 746,
+        "paid": 72,
+        "newPlots": [
+          {
+            "cell": 12317,
+            "source": 10919,
+            "seedId": "seed:surplus:crop:102:10919",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 10282,
+            "source": 10920,
+            "seedId": "seed:surplus:crop:102:10920",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          },
+          {
+            "cell": 10532,
+            "source": 11424,
+            "seedId": "seed:surplus:crop:102:11424",
+            "sourceKind": "cache",
+            "form": "broadleaf"
+          }
+        ],
+        "target": {
+          "cereal": 0,
+          "broadleaf": 4
+        },
+        "plannedMoves": 3,
+        "plannedNursery": 3,
+        "sha": "180f11ba066273744720a8921c0c047dbcdce20a2b95f7371688d5f52295e041"
+      }
+    ],
+    "moves": [
+      {
+        "day": 96,
+        "source": 11040,
+        "cell": 11166,
+        "seed": "seed:crop:95:11040",
+        "kind": "local",
+        "actor": "site:11300:slot:001"
+      },
+      {
+        "day": 97,
+        "source": 10920,
+        "cell": 12188,
+        "seed": "seed:surplus:crop:96:10920",
+        "kind": "cache",
+        "actor": "site:11300:slot:002"
+      },
+      {
+        "day": 97,
+        "source": 11425,
+        "cell": 12190,
+        "seed": "seed:surplus:crop:96:11425",
+        "kind": "cache",
+        "actor": "site:11300:slot:001"
+      },
+      {
+        "day": 97,
+        "source": 10661,
+        "cell": 10534,
+        "seed": "seed:surplus:crop:96:10661",
+        "kind": "cache",
+        "actor": "site:11300:slot:003"
+      },
+      {
+        "day": 98,
+        "source": 11297,
+        "cell": 12185,
+        "seed": "seed:surplus:crop:97:11297",
+        "kind": "cache",
+        "actor": "site:11300:slot:001"
+      },
+      {
+        "day": 98,
+        "source": 12062,
+        "cell": 10413,
+        "seed": "seed:surplus:crop:97:12062",
+        "kind": "cache",
+        "actor": "site:11300:slot:002"
+      },
+      {
+        "day": 98,
+        "source": 10538,
+        "cell": 10285,
+        "seed": "seed:surplus:crop:97:10538",
+        "kind": "cache",
+        "actor": "site:11300:slot:003"
+      },
+      {
+        "day": 99,
+        "source": 11424,
+        "cell": 10409,
+        "seed": "seed:surplus:crop:98:11424",
+        "kind": "cache",
+        "actor": "site:11300:slot:002"
+      },
+      {
+        "day": 99,
+        "source": 10534,
+        "cell": 10408,
+        "seed": "seed:surplus:crop:98:10534",
+        "kind": "cache",
+        "actor": "site:11300:slot:003"
+      },
+      {
+        "day": 99,
+        "source": 11047,
+        "cell": 10912,
+        "seed": "seed:surplus:crop:98:11047",
+        "kind": "cache",
+        "actor": "site:11300:slot:001"
+      },
+      {
+        "day": 100,
+        "source": 11173,
+        "cell": 10659,
+        "seed": "seed:surplus:crop:99:11173",
+        "kind": "cache",
+        "actor": "site:11300:slot:001"
+      },
+      {
+        "day": 100,
+        "source": 11041,
+        "cell": 10286,
+        "seed": "seed:surplus:crop:99:11041",
+        "kind": "cache",
+        "actor": "site:11300:slot:003"
+      },
+      {
+        "day": 100,
+        "source": 11678,
+        "cell": 10533,
+        "seed": "seed:surplus:crop:99:11678",
+        "kind": "cache",
+        "actor": "site:11300:slot:002"
+      },
+      {
+        "day": 101,
+        "source": 10535,
+        "cell": 11040,
+        "seed": "seed:surplus:crop:100:10535",
+        "kind": "cache",
+        "actor": "site:11300:slot:002"
+      },
+      {
+        "day": 101,
+        "source": 11166,
+        "cell": 12316,
+        "seed": "seed:surplus:crop:100:11166",
+        "kind": "cache",
+        "actor": "site:11300:slot:001"
+      },
+      {
+        "day": 102,
+        "source": 11175,
+        "cell": 12315,
+        "seed": "seed:surplus:crop:101:11175",
+        "kind": "cache",
+        "actor": "site:11300:slot:001"
+      },
+      {
+        "day": 102,
+        "source": 11679,
+        "cell": 10407,
+        "seed": "seed:surplus:crop:101:11679",
+        "kind": "cache",
+        "actor": "site:11300:slot:002"
+      }
+    ],
+    "nurseries": [
+      {
+        "day": 96,
+        "plot": 11425,
+        "lot": "crop:96:11425",
+        "food": 284,
+        "diverted": 142
+      },
+      {
+        "day": 96,
+        "plot": 10920,
+        "lot": "crop:96:10920",
+        "food": 235,
+        "diverted": 118
+      },
+      {
+        "day": 96,
+        "plot": 10661,
+        "lot": "crop:96:10661",
+        "food": 272,
+        "diverted": 136
+      },
+      {
+        "day": 97,
+        "plot": 12062,
+        "lot": "crop:97:12062",
+        "food": 458,
+        "diverted": 230
+      },
+      {
+        "day": 97,
+        "plot": 10538,
+        "lot": "crop:97:10538",
+        "food": 416,
+        "diverted": 208
+      },
+      {
+        "day": 97,
+        "plot": 11297,
+        "lot": "crop:97:11297",
+        "food": 464,
+        "diverted": 232
+      },
+      {
+        "day": 98,
+        "plot": 11047,
+        "lot": "crop:98:11047",
+        "food": 232,
+        "diverted": 116
+      },
+      {
+        "day": 98,
+        "plot": 11424,
+        "lot": "crop:98:11424",
+        "food": 289,
+        "diverted": 145
+      },
+      {
+        "day": 98,
+        "plot": 10534,
+        "lot": "crop:98:10534",
+        "food": 273,
+        "diverted": 137
+      },
+      {
+        "day": 99,
+        "plot": 11678,
+        "lot": "crop:99:11678",
+        "food": 284,
+        "diverted": 142
+      },
+      {
+        "day": 99,
+        "plot": 11173,
+        "lot": "crop:99:11173",
+        "food": 259,
+        "diverted": 130
+      },
+      {
+        "day": 99,
+        "plot": 11041,
+        "lot": "crop:99:11041",
+        "food": 472,
+        "diverted": 236
+      },
+      {
+        "day": 100,
+        "plot": 11166,
+        "lot": "crop:100:11166",
+        "food": 294,
+        "diverted": 147
+      },
+      {
+        "day": 100,
+        "plot": 10535,
+        "lot": "crop:100:10535",
+        "food": 275,
+        "diverted": 138
+      },
+      {
+        "day": 100,
+        "plot": 10408,
+        "lot": "crop:100:10408",
+        "food": 276,
+        "diverted": 139
+      },
+      {
+        "day": 101,
+        "plot": 11175,
+        "lot": "crop:101:11175",
+        "food": 101,
+        "diverted": 51
+      },
+      {
+        "day": 101,
+        "plot": 10919,
+        "lot": "crop:101:10919",
+        "food": 261,
+        "diverted": 131
+      },
+      {
+        "day": 101,
+        "plot": 11679,
+        "lot": "crop:101:11679",
+        "food": 291,
+        "diverted": 146
+      },
+      {
+        "day": 102,
+        "plot": 10920,
+        "lot": "crop:102:10920",
+        "food": 241,
+        "diverted": 121
+      },
+      {
+        "day": 102,
+        "plot": 11424,
+        "lot": "crop:102:11424",
+        "food": 296,
+        "diverted": 148
+      },
+      {
+        "day": 102,
+        "plot": 10919,
+        "lot": "crop:102:10919",
+        "food": 263,
+        "diverted": 132
+      }
+    ],
+    "controls": [
+      "forged, duplicate, wrong owner, wet destination denied"
+    ],
+    "restores": [
+      {
+        "actor": "site:11300:slot:001",
+        "seed": "seed:crop:95:11040",
+        "pickup": {
+          "kind": "seed-pickup",
+          "at": 671169,
+          "end": 671409,
+          "from": [
+            220,
+            13.81010061937439,
+            91.6
+          ],
+          "to": [
+            220,
+            13.81010061937439,
+            91.6
+          ],
+          "fromHeading": 0,
+          "toHeading": 3.141592653589793,
+          "plot": 11040,
+          "seedId": "seed:crop:95:11040",
+          "seedSource": "local",
+          "heading": 3.141592653589793,
+          "station": [
+            220,
+            13.81010061937439,
+            91.6
+          ],
+          "row": 91.38666666666667
+        },
+        "carry": {
+          "kind": "seed-carry",
+          "at": 671409,
+          "end": 672970,
+          "from": [
+            220,
+            13.81010061937439,
+            91.6
+          ],
+          "to": [
+            216,
+            13.76716016993347,
+            95.6
+          ],
+          "fromHeading": 3.141592653589793,
+          "toHeading": 0,
+          "startHeading": 3.141592654,
+          "route": {
+            "id": "96:farm:path:10969:12229",
+            "from": 10969,
+            "to": 12229,
+            "points": [
+              [
+                220,
+                13.81010061937439,
+                91.6
+              ],
+              [
+                218,
+                13.741835092855991,
+                91.6
+              ],
+              [
+                218,
+                13.823199673958456,
+                95.6
+              ],
+              [
+                216,
+                13.76716016993347,
+                95.6
+              ]
+            ]
+          },
+          "travelTicks": 1483,
+          "turnTicks": 78,
+          "edges": 20
+        },
+        "place": {
+          "kind": "seed-place",
+          "at": 672970,
+          "end": 673210,
+          "from": [
+            216,
+            13.76716016993347,
+            95.6
+          ],
+          "to": [
+            216,
+            13.76716016993347,
+            95.6
+          ],
+          "fromHeading": 0,
+          "toHeading": 3.141592653589793,
+          "plot": 11166,
+          "seedId": "seed:crop:95:11040",
+          "seedSource": "local",
+          "heading": 3.141592653589793,
+          "station": [
+            216,
+            13.76716016993347,
+            95.6
+          ],
+          "row": 95.38666666666667
+        },
+        "plant": {
+          "kind": "plant",
+          "toolId": "site:11300:slot:001:cultivator-kit",
+          "toolKind": "dibber",
+          "at": 673210,
+          "end": 673709,
+          "from": [
+            216,
+            13.76716016993347,
+            95.6
+          ],
+          "to": [
+            216,
+            13.76716016993347,
+            95.6
+          ],
+          "fromHeading": 3.141592653589793,
+          "toHeading": 3.141592653589793,
+          "plot": 11166,
+          "area": 2.9461389902672677,
+          "seedId": "seed:crop:95:11040",
+          "cropEpoch": 1,
+          "readyAt": 673210,
+          "heading": 3.141592653589793,
+          "station": [
+            216,
+            13.76716016993347,
+            95.6
+          ],
+          "row": 95.38666666666667
+        },
+        "restore": "f6c6490528ea06beb34f5a4cef5796e76ecd2671068194bc6ceb38720ecab968",
+        "placed": "1318ebdf1967653283f0ee4c97d7012d79cff54f5768275d9a11d049d1adbb22"
+      }
+    ]
+  },
+  "authority": "Physical seed custody moves a unique retained or nursery entitlement through finite actual work. One third of mature productive quanta invested for extra token, not food; bounded matching prepared land, actual sow before growth. No calibrated seed mass. No private compute, shadows off."
+}
