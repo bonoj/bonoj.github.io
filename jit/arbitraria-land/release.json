@@ -1,480 +1,743 @@
 {
   "schema": 1,
-  "id": "LND05",
+  "id": "LND06",
   "sourceRepository": "bonoj/bonoj.github.io",
-  "sourceCommit": "f760a6549cc8aafae65312b35ea435e1e23b5a11",
+  "sourceCommit": "83018dc55205518203797d74bd88f762fbce0f52",
   "qualification": {
     "status": "passed",
-    "workflow": 52884494084,
-    "observations": 185,
-    "scenarios": 16,
-    "actual": {
-      "routeLength": 4.170696032933364,
-      "work": 16.504020997047224,
-      "cut": 6.601608398818939,
-      "fill": 6.601608398818826,
-      "geometry": "941090a3",
-      "admitted": false
-    },
-    "control": {
-      "work": 124.87276984203027,
-      "stock": [
-        {
-          "id": "independent:dry:tool-kit",
-          "type": "tool-kit",
-          "unit": "kit",
-          "quantity": 1,
-          "source": 0,
-          "reserved": 0,
-          "transit": 0,
-          "site": 1,
-          "installed": 0
-        },
-        {
-          "id": "independent:dry:footings",
-          "type": "footings",
-          "unit": "footings",
-          "quantity": 34,
-          "source": 0,
-          "reserved": 0,
-          "transit": 0,
-          "site": 0,
-          "installed": 34
-        },
-        {
-          "id": "independent:dry:beamM",
-          "type": "beamM",
-          "unit": "beamM",
-          "quantity": 121.68224149309364,
-          "source": 0,
-          "reserved": 0,
-          "transit": 0,
-          "site": 0,
-          "installed": 121.68224149309364
-        },
-        {
-          "id": "independent:dry:deckM2",
-          "type": "deckM2",
-          "unit": "deckM2",
-          "quantity": 109.89040867189213,
-          "source": 0,
-          "reserved": 0,
-          "transit": 0,
-          "site": 0,
-          "installed": 109.89040867189213
-        },
-        {
-          "id": "independent:dry:postM",
-          "type": "postM",
-          "unit": "postM",
-          "quantity": 12.565779999999998,
-          "source": 0,
-          "reserved": 0,
-          "transit": 0,
-          "site": 0,
-          "installed": 12.565779999999998
-        },
-        {
-          "id": "independent:dry:shoes",
-          "type": "shoes",
-          "unit": "shoes",
-          "quantity": 3,
-          "source": 0,
-          "reserved": 0,
-          "transit": 0,
-          "site": 0,
-          "installed": 3
-        }
-      ],
-      "contact": {
-        "level": 0.70954,
-        "stockMount": [
-          3.0300000000000002,
-          0.70954,
-          -3.58
-        ],
-        "contactError": 1.1102230246251565e-16,
-        "unsupported": 0
+    "workflow": 52887728999,
+    "priorFull": 52887412148,
+    "nativePilot": 52886554630,
+    "priorPhysical": 52886912810,
+    "observations": 852,
+    "scenarios": 12,
+    "actualAdmitted": false,
+    "independent": {
+      "level": 0.70954,
+      "probes": 322,
+      "route": 36,
+      "arrival": 7.145373698208679,
+      "counts": {
+        "feed": 0,
+        "workface": 0,
+        "product": 6,
+        "residue": 3
       },
-      "commissioned": true
+      "delivered": 3,
+      "energy": {
+        "initialJ": 300,
+        "remainingJ": 116.3490840321328,
+        "drawJ": 183.6509159678672,
+        "workJ": 36.00000000000008,
+        "lossJ": 147.65091596786712,
+        "idleLossJ": 143.78205128205033,
+        "transmissionLossJ": 3.8688646858168285,
+        "lossResidualJ": -3.9968028886505635e-14,
+        "balanceErrorJ": 0
+      },
+      "transport": {
+        "inboundEnergy": 12.861672656775621,
+        "outEnergy": 12.861672656775621,
+        "remaining": 4,
+        "inboundDistance": 8.574448437850414,
+        "outDistance": 8.574448437850414
+      },
+      "condition": {
+        "failed": false,
+        "wear": 14.43,
+        "repairs": [
+          {
+            "accepted": true,
+            "reason": "repair accepted",
+            "part": "paid-support:press:service-part:0",
+            "at": 15.5
+          },
+          {
+            "accepted": true,
+            "reason": "repair accepted",
+            "part": "paid-support:press:service-part:1",
+            "at": 32.75
+          }
+        ],
+        "serviceSpentJ": 12,
+        "parts": []
+      }
     },
     "browser": [
       {
-        "site": "actual",
-        "scenario": "observed",
-        "work": 0,
-        "installed": false,
-        "terrain": "091cf16a",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 0,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 0,
-          "dirtyChunks": 0,
-          "dirtyCells": 0,
-          "evaluatedVertices": 0,
-          "positionVertices": 0,
-          "normalVertices": 0,
-          "waterTrianglesReclipped": 0,
-          "waterTopologyChanged": false,
-          "updateMs": 0,
-          "totalChunks": 169,
-          "totalCells": 15376,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 0.10000000000582077
+        "scenario": "productive",
+        "admitted": true,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 6,
+          "residue": 3
         },
-        "actor": false
-      },
-      {
-        "site": "actual",
-        "scenario": "storm",
-        "work": 0,
-        "installed": false,
-        "terrain": "091cf16a",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 1,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 0,
-          "dirtyChunks": 0,
-          "dirtyCells": 0,
-          "evaluatedVertices": 0,
-          "positionVertices": 0,
-          "normalVertices": 0,
-          "waterTrianglesReclipped": 0,
-          "waterTopologyChanged": false,
-          "updateMs": 0,
-          "totalChunks": 169,
-          "totalCells": 15376,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 0
-        },
-        "actor": true
-      },
-      {
-        "site": "actual",
-        "scenario": "dry",
-        "work": 16.504020997047224,
-        "installed": false,
-        "terrain": "941090a3",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 3,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 3,
-          "sourceIndices": [
-            11798,
-            11925,
-            12052
+        "delivered": 3,
+        "transit": 0,
+        "source": 0,
+        "condition": {
+          "failed": false,
+          "wear": 14.43,
+          "repairs": [
+            {
+              "accepted": true,
+              "reason": "repair accepted",
+              "part": "paid-support:press:service-part:0",
+              "at": 15.5
+            },
+            {
+              "accepted": true,
+              "reason": "repair accepted",
+              "part": "paid-support:press:service-part:1",
+              "at": 32.75
+            }
           ],
-          "dirtyChunks": 4,
-          "totalChunks": 169,
-          "dirtyCells": 400,
-          "totalCells": 15376,
-          "chunkIds": [
-            114,
-            115,
-            127,
-            128
-          ],
-          "evaluatedVertices": 441,
-          "positionVertices": 8,
-          "normalVertices": 22,
-          "waterTrianglesReclipped": 28,
-          "waterPositionVertices": 0,
-          "waterNormalVertices": 0,
-          "waterTopologyChanged": false,
-          "boundsChanged": false,
-          "groundGeometryReused": true,
-          "waterGeometryReused": true,
-          "updateMs": 4.100000000005821,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 20.400000000023283
+          "serviceSpentJ": 12,
+          "parts": []
         },
-        "actor": true
+        "native": {
+          "support": {
+            "level": 0.70954,
+            "parts": 135,
+            "footings": 34,
+            "beams": 49,
+            "area": 102.4104,
+            "footError": 5.551115123125783e-17,
+            "rampError": 0,
+            "shoeTopIntrusion": 0,
+            "shoeCount": 3,
+            "paid": true,
+            "stockMount": [
+              3.0300000000000002,
+              0.70954,
+              -3.58
+            ]
+          },
+          "machine": {
+            "base": [
+              0,
+              0.70954,
+              0
+            ],
+            "tip": [
+              3.477749089538318,
+              2.93954,
+              2.15
+            ],
+            "expectedTip": [
+              3.477749089538318,
+              2.93954,
+              2.15
+            ],
+            "toolError": 0,
+            "linkError": 2.0471501066083617e-15,
+            "feed": 0,
+            "product": 6,
+            "residue": 3
+          }
+        },
+        "metrics": {
+          "calls": 585,
+          "triangles": 17294,
+          "solveMs": 1.1999999999534339,
+          "planMs": 192.09999999997672
+        }
       },
       {
-        "site": "actual",
         "scenario": "interrupted",
-        "work": 16.504020997047224,
-        "installed": false,
-        "terrain": "941090a3",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 7,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 3,
-          "sourceIndices": [
-            11798,
-            11925,
-            12052
+        "admitted": true,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 6,
+          "residue": 3
+        },
+        "delivered": 3,
+        "transit": 0,
+        "source": 0,
+        "condition": {
+          "failed": false,
+          "wear": 10.530000000000003,
+          "repairs": [
+            {
+              "accepted": true,
+              "reason": "repair accepted",
+              "part": "paid-support:press:service-part:0",
+              "at": 25.5
+            },
+            {
+              "accepted": true,
+              "reason": "repair accepted",
+              "part": "paid-support:press:service-part:1",
+              "at": 42.75
+            }
           ],
-          "dirtyChunks": 4,
-          "totalChunks": 169,
-          "dirtyCells": 400,
-          "totalCells": 15376,
-          "chunkIds": [
-            114,
-            115,
-            127,
-            128
-          ],
-          "evaluatedVertices": 441,
-          "positionVertices": 8,
-          "normalVertices": 22,
-          "waterTrianglesReclipped": 28,
-          "waterPositionVertices": 0,
-          "waterNormalVertices": 0,
-          "waterTopologyChanged": false,
-          "boundsChanged": false,
-          "groundGeometryReused": true,
-          "waterGeometryReused": true,
-          "updateMs": 5.399999999994179,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 31.300000000017462
+          "serviceSpentJ": 12,
+          "parts": []
         },
-        "actor": true
+        "native": {
+          "support": {
+            "level": 0.70954,
+            "parts": 135,
+            "footings": 34,
+            "beams": 49,
+            "area": 102.4104,
+            "footError": 5.551115123125783e-17,
+            "rampError": 0,
+            "shoeTopIntrusion": 0,
+            "shoeCount": 3,
+            "paid": true,
+            "stockMount": [
+              3.0300000000000002,
+              0.70954,
+              -3.58
+            ]
+          },
+          "machine": {
+            "base": [
+              0,
+              0.70954,
+              0
+            ],
+            "tip": [
+              3.4777490895383147,
+              2.93954,
+              2.15
+            ],
+            "expectedTip": [
+              3.4777490895383147,
+              2.93954,
+              2.15
+            ],
+            "toolError": 0,
+            "linkError": 1.6165091241761062e-15,
+            "feed": 0,
+            "product": 6,
+            "residue": 3
+          }
+        },
+        "metrics": {
+          "calls": 585,
+          "triangles": 17294,
+          "solveMs": 1.2000000000698492,
+          "planMs": 114.40000000002328
+        }
       },
       {
-        "site": "actual",
-        "scenario": "short-work",
-        "work": 2,
-        "installed": false,
-        "terrain": "03dbc637",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 9,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 1,
-          "sourceIndices": [
-            12052
-          ],
-          "dirtyChunks": 2,
-          "totalChunks": 169,
-          "dirtyCells": 200,
-          "totalCells": 15376,
-          "chunkIds": [
-            127,
-            128
-          ],
-          "evaluatedVertices": 231,
-          "positionVertices": 4,
-          "normalVertices": 14,
-          "waterTrianglesReclipped": 16,
-          "waterPositionVertices": 0,
-          "waterNormalVertices": 0,
-          "waterTopologyChanged": false,
-          "boundsChanged": false,
-          "groundGeometryReused": true,
-          "waterGeometryReused": true,
-          "updateMs": 3.7000000000116415,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 25.10000000000582
+        "scenario": "actual",
+        "admitted": false,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
         },
-        "actor": true
+        "delivered": 0,
+        "transit": 0,
+        "source": 12,
+        "condition": null,
+        "native": null,
+        "metrics": {
+          "calls": 0,
+          "triangles": 0,
+          "solveMs": 0,
+          "planMs": 0
+        }
       },
       {
-        "site": "actual",
-        "scenario": "low-transport",
-        "work": 0,
-        "installed": false,
-        "terrain": "091cf16a",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 10,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 0,
-          "dirtyChunks": 0,
-          "dirtyCells": 0,
-          "evaluatedVertices": 0,
-          "positionVertices": 0,
-          "normalVertices": 0,
-          "waterTrianglesReclipped": 0,
-          "waterTopologyChanged": false,
-          "updateMs": 0,
-          "totalChunks": 169,
-          "totalCells": 15376,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 0.10000000000582077
+        "scenario": "unpaid",
+        "admitted": false,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
         },
-        "actor": true
+        "delivered": 0,
+        "transit": 0,
+        "source": 12,
+        "condition": null,
+        "native": null,
+        "metrics": {
+          "calls": 1,
+          "triangles": 2,
+          "solveMs": 0,
+          "planMs": 0
+        }
       },
       {
-        "site": "control",
-        "scenario": "dry",
-        "work": 124.87276984203027,
-        "installed": true,
-        "terrain": "091cf16a",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 11,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 0,
-          "dirtyChunks": 0,
-          "dirtyCells": 0,
-          "evaluatedVertices": 0,
-          "positionVertices": 0,
-          "normalVertices": 0,
-          "waterTrianglesReclipped": 0,
-          "waterTopologyChanged": false,
-          "updateMs": 0,
-          "totalChunks": 169,
-          "totalCells": 15376,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 0.10000000000582077
+        "scenario": "wet-route",
+        "admitted": true,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
         },
-        "actor": false
+        "delivered": 0,
+        "transit": 0,
+        "source": 12,
+        "condition": {
+          "failed": false,
+          "wear": 0,
+          "repairs": [],
+          "serviceSpentJ": 0,
+          "parts": [
+            "paid-support:press:service-part:0",
+            "paid-support:press:service-part:1"
+          ]
+        },
+        "native": {
+          "support": {
+            "level": 0.70954,
+            "parts": 135,
+            "footings": 34,
+            "beams": 49,
+            "area": 102.4104,
+            "footError": 5.551115123125783e-17,
+            "rampError": 0,
+            "shoeTopIntrusion": 0,
+            "shoeCount": 3,
+            "paid": true,
+            "stockMount": [
+              3.0300000000000002,
+              0.70954,
+              -3.58
+            ]
+          },
+          "machine": {
+            "base": [
+              0,
+              0.70954,
+              0
+            ],
+            "tip": [
+              4.045242073207684,
+              2.93954,
+              2.15
+            ],
+            "expectedTip": [
+              4.045242073207684,
+              2.93954,
+              2.15
+            ],
+            "toolError": 0,
+            "linkError": 4.965068306494546e-16,
+            "feed": 0,
+            "product": 0,
+            "residue": 0
+          }
+        },
+        "metrics": {
+          "calls": 567,
+          "triangles": 17186,
+          "solveMs": 0.30000000004656613,
+          "planMs": 4.700000000069849
+        }
       },
       {
-        "site": "control",
-        "scenario": "interrupted",
-        "work": 124.87276984203027,
-        "installed": true,
-        "terrain": "091cf16a",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 11,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 0,
-          "dirtyChunks": 0,
-          "dirtyCells": 0,
-          "evaluatedVertices": 0,
-          "positionVertices": 0,
-          "normalVertices": 0,
-          "waterTrianglesReclipped": 0,
-          "waterTopologyChanged": false,
-          "updateMs": 0,
-          "totalChunks": 169,
-          "totalCells": 15376,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 0
-        },
-        "actor": false
-      },
-      {
-        "site": "control",
-        "scenario": "short-stock",
-        "work": 0,
-        "installed": false,
-        "terrain": "091cf16a",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 11,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 0,
-          "dirtyChunks": 0,
-          "dirtyCells": 0,
-          "evaluatedVertices": 0,
-          "positionVertices": 0,
-          "normalVertices": 0,
-          "waterTrianglesReclipped": 0,
-          "waterTopologyChanged": false,
-          "updateMs": 0,
-          "totalChunks": 169,
-          "totalCells": 15376,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 0
-        },
-        "actor": false
-      },
-      {
-        "site": "control",
-        "scenario": "short-work",
-        "work": 2,
-        "installed": false,
-        "terrain": "091cf16a",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 11,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 0,
-          "dirtyChunks": 0,
-          "dirtyCells": 0,
-          "evaluatedVertices": 0,
-          "positionVertices": 0,
-          "normalVertices": 0,
-          "waterTrianglesReclipped": 0,
-          "waterTopologyChanged": false,
-          "updateMs": 0,
-          "totalChunks": 169,
-          "totalCells": 15376,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 0.10000000000582077
-        },
-        "actor": false
-      },
-      {
-        "site": "control",
         "scenario": "no-permit",
-        "work": 0,
-        "installed": false,
-        "terrain": "091cf16a",
-        "locality": {
-          "setupMs": 19.19999999999709,
-          "updates": 11,
-          "renderVertices": 15625,
-          "renderTriangles": 30752,
-          "sourceNodes": 0,
-          "dirtyChunks": 0,
-          "dirtyCells": 0,
-          "evaluatedVertices": 0,
-          "positionVertices": 0,
-          "normalVertices": 0,
-          "waterTrianglesReclipped": 0,
-          "waterTopologyChanged": false,
-          "updateMs": 0,
-          "totalChunks": 169,
-          "totalCells": 15376,
-          "worldObjectsPreserved": true,
-          "groundGeometryPreserved": true,
-          "waterGeometryPreserved": true,
-          "fullBuilds": 0,
-          "applyMs": 0
+        "admitted": true,
+        "counts": {
+          "feed": 12,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
         },
-        "actor": false
+        "delivered": 0,
+        "transit": 0,
+        "source": 0,
+        "condition": {
+          "failed": false,
+          "wear": 24.513304257698604,
+          "repairs": [],
+          "serviceSpentJ": 0,
+          "parts": [
+            "paid-support:press:service-part:0",
+            "paid-support:press:service-part:1"
+          ]
+        },
+        "native": {
+          "support": {
+            "level": 0.70954,
+            "parts": 135,
+            "footings": 34,
+            "beams": 49,
+            "area": 102.4104,
+            "footError": 5.551115123125783e-17,
+            "rampError": 0,
+            "shoeTopIntrusion": 0,
+            "shoeCount": 3,
+            "paid": true,
+            "stockMount": [
+              3.0300000000000002,
+              0.70954,
+              -3.58
+            ]
+          },
+          "machine": {
+            "base": [
+              0,
+              0.70954,
+              0
+            ],
+            "tip": [
+              3.8965277067125834,
+              2.93954,
+              2.15
+            ],
+            "expectedTip": [
+              3.8965277067125834,
+              2.93954,
+              2.15
+            ],
+            "toolError": 0,
+            "linkError": 2.0471501066083613e-15,
+            "feed": 12,
+            "product": 0,
+            "residue": 0
+          }
+        },
+        "metrics": {
+          "calls": 591,
+          "triangles": 17330,
+          "solveMs": 6.900000000023283,
+          "planMs": 581
+        }
+      },
+      {
+        "scenario": "no-feed",
+        "admitted": true,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "delivered": 0,
+        "transit": 0,
+        "source": 0,
+        "condition": {
+          "failed": false,
+          "wear": 0,
+          "repairs": [],
+          "serviceSpentJ": 0,
+          "parts": [
+            "paid-support:press:service-part:0",
+            "paid-support:press:service-part:1"
+          ]
+        },
+        "native": {
+          "support": {
+            "level": 0.70954,
+            "parts": 135,
+            "footings": 34,
+            "beams": 49,
+            "area": 102.4104,
+            "footError": 5.551115123125783e-17,
+            "rampError": 0,
+            "shoeTopIntrusion": 0,
+            "shoeCount": 3,
+            "paid": true,
+            "stockMount": [
+              3.0300000000000002,
+              0.70954,
+              -3.58
+            ]
+          },
+          "machine": {
+            "base": [
+              0,
+              0.70954,
+              0
+            ],
+            "tip": [
+              4.045242073207684,
+              2.93954,
+              2.15
+            ],
+            "expectedTip": [
+              4.045242073207684,
+              2.93954,
+              2.15
+            ],
+            "toolError": 0,
+            "linkError": 4.965068306494546e-16,
+            "feed": 0,
+            "product": 0,
+            "residue": 0
+          }
+        },
+        "metrics": {
+          "calls": 567,
+          "triangles": 17186,
+          "solveMs": 0.10000000009313226,
+          "planMs": 13.5
+        }
+      },
+      {
+        "scenario": "low-transport",
+        "admitted": true,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "delivered": 0,
+        "transit": 12,
+        "source": 0,
+        "condition": {
+          "failed": false,
+          "wear": 0,
+          "repairs": [],
+          "serviceSpentJ": 0,
+          "parts": [
+            "paid-support:press:service-part:0",
+            "paid-support:press:service-part:1"
+          ]
+        },
+        "native": {
+          "support": {
+            "level": 0.70954,
+            "parts": 135,
+            "footings": 34,
+            "beams": 49,
+            "area": 102.4104,
+            "footError": 5.551115123125783e-17,
+            "rampError": 0,
+            "shoeTopIntrusion": 0,
+            "shoeCount": 3,
+            "paid": true,
+            "stockMount": [
+              3.0300000000000002,
+              0.70954,
+              -3.58
+            ]
+          },
+          "machine": {
+            "base": [
+              0,
+              0.70954,
+              0
+            ],
+            "tip": [
+              4.045242073207684,
+              2.93954,
+              2.15
+            ],
+            "expectedTip": [
+              4.045242073207684,
+              2.93954,
+              2.15
+            ],
+            "toolError": 0,
+            "linkError": 4.965068306494546e-16,
+            "feed": 0,
+            "product": 0,
+            "residue": 0
+          }
+        },
+        "metrics": {
+          "calls": 567,
+          "triangles": 17186,
+          "solveMs": 0.30000000004656613,
+          "planMs": 7.699999999953434
+        }
+      },
+      {
+        "scenario": "no-repair",
+        "admitted": true,
+        "counts": {
+          "feed": 4,
+          "workface": 4,
+          "product": 0,
+          "residue": 1
+        },
+        "delivered": 3,
+        "transit": 0,
+        "source": 0,
+        "condition": {
+          "failed": true,
+          "wear": 40,
+          "repairs": [
+            {
+              "accepted": false,
+              "reason": "permission denied",
+              "part": null,
+              "at": 15.5
+            }
+          ],
+          "serviceSpentJ": 0,
+          "parts": [
+            "paid-support:press:service-part:0",
+            "paid-support:press:service-part:1"
+          ]
+        },
+        "native": {
+          "support": {
+            "level": 0.70954,
+            "parts": 135,
+            "footings": 34,
+            "beams": 49,
+            "area": 102.4104,
+            "footError": 5.551115123125783e-17,
+            "rampError": 0,
+            "shoeTopIntrusion": 0,
+            "shoeCount": 3,
+            "paid": true,
+            "stockMount": [
+              3.0300000000000002,
+              0.70954,
+              -3.58
+            ]
+          },
+          "machine": {
+            "base": [
+              0,
+              0.70954,
+              0
+            ],
+            "tip": [
+              3.7451733634118423,
+              2.93954,
+              2.15
+            ],
+            "expectedTip": [
+              3.7451733634118423,
+              2.93954,
+              2.15
+            ],
+            "toolError": 0,
+            "linkError": 2.220446049250313e-16,
+            "feed": 4,
+            "product": 0,
+            "residue": 1
+          }
+        },
+        "metrics": {
+          "calls": 579,
+          "triangles": 17258,
+          "solveMs": 0.5,
+          "planMs": 146.09999999997672
+        }
+      },
+      {
+        "scenario": "low-power",
+        "admitted": true,
+        "counts": {
+          "feed": 4,
+          "workface": 4,
+          "product": 0,
+          "residue": 1
+        },
+        "delivered": 3,
+        "transit": 0,
+        "source": 0,
+        "condition": {
+          "failed": false,
+          "wear": 38.57859620049658,
+          "repairs": [],
+          "serviceSpentJ": 0,
+          "parts": [
+            "paid-support:press:service-part:0",
+            "paid-support:press:service-part:1"
+          ]
+        },
+        "native": {
+          "support": {
+            "level": 0.70954,
+            "parts": 135,
+            "footings": 34,
+            "beams": 49,
+            "area": 102.4104,
+            "footError": 5.551115123125783e-17,
+            "rampError": 0,
+            "shoeTopIntrusion": 0,
+            "shoeCount": 3,
+            "paid": true,
+            "stockMount": [
+              3.0300000000000002,
+              0.70954,
+              -3.58
+            ]
+          },
+          "machine": {
+            "base": [
+              0,
+              0.70954,
+              0
+            ],
+            "tip": [
+              3.7249994258464185,
+              2.93954,
+              2.15
+            ],
+            "expectedTip": [
+              3.7249994258464185,
+              2.93954,
+              2.15
+            ],
+            "toolError": 0,
+            "linkError": 4.965068306494546e-16,
+            "feed": 4,
+            "product": 0,
+            "residue": 1
+          }
+        },
+        "metrics": {
+          "calls": 579,
+          "triangles": 17258,
+          "solveMs": 0.5999999999767169,
+          "planMs": 127.90000000002328
+        }
+      },
+      {
+        "scenario": "occupied",
+        "admitted": false,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "delivered": 0,
+        "transit": 0,
+        "source": 12,
+        "condition": null,
+        "native": null,
+        "metrics": {
+          "calls": 1,
+          "triangles": 2,
+          "solveMs": 0,
+          "planMs": 0.09999999997671694
+        }
+      },
+      {
+        "scenario": "stale",
+        "admitted": false,
+        "counts": {
+          "feed": 0,
+          "workface": 0,
+          "product": 0,
+          "residue": 0
+        },
+        "delivered": 0,
+        "transit": 0,
+        "source": 12,
+        "condition": null,
+        "native": null,
+        "metrics": {
+          "calls": 1,
+          "triangles": 2,
+          "solveMs": 0,
+          "planMs": 0.09999999997671694
+        }
       }
     ],
-    "originalAndTreeRegression": true
+    "originalAndTreeRegression": true,
+    "focusedCorrection": "three low shoes conform below actual inclined ramp; native same as full qualification"
   },
   "files": {
     "survey.mjs": "987d71c02c3fbeb3d46d4369af9488564a8f99a6",
@@ -482,10 +745,10 @@
     "survey-worker.mjs": "584cdcaf7e3a7a3f8bcad29a044b24e3913a3825",
     "main.mjs": "51625b88732668adc64e5c5409ce13a822440259",
     "index.html": "97cdf7cf5177ed82ee9ace30e797bbd664fd5802",
-    "README.md": "2d191242b023b271e145785bf2b32c20095872ce",
+    "README.md": "38e5ce54b0d165ccf91327200cef84ae3e218bdc",
     "survey-receipt.json": "1f1e3b8e24b3b1aff905dcc152ba422222980d99",
     "world-host.mjs": "5430702ee6f058d853ff0a5012b919787472c33b",
-    "support.mjs": "c03921c84c05d7d152fdf1b7c04032c30777cd29",
+    "support.mjs": "4b1272c38fed7dfa46cc74ff1a8626e42b7d78ae",
     "support-main.mjs": "cac153f1e732dde9dc152cd2ae80ba453404882f",
     "support.html": "5c6e5cd205afed1b92a234a7bf937aba5c6edb15",
     "support-receipt.json": "75ede634101e56e3c2c0e2b3a3a7284be227e236",
@@ -507,7 +770,13 @@
     "site-work-main.mjs": "60614021caefe66a5931bcab91ace1d3a4ff8d3c",
     "site-work.html": "96b2e0101f87c8f4c19775aeba698372feb34817",
     "work-receipt.json": "2f86fc5c63532fc21c3348451d07d6962b5e3d15",
-    "SITE-WORK.md": "a151a7cb85471c283ae81dbb15dd24d58b39e821"
+    "SITE-WORK.md": "a151a7cb85471c283ae81dbb15dd24d58b39e821",
+    "site-use.mjs": "6080337434eb401a5b4d50c3f44e75321b401827",
+    "site-use-projection.mjs": "9809438566d08e3dc6a6f74a31476806bfde801e",
+    "site-use-main.mjs": "306bee69b0833229a1e722c295b004307504c26c",
+    "site-use.html": "bb81f6fc64ef227dc79409f5d584420f3398b4bc",
+    "use-receipt.json": "5a8af6ba028cae3e74019db83526d7ffd96410b5",
+    "SITE-USE.md": "68302eef818278350508551e2190ba674abaa95e"
   },
   "donors": {
     "jit/arbitraria-visual/FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",

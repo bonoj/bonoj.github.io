@@ -63,3 +63,7 @@ The human observed a freeze on changing terrain and correctly identified the ful
 ## LND05: staged site work and custody
 
 [Work-order laboratory](site-work.html) · [Contract](SITE-WORK.md). Actual road/approach, declared crew and exact kit custody, authorized reach, conserved soil/work; independent paid support receipt. No canonical work or invented site installation.
+
+## LND06: useful paid support
+
+[Independent paid workface](site-use.html) · [Contract](SITE-USE.md). Actual A007 remains blocked; independent commissioned support hosts the qualified reduction-crank press, finite cargo, authorized operator and replacement-part custody. Preserve native land and portable machinery.
