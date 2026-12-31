@@ -1,0 +1,22 @@
+name: Arbitraria L06 native dual-resolution shadow admission
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/l06-stability-request.json']
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0 pngjs@7.0.0
+      - run: node --check jit/arbitraria-integration/temporal-host-v7.mjs && node --check jit/arbitraria-integration/temporal-main-v7.mjs && node jit/arbitraria-integration/tests/l06-shadow-native.mjs
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/l06-shadow-smoke.mjs
