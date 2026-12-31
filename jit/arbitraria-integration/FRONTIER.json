@@ -3,10 +3,10 @@
   "track": "arbitraria-integration",
   "sequence": 13,
   "milestone": "AGR01-continuous-soil",
-  "status": "qualified-publishing",
+  "status": "awaiting-handset-acceptance",
   "question": "Can the actual admitted cultivation become terrain-owned, irregular continuous soil with no floating overlay or grid-shaped fields while preserving native cultivation and accepted viewport lighting?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Verify scoped live release and human visual baseline; AGR02 physical tilth in the same living world, following CULTIVATION.md. No private compute or unrelated broad regression.",
+  "next": "Human observe AGR01 ground-owned soil in the actual living settlement (Farm district / Follow farmer). On acceptance execute AGR02 physical tilth and granular detail in the same world, with scoped qualification only. Preserve AGR01 and L07 receipts. No canonical adoption or private compute.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -127,9 +127,9 @@
   },
   "last": {
     "id": "AGR01-continuous-soil",
-    "status": "qualified-publishing",
+    "status": "qualified-awaiting-handset-acceptance",
     "source": "74709432208df9548fc71d9d5f3a922f6daac6e6",
-    "at": "2026-12-31T13:52:30.559Z",
+    "at": "2026-12-31T13:53:45.809Z",
     "run": 52976122441,
     "proof": {
       "target": 104850,
@@ -150,7 +150,40 @@
       "restore": "d88962a5c336359ed28b4850ab93c4719967e24b0884fa7a162426f4eebfb9b6"
     },
     "published": "7ffe18c2e61a66799f3fcaf3dcb9a577090952d7",
-    "evidence": "evidence/AGR01-continuous-soil.json"
+    "evidence": "evidence/AGR01-continuous-soil.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-cultivation.html?v=7ffe18c2e61a66799f3fcaf3dcb9a577090952d7",
+    "live": {
+      "publisher": 52976511971,
+      "observer": 52976532212,
+      "bytes": {
+        "commit": "7ffe18c2e61a66799f3fcaf3dcb9a577090952d7",
+        "count": 5,
+        "attempt": 2
+      },
+      "boot": {
+        "sourceCells": 509,
+        "weighted": 505.3857518462175,
+        "represented": 436.19444444444446,
+        "groups": 46,
+        "sourceTick": 189,
+        "depletion": {
+          "cells": 1393,
+          "amount": 12537,
+          "active": 0,
+          "upload": true,
+          "raisedMeshes": 0,
+          "inkMeshes": 0,
+          "groundOwned": true,
+          "sourceTick": 144
+        },
+        "day": 87,
+        "time": 24511,
+        "shadow": "viewport-soft",
+        "groundPreserved": true,
+        "errors": []
+      }
+    },
+    "handsetAcceptance": false
   },
   "priorConstruction": {
     "id": "L04",
