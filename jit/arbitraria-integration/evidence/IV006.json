@@ -1,0 +1,1528 @@
+{
+  "id": "IV006",
+  "status": "native-qualified-await-view",
+  "source": "c0dd9a69e239528d6338550abc1f2e1e7853c29c",
+  "probes": [
+    52910310316,
+    52910644144,
+    52911226772
+  ],
+  "supplyRun": 52910917095,
+  "supplySHA": "89936b47400c67acc42444e1b8b3c0ee6ec7df4cd8a42dd2bbbd171df298f9eb",
+  "supplyFile": "evidence/IV006-supply-native.json",
+  "firstBuild": 52911609304,
+  "buildRun": 52912133575,
+  "buildSHA": "9b50084e9f85b661a0845d4eb387ce109a67f0ce5f465a1f81d237b2005d8049",
+  "nativeParts": "evidence/IV006-build-part-00.txt through 02.txt concatenate lexical order",
+  "summary": {
+    "status": "vertical-slice candidate",
+    "tick": 270,
+    "day": 168,
+    "counts": {
+      "harvested": 732,
+      "source": 0,
+      "depot": 0,
+      "mill": 0,
+      "transit": 0,
+      "timber": 38,
+      "residue": 183,
+      "arrived": 21,
+      "stranded": 0,
+      "installed": 511,
+      "reservedTimber": 0,
+      "availableTimber": 38,
+      "stone": 13,
+      "connector": 19,
+      "installedStone": 147,
+      "installedConnector": 5,
+      "finishedInTransit": 0,
+      "warehouseTimber": 12
+    },
+    "pop": 39,
+    "regional": 256,
+    "built": [
+      {
+        "role": "home",
+        "order": "iv6:project:home",
+        "plan": "iv6:plan-home:2",
+        "commissioned": 126,
+        "bill": {
+          "connector": 2,
+          "stone": 67,
+          "timber": 239
+        },
+        "preparation": {
+          "soil": {
+            "schema": 1,
+            "plan": "b87d991b",
+            "scenario": "regional-paid",
+            "revision": "38d6aa05",
+            "changes": {
+              "11671": 0.2506257573594386,
+              "11798": -0.2506257573594386
+            },
+            "bank": [
+              {
+                "id": "cut:op:000",
+                "origin": {
+                  "kind": "native-node",
+                  "node": "node:114:92",
+                  "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                  "priorRevision": "73aa271a"
+                },
+                "type": "bulk-soil-equivalent",
+                "initial": 4.0100121177510175,
+                "remaining": 0
+              }
+            ],
+            "bankVolume": 0,
+            "cut": 4.0100121177510175,
+            "fill": 4.0100121177510175,
+            "imported": 0,
+            "exported": 0,
+            "netVolume": 0,
+            "bankBalance": 0,
+            "volumeBalance": 0,
+            "work": {
+              "initial": 96,
+              "granted": 0,
+              "spent": 10.025030294377544,
+              "remaining": 85.97496970562246,
+              "balance": 0
+            },
+            "remaining": {
+              "cut": 0,
+              "fill": 0
+            },
+            "events": [
+              {
+                "id": "op:000",
+                "kind": "cut",
+                "requested": 4.0100121177510175,
+                "accepted": 4.0100121177510175,
+                "unit": "soil m³ equivalent",
+                "status": "accepted",
+                "reasons": [],
+                "node": "node:114:92",
+                "from": 15.333260454412684,
+                "to": 15.082634697053246,
+                "origin": "node:114:92",
+                "destination": "cut:op:000",
+                "lot": {
+                  "id": "cut:op:000",
+                  "origin": {
+                    "kind": "native-node",
+                    "node": "node:114:92",
+                    "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                    "priorRevision": "73aa271a"
+                  },
+                  "type": "bulk-soil-equivalent",
+                  "initial": 4.0100121177510175,
+                  "remaining": 4.0100121177510175
+                },
+                "allocations": [],
+                "work": 5.614016964851424,
+                "before": "73aa271a",
+                "after": "b96af20b",
+                "bankBefore": 0,
+                "bankAfter": 4.0100121177510175,
+                "workBefore": 96,
+                "workAfter": 90.38598303514857
+              },
+              {
+                "id": "op:001",
+                "kind": "fill",
+                "requested": 4.0100121177510175,
+                "accepted": 4.0100121177510175,
+                "unit": "soil m³ equivalent",
+                "status": "accepted",
+                "reasons": [],
+                "node": "node:114:91",
+                "from": 14.828836461752548,
+                "to": 15.079462219111987,
+                "origin": [
+                  "cut:op:000"
+                ],
+                "destination": "node:114:91",
+                "lot": null,
+                "allocations": [
+                  {
+                    "lot": "cut:op:000",
+                    "origin": {
+                      "kind": "native-node",
+                      "node": "node:114:92",
+                      "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                      "priorRevision": "73aa271a"
+                    },
+                    "volume": 4.0100121177510175,
+                    "type": "bulk-soil-equivalent"
+                  }
+                ],
+                "work": 4.41101332952612,
+                "before": "b96af20b",
+                "after": "38d6aa05",
+                "bankBefore": 4.0100121177510175,
+                "bankAfter": 0,
+                "workBefore": 90.38598303514857,
+                "workAfter": 85.97496970562246
+              }
+            ],
+            "changedNodes": 2,
+            "unchangedBoundary": true,
+            "waterDepthUnchanged": true,
+            "canonicalChanges": false,
+            "commissioned": false,
+            "hash": "a51d4da4"
+          },
+          "water": {
+            "before": 1871.0658756047508,
+            "after": 1871.0658756047508,
+            "epoch": 1,
+            "residual": -6.754135029041208e-9
+          },
+          "geologyEvent": "epoch:site:iv6:plan-home:2",
+          "runoffPreviewBalance": 0
+        },
+        "history": [
+          {
+            "phase": "reserved",
+            "interval": 111,
+            "paid": 0
+          },
+          {
+            "phase": "in-transit",
+            "interval": 112,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80,
+              "connector": 2
+            },
+            "trip": 1
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 114,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80,
+              "connector": 2
+            },
+            "trip": 1
+          },
+          {
+            "phase": "in-transit",
+            "interval": 115,
+            "paid": 0,
+            "load": {
+              "stone": 27,
+              "timber": 80
+            },
+            "trip": 2
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 117,
+            "paid": 0,
+            "load": {
+              "stone": 27,
+              "timber": 80
+            },
+            "trip": 2
+          },
+          {
+            "phase": "in-transit",
+            "interval": 118,
+            "paid": 0,
+            "load": {
+              "timber": 79
+            },
+            "trip": 3
+          },
+          {
+            "phase": "arrived",
+            "interval": 120,
+            "paid": 0,
+            "load": {
+              "timber": 79
+            },
+            "trip": 3
+          },
+          {
+            "phase": "prepared",
+            "interval": 121,
+            "paid": 0,
+            "crew": 2,
+            "earthwork": {
+              "soil": {
+                "schema": 1,
+                "plan": "b87d991b",
+                "scenario": "regional-paid",
+                "revision": "38d6aa05",
+                "changes": {
+                  "11671": 0.2506257573594386,
+                  "11798": -0.2506257573594386
+                },
+                "bank": [
+                  {
+                    "id": "cut:op:000",
+                    "origin": {
+                      "kind": "native-node",
+                      "node": "node:114:92",
+                      "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                      "priorRevision": "73aa271a"
+                    },
+                    "type": "bulk-soil-equivalent",
+                    "initial": 4.0100121177510175,
+                    "remaining": 0
+                  }
+                ],
+                "bankVolume": 0,
+                "cut": 4.0100121177510175,
+                "fill": 4.0100121177510175,
+                "imported": 0,
+                "exported": 0,
+                "netVolume": 0,
+                "bankBalance": 0,
+                "volumeBalance": 0,
+                "work": {
+                  "initial": 96,
+                  "granted": 0,
+                  "spent": 10.025030294377544,
+                  "remaining": 85.97496970562246,
+                  "balance": 0
+                },
+                "remaining": {
+                  "cut": 0,
+                  "fill": 0
+                },
+                "events": [
+                  {
+                    "id": "op:000",
+                    "kind": "cut",
+                    "requested": 4.0100121177510175,
+                    "accepted": 4.0100121177510175,
+                    "unit": "soil m³ equivalent",
+                    "status": "accepted",
+                    "reasons": [],
+                    "node": "node:114:92",
+                    "from": 15.333260454412684,
+                    "to": 15.082634697053246,
+                    "origin": "node:114:92",
+                    "destination": "cut:op:000",
+                    "lot": {
+                      "id": "cut:op:000",
+                      "origin": {
+                        "kind": "native-node",
+                        "node": "node:114:92",
+                        "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                        "priorRevision": "73aa271a"
+                      },
+                      "type": "bulk-soil-equivalent",
+                      "initial": 4.0100121177510175,
+                      "remaining": 4.0100121177510175
+                    },
+                    "allocations": [],
+                    "work": 5.614016964851424,
+                    "before": "73aa271a",
+                    "after": "b96af20b",
+                    "bankBefore": 0,
+                    "bankAfter": 4.0100121177510175,
+                    "workBefore": 96,
+                    "workAfter": 90.38598303514857
+                  },
+                  {
+                    "id": "op:001",
+                    "kind": "fill",
+                    "requested": 4.0100121177510175,
+                    "accepted": 4.0100121177510175,
+                    "unit": "soil m³ equivalent",
+                    "status": "accepted",
+                    "reasons": [],
+                    "node": "node:114:91",
+                    "from": 14.828836461752548,
+                    "to": 15.079462219111987,
+                    "origin": [
+                      "cut:op:000"
+                    ],
+                    "destination": "node:114:91",
+                    "lot": null,
+                    "allocations": [
+                      {
+                        "lot": "cut:op:000",
+                        "origin": {
+                          "kind": "native-node",
+                          "node": "node:114:92",
+                          "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                          "priorRevision": "73aa271a"
+                        },
+                        "volume": 4.0100121177510175,
+                        "type": "bulk-soil-equivalent"
+                      }
+                    ],
+                    "work": 4.41101332952612,
+                    "before": "b96af20b",
+                    "after": "38d6aa05",
+                    "bankBefore": 4.0100121177510175,
+                    "bankAfter": 0,
+                    "workBefore": 90.38598303514857,
+                    "workAfter": 85.97496970562246
+                  }
+                ],
+                "changedNodes": 2,
+                "unchangedBoundary": true,
+                "waterDepthUnchanged": true,
+                "canonicalChanges": false,
+                "commissioned": false,
+                "hash": "a51d4da4"
+              },
+              "water": {
+                "before": 1871.0658756047508,
+                "after": 1871.0658756047508,
+                "epoch": 1,
+                "residual": -6.754135029041208e-9
+              },
+              "geologyEvent": "epoch:site:iv6:plan-home:2",
+              "runoffPreviewBalance": 0
+            }
+          },
+          {
+            "phase": "support",
+            "interval": 122,
+            "paid": 142,
+            "crew": 5,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:support:foot:0:0:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:0:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:0:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:0:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:0:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:0:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:1:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:1:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:1:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:1:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:1:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:1:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:2:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:2:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:2:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:2:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:2:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:2:post",
+              "iv6:home:fabric-proposal:fabric:support:ramp-shoe:1:footing",
+              "iv6:home:fabric-proposal:fabric:support:ramp-shoe:1:shoe",
+              "iv6:home:fabric-proposal:fabric:support:ramp-foot:2:footing",
+              "iv6:home:fabric-proposal:fabric:support:ramp-foot:2:post",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:0:foot:1:0",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:0:foot:0:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:0:foot:2:0",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:0:foot:1:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:2:0:foot:2:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:1:foot:1:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:1:foot:0:2",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:1:foot:2:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:1:foot:1:2",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:2:1:foot:2:2",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:2:foot:1:2",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:2:foot:2:2",
+              "iv6:home:fabric-proposal:fabric:support:ramp-stringer:0",
+              "iv6:home:fabric-proposal:fabric:support:ramp-stringer:1",
+              "iv6:home:fabric-proposal:fabric:support:deck",
+              "iv6:home:fabric-proposal:fabric:support:ramp",
+              "iv6:home:fabric-proposal:fabric:support:ramp-entry"
+            ]
+          },
+          {
+            "phase": "foundation",
+            "interval": 123,
+            "paid": 56,
+            "crew": 1,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:ground-slab"
+            ]
+          },
+          {
+            "phase": "frame",
+            "interval": 124,
+            "paid": 26,
+            "crew": 2,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:pier-0",
+              "iv6:home:fabric-proposal:fabric:pier-1",
+              "iv6:home:fabric-proposal:fabric:pier-2",
+              "iv6:home:fabric-proposal:fabric:pier-3",
+              "iv6:home:fabric-proposal:fabric:side-pier--1:1",
+              "iv6:home:fabric-proposal:fabric:side-pier-1:1",
+              "iv6:home:fabric-proposal:fabric:tie-0",
+              "iv6:home:fabric-proposal:fabric:tie-1",
+              "iv6:home:fabric-proposal:fabric:tie-2",
+              "iv6:home:fabric-proposal:fabric:tie-3",
+              "iv6:home:fabric-proposal:fabric:rafter-0:-1.55",
+              "iv6:home:fabric-proposal:fabric:rafter-0:1.55",
+              "iv6:home:fabric-proposal:fabric:rafter-1:-1.55",
+              "iv6:home:fabric-proposal:fabric:rafter-1:1.55",
+              "iv6:home:fabric-proposal:fabric:bay-rafter-1:0",
+              "iv6:home:fabric-proposal:fabric:bay-rafter-1:1"
+            ]
+          },
+          {
+            "phase": "shell",
+            "interval": 125,
+            "paid": 78,
+            "crew": 2,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:front-left",
+              "iv6:home:fabric-proposal:fabric:front-right",
+              "iv6:home:fabric-proposal:fabric:lintel",
+              "iv6:home:fabric-proposal:fabric:wall-1",
+              "iv6:home:fabric-proposal:fabric:wall-2",
+              "iv6:home:fabric-proposal:fabric:wall-3",
+              "iv6:home:fabric-proposal:fabric:roof-panel-0",
+              "iv6:home:fabric-proposal:fabric:roof-panel-1",
+              "iv6:home:fabric-proposal:fabric:gable--1.55:0",
+              "iv6:home:fabric-proposal:fabric:gable--1.55:1",
+              "iv6:home:fabric-proposal:fabric:gable-1.55:0",
+              "iv6:home:fabric-proposal:fabric:gable-1.55:1"
+            ]
+          },
+          {
+            "phase": "commissioned",
+            "interval": 126,
+            "paid": 6,
+            "crew": 1,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:occupation:home:bed",
+              "iv6:home:fabric-proposal:fabric:occupation:home:chest"
+            ]
+          }
+        ],
+        "delivery": {
+          "path": [
+            10788,
+            10789,
+            10916,
+            11043,
+            11170,
+            11169,
+            11168,
+            11167,
+            11166,
+            11293,
+            11292,
+            11419,
+            11546,
+            11545,
+            11544
+          ],
+          "capacity": {
+            "timber": 80,
+            "stone": 40,
+            "connector": 12
+          },
+          "load": {
+            "timber": 79
+          },
+          "index": 14,
+          "cell": 11544,
+          "status": "arrived",
+          "arrivedInterval": 120,
+          "number": 3
+        }
+      },
+      {
+        "role": "warehouse",
+        "order": "iv6:project:warehouse",
+        "plan": "iv6:plan-warehouse:3",
+        "commissioned": 154,
+        "bill": {
+          "connector": 3,
+          "stone": 80,
+          "timber": 263
+        },
+        "preparation": {
+          "mode": "raised or direct without earth displacement",
+          "changed": 0
+        },
+        "history": [
+          {
+            "phase": "reserved",
+            "interval": 136,
+            "paid": 0
+          },
+          {
+            "phase": "in-transit",
+            "interval": 137,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80,
+              "connector": 3
+            },
+            "trip": 1
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 139,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80,
+              "connector": 3
+            },
+            "trip": 1
+          },
+          {
+            "phase": "in-transit",
+            "interval": 140,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80
+            },
+            "trip": 2
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 142,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80
+            },
+            "trip": 2
+          },
+          {
+            "phase": "in-transit",
+            "interval": 143,
+            "paid": 0,
+            "load": {
+              "timber": 80
+            },
+            "trip": 3
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 145,
+            "paid": 0,
+            "load": {
+              "timber": 80
+            },
+            "trip": 3
+          },
+          {
+            "phase": "in-transit",
+            "interval": 146,
+            "paid": 0,
+            "load": {
+              "timber": 23
+            },
+            "trip": 4
+          },
+          {
+            "phase": "arrived",
+            "interval": 148,
+            "paid": 0,
+            "load": {
+              "timber": 23
+            },
+            "trip": 4
+          },
+          {
+            "phase": "prepared",
+            "interval": 149,
+            "paid": 0,
+            "crew": 1,
+            "earthwork": {
+              "mode": "raised or direct without earth displacement",
+              "changed": 0
+            }
+          },
+          {
+            "phase": "support",
+            "interval": 150,
+            "paid": 150,
+            "crew": 5,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:0:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:0:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:0:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:0:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:0:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:0:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:1:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:1:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:1:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:1:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:1:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:1:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:2:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:2:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:2:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:2:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:2:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:2:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-shoe:1:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-shoe:1:shoe",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-shoe:2:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-shoe:2:shoe",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:0:foot:1:0",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:0:foot:0:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:0:foot:2:0",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:0:foot:1:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:2:0:foot:2:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:1:foot:1:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:1:foot:0:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:1:foot:2:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:1:foot:1:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:2:1:foot:2:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:2:foot:1:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:2:foot:2:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-stringer:0",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-stringer:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:deck",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-entry"
+            ]
+          },
+          {
+            "phase": "foundation",
+            "interval": 151,
+            "paid": 69,
+            "crew": 1,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:ground-slab"
+            ]
+          },
+          {
+            "phase": "frame",
+            "interval": 152,
+            "paid": 26,
+            "crew": 2,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:pier-0",
+              "iv6:warehouse:fabric-proposal:fabric:pier-1",
+              "iv6:warehouse:fabric-proposal:fabric:pier-2",
+              "iv6:warehouse:fabric-proposal:fabric:pier-3",
+              "iv6:warehouse:fabric-proposal:fabric:side-pier--1:1",
+              "iv6:warehouse:fabric-proposal:fabric:side-pier-1:1",
+              "iv6:warehouse:fabric-proposal:fabric:tie-0",
+              "iv6:warehouse:fabric-proposal:fabric:tie-1",
+              "iv6:warehouse:fabric-proposal:fabric:tie-2",
+              "iv6:warehouse:fabric-proposal:fabric:tie-3",
+              "iv6:warehouse:fabric-proposal:fabric:rafter-0:-1.7",
+              "iv6:warehouse:fabric-proposal:fabric:rafter-0:1.7",
+              "iv6:warehouse:fabric-proposal:fabric:rafter-1:-1.7",
+              "iv6:warehouse:fabric-proposal:fabric:rafter-1:1.7",
+              "iv6:warehouse:fabric-proposal:fabric:bay-rafter-1:0",
+              "iv6:warehouse:fabric-proposal:fabric:bay-rafter-1:1"
+            ]
+          },
+          {
+            "phase": "shell",
+            "interval": 153,
+            "paid": 81,
+            "crew": 2,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:front-left",
+              "iv6:warehouse:fabric-proposal:fabric:front-right",
+              "iv6:warehouse:fabric-proposal:fabric:lintel",
+              "iv6:warehouse:fabric-proposal:fabric:wall-1",
+              "iv6:warehouse:fabric-proposal:fabric:wall-2",
+              "iv6:warehouse:fabric-proposal:fabric:wall-3",
+              "iv6:warehouse:fabric-proposal:fabric:roof-panel-0",
+              "iv6:warehouse:fabric-proposal:fabric:roof-panel-1",
+              "iv6:warehouse:fabric-proposal:fabric:gable--1.7:0",
+              "iv6:warehouse:fabric-proposal:fabric:gable--1.7:1",
+              "iv6:warehouse:fabric-proposal:fabric:gable-1.7:0",
+              "iv6:warehouse:fabric-proposal:fabric:gable-1.7:1"
+            ]
+          },
+          {
+            "phase": "commissioned",
+            "interval": 154,
+            "paid": 20,
+            "crew": 1,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:occupation:warehouse:rack--1:0",
+              "iv6:warehouse:fabric-proposal:fabric:occupation:warehouse:rack--1:1",
+              "iv6:warehouse:fabric-proposal:fabric:occupation:warehouse:rack-1:0",
+              "iv6:warehouse:fabric-proposal:fabric:occupation:warehouse:rack-1:1"
+            ]
+          }
+        ],
+        "delivery": {
+          "path": [
+            10788,
+            10789,
+            10790,
+            10791,
+            10792,
+            10665,
+            10538,
+            10411,
+            10284,
+            10157,
+            10030
+          ],
+          "capacity": {
+            "timber": 80,
+            "stone": 40,
+            "connector": 12
+          },
+          "load": {
+            "timber": 23
+          },
+          "index": 10,
+          "cell": 10030,
+          "status": "arrived",
+          "arrivedInterval": 148,
+          "number": 4
+        }
+      }
+    ],
+    "preparedAny": true,
+    "missingChecked": true,
+    "negative": [
+      {
+        "tick": 214,
+        "kind": "general-reserve",
+        "reason": "insufficient arrived stone for iv6:home:fabric-proposal:fabric:ground-slab"
+      }
+    ],
+    "refusals": [
+      {
+        "tick": 214,
+        "kind": "general-reserve",
+        "reason": "insufficient arrived stone for iv6:home:fabric-proposal:fabric:ground-slab"
+      },
+      {
+        "tick": 228,
+        "kind": "general-dispatch",
+        "reason": "one stage per interval"
+      },
+      {
+        "tick": 231,
+        "kind": "general-dispatch",
+        "reason": "one stage per interval"
+      },
+      {
+        "tick": 234,
+        "kind": "general-prepare",
+        "reason": "one stage per interval"
+      },
+      {
+        "tick": 253,
+        "kind": "general-dispatch",
+        "reason": "one stage per interval"
+      },
+      {
+        "tick": 256,
+        "kind": "general-dispatch",
+        "reason": "one stage per interval"
+      },
+      {
+        "tick": 259,
+        "kind": "general-dispatch",
+        "reason": "one stage per interval"
+      },
+      {
+        "tick": 262,
+        "kind": "general-prepare",
+        "reason": "one stage per interval"
+      }
+    ],
+    "offerFailures": [],
+    "orders": [
+      {
+        "id": "iv6:project:home",
+        "stage": "commissioned",
+        "bill": {
+          "connector": 2,
+          "stone": 67,
+          "timber": 239
+        },
+        "history": [
+          {
+            "phase": "reserved",
+            "interval": 111,
+            "paid": 0
+          },
+          {
+            "phase": "in-transit",
+            "interval": 112,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80,
+              "connector": 2
+            },
+            "trip": 1
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 114,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80,
+              "connector": 2
+            },
+            "trip": 1
+          },
+          {
+            "phase": "in-transit",
+            "interval": 115,
+            "paid": 0,
+            "load": {
+              "stone": 27,
+              "timber": 80
+            },
+            "trip": 2
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 117,
+            "paid": 0,
+            "load": {
+              "stone": 27,
+              "timber": 80
+            },
+            "trip": 2
+          },
+          {
+            "phase": "in-transit",
+            "interval": 118,
+            "paid": 0,
+            "load": {
+              "timber": 79
+            },
+            "trip": 3
+          },
+          {
+            "phase": "arrived",
+            "interval": 120,
+            "paid": 0,
+            "load": {
+              "timber": 79
+            },
+            "trip": 3
+          },
+          {
+            "phase": "prepared",
+            "interval": 121,
+            "paid": 0,
+            "crew": 2,
+            "earthwork": {
+              "soil": {
+                "schema": 1,
+                "plan": "b87d991b",
+                "scenario": "regional-paid",
+                "revision": "38d6aa05",
+                "changes": {
+                  "11671": 0.2506257573594386,
+                  "11798": -0.2506257573594386
+                },
+                "bank": [
+                  {
+                    "id": "cut:op:000",
+                    "origin": {
+                      "kind": "native-node",
+                      "node": "node:114:92",
+                      "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                      "priorRevision": "73aa271a"
+                    },
+                    "type": "bulk-soil-equivalent",
+                    "initial": 4.0100121177510175,
+                    "remaining": 0
+                  }
+                ],
+                "bankVolume": 0,
+                "cut": 4.0100121177510175,
+                "fill": 4.0100121177510175,
+                "imported": 0,
+                "exported": 0,
+                "netVolume": 0,
+                "bankBalance": 0,
+                "volumeBalance": 0,
+                "work": {
+                  "initial": 96,
+                  "granted": 0,
+                  "spent": 10.025030294377544,
+                  "remaining": 85.97496970562246,
+                  "balance": 0
+                },
+                "remaining": {
+                  "cut": 0,
+                  "fill": 0
+                },
+                "events": [
+                  {
+                    "id": "op:000",
+                    "kind": "cut",
+                    "requested": 4.0100121177510175,
+                    "accepted": 4.0100121177510175,
+                    "unit": "soil m³ equivalent",
+                    "status": "accepted",
+                    "reasons": [],
+                    "node": "node:114:92",
+                    "from": 15.333260454412684,
+                    "to": 15.082634697053246,
+                    "origin": "node:114:92",
+                    "destination": "cut:op:000",
+                    "lot": {
+                      "id": "cut:op:000",
+                      "origin": {
+                        "kind": "native-node",
+                        "node": "node:114:92",
+                        "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                        "priorRevision": "73aa271a"
+                      },
+                      "type": "bulk-soil-equivalent",
+                      "initial": 4.0100121177510175,
+                      "remaining": 4.0100121177510175
+                    },
+                    "allocations": [],
+                    "work": 5.614016964851424,
+                    "before": "73aa271a",
+                    "after": "b96af20b",
+                    "bankBefore": 0,
+                    "bankAfter": 4.0100121177510175,
+                    "workBefore": 96,
+                    "workAfter": 90.38598303514857
+                  },
+                  {
+                    "id": "op:001",
+                    "kind": "fill",
+                    "requested": 4.0100121177510175,
+                    "accepted": 4.0100121177510175,
+                    "unit": "soil m³ equivalent",
+                    "status": "accepted",
+                    "reasons": [],
+                    "node": "node:114:91",
+                    "from": 14.828836461752548,
+                    "to": 15.079462219111987,
+                    "origin": [
+                      "cut:op:000"
+                    ],
+                    "destination": "node:114:91",
+                    "lot": null,
+                    "allocations": [
+                      {
+                        "lot": "cut:op:000",
+                        "origin": {
+                          "kind": "native-node",
+                          "node": "node:114:92",
+                          "source": "71725d186c4936aa95b90049de54907cdb9f713d2a14ecc5578634af4e26caa7",
+                          "priorRevision": "73aa271a"
+                        },
+                        "volume": 4.0100121177510175,
+                        "type": "bulk-soil-equivalent"
+                      }
+                    ],
+                    "work": 4.41101332952612,
+                    "before": "b96af20b",
+                    "after": "38d6aa05",
+                    "bankBefore": 4.0100121177510175,
+                    "bankAfter": 0,
+                    "workBefore": 90.38598303514857,
+                    "workAfter": 85.97496970562246
+                  }
+                ],
+                "changedNodes": 2,
+                "unchangedBoundary": true,
+                "waterDepthUnchanged": true,
+                "canonicalChanges": false,
+                "commissioned": false,
+                "hash": "a51d4da4"
+              },
+              "water": {
+                "before": 1871.0658756047508,
+                "after": 1871.0658756047508,
+                "epoch": 1,
+                "residual": -6.754135029041208e-9
+              },
+              "geologyEvent": "epoch:site:iv6:plan-home:2",
+              "runoffPreviewBalance": 0
+            }
+          },
+          {
+            "phase": "support",
+            "interval": 122,
+            "paid": 142,
+            "crew": 5,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:support:foot:0:0:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:0:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:0:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:0:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:0:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:0:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:1:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:1:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:1:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:1:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:1:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:1:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:2:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:0:2:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:2:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:1:2:post",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:2:footing",
+              "iv6:home:fabric-proposal:fabric:support:foot:2:2:post",
+              "iv6:home:fabric-proposal:fabric:support:ramp-shoe:1:footing",
+              "iv6:home:fabric-proposal:fabric:support:ramp-shoe:1:shoe",
+              "iv6:home:fabric-proposal:fabric:support:ramp-foot:2:footing",
+              "iv6:home:fabric-proposal:fabric:support:ramp-foot:2:post",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:0:foot:1:0",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:0:foot:0:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:0:foot:2:0",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:0:foot:1:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:2:0:foot:2:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:1:foot:1:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:1:foot:0:2",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:1:foot:2:1",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:1:foot:1:2",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:2:1:foot:2:2",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:0:2:foot:1:2",
+              "iv6:home:fabric-proposal:fabric:support:beam:foot:1:2:foot:2:2",
+              "iv6:home:fabric-proposal:fabric:support:ramp-stringer:0",
+              "iv6:home:fabric-proposal:fabric:support:ramp-stringer:1",
+              "iv6:home:fabric-proposal:fabric:support:deck",
+              "iv6:home:fabric-proposal:fabric:support:ramp",
+              "iv6:home:fabric-proposal:fabric:support:ramp-entry"
+            ]
+          },
+          {
+            "phase": "foundation",
+            "interval": 123,
+            "paid": 56,
+            "crew": 1,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:ground-slab"
+            ]
+          },
+          {
+            "phase": "frame",
+            "interval": 124,
+            "paid": 26,
+            "crew": 2,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:pier-0",
+              "iv6:home:fabric-proposal:fabric:pier-1",
+              "iv6:home:fabric-proposal:fabric:pier-2",
+              "iv6:home:fabric-proposal:fabric:pier-3",
+              "iv6:home:fabric-proposal:fabric:side-pier--1:1",
+              "iv6:home:fabric-proposal:fabric:side-pier-1:1",
+              "iv6:home:fabric-proposal:fabric:tie-0",
+              "iv6:home:fabric-proposal:fabric:tie-1",
+              "iv6:home:fabric-proposal:fabric:tie-2",
+              "iv6:home:fabric-proposal:fabric:tie-3",
+              "iv6:home:fabric-proposal:fabric:rafter-0:-1.55",
+              "iv6:home:fabric-proposal:fabric:rafter-0:1.55",
+              "iv6:home:fabric-proposal:fabric:rafter-1:-1.55",
+              "iv6:home:fabric-proposal:fabric:rafter-1:1.55",
+              "iv6:home:fabric-proposal:fabric:bay-rafter-1:0",
+              "iv6:home:fabric-proposal:fabric:bay-rafter-1:1"
+            ]
+          },
+          {
+            "phase": "shell",
+            "interval": 125,
+            "paid": 78,
+            "crew": 2,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:front-left",
+              "iv6:home:fabric-proposal:fabric:front-right",
+              "iv6:home:fabric-proposal:fabric:lintel",
+              "iv6:home:fabric-proposal:fabric:wall-1",
+              "iv6:home:fabric-proposal:fabric:wall-2",
+              "iv6:home:fabric-proposal:fabric:wall-3",
+              "iv6:home:fabric-proposal:fabric:roof-panel-0",
+              "iv6:home:fabric-proposal:fabric:roof-panel-1",
+              "iv6:home:fabric-proposal:fabric:gable--1.55:0",
+              "iv6:home:fabric-proposal:fabric:gable--1.55:1",
+              "iv6:home:fabric-proposal:fabric:gable-1.55:0",
+              "iv6:home:fabric-proposal:fabric:gable-1.55:1"
+            ]
+          },
+          {
+            "phase": "commissioned",
+            "interval": 126,
+            "paid": 6,
+            "crew": 1,
+            "parts": [
+              "iv6:home:fabric-proposal:fabric:occupation:home:bed",
+              "iv6:home:fabric-proposal:fabric:occupation:home:chest"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iv6:project:warehouse",
+        "stage": "commissioned",
+        "bill": {
+          "connector": 3,
+          "stone": 80,
+          "timber": 263
+        },
+        "history": [
+          {
+            "phase": "reserved",
+            "interval": 136,
+            "paid": 0
+          },
+          {
+            "phase": "in-transit",
+            "interval": 137,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80,
+              "connector": 3
+            },
+            "trip": 1
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 139,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80,
+              "connector": 3
+            },
+            "trip": 1
+          },
+          {
+            "phase": "in-transit",
+            "interval": 140,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80
+            },
+            "trip": 2
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 142,
+            "paid": 0,
+            "load": {
+              "stone": 40,
+              "timber": 80
+            },
+            "trip": 2
+          },
+          {
+            "phase": "in-transit",
+            "interval": 143,
+            "paid": 0,
+            "load": {
+              "timber": 80
+            },
+            "trip": 3
+          },
+          {
+            "phase": "awaiting-delivery",
+            "interval": 145,
+            "paid": 0,
+            "load": {
+              "timber": 80
+            },
+            "trip": 3
+          },
+          {
+            "phase": "in-transit",
+            "interval": 146,
+            "paid": 0,
+            "load": {
+              "timber": 23
+            },
+            "trip": 4
+          },
+          {
+            "phase": "arrived",
+            "interval": 148,
+            "paid": 0,
+            "load": {
+              "timber": 23
+            },
+            "trip": 4
+          },
+          {
+            "phase": "prepared",
+            "interval": 149,
+            "paid": 0,
+            "crew": 1,
+            "earthwork": {
+              "mode": "raised or direct without earth displacement",
+              "changed": 0
+            }
+          },
+          {
+            "phase": "support",
+            "interval": 150,
+            "paid": 150,
+            "crew": 5,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:0:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:0:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:0:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:0:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:0:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:0:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:1:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:1:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:1:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:1:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:1:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:1:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:2:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:0:2:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:2:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:1:2:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:2:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:foot:2:2:post",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-shoe:1:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-shoe:1:shoe",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-shoe:2:footing",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-shoe:2:shoe",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:0:foot:1:0",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:0:foot:0:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:0:foot:2:0",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:0:foot:1:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:2:0:foot:2:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:1:foot:1:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:1:foot:0:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:1:foot:2:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:1:foot:1:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:2:1:foot:2:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:0:2:foot:1:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:beam:foot:1:2:foot:2:2",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-stringer:0",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-stringer:1",
+              "iv6:warehouse:fabric-proposal:fabric:support:deck",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp",
+              "iv6:warehouse:fabric-proposal:fabric:support:ramp-entry"
+            ]
+          },
+          {
+            "phase": "foundation",
+            "interval": 151,
+            "paid": 69,
+            "crew": 1,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:ground-slab"
+            ]
+          },
+          {
+            "phase": "frame",
+            "interval": 152,
+            "paid": 26,
+            "crew": 2,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:pier-0",
+              "iv6:warehouse:fabric-proposal:fabric:pier-1",
+              "iv6:warehouse:fabric-proposal:fabric:pier-2",
+              "iv6:warehouse:fabric-proposal:fabric:pier-3",
+              "iv6:warehouse:fabric-proposal:fabric:side-pier--1:1",
+              "iv6:warehouse:fabric-proposal:fabric:side-pier-1:1",
+              "iv6:warehouse:fabric-proposal:fabric:tie-0",
+              "iv6:warehouse:fabric-proposal:fabric:tie-1",
+              "iv6:warehouse:fabric-proposal:fabric:tie-2",
+              "iv6:warehouse:fabric-proposal:fabric:tie-3",
+              "iv6:warehouse:fabric-proposal:fabric:rafter-0:-1.7",
+              "iv6:warehouse:fabric-proposal:fabric:rafter-0:1.7",
+              "iv6:warehouse:fabric-proposal:fabric:rafter-1:-1.7",
+              "iv6:warehouse:fabric-proposal:fabric:rafter-1:1.7",
+              "iv6:warehouse:fabric-proposal:fabric:bay-rafter-1:0",
+              "iv6:warehouse:fabric-proposal:fabric:bay-rafter-1:1"
+            ]
+          },
+          {
+            "phase": "shell",
+            "interval": 153,
+            "paid": 81,
+            "crew": 2,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:front-left",
+              "iv6:warehouse:fabric-proposal:fabric:front-right",
+              "iv6:warehouse:fabric-proposal:fabric:lintel",
+              "iv6:warehouse:fabric-proposal:fabric:wall-1",
+              "iv6:warehouse:fabric-proposal:fabric:wall-2",
+              "iv6:warehouse:fabric-proposal:fabric:wall-3",
+              "iv6:warehouse:fabric-proposal:fabric:roof-panel-0",
+              "iv6:warehouse:fabric-proposal:fabric:roof-panel-1",
+              "iv6:warehouse:fabric-proposal:fabric:gable--1.7:0",
+              "iv6:warehouse:fabric-proposal:fabric:gable--1.7:1",
+              "iv6:warehouse:fabric-proposal:fabric:gable-1.7:0",
+              "iv6:warehouse:fabric-proposal:fabric:gable-1.7:1"
+            ]
+          },
+          {
+            "phase": "commissioned",
+            "interval": 154,
+            "paid": 20,
+            "crew": 1,
+            "parts": [
+              "iv6:warehouse:fabric-proposal:fabric:occupation:warehouse:rack--1:0",
+              "iv6:warehouse:fabric-proposal:fabric:occupation:warehouse:rack--1:1",
+              "iv6:warehouse:fabric-proposal:fabric:occupation:warehouse:rack-1:0",
+              "iv6:warehouse:fabric-proposal:fabric:occupation:warehouse:rack-1:1"
+            ]
+          }
+        ]
+      }
+    ],
+    "storage": [
+      {
+        "id": "iv6:build:43",
+        "order": "iv6:project:warehouse",
+        "quantity": 12,
+        "material": "timber",
+        "lots": [
+          {
+            "id": "iv6:storage:iv6:build:43:0",
+            "origin": "raw:iv6:supply:13",
+            "quantity": 12
+          }
+        ],
+        "path": [
+          10788,
+          10789,
+          10790,
+          10791,
+          10792,
+          10665,
+          10538,
+          10411,
+          10284,
+          10157,
+          10030
+        ],
+        "index": 10,
+        "cell": 10030,
+        "status": "arrived",
+        "arrivedInterval": 156
+      }
+    ],
+    "endRevision": "2ffb087b8470566b3c3e348e4b895e3c26cc51380b62ab11b0d963174de20add",
+    "environmentDigest": "f92ac8b6f176e4f983067c7152ee3c9c8ac95e72d4dd63b2c649307b828452f7",
+    "sourceUnchanged": true,
+    "actions": 80,
+    "registrations": 2
+  },
+  "actualDemand": [
+    {
+      "id": "site:14727",
+      "pop": 23,
+      "food": 45,
+      "counts": {
+        "home": 22,
+        "warehouse": 5,
+        "workshop": 5,
+        "market": 7
+      },
+      "demand": {
+        "role": null,
+        "reason": "local-morphogenesis-demand"
+      }
+    },
+    {
+      "id": "site:6951",
+      "pop": 35,
+      "food": 68,
+      "counts": {
+        "home": 36,
+        "warehouse": 9,
+        "workshop": 12,
+        "market": 9
+      },
+      "demand": {
+        "role": null,
+        "reason": "local-morphogenesis-demand"
+      }
+    },
+    {
+      "id": "site:9603",
+      "pop": 38,
+      "food": 66,
+      "counts": {
+        "home": 36,
+        "warehouse": 4,
+        "workshop": 5,
+        "market": 11
+      },
+      "demand": {
+        "role": null,
+        "reason": "local-morphogenesis-demand"
+      }
+    },
+    {
+      "id": "site:1847",
+      "pop": 31,
+      "food": 45,
+      "counts": {
+        "home": 25,
+        "warehouse": 3,
+        "workshop": 4,
+        "market": 7
+      },
+      "demand": {
+        "role": null,
+        "reason": "local-morphogenesis-demand"
+      }
+    },
+    {
+      "id": "site:12777",
+      "pop": 48,
+      "food": 97,
+      "counts": {
+        "home": 28,
+        "warehouse": 3,
+        "workshop": 2,
+        "market": 7
+      },
+      "demand": {
+        "role": null,
+        "reason": "local-morphogenesis-demand"
+      }
+    },
+    {
+      "id": "site:11300",
+      "pop": 37,
+      "food": 75,
+      "counts": {
+        "home": 8,
+        "warehouse": 2,
+        "workshop": 2,
+        "market": 2
+      },
+      "demand": {
+        "role": null,
+        "reason": "local-morphogenesis-demand"
+      }
+    },
+    {
+      "id": "site:13713",
+      "pop": 23,
+      "food": 44,
+      "counts": {
+        "home": 11,
+        "warehouse": 2,
+        "workshop": 3,
+        "market": 1
+      },
+      "demand": {
+        "role": null,
+        "reason": "local-morphogenesis-demand"
+      }
+    }
+  ],
+  "donors": 200,
+  "privateCompute": false,
+  "privateWrites": false,
+  "canonicalAdoption": false
+}
