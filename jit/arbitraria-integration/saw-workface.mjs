@@ -17,8 +17,8 @@ function context(world,civic,physical,binding){const frame=frameView(physical),d
  // radii; a low mobile tool must clear these roots, not a distant canopy
  // bounding circle intended for a whole-building foundation.
  const obstacles=snap.obstacles.filter(o=>o.kind!=='extraction').map(o=>o.kind==='plant'&&o.r>.55?{...o,r:3*(.15+.035*o.r/.65)+.10}:o);
- const near={build:snap.buildings.filter(o=>Math.hypot(o.x-center[0],o.z-center[2])<10),obs:obstacles.filter(o=>Math.hypot(o.x-center[0],o.z-center[2])<9),road:snap.road.filter(o=>Math.hypot(o.x-center[0],o.z-center[2])<8)};
- return {frame,snap,c,cell,center,bp,facility,near};}
+ const near={build:snap.buildings.filter(o=>Math.hypot(o.x-center[0],o.z-center[2])<25),obs:obstacles.filter(o=>Math.hypot(o.x-center[0],o.z-center[2])<25),road:snap.road.filter(o=>Math.hypot(o.x-center[0],o.z-center[2])<25)};
+ return {frame,snap,c,cell,originCell:cell,center,bp,facility,near,transferPath:[cell]};}
 function samples(rect,step=.18){const pts=[],nx=Math.ceil(rect.width/step),nz=Math.ceil(rect.depth/step);for(let i=0;i<=nx;i++)for(let j=0;j<=nz;j++)pts.push(at(rect,-rect.width/2+i*rect.width/nx,-rect.depth/2+j*rect.depth/nz));return pts;}
 function probeRect(ctx,rect,{road=true,wet=.02}={}){
  const pts=samples(rect),ys=pts.map(p=>ctx.c.elevation(...p)),water=Math.max(...pts.map(p=>ctx.c.depth(...p))),reasons=[];
@@ -35,17 +35,21 @@ function layout(ctx,p,rackSide){
  const face=probeRect(ctx,machine),storage=probeRect(ctx,rack),stance=probeRect(ctx,station,{road:false,wet:.02}),why=[...face.reasons,...storage.reasons,...stance.reasons];if(overlap(machine,rack)||overlap(machine,station)||overlap(rack,station))why.push('occupied service envelope');if(!ctx.facility)why.push('existing workshop absent');
  const tableY=face.high+SAW_POLICY.tableHeight,rackY=storage.high+.12,feet=([rect,top])=>[[-1,-1],[-1,1],[1,-1],[1,1]].map(([u,v])=>{const [x,z]=at(rect,u*(rect.width/2-.08),v*(rect.depth/2-.08)),y=ctx.c.elevation(x,z);return {x,y,z,top,length:top-y};}),machineFeet=feet([machine,tableY]),rackFeet=feet([rack,rackY]);
  if(machineFeet.some(f=>f.length<.4||f.length>.76)||rackFeet.some(f=>f.length<.08||f.length>.31))why.push('adjustable portable contact outside modeled range');
- const out={schema:1,accepted:why.length===0,authority:'explicit reversible compact equipment loan; modeled low bench contact, no geotechnical certification or soil edit',cell:ctx.cell,pad:machine,rack,station,tableY,rackY,machineFeet,rackFeet,face:{water:face.water,low:face.low,high:face.high},rackContact:{water:storage.water,low:storage.low,high:storage.high},stance:{water:stance.water,low:stance.low,high:stance.high},rackSide,reasons:[...new Set(why)],fixture:bp.assembly.signature,scale:SAW_POLICY.scale};return {...out,revision:fingerprint(out)};
+ const out={schema:1,accepted:why.length===0,authority:'explicit reversible compact equipment loan; modeled low bench contact, no geotechnical certification or soil edit',cell:ctx.cell,originCell:ctx.originCell??ctx.cell,transferPath:ctx.transferPath??[ctx.cell],pad:machine,rack,station,tableY,rackY,machineFeet,rackFeet,face:{water:face.water,low:face.low,high:face.high},rackContact:{water:storage.water,low:storage.low,high:storage.high},stance:{water:stance.water,low:stance.low,high:stance.high},rackSide,reasons:[...new Set(why)],fixture:bp.assembly.signature,scale:SAW_POLICY.scale};return {...out,revision:fingerprint(out)};
 }
 export function sawWorkfaceContext(world,civic,physical,binding){return context(world,civic,physical,binding);}
+function localPaths(ctx){if(!ctx.c.edge)return new Map([[ctx.cell,[ctx.cell]]]);const start=ctx.originCell??ctx.cell,n=ctx.c.n,N=n*n,paths=new Map([[start,[start]]]),queue=[start];for(let k=0;k<queue.length;k++){const i=queue[k],p=paths.get(i);if(p.length>=5)continue;for(const j of [i%n?i-1:-1,i%n<n-1?i+1:-1,i>=n?i-n:-1,i<N-n?i+n:-1])if(j>=0&&!paths.has(j)&&ctx.c.edge(i,j)){paths.set(j,[...p,j]);queue.push(j);}}return paths;}
 export function scanSawWorkface(ctx){
- const rows=[];for(const dx of [-1.0,-.6,-.2,.2,.6,1.0])for(const dz of [-.8,-.4,0,.4,.8])for(const angle of [0,Math.PI/2,Math.PI,Math.PI*1.5])for(const side of [-1,1])rows.push(layout(ctx,{x:ctx.center[0]+dx,z:ctx.center[2]+dz,angle},side));
- rows.sort((a,b)=>Number(b.accepted)-Number(a.accepted)||a.reasons.length-b.reasons.length||Math.max(a.face.water,a.rackContact.water,a.stance.water)-Math.max(b.face.water,b.rackContact.water,b.stance.water)||a.revision.localeCompare(b.revision));
+ const rows=[],paths=localPaths(ctx),candidates=[...paths.entries()].filter(([i,path])=>!ctx.frame||ctx.frame.depth[i]<=.04).sort((a,b)=>a[1].length-b[1].length||a[0]-b[0]);
+ for(const [cell,path] of candidates){const here={...ctx,cell,center:ctx.c.point?ctx.c.point(cell):ctx.center,transferPath:path};for(const dx of [-.6,0,.6])for(const dz of [-.6,0,.6])for(const angle of [0,Math.PI/2,Math.PI,Math.PI*1.5])for(const side of [-1,1])rows.push(layout(here,{x:here.center[0]+dx,z:here.center[2]+dz,angle},side));}
+ if(!rows.length)rows.push({...layout(ctx,{x:ctx.center[0],z:ctx.center[2],angle:0},1),accepted:false,reasons:['no dry accessible local staging cell']});
+ for(const p of rows.filter(x=>x.accepted)){for(const angle of [0,Math.PI/2,Math.PI,Math.PI*1.5]){if(!sawOperator(ctx,p,'pose-only-probe',{id:'reach-probe',at:0},'admit',angle).accepted){p.accepted=false;p.reasons.push('source socket beyond actual grounded reach');p.revision=fingerprint({...p,revision:undefined});break;}}}
+ rows.sort((a,b)=>Number(b.accepted)-Number(a.accepted)||a.reasons.length-b.reasons.length||(a.transferPath.length-b.transferPath.length)||Math.max(a.face.water,a.rackContact.water,a.stance.water)-Math.max(b.face.water,b.rackContact.water,b.stance.water)||a.revision.localeCompare(b.revision));
  const best=rows[0],counts={};for(const r of rows)for(const k of r.reasons)counts[k]=(counts[k]??0)+1;
  return {tested:rows.length,eligible:rows.filter(x=>x.accepted).length,best,counts};
 }
 export function revalidateSaw(ctx,p){
- const q=layout(ctx,{x:p.pad.x,z:p.pad.z,angle:p.pad.angle},p.rackSide);if(Math.abs(q.tableY-p.tableY)>1e-7||Math.abs(q.rackY-p.rackY)>1e-7)return {...q,accepted:false,reasons:[...q.reasons,'support elevation changed']};return q;
+ const path=localPaths(ctx).get(p.cell);if(!path)return {...p,accepted:false,reasons:['actual local handling path closed']};const here={...ctx,cell:p.cell,center:ctx.c.point?ctx.c.point(p.cell):ctx.center,transferPath:path};const q=layout(here,{x:p.pad.x,z:p.pad.z,angle:p.pad.angle},p.rackSide);if(Math.abs(q.tableY-p.tableY)>1e-7||Math.abs(q.rackY-p.rackY)>1e-7)return {...q,accepted:false,reasons:[...q.reasons,'support elevation changed']};return q;
 }
 export function sawOperator(ctx,p,actor,proposal,kind='admit',angle=0){
  const d=ctx.bp.assembly.components.find(c=>c.id==='driver'),rotor=ctx.bp.tool.sourceGrip,scale=SAW_POLICY.scale,[x,z]=at(p.pad,d.position[0]*scale+.23*scale*Math.cos(angle),(d.position[2]+rotor[2])*scale),target=[x,p.tableY+(d.position[1]+.23*Math.sin(angle))*scale,z];

@@ -9,7 +9,7 @@ assert.equal(start.revision,iv3.actual.summary.endRevision);assert.equal(start.e
 function act(cmd,allow=false){const before=s.snapshot(),id='iv5:action:'+ ++k,actor=before.slots['site:11300'].find(x=>x.kind==='available-industry')?.id,input={id,kind:'typed',tick:before.tick,expectedRevision:before.revision,command:{...cmd,id,...(actor?{actor}:{})}};try{const r=s.act(input);actions.push(input);frames.push(r);return r;}catch(e){assert.deepEqual(s.snapshot(),before);refusals.push({tick:before.tick,kind:cmd.kind,reason:e.message});if(!allow)throw e;return null;}}
 assert.equal(act({kind:'saw-run',grantJ:20,jam:false},true),null);
 act({kind:'saw-declare',loan:SAW_LOAN.id});
-let dispatchDone=false;for(let i=1;i<=45;i++){
+let dispatchDone=false;for(let i=1;i<=64;i++){
  const before=s.snapshot(),input={id:'iv5:tick:'+i,kind:'advance',tick:before.tick+1,expectedRevision:before.revision},r=s.step(input);actions.push(input);frames.push(r);
  assert.equal(r.counts.harvested,80);assert.equal(r.counts.source+r.counts.depot+r.counts.mill+r.counts.transit+r.counts.timber+r.counts.residue+r.counts.installed,80);assert.ok(Math.abs(r.water.residual)<1e-6);assert.ok(s.verify());
  if(!dispatchDone){const p=act({kind:'dispatch',shipment:'cargo:iv5:mill',from:r.binding.depot.id,to:r.binding.workshop.id,quantity:40},true);dispatchDone=!!p;if(!p)continue;}
@@ -20,6 +20,7 @@ let dispatchDone=false;for(let i=1;i<=45;i++){
  if(!order){act({kind:'reserve-components',order:'rack:iv5:saw',material:'timber',spec:OUTPUT_RACK},true);continue;}
  if(order.stage!=='commissioned'){act({kind:'install-components',order:order.id,phase:order.stage==='reserved'?'supports':'deck'},true);continue;}
  if(now.machine.condition.failed){if(!stopped){stopped=!!act({kind:'saw-stop'},true);continue;}const p=act({kind:'saw-service'},true);if(p)stopped=false;continue;}
+ if(!now.machine.active){act({kind:'saw-feed'},true);continue;}
  if(!jam){const p=act({kind:'saw-run',grantJ:20,jam:true},true);if(p){assert.equal(p.typedEvent.detail.power.workJ,0);assert.equal(p.typedEvent.detail.completed,false);jam=true;}continue;}
  const p=act({kind:'saw-run',grantJ:20,jam:false},true);if(p?.machine.processed===40)break;
  if(s.snapshot().population['site:11300'].population===0)break;

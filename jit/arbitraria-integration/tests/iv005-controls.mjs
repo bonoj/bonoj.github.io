@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {declareSaw,equipSaw,runSaw,stopSaw,serviceSaw,verifySaw,sawBlueprint,SAW_LOAN,OUTPUT_RACK,SAW_POLICY} from '../compact-saw.mjs';
+import {declareSaw,equipSaw,feedSaw,runSaw,stopSaw,serviceSaw,verifySaw,sawBlueprint,SAW_LOAN,OUTPUT_RACK,SAW_POLICY} from '../compact-saw.mjs';
 import {scanSawWorkface,sawOperator,revalidateSaw} from '../saw-workface.mjs';
 import {constructionCommand,verifyConstruction,installedQuantity} from '../capsule/metabolism/construction.mjs';
 import {gearContactReceipt,evaluateCoordinates} from '../../arbitraria-machinery/portable/v1/arbitraria-machinery/mechanism.mjs';
@@ -19,9 +19,9 @@ function test(){
  const rack=(s,c)=>constructionCommand(s,c,binding,face,work);
  advance();apply(rack,{kind:'reserve-components',order:'rack:iv5:saw',material:'timber',spec:OUTPUT_RACK});
  advance();apply(rack,{kind:'install-components',order:'rack:iv5:saw',phase:'supports'});advance();apply(rack,{kind:'install-components',order:'rack:iv5:saw',phase:'deck'});assert.ok(verifyConstruction(s,binding));assert.equal(installedQuantity(s),9);
- advance();let z=apply((s,c)=>runSaw(s,c,host,work,ledger),{kind:'run',grantJ:0,jam:false});assert.equal(z.power.workJ,0);assert.equal(z.completed,false);
+ advance();apply((s,c)=>feedSaw(s,c,host,work,ledger),{kind:'feed'});advance();let z=apply((s,c)=>runSaw(s,c,host,work,ledger),{kind:'run',grantJ:0,jam:false});assert.equal(z.power.workJ,0);assert.equal(z.completed,false);
  advance();z=apply((s,c)=>runSaw(s,c,host,work,ledger),{kind:'run',grantJ:20,jam:true});assert.equal(z.power.workJ,0);
- for(let k=0;k<20&&s.machine.processed<40;k++){advance();if(s.machine.condition.failed){apply((s,c)=>stopSaw(s,c,host,work),{kind:'stop'});advance();apply((s,c)=>serviceSaw(s,c,host,work),{kind:'service'});}else apply((s,c)=>runSaw(s,c,host,work,ledger),{kind:'run',grantJ:20,jam:false});}
+ for(let k=0;k<35&&s.machine.processed<40;k++){advance();if(s.machine.condition.failed){apply((s,c)=>stopSaw(s,c,host,work),{kind:'stop'});advance();apply((s,c)=>serviceSaw(s,c,host,work),{kind:'service'});}else if(!s.machine.active)apply((s,c)=>feedSaw(s,c,host,work,ledger),{kind:'feed'});else apply((s,c)=>runSaw(s,c,host,work,ledger),{kind:'run',grantJ:20,jam:false});}
  assert.equal(s.machine.processed,40);assert.equal(s.machine.batches,10);assert.equal(s.holdings[binding.workshop.id]['declared:raw'],0);assert.equal(s.products.filter(x=>x.kind==='timber').reduce((a,b)=>a+b.quantity,0)-installedQuantity(s),30);assert.equal(s.products.filter(x=>x.kind==='residue').reduce((a,b)=>a+b.quantity,0),10);assert.ok(s.machine.condition.failures.length>0&&s.machine.condition.repairs.some(r=>r.accepted));assert.ok(Math.abs(s.machine.energy.grantedJ-s.machine.energy.workJ-s.machine.energy.lossJ-s.machine.energy.unusedJ)<1e-7);
  return {status:'passed',authority:'independently declared dry mobile support and finite raw/rack precursor lots, not actual A007',scan:{tested:scan.tested,eligible:scan.eligible,best:scan.best},energy:s.machine.energy,processed:s.machine.processed,condition:s.machine.condition,trace,negative:neg,rack:s.construction.orders[0],final:sha(s)};
 }
