@@ -94,7 +94,7 @@ export function createWorldVisibility(T,renderer,scene,{staticRoot,movingRoot,en
  function prepare({enabled=true,pose=0}={}){
   uniforms.visEnabled.value=0;if(!active||!enabled)return {active:false,supported,reason:failed??(!supported?'WebGL2 texture budget':'off'),staticBuilds,dynamicBuilds,dynamicRefits};
   const start=performance.now();let statMs=0,dynMs=0,dynamicActive=null;
-  scene.updateMatrixWorld(true);
+  if(staticDirty||!staticPack)staticRoot.updateWorldMatrix(true,true);if(!dynamicPack||dynamicPose!==pose)movingRoot.updateWorldMatrix(true,true);
   try{
    if(staticDirty||!staticPack){const at=performance.now();staticPack?.dispose();staticPack=packWorldGeometry(T,collect(staticRoot,false));uniforms.visStatic.value=staticPack.uniform;staticBuilds++;staticDirty=false;statMs=performance.now()-at;}
    if(!dynamicPack){const at=performance.now();dynamicPack=packWorldGeometry(T,collect(movingRoot,true),{dynamic:true});uniforms.visMoving.value=dynamicPack.uniform;uniforms.visDynamic.value=1;dynamicBuilds++;dynamicPose=pose;dynMs=performance.now()-at;dynamicActive=dynamicPack.refresh();}
