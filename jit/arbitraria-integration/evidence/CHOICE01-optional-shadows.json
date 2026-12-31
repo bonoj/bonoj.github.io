@@ -1,0 +1,512 @@
+{
+  "id": "CHOICE01",
+  "source": "a5fd079acf809cd05610e6b76f17ef0adb99a8c4",
+  "published": "753a71b9352101647ee7f5b9d35ccae6ec8d3583",
+  "run": 52990950965,
+  "proof": {
+    "CHOICE_OFF": {
+      "sha": "8b9a596b41d0dd56b995eb629fac72481bcb4bf1a91f48e302dfe6f9a71d9ec3",
+      "choice": "off",
+      "vis": {
+        "active": false,
+        "supported": true,
+        "reason": "off",
+        "staticBuilds": 0,
+        "dynamicBuilds": 0,
+        "dynamicRefits": 0,
+        "choice": "off",
+        "lightMode": "sun",
+        "shadowRequested": false,
+        "emitters": []
+      },
+      "solar": {
+        "active": false,
+        "reason": "disabled",
+        "refresh": false,
+        "lastMap": null,
+        "submissionMs": 12.5
+      },
+      "local": {
+        "mode": "viewport-soft",
+        "active": false,
+        "reason": "regional sun inactive",
+        "viewport": true,
+        "weight": 0,
+        "generation": 0,
+        "maps": [],
+        "materials": 740,
+        "receivers": {
+          "revision": 4,
+          "tiles": 272,
+          "terrainCells": 15876,
+          "geometryCount": 3642,
+          "tileSize": 32
+        },
+        "texture": false
+      },
+      "volume": {
+        "active": false,
+        "reason": "off",
+        "mode": "off"
+      },
+      "time": 24188
+    },
+    "CHOICE_RAY": {
+      "vis": {
+        "active": true,
+        "supported": true,
+        "reason": "shared bounded ray visibility",
+        "materials": 739,
+        "staticBuilds": 1,
+        "dynamicBuilds": 1,
+        "dynamicRefits": 0,
+        "static": {
+          "meshes": 1250,
+          "vertices": 1896460,
+          "triangles": 669234
+        },
+        "moving": {
+          "meshes": 2061,
+          "vertices": 139038,
+          "triangles": 67794,
+          "active": {
+            "active": 1082,
+            "triangles": 51466
+          }
+        },
+        "staticMs": 4009.5999999999985,
+        "dynamicMs": 256.3999999999942,
+        "prepareMs": 4278.600000000006,
+        "shadowMaps": 0,
+        "mode": "geometry-raster direct light visibility",
+        "choice": "ray",
+        "lightMode": "sun",
+        "shadowRequested": true,
+        "emitters": []
+      },
+      "probe": {
+        "cpu": {
+          "blocked": true,
+          "distance": 5.042869673755138
+        },
+        "gpu": {
+          "blocked": true,
+          "raw": 0
+        }
+      },
+      "sha": "8b9a596b41d0dd56b995eb629fac72481bcb4bf1a91f48e302dfe6f9a71d9ec3"
+    },
+    "CHOICE_PASS": {
+      "sha": "8b9a596b41d0dd56b995eb629fac72481bcb4bf1a91f48e302dfe6f9a71d9ec3",
+      "off": {
+        "active": false,
+        "supported": true,
+        "reason": "off",
+        "staticBuilds": 0,
+        "dynamicBuilds": 0,
+        "dynamicRefits": 0,
+        "choice": "off",
+        "lightMode": "sun",
+        "shadowRequested": false,
+        "emitters": []
+      },
+      "ray": {
+        "active": true,
+        "supported": true,
+        "reason": "shared bounded ray visibility",
+        "materials": 739,
+        "staticBuilds": 1,
+        "dynamicBuilds": 1,
+        "dynamicRefits": 0,
+        "static": {
+          "meshes": 1250,
+          "vertices": 1896460,
+          "triangles": 669234
+        },
+        "moving": {
+          "meshes": 2061,
+          "vertices": 139038,
+          "triangles": 67794,
+          "active": {
+            "active": 1082,
+            "triangles": 51466
+          }
+        },
+        "staticMs": 4009.5999999999985,
+        "dynamicMs": 256.3999999999942,
+        "prepareMs": 4278.600000000006,
+        "shadowMaps": 0,
+        "mode": "geometry-raster direct light visibility",
+        "choice": "ray",
+        "lightMode": "sun",
+        "shadowRequested": true,
+        "emitters": []
+      },
+      "map": {
+        "solar": {
+          "active": true,
+          "reason": "active",
+          "refresh": true,
+          "radius": 369.5288389017046,
+          "texel": 0.18043400336997295,
+          "generation": 1,
+          "mapSize": 4096,
+          "centre": [
+            2.091278076171875,
+            15.557085990905762,
+            0.22314453125
+          ],
+          "architecture": "native-object-only",
+          "comparison": "stock-PCFSoft",
+          "lastMap": {
+            "generation": 1,
+            "draws": {
+              "vegetation": {
+                "draws": 285,
+                "triangles": 557584
+              },
+              "buildings": {
+                "draws": 1363,
+                "triangles": 111650
+              },
+              "powered-machine": {
+                "draws": 196,
+                "triangles": 27928
+              },
+              "operational-actor": {
+                "draws": 886,
+                "triangles": 23538
+              }
+            },
+            "submissionMs": 720,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "mapSize": 4096
+          },
+          "submissionMs": 720
+        },
+        "local": {
+          "mode": "viewport-soft",
+          "active": true,
+          "reason": "active",
+          "viewport": true,
+          "weight": 1,
+          "generation": 1,
+          "radius": 128,
+          "mapSize": 4096,
+          "texel": 0.0625,
+          "localRadiance": 0,
+          "soleSolarRadiance": 2,
+          "refresh": true,
+          "maps": [
+            {
+              "slot": 0,
+              "mode": "viewport-soft",
+              "width": 256,
+              "mapSize": 4096,
+              "radius": 128,
+              "texel": 0.0625,
+              "weight": 1,
+              "generation": 1,
+              "refresh": true,
+              "centre": [
+                51.22590112520572,
+                -78.27593007124094,
+                -0.4571230270181137
+              ],
+              "lightCentre": [
+                14.875,
+                -91.9375
+              ],
+              "snap": [
+                238,
+                -1471
+              ],
+              "bias": -0.00007582140812688021,
+              "normalBias": 0.035,
+              "localRadiance": 0,
+              "lastMap": {
+                "generation": 1,
+                "draws": 2062,
+                "triangles": 483846,
+                "submissionMs": 720
+              },
+              "texture": true
+            }
+          ],
+          "materials": 740,
+          "receivers": {
+            "revision": 4,
+            "tiles": 272,
+            "terrainCells": 15876,
+            "geometryCount": 3642,
+            "tileSize": 32
+          },
+          "fit": {
+            "bounds": [
+              -66.533240305966,
+              -122.78910024435338,
+              96.25665686477807,
+              -61.141538997684314
+            ],
+            "span": [
+              162.78989717074407,
+              61.64756124666906
+            ],
+            "centre": [
+              14.861708279406031,
+              -91.96531962101885
+            ],
+            "neededWidth": 205.11716625250824,
+            "bounded": true,
+            "visibleTiles": 17,
+            "tiles": 272,
+            "vertices": 198,
+            "clipRefresh": true,
+            "coverage": {
+              "vertices": 198,
+              "fullFraction": 1,
+              "partialFraction": 1,
+              "meanWeight": 1,
+              "minWeight": 1
+            },
+            "legacyCoverage": {
+              "vertices": 198,
+              "fullFraction": 0.2878787878787879,
+              "partialFraction": 0.5202020202020202,
+              "meanWeight": 0.4085457738609705,
+              "minWeight": 0
+            },
+            "distance": 78.75105076883771
+          },
+          "coverage": "viewport light-space receiver bounds; native regional fallback; no viewport filtering of upstream casters",
+          "texture": true,
+          "lastMap": {
+            "draws": 2062,
+            "triangles": 483846,
+            "submissionMs": 720
+          }
+        }
+      },
+      "fine": {
+        "mode": "fine",
+        "active": true,
+        "reason": "active",
+        "viewport": false,
+        "weight": 1,
+        "generation": 2,
+        "radius": 40,
+        "mapSize": 2048,
+        "texel": 0.0390625,
+        "localRadiance": 0,
+        "soleSolarRadiance": 2,
+        "refresh": true,
+        "maps": [
+          {
+            "slot": 1,
+            "mode": "fine",
+            "width": 80,
+            "mapSize": 2048,
+            "radius": 40,
+            "texel": 0.0390625,
+            "weight": 1,
+            "generation": 1,
+            "refresh": true,
+            "centre": [
+              41.761912379395305,
+              -81.25923973951666,
+              37.060486017937805
+            ],
+            "lightCentre": [
+              -23.7890625,
+              -95.2734375
+            ],
+            "snap": [
+              -609,
+              -2439
+            ],
+            "bias": -0.00007582140812688021,
+            "normalBias": 0.035,
+            "localRadiance": 0,
+            "lastMap": {
+              "generation": 1,
+              "draws": 1197,
+              "triangles": 134868,
+              "submissionMs": 46.60000000000582
+            },
+            "texture": true
+          }
+        ],
+        "materials": 740,
+        "receivers": {
+          "revision": 4,
+          "tiles": 272,
+          "terrainCells": 15876,
+          "geometryCount": 3642,
+          "tileSize": 32
+        },
+        "fit": null,
+        "coverage": "viewport light-space receiver bounds; native regional fallback; no viewport filtering of upstream casters",
+        "texture": true,
+        "lastMap": {
+          "draws": 1197,
+          "triangles": 134868,
+          "submissionMs": 46.60000000000582
+        }
+      },
+      "all": {
+        "emitters": [
+          {
+            "kind": "directional",
+            "position": [
+              -45,
+              50,
+              -45
+            ],
+            "intensity": 1.1
+          },
+          {
+            "kind": "point",
+            "position": [
+              226.12,
+              15.297679397391756,
+              81.52
+            ],
+            "intensity": 110
+          },
+          {
+            "kind": "point",
+            "position": [
+              244.48,
+              16.31650528170656,
+              119.47999999999999
+            ],
+            "intensity": 100
+          }
+        ],
+        "local": "fine"
+      },
+      "final": {
+        "choice": "off",
+        "vis": {
+          "active": false,
+          "supported": true,
+          "reason": "off",
+          "staticBuilds": 1,
+          "dynamicBuilds": 1,
+          "dynamicRefits": 0,
+          "choice": "off",
+          "lightMode": "all",
+          "shadowRequested": false,
+          "emitters": [
+            {
+              "kind": "directional",
+              "position": [
+                -45,
+                50,
+                -45
+              ],
+              "intensity": 1.1
+            },
+            {
+              "kind": "point",
+              "position": [
+                226.12,
+                15.297679397391756,
+                81.52
+              ],
+              "intensity": 110
+            },
+            {
+              "kind": "point",
+              "position": [
+                244.48,
+                16.31650528170656,
+                119.47999999999999
+              ],
+              "intensity": 100
+            }
+          ]
+        },
+        "solar": {
+          "active": false,
+          "reason": "disabled",
+          "refresh": false,
+          "lastMap": {
+            "generation": 2,
+            "draws": {
+              "vegetation": {
+                "draws": 285,
+                "triangles": 557584
+              },
+              "buildings": {
+                "draws": 1363,
+                "triangles": 111650
+              },
+              "powered-machine": {
+                "draws": 196,
+                "triangles": 27928
+              },
+              "operational-actor": {
+                "draws": 886,
+                "triangles": 23538
+              }
+            },
+            "submissionMs": 46.40000000000873,
+            "radius": 369.5288389017046,
+            "texel": 0.18043400336997295,
+            "mapSize": 4096
+          },
+          "submissionMs": 439.59999999999127
+        },
+        "local": {
+          "mode": "fine",
+          "active": false,
+          "reason": "regional sun inactive",
+          "viewport": false,
+          "weight": 0,
+          "generation": 2,
+          "maps": [],
+          "materials": 740,
+          "receivers": {
+            "revision": 4,
+            "tiles": 272,
+            "terrainCells": 15876,
+            "geometryCount": 3642,
+            "tileSize": 32
+          },
+          "texture": false
+        }
+      },
+      "errors": []
+    }
+  },
+  "scope": [
+    {
+      "path": "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+      "blob": "d52ea124c03f6d188a36d98ecb9c3f9e3692e03d"
+    },
+    {
+      "path": "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+      "blob": "8cd96b0e04ac293448a247b9397d37d079a9d223"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v12.mjs",
+      "blob": "8b348c78a3c774e3572d65192cecc7b0d0771516"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v12.mjs",
+      "blob": "53a974cb638e3f52d514c4491a333b5af4bf982b"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-choices.html",
+      "blob": "a2cdb77303827adc91b44f481ef855509b969348"
+    }
+  ],
+  "authority": "human decision default off, optional ray and all previous native map choices; actual integrated state unchanged; stop shadow tuning until richer visual work; no private compute",
+  "humanDecision": {
+    "message": "Sentinel_e323af445844819186b7bf72d4ef861e",
+    "quote": "Let's keep both systems and allow the choices. But default to off. We should get back to the actual work, and only revisit shadows and worry about regressions once we have much richer visuals and some reason to care."
+  },
+  "live": null
+}
