@@ -1,4 +1,4 @@
-name: Arbitraria AGR04 cyclic crop native
+name: Arbitraria AGR04 cyclic crop and reserve matched native
 on:
   push:
     branches: [execution/arbitraria-integration]
@@ -7,6 +7,10 @@ permissions:
   contents: read
 jobs:
   qualify:
+    strategy:
+      fail-fast: false
+      matrix:
+        reserve: ['0','1']
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -17,3 +21,5 @@ jobs:
         with:
           node-version: '22.23.5'
       - run: node jit/arbitraria-integration/tests/agr04b-native.mjs
+        env:
+          AGR04B_RESERVE: ${{ matrix.reserve }}
