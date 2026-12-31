@@ -46,15 +46,15 @@ function spatialClearance(plan,lanes,structures,step=4){
 }
 export function createCropProjection(T,{size,spacing,field,surface,waterDepth,root,material,tileSize=20}){
  const geometries=Object.fromEntries(Object.keys(CROP_GRAMMARS).map(k=>[k,buildCropGrammar(T,k)])),tiles=new Map(),dummy=new T.Object3D(),tone=new T.Color();
- let records=new Map(),last=null,updates=0,admitted=new Map(),clearanceIndex=null,planRef=null,byCell=new Map(),lifeKeys=new Map(),priorLifeCells=new Set(),lifeReceipt=null,visualState=new Map();
+ const worldHalf=(size-1)*spacing/2;let records=new Map(),last=null,updates=0,admitted=new Map(),clearanceIndex=null,planRef=null,byCell=new Map(),lifeKeys=new Map(),priorLifeCells=new Set(),lifeReceipt=null,visualState=new Map();
  function update(plots,{plan,lanes=[],structures=[],sourceTick,sourceRevision}={}){
   let start=performance.now();if(!plan||!Number.isInteger(plan.day)||!Array.isArray(plan.assignments))throw Error('actual daily crop plan required');planRef=plan;admitted=new Map(plots.filter(p=>p[1]>0));clearanceIndex=spatialClearance(plan,lanes,structures);
-  let next=new Map(),bins=new Map(),rejected={edge:0,water:0,route:0,structure:0},typeCounts={cereal:0,broadleaf:0},groupCells=new Set(),weighted=0,shared=0,stable=0;
+  let next=new Map(),bins=new Map(),rejected={edge:0,boundary:0,water:0,route:0,structure:0},typeCounts={cereal:0,broadleaf:0},groupCells=new Set(),weighted=0,shared=0,stable=0;
   for(const [cell,coverage] of admitted){const {x:cx,z:cz,r,rows}=rowStations(cell,coverage,size,spacing);weighted+=coverage;
    // Modelled morphology zones vary coherently across space; they are not actual commodities.
    const type=cropForm(cell,size,spacing),radius=CROP_GRAMMARS[type].radius;
    for(let row=0;row<rows.length;row++)for(let col=-3;col<=3;col++){
-    const x=cx+col*.66+(hash(cell,row,col)-.5)*.10,z=rows[row];if(Math.abs(x-cx)>r-.13||field.sample(x,z)>-(radius+.07)){rejected.edge++;continue;}
+    const x=cx+col*.66+(hash(cell,row,col)-.5)*.10,z=rows[row];if(Math.abs(x)+radius>worldHalf||Math.abs(z)+radius>worldHalf){rejected.boundary++;continue;}if(Math.abs(x-cx)>r-.13||field.sample(x,z)>-(radius+.07)){rejected.edge++;continue;}
     if(waterDepth(x,z)>.10){rejected.water++;continue;}const q=clearanceIndex.clearance(x,z);if(q.route<radius+.16){rejected.route++;continue;}if(q.structure<radius+.12){rejected.structure++;continue;}
     const y=surface(x,z),id='crop:'+cell+':'+row+':'+col,angle=hash(cell,row,col+77)*Math.PI*2,scale=.83+.28*hash(cell,row,col+101),r0={id,cell,row,col,type,x,y,z,angle,scale,coverage};if(!Number.isFinite(y))throw Error('crop ground contact');next.set(id,r0);groupCells.add(cell);typeCounts[type]++;const old=records.get(id);if(old){shared++;if(old.x===x&&old.z===z&&old.angle===angle&&old.scale===scale&&old.type===type)stable++;}
     const key=Math.floor(x/tileSize)+':'+Math.floor(z/tileSize)+':'+type;if(!bins.has(key))bins.set(key,[]);bins.get(key).push(r0);
@@ -90,8 +90,8 @@ export function createCropProjection(T,{size,spacing,field,surface,waterDepth,ro
   return lifeReceipt;
  }
  function lifeSample(cell){const mat=new T.Matrix4();return (byCell.get(cell)??[]).map(({mesh,i,r})=>{mesh.getMatrixAt(i,mat);const e=mat.elements,actualY=Math.hypot(e[4],e[5],e[6]);return {id:r.id,cell,type:r.type,base:r.scale,actualY,visual:visualState.get(r.id)??null};});}
- function verify(){let outside=0,wet=0,route=0,structure=0,maxContact=0,rowError=0,unique=new Set(),drawn=0,nonfinite=0;const mat=new T.Matrix4(),pos=new T.Vector3();for(const t of tiles.values())for(let i=0;i<t.mesh.count;i++){const r=t.rows[i],coverage=admitted.get(r.cell),radius=CROP_GRAMMARS[r.type].radius;unique.add(r.id);drawn++;if(!coverage||field.sample(r.x,r.z)>-(radius+.07)+1e-8)outside++;if(waterDepth(r.x,r.z)>.10000001)wet++;const q=clearanceIndex.clearance(r.x,r.z);if(q.route<radius+.16-1e-8)route++;if(q.structure<radius+.12-1e-8)structure++;rowError=Math.max(rowError,Math.abs(r.z-rowStations(r.cell,coverage,size,spacing).rows[r.row]));t.mesh.getMatrixAt(i,mat);pos.setFromMatrixPosition(mat);maxContact=Math.max(maxContact,Math.abs(pos.y-surface(r.x,r.z)));if(!mat.elements.every(Number.isFinite))nonfinite++;}
-  return {drawn,unique:unique.size,outside,wet,route,structure,rowError,maxContact,nonfinite,planDigest:planRef?.digest,allStableKeys:records.size===unique.size,physicalGeometry:Object.values(geometries).every(g=>g.attributes.position.count>20&&g.boundingBox.min.y>=-.015&&g.boundingBox.max.y>.2)};}
+ function verify(){let outside=0,boundary=0,wet=0,route=0,structure=0,maxContact=0,rowError=0,unique=new Set(),drawn=0,nonfinite=0;const mat=new T.Matrix4(),pos=new T.Vector3();for(const t of tiles.values())for(let i=0;i<t.mesh.count;i++){const r=t.rows[i],coverage=admitted.get(r.cell),radius=CROP_GRAMMARS[r.type].radius;unique.add(r.id);drawn++;if(Math.abs(r.x)+radius>worldHalf+1e-8||Math.abs(r.z)+radius>worldHalf+1e-8)boundary++;if(!coverage||field.sample(r.x,r.z)>-(radius+.07)+1e-8)outside++;if(waterDepth(r.x,r.z)>.10000001)wet++;const q=clearanceIndex.clearance(r.x,r.z);if(q.route<radius+.16-1e-8)route++;if(q.structure<radius+.12-1e-8)structure++;rowError=Math.max(rowError,Math.abs(r.z-rowStations(r.cell,coverage,size,spacing).rows[r.row]));t.mesh.getMatrixAt(i,mat);pos.setFromMatrixPosition(mat);maxContact=Math.max(maxContact,Math.abs(pos.y-surface(r.x,r.z)));if(!mat.elements.every(Number.isFinite))nonfinite++;}
+  return {drawn,unique:unique.size,outside,boundary,wet,route,structure,rowError,maxContact,nonfinite,planDigest:planRef?.digest,allStableKeys:records.size===unique.size,physicalGeometry:Object.values(geometries).every(g=>g.attributes.position.count>20&&g.boundingBox.min.y>=-.015&&g.boundingBox.max.y>.2)};}
  function sample(){return [...records.values()].map(r=>({...r}));}
  return {update,verify,sample,inspect:()=>last,setLifecycle,lifeSample,lifeInspect:()=>lifeReceipt,root,material};
 }
