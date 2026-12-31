@@ -1,0 +1,725 @@
+{
+  "id": "VIS01",
+  "source": "41fe6f03d77141b11b67342e8847c525fd701128",
+  "published": "9c51a0344b00c6f29286d1ddfeff2bd748a2cb13",
+  "run": 52987822958,
+  "proof": {
+    "VIS_NATIVE": {
+      "finiteSegment": true,
+      "hiddenGeometry": true,
+      "refitByteParity": true
+    },
+    "VIS_INITIAL": {
+      "ini": {
+        "active": true,
+        "supported": true,
+        "reason": "shared bounded ray visibility",
+        "materials": 740,
+        "staticBuilds": 1,
+        "dynamicBuilds": 1,
+        "dynamicRefits": 6,
+        "static": {
+          "meshes": 1250,
+          "vertices": 1896460,
+          "triangles": 669234
+        },
+        "moving": {
+          "meshes": 2061,
+          "vertices": 139038,
+          "triangles": 67794,
+          "active": {
+            "active": 1082,
+            "triangles": 51466
+          }
+        },
+        "staticMs": 0,
+        "dynamicMs": 12.400000000023283,
+        "prepareMs": 14.100000000093132,
+        "shadowMaps": 0,
+        "mode": "geometry-raster direct light visibility",
+        "lightMode": "sun",
+        "shadowRequested": true,
+        "emitters": []
+      },
+      "errors": [],
+      "solar": {
+        "active": false,
+        "reason": "disabled",
+        "refresh": false,
+        "lastMap": null,
+        "submissionMs": 15.5
+      },
+      "submission": {
+        "calls": 1770,
+        "triangles": 156718,
+        "lines": 762784,
+        "ms": 15.5
+      }
+    },
+    "VIS_HOME": {
+      "state": {
+        "active": true,
+        "supported": true,
+        "reason": "shared bounded ray visibility",
+        "materials": 740,
+        "staticBuilds": 1,
+        "dynamicBuilds": 1,
+        "dynamicRefits": 8,
+        "static": {
+          "meshes": 1250,
+          "vertices": 1896460,
+          "triangles": 669234
+        },
+        "moving": {
+          "meshes": 2061,
+          "vertices": 139038,
+          "triangles": 67794,
+          "active": {
+            "active": 1084,
+            "triangles": 51490
+          }
+        },
+        "staticMs": 0,
+        "dynamicMs": 6.699999999953434,
+        "prepareMs": 9.400000000023283,
+        "shadowMaps": 0,
+        "mode": "geometry-raster direct light visibility",
+        "lightMode": "sun",
+        "shadowRequested": true,
+        "emitters": []
+      },
+      "time": 26000,
+      "sha": "28435c6c39a6c30f70a1cb804ed44e55b91b72eb02ac94c25931e68c4ae98cd4",
+      "submission": {
+        "calls": 1786,
+        "triangles": 156860,
+        "lines": 762897,
+        "ms": 144.09999999997672
+      }
+    },
+    "VIS_TARGET": {
+      "near": {
+        "id": "site:11300:B18",
+        "role": "warehouse",
+        "family": "woodland",
+        "x": 225.41091477125883,
+        "z": 110.09658311028033,
+        "base": 14.685276316838431,
+        "height": 3.562874646285627,
+        "angle": -0.7205243662862584,
+        "commissioned": 70
+      },
+      "candidates": 28,
+      "first": [
+        {
+          "id": "site:14727:B1",
+          "role": "home",
+          "family": "woodland",
+          "x": 240.57611318658428,
+          "z": 212.73385135313865,
+          "base": 18.79383403915655,
+          "height": 3.9705790000000003,
+          "angle": 3.752455890323827e-16,
+          "commissioned": 5
+        },
+        {
+          "id": "site:6951:B1",
+          "role": "home",
+          "family": "industrial",
+          "x": 117.25434226404622,
+          "z": -38.10356925565807,
+          "base": 11.85129415978341,
+          "height": 4.059628,
+          "angle": 3.1415926535897922,
+          "commissioned": 5
+        },
+        {
+          "id": "site:9603:B1",
+          "role": "home",
+          "family": "citadel",
+          "x": 59.9664672640015,
+          "z": 52.235393410368985,
+          "base": 7.763781624910004,
+          "height": 4.541999000000001,
+          "angle": 1.8349089256620055e-16,
+          "commissioned": 5
+        }
+      ]
+    },
+    "VIS_BODY": {
+      "pixels": 14022,
+      "contrast": 2.3664399877056317
+    },
+    "VIS_ORACLE": [
+      {
+        "o": [
+          225.41091477125883,
+          16.466713639981243,
+          116.09658311028033
+        ],
+        "d": [
+          0,
+          0,
+          -1
+        ],
+        "f": 20,
+        "cpu": {
+          "blocked": true,
+          "distance": 3.6312768627087024
+        },
+        "gpu": {
+          "blocked": true,
+          "raw": 0
+        }
+      },
+      {
+        "o": [
+          231.41091477125883,
+          16.466713639981243,
+          110.09658311028033
+        ],
+        "d": [
+          -1,
+          0,
+          0
+        ],
+        "f": 20,
+        "cpu": {
+          "blocked": true,
+          "distance": 4.003886227050145
+        },
+        "gpu": {
+          "blocked": true,
+          "raw": 0
+        }
+      },
+      {
+        "o": [
+          225.41091477125883,
+          23.248150963124058,
+          110.09658311028033
+        ],
+        "d": [
+          0,
+          1,
+          0
+        ],
+        "f": 100,
+        "cpu": {
+          "blocked": false,
+          "distance": null
+        },
+        "gpu": {
+          "blocked": false,
+          "raw": 255
+        }
+      },
+      {
+        "o": [
+          225.41091477125883,
+          23.248150963124058,
+          110.09658311028033
+        ],
+        "d": [
+          0,
+          -1,
+          0
+        ],
+        "f": 20,
+        "cpu": {
+          "blocked": true,
+          "distance": 5.04287695292447
+        },
+        "gpu": {
+          "blocked": true,
+          "raw": 0
+        }
+      },
+      {
+        "o": [
+          237.41091477125883,
+          15.185276316838431,
+          122.09658311028033
+        ],
+        "d": [
+          0.4,
+          0.7,
+          0.2
+        ],
+        "f": 200,
+        "cpu": {
+          "blocked": false,
+          "distance": null
+        },
+        "gpu": {
+          "blocked": false,
+          "raw": 255
+        }
+      },
+      {
+        "o": [
+          225.41091477125883,
+          23.248150963124058,
+          110.09658311028033
+        ],
+        "d": [
+          0,
+          -1,
+          0
+        ],
+        "f": 1,
+        "cpu": {
+          "blocked": false,
+          "distance": null
+        },
+        "gpu": {
+          "blocked": false,
+          "raw": 255
+        }
+      }
+    ],
+    "VIS_MOTION": [
+      {
+        "time": 26012,
+        "r": {
+          "active": true,
+          "supported": true,
+          "reason": "shared bounded ray visibility",
+          "materials": 740,
+          "staticBuilds": 1,
+          "dynamicBuilds": 1,
+          "dynamicRefits": 10,
+          "static": {
+            "meshes": 1250,
+            "vertices": 1896460,
+            "triangles": 669234
+          },
+          "moving": {
+            "meshes": 2061,
+            "vertices": 139038,
+            "triangles": 67794,
+            "active": {
+              "active": 1084,
+              "triangles": 51490
+            }
+          },
+          "staticMs": 0,
+          "dynamicMs": 11.400000000023283,
+          "prepareMs": 12.599999999976717,
+          "shadowMaps": 0,
+          "mode": "geometry-raster direct light visibility",
+          "lightMode": "lanterns",
+          "shadowRequested": true,
+          "emitters": [
+            {
+              "kind": "point",
+              "position": [
+                226.12,
+                15.297679397391756,
+                81.52
+              ],
+              "intensity": 110
+            },
+            {
+              "kind": "point",
+              "position": [
+                241.52,
+                16.461570357532732,
+                123.4097224571731
+              ],
+              "intensity": 100
+            }
+          ]
+        },
+        "submission": {
+          "calls": 642,
+          "triangles": 95772,
+          "lines": 736787,
+          "ms": 18.399999999906868
+        }
+      },
+      {
+        "time": 26024,
+        "r": {
+          "active": true,
+          "supported": true,
+          "reason": "shared bounded ray visibility",
+          "materials": 740,
+          "staticBuilds": 1,
+          "dynamicBuilds": 1,
+          "dynamicRefits": 11,
+          "static": {
+            "meshes": 1250,
+            "vertices": 1896460,
+            "triangles": 669234
+          },
+          "moving": {
+            "meshes": 2061,
+            "vertices": 139038,
+            "triangles": 67794,
+            "active": {
+              "active": 1086,
+              "triangles": 51514
+            }
+          },
+          "staticMs": 0,
+          "dynamicMs": 11.5,
+          "prepareMs": 12.699999999953434,
+          "shadowMaps": 0,
+          "mode": "geometry-raster direct light visibility",
+          "lightMode": "lanterns",
+          "shadowRequested": true,
+          "emitters": [
+            {
+              "kind": "point",
+              "position": [
+                226.12,
+                15.297679397391756,
+                81.52
+              ],
+              "intensity": 110
+            },
+            {
+              "kind": "point",
+              "position": [
+                241.52,
+                16.466718737374194,
+                123.52154850761771
+              ],
+              "intensity": 100
+            }
+          ]
+        },
+        "submission": {
+          "calls": 644,
+          "triangles": 95962,
+          "lines": 736787,
+          "ms": 15.099999999976717
+        }
+      },
+      {
+        "time": 26036,
+        "r": {
+          "active": true,
+          "supported": true,
+          "reason": "shared bounded ray visibility",
+          "materials": 740,
+          "staticBuilds": 1,
+          "dynamicBuilds": 1,
+          "dynamicRefits": 12,
+          "static": {
+            "meshes": 1250,
+            "vertices": 1896460,
+            "triangles": 669234
+          },
+          "moving": {
+            "meshes": 2061,
+            "vertices": 139038,
+            "triangles": 67794,
+            "active": {
+              "active": 1086,
+              "triangles": 51514
+            }
+          },
+          "staticMs": 0,
+          "dynamicMs": 10.300000000046566,
+          "prepareMs": 12.20000000006985,
+          "shadowMaps": 0,
+          "mode": "geometry-raster direct light visibility",
+          "lightMode": "lanterns",
+          "shadowRequested": true,
+          "emitters": [
+            {
+              "kind": "point",
+              "position": [
+                226.12,
+                15.297679397391756,
+                81.52
+              ],
+              "intensity": 110
+            },
+            {
+              "kind": "point",
+              "position": [
+                241.52,
+                16.471867117215655,
+                123.63337455806231
+              ],
+              "intensity": 100
+            }
+          ]
+        },
+        "submission": {
+          "calls": 650,
+          "triangles": 96034,
+          "lines": 736844,
+          "ms": 6.699999999953434
+        }
+      },
+      {
+        "time": 26048,
+        "r": {
+          "active": true,
+          "supported": true,
+          "reason": "shared bounded ray visibility",
+          "materials": 740,
+          "staticBuilds": 1,
+          "dynamicBuilds": 1,
+          "dynamicRefits": 13,
+          "static": {
+            "meshes": 1250,
+            "vertices": 1896460,
+            "triangles": 669234
+          },
+          "moving": {
+            "meshes": 2061,
+            "vertices": 139038,
+            "triangles": 67794,
+            "active": {
+              "active": 1086,
+              "triangles": 51514
+            }
+          },
+          "staticMs": 0,
+          "dynamicMs": 4.100000000093132,
+          "prepareMs": 5.600000000093132,
+          "shadowMaps": 0,
+          "mode": "geometry-raster direct light visibility",
+          "lightMode": "lanterns",
+          "shadowRequested": true,
+          "emitters": [
+            {
+              "kind": "point",
+              "position": [
+                226.12,
+                15.297679397391756,
+                81.52
+              ],
+              "intensity": 110
+            },
+            {
+              "kind": "point",
+              "position": [
+                241.52,
+                16.477015497057117,
+                123.74520060850693
+              ],
+              "intensity": 100
+            }
+          ]
+        },
+        "submission": {
+          "calls": 650,
+          "triangles": 96034,
+          "lines": 736844,
+          "ms": 8.5
+        }
+      }
+    ],
+    "VIS_MOVING_LIGHTS": {
+      "before": [
+        {
+          "kind": "point",
+          "position": [
+            226.12,
+            15.297679397391756,
+            81.52
+          ],
+          "intensity": 110
+        },
+        {
+          "kind": "point",
+          "position": [
+            241.52,
+            16.456421977691274,
+            123.29789640672848
+          ],
+          "intensity": 100
+        }
+      ],
+      "after": [
+        {
+          "kind": "point",
+          "position": [
+            226.12,
+            15.297679397391756,
+            81.52
+          ],
+          "intensity": 110
+        },
+        {
+          "kind": "point",
+          "position": [
+            241.52,
+            16.477015497057117,
+            123.74520060850693
+          ],
+          "intensity": 100
+        }
+      ]
+    },
+    "VIS_MULTI": {
+      "diff": {
+        "mean": 59.253567312125405,
+        "over8": 0.7173236514522822,
+        "max": 164
+      },
+      "status": {
+        "active": true,
+        "supported": true,
+        "reason": "shared bounded ray visibility",
+        "materials": 740,
+        "staticBuilds": 1,
+        "dynamicBuilds": 1,
+        "dynamicRefits": 14,
+        "static": {
+          "meshes": 1250,
+          "vertices": 1896460,
+          "triangles": 669234
+        },
+        "moving": {
+          "meshes": 2061,
+          "vertices": 139038,
+          "triangles": 67794,
+          "active": null
+        },
+        "staticMs": 0,
+        "dynamicMs": 0,
+        "prepareMs": 0,
+        "shadowMaps": 0,
+        "mode": "geometry-raster direct light visibility",
+        "lightMode": "all",
+        "shadowRequested": true,
+        "emitters": [
+          {
+            "kind": "directional",
+            "position": [
+              -45,
+              50,
+              -45
+            ],
+            "intensity": 1.1
+          },
+          {
+            "kind": "point",
+            "position": [
+              221.41091477125883,
+              16.685276316838433,
+              113.09658311028033
+            ],
+            "intensity": 110
+          },
+          {
+            "kind": "point",
+            "position": [
+              229.41091477125883,
+              16.685276316838433,
+              107.09658311028033
+            ],
+            "intensity": 100
+          }
+        ]
+      },
+      "submission": {
+        "calls": 650,
+        "triangles": 96034,
+        "lines": 736844,
+        "ms": 643
+      }
+    },
+    "VIS_PASS": {
+      "time": 26048,
+      "sha": "2374a375f0fe105f7fc6563579cd653e4c283da304daa0f12f19c99ea6a0d5a9",
+      "status": {
+        "active": true,
+        "supported": true,
+        "reason": "shared bounded ray visibility",
+        "materials": 740,
+        "staticBuilds": 1,
+        "dynamicBuilds": 1,
+        "dynamicRefits": 14,
+        "static": {
+          "meshes": 1250,
+          "vertices": 1896460,
+          "triangles": 669234
+        },
+        "moving": {
+          "meshes": 2061,
+          "vertices": 139038,
+          "triangles": 67794,
+          "active": null
+        },
+        "staticMs": 0,
+        "dynamicMs": 0,
+        "prepareMs": 0,
+        "shadowMaps": 0,
+        "mode": "geometry-raster direct light visibility",
+        "lightMode": "all",
+        "shadowRequested": true,
+        "emitters": [
+          {
+            "kind": "directional",
+            "position": [
+              -45,
+              50,
+              -45
+            ],
+            "intensity": 1.1
+          },
+          {
+            "kind": "point",
+            "position": [
+              221.41091477125883,
+              16.685276316838433,
+              113.09658311028033
+            ],
+            "intensity": 110
+          },
+          {
+            "kind": "point",
+            "position": [
+              229.41091477125883,
+              16.685276316838433,
+              107.09658311028033
+            ],
+            "intensity": 100
+          }
+        ]
+      },
+      "errors": []
+    }
+  },
+  "scope": [
+    {
+      "path": "jit/arbitraria-integration/visibility-world-v1.mjs",
+      "blob": "d57d0a741fc691ec1b843a75f8e7ce75019a3dfb"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v11.mjs",
+      "blob": "12a5e3b5a4d47ee8e7b9e398f78edc43a52a79f0"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v11.mjs",
+      "blob": "1ae019a934285f943f5f7bc5a222c1ee19d2cc28"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-visibility.html",
+      "blob": "f7b07d1ee675299285f65358a96b04d021df1876"
+    }
+  ],
+  "dependency": "three-mesh-bvh@0.8.3, three@0.160.0 pinned (WebGL2)",
+  "authority": "direct visibility experiment only; accepted AGR01 remains immutable fallback; no private compute, no canonical adoption",
+  "limitations": "hard geometric shadows; volumetric shadow/scattering pass disabled in ray mode, ambient/fog retained; Android visual and actual GPU frame rate unverified; no alpha/transmission or global terrain casting yet; illustrative multi-light sources are not canonical emission.",
+  "priorRuns": [
+    {
+      "id": 52987000324,
+      "result": "allocation failed expanding full shared vegetation attributes for each sparse tile; no runtime publication"
+    },
+    {
+      "id": 52987287939,
+      "result": "sparse reference-only compact packing and actual ray world succeeded; six CPU/GPU ray comparisons"
+    }
+  ],
+  "live": null,
+  "handsetAcceptance": false
+}
