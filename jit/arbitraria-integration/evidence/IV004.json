@@ -1,0 +1,834 @@
+{
+  "id": "IV004",
+  "status": "qualified-await-live",
+  "source": "b52d8641ff9271155dfd0948f12595b2acf63277",
+  "nativeProbe": 52903041444,
+  "browserFailure": 52903529592,
+  "nativeQualification": 52904001523,
+  "qualification": 52904279676,
+  "native": {
+    "schema": 1,
+    "kind": "arbitraria-operational-actors",
+    "sourceRevision": "f0b95a1e9775ec4755b2411d2cd4e6b8d3503e43b182ba2d9180b6727ae397d4",
+    "sourceEnvironment": "d33651a01382334e492b23453c543f3dd74279ecf843030cc9f6fdb9e175c903",
+    "sourceNative": "d685f1e2dd5d55d0f2fa9098ee59db0c4fbfbf9fe8addc2422b03e7e4ca43e89",
+    "frameCount": 22,
+    "waterFrames": 20,
+    "metrics": {
+      "samples": 10280,
+      "maxError": 2.842170943040401e-14,
+      "maxPenetration": 8.881784197001252e-16,
+      "movingEdges": 147,
+      "handoffs": 10,
+      "peakWorkers": 104,
+      "peakSlots": 171,
+      "roleCounts": {
+        "surveyor": 1,
+        "farm": 1964,
+        "food-transfer": 4,
+        "carrier": 20,
+        "handling": 1,
+        "artisan": 2
+      },
+      "waterQuantization": 0.00004999921332497683
+    },
+    "negative": [
+      "moving cargo has no assigned carrier",
+      "unadmitted cargo edge|cargo path diverges",
+      "duplicate actual labor slot"
+    ],
+    "authority": "accepted actual work slots, real visited cargo edges and operational handoffs; farm and food endpoint gestures are representative of aggregate allocations only; no new population, materials, work or simulation clock",
+    "projection": "current water projected at 0.1mm quantization; native original geometry and vegetation reference; current cultivation receipts reuse native overlay; bounded visible subset of actual allocated workers",
+    "shards": [
+      {
+        "name": "iv004-actors-0.json",
+        "first": 0,
+        "count": 6,
+        "sha256": "139c50a20f2f4a19ef073b7d8893b6c84e986779b3ad8193551fc6c2c29f8270",
+        "rawSHA256": "2763c770c5cdada6a757e35b8521f498567ddbaca4c85dc17ac782943f1a57e2"
+      },
+      {
+        "name": "iv004-actors-1.json",
+        "first": 6,
+        "count": 6,
+        "sha256": "83169cee0eb763106e44006f3459c20e854555347b0774642085129fc421f4d0",
+        "rawSHA256": "c2917ff2c22d776389ed05149aab8c76c980af891dd61d2aaa4668d435c4b84a"
+      },
+      {
+        "name": "iv004-actors-2.json",
+        "first": 12,
+        "count": 6,
+        "sha256": "f2d9333ec7cd1783de82f998058b95d42214386969d09907267a71ab2fd0f9ad",
+        "rawSHA256": "1a2ac7e13da698bd1036621660bffb75047b480e352033ff13634d27c937708b"
+      },
+      {
+        "name": "iv004-actors-3.json",
+        "first": 18,
+        "count": 4,
+        "sha256": "e9fa99b658eed2d9b3e521035685cb157993e35242825ea4971696d99db26293",
+        "rawSHA256": "2d0ed8a9fca89da45921e3ff22dba94fe085dd50294c191002142517e2634538"
+      }
+    ]
+  },
+  "metadataSHA256": "e6f9c6d45ea565f7caaca1710699d36b0b64516faf9f7ff0384d5719eb361d48",
+  "exactReceipt": {
+    "status": "passed",
+    "files": {
+      "iv004-actors-0.json": "139c50a20f2f4a19ef073b7d8893b6c84e986779b3ad8193551fc6c2c29f8270",
+      "iv004-actors-1.json": "83169cee0eb763106e44006f3459c20e854555347b0774642085129fc421f4d0",
+      "iv004-actors-2.json": "f2d9333ec7cd1783de82f998058b95d42214386969d09907267a71ab2fd0f9ad",
+      "iv004-actors-3.json": "e9fa99b658eed2d9b3e521035685cb157993e35242825ea4971696d99db26293",
+      "iv004-data.json": "e6f9c6d45ea565f7caaca1710699d36b0b64516faf9f7ff0384d5719eb361d48"
+    },
+    "qualification": 52904001523
+  },
+  "browser": {
+    "status": "passed",
+    "live": false,
+    "rows": [
+      {
+        "idx": 1,
+        "fraction": 0.5,
+        "mode": "site",
+        "tick": 150,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 40,
+          "timber": 0,
+          "residue": 0,
+          "arrived": 1,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 0
+        },
+        "visible": 12,
+        "workers": 76,
+        "slots": 167,
+        "actorKinds": [
+          "carrier",
+          "handling",
+          "food-transfer",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm"
+        ],
+        "attachCount": 1,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 400,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "9d381810"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 36609,
+            "fnv32": "a9f12966"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": false,
+          "volume": true,
+          "submission": {
+            "calls": 474,
+            "triangles": 76718,
+            "lines": 784606,
+            "ms": 25
+          }
+        },
+        "environment": {
+          "tick": 150,
+          "farms": 400,
+          "locality": {
+            "fullBuilds": 0,
+            "positionVertices": 0,
+            "dirtyChunks": 138,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true
+          }
+        }
+      },
+      {
+        "idx": 4,
+        "fraction": 0.5,
+        "mode": "site",
+        "tick": 153,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 40,
+          "timber": 0,
+          "residue": 0,
+          "arrived": 1,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 0
+        },
+        "visible": 12,
+        "workers": 75,
+        "slots": 167,
+        "actorKinds": [
+          "carrier",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm"
+        ],
+        "attachCount": 1,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 403,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "9d381810"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 35379,
+            "fnv32": "3fb2cca3"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 340,
+            "triangles": 126032,
+            "lines": 746287,
+            "ms": 102.70000000006985
+          }
+        },
+        "environment": {
+          "tick": 153,
+          "farms": 403,
+          "locality": {
+            "fullBuilds": 0,
+            "positionVertices": 0,
+            "dirtyChunks": 138,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true
+          }
+        }
+      },
+      {
+        "idx": 4,
+        "fraction": 0.5,
+        "mode": "follow",
+        "tick": 153,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 40,
+          "timber": 0,
+          "residue": 0,
+          "arrived": 1,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 0
+        },
+        "visible": 18,
+        "workers": 75,
+        "slots": 167,
+        "actorKinds": [
+          "carrier",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm"
+        ],
+        "attachCount": 1,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 403,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "9d381810"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 35379,
+            "fnv32": "3fb2cca3"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 436,
+            "triangles": 126846,
+            "lines": 747025,
+            "ms": 52.79999999993015
+          }
+        },
+        "environment": {
+          "tick": 153,
+          "farms": 403,
+          "locality": {
+            "fullBuilds": 0,
+            "positionVertices": 0,
+            "dirtyChunks": 138,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true
+          }
+        }
+      },
+      {
+        "idx": 4,
+        "fraction": 0.8739069925598026,
+        "mode": "follow",
+        "tick": 153,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 40,
+          "timber": 0,
+          "residue": 0,
+          "arrived": 1,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 0
+        },
+        "visible": 18,
+        "workers": 75,
+        "slots": 167,
+        "actorKinds": [
+          "carrier",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm"
+        ],
+        "attachCount": 1,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 403,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "9d381810"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 35379,
+            "fnv32": "3fb2cca3"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 93,
+            "triangles": 111360,
+            "lines": 744574,
+            "ms": 31
+          }
+        },
+        "environment": {
+          "tick": 153,
+          "farms": 403,
+          "locality": {
+            "fullBuilds": 0,
+            "positionVertices": 0,
+            "dirtyChunks": 138,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "fraction": 0.5,
+        "mode": "follow",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "visible": 18,
+        "workers": 104,
+        "slots": 169,
+        "actorKinds": [
+          "artisan",
+          "artisan",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm"
+        ],
+        "attachCount": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 511,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "9d381810"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32802,
+            "fnv32": "6c4fe806"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 93,
+            "triangles": 111360,
+            "lines": 744574,
+            "ms": 31.199999999953434
+          }
+        },
+        "environment": {
+          "tick": 169,
+          "farms": 511,
+          "locality": {
+            "fullBuilds": 0,
+            "positionVertices": 0,
+            "dirtyChunks": 138,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "fraction": 0.5,
+        "mode": "follow",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "visible": 0,
+        "workers": 104,
+        "slots": 169,
+        "actorKinds": [],
+        "attachCount": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 511,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "9d381810"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32802,
+            "fnv32": "6c4fe806"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 351,
+            "triangles": 119190,
+            "lines": 751385,
+            "ms": 28.900000000023283
+          }
+        },
+        "environment": {
+          "tick": 169,
+          "farms": 511,
+          "locality": {
+            "fullBuilds": 0,
+            "positionVertices": 0,
+            "dirtyChunks": 138,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "fraction": 0.5,
+        "mode": "follow",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "visible": 18,
+        "workers": 104,
+        "slots": 169,
+        "actorKinds": [
+          "artisan",
+          "artisan",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm"
+        ],
+        "attachCount": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 511,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "9d381810"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32802,
+            "fnv32": "6c4fe806"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 59,
+            "triangles": 114218,
+            "lines": 749285,
+            "ms": 19.5
+          }
+        },
+        "environment": {
+          "tick": 169,
+          "farms": 511,
+          "locality": {
+            "fullBuilds": 0,
+            "positionVertices": 0,
+            "dirtyChunks": 138,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true
+          }
+        }
+      },
+      {
+        "idx": 21,
+        "fraction": 0.5,
+        "mode": "region",
+        "tick": 169,
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "visible": 14,
+        "workers": 104,
+        "slots": 169,
+        "actorKinds": [
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "farm",
+          "artisan",
+          "artisan",
+          "farm",
+          "farm"
+        ],
+        "attachCount": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 511,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "9d381810"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32802,
+            "fnv32": "6c4fe806"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 351,
+            "triangles": 119190,
+            "lines": 751385,
+            "ms": 33.90000000002328
+          }
+        },
+        "environment": {
+          "tick": 169,
+          "farms": 511,
+          "locality": {
+            "fullBuilds": 0,
+            "positionVertices": 0,
+            "dirtyChunks": 138,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true
+          }
+        }
+      }
+    ],
+    "shadow": {
+      "active": true,
+      "reason": "active",
+      "refresh": true,
+      "radius": 369.5288389017046,
+      "texel": 0.18043400336997295,
+      "generation": 16,
+      "mapSize": 4096,
+      "centre": [
+        2.091278076171875,
+        15.557085990905762,
+        0.22314453125
+      ],
+      "architecture": "native-object-only",
+      "comparison": "stock-PCFSoft",
+      "lastMap": {
+        "generation": 16,
+        "draws": {
+          "vegetation": {
+            "draws": 287,
+            "triangles": 557568
+          },
+          "buildings": {
+            "draws": 1363,
+            "triangles": 111650
+          },
+          "operational-actor": {
+            "draws": 394,
+            "triangles": 11484
+          }
+        },
+        "submissionMs": 88.79999999993015,
+        "radius": 369.5288389017046,
+        "texel": 0.18043400336997295,
+        "mapSize": 4096
+      },
+      "submissionMs": 88.79999999993015
+    },
+    "errors": []
+  },
+  "candidate": "dce9d78b659c122fa772c1a8543b9f1288217894",
+  "privateCompute": false,
+  "canonicalChanges": false
+}
