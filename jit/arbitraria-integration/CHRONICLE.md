@@ -173,3 +173,10 @@ Human-localized stable shadow bodies and shimmering edges. [Pinned CSM/native/ac
 ## 2026-12-31T12:52:31.696Z — L06 public live verification passed; handset A/B awaits
 
 [Refined living settlement](https://bonoj.github.io/jit/arbitraria-integration/settlement-shadows.html?v=d2dc4599d414f73db377cfecf13d2c24dde72cbb) at d2dc4599d414f73db377cfecf13d2c24dde72cbb; [publisher](https://github.com/bonoj/bonoj.github.io/actions/runs/52967504934) success; [independent live observer](https://github.com/bonoj/bonoj.github.io/actions/runs/52967566313) 315 exact runtime/donor files, actual morning and day88 exact native/browser checkpoint 5332f4976d2f9b737d0833c9db50069b9ad8587e4345d236197dc4cb1032fc83 at T80486, 37 actual paid components, zero foot penetration, no full rebuild, no extra radiance or scientific-state effect of mode/camera. Full local browser day96 commission exact 93dc69338cf97efd7ad2e7bc75309c17998e06fe37d53b06bf2e2871c4172e2b. Fine-soft default; original full regional and sharper fine switch available on actual scene. Edge metrics and same viewport regional pixel equality retained; user device observation required for visual acceptance. No private compute/writes or canonical promotion.
+
+
+## 2026-12-31T12:58:27.042Z — L06 handset preference; viewport-aware shadow frontier
+
+Fine soft is better. Keep fine in the engine as well. But there is an issue of flickering as the camera pulls back. So near the center, where the camera object is located, shadows are better. Can we not make shadow draw viewport rather than camera object?
+
+Fine-soft is preferred and fine remains available; explicit pullback issue is not dismissed. Approximate actual home-camera footprint indicates fixed 80m covers ~87% of visible planar receiver samples at distance67, ~42% at155 and ~24% at220, plus the existing distance blend reduces refinement. User proposes viewport shadow draw. [Viewport plan](VIEWPORT-SHADOWS.md) ready: receiver-bound coverage, stable light-space tiers/overlap, offscreen caster preservation and screen-footprint error, no arbitrary camera-radius fade or continuous resizing. No runtime changes made.

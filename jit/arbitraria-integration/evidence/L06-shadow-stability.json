@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "L06-shadow-stability",
-  "status": "qualified public candidate; handset visual acceptance pending",
+  "status": "handset prefers fine-soft; coverage falloff follow-up ready",
   "baseline": "9136a18a93f2d78737b4ceb0b9df8d9c9916762e",
   "diagnosis": "evidence/L06-shadow-diagnosis.json",
   "nativeSmoke": {
@@ -1764,5 +1764,10 @@
     "errors": []
   },
   "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-shadows.html?v=d2dc4599d414f73db377cfecf13d2c24dde72cbb",
-  "handsetAcceptance": false
+  "handsetAcceptance": false,
+  "handset": {
+    "at": "2026-12-31T12:58:27.042Z",
+    "observation": "Fine soft is better. Keep fine in the engine as well. But there is an issue of flickering as the camera pulls back. So near the center, where the camera object is located, shadows are better. Can we not make shadow draw viewport rather than camera object?",
+    "disposition": "Fine-soft preferred on handset, retain fine and regional comparator. Local-refinement improvement accepted; viewport pullback coverage remains unresolved."
+  }
 }

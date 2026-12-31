@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 10,
-  "milestone": "L06-shadow-stability",
-  "status": "awaiting-handset-acceptance",
-  "question": "Can regional shadow edge temporal aliasing be reduced without sacrificing continuous solar motion or reintroducing cutoff/cascade artifacts?",
+  "sequence": 11,
+  "milestone": "L07-viewport-shadows",
+  "status": "ready",
+  "question": "Can actual viewport receiver coverage maintain stable useful shadow precision throughout camera pan, orbit and zoom without fixed target-centric falloff?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Human compares fine-soft/regional/fine in actual handset at 1× and accelerated time; accept explicitly if shadow edges now behave, or report residual artifact/performance. Keep regional comparator and L05 accepted baseline; no private compute or canonical adoption. On acceptance record receipt, consider next selected functional frontier; no further shadow iteration unless evidence requires it.",
+  "next": "Fit coverage from actual visible receiver bounds in light space (view frustum intersecting actual terrain/structures, conservative height margin), not camera distance or target radius alone. Use stable quantized coverage tiers with texel snapping/hysteresis, preserving near 80m refinement and finer viewport-wide coverage where visible; avoid continuously scaling projection and reintroducing shimmering. If one fitted map cannot maintain useful screen-space pitch across the whole frustum, use overlapping depth cascades or world/light-space tiles, not a single expanding low-resolution map. Preserve offscreen casters whose light-space rays hit visible receivers, one radiating sun, current fine and fine-soft filters, regional fallback, correct topology, terrain receiver-only, AO and volume semantics. Select coverage by projected footprint/error, not arbitrary 120–300m distance fade. Compare fixed sun camera pulls and slowly moving sun across 9–650m zoom/orbit/pan, actual receiver coverage, temporal edge reversals, no seams/dropout and cost; retain L06 as comparator. No private compute/canonical adoption. Ready for next authorized advancement.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -127,7 +127,7 @@
   },
   "last": {
     "id": "L06-shadow-stability",
-    "status": "qualified-awaiting-handset-acceptance",
+    "status": "human-preferred-fine-soft-with-pullback-issue",
     "at": "2026-12-31T12:52:31.696Z",
     "source": "a5b748352e670f0e8839f10d5ea2457fdddb88d5",
     "mode": "fine-soft",
@@ -176,7 +176,9 @@
     "livePaid": 37,
     "evidence": "evidence/L06-shadow-stability.json",
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-shadows.html?v=d2dc4599d414f73db377cfecf13d2c24dde72cbb",
-    "handsetAcceptance": false
+    "handsetAcceptance": true,
+    "acceptedAt": "2026-12-31T12:58:27.042Z",
+    "knownIssue": "Pullback reveals edge flicker beyond center; keep fine variant."
   },
   "priorConstruction": {
     "id": "L04",
