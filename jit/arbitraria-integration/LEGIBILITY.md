@@ -23,3 +23,8 @@ L04 enacted construction: generic need/site/paid parts remain authoritative; sch
 L05 whole-world acceptance: open on a legible running settlement, daylight changes with shared clock, moving persistent workers, at least two meaningful visible facilities and ongoing material flow, new construction over time. One native camera with orbit and optional follow/inspect; no need to discover features via isolated mode/step selection. Inspect continuously over an actual play window with camera stationary and then roam. Internally verify temporal/spatial continuity, paid work and stock, source identity, same clock, and performance; bring the human the actual coherent view. Browser receipts and screenshots are supplements, not acceptance. Do not auto-merge or use private compute. Canonical adoption and LND08 packaging remain parked.
 
 This is an extension of the existing simulation's operational realization, not an animation-only patch or another isolated fixture. Retain every native verified receipt and previous public witness; make the world itself the witness.
+
+
+## Temporal architecture refinement
+
+[Multiscale temporal architecture](TEMPORAL-ARCHITECTURE.md) is the governing detailed plan for L01–L05. It distinguishes the world instant, declared activity/calendar conversion, independent domain cadences and render sampling. Start L01A in actual native world. Old receipts remain compatibility evidence, not a presentation timeline.
