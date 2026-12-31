@@ -1,12 +1,12 @@
 # Arbitraria · Land laboratory
 
-**LND01 — actual frozen survey qualified.** We have completed functional machinery; actual land now has to earn the right to host it. The existing A007 workface audit found no compatible pad under its conservative envelope, despite 33 commissioned workshops and nine real routes.
+**LND01–02 — survey and support proposals qualified.** We have completed functional machinery; actual land now has to earn the right to host it. The existing A007 workface audit found no compatible pad under its conservative envelope, despite 33 commissioned workshops and nine real routes.
 
 This is the public land affordance development track. Begin with survey, compare support methods, account for moving land, model water consequences, pay for preparation, and only then let an admitted site host the pinned machinery. The unchanged frozen world is the actual regression anchor; derived scenarios are explicit and never private canonical edits.
 
 [Autonomous advancement program](PROGRAM.md) · [Active frontier](FRONTIER.json) · [Chronicle](CHRONICLE.md) · [Exact donor pins](DONORS.json) · [MCH08 portable machinery](https://bonoj.github.io/jit/arbitraria-machinery/consumer/) · [Actual world](https://bonoj.github.io/jit/arbitraria-visual/?profile=world).
 
-Use `➡️` to advance the ready public milestone. LND02 support study is next; no site or intervention has been implemented. No private compute or automatic adoption.
+Use `➡️` to advance the ready public milestone. LND03 conserved earthwork is next; no site or intervention is commissioned. No private compute or automatic adoption.
 
 ## LND01 — read-only actual A007 survey
 
@@ -27,3 +27,15 @@ The human noticed diagonal artifacts and green octagons. Initial analytical view
 `world-host.mjs` is generated from the exact original ACT06 `regional-view.mjs` donor (blob `08551c74bb9762df38dda0783dfa3a46e7027669`), 26 relative asset relocations plus one additive host seam. Reversing those relocations and removing the seam returns the exact original file. Original world and portable packs unmodified; no new rendering/shadow/terrain/plant/building implementation. `main.mjs` consumes native source and exposes only diagnostic line annotations and survey selection. Nonphysical lines outside native world group, no filled plane, no meshes/casters. Native presentation and control UI retained (folded beneath survey; history fixed at 144).
 
 Actual host receipt: terrain `091cf16a`, vegetation `6a1f93c4` (3,401 plants), 271 facilities, 33 workshops, 534 farms, nine routes, 10,966 paid components, integrated profile with ambient and volume. Same survey hash/IDs and exact selection/baseline restoration; actual original detailed world and tree shadow regression passed separately. Future land support/earthwork/water witnesses must reuse this world host rather than author a competing renderer. If a derived patch changes land, adapt the source input/support and rebuild through existing pipeline; untouched original remains authority.
+
+## LND02 — supported surfaces are not natural land
+
+[Open support study](support.html). Actual native world renderer retained exactly (terrain `091cf16a`, vegetation `6a1f93c4`); overlays of proposed supports, beams, access and footing contact only. No new terrain, trees, architecture, physical supports, machines or stock. All outlines non-shadow-casting. Switch between selected reduction, nearby compound, dryer/steeper reduction; direct grade, raised pier deck, modular stepped support; observed vs explicitly hypothetical dry/adequate ground.
+
+- Support panel conservatively covers actual machine plinth, front/rear work surfaces and side access (selected expanded 102.4104m², relief .770209m, water max .038150m). Natural ground is read separately and never changed. Direct contact fails .05m tolerance. A proposed level deck at 13.839386m uses 30 support footings, 49 beams, max span 2.292m and posts .158–.889m. Actual load is unknown: declared illustrative load units, tributary-area reaction conservation (including end reaction of ramp), finite footing checks; no real structural safety claim.
+- Grade-first best bounded approach at selected site: 7.22457m length, .48305m rise, 6.686% grade, 24 sampled raised-road conflicts, plus occupied ramp footing. All 30 main footings wet and no verified substrate capacity. Even explicit dry/adequate counterfactual remains blocked by road conflict and occupied ramp footing. These are real sampled geometry/occupancy conflicts with a proposed support layout; not actual damage or new routes.
+- Unpaid bill, selected pier: 34 footings including approach, 119.509m beam, 108.913m² deck/ramp, 16.157m posts, two low shoes, 126.152 illustrative work units. Stepped block stacks on same ground (not earth terraces) instead need 49 blocks and 34 caps, 131.992 work units. Dryer/steeper site needs 38.126m post length due 1.970m expanded relief. Nearby compound has 35 main footings and greater panel/work bill. All bills are requests, not debits; no stock created.
+- Separate declared dry, adequately supported **independent** control has .547m natural relief: direct fails, pier and stepped pass bounded geometry/load/access; the same case rejects wet, weak, unknown substrate, insufficient stock/work and occupied ground. No fabricated actual capacity or dewatering. Positive control never placed in actual A007.
+- Native repeated exact receipt and source hash unchanged. Load residual numerical precision, beam/footing native and projected coordinate receipts exact within 3e-14m, 21 proposed route contact samples; a grounded visual pose does not override wet/occupied access. Actual world browser baseline hides all outlines, restores selection, 0 meshes/casters. Prior survey/actual frozen role and tree light gates retained.
+
+[Support receipt](support-receipt.json). Next LND03: compare bounded cut/fill planes including route-datum and volume-balanced targets on exact study patch; retain existing water/custody and occupation, no arbitrary terrain edits or assumed access clearance. 

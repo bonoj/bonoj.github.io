@@ -1,0 +1,5990 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "source": {
+    "size": 127,
+    "spacing": 4,
+    "extent": 504,
+    "terrain": "bilinear interpolation of frozen native grid; no superresolution",
+    "facilities": 271,
+    "buildings": 274,
+    "workshops": 33,
+    "routes": 9,
+    "plants": 3401,
+    "farms": 534
+  },
+  "patch": {
+    "schema": 1,
+    "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+    "tick": 144,
+    "sourceGrid": {
+      "size": 127,
+      "spacing": 4,
+      "half": 252,
+      "i0": 96,
+      "i1": 104,
+      "j0": 61,
+      "j1": 68
+    },
+    "worldBounds": {
+      "x0": 132,
+      "x1": 164,
+      "z0": -8,
+      "z1": 20
+    },
+    "candidateId": "reduction:site:6951→site:14727:5:69/246:right",
+    "facilityId": "site:6951:B137",
+    "routeId": "site:6951→site:14727:5",
+    "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+    "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+    "id": "ccafdae7"
+  },
+  "policy": {
+    "schema": 1,
+    "units": "illustrative load/work units; not structural engineering",
+    "maxSpan": 2.4,
+    "footSize": 0.5,
+    "footRelief": 0.12,
+    "waterLimit": 0.02,
+    "directTolerance": 0.05,
+    "deckThickness": 0.18,
+    "footThickness": 0.1,
+    "topClearance": 0.42,
+    "pierMin": 0.1,
+    "pierMax": 2.15,
+    "blockHeight": 0.25,
+    "maxBlocks": 8,
+    "maxAccessGrade": 0.25,
+    "rampWidth": 0.9,
+    "rampPostSpan": 1.8,
+    "adequateCapacityPerM2": 200,
+    "weakCapacityPerM2": 2,
+    "workPerArea": 0.4,
+    "workPerBeamM": 0.25,
+    "workPerFoot": 1.2,
+    "workPerPostM": 0.7,
+    "workPerBlock": 0.35
+  },
+  "rows": [
+    {
+      "site": "support",
+      "id": "reduction:site:6951→site:14727:5:69/246:right:direct:observed",
+      "method": "direct",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance",
+        "wet direct ground",
+        "unknown substrate",
+        "wet access"
+      ],
+      "hash": "019fc915",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 13.034280956922217,
+      "natural": {
+        "low": 12.649176275258633,
+        "high": 13.4193856385858,
+        "relief": 0.7702093633271669,
+        "water": 0.038150119491823835,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 0.71,
+        "rise": -0.006851102539242149,
+        "grade": 0.009649440196115702,
+        "wet": 0.03408169531982104,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 0.71,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 0.71,
+            "grade": 0.009649440196115702,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 7.2,
+            "length": 7.22457117344824,
+            "grade": 0.054652790488121133,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438757032263835,
+            "grade": 0.054741559326703486,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.6642743376924494,
+            "grade": 0.05475710340803102,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.664346685769866,
+            "grade": 0.0507941132138806,
+            "roadConflict": 0,
+            "obstructed": 8,
+            "reasons": [
+              "wet access",
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.4389252511503665,
+            "grade": 0.05196352523430536,
+            "roadConflict": 0,
+            "obstructed": 14,
+            "reasons": [
+              "wet access",
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224867170346589,
+            "grade": 0.0524751971501856,
+            "roadConflict": 0,
+            "obstructed": 15,
+            "reasons": [
+              "wet access",
+              "occupied approach"
+            ]
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access"
+        ]
+      },
+      "contact": {
+        "maxError": 1.3877787807814457e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            144.70964874552934,
+            12.960105835083754,
+            0.9700000000000002
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            144.70964874552934,
+            12.865273017471553,
+            8.13
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "support",
+      "id": "reduction:site:6951→site:14727:5:69/246:right:pier:observed",
+      "method": "pier",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "wet footing",
+        "unknown substrate",
+        "wet access",
+        "raised road conflict",
+        "ramp wet footing",
+        "ramp unknown substrate",
+        "ramp occupied footing"
+      ],
+      "hash": "2d233bd2",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 13.8393856385858,
+      "natural": {
+        "low": 12.649176275258633,
+        "high": 13.4193856385858,
+        "relief": 0.7702093633271669,
+        "water": 0.038150119491823835,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000016,
+        "minBeamClearance": 0.2577211599018945,
+        "totalLoad": 116.55384851402584,
+        "loadBalance": 0,
+        "columns": [
+          0.15772115990189484,
+          0.8889422046741373
+        ],
+        "footingReasons": {
+          "wet footing": 30,
+          "unknown substrate": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.22457117344824,
+        "rise": 0.48304808298242463,
+        "grade": 0.06686183461763434,
+        "wet": 0.03408169531982104,
+        "minClearance": 0,
+        "roadConflict": 24,
+        "obstructed": 0,
+        "postSpacing": 1.444914234689648,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.22457117344824,
+            "grade": 0.06686183461763434,
+            "roadConflict": 24,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438757032263835,
+            "grade": 0.10665229937837124,
+            "roadConflict": 18,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.6642743376924494,
+            "grade": 0.18477432122246815,
+            "roadConflict": 13,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224867170346589,
+            "grade": 0.1731823157365124,
+            "roadConflict": 24,
+            "obstructed": 15,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.4389252511503665,
+            "grade": 0.21265383999338044,
+            "roadConflict": 18,
+            "obstructed": 14,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.71,
+            "grade": 1.2252392204391733,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.664346685769866,
+            "grade": 0.2896548001121626,
+            "roadConflict": 13,
+            "obstructed": 8,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          }
+        ],
+        "endReaction": 1.625528514025854,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access",
+          "raised road conflict",
+          "ramp wet footing",
+          "ramp unknown substrate",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 4.163336342344337e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            144.70964874552934,
+            13.8393856385858,
+            0.9700000000000002
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            144.70964874552934,
+            13.8393856385858,
+            8.13
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 119.5091423468965,
+        "deckM2": 108.91251405610342,
+        "postM": 16.157107424002966,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 2,
+        "rampM2": 6.502114056103416,
+        "work": 126.15226640596755,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "support",
+      "id": "reduction:site:6951→site:14727:5:69/246:right:stepped:observed",
+      "method": "stepped",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "wet footing",
+        "unknown substrate",
+        "wet access",
+        "raised road conflict",
+        "ramp wet footing",
+        "ramp unknown substrate",
+        "ramp occupied footing"
+      ],
+      "hash": "c3e967af",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 13.8393856385858,
+      "natural": {
+        "low": 12.649176275258633,
+        "high": 13.4193856385858,
+        "relief": 0.7702093633271669,
+        "water": 0.038150119491823835,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000016,
+        "minBeamClearance": 0.2577211599018945,
+        "totalLoad": 116.55384851402584,
+        "loadBalance": 0,
+        "columns": [
+          0.15772115990189484,
+          0.8889422046741373
+        ],
+        "footingReasons": {
+          "wet footing": 30,
+          "unknown substrate": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.22457117344824,
+        "rise": 0.48304808298242463,
+        "grade": 0.06686183461763434,
+        "wet": 0.03408169531982104,
+        "minClearance": 0,
+        "roadConflict": 24,
+        "obstructed": 0,
+        "postSpacing": 1.444914234689648,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.22457117344824,
+            "grade": 0.06686183461763434,
+            "roadConflict": 24,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438757032263835,
+            "grade": 0.10665229937837124,
+            "roadConflict": 18,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.6642743376924494,
+            "grade": 0.18477432122246815,
+            "roadConflict": 13,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224867170346589,
+            "grade": 0.1731823157365124,
+            "roadConflict": 24,
+            "obstructed": 15,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.4389252511503665,
+            "grade": 0.21265383999338044,
+            "roadConflict": 18,
+            "obstructed": 14,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.71,
+            "grade": 1.2252392204391733,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.664346685769866,
+            "grade": 0.2896548001121626,
+            "roadConflict": 13,
+            "obstructed": 8,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          }
+        ],
+        "endReaction": 1.625528514025854,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access",
+          "raised road conflict",
+          "ramp wet footing",
+          "ramp unknown substrate",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 4.163336342344337e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            144.70964874552934,
+            13.8393856385858,
+            0.9700000000000002
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            144.70964874552934,
+            13.8393856385858,
+            8.13
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 119.5091423468965,
+        "deckM2": 108.91251405610342,
+        "postM": 0,
+        "blocks": 49,
+        "caps": 34,
+        "shoes": 2,
+        "rampM2": 6.502114056103416,
+        "work": 131.99229120916547,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "support",
+      "id": "reduction:site:6951→site:14727:5:69/246:right:direct:dry-assumption",
+      "method": "direct",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance"
+      ],
+      "hash": "c08618f4",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 13.034280956922217,
+      "natural": {
+        "low": 12.649176275258633,
+        "high": 13.4193856385858,
+        "relief": 0.7702093633271669,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 0.71,
+        "rise": -0.006851102539242149,
+        "grade": 0.009649440196115702,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 0.71,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 0.71,
+            "grade": 0.009649440196115702,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 7.2,
+            "length": 7.22457117344824,
+            "grade": 0.054652790488121133,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438757032263835,
+            "grade": 0.054741559326703486,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 3.6642743376924494,
+            "grade": 0.05475710340803102,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 3.664346685769866,
+            "grade": 0.0507941132138806,
+            "roadConflict": 0,
+            "obstructed": 8,
+            "reasons": [
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.4389252511503665,
+            "grade": 0.05196352523430536,
+            "roadConflict": 0,
+            "obstructed": 14,
+            "reasons": [
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224867170346589,
+            "grade": 0.0524751971501856,
+            "roadConflict": 0,
+            "obstructed": 15,
+            "reasons": [
+              "occupied approach"
+            ]
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.3877787807814457e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            144.70964874552934,
+            12.960105835083754,
+            0.9700000000000002
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            144.70964874552934,
+            12.865273017471553,
+            8.13
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "support",
+      "id": "reduction:site:6951→site:14727:5:69/246:right:pier:dry-assumption",
+      "method": "pier",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "raised road conflict",
+        "ramp occupied footing"
+      ],
+      "hash": "ac199bd5",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 13.8393856385858,
+      "natural": {
+        "low": 12.649176275258633,
+        "high": 13.4193856385858,
+        "relief": 0.7702093633271669,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000016,
+        "minBeamClearance": 0.2577211599018945,
+        "totalLoad": 116.55384851402584,
+        "loadBalance": 0,
+        "columns": [
+          0.15772115990189484,
+          0.8889422046741373
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.22457117344824,
+        "rise": 0.48304808298242463,
+        "grade": 0.06686183461763434,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 24,
+        "obstructed": 0,
+        "postSpacing": 1.444914234689648,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.22457117344824,
+            "grade": 0.06686183461763434,
+            "roadConflict": 24,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438757032263835,
+            "grade": 0.10665229937837124,
+            "roadConflict": 18,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.6642743376924494,
+            "grade": 0.18477432122246815,
+            "roadConflict": 13,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224867170346589,
+            "grade": 0.1731823157365124,
+            "roadConflict": 24,
+            "obstructed": 15,
+            "reasons": [
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.4389252511503665,
+            "grade": 0.21265383999338044,
+            "roadConflict": 18,
+            "obstructed": 14,
+            "reasons": [
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.71,
+            "grade": 1.2252392204391733,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.664346685769866,
+            "grade": 0.2896548001121626,
+            "roadConflict": 13,
+            "obstructed": 8,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          }
+        ],
+        "endReaction": 1.625528514025854,
+        "loadBalance": 0,
+        "reasons": [
+          "raised road conflict",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 4.163336342344337e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            144.70964874552934,
+            13.8393856385858,
+            0.9700000000000002
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            144.70964874552934,
+            13.8393856385858,
+            8.13
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 119.5091423468965,
+        "deckM2": 108.91251405610342,
+        "postM": 16.157107424002966,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 2,
+        "rampM2": 6.502114056103416,
+        "work": 126.15226640596755,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "support",
+      "id": "reduction:site:6951→site:14727:5:69/246:right:stepped:dry-assumption",
+      "method": "stepped",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "raised road conflict",
+        "ramp occupied footing"
+      ],
+      "hash": "9a9a4058",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 13.8393856385858,
+      "natural": {
+        "low": 12.649176275258633,
+        "high": 13.4193856385858,
+        "relief": 0.7702093633271669,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000016,
+        "minBeamClearance": 0.2577211599018945,
+        "totalLoad": 116.55384851402584,
+        "loadBalance": 0,
+        "columns": [
+          0.15772115990189484,
+          0.8889422046741373
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.22457117344824,
+        "rise": 0.48304808298242463,
+        "grade": 0.06686183461763434,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 24,
+        "obstructed": 0,
+        "postSpacing": 1.444914234689648,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.22457117344824,
+            "grade": 0.06686183461763434,
+            "roadConflict": 24,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438757032263835,
+            "grade": 0.10665229937837124,
+            "roadConflict": 18,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.6642743376924494,
+            "grade": 0.18477432122246815,
+            "roadConflict": 13,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224867170346589,
+            "grade": 0.1731823157365124,
+            "roadConflict": 24,
+            "obstructed": 15,
+            "reasons": [
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.4389252511503665,
+            "grade": 0.21265383999338044,
+            "roadConflict": 18,
+            "obstructed": 14,
+            "reasons": [
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.71,
+            "grade": 1.2252392204391733,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.664346685769866,
+            "grade": 0.2896548001121626,
+            "roadConflict": 13,
+            "obstructed": 8,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          }
+        ],
+        "endReaction": 1.625528514025854,
+        "loadBalance": 0,
+        "reasons": [
+          "raised road conflict",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 4.163336342344337e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            144.70964874552934,
+            13.8393856385858,
+            0.9700000000000002
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            144.70964874552934,
+            13.8393856385858,
+            8.13
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 119.5091423468965,
+        "deckM2": 108.91251405610342,
+        "postM": 0,
+        "blocks": 49,
+        "caps": 34,
+        "shoes": 2,
+        "rampM2": 6.502114056103416,
+        "work": 131.99229120916547,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "compound",
+      "id": "compound:site:6951→site:14727:5:70/246:right:direct:observed",
+      "method": "direct",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance",
+        "wet direct ground",
+        "unknown substrate",
+        "wet access"
+      ],
+      "hash": "acb0f1e7",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 120.8136,
+      "level": 13.184687334964224,
+      "natural": {
+        "low": 12.740722910103571,
+        "high": 13.628651759824876,
+        "relief": 0.8879288497213054,
+        "water": 0.038023463760327295,
+        "samples": 851,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 0.7100000000000009,
+        "rise": -0.0067366222356550765,
+        "grade": 0.009488200331913551,
+        "wet": 0.03395547882289759,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 0.7100000000000009,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 0.7100000000000009,
+            "grade": 0.009488200331913551,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438725242619185,
+            "grade": 0.0547608708656108,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.664242881326209,
+            "grade": 0.05477622511389035,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 7.2,
+            "length": 7.22451567440068,
+            "grade": 0.05487951634566542,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6643075987658227,
+            "grade": 0.05082531335902166,
+            "roadConflict": 0,
+            "obstructed": 4,
+            "reasons": [
+              "wet access",
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.438866416331466,
+            "grade": 0.051984550186461705,
+            "roadConflict": 0,
+            "obstructed": 9,
+            "reasons": [
+              "wet access",
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224779449192377,
+            "grade": 0.05249102481965186,
+            "roadConflict": 0,
+            "obstructed": 15,
+            "reasons": [
+              "wet access",
+              "occupied approach"
+            ]
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access"
+        ]
+      },
+      "contact": {
+        "maxError": 0,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            146.40079686740884,
+            13.050938592148654,
+            0.9700000000000011
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            146.40079686740884,
+            12.95708266958009,
+            8.13
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "compound",
+      "id": "compound:site:6951→site:14727:5:70/246:right:pier:observed",
+      "method": "pier",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "wet footing",
+        "unknown substrate",
+        "wet access",
+        "raised road conflict",
+        "ramp wet footing",
+        "ramp unknown substrate",
+        "ramp occupied footing"
+      ],
+      "hash": "f14849f5",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 120.8136,
+      "level": 14.048651759824876,
+      "natural": {
+        "low": 12.740722910103571,
+        "high": 13.628651759824876,
+        "relief": 0.8879288497213054,
+        "water": 0.038023463760327295,
+        "samples": 851,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 35,
+        "beams": 58,
+        "maxSpan": 2.2700000000000102,
+        "minBeamClearance": 0.25772454509467657,
+        "totalLoad": 146.27639602674014,
+        "loadBalance": 0,
+        "columns": [
+          0.15772454509467693,
+          1.0066934028024352
+        ],
+        "footingReasons": {
+          "wet footing": 35,
+          "unknown substrate": 35
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.22451567440068,
+        "rise": 0.6006037180640718,
+        "grade": 0.08313411516182995,
+        "wet": 0.03395547882289759,
+        "minClearance": 0,
+        "roadConflict": 24,
+        "obstructed": 0,
+        "postSpacing": 1.444903134880136,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.22451567440068,
+            "grade": 0.08313411516182995,
+            "roadConflict": 24,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438725242619185,
+            "grade": 0.1283480295969575,
+            "roadConflict": 18,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.664242881326209,
+            "grade": 0.21697730047590388,
+            "roadConflict": 13,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224779449192377,
+            "grade": 0.18982838400044166,
+            "roadConflict": 24,
+            "obstructed": 15,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.438866416331466,
+            "grade": 0.23466523218472377,
+            "roadConflict": 18,
+            "obstructed": 9,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.7100000000000009,
+            "grade": 1.3922670610623493,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6643075987658227,
+            "grade": 0.32222500152011235,
+            "roadConflict": 13,
+            "obstructed": 4,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          }
+        ],
+        "endReaction": 1.6255160267401532,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access",
+          "raised road conflict",
+          "ramp wet footing",
+          "ramp unknown substrate",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 3.122502256758253e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            146.40079686740884,
+            14.048651759824876,
+            0.9700000000000011
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            146.40079686740884,
+            14.048651759824876,
+            8.13
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 39,
+        "beamM": 138.26903134880135,
+        "deckM2": 127.31566410696061,
+        "postM": 21.087778878238144,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 1,
+        "rampM2": 6.502064106960613,
+        "work": 147.35496869475128,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "compound",
+      "id": "compound:site:6951→site:14727:5:70/246:right:stepped:observed",
+      "method": "stepped",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "wet footing",
+        "unknown substrate",
+        "wet access",
+        "raised road conflict",
+        "ramp wet footing",
+        "ramp unknown substrate",
+        "ramp occupied footing"
+      ],
+      "hash": "73bb9fc5",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 120.8136,
+      "level": 14.048651759824876,
+      "natural": {
+        "low": 12.740722910103571,
+        "high": 13.628651759824876,
+        "relief": 0.8879288497213054,
+        "water": 0.038023463760327295,
+        "samples": 851,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 35,
+        "beams": 58,
+        "maxSpan": 2.2700000000000102,
+        "minBeamClearance": 0.25772454509467657,
+        "totalLoad": 146.27639602674014,
+        "loadBalance": 0,
+        "columns": [
+          0.15772454509467693,
+          1.0066934028024352
+        ],
+        "footingReasons": {
+          "wet footing": 35,
+          "unknown substrate": 35
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.22451567440068,
+        "rise": 0.6006037180640718,
+        "grade": 0.08313411516182995,
+        "wet": 0.03395547882289759,
+        "minClearance": 0,
+        "roadConflict": 24,
+        "obstructed": 0,
+        "postSpacing": 1.444903134880136,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.22451567440068,
+            "grade": 0.08313411516182995,
+            "roadConflict": 24,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438725242619185,
+            "grade": 0.1283480295969575,
+            "roadConflict": 18,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.664242881326209,
+            "grade": 0.21697730047590388,
+            "roadConflict": 13,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224779449192377,
+            "grade": 0.18982838400044166,
+            "roadConflict": 24,
+            "obstructed": 15,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.438866416331466,
+            "grade": 0.23466523218472377,
+            "roadConflict": 18,
+            "obstructed": 9,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.7100000000000009,
+            "grade": 1.3922670610623493,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6643075987658227,
+            "grade": 0.32222500152011235,
+            "roadConflict": 13,
+            "obstructed": 4,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          }
+        ],
+        "endReaction": 1.6255160267401532,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access",
+          "raised road conflict",
+          "ramp wet footing",
+          "ramp unknown substrate",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 3.122502256758253e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            146.40079686740884,
+            14.048651759824876,
+            0.9700000000000011
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            146.40079686740884,
+            14.048651759824876,
+            8.13
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 39,
+        "beamM": 138.26903134880135,
+        "deckM2": 127.31566410696061,
+        "postM": 0,
+        "blocks": 67,
+        "caps": 39,
+        "shoes": 1,
+        "rampM2": 6.502064106960613,
+        "work": 156.04352347998457,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "compound",
+      "id": "compound:site:6951→site:14727:5:70/246:right:direct:dry-assumption",
+      "method": "direct",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance"
+      ],
+      "hash": "d90a9c09",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 120.8136,
+      "level": 13.184687334964224,
+      "natural": {
+        "low": 12.740722910103571,
+        "high": 13.628651759824876,
+        "relief": 0.8879288497213054,
+        "water": 0,
+        "samples": 851,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 0.7100000000000009,
+        "rise": -0.0067366222356550765,
+        "grade": 0.009488200331913551,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 0.7100000000000009,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 0.7100000000000009,
+            "grade": 0.009488200331913551,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438725242619185,
+            "grade": 0.0547608708656108,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 3.664242881326209,
+            "grade": 0.05477622511389035,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 7.2,
+            "length": 7.22451567440068,
+            "grade": 0.05487951634566542,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6643075987658227,
+            "grade": 0.05082531335902166,
+            "roadConflict": 0,
+            "obstructed": 4,
+            "reasons": [
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.438866416331466,
+            "grade": 0.051984550186461705,
+            "roadConflict": 0,
+            "obstructed": 9,
+            "reasons": [
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224779449192377,
+            "grade": 0.05249102481965186,
+            "roadConflict": 0,
+            "obstructed": 15,
+            "reasons": [
+              "occupied approach"
+            ]
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 0,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            146.40079686740884,
+            13.050938592148654,
+            0.9700000000000011
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            146.40079686740884,
+            12.95708266958009,
+            8.13
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "compound",
+      "id": "compound:site:6951→site:14727:5:70/246:right:pier:dry-assumption",
+      "method": "pier",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "raised road conflict",
+        "ramp occupied footing"
+      ],
+      "hash": "6e8a8b45",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 120.8136,
+      "level": 14.048651759824876,
+      "natural": {
+        "low": 12.740722910103571,
+        "high": 13.628651759824876,
+        "relief": 0.8879288497213054,
+        "water": 0,
+        "samples": 851,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 35,
+        "beams": 58,
+        "maxSpan": 2.2700000000000102,
+        "minBeamClearance": 0.25772454509467657,
+        "totalLoad": 146.27639602674014,
+        "loadBalance": 0,
+        "columns": [
+          0.15772454509467693,
+          1.0066934028024352
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.22451567440068,
+        "rise": 0.6006037180640718,
+        "grade": 0.08313411516182995,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 24,
+        "obstructed": 0,
+        "postSpacing": 1.444903134880136,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.22451567440068,
+            "grade": 0.08313411516182995,
+            "roadConflict": 24,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438725242619185,
+            "grade": 0.1283480295969575,
+            "roadConflict": 18,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.664242881326209,
+            "grade": 0.21697730047590388,
+            "roadConflict": 13,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224779449192377,
+            "grade": 0.18982838400044166,
+            "roadConflict": 24,
+            "obstructed": 15,
+            "reasons": [
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.438866416331466,
+            "grade": 0.23466523218472377,
+            "roadConflict": 18,
+            "obstructed": 9,
+            "reasons": [
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.7100000000000009,
+            "grade": 1.3922670610623493,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6643075987658227,
+            "grade": 0.32222500152011235,
+            "roadConflict": 13,
+            "obstructed": 4,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          }
+        ],
+        "endReaction": 1.6255160267401532,
+        "loadBalance": 0,
+        "reasons": [
+          "raised road conflict",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 3.122502256758253e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            146.40079686740884,
+            14.048651759824876,
+            0.9700000000000011
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            146.40079686740884,
+            14.048651759824876,
+            8.13
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 39,
+        "beamM": 138.26903134880135,
+        "deckM2": 127.31566410696061,
+        "postM": 21.087778878238144,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 1,
+        "rampM2": 6.502064106960613,
+        "work": 147.35496869475128,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "compound",
+      "id": "compound:site:6951→site:14727:5:70/246:right:stepped:dry-assumption",
+      "method": "stepped",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "raised road conflict",
+        "ramp occupied footing"
+      ],
+      "hash": "6d25b305",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 120.8136,
+      "level": 14.048651759824876,
+      "natural": {
+        "low": 12.740722910103571,
+        "high": 13.628651759824876,
+        "relief": 0.8879288497213054,
+        "water": 0,
+        "samples": 851,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 35,
+        "beams": 58,
+        "maxSpan": 2.2700000000000102,
+        "minBeamClearance": 0.25772454509467657,
+        "totalLoad": 146.27639602674014,
+        "loadBalance": 0,
+        "columns": [
+          0.15772454509467693,
+          1.0066934028024352
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.22451567440068,
+        "rise": 0.6006037180640718,
+        "grade": 0.08313411516182995,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 24,
+        "obstructed": 0,
+        "postSpacing": 1.444903134880136,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.22451567440068,
+            "grade": 0.08313411516182995,
+            "roadConflict": 24,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.438725242619185,
+            "grade": 0.1283480295969575,
+            "roadConflict": 18,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.664242881326209,
+            "grade": 0.21697730047590388,
+            "roadConflict": 13,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.224779449192377,
+            "grade": 0.18982838400044166,
+            "roadConflict": 24,
+            "obstructed": 15,
+            "reasons": [
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.438866416331466,
+            "grade": 0.23466523218472377,
+            "roadConflict": 18,
+            "obstructed": 9,
+            "reasons": [
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.7100000000000009,
+            "grade": 1.3922670610623493,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6643075987658227,
+            "grade": 0.32222500152011235,
+            "roadConflict": 13,
+            "obstructed": 4,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          }
+        ],
+        "endReaction": 1.6255160267401532,
+        "loadBalance": 0,
+        "reasons": [
+          "raised road conflict",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 3.122502256758253e-17,
+        "maxPenetration": 0,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            146.40079686740884,
+            14.048651759824876,
+            0.9700000000000011
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            146.40079686740884,
+            14.048651759824876,
+            8.13
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 39,
+        "beamM": 138.26903134880135,
+        "deckM2": 127.31566410696061,
+        "postM": 0,
+        "blocks": 67,
+        "caps": 39,
+        "shoes": 1,
+        "rampM2": 6.502064106960613,
+        "work": 156.04352347998457,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "dryer",
+      "id": "reduction:site:6951→site:14727:5:181/246:right:direct:observed",
+      "method": "direct",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance",
+        "wet direct ground",
+        "unknown substrate",
+        "wet access"
+      ],
+      "hash": "b0c6ac05",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 16.493210925745252,
+      "natural": {
+        "low": 15.508329952660134,
+        "high": 17.47809189883037,
+        "relief": 1.9697619461702374,
+        "water": 0.03549872589397689,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 0.710000000000008,
+        "rise": 0.026907044105971778,
+        "grade": 0.03789724521968064,
+        "wet": 0.035691000527693154,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 0.710000000000008,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 0.710000000000008,
+            "grade": 0.03789724521968064,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.644108398429389,
+            "grade": 0.11136504040917833,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.4079485996729995,
+            "grade": 0.11598939754868362,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 7.2,
+            "length": 7.183371306596161,
+            "grade": 0.11805756570149,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6455728250014947,
+            "grade": 0.126131378667928,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.1891690962088,
+            "grade": 0.12429207449599879,
+            "roadConflict": 0,
+            "obstructed": 13,
+            "reasons": [
+              "wet access",
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.411169535742,
+            "grade": 0.12504154677919901,
+            "roadConflict": 0,
+            "obstructed": 7,
+            "reasons": [
+              "wet access",
+              "occupied approach"
+            ]
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access"
+        ]
+      },
+      "contact": {
+        "maxError": 1.7763568394002505e-15,
+        "maxPenetration": 1.7763568394002505e-15,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            211.03,
+            15.939891520818787,
+            122.13443228260012
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            203.86999999999998,
+            16.189974562400153,
+            122.13443228260012
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "dryer",
+      "id": "reduction:site:6951→site:14727:5:181/246:right:pier:observed",
+      "method": "pier",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "wet footing",
+        "unknown substrate",
+        "wet access",
+        "raised road conflict",
+        "ramp wet footing",
+        "ramp unknown substrate",
+        "ramp occupied footing"
+      ],
+      "hash": "3964708a",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 17.898091898830373,
+      "natural": {
+        "low": 15.508329952660134,
+        "high": 17.47809189883037,
+        "relief": 1.9697619461702374,
+        "water": 0.03549872589397689,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.292000000000016,
+        "minBeamClearance": 0.29539827837743715,
+        "totalLoad": 116.94864317998017,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.19539827837743573,
+          2.06973318115252
+        ],
+        "footingReasons": {
+          "wet footing": 30,
+          "unknown substrate": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.183371306596161,
+        "rise": 1.132857887438032,
+        "grade": 0.15770560076684056,
+        "wet": 0.035710618920669436,
+        "minClearance": 0,
+        "roadConflict": 25,
+        "obstructed": 0,
+        "postSpacing": 1.7958428266490403,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.183371306596161,
+            "grade": 0.15770560076684056,
+            "roadConflict": 25,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.4079485996729995,
+            "grade": 0.2493205734862706,
+            "roadConflict": 19,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.710000000000008,
+            "grade": 2.8098038110910553,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.644108398429389,
+            "grade": 0.4295596319408634,
+            "roadConflict": 14,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6455728250014947,
+            "grade": 0.661580332988591,
+            "roadConflict": 14,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.1891690962088,
+            "grade": 0.39039516722659656,
+            "roadConflict": 25,
+            "obstructed": 13,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.411169535742,
+            "grade": 0.4830578184329963,
+            "roadConflict": 19,
+            "obstructed": 7,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          }
+        ],
+        "endReaction": 2.0203231799801706,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access",
+          "raised road conflict",
+          "ramp wet footing",
+          "ramp unknown substrate",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 3.552713678800501e-15,
+        "maxPenetration": 3.552713678800501e-15,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            211.03,
+            17.898091898830373,
+            122.13443228260012
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            203.86999999999998,
+            17.898091898830373,
+            122.13443228260012
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 33,
+        "beamM": 119.4267426131924,
+        "deckM2": 108.87543417593655,
+        "postM": 38.125921567218754,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 0,
+        "rampM2": 6.4650341759365455,
+        "work": 139.69500442072587,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "dryer",
+      "id": "reduction:site:6951→site:14727:5:181/246:right:stepped:observed",
+      "method": "stepped",
+      "scenario": "observed",
+      "eligible": false,
+      "reasons": [
+        "wet footing",
+        "unknown substrate",
+        "wet access",
+        "raised road conflict",
+        "ramp wet footing",
+        "ramp unknown substrate",
+        "ramp occupied footing"
+      ],
+      "hash": "c3b053b6",
+      "authority": "actual sampled water; no verified substrate bearing capacity",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 17.898091898830373,
+      "natural": {
+        "low": 15.508329952660134,
+        "high": 17.47809189883037,
+        "relief": 1.9697619461702374,
+        "water": 0.03549872589397689,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.292000000000016,
+        "minBeamClearance": 0.29539827837743715,
+        "totalLoad": 116.94864317998017,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.19539827837743573,
+          2.06973318115252
+        ],
+        "footingReasons": {
+          "wet footing": 30,
+          "unknown substrate": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.183371306596161,
+        "rise": 1.132857887438032,
+        "grade": 0.15770560076684056,
+        "wet": 0.035710618920669436,
+        "minClearance": 0,
+        "roadConflict": 25,
+        "obstructed": 0,
+        "postSpacing": 1.7958428266490403,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.183371306596161,
+            "grade": 0.15770560076684056,
+            "roadConflict": 25,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.4079485996729995,
+            "grade": 0.2493205734862706,
+            "roadConflict": 19,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.710000000000008,
+            "grade": 2.8098038110910553,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.644108398429389,
+            "grade": 0.4295596319408634,
+            "roadConflict": 14,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6455728250014947,
+            "grade": 0.661580332988591,
+            "roadConflict": 14,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "ramp wet footing",
+              "ramp unknown substrate",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.1891690962088,
+            "grade": 0.39039516722659656,
+            "roadConflict": 25,
+            "obstructed": 13,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.411169535742,
+            "grade": 0.4830578184329963,
+            "roadConflict": 19,
+            "obstructed": 7,
+            "reasons": [
+              "approach grade",
+              "wet access",
+              "raised road conflict",
+              "occupied approach",
+              "ramp wet footing",
+              "ramp occupied footing",
+              "ramp unknown substrate"
+            ]
+          }
+        ],
+        "endReaction": 2.0203231799801706,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access",
+          "raised road conflict",
+          "ramp wet footing",
+          "ramp unknown substrate",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 3.552713678800501e-15,
+        "maxPenetration": 3.552713678800501e-15,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            211.03,
+            17.898091898830373,
+            122.13443228260012
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            203.86999999999998,
+            17.898091898830373,
+            122.13443228260012
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 33,
+        "beamM": 119.4267426131924,
+        "deckM2": 108.87543417593655,
+        "postM": 0,
+        "blocks": 135,
+        "caps": 33,
+        "shoes": 0,
+        "rampM2": 6.4650341759365455,
+        "work": 160.25685932367273,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "dryer",
+      "id": "reduction:site:6951→site:14727:5:181/246:right:direct:dry-assumption",
+      "method": "direct",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance"
+      ],
+      "hash": "1ca63a61",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 16.493210925745252,
+      "natural": {
+        "low": 15.508329952660134,
+        "high": 17.47809189883037,
+        "relief": 1.9697619461702374,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 0.710000000000008,
+        "rise": 0.026907044105971778,
+        "grade": 0.03789724521968064,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 0.710000000000008,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 0.710000000000008,
+            "grade": 0.03789724521968064,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 3.644108398429389,
+            "grade": 0.11136504040917833,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 5.4079485996729995,
+            "grade": 0.11598939754868362,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 7.2,
+            "length": 7.183371306596161,
+            "grade": 0.11805756570149,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6455728250014947,
+            "grade": 0.126131378667928,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 7.1891690962088,
+            "grade": 0.12429207449599879,
+            "roadConflict": 0,
+            "obstructed": 13,
+            "reasons": [
+              "occupied approach"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.411169535742,
+            "grade": 0.12504154677919901,
+            "roadConflict": 0,
+            "obstructed": 7,
+            "reasons": [
+              "occupied approach"
+            ]
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.7763568394002505e-15,
+        "maxPenetration": 1.7763568394002505e-15,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            211.03,
+            15.939891520818787,
+            122.13443228260012
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            203.86999999999998,
+            16.189974562400153,
+            122.13443228260012
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "dryer",
+      "id": "reduction:site:6951→site:14727:5:181/246:right:pier:dry-assumption",
+      "method": "pier",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "raised road conflict",
+        "ramp occupied footing"
+      ],
+      "hash": "f258fda7",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 17.898091898830373,
+      "natural": {
+        "low": 15.508329952660134,
+        "high": 17.47809189883037,
+        "relief": 1.9697619461702374,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.292000000000016,
+        "minBeamClearance": 0.29539827837743715,
+        "totalLoad": 116.94864317998017,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.19539827837743573,
+          2.06973318115252
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.183371306596161,
+        "rise": 1.132857887438032,
+        "grade": 0.15770560076684056,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 25,
+        "obstructed": 0,
+        "postSpacing": 1.7958428266490403,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.183371306596161,
+            "grade": 0.15770560076684056,
+            "roadConflict": 25,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.4079485996729995,
+            "grade": 0.2493205734862706,
+            "roadConflict": 19,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.710000000000008,
+            "grade": 2.8098038110910553,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.644108398429389,
+            "grade": 0.4295596319408634,
+            "roadConflict": 14,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6455728250014947,
+            "grade": 0.661580332988591,
+            "roadConflict": 14,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.1891690962088,
+            "grade": 0.39039516722659656,
+            "roadConflict": 25,
+            "obstructed": 13,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.411169535742,
+            "grade": 0.4830578184329963,
+            "roadConflict": 19,
+            "obstructed": 7,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          }
+        ],
+        "endReaction": 2.0203231799801706,
+        "loadBalance": 0,
+        "reasons": [
+          "raised road conflict",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 3.552713678800501e-15,
+        "maxPenetration": 3.552713678800501e-15,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            211.03,
+            17.898091898830373,
+            122.13443228260012
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            203.86999999999998,
+            17.898091898830373,
+            122.13443228260012
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 33,
+        "beamM": 119.4267426131924,
+        "deckM2": 108.87543417593655,
+        "postM": 38.125921567218754,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 0,
+        "rampM2": 6.4650341759365455,
+        "work": 139.69500442072587,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "site": "dryer",
+      "id": "reduction:site:6951→site:14727:5:181/246:right:stepped:dry-assumption",
+      "method": "stepped",
+      "scenario": "dry-assumption",
+      "eligible": false,
+      "reasons": [
+        "raised road conflict",
+        "ramp occupied footing"
+      ],
+      "hash": "d2451ad5",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 17.898091898830373,
+      "natural": {
+        "low": 15.508329952660134,
+        "high": 17.47809189883037,
+        "relief": 1.9697619461702374,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.292000000000016,
+        "minBeamClearance": 0.29539827837743715,
+        "totalLoad": 116.94864317998017,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.19539827837743573,
+          2.06973318115252
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 7.183371306596161,
+        "rise": 1.132857887438032,
+        "grade": 0.15770560076684056,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 25,
+        "obstructed": 0,
+        "postSpacing": 1.7958428266490403,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 7.183371306596161,
+            "grade": 0.15770560076684056,
+            "roadConflict": 25,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 5.4079485996729995,
+            "grade": 0.2493205734862706,
+            "roadConflict": 19,
+            "obstructed": 0,
+            "reasons": [
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 0.710000000000008,
+            "grade": 2.8098038110910553,
+            "roadConflict": 3,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 3.644108398429389,
+            "grade": 0.4295596319408634,
+            "roadConflict": 14,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 3.6455728250014947,
+            "grade": 0.661580332988591,
+            "roadConflict": 14,
+            "obstructed": 0,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 7.1891690962088,
+            "grade": 0.39039516722659656,
+            "roadConflict": 25,
+            "obstructed": 13,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 5.411169535742,
+            "grade": 0.4830578184329963,
+            "roadConflict": 19,
+            "obstructed": 7,
+            "reasons": [
+              "approach grade",
+              "raised road conflict",
+              "occupied approach",
+              "ramp occupied footing"
+            ]
+          }
+        ],
+        "endReaction": 2.0203231799801706,
+        "loadBalance": 0,
+        "reasons": [
+          "raised road conflict",
+          "ramp occupied footing"
+        ]
+      },
+      "contact": {
+        "maxError": 3.552713678800501e-15,
+        "maxPenetration": 3.552713678800501e-15,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            211.03,
+            17.898091898830373,
+            122.13443228260012
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            203.86999999999998,
+            17.898091898830373,
+            122.13443228260012
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 33,
+        "beamM": 119.4267426131924,
+        "deckM2": 108.87543417593655,
+        "postM": 0,
+        "blocks": 135,
+        "caps": 33,
+        "shoes": 0,
+        "rampM2": 6.4650341759365455,
+        "work": 160.25685932367273,
+        "budget": null,
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    }
+  ],
+  "controls": [
+    {
+      "id": "control:reduction:direct:dry-control",
+      "method": "direct",
+      "scenario": "dry-control",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance"
+      ],
+      "hash": "245fa0cb",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.01604999999999998,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 4.16,
+        "rise": -0.049920000000000186,
+        "grade": 0.012000000000000193,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.3866666666666667,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.012000000000000193,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.015125787370611819,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.021976991067578302,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.026025110549045154,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.033279150167412425,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.036629944872810405,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.03803793084665489,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.6653345369377348e-16,
+        "maxPenetration": 1.6653345369377348e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.15507,
+            3.58
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.06914999999999999,
+            -3.58
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:pier:dry-control",
+      "method": "pier",
+      "scenario": "dry-control",
+      "eligible": true,
+      "reasons": [],
+      "hash": "9340cd17",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 12.565779999999998,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 124.87276984203027,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:stepped:dry-control",
+      "method": "stepped",
+      "scenario": "dry-control",
+      "eligible": true,
+      "reasons": [],
+      "hash": "36235d53",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 0,
+        "blocks": 34,
+        "caps": 34,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 127.97672384203025,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:direct:wet-control",
+      "method": "direct",
+      "scenario": "wet-control",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance",
+        "wet direct ground",
+        "wet access"
+      ],
+      "hash": "6d74e129",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.01604999999999998,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0.08,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 4.16,
+        "rise": -0.049920000000000186,
+        "grade": 0.012000000000000193,
+        "wet": 0.08,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.3866666666666667,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.012000000000000193,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.015125787370611819,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.021976991067578302,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.026025110549045154,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.033279150167412425,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.036629944872810405,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          },
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.03803793084665489,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access"
+            ]
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access"
+        ]
+      },
+      "contact": {
+        "maxError": 1.6653345369377348e-16,
+        "maxPenetration": 1.6653345369377348e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.15507,
+            3.58
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.06914999999999999,
+            -3.58
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:pier:wet-control",
+      "method": "pier",
+      "scenario": "wet-control",
+      "eligible": false,
+      "reasons": [
+        "wet footing",
+        "wet access",
+        "ramp wet footing"
+      ],
+      "hash": "ca463840",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0.08,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {
+          "wet footing": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0.08,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access",
+          "ramp wet footing"
+        ]
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 12.565779999999998,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 124.87276984203027,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:stepped:wet-control",
+      "method": "stepped",
+      "scenario": "wet-control",
+      "eligible": false,
+      "reasons": [
+        "wet footing",
+        "wet access",
+        "ramp wet footing"
+      ],
+      "hash": "940c37d0",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0.08,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {
+          "wet footing": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0.08,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "wet access",
+              "ramp wet footing"
+            ]
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": [
+          "wet access",
+          "ramp wet footing"
+        ]
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 0,
+        "blocks": 34,
+        "caps": 34,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 127.97672384203025,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:direct:weak-control",
+      "method": "direct",
+      "scenario": "weak-control",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance"
+      ],
+      "hash": "87615633",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 2,
+      "area": 102.4104,
+      "level": 0.01604999999999998,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 4.16,
+        "rise": -0.049920000000000186,
+        "grade": 0.012000000000000193,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.3866666666666667,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.012000000000000193,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.015125787370611819,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.021976991067578302,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.026025110549045154,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.033279150167412425,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.036629944872810405,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.03803793084665489,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.6653345369377348e-16,
+        "maxPenetration": 1.6653345369377348e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.15507,
+            3.58
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.06914999999999999,
+            -3.58
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:pier:weak-control",
+      "method": "pier",
+      "scenario": "weak-control",
+      "eligible": false,
+      "reasons": [
+        "bearing limit",
+        "ramp bearing limit"
+      ],
+      "hash": "8ec1851e",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 2,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {
+          "bearing limit": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": [
+          "ramp bearing limit"
+        ]
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 12.565779999999998,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 124.87276984203027,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:stepped:weak-control",
+      "method": "stepped",
+      "scenario": "weak-control",
+      "eligible": false,
+      "reasons": [
+        "bearing limit",
+        "ramp bearing limit"
+      ],
+      "hash": "06944eda",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 2,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {
+          "bearing limit": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp bearing limit"
+            ]
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": [
+          "ramp bearing limit"
+        ]
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 0,
+        "blocks": 34,
+        "caps": 34,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 127.97672384203025,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:direct:poor-control",
+      "method": "direct",
+      "scenario": "poor-control",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance"
+      ],
+      "hash": "a5de6aad",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.01604999999999998,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 4.16,
+        "rise": -0.049920000000000186,
+        "grade": 0.012000000000000193,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.3866666666666667,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.012000000000000193,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.015125787370611819,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.021976991067578302,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.026025110549045154,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.033279150167412425,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.036629944872810405,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.03803793084665489,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.6653345369377348e-16,
+        "maxPenetration": 1.6653345369377348e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.15507,
+            3.58
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.06914999999999999,
+            -3.58
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": {
+          "footings": 1,
+          "beamM": 1,
+          "deckM2": 1,
+          "postM": 1,
+          "blocks": 1,
+          "work": 1
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:pier:poor-control",
+      "method": "pier",
+      "scenario": "poor-control",
+      "eligible": false,
+      "reasons": [
+        "insufficient proposed stock/work"
+      ],
+      "hash": "cb11da10",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 12.565779999999998,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 124.87276984203027,
+        "budget": {
+          "footings": 1,
+          "beamM": 1,
+          "deckM2": 1,
+          "postM": 1,
+          "blocks": 1,
+          "work": 1
+        },
+        "shortage": [
+          "footings",
+          "beamM",
+          "deckM2",
+          "postM",
+          "work"
+        ]
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:stepped:poor-control",
+      "method": "stepped",
+      "scenario": "poor-control",
+      "eligible": false,
+      "reasons": [
+        "insufficient proposed stock/work"
+      ],
+      "hash": "eac94d19",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": 200,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {}
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 0,
+        "blocks": 34,
+        "caps": 34,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 127.97672384203025,
+        "budget": {
+          "footings": 1,
+          "beamM": 1,
+          "deckM2": 1,
+          "postM": 1,
+          "blocks": 1,
+          "work": 1
+        },
+        "shortage": [
+          "footings",
+          "beamM",
+          "deckM2",
+          "blocks",
+          "work"
+        ]
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:direct:unknown-control",
+      "method": "direct",
+      "scenario": "unknown-control",
+      "eligible": false,
+      "reasons": [
+        "direct contact tolerance",
+        "unknown substrate"
+      ],
+      "hash": "54866edb",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 0.01604999999999998,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": null,
+      "ramp": {
+        "offset": 0,
+        "length": 4.16,
+        "rise": -0.049920000000000186,
+        "grade": 0.012000000000000193,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.3866666666666667,
+        "alternatives": [
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.012000000000000193,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.015125787370611819,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.021976991067578302,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.026025110549045154,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.033279150167412425,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.036629944872810405,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          },
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.03803793084665489,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": []
+          }
+        ],
+        "endReaction": 0,
+        "loadBalance": 0,
+        "reasons": []
+      },
+      "contact": {
+        "maxError": 1.6653345369377348e-16,
+        "maxPenetration": 1.6653345369377348e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.15507,
+            3.58
+          ],
+          "surface": "natural"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.06914999999999999,
+            -3.58
+          ],
+          "surface": "natural"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 0,
+        "beamM": 0,
+        "deckM2": 0,
+        "postM": 0,
+        "blocks": 0,
+        "caps": 0,
+        "rampM2": 0,
+        "work": 0,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:pier:unknown-control",
+      "method": "pier",
+      "scenario": "unknown-control",
+      "eligible": false,
+      "reasons": [
+        "unknown substrate",
+        "ramp unknown substrate"
+      ],
+      "hash": "86e53449",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {
+          "unknown substrate": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": [
+          "ramp unknown substrate"
+        ]
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 12.565779999999998,
+        "blocks": 0,
+        "caps": 0,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 124.87276984203027,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    },
+    {
+      "id": "control:reduction:stepped:unknown-control",
+      "method": "stepped",
+      "scenario": "unknown-control",
+      "eligible": false,
+      "reasons": [
+        "unknown substrate",
+        "ramp unknown substrate"
+      ],
+      "hash": "339958ff",
+      "authority": "counterfactual declared water/substrate/budget; not actual land",
+      "substrateCapacity": null,
+      "area": 102.4104,
+      "level": 0.70954,
+      "natural": {
+        "low": -0.25744,
+        "high": 0.28953999999999996,
+        "relief": 0.54698,
+        "water": 0,
+        "samples": 736,
+        "bounds": false
+      },
+      "occupancy": {
+        "buildings": [],
+        "plant": 0,
+        "cultivation": 0,
+        "extraction": 0,
+        "route": 0
+      },
+      "grid": {
+        "feet": 30,
+        "beams": 49,
+        "maxSpan": 2.2920000000000007,
+        "minBeamClearance": 0.2537199999999999,
+        "totalLoad": 116.79832216797303,
+        "loadBalance": -1.4210854715202004e-14,
+        "columns": [
+          0.15371999999999986,
+          0.6732599999999999
+        ],
+        "footingReasons": {
+          "unknown substrate": 30
+        }
+      },
+      "ramp": {
+        "offset": 7.2,
+        "length": 8.311120746546818,
+        "rise": 0.23521216378465692,
+        "grade": 0.028300895987148914,
+        "wet": 0,
+        "minClearance": 0,
+        "roadConflict": 0,
+        "obstructed": 0,
+        "postSpacing": 1.6622241493093637,
+        "alternatives": [
+          {
+            "offset": 7.2,
+            "length": 8.311120746546818,
+            "grade": 0.028300895987148914,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 5.4,
+            "length": 6.813643264496645,
+            "grade": 0.044288585581062946,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.06696981395534332,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -7.2,
+            "length": 8.311120746546809,
+            "grade": 0.09236393738284851,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -5.4,
+            "length": 6.813643264496639,
+            "grade": 0.10289552152145147,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": -3.6,
+            "length": 5.4998074526223375,
+            "grade": 0.11537475149336723,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          },
+          {
+            "offset": 0,
+            "length": 4.16,
+            "grade": 0.12053605769230764,
+            "roadConflict": 0,
+            "obstructed": 0,
+            "reasons": [
+              "ramp unknown substrate"
+            ]
+          }
+        ],
+        "endReaction": 1.870002167973034,
+        "loadBalance": 0,
+        "reasons": [
+          "ramp unknown substrate"
+        ]
+      },
+      "contact": {
+        "maxError": 1.1102230246251565e-16,
+        "maxPenetration": 1.1102230246251565e-16,
+        "unsupported": 0,
+        "front": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            3.58
+          ],
+          "surface": "deck"
+        },
+        "rear": {
+          "position": [
+            3.0300000000000002,
+            0.70954,
+            -3.58
+          ],
+          "surface": "deck"
+        }
+      },
+      "bill": {
+        "authority": "proposal only; no stock consumed",
+        "footings": 34,
+        "beamM": 121.68224149309364,
+        "deckM2": 109.89040867189213,
+        "postM": 0,
+        "blocks": 34,
+        "caps": 34,
+        "shoes": 3,
+        "rampM2": 7.480008671892136,
+        "work": 127.97672384203025,
+        "budget": {
+          "footings": 1000,
+          "beamM": 1000,
+          "deckM2": 1000,
+          "postM": 1000,
+          "blocks": 1000,
+          "work": 1000
+        },
+        "shortage": []
+      },
+      "commissioned": false,
+      "paid": false
+    }
+  ],
+  "blocked": {
+    "id": "control:reduction:pier:dry-control",
+    "method": "pier",
+    "scenario": "dry-control",
+    "eligible": false,
+    "reasons": [
+      "expanded support occupied",
+      "occupied footing"
+    ],
+    "hash": "7f4bc2b8",
+    "authority": "counterfactual declared water/substrate/budget; not actual land",
+    "substrateCapacity": 200,
+    "area": 102.4104,
+    "level": 0.70954,
+    "natural": {
+      "low": -0.25744,
+      "high": 0.28953999999999996,
+      "relief": 0.54698,
+      "water": 0,
+      "samples": 736,
+      "bounds": false
+    },
+    "occupancy": {
+      "buildings": [],
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 0,
+      "route": 0
+    },
+    "grid": {
+      "feet": 30,
+      "beams": 49,
+      "maxSpan": 2.2920000000000007,
+      "minBeamClearance": 0.2537199999999999,
+      "totalLoad": 116.79832216797303,
+      "loadBalance": -1.4210854715202004e-14,
+      "columns": [
+        0.15371999999999986,
+        0.6732599999999999
+      ],
+      "footingReasons": {
+        "occupied footing": 1
+      }
+    },
+    "ramp": {
+      "offset": 7.2,
+      "length": 8.311120746546818,
+      "rise": 0.23521216378465692,
+      "grade": 0.028300895987148914,
+      "wet": 0,
+      "minClearance": 0,
+      "roadConflict": 0,
+      "obstructed": 0,
+      "postSpacing": 1.6622241493093637,
+      "alternatives": [
+        {
+          "offset": 7.2,
+          "length": 8.311120746546818,
+          "grade": 0.028300895987148914,
+          "roadConflict": 0,
+          "obstructed": 0,
+          "reasons": []
+        },
+        {
+          "offset": 5.4,
+          "length": 6.813643264496645,
+          "grade": 0.044288585581062946,
+          "roadConflict": 0,
+          "obstructed": 0,
+          "reasons": []
+        },
+        {
+          "offset": 3.6,
+          "length": 5.4998074526223375,
+          "grade": 0.06696981395534332,
+          "roadConflict": 0,
+          "obstructed": 0,
+          "reasons": []
+        },
+        {
+          "offset": -7.2,
+          "length": 8.311120746546809,
+          "grade": 0.09236393738284851,
+          "roadConflict": 0,
+          "obstructed": 0,
+          "reasons": []
+        },
+        {
+          "offset": -5.4,
+          "length": 6.813643264496639,
+          "grade": 0.10289552152145147,
+          "roadConflict": 0,
+          "obstructed": 0,
+          "reasons": []
+        },
+        {
+          "offset": -3.6,
+          "length": 5.4998074526223375,
+          "grade": 0.11537475149336723,
+          "roadConflict": 0,
+          "obstructed": 0,
+          "reasons": []
+        },
+        {
+          "offset": 0,
+          "length": 4.16,
+          "grade": 0.12053605769230764,
+          "roadConflict": 0,
+          "obstructed": 0,
+          "reasons": []
+        }
+      ],
+      "endReaction": 1.870002167973034,
+      "loadBalance": 0,
+      "reasons": []
+    },
+    "contact": {
+      "maxError": 1.1102230246251565e-16,
+      "maxPenetration": 1.1102230246251565e-16,
+      "unsupported": 0,
+      "front": {
+        "position": [
+          3.0300000000000002,
+          0.70954,
+          3.58
+        ],
+        "surface": "deck"
+      },
+      "rear": {
+        "position": [
+          3.0300000000000002,
+          0.70954,
+          -3.58
+        ],
+        "surface": "deck"
+      }
+    },
+    "bill": {
+      "authority": "proposal only; no stock consumed",
+      "footings": 34,
+      "beamM": 121.68224149309364,
+      "deckM2": 109.89040867189213,
+      "postM": 12.565779999999998,
+      "blocks": 0,
+      "caps": 0,
+      "shoes": 3,
+      "rampM2": 7.480008671892136,
+      "work": 124.87276984203027,
+      "budget": {
+        "footings": 1000,
+        "beamM": 1000,
+        "deckM2": 1000,
+        "postM": 1000,
+        "blocks": 1000,
+        "work": 1000
+      },
+      "shortage": []
+    },
+    "commissioned": false,
+    "paid": false
+  },
+  "elapsedMs": 240.70209499999999,
+  "sourceHash": "bf7d7bdfc45f26b8df1151091c44e3e0d9b4aec374ee841271c899f23e1ce84d",
+  "repeatHash": "2d233bd2",
+  "actualAdmissions": 0,
+  "proposalOnly": true,
+  "canonicalChanges": false
+}
