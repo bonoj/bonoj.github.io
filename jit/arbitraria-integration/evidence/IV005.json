@@ -1,0 +1,2072 @@
+{
+  "id": "IV005",
+  "status": "qualified-await-live",
+  "source": "f1fb615e657cdd3c6c9b9f674bae4fe4012583fc",
+  "initialProbe": 52905987621,
+  "firstPilot": 52906633463,
+  "broadPilot": 52907132027,
+  "diagnosis": 52907663812,
+  "control": 52906898059,
+  "nativeRun": 52908139627,
+  "qualification": 52908620370,
+  "nativeSHA": "e2c91fb0434813e4e01fc1aa7f3642f79964a99f8b16d84344dbe5b20fc49b01",
+  "exactNativeParts": "evidence/IV005-native-part-00.txt…07.txt; concat lexical order",
+  "native": {
+    "status": "powered service complete",
+    "tick": 214,
+    "day": 112,
+    "population": 37,
+    "counts": {
+      "harvested": 80,
+      "source": 0,
+      "depot": 0,
+      "mill": 0,
+      "transit": 0,
+      "timber": 51,
+      "residue": 20,
+      "arrived": 3,
+      "stranded": 0,
+      "installed": 9,
+      "reservedTimber": 0,
+      "availableTimber": 51
+    },
+    "loan": {
+      "id": "iv5:declared-portable-saw-loan",
+      "authority": "declared matched equipment and service request for actual remaining raw lot; not historical A007 equipment or free typed building stock",
+      "parts": [
+        "portable adjustable bench",
+        "MCH reduction shaft and supported wheels",
+        "hand-effort drive",
+        "rotary saw disc and guarded feed guide",
+        "separate adjustable rack pedestal",
+        "one replacement cutting part"
+      ],
+      "sparePart": "iv5:saw:service-part:0",
+      "rawRequest": 40,
+      "source": "explicit equipment loan comparator; no timber, stone, connectors or energy stock added to region"
+    },
+    "machine": "equipped",
+    "processed": 40,
+    "energy": {
+      "grantedJ": 240,
+      "drawJ": 172.68495139236325,
+      "workJ": 120,
+      "lossJ": 52.68495139236322,
+      "unusedJ": 67.31504860763677
+    },
+    "condition": {
+      "schema": 1,
+      "policy": {
+        "limit": 40,
+        "wearPerTurn": 0.2,
+        "wearPerJ": 0.55,
+        "repairJ": 6,
+        "stoppedSeconds": 2,
+        "parts": 1,
+        "serviceJ": 6,
+        "hostId": "site:11300:slot:022",
+        "signature": "d5359fc5"
+      },
+      "wear": 27.909859317102747,
+      "failed": false,
+      "totalWear": 67.90985931710274,
+      "turns": 9.549296585513718,
+      "workJ": 120,
+      "parts": [],
+      "installed": [
+        {
+          "part": "iv5:saw:service-part:0",
+          "at": 24,
+          "replacedConditionWear": 40
+        }
+      ],
+      "installedPart": "iv5:saw:service-part:0",
+      "retiredParts": [],
+      "serviceRemainingJ": 0,
+      "serviceSpentJ": 6,
+      "failures": [
+        {
+          "kind": "condition-failed",
+          "at": 19.416735118957106,
+          "wear": 40,
+          "workJ": 70.68193114031595,
+          "turns": 5.624689364131124,
+          "reason": "declared use exposure exhausted service life"
+        }
+      ],
+      "repairs": [
+        {
+          "kind": "repair",
+          "id": "iv5:action:23",
+          "at": 24,
+          "hostAccepted": true,
+          "accepted": true,
+          "reason": "repair accepted",
+          "part": "iv5:saw:service-part:0",
+          "serviceWorkJ": 6,
+          "wearBefore": 40,
+          "wearAfter": 0,
+          "host": {
+            "schema": 1,
+            "authority": "host-operator-validator",
+            "id": "iv5:action:23",
+            "at": 24,
+            "kind": "repair",
+            "actorId": "site:11300:slot:022",
+            "present": true,
+            "cycle": 0.5,
+            "routeId": "iv5:saw:operator:f4ab1ed8",
+            "permitted": true,
+            "accepted": true,
+            "reason": "authorized reach",
+            "reachError": 0,
+            "hand": [
+              227.81879999999998,
+              15.990221331022697,
+              67.74802646956597
+            ],
+            "target": [
+              227.81879999999998,
+              15.990221331022697,
+              67.74802646956597
+            ],
+            "root": [
+              227.434,
+              14.687292277480704,
+              67.70240000000001
+            ],
+            "heading": 1.5707963267948966,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  227.434,
+                  14.681346059160985,
+                  67.82740000000001
+                ],
+                "expected": [
+                  227.434,
+                  14.681346059160985,
+                  67.82740000000001
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00005030207324274727,
+                "clearance": 0.00005030207324274727
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  227.434,
+                  14.693290561465904,
+                  67.57740000000001
+                ],
+                "expected": [
+                  227.434,
+                  14.693290561465904,
+                  67.57740000000001
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.000001763592241132983,
+                "clearance": 0.000001763592241132983
+              }
+            },
+            "route": {
+              "id": "iv5:saw:operator:f4ab1ed8",
+              "from": "service stance",
+              "to": "service stance",
+              "points": [
+                [
+                  227.344,
+                  14.682587885641272,
+                  67.70240000000001
+                ],
+                [
+                  227.524,
+                  14.691996669320135,
+                  67.70240000000001
+                ]
+              ]
+            },
+            "angle": 35.34096557015798,
+            "slot": "site:11300:slot:022",
+            "placement": "f4ab1ed8"
+          }
+        }
+      ],
+      "events": [
+        {
+          "kind": "condition-failed",
+          "at": 19.416735118957106,
+          "wear": 40,
+          "workJ": 70.68193114031595,
+          "turns": 5.624689364131124,
+          "reason": "declared use exposure exhausted service life"
+        },
+        {
+          "kind": "repair",
+          "id": "iv5:action:23",
+          "at": 24,
+          "hostAccepted": true,
+          "accepted": true,
+          "reason": "repair accepted",
+          "part": "iv5:saw:service-part:0",
+          "serviceWorkJ": 6,
+          "wearBefore": 40,
+          "wearAfter": 0,
+          "host": {
+            "schema": 1,
+            "authority": "host-operator-validator",
+            "id": "iv5:action:23",
+            "at": 24,
+            "kind": "repair",
+            "actorId": "site:11300:slot:022",
+            "present": true,
+            "cycle": 0.5,
+            "routeId": "iv5:saw:operator:f4ab1ed8",
+            "permitted": true,
+            "accepted": true,
+            "reason": "authorized reach",
+            "reachError": 0,
+            "hand": [
+              227.81879999999998,
+              15.990221331022697,
+              67.74802646956597
+            ],
+            "target": [
+              227.81879999999998,
+              15.990221331022697,
+              67.74802646956597
+            ],
+            "root": [
+              227.434,
+              14.687292277480704,
+              67.70240000000001
+            ],
+            "heading": 1.5707963267948966,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  227.434,
+                  14.681346059160985,
+                  67.82740000000001
+                ],
+                "expected": [
+                  227.434,
+                  14.681346059160985,
+                  67.82740000000001
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00005030207324274727,
+                "clearance": 0.00005030207324274727
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  227.434,
+                  14.693290561465904,
+                  67.57740000000001
+                ],
+                "expected": [
+                  227.434,
+                  14.693290561465904,
+                  67.57740000000001
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.000001763592241132983,
+                "clearance": 0.000001763592241132983
+              }
+            },
+            "route": {
+              "id": "iv5:saw:operator:f4ab1ed8",
+              "from": "service stance",
+              "to": "service stance",
+              "points": [
+                [
+                  227.344,
+                  14.682587885641272,
+                  67.70240000000001
+                ],
+                [
+                  227.524,
+                  14.691996669320135,
+                  67.70240000000001
+                ]
+              ]
+            },
+            "angle": 35.34096557015798,
+            "slot": "site:11300:slot:022",
+            "placement": "f4ab1ed8"
+          }
+        }
+      ]
+    },
+    "placement": {
+      "schema": 1,
+      "accepted": true,
+      "authority": "explicit reversible compact equipment loan; modeled low bench contact, stable native reference roots, no geotechnical certification or soil edit",
+      "cell": 10280,
+      "originCell": 10788,
+      "transferPath": [
+        10788,
+        10661,
+        10534,
+        10407,
+        10280
+      ],
+      "pad": {
+        "x": 228.6,
+        "z": 67.4,
+        "width": 1.288,
+        "depth": 1.7920000000000003,
+        "angle": 1.5707963267948966
+      },
+      "rack": {
+        "x": 228.75,
+        "z": 68.714,
+        "width": 1.05,
+        "depth": 0.58,
+        "angle": 1.5707963267948966
+      },
+      "station": {
+        "x": 227.434,
+        "z": 67.70240000000001,
+        "width": 0.52,
+        "depth": 0.54,
+        "angle": 1.5707963267948966
+      },
+      "tableY": 15.411270041399849,
+      "rackY": 14.868858447016411,
+      "machineFeet": [
+        {
+          "x": 227.784,
+          "y": 14.6930171169696,
+          "z": 67.964,
+          "top": 15.411270041399849,
+          "length": 0.7182529244302494
+        },
+        {
+          "x": 229.416,
+          "y": 14.778601426269784,
+          "z": 67.964,
+          "top": 15.411270041399849,
+          "length": 0.6326686151300649
+        },
+        {
+          "x": 227.784,
+          "y": 14.747218110568589,
+          "z": 66.83600000000001,
+          "top": 15.411270041399849,
+          "length": 0.6640519308312598
+        },
+        {
+          "x": 229.416,
+          "y": 14.833181390443972,
+          "z": 66.83600000000001,
+          "top": 15.411270041399849,
+          "length": 0.5780886509558769
+        }
+      ],
+      "rackFeet": [
+        {
+          "x": 228.54,
+          "y": 14.680329522485723,
+          "z": 69.15899999999999,
+          "top": 14.868858447016411,
+          "length": 0.18852892453068826
+        },
+        {
+          "x": 228.96,
+          "y": 14.702229154435107,
+          "z": 69.15899999999999,
+          "top": 14.868858447016411,
+          "length": 0.16662929258130355
+        },
+        {
+          "x": 228.54,
+          "y": 14.71916022195344,
+          "z": 68.269,
+          "top": 14.868858447016411,
+          "length": 0.1496982250629717
+        },
+        {
+          "x": 228.96,
+          "y": 14.741165315364574,
+          "z": 68.269,
+          "top": 14.868858447016411,
+          "length": 0.12769313165183682
+        }
+      ],
+      "face": {
+        "water": 0.019152055632410854,
+        "low": 14.685201978932563,
+        "high": 14.841270041399849
+      },
+      "rackContact": {
+        "water": 0.019098895878818176,
+        "low": 14.67266956972073,
+        "high": 14.748858447016412
+      },
+      "stance": {
+        "water": 0.01924165393586566,
+        "low": 14.660722056943275,
+        "high": 14.713893932814576
+      },
+      "rackSide": -1,
+      "reasons": [],
+      "fixture": "72719357",
+      "scale": 0.28,
+      "revision": "f4ab1ed8"
+    },
+    "actions": 76,
+    "refusals": [
+      {
+        "tick": 169,
+        "kind": "saw-run",
+        "reason": "no equipped saw"
+      },
+      {
+        "tick": 201,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 202,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 203,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 204,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 205,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 206,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 207,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 208,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 209,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      },
+      {
+        "tick": 210,
+        "kind": "saw-feed",
+        "reason": "actual local feed route not accepted"
+      }
+    ],
+    "scans": [
+      {
+        "tick": 174,
+        "tested": 1800,
+        "eligible": 0,
+        "counts": {
+          "wet contact": 1586,
+          "active parcel or low plant-root obstruction": 1190,
+          "paid road obstruction": 288,
+          "outside actual safe workface cell": 1000
+        },
+        "best": [
+          "wet contact"
+        ]
+      },
+      {
+        "tick": 175,
+        "tested": 1800,
+        "eligible": 0,
+        "counts": {
+          "active parcel or low plant-root obstruction": 1358,
+          "wet contact": 1512,
+          "paid road obstruction": 288,
+          "outside actual safe workface cell": 1000
+        },
+        "best": [
+          "active parcel or low plant-root obstruction"
+        ]
+      },
+      {
+        "tick": 176,
+        "tested": 1800,
+        "eligible": 0,
+        "counts": {
+          "active parcel or low plant-root obstruction": 1190,
+          "wet contact": 1278,
+          "paid road obstruction": 288,
+          "outside actual safe workface cell": 1000
+        },
+        "best": [
+          "active parcel or low plant-root obstruction"
+        ]
+      },
+      {
+        "tick": 177,
+        "tested": 1800,
+        "eligible": 32,
+        "counts": {
+          "paid road obstruction": 288,
+          "active parcel or low plant-root obstruction": 1259,
+          "outside actual safe workface cell": 1000,
+          "wet contact": 954
+        },
+        "best": []
+      }
+    ],
+    "shipments": [
+      {
+        "id": "cargo:forest",
+        "quantity": 80,
+        "cell": 11803,
+        "status": "arrived",
+        "path": [
+          11299,
+          11300,
+          11301,
+          11428,
+          11555,
+          11682,
+          11809,
+          11810,
+          11937,
+          12064,
+          12191,
+          12318,
+          12445,
+          12572,
+          12699,
+          12826,
+          12953,
+          13080,
+          13207,
+          13334,
+          13461,
+          13588,
+          13715,
+          13842,
+          13969,
+          14096,
+          14223,
+          14350,
+          14477,
+          14604,
+          14731,
+          14730,
+          14729,
+          14728,
+          14727,
+          14726,
+          14725,
+          14724,
+          14723,
+          14722,
+          14721,
+          14594,
+          14467,
+          14468,
+          14341,
+          14214,
+          14087,
+          13960,
+          13961,
+          13834,
+          13707,
+          13580,
+          13453,
+          13454,
+          13327,
+          13200,
+          13073,
+          12946,
+          12819,
+          12692,
+          12565,
+          12438,
+          12311,
+          12184,
+          12057,
+          11930,
+          11803
+        ],
+        "index": 66,
+        "arrivedInterval": 28,
+        "routeVersion": 2
+      },
+      {
+        "id": "cargo:iv3:mill",
+        "quantity": 40,
+        "cell": 10788,
+        "status": "arrived",
+        "path": [
+          11803,
+          11802,
+          11801,
+          11800,
+          11799,
+          11798,
+          11797,
+          11796,
+          11795,
+          11794,
+          11793,
+          11792,
+          11791,
+          11790,
+          11789,
+          11788,
+          11787,
+          11786,
+          11785,
+          11784,
+          11783,
+          11782,
+          11781,
+          11780,
+          11779,
+          11778,
+          11777,
+          11776,
+          11775,
+          11774,
+          11773,
+          11772,
+          11771,
+          11770,
+          11897,
+          11896,
+          11895,
+          12022,
+          12021,
+          12148,
+          12147,
+          12274,
+          12273,
+          12272,
+          12271,
+          12270,
+          12143,
+          12016,
+          11889,
+          11762,
+          11635,
+          11508,
+          11381,
+          11254,
+          11127,
+          11000,
+          10873,
+          10746,
+          10619,
+          10618,
+          10491,
+          10364,
+          10363,
+          10362,
+          10361,
+          10360,
+          10233,
+          10232,
+          10105,
+          9978,
+          9851,
+          9724,
+          9723,
+          9596,
+          9469,
+          9342,
+          9215,
+          9216,
+          9089,
+          9090,
+          8963,
+          8836,
+          8837,
+          8838,
+          8711,
+          8584,
+          8585,
+          8586,
+          8587,
+          8588,
+          8589,
+          8716,
+          8843,
+          8844,
+          8845,
+          8846,
+          8847,
+          8974,
+          9101,
+          9102,
+          9103,
+          9230,
+          9231,
+          9358,
+          9485,
+          9612,
+          9739,
+          9866,
+          9993,
+          10120,
+          10121,
+          10122,
+          10249,
+          10250,
+          10251,
+          10252,
+          10253,
+          10254,
+          10255,
+          10256,
+          10257,
+          10258,
+          10259,
+          10260,
+          10261,
+          10262,
+          10263,
+          10264,
+          10265,
+          10266,
+          10267,
+          10268,
+          10395,
+          10396,
+          10397,
+          10398,
+          10399,
+          10400,
+          10401,
+          10528,
+          10529,
+          10530,
+          10531,
+          10658,
+          10659,
+          10660,
+          10661,
+          10788
+        ],
+        "index": 147,
+        "arrivedInterval": 55,
+        "routeVersion": 1
+      },
+      {
+        "id": "cargo:iv5:mill",
+        "quantity": 40,
+        "cell": 10788,
+        "status": "arrived",
+        "path": [
+          10908,
+          10907,
+          10906,
+          10905,
+          10778,
+          10651,
+          10652,
+          10653,
+          10654,
+          10655,
+          10656,
+          10657,
+          10658,
+          10659,
+          10660,
+          10661,
+          10788
+        ],
+        "index": 16,
+        "arrivedInterval": 60,
+        "routeVersion": 2
+      }
+    ],
+    "products": [
+      {
+        "id": "timber:iv3:action:5:raw:harvest",
+        "kind": "timber",
+        "quantity": 30,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv3:action:5",
+        "custody": "site:11300:B43"
+      },
+      {
+        "id": "residue:iv3:action:5:raw:harvest",
+        "kind": "residue",
+        "quantity": 10,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv3:action:5",
+        "custody": "site:11300:B43"
+      },
+      {
+        "id": "timber:iv5:saw:batch:0:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:11",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:0:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:11",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:1:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:13",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:1:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:13",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:2:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:15",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:2:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:15",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:3:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:17",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:3:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:17",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:4:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:19",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:4:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:19",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:5:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:24",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:5:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:24",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:6:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:26",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:6:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:26",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:7:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:28",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:7:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:28",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:8:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:40",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:8:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:40",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "timber:iv5:saw:batch:9:raw:harvest",
+        "kind": "timber",
+        "quantity": 3,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:42",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      },
+      {
+        "id": "residue:iv5:saw:batch:9:raw:harvest",
+        "kind": "residue",
+        "quantity": 1,
+        "parent": "raw:harvest",
+        "sourceCell": 11172,
+        "processId": "iv5:action:42",
+        "custody": "site:11300:B43",
+        "stationCell": 10280
+      }
+    ],
+    "rack": {
+      "id": "rack:iv5:saw",
+      "site": "site:11300",
+      "workshop": "site:11300:B43",
+      "workface": {
+        "cell": 10788,
+        "x": 228.75,
+        "z": 68.714,
+        "y": 14.868858447016411,
+        "depth": 0.016623465402910587,
+        "worldTick": 144,
+        "stationCell": 10280,
+        "handlingPath": [
+          10788,
+          10661,
+          10534,
+          10407,
+          10280
+        ],
+        "datum": "verified portable rack support platform and actual bounded handling path; no land change"
+      },
+      "spec": {
+        "parts": [
+          {
+            "id": "left",
+            "material": "timber",
+            "interface": "bearing",
+            "min": [
+              -0.5,
+              0,
+              -0.25
+            ],
+            "max": [
+              -0.25,
+              1,
+              0.25
+            ]
+          },
+          {
+            "id": "right",
+            "material": "timber",
+            "interface": "bearing",
+            "min": [
+              0.25,
+              0,
+              -0.25
+            ],
+            "max": [
+              0.5,
+              1,
+              0.25
+            ]
+          },
+          {
+            "id": "deck",
+            "material": "timber",
+            "interface": "deck",
+            "min": [
+              -0.5,
+              1,
+              -0.25
+            ],
+            "max": [
+              0.5,
+              1.25,
+              0.25
+            ]
+          }
+        ],
+        "joints": [
+          {
+            "lower": "left",
+            "upper": "deck"
+          },
+          {
+            "lower": "right",
+            "upper": "deck"
+          }
+        ]
+      },
+      "bill": [
+        {
+          "part": "left",
+          "volume": 0.125,
+          "quantity": 3,
+          "phase": "supports"
+        },
+        {
+          "part": "right",
+          "volume": 0.125,
+          "quantity": 3,
+          "phase": "supports"
+        },
+        {
+          "part": "deck",
+          "volume": 0.125,
+          "quantity": 3,
+          "phase": "deck"
+        }
+      ],
+      "stage": "commissioned",
+      "reservedAt": 64,
+      "lastInterval": 66,
+      "remaining": [],
+      "installed": [
+        {
+          "product": "timber:iv3:action:5:raw:harvest",
+          "origin": "raw:harvest",
+          "sourceCell": 11172,
+          "processId": "iv3:action:5",
+          "quantity": 3,
+          "part": "left",
+          "phase": "supports",
+          "interval": 65
+        },
+        {
+          "product": "timber:iv3:action:5:raw:harvest",
+          "origin": "raw:harvest",
+          "sourceCell": 11172,
+          "processId": "iv3:action:5",
+          "quantity": 3,
+          "part": "right",
+          "phase": "supports",
+          "interval": 65
+        },
+        {
+          "product": "timber:iv3:action:5:raw:harvest",
+          "origin": "raw:harvest",
+          "sourceCell": 11172,
+          "processId": "iv3:action:5",
+          "quantity": 3,
+          "part": "deck",
+          "phase": "deck",
+          "interval": 66
+        }
+      ],
+      "history": [
+        {
+          "phase": "reserved",
+          "interval": 64,
+          "paid": 0,
+          "held": 9
+        },
+        {
+          "phase": "supports",
+          "interval": 65,
+          "paid": 6,
+          "held": 3,
+          "geometry": {
+            "parts": [
+              "left",
+              "right"
+            ],
+            "contacts": 0
+          }
+        },
+        {
+          "phase": "commissioned",
+          "interval": 66,
+          "paid": 3,
+          "held": 0,
+          "geometry": {
+            "parts": [
+              "left",
+              "right",
+              "deck"
+            ],
+            "contacts": 2
+          }
+        }
+      ]
+    },
+    "endRevision": "870542ab38150fb0c529f2e12dfc2642ac29ab40841ee194bffb0435359b99d2",
+    "environmentDigest": "62a9ee6aa6927cbd12e2d0d7a5fae8f50da57ef2450ccdb4a42347a647cfd1db",
+    "sourceUnchanged": true
+  },
+  "independentControl": {
+    "status": "passed",
+    "energy": {
+      "grantedJ": 240,
+      "drawJ": 172.68495139236325,
+      "workJ": 120,
+      "lossJ": 52.68495139236322,
+      "unusedJ": 67.31504860763677
+    },
+    "processed": 40,
+    "failures": [
+      {
+        "kind": "condition-failed",
+        "at": 22.416735118957106,
+        "wear": 40,
+        "workJ": 70.68193114031595,
+        "turns": 5.624689364131124,
+        "reason": "declared use exposure exhausted service life"
+      }
+    ],
+    "repairs": 1,
+    "negative": [
+      "paid output rack required"
+    ],
+    "gearChecks": 33,
+    "eligible": 32,
+    "deterministic": true
+  },
+  "view": {
+    "schema": 1,
+    "kind": "arbitraria-operational-actors",
+    "program": "IV005",
+    "sourceRevision": "870542ab38150fb0c529f2e12dfc2642ac29ab40841ee194bffb0435359b99d2",
+    "sourceEnvironment": "62a9ee6aa6927cbd12e2d0d7a5fae8f50da57ef2450ccdb4a42347a647cfd1db",
+    "nativeStatus": "powered service complete",
+    "frameCount": 76,
+    "waterFrames": 46,
+    "metrics": {
+      "poseSamples": 26670,
+      "reachSamples": 15,
+      "maxError": 2.842170943040401e-14,
+      "maxPenetration": 8.881784197001252e-16,
+      "actualCargoEdges": 29,
+      "localFeedEdges": 40,
+      "handoffs": 2,
+      "peakWorkers": 135,
+      "waterQuantization": 0.00004999986360199743
+    },
+    "authority": "same accepted regional typed custody, paid rack and finite mechanical work; actor slots from receipts, no second work clock; explicitly declared equipment loan",
+    "shards": [
+      {
+        "name": "iv005-actors-0.json",
+        "first": 0,
+        "count": 10,
+        "sha256": "b97e8ce7896139c3fbbc62b14934d5b331909abdce9859a86c7b4cafa05d8dc2",
+        "rawSHA256": "f8c02122aec6bf2151014510b1f22a769e789724d26718507dc760aee5bf1dd5"
+      },
+      {
+        "name": "iv005-actors-1.json",
+        "first": 10,
+        "count": 10,
+        "sha256": "036e210b647c4fcffafc5608fd626cf794d661ce7ff99ffaf8e64de91482b4da",
+        "rawSHA256": "7fae3972d52f01079cde8902008156397dc9f6864a7712a23e5a1d7ffe4acfe2"
+      },
+      {
+        "name": "iv005-actors-2.json",
+        "first": 20,
+        "count": 10,
+        "sha256": "f095f1df8d12f88ae379e3c0693345b6dafc09d193665bae92e1e33be3d3d196",
+        "rawSHA256": "d32ef6cea5ff30003b96835a74c956f7c91cddcf457efddfbfc4e88381c7b4fa"
+      },
+      {
+        "name": "iv005-actors-3.json",
+        "first": 30,
+        "count": 10,
+        "sha256": "61a218f6883faa9031d94b8334a5ac6a827d68e37771619d0373fc6126f782b5",
+        "rawSHA256": "5e99dd60242f9e6384bc53020ee4007a01cd05804d90377459c1cc18b0b52526"
+      },
+      {
+        "name": "iv005-actors-4.json",
+        "first": 40,
+        "count": 10,
+        "sha256": "742165c1f0cdf2a717d4e0caa72a6ef4a25213ca58a9f558d2f5d9ba0a726923",
+        "rawSHA256": "992c1d895493282d8293af3731c0702712bf47e769dd29f5c593dd9da8c730f3"
+      },
+      {
+        "name": "iv005-actors-5.json",
+        "first": 50,
+        "count": 10,
+        "sha256": "1f7441add5f68ada85b7079fe7f1511e176ffd9382fa0e57a6a636fc6ff1d3c6",
+        "rawSHA256": "8703608aada82a64babbc6b5cbd98ecd61ea74137c4f7250de0160afa39a7994"
+      },
+      {
+        "name": "iv005-actors-6.json",
+        "first": 60,
+        "count": 10,
+        "sha256": "2b26e21651bcc3b8fb9358c799850f76cc875be3eda281e592942c180ff463be",
+        "rawSHA256": "3ca4c4e6edc79d93ef53a8341de3881dd36f43250776920f2110b77a03b192cb"
+      },
+      {
+        "name": "iv005-actors-7.json",
+        "first": 70,
+        "count": 6,
+        "sha256": "aebb370b85174db9d29b6633f1df9ef980d0b47eb1db0a7735e9bb57173fb84b",
+        "rawSHA256": "cb0ac6e2950a3e42f77b88307e71cb408c1a7a83d7a1e621bbd3b3651c4d3751"
+      }
+    ]
+  },
+  "browser": {
+    "status": "passed",
+    "live": false,
+    "rows": [
+      {
+        "idx": 23,
+        "tick": 183,
+        "mode": "machine",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 0,
+          "mill": 36,
+          "transit": 0,
+          "timber": 24,
+          "residue": 11,
+          "arrived": 3,
+          "stranded": 0,
+          "installed": 9,
+          "reservedTimber": 0,
+          "availableTimber": 24
+        },
+        "processed": 4,
+        "machine": {
+          "angle": 5.654866776461628,
+          "terminalAngle": -2.9583330821303884,
+          "rackParts": 3,
+          "boards": 1
+        },
+        "energy": {
+          "grantedJ": 40,
+          "drawJ": 17.26849513923632,
+          "workJ": 12,
+          "lossJ": 5.268495139236322,
+          "unusedJ": 22.73150486076368
+        },
+        "workers": 111,
+        "visible": 18,
+        "attach": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 510,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32640,
+            "fnv32": "2e02559e"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": false,
+          "volume": true,
+          "submission": {
+            "calls": 474,
+            "triangles": 76718,
+            "lines": 782382,
+            "ms": 11.099999999976717
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 3,
+        "tick": 171,
+        "mode": "machine",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 0,
+          "mill": 0,
+          "transit": 40,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "processed": 0,
+        "machine": null,
+        "energy": {
+          "grantedJ": 0,
+          "drawJ": 0,
+          "workJ": 0,
+          "lossJ": 0,
+          "unusedJ": 0
+        },
+        "workers": 97,
+        "visible": 12,
+        "attach": 1,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 477,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 33123,
+            "fnv32": "b541182a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 276,
+            "triangles": 116276,
+            "lines": 752498,
+            "ms": 105.90000000002328
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 3,
+        "tick": 171,
+        "mode": "follow",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 0,
+          "mill": 0,
+          "transit": 40,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "processed": 0,
+        "machine": null,
+        "energy": {
+          "grantedJ": 0,
+          "drawJ": 0,
+          "workJ": 0,
+          "lossJ": 0,
+          "unusedJ": 0
+        },
+        "workers": 97,
+        "visible": 18,
+        "attach": 1,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 477,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 33123,
+            "fnv32": "b541182a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 30,
+            "triangles": 101710,
+            "lines": 743996,
+            "ms": 25.5
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 23,
+        "tick": 183,
+        "mode": "follow",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 0,
+          "mill": 36,
+          "transit": 0,
+          "timber": 24,
+          "residue": 11,
+          "arrived": 3,
+          "stranded": 0,
+          "installed": 9,
+          "reservedTimber": 0,
+          "availableTimber": 24
+        },
+        "processed": 4,
+        "machine": {
+          "angle": 5.654866776461628,
+          "terminalAngle": -2.9583330821303884,
+          "rackParts": 3,
+          "boards": 1
+        },
+        "energy": {
+          "grantedJ": 40,
+          "drawJ": 17.26849513923632,
+          "workJ": 12,
+          "lossJ": 5.268495139236322,
+          "unusedJ": 22.73150486076368
+        },
+        "workers": 111,
+        "visible": 18,
+        "attach": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 510,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32640,
+            "fnv32": "2e02559e"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 136,
+            "triangles": 123692,
+            "lines": 747406,
+            "ms": 35.800000000046566
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 23,
+        "tick": 183,
+        "mode": "machine",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 0,
+          "mill": 36,
+          "transit": 0,
+          "timber": 24,
+          "residue": 11,
+          "arrived": 3,
+          "stranded": 0,
+          "installed": 9,
+          "reservedTimber": 0,
+          "availableTimber": 24
+        },
+        "processed": 4,
+        "machine": {
+          "angle": 5.654866776461628,
+          "terminalAngle": -2.9583330821303884,
+          "rackParts": 3,
+          "boards": 1
+        },
+        "energy": {
+          "grantedJ": 40,
+          "drawJ": 17.26849513923632,
+          "workJ": 12,
+          "lossJ": 5.268495139236322,
+          "unusedJ": 22.73150486076368
+        },
+        "workers": 111,
+        "visible": 18,
+        "attach": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 510,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32640,
+            "fnv32": "2e02559e"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 281,
+            "triangles": 131658,
+            "lines": 752498,
+            "ms": 15.400000000023283
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 23,
+        "tick": 183,
+        "mode": "machine",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 0,
+          "mill": 36,
+          "transit": 0,
+          "timber": 24,
+          "residue": 11,
+          "arrived": 3,
+          "stranded": 0,
+          "installed": 9,
+          "reservedTimber": 0,
+          "availableTimber": 24
+        },
+        "processed": 4,
+        "machine": {
+          "angle": 6,
+          "terminalAngle": -3.1308996938995746,
+          "rackParts": 3,
+          "boards": 1
+        },
+        "energy": {
+          "grantedJ": 40,
+          "drawJ": 17.26849513923632,
+          "workJ": 12,
+          "lossJ": 5.268495139236322,
+          "unusedJ": 22.73150486076368
+        },
+        "workers": 111,
+        "visible": 18,
+        "attach": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 510,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32640,
+            "fnv32": "2e02559e"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 276,
+            "triangles": 116276,
+            "lines": 752498,
+            "ms": 10.800000000046566
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 0,
+        "tick": 169,
+        "mode": "machine",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "processed": 0,
+        "machine": null,
+        "energy": {
+          "grantedJ": 0,
+          "drawJ": 0,
+          "workJ": 0,
+          "lossJ": 0,
+          "unusedJ": 0
+        },
+        "workers": 102,
+        "visible": 13,
+        "attach": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 511,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32802,
+            "fnv32": "6c4fe806"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 276,
+            "triangles": 116276,
+            "lines": 752498,
+            "ms": 10.800000000046566
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 0,
+        "tick": 169,
+        "mode": "machine",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 40,
+          "mill": 0,
+          "transit": 0,
+          "timber": 30,
+          "residue": 10,
+          "arrived": 2,
+          "stranded": 0,
+          "installed": 0,
+          "reservedTimber": 0,
+          "availableTimber": 30
+        },
+        "processed": 0,
+        "machine": null,
+        "energy": {
+          "grantedJ": 0,
+          "drawJ": 0,
+          "workJ": 0,
+          "lossJ": 0,
+          "unusedJ": 0
+        },
+        "workers": 102,
+        "visible": 13,
+        "attach": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 511,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 32802,
+            "fnv32": "6c4fe806"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 276,
+            "triangles": 116276,
+            "lines": 752498,
+            "ms": 10.800000000046566
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 75,
+        "tick": 214,
+        "mode": "machine",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 0,
+          "mill": 0,
+          "transit": 0,
+          "timber": 51,
+          "residue": 20,
+          "arrived": 3,
+          "stranded": 0,
+          "installed": 9,
+          "reservedTimber": 0,
+          "availableTimber": 51
+        },
+        "processed": 40,
+        "machine": {
+          "angle": 59.65486677646163,
+          "terminalAngle": -29.95833308213039,
+          "rackParts": 3,
+          "boards": 4
+        },
+        "energy": {
+          "grantedJ": 240,
+          "drawJ": 172.68495139236325,
+          "workJ": 120,
+          "lossJ": 52.68495139236322,
+          "unusedJ": 67.31504860763677
+        },
+        "workers": 135,
+        "visible": 18,
+        "attach": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 565,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 31944,
+            "fnv32": "af7f1621"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 276,
+            "triangles": 116276,
+            "lines": 752498,
+            "ms": 10.800000000046566
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      },
+      {
+        "idx": 75,
+        "tick": 214,
+        "mode": "machine",
+        "counts": {
+          "harvested": 80,
+          "source": 0,
+          "depot": 0,
+          "mill": 0,
+          "transit": 0,
+          "timber": 51,
+          "residue": 20,
+          "arrived": 3,
+          "stranded": 0,
+          "installed": 9,
+          "reservedTimber": 0,
+          "availableTimber": 51
+        },
+        "processed": 40,
+        "machine": {
+          "angle": 59.65486677646163,
+          "terminalAngle": -29.95833308213039,
+          "rackParts": 3,
+          "boards": 4
+        },
+        "energy": {
+          "grantedJ": 240,
+          "drawJ": 172.68495139236325,
+          "workJ": 120,
+          "lossJ": 52.68495139236322,
+          "unusedJ": 67.31504860763677
+        },
+        "workers": 135,
+        "visible": 18,
+        "attach": 0,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 565,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2054619c"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 31944,
+            "fnv32": "af7f1621"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 329,
+            "triangles": 116386,
+            "lines": 753438,
+            "ms": 26.5
+          }
+        },
+        "locality": {
+          "fullBuilds": 0,
+          "waterGeometryPreserved": true
+        }
+      }
+    ],
+    "errors": []
+  },
+  "publication": "d99cb00379cfdf5c3a0dbfae33df7a00482d6449",
+  "viewSHA": "a60355fc457cbf86c07164e7de0351990737a586322d7019c43b454c188d143a",
+  "privateCompute": false,
+  "privateWrites": false,
+  "canonicalAdoption": false
+}
