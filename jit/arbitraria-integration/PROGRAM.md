@@ -61,3 +61,8 @@ L08 corrective lighting track: see [SHADOW-CADENCE.md](SHADOW-CADENCE.md). Resum
 ## Lighting deferral (human decision 2026-12-31T15:32:25.357Z)
 
 Shadows default off. Retain optional direct ray visibility (VIS01) and native map modes (regional, fine, fine-soft, viewport-fine, viewport-soft); no default BVH/shadow-map work and no world reset on choice. L08 performance comparator remains historical. Direct illumination, emissive sources, continuous time, ambient contact, ink and fog remain independent. Do not spend further advancement on shadows or routinely rerun visual shadow regressions while building richer systems; retain exact previous evidence and defer until human reopens. A changed shared contract must still receive relevant targeted qualification, not blanket regressions. Continue AGR02 physical tilth, then crop work in same integrated world.
+
+
+## Provisional later visual research (2026-12-31T17:01:04.256Z)
+
+Human requests [RV01–RV05 tone mapping, color grading, higher-poly PBR, volumetric light and planar reflection with Crucible shallow water](VISUAL-REVISIT.md) for a future visual return. Preserve accepted ink and current integrated-world methodology, no isolated project; cultivation remains the active program. Optional shadows remain off until expressly reopened. No runtime advancement authorized by this note.
