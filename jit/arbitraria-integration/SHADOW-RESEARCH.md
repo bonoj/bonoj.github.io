@@ -17,3 +17,6 @@ Stop hand-tuning old r160 solar shaders. Preserve L07/L08 and reusable physical 
 ## 2026-12-31T14:45:04.103Z — Human disposition
 
 Human tried Sundial and observed the draw-distance wall of shadow, explicitly rejecting revisiting that problem. Sundial no longer recommended for adoption on current evidence. Human remains dissatisfied with the current shadow approaches. Park solar-shadow research and implementation; preserve the prior L07 continuous coverage requirement, L08 performance evidence, and AGR01 accepted baseline as fallback. Future shadow approach must earn continuous distance coverage without abrupt cutoff, actual temporal stability, correct occlusion/contact and reasonable cost in the real world before approval. No new renderer or hidden patch. Resume cultivation on explicit advancement.
+
+
+See [bounded shared-world visibility proposal](VISIBILITY-EXPERIMENT.md); direct-light ray queries as a distinct architecture, not more map tweaks.

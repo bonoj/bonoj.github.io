@@ -240,3 +240,8 @@ Human reports residual building artifacts, excessive close tree shadow flicker a
 ## 2026-12-31T14:45:04.103Z — Shadow track parked on human direction
 
 Sundial rejected after human saw a draw-distance wall; other approaches not satisfactory. Preserve accepted coverage and do not reopen the shadow loop by default. AGR02 remains next on the last visually accepted AGR01 baseline, not the unaccepted L08 candidate. No runtime change.
+
+
+## 2026-12-31T14:56:38.043Z — Shared visibility alternative proposed
+
+Human wants arbitrary n emitters and one final occlusion authority, adequate quality then forget shadows. [Proposal](VISIBILITY-EXPERIMENT.md): r160-compatible three-mesh-bvh v0.8.3 direct GPU ray queries over actual static/moving geometry, receiver-light visibility independent per source, one bounded actual world experiment and explicit acceptance/performance stop gate. No runtime changes. Await human direction.
