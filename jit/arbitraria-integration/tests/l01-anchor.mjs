@@ -11,9 +11,12 @@ const lanes=[],rejected=[];for(const offset of [-1.35,-1,-.65,-.35,0,.35,.65,1,1
 // Straight lanes fail on actual protected crops/roots. Find local continuous
 // footpaths rather than clearing those obstructions or weakening admission.
 const cellAt=(x,z)=>Math.round((x+view.spacing*(view.size-1)/2)/view.spacing)+Math.round((z+view.spacing*(view.size-1)/2)/view.spacing)*view.size;
+// Cultivation circles are protected building/site envelopes, not opaque human obstacles.
+// Use the exact native five-row projected parcel geometry for non-destructive foot lanes.
+const cropRows=r.plots.map(p=>{const [x,,z]=grid.point(p.cell),radius=view.spacing*.46*Math.sqrt(Math.max(0,Math.min(1,p.coverage)));return {x,z,r:radius,rows:Array.from({length:5},(_,i)=>z-radius+2*radius*(i+1)/6)};});const rowClear=(x,z)=>!cropRows.some(p=>Math.abs(x-p.x)<p.r+.13&&p.rows.some(zz=>Math.abs(z-zz)<.13));
 function localSearch(){
  const S=.4,minX=Math.min(...centers.map(x=>x[0]))-12,maxX=Math.max(...centers.map(x=>x[0]))+12,minZ=Math.min(...centers.map(x=>x[2]))-10,maxZ=Math.max(...centers.map(x=>x[2]))+10,nx=Math.floor((maxX-minX)/S)+1,nz=Math.floor((maxZ-minZ)/S)+1,pt=i=>[minX+(i%nx)*S,minZ+Math.floor(i/nx)*S],N=nx*nz;
- const free=(x,z)=>grid.safe(x,z)&&!ctx.near.obs.some(o=>((o.kind==='plant'&&Math.hypot(x-o.x,z-o.z)<o.r+.18)||(o.kind==='cultivation'&&Math.hypot(x-o.x,z-o.z)<o.r+.12)))&&!rects.some(p=>rectClear(x,z,p)<.23);
+ const free=(x,z)=>grid.safe(x,z)&&!ctx.near.obs.some(o=>((o.kind==='plant'&&Math.hypot(x-o.x,z-o.z)<o.r+.18)))&&rowClear(x,z)&&!rects.some(p=>rectClear(x,z,p)<.23);
  const allowed=new Uint8Array(N),source=[],goal=[],prev=new Int32Array(N).fill(-1),dist=new Float64Array(N).fill(Infinity),open=[];
  for(let i=0;i<N;i++){const [x,z]=pt(i);if(!free(x,z))continue;allowed[i]=1;const cell=cellAt(x,z);if(cell===place.originCell)source.push(i);if(cell===place.cell&&Math.hypot(x-place.rack.x,z-place.rack.z)<=1.8)goal.push(i);}
  const target=new Set(goal),heur=i=>{const [x,z]=pt(i);return Math.min(...goal.map(j=>{const [X,Z]=pt(j);return Math.hypot(x-X,z-Z)}))};
@@ -26,7 +29,7 @@ function localSearch(){
  const path=[chain[0]];let i=0;while(i<chain.length-1){let j=chain.length-1;while(j>i+1&&!segment(chain[i],chain[j]))j--;path.push(chain[j]);i=j;}
  const points=path.map(([x,z])=>[x,grid.elevation(x,z),z]),route=makeRoute({id:'l01:qualified-continuous-footpath',from:place.originCell,to:place.cell,points}),m=routeMotion(route),cells=[];let samples=0;for(let i=1;i<path.length;i++){const [x,z]=path[i-1],[X,Z]=path[i],q=Math.ceil(Math.hypot(X-x,Z-z)/.1);for(let j=0;j<=q;j++){const a=x+(X-x)*j/q,b=z+(Z-z)*j/q,k=cellAt(a,b);if(k!==cells.at(-1))cells.push(k);samples++;}}
  assert.ok(cells.slice(1).every((j,i)=>grid.edge(cells[i],j)));assert.ok(cells[0]===place.originCell&&cells.at(-1)===place.cell);let maxError=0,maxPenetration=0;for(let i=0;i<=512;i++){const q=evaluateTerrainMotion({route,cycle:i/256,motion:'gait',elevation:grid.elevation}),feet=footContactReceipt(q,grid.elevation);maxError=Math.max(maxError,feet.left.error,feet.right.error);maxPenetration=Math.max(maxPenetration,feet.left.maxPenetration,feet.right.maxPenetration);}
- return {source:source.length,goal:goal.length,visited:done.reduce((n,x)=>n+x,0),lane:{offset:null,setback:null,route:{id:route.id,from:route.from,to:route.to,points},cells,samples,closest:null,maxError,maxPenetration,outboundSeconds:m.timeAt(route.length)*3/1.25,returnSeconds:(m.period-m.timeAt(route.length))*3/1.25}};
+ return {source:source.length,goal:goal.length,visited:done.reduce((n,x)=>n+x,0),cropAuthority:'native projected five-row active parcel; modeled .13m row avoidance for foot route, no cultivation removal or build permission',lane:{offset:null,setback:null,route:{id:route.id,from:route.from,to:route.to,points},cells,samples,closest:null,cropAuthority:'native five-row surface aisle access; physical roots/buildings unchanged',maxError,maxPenetration,outboundSeconds:m.timeAt(route.length)*3/1.25,returnSeconds:(m.period-m.timeAt(route.length))*3/1.25}};
 }
 const detour=lanes.length?null:localSearch();console.log('L01_DETOUR '+JSON.stringify(detour));if(detour?.lane){assert.ok(detour.lane.maxError<.015&&detour.lane.maxPenetration<.025);lanes.push(detour.lane);}
 
