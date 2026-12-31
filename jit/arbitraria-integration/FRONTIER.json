@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 12,
+  "sequence": 13,
   "milestone": "AGR01-continuous-soil",
-  "status": "ready",
+  "status": "qualified-publishing",
   "question": "Can the actual admitted cultivation become terrain-owned, irregular continuous soil with no floating overlay or grid-shaped fields while preserving native cultivation and accepted viewport lighting?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Execute AGR01 in CULTIVATION.md: remove lifted soil quads and row lines from the active living world; continuous provenance/field footprints and terrain material integration, actual day boundary, targeted changed-system tests and scoped public publication. Do not start a new project or rerun unrelated suites. Carry on AGR02–06 from persisted evidence.",
+  "next": "Verify scoped live release and human visual baseline; AGR02 physical tilth in the same living world, following CULTIVATION.md. No private compute or unrelated broad regression.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -126,100 +126,31 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v3.html?v=b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72"
   },
   "last": {
-    "id": "L07-viewport-shadows",
-    "status": "accepted",
-    "at": "2026-12-31T13:27:08.043Z",
-    "source": "efa8eaed8591b0a0ddc112466441f245d119afa4",
-    "mode": "viewport-soft",
-    "coverageRun": 52970632092,
-    "edgeRun": 52971287243,
-    "worldRun": 52971385345,
-    "legacyFineSoftPixelDiff": {
-      "mean": 0,
-      "over8": 0,
-      "max": 0
+    "id": "AGR01-continuous-soil",
+    "status": "qualified-publishing",
+    "source": "74709432208df9548fc71d9d5f3a922f6daac6e6",
+    "at": "2026-12-31T13:52:30.559Z",
+    "run": 52976122441,
+    "proof": {
+      "target": 104850,
+      "sha": "4a92342d14358e06ca5e6e15c2d4cd4197b6f0f6f0dbaa155cde4e0be7d775f1"
     },
-    "pullback": {
-      "distance": 182.9273581460742,
-      "coverage": {
-        "vertices": 818,
-        "fullFraction": 1,
-        "partialFraction": 1,
-        "meanWeight": 1,
-        "minWeight": 1
-      },
-      "legacy": {
-        "vertices": 818,
-        "fullFraction": 0,
-        "partialFraction": 0.10024449877750612,
-        "meanWeight": 0.033240376250605615,
-        "minWeight": 0
-      }
+    "native": {
+      "sourceCells": 505,
+      "weighted": 501.50171090160626,
+      "represented": 433.02777777777777,
+      "ratio": 0.8634622143148322,
+      "components": 52,
+      "continuity": 617,
+      "isolated": 17,
+      "outside": 0,
+      "initialPixels": 265248,
+      "deltaPixels": 4320,
+      "deltaCells": 30,
+      "restore": "d88962a5c336359ed28b4850ab93c4719967e24b0884fa7a162426f4eebfb9b6"
     },
-    "edge": [
-      {
-        "label": "155-slow",
-        "oldReversals": 20953,
-        "newReversals": 17700,
-        "oldRate": 0.4858328695974773,
-        "newRate": 0.4643475523374784,
-        "oldLarge": 0.0001763657642448487,
-        "newLarge": 0.00019063813822998096,
-        "bodyRatio": 0.980264197901171
-      },
-      {
-        "label": "155-fast",
-        "oldReversals": 4765,
-        "newReversals": 4359,
-        "oldRate": 0.11668054263186248,
-        "newRate": 0.11749642847516105,
-        "oldLarge": 0.002623592992467749,
-        "newLarge": 0.0006125747079187371,
-        "bodyRatio": 0.9859545575574687
-      },
-      {
-        "label": "220-slow",
-        "oldReversals": 20689,
-        "newReversals": 16839,
-        "oldRate": 0.4484059038990875,
-        "newRate": 0.4362887345838947,
-        "oldLarge": 0.000135498456030751,
-        "newLarge": 0.00012569264671273615,
-        "bodyRatio": 0.9609118584407554
-      },
-      {
-        "label": "220-fast",
-        "oldReversals": 4514,
-        "newReversals": 3942,
-        "oldRate": 0.11428137421200536,
-        "newRate": 0.11984312771714346,
-        "oldLarge": 0.0008084002872739751,
-        "newLarge": 0.00034317211319726736,
-        "bodyRatio": 0.9688981919232017
-      }
-    ],
-    "worldProof": {
-      "target": 707505,
-      "sha": "3f20c5326464132df500a78d94176762af52331825ae36677712efc853c61448"
-    },
-    "paid": 72,
-    "published": "4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
-    "publisher": 52972392123,
-    "observer": 52972450224,
-    "verifiedFiles": 323,
-    "liveProof": {
-      "target": 76560,
-      "sha": "d8516f0232e3a3a0f3b42d5b06c883f916fcd72c9c513d254da2b05de53dee86"
-    },
-    "livePaid": 37,
-    "evidence": "evidence/L07-viewport-shadows.json",
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-viewport.html?v=4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
-    "handsetAcceptance": true,
-    "humanAcceptance": {
-      "at": "2026-12-31T13:33:24.869Z",
-      "quote": "Excellent work. We did it.",
-      "message": "Sentinel_3e0b1f6be894819192a76c5ad5e04e6c"
-    }
+    "published": "7ffe18c2e61a66799f3fcaf3dcb9a577090952d7",
+    "evidence": "evidence/AGR01-continuous-soil.json"
   },
   "priorConstruction": {
     "id": "L04",
@@ -381,6 +312,102 @@
     "knownIssue": "Pullback reveals edge flicker beyond center; keep fine variant."
   },
   "cultivationPlan": "CULTIVATION.md",
-  "cultivationSequence": 0,
-  "qualification": "Impact-directed targeted native + actual-world browser checks; broad suites only on shared contract/release gate or observed regressions. See CULTIVATION.md."
+  "cultivationSequence": 1,
+  "qualification": "Impact-directed targeted native + actual-world browser checks; broad suites only on shared contract/release gate or observed regressions. See CULTIVATION.md.",
+  "priorViewportShadow": {
+    "id": "L07-viewport-shadows",
+    "status": "accepted",
+    "at": "2026-12-31T13:27:08.043Z",
+    "source": "efa8eaed8591b0a0ddc112466441f245d119afa4",
+    "mode": "viewport-soft",
+    "coverageRun": 52970632092,
+    "edgeRun": 52971287243,
+    "worldRun": 52971385345,
+    "legacyFineSoftPixelDiff": {
+      "mean": 0,
+      "over8": 0,
+      "max": 0
+    },
+    "pullback": {
+      "distance": 182.9273581460742,
+      "coverage": {
+        "vertices": 818,
+        "fullFraction": 1,
+        "partialFraction": 1,
+        "meanWeight": 1,
+        "minWeight": 1
+      },
+      "legacy": {
+        "vertices": 818,
+        "fullFraction": 0,
+        "partialFraction": 0.10024449877750612,
+        "meanWeight": 0.033240376250605615,
+        "minWeight": 0
+      }
+    },
+    "edge": [
+      {
+        "label": "155-slow",
+        "oldReversals": 20953,
+        "newReversals": 17700,
+        "oldRate": 0.4858328695974773,
+        "newRate": 0.4643475523374784,
+        "oldLarge": 0.0001763657642448487,
+        "newLarge": 0.00019063813822998096,
+        "bodyRatio": 0.980264197901171
+      },
+      {
+        "label": "155-fast",
+        "oldReversals": 4765,
+        "newReversals": 4359,
+        "oldRate": 0.11668054263186248,
+        "newRate": 0.11749642847516105,
+        "oldLarge": 0.002623592992467749,
+        "newLarge": 0.0006125747079187371,
+        "bodyRatio": 0.9859545575574687
+      },
+      {
+        "label": "220-slow",
+        "oldReversals": 20689,
+        "newReversals": 16839,
+        "oldRate": 0.4484059038990875,
+        "newRate": 0.4362887345838947,
+        "oldLarge": 0.000135498456030751,
+        "newLarge": 0.00012569264671273615,
+        "bodyRatio": 0.9609118584407554
+      },
+      {
+        "label": "220-fast",
+        "oldReversals": 4514,
+        "newReversals": 3942,
+        "oldRate": 0.11428137421200536,
+        "newRate": 0.11984312771714346,
+        "oldLarge": 0.0008084002872739751,
+        "newLarge": 0.00034317211319726736,
+        "bodyRatio": 0.9688981919232017
+      }
+    ],
+    "worldProof": {
+      "target": 707505,
+      "sha": "3f20c5326464132df500a78d94176762af52331825ae36677712efc853c61448"
+    },
+    "paid": 72,
+    "published": "4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
+    "publisher": 52972392123,
+    "observer": 52972450224,
+    "verifiedFiles": 323,
+    "liveProof": {
+      "target": 76560,
+      "sha": "d8516f0232e3a3a0f3b42d5b06c883f916fcd72c9c513d254da2b05de53dee86"
+    },
+    "livePaid": 37,
+    "evidence": "evidence/L07-viewport-shadows.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-viewport.html?v=4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
+    "handsetAcceptance": true,
+    "humanAcceptance": {
+      "at": "2026-12-31T13:33:24.869Z",
+      "quote": "Excellent work. We did it.",
+      "message": "Sentinel_3e0b1f6be894819192a76c5ad5e04e6c"
+    }
+  }
 }
