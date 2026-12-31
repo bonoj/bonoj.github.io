@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "LND05",
-  "status": "qualified-await-live",
+  "status": "complete",
   "at": "2026-12-31T02:17:46.576Z",
   "source": "f760a6549cc8aafae65312b35ea435e1e23b5a11",
   "candidate": "cd7a9efc2b0e864b657cfad3fde8ea0c1b1f5d65",
@@ -5308,5 +5308,1125 @@
   "contract": "../SITE-WORK.md",
   "actualAdmissions": 0,
   "canonicalChanges": false,
-  "privateCompute": false
+  "privateCompute": false,
+  "live": {
+    "commit": "cd7a9efc2b0e864b657cfad3fde8ea0c1b1f5d65",
+    "publisher": 52885174972,
+    "observer": 52885172123,
+    "checkedAt": "2026-12-31T02:23:27.259Z",
+    "exactFiles": 135,
+    "attempt": 3,
+    "browser": {
+      "status": "passed",
+      "live": true,
+      "rows": [
+        {
+          "site": "actual",
+          "scenario": "observed",
+          "phase": "requested",
+          "workSpent": 0,
+          "distance": 0,
+          "installed": false,
+          "received": false,
+          "earth": {
+            "cut": 0,
+            "fill": 0,
+            "changedNodes": 0
+          },
+          "locality": {
+            "setupMs": 22,
+            "updates": 0,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0
+          },
+          "projection": {
+            "id": "actual:observed:crew-operator",
+            "visible": false,
+            "authority": "host-projection"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          }
+        },
+        {
+          "site": "actual",
+          "scenario": "storm",
+          "phase": "reserved",
+          "workSpent": 0,
+          "distance": 0,
+          "installed": false,
+          "received": false,
+          "earth": {
+            "cut": 0,
+            "fill": 0,
+            "changedNodes": 0
+          },
+          "locality": {
+            "setupMs": 22,
+            "updates": 1,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0
+          },
+          "projection": {
+            "id": "actual:storm:crew-operator",
+            "visible": true,
+            "authority": "host-projection",
+            "route": "actual:storm:staging:reduction:site:6951→site:14727:5:181/246:right",
+            "cycle": 0,
+            "motion": "idle",
+            "role": "artisan",
+            "root": [
+              212,
+              15.531156719244613,
+              118.95613799479489
+            ],
+            "heading": -1.570796326794897,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  212,
+                  15.51703492060188,
+                  118.83113799479489
+                ],
+                "expected": [
+                  212,
+                  15.51703492060188,
+                  118.83113799479489
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0,
+                "clearance": 0
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  212,
+                  15.545278517887347,
+                  119.08113799479489
+                ],
+                "expected": [
+                  212,
+                  15.545278517887347,
+                  119.08113799479489
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0,
+                "clearance": 0
+              }
+            },
+            "appearance": {
+              "role": "artisan",
+              "parts": [
+                "apron",
+                "sleeveBands",
+                "headWrap"
+              ],
+              "visibleParts": 6,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 9136713,
+                "pants": 5262148,
+                "belt": 7884083
+              },
+              "authoredCharacterMesh": false
+            },
+            "action": {
+              "kind": "look",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": 7.459777456735147e-17,
+                "pitch": 0.13620721557967483
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  211.95499999999998,
+                  16.3788166529163,
+                  118.68613799479489
+                ],
+                "right": [
+                  211.95499999999998,
+                  16.3788166529163,
+                  119.22613799479488
+                ]
+              },
+              "grips": null,
+              "gripError": null,
+              "toolPosition": null,
+              "worldTarget": null,
+              "toolError": null,
+              "reachError": null,
+              "crateCenter": null,
+              "visible": {
+                "crate": false,
+                "stand": false,
+                "tool": false
+              },
+              "lampFrame": [
+                211.94,
+                16.2388166529163,
+                119.22613799479488
+              ]
+            }
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          }
+        },
+        {
+          "site": "actual",
+          "scenario": "dry",
+          "phase": "working",
+          "workSpent": 16.504020997047224,
+          "distance": 4.170696032933364,
+          "installed": false,
+          "received": true,
+          "earth": {
+            "cut": 6.601608398818939,
+            "fill": 6.601608398818826,
+            "changedNodes": 3
+          },
+          "locality": {
+            "setupMs": 22,
+            "updates": 3,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 3,
+            "sourceIndices": [
+              11798,
+              11925,
+              12052
+            ],
+            "dirtyChunks": 4,
+            "totalChunks": 169,
+            "dirtyCells": 400,
+            "totalCells": 15376,
+            "chunkIds": [
+              114,
+              115,
+              127,
+              128
+            ],
+            "evaluatedVertices": 441,
+            "positionVertices": 8,
+            "normalVertices": 22,
+            "waterTrianglesReclipped": 28,
+            "waterPositionVertices": 0,
+            "waterNormalVertices": 0,
+            "waterTopologyChanged": false,
+            "boundsChanged": false,
+            "groundGeometryReused": true,
+            "waterGeometryReused": true,
+            "updateMs": 4.899999999994179,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 19.89999999999418
+          },
+          "projection": {
+            "id": "actual:dry:crew-operator",
+            "visible": true,
+            "authority": "host-projection",
+            "route": "actual:dry:staging:reduction:site:6951→site:14727:5:181/246:right",
+            "cycle": 1,
+            "motion": "idle",
+            "role": "artisan",
+            "root": [
+              211.03,
+              15.939891520818787,
+              122.13443228260012
+            ],
+            "heading": 0,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  210.905,
+                  15.944652903334934,
+                  122.13443228260012
+                ],
+                "expected": [
+                  210.905,
+                  15.944652903334934,
+                  122.13443228260012
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.000024226863684972955,
+                "clearance": 0.000024226863684972955
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  211.155,
+                  15.93517859551011,
+                  122.13443228260012
+                ],
+                "expected": [
+                  211.155,
+                  15.935178595510108,
+                  122.13443228260012
+                ],
+                "error": 1.7763568394002505e-15,
+                "maxPenetration": 0,
+                "centerGap": 0.000024230343779407804,
+                "clearance": 0.000024230343777631447
+              }
+            },
+            "appearance": {
+              "role": "artisan",
+              "parts": [
+                "apron",
+                "sleeveBands",
+                "headWrap"
+              ],
+              "visibleParts": 6,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 9136713,
+                "pants": 5262148,
+                "belt": 7884083
+              },
+              "authoredCharacterMesh": false
+            },
+            "action": {
+              "kind": "reach",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": -0.5816534825136145,
+                "pitch": 0.42
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  210.79,
+                  17.059891520818788,
+                  122.51443228260011
+                ],
+                "right": [
+                  211.29999999999998,
+                  16.790211924558633,
+                  122.17943228260012
+                ]
+              },
+              "grips": {
+                "left": [
+                  210.806,
+                  16.89489152081879,
+                  122.47443228260012
+                ],
+                "right": [
+                  211.254,
+                  16.89489152081879,
+                  122.47443228260012
+                ]
+              },
+              "gripError": null,
+              "toolPosition": null,
+              "worldTarget": [
+                210.79,
+                17.059891520818788,
+                122.51443228260011
+              ],
+              "toolError": null,
+              "reachError": 0,
+              "crateCenter": [
+                211.03,
+                16.85989152081879,
+                122.47443228260012
+              ],
+              "visible": {
+                "crate": true,
+                "stand": true,
+                "tool": false
+              },
+              "lampFrame": [
+                211.3,
+                16.65021192455863,
+                122.19443228260012
+              ]
+            }
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "941090a3"
+          }
+        },
+        {
+          "site": "actual",
+          "scenario": "interrupted",
+          "phase": "working",
+          "workSpent": 16.504020997047224,
+          "distance": 4.170696032933364,
+          "installed": false,
+          "received": true,
+          "earth": {
+            "cut": 6.601608398818939,
+            "fill": 6.601608398818826,
+            "changedNodes": 3
+          },
+          "locality": {
+            "setupMs": 22,
+            "updates": 7,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 3,
+            "sourceIndices": [
+              11798,
+              11925,
+              12052
+            ],
+            "dirtyChunks": 4,
+            "totalChunks": 169,
+            "dirtyCells": 400,
+            "totalCells": 15376,
+            "chunkIds": [
+              114,
+              115,
+              127,
+              128
+            ],
+            "evaluatedVertices": 441,
+            "positionVertices": 8,
+            "normalVertices": 22,
+            "waterTrianglesReclipped": 28,
+            "waterPositionVertices": 0,
+            "waterNormalVertices": 0,
+            "waterTopologyChanged": false,
+            "boundsChanged": false,
+            "groundGeometryReused": true,
+            "waterGeometryReused": true,
+            "updateMs": 5.699999999982538,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 31.699999999982538
+          },
+          "projection": {
+            "id": "actual:dry:crew-operator",
+            "visible": true,
+            "authority": "host-projection",
+            "route": "actual:dry:staging:reduction:site:6951→site:14727:5:181/246:right",
+            "cycle": 1,
+            "motion": "idle",
+            "role": "artisan",
+            "root": [
+              211.03,
+              15.939891520818787,
+              122.13443228260012
+            ],
+            "heading": 0,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  210.905,
+                  15.944652903334934,
+                  122.13443228260012
+                ],
+                "expected": [
+                  210.905,
+                  15.944652903334934,
+                  122.13443228260012
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.000024226863684972955,
+                "clearance": 0.000024226863684972955
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  211.155,
+                  15.93517859551011,
+                  122.13443228260012
+                ],
+                "expected": [
+                  211.155,
+                  15.935178595510108,
+                  122.13443228260012
+                ],
+                "error": 1.7763568394002505e-15,
+                "maxPenetration": 0,
+                "centerGap": 0.000024230343779407804,
+                "clearance": 0.000024230343777631447
+              }
+            },
+            "appearance": {
+              "role": "artisan",
+              "parts": [
+                "apron",
+                "sleeveBands",
+                "headWrap"
+              ],
+              "visibleParts": 6,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 9136713,
+                "pants": 5262148,
+                "belt": 7884083
+              },
+              "authoredCharacterMesh": false
+            },
+            "action": {
+              "kind": "reach",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": -0.5816534825136145,
+                "pitch": 0.42
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  210.79,
+                  17.059891520818788,
+                  122.51443228260011
+                ],
+                "right": [
+                  211.29999999999998,
+                  16.790211924558633,
+                  122.17943228260012
+                ]
+              },
+              "grips": {
+                "left": [
+                  210.806,
+                  16.89489152081879,
+                  122.47443228260012
+                ],
+                "right": [
+                  211.254,
+                  16.89489152081879,
+                  122.47443228260012
+                ]
+              },
+              "gripError": null,
+              "toolPosition": null,
+              "worldTarget": [
+                210.79,
+                17.059891520818788,
+                122.51443228260011
+              ],
+              "toolError": null,
+              "reachError": 0,
+              "crateCenter": [
+                211.03,
+                16.85989152081879,
+                122.47443228260012
+              ],
+              "visible": {
+                "crate": true,
+                "stand": true,
+                "tool": false
+              },
+              "lampFrame": [
+                211.3,
+                16.65021192455863,
+                122.19443228260012
+              ]
+            }
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "941090a3"
+          }
+        },
+        {
+          "site": "actual",
+          "scenario": "short-work",
+          "phase": "working",
+          "workSpent": 2,
+          "distance": 4.170696032933364,
+          "installed": false,
+          "received": true,
+          "earth": {
+            "cut": 1.4285714285714286,
+            "fill": 0,
+            "changedNodes": 1
+          },
+          "locality": {
+            "setupMs": 22,
+            "updates": 9,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 1,
+            "sourceIndices": [
+              12052
+            ],
+            "dirtyChunks": 2,
+            "totalChunks": 169,
+            "dirtyCells": 200,
+            "totalCells": 15376,
+            "chunkIds": [
+              127,
+              128
+            ],
+            "evaluatedVertices": 231,
+            "positionVertices": 4,
+            "normalVertices": 14,
+            "waterTrianglesReclipped": 16,
+            "waterPositionVertices": 0,
+            "waterNormalVertices": 0,
+            "waterTopologyChanged": false,
+            "boundsChanged": false,
+            "groundGeometryReused": true,
+            "waterGeometryReused": true,
+            "updateMs": 3.8999999999941792,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 29.199999999982538
+          },
+          "projection": {
+            "id": "actual:dry:crew-operator",
+            "visible": true,
+            "authority": "host-projection",
+            "route": "actual:dry:staging:reduction:site:6951→site:14727:5:181/246:right",
+            "cycle": 1,
+            "motion": "idle",
+            "role": "artisan",
+            "root": [
+              211.03,
+              15.939891520818787,
+              122.13443228260012
+            ],
+            "heading": 0,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  210.905,
+                  15.944652903334934,
+                  122.13443228260012
+                ],
+                "expected": [
+                  210.905,
+                  15.944652903334934,
+                  122.13443228260012
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.000024226863684972955,
+                "clearance": 0.000024226863684972955
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  211.155,
+                  15.93517859551011,
+                  122.13443228260012
+                ],
+                "expected": [
+                  211.155,
+                  15.935178595510108,
+                  122.13443228260012
+                ],
+                "error": 1.7763568394002505e-15,
+                "maxPenetration": 0,
+                "centerGap": 0.000024230343779407804,
+                "clearance": 0.000024230343777631447
+              }
+            },
+            "appearance": {
+              "role": "artisan",
+              "parts": [
+                "apron",
+                "sleeveBands",
+                "headWrap"
+              ],
+              "visibleParts": 6,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 9136713,
+                "pants": 5262148,
+                "belt": 7884083
+              },
+              "authoredCharacterMesh": false
+            },
+            "action": {
+              "kind": "reach",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": -0.5816534825136145,
+                "pitch": 0.42
+              },
+              "gripWeight": 0,
+              "beltWeight": 0,
+              "hand": {
+                "left": [
+                  210.79,
+                  17.059891520818788,
+                  122.51443228260011
+                ],
+                "right": [
+                  211.29999999999998,
+                  16.790211924558633,
+                  122.17943228260012
+                ]
+              },
+              "grips": {
+                "left": [
+                  210.806,
+                  16.89489152081879,
+                  122.47443228260012
+                ],
+                "right": [
+                  211.254,
+                  16.89489152081879,
+                  122.47443228260012
+                ]
+              },
+              "gripError": null,
+              "toolPosition": null,
+              "worldTarget": [
+                210.79,
+                17.059891520818788,
+                122.51443228260011
+              ],
+              "toolError": null,
+              "reachError": 0,
+              "crateCenter": [
+                211.03,
+                16.85989152081879,
+                122.47443228260012
+              ],
+              "visible": {
+                "crate": true,
+                "stand": true,
+                "tool": false
+              },
+              "lampFrame": [
+                211.3,
+                16.65021192455863,
+                122.19443228260012
+              ]
+            }
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "03dbc637"
+          }
+        },
+        {
+          "site": "actual",
+          "scenario": "low-transport",
+          "phase": "in transit",
+          "workSpent": 0,
+          "distance": 1.2512088098800092,
+          "installed": false,
+          "received": false,
+          "earth": {
+            "cut": 0,
+            "fill": 0,
+            "changedNodes": 0
+          },
+          "locality": {
+            "setupMs": 22,
+            "updates": 10,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0.10000000000582077
+          },
+          "projection": {
+            "id": "actual:dry:crew-operator",
+            "visible": true,
+            "authority": "host-projection",
+            "route": "actual:dry:staging:reduction:site:6951→site:14727:5:181/246:right",
+            "cycle": 0.3,
+            "motion": "gait",
+            "role": "artisan",
+            "root": [
+              212,
+              15.672807511250413,
+              120.19929997870828
+            ],
+            "heading": 0,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  211.875,
+                  15.802415581448765,
+                  120.16390205952221
+                ],
+                "expected": [
+                  211.875,
+                  15.802415581448765,
+                  120.16390205952221
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.12984873090721827,
+                "clearance": 0.000127070886199121
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  212.125,
+                  15.670668009205171,
+                  120.21586583717836
+                ],
+                "expected": [
+                  212.125,
+                  15.670668009205171,
+                  120.21586583717836
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00010176723344912375,
+                "clearance": 0.00010176723344912375
+              }
+            },
+            "appearance": {
+              "role": "artisan",
+              "parts": [
+                "apron",
+                "sleeveBands",
+                "headWrap"
+              ],
+              "visibleParts": 6,
+              "bodyMeshCount": 24,
+              "appearance": {
+                "coat": 9136713,
+                "pants": 5262148,
+                "belt": 7884083
+              },
+              "authoredCharacterMesh": false
+            },
+            "action": {
+              "kind": "haul",
+              "phase": 0.5,
+              "authority": "render-specimen",
+              "head": {
+                "yaw": 0,
+                "pitch": 0.42
+              },
+              "gripWeight": 1,
+              "beltWeight": 1,
+              "hand": {
+                "left": [
+                  211.77599999999998,
+                  16.853302381564998,
+                  120.58929997870828
+                ],
+                "right": [
+                  212.22400000000002,
+                  16.853302381564998,
+                  120.58929997870828
+                ]
+              },
+              "grips": {
+                "left": [
+                  211.776,
+                  16.853302381564998,
+                  120.58929997870828
+                ],
+                "right": [
+                  212.224,
+                  16.853302381564998,
+                  120.58929997870828
+                ]
+              },
+              "gripError": 2.842170943040401e-14,
+              "toolPosition": null,
+              "worldTarget": null,
+              "toolError": null,
+              "reachError": null,
+              "crateCenter": [
+                212,
+                16.818302381564997,
+                120.58929997870828
+              ],
+              "visible": {
+                "crate": true,
+                "stand": false,
+                "tool": false
+              },
+              "lampFrame": [
+                212.23,
+                16.493302381564995,
+                120.11929997870828
+              ]
+            }
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          }
+        },
+        {
+          "site": "control",
+          "scenario": "dry",
+          "phase": "commissioned",
+          "workSpent": 124.87276984203027,
+          "distance": 3.200000000000004,
+          "installed": true,
+          "received": true,
+          "earth": null,
+          "locality": {
+            "setupMs": 22,
+            "updates": 11,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0.10000000000582077
+          },
+          "projection": null,
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          }
+        },
+        {
+          "site": "control",
+          "scenario": "interrupted",
+          "phase": "commissioned",
+          "workSpent": 124.87276984203027,
+          "distance": 3.200000000000004,
+          "installed": true,
+          "received": true,
+          "earth": null,
+          "locality": {
+            "setupMs": 22,
+            "updates": 11,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0
+          },
+          "projection": null,
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          }
+        },
+        {
+          "site": "control",
+          "scenario": "short-stock",
+          "phase": "requested",
+          "workSpent": 0,
+          "distance": 0,
+          "installed": false,
+          "received": false,
+          "earth": null,
+          "locality": {
+            "setupMs": 22,
+            "updates": 11,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0
+          },
+          "projection": null,
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          }
+        },
+        {
+          "site": "control",
+          "scenario": "short-work",
+          "phase": "working",
+          "workSpent": 2,
+          "distance": 3.200000000000004,
+          "installed": false,
+          "received": true,
+          "earth": null,
+          "locality": {
+            "setupMs": 22,
+            "updates": 11,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0
+          },
+          "projection": null,
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          }
+        },
+        {
+          "site": "control",
+          "scenario": "no-permit",
+          "phase": "requested",
+          "workSpent": 0,
+          "distance": 0,
+          "installed": false,
+          "received": false,
+          "earth": null,
+          "locality": {
+            "setupMs": 22,
+            "updates": 11,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0
+          },
+          "projection": null,
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          }
+        }
+      ],
+      "errors": []
+    },
+    "frozen": "passed"
+  },
+  "next": "LND06"
 }
