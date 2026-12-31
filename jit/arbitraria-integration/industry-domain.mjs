@@ -57,7 +57,7 @@ export function createIndustryDomain(anchor,bridge,net,calendar,horizon,elev,{no
  'industry-allocate'(s,e,c){const v=s.industry;if(v.wakeAt===c.now)v.wakeAt=null;if(!daylight(c.now)){wake(s,c,nextDawn(c.now));return {rest:true};}let jobs=0;
  for(const k of ['local','inter','source']){const a=act(s,k),q=carrierConfig(k);if(a.lease||a.cargo.length||a.phase==='blocked'||!available(s,k)||(k==='inter'&&noTransfer))continue;
   if(k==='source'&&amount(s,'rawSource')===0&&!noHarvest&&v.harvestReservation&&!v.pendingHarvest&&v.harvested<16){const end=c.now+ticks(24);if(end<boundary(c.now)-ticks(40)){lease(s,k,'harvest',c.now,end);c.schedule(end,20,'industry-harvest-ready',{actor:k});jobs++;continue;}}
-  let n=Math.min(q.capacity,amount(s,q.from),q.buffer-amount(s,q.to));if(k==='inter')n=Math.min(n,61-v.sentRough);if(k==='local')n=n>=4?4:0;if(n<=0||(k==='inter'&&n<4&&61-v.sentRough>3))continue;
+  let n=Math.min(q.capacity,amount(s,q.from),q.buffer-amount(s,q.to));if(k==='inter')n=Math.min(n,61-v.sentRough);if(k==='local')n=n>=4?4:0;if(n<=0)continue;if(k==='inter'&&n<4){const threshold=v.machines.secondary.rackPaid<9?3:4;if(amount(s,'secondaryIn')+n<threshold&&61-v.sentRough>n)continue;}
   const trip=routeMap[k].outTicks+routeMap[k].backTicks+ticks(3);if(c.now+trip>horizon)continue;a.cargo=take(s,q.from,n);if(k==='inter')v.sentRough+=n;lease(s,k,'load',c.now,c.now+ticks(1.5));c.schedule(a.end,20,'industry-loaded',{actor:k});jobs++;}
  for(const k of ['primary','secondary'])machineStart(s,k,c);
  v.done=amount(s,'sized')===39&&v.harvested===16&&v.machines.primary.processed===56&&Object.values(v.actors).every(a=>!a.lease&&!a.cargo.length);return {jobs,rough:amount(s,'rough'),sized:amount(s,'sized'),done:v.done};},
