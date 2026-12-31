@@ -22,11 +22,13 @@ jobs:
       - run: node jit/arbitraria-land/tests/local-host-native.mjs
       - run: node jit/arbitraria-land/tests/earth-native.mjs
       - run: node jit/arbitraria-land/tests/hydrology-native.mjs
+      - run: node jit/arbitraria-land/tests/site-work-native.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0 pngjs@7.0.0
       - run: node jit/arbitraria-land/tests/local-surface-native.mjs
       - run: npx playwright install --with-deps chromium
       - run: node jit/arbitraria-land/tests/earth-browser.mjs
       - run: node jit/arbitraria-land/tests/hydrology-browser.mjs
+      - run: node jit/arbitraria-land/tests/site-work-browser.mjs
       - run: node jit/arbitraria-machinery/tests/world-admission-browser.mjs
       - run: node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
       - uses: actions/upload-artifact@v4
