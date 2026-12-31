@@ -20,6 +20,7 @@ jobs:
         with:
           node-version: '22.23.5'
       - run: node jit/arbitraria-land/tests/earth-native.mjs
+      - run: node jit/arbitraria-land/tests/earth-pareto.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
