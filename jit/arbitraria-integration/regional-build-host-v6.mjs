@@ -2,7 +2,7 @@
 // and live physical frame are supplied by the shared session; only the cargo
 // owner's generalCommand can reserve, deliver, or pay. Schema intentionally
 // distinguishes declared modeled bearing capacity from a measured fact.
-import {compileIntent,inspectCandidate,snapshotWithFrame,observedConditions,proposeEarthPreparation,fabricAtSite} from './construction-intent.mjs';
+import {compileIntent,inspectCandidate,snapshotWithFrame,observedConditions,proposeEarthPreparation,fabricAtSite} from './construction-intent-v6.mjs';
 import {frozenSnapshot} from '../arbitraria-machinery/world-admission.mjs';
 import {frameView} from './recovery.mjs';
 import {occupationParts} from './capsule/architecture/family-grammar.mjs';
