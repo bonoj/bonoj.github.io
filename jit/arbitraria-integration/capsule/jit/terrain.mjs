@@ -1,0 +1,4 @@
+export function elevation(seed,x,z){const phase=seed*.173;return (1-Math.exp(-z*z/65))*(2.6+2*Math.sin(x*.12+phase)+1.4*Math.cos(z*.19-phase));}
+export function grade(seed,a,b){let max=0,prev=elevation(seed,a.x,a.z);for(let i=1;i<=12;i++){let t=i/12,y=elevation(seed,a.x+(b.x-a.x)*t,a.z+(b.z-a.z)*t);max=Math.max(max,Math.abs(y-prev)/Math.max(.001,Math.hypot(b.x-a.x,b.z-a.z)/12));prev=y}return max}
+export function relief(seed,q,r){let ys=[elevation(seed,q.x,q.z)];for(let i=0;i<16;i++){let t=i*Math.PI/8;ys.push(elevation(seed,q.x+r*Math.cos(t),q.z+r*Math.sin(t)))}return Math.max(...ys)-Math.min(...ys)}
+export function foundation(seed,q,r){let low=Infinity,high=-Infinity;for(let i=0;i<=8;i++)for(let k=0;k<=8;k++){let x=(i/4-1)*r,z=(k/4-1)*r;if(Math.hypot(x,z)>r)continue;let y=elevation(seed,q.x+x,q.z+z);low=Math.min(low,y);high=Math.max(high,y)}return {low,high,deck:high+.15};}
