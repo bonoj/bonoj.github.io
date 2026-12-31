@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "LND06",
-  "status": "qualified-await-live",
+  "status": "complete",
   "at": "2026-12-31T02:42:09.831Z",
   "source": "83018dc55205518203797d74bd88f762fbce0f52",
   "candidate": "90e966ae9d3af83e91c593d44c0362277602b584",
@@ -15323,5 +15323,693 @@
   "contract": "../SITE-USE.md",
   "actualAdmissions": 0,
   "canonicalChanges": false,
-  "privateCompute": false
+  "privateCompute": false,
+  "live": {
+    "commit": "90e966ae9d3af83e91c593d44c0362277602b584",
+    "publisher": 52888284178,
+    "observer": 52888281144,
+    "checkedAt": "2026-12-31T02:48:05.193Z",
+    "exactFiles": 141,
+    "attempt": 4,
+    "browser": {
+      "status": "passed",
+      "live": true,
+      "rows": [
+        {
+          "scenario": "productive",
+          "admitted": true,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 6,
+            "residue": 3
+          },
+          "delivered": 3,
+          "transit": 0,
+          "source": 0,
+          "condition": {
+            "failed": false,
+            "wear": 14.43,
+            "repairs": [
+              {
+                "accepted": true,
+                "reason": "repair accepted",
+                "part": "paid-support:press:service-part:0",
+                "at": 15.5
+              },
+              {
+                "accepted": true,
+                "reason": "repair accepted",
+                "part": "paid-support:press:service-part:1",
+                "at": 32.75
+              }
+            ],
+            "serviceSpentJ": 12,
+            "parts": []
+          },
+          "native": {
+            "support": {
+              "level": 0.70954,
+              "parts": 135,
+              "footings": 34,
+              "beams": 49,
+              "area": 102.4104,
+              "footError": 5.551115123125783e-17,
+              "rampError": 0,
+              "shoeTopIntrusion": 0,
+              "shoeCount": 3,
+              "paid": true,
+              "stockMount": [
+                3.0300000000000002,
+                0.70954,
+                -3.58
+              ]
+            },
+            "machine": {
+              "base": [
+                0,
+                0.70954,
+                0
+              ],
+              "tip": [
+                3.477749089538318,
+                2.93954,
+                2.15
+              ],
+              "expectedTip": [
+                3.477749089538318,
+                2.93954,
+                2.15
+              ],
+              "toolError": 0,
+              "linkError": 2.0471501066083617e-15,
+              "feed": 0,
+              "product": 6,
+              "residue": 3
+            }
+          },
+          "metrics": {
+            "calls": 585,
+            "triangles": 17294,
+            "solveMs": 1.1000000000058208,
+            "planMs": 196
+          }
+        },
+        {
+          "scenario": "interrupted",
+          "admitted": true,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 6,
+            "residue": 3
+          },
+          "delivered": 3,
+          "transit": 0,
+          "source": 0,
+          "condition": {
+            "failed": false,
+            "wear": 10.530000000000003,
+            "repairs": [
+              {
+                "accepted": true,
+                "reason": "repair accepted",
+                "part": "paid-support:press:service-part:0",
+                "at": 25.5
+              },
+              {
+                "accepted": true,
+                "reason": "repair accepted",
+                "part": "paid-support:press:service-part:1",
+                "at": 42.75
+              }
+            ],
+            "serviceSpentJ": 12,
+            "parts": []
+          },
+          "native": {
+            "support": {
+              "level": 0.70954,
+              "parts": 135,
+              "footings": 34,
+              "beams": 49,
+              "area": 102.4104,
+              "footError": 5.551115123125783e-17,
+              "rampError": 0,
+              "shoeTopIntrusion": 0,
+              "shoeCount": 3,
+              "paid": true,
+              "stockMount": [
+                3.0300000000000002,
+                0.70954,
+                -3.58
+              ]
+            },
+            "machine": {
+              "base": [
+                0,
+                0.70954,
+                0
+              ],
+              "tip": [
+                3.4777490895383147,
+                2.93954,
+                2.15
+              ],
+              "expectedTip": [
+                3.4777490895383147,
+                2.93954,
+                2.15
+              ],
+              "toolError": 0,
+              "linkError": 1.6165091241761062e-15,
+              "feed": 0,
+              "product": 6,
+              "residue": 3
+            }
+          },
+          "metrics": {
+            "calls": 585,
+            "triangles": 17294,
+            "solveMs": 1.1999999999825377,
+            "planMs": 105.40000000002328
+          }
+        },
+        {
+          "scenario": "actual",
+          "admitted": false,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "delivered": 0,
+          "transit": 0,
+          "source": 12,
+          "condition": null,
+          "native": null,
+          "metrics": {
+            "calls": 0,
+            "triangles": 0,
+            "solveMs": 0,
+            "planMs": 0
+          }
+        },
+        {
+          "scenario": "unpaid",
+          "admitted": false,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "delivered": 0,
+          "transit": 0,
+          "source": 12,
+          "condition": null,
+          "native": null,
+          "metrics": {
+            "calls": 1,
+            "triangles": 2,
+            "solveMs": 0,
+            "planMs": 0
+          }
+        },
+        {
+          "scenario": "wet-route",
+          "admitted": true,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "delivered": 0,
+          "transit": 0,
+          "source": 12,
+          "condition": {
+            "failed": false,
+            "wear": 0,
+            "repairs": [],
+            "serviceSpentJ": 0,
+            "parts": [
+              "paid-support:press:service-part:0",
+              "paid-support:press:service-part:1"
+            ]
+          },
+          "native": {
+            "support": {
+              "level": 0.70954,
+              "parts": 135,
+              "footings": 34,
+              "beams": 49,
+              "area": 102.4104,
+              "footError": 5.551115123125783e-17,
+              "rampError": 0,
+              "shoeTopIntrusion": 0,
+              "shoeCount": 3,
+              "paid": true,
+              "stockMount": [
+                3.0300000000000002,
+                0.70954,
+                -3.58
+              ]
+            },
+            "machine": {
+              "base": [
+                0,
+                0.70954,
+                0
+              ],
+              "tip": [
+                4.045242073207684,
+                2.93954,
+                2.15
+              ],
+              "expectedTip": [
+                4.045242073207684,
+                2.93954,
+                2.15
+              ],
+              "toolError": 0,
+              "linkError": 4.965068306494546e-16,
+              "feed": 0,
+              "product": 0,
+              "residue": 0
+            }
+          },
+          "metrics": {
+            "calls": 567,
+            "triangles": 17186,
+            "solveMs": 0.40000000002328306,
+            "planMs": 3.5
+          }
+        },
+        {
+          "scenario": "no-permit",
+          "admitted": true,
+          "counts": {
+            "feed": 12,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "delivered": 0,
+          "transit": 0,
+          "source": 0,
+          "condition": {
+            "failed": false,
+            "wear": 24.513304257698604,
+            "repairs": [],
+            "serviceSpentJ": 0,
+            "parts": [
+              "paid-support:press:service-part:0",
+              "paid-support:press:service-part:1"
+            ]
+          },
+          "native": {
+            "support": {
+              "level": 0.70954,
+              "parts": 135,
+              "footings": 34,
+              "beams": 49,
+              "area": 102.4104,
+              "footError": 5.551115123125783e-17,
+              "rampError": 0,
+              "shoeTopIntrusion": 0,
+              "shoeCount": 3,
+              "paid": true,
+              "stockMount": [
+                3.0300000000000002,
+                0.70954,
+                -3.58
+              ]
+            },
+            "machine": {
+              "base": [
+                0,
+                0.70954,
+                0
+              ],
+              "tip": [
+                3.8965277067125834,
+                2.93954,
+                2.15
+              ],
+              "expectedTip": [
+                3.8965277067125834,
+                2.93954,
+                2.15
+              ],
+              "toolError": 0,
+              "linkError": 2.0471501066083613e-15,
+              "feed": 12,
+              "product": 0,
+              "residue": 0
+            }
+          },
+          "metrics": {
+            "calls": 591,
+            "triangles": 17330,
+            "solveMs": 6.7999999999883585,
+            "planMs": 589.8999999999942
+          }
+        },
+        {
+          "scenario": "no-feed",
+          "admitted": true,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "delivered": 0,
+          "transit": 0,
+          "source": 0,
+          "condition": {
+            "failed": false,
+            "wear": 0,
+            "repairs": [],
+            "serviceSpentJ": 0,
+            "parts": [
+              "paid-support:press:service-part:0",
+              "paid-support:press:service-part:1"
+            ]
+          },
+          "native": {
+            "support": {
+              "level": 0.70954,
+              "parts": 135,
+              "footings": 34,
+              "beams": 49,
+              "area": 102.4104,
+              "footError": 5.551115123125783e-17,
+              "rampError": 0,
+              "shoeTopIntrusion": 0,
+              "shoeCount": 3,
+              "paid": true,
+              "stockMount": [
+                3.0300000000000002,
+                0.70954,
+                -3.58
+              ]
+            },
+            "machine": {
+              "base": [
+                0,
+                0.70954,
+                0
+              ],
+              "tip": [
+                4.045242073207684,
+                2.93954,
+                2.15
+              ],
+              "expectedTip": [
+                4.045242073207684,
+                2.93954,
+                2.15
+              ],
+              "toolError": 0,
+              "linkError": 4.965068306494546e-16,
+              "feed": 0,
+              "product": 0,
+              "residue": 0
+            }
+          },
+          "metrics": {
+            "calls": 567,
+            "triangles": 17186,
+            "solveMs": 0.20000000001164153,
+            "planMs": 10.299999999988358
+          }
+        },
+        {
+          "scenario": "low-transport",
+          "admitted": true,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "delivered": 0,
+          "transit": 12,
+          "source": 0,
+          "condition": {
+            "failed": false,
+            "wear": 0,
+            "repairs": [],
+            "serviceSpentJ": 0,
+            "parts": [
+              "paid-support:press:service-part:0",
+              "paid-support:press:service-part:1"
+            ]
+          },
+          "native": {
+            "support": {
+              "level": 0.70954,
+              "parts": 135,
+              "footings": 34,
+              "beams": 49,
+              "area": 102.4104,
+              "footError": 5.551115123125783e-17,
+              "rampError": 0,
+              "shoeTopIntrusion": 0,
+              "shoeCount": 3,
+              "paid": true,
+              "stockMount": [
+                3.0300000000000002,
+                0.70954,
+                -3.58
+              ]
+            },
+            "machine": {
+              "base": [
+                0,
+                0.70954,
+                0
+              ],
+              "tip": [
+                4.045242073207684,
+                2.93954,
+                2.15
+              ],
+              "expectedTip": [
+                4.045242073207684,
+                2.93954,
+                2.15
+              ],
+              "toolError": 0,
+              "linkError": 4.965068306494546e-16,
+              "feed": 0,
+              "product": 0,
+              "residue": 0
+            }
+          },
+          "metrics": {
+            "calls": 567,
+            "triangles": 17186,
+            "solveMs": 0.29999999998835847,
+            "planMs": 9.200000000011642
+          }
+        },
+        {
+          "scenario": "no-repair",
+          "admitted": true,
+          "counts": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "delivered": 3,
+          "transit": 0,
+          "source": 0,
+          "condition": {
+            "failed": true,
+            "wear": 40,
+            "repairs": [
+              {
+                "accepted": false,
+                "reason": "permission denied",
+                "part": null,
+                "at": 15.5
+              }
+            ],
+            "serviceSpentJ": 0,
+            "parts": [
+              "paid-support:press:service-part:0",
+              "paid-support:press:service-part:1"
+            ]
+          },
+          "native": {
+            "support": {
+              "level": 0.70954,
+              "parts": 135,
+              "footings": 34,
+              "beams": 49,
+              "area": 102.4104,
+              "footError": 5.551115123125783e-17,
+              "rampError": 0,
+              "shoeTopIntrusion": 0,
+              "shoeCount": 3,
+              "paid": true,
+              "stockMount": [
+                3.0300000000000002,
+                0.70954,
+                -3.58
+              ]
+            },
+            "machine": {
+              "base": [
+                0,
+                0.70954,
+                0
+              ],
+              "tip": [
+                3.7451733634118423,
+                2.93954,
+                2.15
+              ],
+              "expectedTip": [
+                3.7451733634118423,
+                2.93954,
+                2.15
+              ],
+              "toolError": 0,
+              "linkError": 2.220446049250313e-16,
+              "feed": 4,
+              "product": 0,
+              "residue": 1
+            }
+          },
+          "metrics": {
+            "calls": 579,
+            "triangles": 17258,
+            "solveMs": 0.8000000000465661,
+            "planMs": 129.60000000000582
+          }
+        },
+        {
+          "scenario": "low-power",
+          "admitted": true,
+          "counts": {
+            "feed": 4,
+            "workface": 4,
+            "product": 0,
+            "residue": 1
+          },
+          "delivered": 3,
+          "transit": 0,
+          "source": 0,
+          "condition": {
+            "failed": false,
+            "wear": 38.57859620049658,
+            "repairs": [],
+            "serviceSpentJ": 0,
+            "parts": [
+              "paid-support:press:service-part:0",
+              "paid-support:press:service-part:1"
+            ]
+          },
+          "native": {
+            "support": {
+              "level": 0.70954,
+              "parts": 135,
+              "footings": 34,
+              "beams": 49,
+              "area": 102.4104,
+              "footError": 5.551115123125783e-17,
+              "rampError": 0,
+              "shoeTopIntrusion": 0,
+              "shoeCount": 3,
+              "paid": true,
+              "stockMount": [
+                3.0300000000000002,
+                0.70954,
+                -3.58
+              ]
+            },
+            "machine": {
+              "base": [
+                0,
+                0.70954,
+                0
+              ],
+              "tip": [
+                3.7249994258464185,
+                2.93954,
+                2.15
+              ],
+              "expectedTip": [
+                3.7249994258464185,
+                2.93954,
+                2.15
+              ],
+              "toolError": 0,
+              "linkError": 4.965068306494546e-16,
+              "feed": 4,
+              "product": 0,
+              "residue": 1
+            }
+          },
+          "metrics": {
+            "calls": 579,
+            "triangles": 17258,
+            "solveMs": 0.6000000000349246,
+            "planMs": 86.5
+          }
+        },
+        {
+          "scenario": "occupied",
+          "admitted": false,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "delivered": 0,
+          "transit": 0,
+          "source": 12,
+          "condition": null,
+          "native": null,
+          "metrics": {
+            "calls": 1,
+            "triangles": 2,
+            "solveMs": 0,
+            "planMs": 0.1000000000349246
+          }
+        },
+        {
+          "scenario": "stale",
+          "admitted": false,
+          "counts": {
+            "feed": 0,
+            "workface": 0,
+            "product": 0,
+            "residue": 0
+          },
+          "delivered": 0,
+          "transit": 0,
+          "source": 12,
+          "condition": null,
+          "native": null,
+          "metrics": {
+            "calls": 1,
+            "triangles": 2,
+            "solveMs": 0,
+            "planMs": 0.09999999997671694
+          }
+        }
+      ],
+      "errors": []
+    },
+    "frozen": "passed"
+  },
+  "next": "LND07"
 }
