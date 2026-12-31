@@ -1,0 +1,4237 @@
+{
+  "schema": 1,
+  "id": "AGR06A-field-ecology-and-fallow",
+  "status": "complete",
+  "at": "2026-12-31T17:59:02.018Z",
+  "source": "5b5ef6f44bc89f1a0e6d97cbca3292b9334f6097",
+  "nativeRun": 53011301097,
+  "browserRun": 53011796038,
+  "longRun": 53011855553,
+  "published": "2df058bb5efcb0db2c02b20aedaba0c527119842",
+  "evidence": "evidence/AGR06A-field-soil-ecology.json",
+  "live": {
+    "publisher": 53012564778,
+    "observer": 53012582526,
+    "bytes": {
+      "commit": "2df058bb5efcb0db2c02b20aedaba0c527119842",
+      "count": 15,
+      "attempt": 2
+    },
+    "boot": {
+      "day": 87,
+      "time": 24013,
+      "choice": "off",
+      "activeTools": 7,
+      "workforce": {
+        "released": [],
+        "admissions": [],
+        "visible": [
+          "site:11300:slot:022",
+          "site:11300:slot:024",
+          "site:11300:slot:025",
+          "site:11300:slot:016",
+          "site:11300:slot:017",
+          "site:11300:slot:021",
+          "site:11300:slot:023",
+          "site:11300:slot:018",
+          "site:11300:slot:019",
+          "site:11300:slot:020",
+          "site:11300:slot:026",
+          "site:11300:slot:027",
+          "site:11300:slot:001",
+          "site:11300:slot:002",
+          "site:11300:slot:003",
+          "site:11300:slot:004",
+          "site:11300:slot:005",
+          "site:11300:slot:006",
+          "site:11300:slot:007",
+          "site:11300:slot:008",
+          "site:11300:slot:009",
+          "site:11300:slot:010",
+          "site:11300:slot:011",
+          "site:11300:slot:012",
+          "site:11300:slot:013",
+          "site:11300:slot:014",
+          "site:11300:slot:015"
+        ]
+      },
+      "crops": {
+        "updates": 1,
+        "day": 87,
+        "sourceTick": 189,
+        "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+        "planDigest": "ff765c7ea5299c40c7b22d858acde1ee2eb452e6941ab42ce965a4db6adb1815",
+        "sourceCells": 509,
+        "representedCells": 509,
+        "weightedCells": 505.3857518462175,
+        "instances": 10153,
+        "types": {
+          "cereal": 4686,
+          "broadleaf": 5467
+        },
+        "batches": 148,
+        "rebuilt": 148,
+        "reused": 0,
+        "removed": 0,
+        "shared": 0,
+        "stable": 0,
+        "triangles": 1263658,
+        "rejected": {
+          "edge": 6693,
+          "boundary": 340,
+          "water": 10,
+          "route": 619,
+          "structure": 0
+        },
+        "routeSegments": 941,
+        "structures": 274,
+        "grammar": {
+          "cereal": {
+            "type": "cereal",
+            "stems": 3,
+            "leaves": 6,
+            "heads": 3,
+            "triangles": 132,
+            "form": "tillering cereal with culms, blades and grain heads"
+          },
+          "broadleaf": {
+            "type": "broadleaf",
+            "stems": 1,
+            "leaves": 11,
+            "heads": 0,
+            "triangles": 118,
+            "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+          }
+        },
+        "seconds": 0.07329999999998836,
+        "authority": "generic native food; morphology representatives only",
+        "foodCredit": 0,
+        "physicalCollision": false,
+        "temporalGrowth": true,
+        "lifecycleScope": "local operational crop owner; remote standing representatives unchanged"
+      },
+      "life": {
+        "site": "site:11300",
+        "day": 87,
+        "revision": 15,
+        "time": 24036,
+        "counts": {
+          "growing": 0,
+          "mature": 56,
+          "residue": 15,
+          "unplanted": 0,
+          "wet": 0,
+          "plantable": 15,
+          "seedBlocked": 0
+        },
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 979363.8309859155,
+          "meanMoisture": 3834.239436619718,
+          "meanSuitability": 993.0985915492957,
+          "uptake": 0,
+          "returned": 0,
+          "exported": 0,
+          "held": 0,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "balance": {
+          "stock": 21406,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 5106,
+          "lost": 0,
+          "propagated": 0,
+          "residual": 0
+        },
+        "harvests": 15,
+        "established": 0,
+        "maturations": 0,
+        "seedIssued": 15,
+        "seedUsed": 0,
+        "seedAvailable": 15,
+        "seedSurplus": 0,
+        "seedInTransit": 0,
+        "seedTransfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "careJobs": 0,
+        "losses": 0,
+        "available": 21406,
+        "policy": "generic productive-area rate; one retained reproductive entitlement per harvest; a declared seed harvest invests one third of mature productive quanta for one additional same-form entitlement; actual bounded custody transport and planting work; no calibrated seed mass or species",
+        "scope": "operational farm site; remote sites aggregate"
+      },
+      "projection": {
+        "day": 87,
+        "time": 24051,
+        "revision": 15,
+        "localCells": 71,
+        "visualLocal": 854,
+        "stageInstances": {
+          "growing": 0,
+          "mature": 708,
+          "residue": 146,
+          "unplanted": 0
+        },
+        "activeHarvests": 3,
+        "changedInstances": 34,
+        "changedBatches": 2,
+        "minimumGrowingDevelopment": null,
+        "maximumGrowingDevelopment": null,
+        "available": 21406,
+        "standing": 21406,
+        "transferred": 5106,
+        "seconds": 0.00029999999998835846,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "errors": []
+    }
+  },
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-ecology.html?v=2df058bb5efcb0db2c02b20aedaba0c527119842",
+  "knownIssue": "Dimensionless soil response policy, no calibrated agronomy. Seedless fallow stops cropping but natural growth still competes; no automatic fertility reset. Deliberate rotation and conserved nutrient return now next; soil disturbance remains next after that.",
+  "scope": "Actual original ecological nutrient/detritus/water diagnostic and crop owner, finite exact nutrient movement, field legibility, affected native/browser/long horizon only.",
+  "runtime": [
+    {
+      "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+      "blob": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+    },
+    {
+      "path": "jit/arbitraria-integration/cultivation-work-v3.mjs",
+      "blob": "f537be31378918049f8b3e06d580add470ae0a58"
+    },
+    {
+      "path": "jit/arbitraria-integration/seed-expansion-v2.mjs",
+      "blob": "ef712eb6b30dd20a48969068b31b30f99b856fd3"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-planner-v10.mjs",
+      "blob": "66cc9a4d816a6f40956594faa4dd0c8120956bbd"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-domain-v10.mjs",
+      "blob": "78e3cb51c3a4cb14e6b54ab8b21803b4bac8b4d7"
+    },
+    {
+      "path": "jit/arbitraria-integration/daily-owner-v11.mjs",
+      "blob": "8ba28821009c611ee027f307c96be174dd38f045"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-world-v11.mjs",
+      "blob": "a63aad032e9f371817ec7df7d90f029c8687088e"
+    },
+    {
+      "path": "jit/arbitraria-integration/reserve-policy-v5.mjs",
+      "blob": "6fb220f14539e4bb9a60b07ca0612b5abe656564"
+    },
+    {
+      "path": "jit/arbitraria-integration/construction-worker-v7.mjs",
+      "blob": "39b2ce34b4e0cb2efb0738baa88decb93d423498"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v2.mjs",
+      "blob": "f96f2f49c22745c9c598a748c4a44f105c047135"
+    },
+    {
+      "path": "jit/arbitraria-integration/crop-projection-v4.mjs",
+      "blob": "5fad634f2e04f541264461875b9ae219f3bacfa2"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v17.mjs",
+      "blob": "8e66f076328f8aac9aff4a653803c606491edf9e"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v20.mjs",
+      "blob": "a43f89a5b139d485bccf417cee861858fa736d27"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-ecology.html",
+      "blob": "1b417b901588dd419a70db4f1f6d35b78e2286c5"
+    }
+  ],
+  "native": {
+    "trace": [
+      {
+        "day": 88,
+        "population": 27,
+        "food": 51,
+        "paid": 37,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 962530.0563380282,
+          "meanMoisture": 3450.774647887324,
+          "meanSuitability": 992.6760563380282,
+          "uptake": 1155612,
+          "returned": 706,
+          "exported": 0,
+          "held": 1154906,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 87,
+          "uptakeUnits": 1155612,
+          "returnedUnits": 0,
+          "exportedUnits": 0,
+          "held": 1155612,
+          "eventCount": 70,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 1155612,
+          "returnedUnits": 0,
+          "exportedUnits": 0,
+          "held": 1155612
+        },
+        "ecologyResidual": 7.639755494892597e-11,
+        "cropBalance": {
+          "stock": 120,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 26336,
+          "lost": 56,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "4d486d4229bfaf80f288a016b5342529efa21c05f02229a5868c86cbb6daa40d"
+      },
+      {
+        "day": 89,
+        "population": 27,
+        "food": 34,
+        "paid": 37,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 927103.4225352113,
+          "meanMoisture": 3105.676056338028,
+          "meanSuitability": 992.1971830985915,
+          "uptake": 3633738,
+          "returned": 197508,
+          "exported": 772149,
+          "held": 2664081,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 88,
+          "uptakeUnits": 3633738,
+          "returnedUnits": 193730,
+          "exportedUnits": 772149,
+          "held": 2667859,
+          "eventCount": 148,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 3633738,
+          "returnedUnits": 193730,
+          "exportedUnits": 772149,
+          "held": 2667859
+        },
+        "ecologyResidual": 2.1464074961841106e-10,
+        "cropBalance": {
+          "stock": 5000,
+          "initial": 26512,
+          "grown": 14642,
+          "harvested": 36093,
+          "lost": 61,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "65d04a348ad1c7ce1b002f5a003d01dec5b09e59a690e9fa365751e008ef15ce"
+      },
+      {
+        "day": 90,
+        "population": 27,
+        "food": 39,
+        "paid": 37,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 900566.9718309859,
+          "meanMoisture": 2795.1408450704225,
+          "meanSuitability": 991.6901408450705,
+          "uptake": 5485176,
+          "returned": 868736,
+          "exported": 3454586,
+          "held": 1161854,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 89,
+          "uptakeUnits": 5485176,
+          "returnedUnits": 868087,
+          "exportedUnits": 3454586,
+          "held": 1162503,
+          "eventCount": 217,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 5485176,
+          "returnedUnits": 868087,
+          "exportedUnits": 3454586,
+          "held": 1162503
+        },
+        "ecologyResidual": 1.6370904631912708e-10,
+        "cropBalance": {
+          "stock": 1665,
+          "initial": 26512,
+          "grown": 44805,
+          "harvested": 69591,
+          "lost": 61,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "62b57fcbf3d890673840458315f15b6f3abb4f8786f147c29d016a76113aa85b"
+      },
+      {
+        "day": 91,
+        "population": 27,
+        "food": 23,
+        "paid": 43,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 866433.3802816902,
+          "meanMoisture": 2515.5915492957747,
+          "meanSuitability": 991.0704225352113,
+          "uptake": 7878829,
+          "returned": 1034734,
+          "exported": 4109925,
+          "held": 2734170,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 90,
+          "uptakeUnits": 7878829,
+          "returnedUnits": 1032561,
+          "exportedUnits": 4109925,
+          "held": 2736343,
+          "eventCount": 139,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 7878829,
+          "returnedUnits": 1032561,
+          "exportedUnits": 4109925,
+          "held": 2736343
+        },
+        "ecologyResidual": -9.094947017729282e-11,
+        "cropBalance": {
+          "stock": 3546,
+          "initial": 26512,
+          "grown": 54874,
+          "harvested": 77772,
+          "lost": 68,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "254475bc8baf824a4d5471e0977b8364d55f06fb0109c021b21af432f98960a3"
+      },
+      {
+        "day": 92,
+        "population": 27,
+        "food": 13,
+        "paid": 59,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 841033.4225352113,
+          "meanMoisture": 2264.042253521127,
+          "meanSuitability": 990.2676056338029,
+          "uptake": 9656992,
+          "returned": 1728286,
+          "exported": 6880111,
+          "held": 1048595,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 91,
+          "uptakeUnits": 9656992,
+          "returnedUnits": 1727251,
+          "exportedUnits": 6880111,
+          "held": 1049630,
+          "eventCount": 223,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 9656992,
+          "returnedUnits": 1727251,
+          "exportedUnits": 6880111,
+          "held": 1049630
+        },
+        "ecologyResidual": -4.3655745685100555e-11,
+        "cropBalance": {
+          "stock": 1185,
+          "initial": 26512,
+          "grown": 87111,
+          "harvested": 112368,
+          "lost": 70,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "d44cd076e7bb37ef8ecc91c6feee58c0312cb3f84f4d1731a4c8ceb8d5695b44"
+      },
+      {
+        "day": 93,
+        "population": 27,
+        "food": 12,
+        "paid": 65,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 807533.9295774648,
+          "meanMoisture": 2037.6760563380283,
+          "meanSuitability": 989.3802816901408,
+          "uptake": 12012992,
+          "returned": 1867458,
+          "exported": 7426224,
+          "held": 2719310,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 92,
+          "uptakeUnits": 12012992,
+          "returnedUnits": 1864805,
+          "exportedUnits": 7426224,
+          "held": 2721963,
+          "eventCount": 134,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 12012992,
+          "returnedUnits": 1864805,
+          "exportedUnits": 7426224,
+          "held": 2721963
+        },
+        "ecologyResidual": -2.000888343900442e-10,
+        "cropBalance": {
+          "stock": 2147,
+          "initial": 26512,
+          "grown": 94892,
+          "harvested": 119182,
+          "lost": 75,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "30350ba720991e7d951b78266e1cd11633d1e873635ccbed18586639da1cd6bc"
+      },
+      {
+        "day": 94,
+        "population": 27,
+        "food": 15,
+        "paid": 66,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 784284.9154929577,
+          "meanMoisture": 1833.8028169014085,
+          "meanSuitability": 988.3098591549295,
+          "uptake": 13645100,
+          "returned": 2524939,
+          "exported": 10051543,
+          "held": 1068618,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 93,
+          "uptakeUnits": 13645100,
+          "returnedUnits": 2523756,
+          "exportedUnits": 10051543,
+          "held": 1069801,
+          "eventCount": 219,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 13645100,
+          "returnedUnits": 2523756,
+          "exportedUnits": 10051543,
+          "held": 1069801
+        },
+        "ecologyResidual": -7.275957614183426e-11,
+        "cropBalance": {
+          "stock": 965,
+          "initial": 26512,
+          "grown": 126496,
+          "harvested": 151965,
+          "lost": 78,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "65b54d4c338e483f0689e693e3833adb515e116b1908f749bd5b86ac1e639768"
+      },
+      {
+        "day": 95,
+        "population": 27,
+        "food": 4,
+        "paid": 69,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 749699.323943662,
+          "meanMoisture": 2080.2676056338028,
+          "meanSuitability": 991.2676056338029,
+          "uptake": 16071017,
+          "returned": 2688146,
+          "exported": 10696692,
+          "held": 2686179,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 94,
+          "uptakeUnits": 16071017,
+          "returnedUnits": 2686219,
+          "exportedUnits": 10696692,
+          "held": 2688106,
+          "eventCount": 155,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 16071017,
+          "returnedUnits": 2686219,
+          "exportedUnits": 10696692,
+          "held": 2688106
+        },
+        "ecologyResidual": -1.4551915228366852e-11,
+        "cropBalance": {
+          "stock": 1514,
+          "initial": 26512,
+          "grown": 135103,
+          "harvested": 160020,
+          "lost": 81,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "802ac57ef5760cc9ec54935a54be58cd0d4f8233825eaced26c0c1ef3781c1cd"
+      },
+      {
+        "day": 96,
+        "population": 27,
+        "food": 0,
+        "paid": 72,
+        "plots": 72,
+        "fieldSoil": {
+          "fallow": 1,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 726769.5972222222,
+          "meanMoisture": 2775.6666666666665,
+          "meanSuitability": 993.875,
+          "uptake": 17910346,
+          "returned": 3400981,
+          "exported": 13545195,
+          "held": 964170,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 95,
+          "uptakeUnits": 17910346,
+          "returnedUnits": 3400236,
+          "exportedUnits": 13545195,
+          "held": 964915,
+          "eventCount": 234,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 17910346,
+          "returnedUnits": 3400236,
+          "exportedUnits": 13545195,
+          "held": 964915
+        },
+        "ecologyResidual": -2.546585164964199e-11,
+        "cropBalance": {
+          "stock": 328,
+          "initial": 26512,
+          "grown": 169490,
+          "harvested": 195592,
+          "lost": 82,
+          "propagated": 0,
+          "residual": 0
+        },
+        "seedTransfers": 0,
+        "halt": null,
+        "sha": "3482f286bb559db3e0773ff9f30fb7ada129bd7bb37b1e42f1094fc833da6eba"
+      },
+      {
+        "day": 97,
+        "population": 24,
+        "food": 0,
+        "paid": 72,
+        "plots": 75,
+        "fieldSoil": {
+          "fallow": 4,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 703380.48,
+          "meanMoisture": 3853.9066666666668,
+          "meanSuitability": 994.5733333333334,
+          "uptake": 20353067,
+          "returned": 3560046,
+          "exported": 14130030,
+          "held": 2662991,
+          "fallowMaxDays": 0.7068333333333333,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 96,
+          "uptakeUnits": 20353067,
+          "returnedUnits": 3547180,
+          "exportedUnits": 14130030,
+          "held": 2675857,
+          "eventCount": 121,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 20353067,
+          "returnedUnits": 3547180,
+          "exportedUnits": 14130030,
+          "held": 2675857
+        },
+        "ecologyResidual": -1.3460521586239338e-10,
+        "cropBalance": {
+          "stock": 1393,
+          "initial": 26512,
+          "grown": 177855,
+          "harvested": 202512,
+          "lost": 83,
+          "propagated": 379,
+          "residual": 0
+        },
+        "seedTransfers": 1,
+        "halt": null,
+        "sha": "4ae0442da593fb36a956741819f8664981c8adc7503224b7a87d54da0d65dc1c"
+      },
+      {
+        "day": 98,
+        "population": 24,
+        "food": 9,
+        "paid": 72,
+        "plots": 78,
+        "fieldSoil": {
+          "fallow": 4,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 688377.7435897436,
+          "meanMoisture": 5221.74358974359,
+          "meanSuitability": 995.0512820512821,
+          "uptake": 22291456,
+          "returned": 4231850,
+          "exported": 16800143,
+          "held": 1259463,
+          "fallowMaxDays": 1.7068333333333334,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 97,
+          "uptakeUnits": 22291456,
+          "returnedUnits": 4227544,
+          "exportedUnits": 16800143,
+          "held": 1263769,
+          "eventCount": 205,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 22291456,
+          "returnedUnits": 4227544,
+          "exportedUnits": 16800143,
+          "held": 1263769
+        },
+        "ecologyResidual": 1.2369127944111824e-10,
+        "cropBalance": {
+          "stock": 838,
+          "initial": 26512,
+          "grown": 210643,
+          "harvested": 235345,
+          "lost": 83,
+          "propagated": 889,
+          "residual": 0
+        },
+        "seedTransfers": 4,
+        "halt": null,
+        "sha": "8c5c69e3f5a0d020cf73e2964d74c772a68612aaa734474f8a94572a80f0a763"
+      },
+      {
+        "day": 99,
+        "population": 24,
+        "food": 0,
+        "paid": 72,
+        "plots": 81,
+        "fieldSoil": {
+          "fallow": 4,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 666301.987654321,
+          "meanMoisture": 6816.691358024691,
+          "meanSuitability": 995.8888888888889,
+          "uptake": 24893963,
+          "returned": 4444637,
+          "exported": 17646336,
+          "held": 2802990,
+          "fallowMaxDays": 2.7068333333333334,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 98,
+          "uptakeUnits": 24893963,
+          "returnedUnits": 4443385,
+          "exportedUnits": 17646336,
+          "held": 2804242,
+          "eventCount": 136,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 24893963,
+          "returnedUnits": 4443385,
+          "exportedUnits": 17646336,
+          "held": 2804242
+        },
+        "ecologyResidual": 1.8917489796876907e-10,
+        "cropBalance": {
+          "stock": 2023,
+          "initial": 26512,
+          "grown": 222395,
+          "harvested": 245659,
+          "lost": 85,
+          "propagated": 1140,
+          "residual": 0
+        },
+        "seedTransfers": 7,
+        "halt": null,
+        "sha": "c712735114cb494775dacf3a591951aca4e308a8a8427dd49351490e706e985c"
+      },
+      {
+        "day": 100,
+        "population": 24,
+        "food": 11,
+        "paid": 72,
+        "plots": 84,
+        "fieldSoil": {
+          "fallow": 4,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 651777.9880952381,
+          "meanMoisture": 7759.011904761905,
+          "meanSuitability": 996.702380952381,
+          "uptake": 27000288,
+          "returned": 5167088,
+          "exported": 20535729,
+          "held": 1297471,
+          "fallowMaxDays": 3.7068333333333334,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 99,
+          "uptakeUnits": 27000288,
+          "returnedUnits": 5166949,
+          "exportedUnits": 20535729,
+          "held": 1297610,
+          "eventCount": 220,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 27000288,
+          "returnedUnits": 5166949,
+          "exportedUnits": 20535729,
+          "held": 1297610
+        },
+        "ecologyResidual": 5.4569682106375694e-11,
+        "cropBalance": {
+          "stock": 818,
+          "initial": 26512,
+          "grown": 257271,
+          "harvested": 281242,
+          "lost": 85,
+          "propagated": 1638,
+          "residual": 0
+        },
+        "seedTransfers": 10,
+        "halt": null,
+        "sha": "670d7f7da736a7b8eba3e744a0925a20fd400e0a53eb1d6946f2a0d2eb85ac46"
+      },
+      {
+        "day": 101,
+        "population": 23,
+        "food": 0,
+        "paid": 72,
+        "plots": 86,
+        "fieldSoil": {
+          "fallow": 3,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 625883.1046511628,
+          "meanMoisture": 8428.46511627907,
+          "meanSuitability": 997.1627906976744,
+          "uptake": 29845831,
+          "returned": 5394166,
+          "exported": 21409256,
+          "held": 3042409,
+          "fallowMaxDays": 1,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 100,
+          "uptakeUnits": 29845831,
+          "returnedUnits": 5385454,
+          "exportedUnits": 21409256,
+          "held": 3051121,
+          "eventCount": 143,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 29845831,
+          "returnedUnits": 5385454,
+          "exportedUnits": 21409256,
+          "held": 3051121
+        },
+        "ecologyResidual": -6.184563972055912e-11,
+        "cropBalance": {
+          "stock": 2880,
+          "initial": 26512,
+          "grown": 270240,
+          "harvested": 291758,
+          "lost": 86,
+          "propagated": 2028,
+          "residual": 0
+        },
+        "seedTransfers": 13,
+        "halt": null,
+        "sha": "4bfbc01930e0fc114dacb8ed5e68350a73764ed38c4bff80dc78deb1a4053735"
+      },
+      {
+        "day": 102,
+        "population": 23,
+        "food": 11,
+        "paid": 72,
+        "plots": 89,
+        "fieldSoil": {
+          "fallow": 5,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 613171.9213483146,
+          "meanMoisture": 8584.651685393259,
+          "meanSuitability": 997.5056179775281,
+          "uptake": 32012808,
+          "returned": 6151381,
+          "exported": 24409405,
+          "held": 1452022,
+          "fallowMaxDays": 2,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 101,
+          "uptakeUnits": 32012808,
+          "returnedUnits": 6144169,
+          "exportedUnits": 24409405,
+          "held": 1459234,
+          "eventCount": 221,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 32012808,
+          "returnedUnits": 6144169,
+          "exportedUnits": 24409405,
+          "held": 1459234
+        },
+        "ecologyResidual": -4.001776687800884e-11,
+        "cropBalance": {
+          "stock": 2722,
+          "initial": 26512,
+          "grown": 307623,
+          "harvested": 328697,
+          "lost": 158,
+          "propagated": 2558,
+          "residual": 0
+        },
+        "seedTransfers": 14,
+        "halt": null,
+        "sha": "d8bdc6c368abc7662989239c1ed92c270ca59e7505d4d9816ae957a3828981da"
+      },
+      {
+        "day": 103,
+        "population": 23,
+        "food": 8,
+        "paid": 72,
+        "plots": 92,
+        "fieldSoil": {
+          "fallow": 5,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 593254.5108695652,
+          "meanMoisture": 8649.445652173914,
+          "meanSuitability": 997.4565217391304,
+          "uptake": 34922452,
+          "returned": 6401077,
+          "exported": 25382304,
+          "held": 3139071,
+          "fallowMaxDays": 3,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 102,
+          "uptakeUnits": 34922452,
+          "returnedUnits": 6394589,
+          "exportedUnits": 25382304,
+          "held": 3145559,
+          "eventCount": 144,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 34922452,
+          "returnedUnits": 6394589,
+          "exportedUnits": 25382304,
+          "held": 3145559
+        },
+        "ecologyResidual": -2.9103830456733704e-11,
+        "cropBalance": {
+          "stock": 3474,
+          "initial": 26512,
+          "grown": 320523,
+          "harvested": 340408,
+          "lost": 158,
+          "propagated": 2995,
+          "residual": 0
+        },
+        "seedTransfers": 17,
+        "halt": null,
+        "sha": "8565a0cbd23b7d3d188a85dc879fc53cee14bd4ab71289626c3feff7bfea5e93"
+      }
+    ],
+    "soilExamples": [
+      {
+        "day": 88,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 88,
+          "nutrientUnits": 963019,
+          "detritusUnits": 108070,
+          "coverUnits": 169846,
+          "moisture": 2608,
+          "base": 400,
+          "rate": 400,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 9430,
+          "suitable": true
+        },
+        "nutrientUnits": 9063,
+        "fallowDays": 0
+      },
+      {
+        "day": 89,
+        "cell": 10410,
+        "stage": "mature",
+        "soil": {
+          "cell": 10410,
+          "day": 89,
+          "nutrientUnits": 931681,
+          "detritusUnits": 108464,
+          "coverUnits": 169853,
+          "moisture": 2347,
+          "base": 400,
+          "rate": 400,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 9116,
+          "suitable": true
+        },
+        "nutrientUnits": 40000,
+        "fallowDays": 0
+      },
+      {
+        "day": 90,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 90,
+          "nutrientUnits": 916363,
+          "detritusUnits": 116874,
+          "coverUnits": 169782,
+          "moisture": 2112,
+          "base": 400,
+          "rate": 400,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 8963,
+          "suitable": true
+        },
+        "nutrientUnits": 14972,
+        "fallowDays": 0
+      },
+      {
+        "day": 91,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 91,
+          "nutrientUnits": 881194,
+          "detritusUnits": 125305,
+          "coverUnits": 169643,
+          "moisture": 1901,
+          "base": 400,
+          "rate": 400,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 8611,
+          "suitable": true
+        },
+        "nutrientUnits": 9852,
+        "fallowDays": 0
+      },
+      {
+        "day": 92,
+        "cell": 10410,
+        "stage": "residue",
+        "soil": {
+          "cell": 10410,
+          "day": 92,
+          "nutrientUnits": 850815,
+          "detritusUnits": 133754,
+          "coverUnits": 169442,
+          "moisture": 1711,
+          "base": 399,
+          "rate": 399,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 8308,
+          "suitable": true
+        },
+        "nutrientUnits": 0,
+        "fallowDays": 0
+      },
+      {
+        "day": 93,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 93,
+          "nutrientUnits": 828607,
+          "detritusUnits": 134226,
+          "coverUnits": 169186,
+          "moisture": 1540,
+          "base": 399,
+          "rate": 399,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 8086,
+          "suitable": true
+        },
+        "nutrientUnits": 21958,
+        "fallowDays": 0
+      },
+      {
+        "day": 94,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 94,
+          "nutrientUnits": 797280,
+          "detritusUnits": 142718,
+          "coverUnits": 168880,
+          "moisture": 1386,
+          "base": 398,
+          "rate": 396,
+          "nutrientFactor": 1000,
+          "moistureFactor": 996,
+          "suitability": 996,
+          "budget": 7772,
+          "suitable": true
+        },
+        "nutrientUnits": 13215,
+        "fallowDays": 0
+      },
+      {
+        "day": 95,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 95,
+          "nutrientUnits": 760286,
+          "detritusUnits": 151132,
+          "coverUnits": 168731,
+          "moisture": 1657,
+          "base": 398,
+          "rate": 398,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 7402,
+          "suitable": true
+        },
+        "nutrientUnits": 10219,
+        "fallowDays": 0
+      },
+      {
+        "day": 96,
+        "cell": 10410,
+        "stage": "residue",
+        "soil": {
+          "cell": 10410,
+          "day": 96,
+          "nutrientUnits": 730360,
+          "detritusUnits": 159400,
+          "coverUnits": 168827,
+          "moisture": 2315,
+          "base": 398,
+          "rate": 398,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 7103,
+          "suitable": true
+        },
+        "nutrientUnits": 0,
+        "fallowDays": 0
+      },
+      {
+        "day": 97,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 97,
+          "nutrientUnits": 705296,
+          "detritusUnits": 159513,
+          "coverUnits": 169297,
+          "moisture": 3322,
+          "base": 399,
+          "rate": 399,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 6852,
+          "suitable": true
+        },
+        "nutrientUnits": 24480,
+        "fallowDays": 0
+      },
+      {
+        "day": 98,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 98,
+          "nutrientUnits": 675874,
+          "detritusUnits": 167300,
+          "coverUnits": 170258,
+          "moisture": 4642,
+          "base": 401,
+          "rate": 401,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 6558,
+          "suitable": true
+        },
+        "nutrientUnits": 13283,
+        "fallowDays": 0
+      },
+      {
+        "day": 99,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 99,
+          "nutrientUnits": 638140,
+          "detritusUnits": 174803,
+          "coverUnits": 171354,
+          "moisture": 6234,
+          "base": 369,
+          "rate": 369,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 6181,
+          "suitable": true
+        },
+        "nutrientUnits": 9559,
+        "fallowDays": 0
+      },
+      {
+        "day": 100,
+        "cell": 10410,
+        "stage": "residue",
+        "soil": {
+          "cell": 10410,
+          "day": 100,
+          "nutrientUnits": 610580,
+          "detritusUnits": 182140,
+          "coverUnits": 172451,
+          "moisture": 8056,
+          "base": 223,
+          "rate": 223,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5905,
+          "suitable": true
+        },
+        "nutrientUnits": 0,
+        "fallowDays": 0
+      },
+      {
+        "day": 101,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 101,
+          "nutrientUnits": 597811,
+          "detritusUnits": 180927,
+          "coverUnits": 173549,
+          "moisture": 10000,
+          "base": 75,
+          "rate": 75,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5778,
+          "suitable": true
+        },
+        "nutrientUnits": 4336,
+        "fallowDays": 0
+      },
+      {
+        "day": 102,
+        "cell": 10410,
+        "stage": "mature",
+        "soil": {
+          "cell": 10410,
+          "day": 102,
+          "nutrientUnits": 594826,
+          "detritusUnits": 188193,
+          "coverUnits": 174649,
+          "moisture": 10000,
+          "base": 412,
+          "rate": 412,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5748,
+          "suitable": true
+        },
+        "nutrientUnits": 7503,
+        "fallowDays": 0
+      },
+      {
+        "day": 103,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 103,
+          "nutrientUnits": 573931,
+          "detritusUnits": 188266,
+          "coverUnits": 175612,
+          "moisture": 10000,
+          "base": 414,
+          "rate": 414,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5539,
+          "suitable": true
+        },
+        "nutrientUnits": 21358,
+        "fallowDays": 0
+      }
+    ],
+    "fallowExamples": [
+      {
+        "day": 97,
+        "plots": 1,
+        "example": {
+          "cell": 11047,
+          "epoch": 8,
+          "form": "broadleaf",
+          "stage": "residue",
+          "development": 0,
+          "committedDevelopment": 1,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": 636288,
+          "establishedAt": 562668,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 11047,
+            "day": 97,
+            "nutrientUnits": 728147,
+            "detritusUnits": 182288,
+            "coverUnits": 147541,
+            "moisture": 2363,
+            "base": 348,
+            "rate": 348,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 7081,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 669108,
+          "fallowDays": 0.7068333333333333,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 98,
+        "plots": 1,
+        "example": {
+          "cell": 11047,
+          "epoch": 8,
+          "form": "broadleaf",
+          "stage": "residue",
+          "development": 0,
+          "committedDevelopment": 1,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": 636288,
+          "establishedAt": 562668,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 11047,
+            "day": 98,
+            "nutrientUnits": 727719,
+            "detritusUnits": 182262,
+            "coverUnits": 147995,
+            "moisture": 3223,
+            "base": 349,
+            "rate": 349,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 7077,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 669108,
+          "fallowDays": 1.7068333333333334,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 99,
+        "plots": 1,
+        "example": {
+          "cell": 11047,
+          "epoch": 8,
+          "form": "broadleaf",
+          "stage": "residue",
+          "development": 0,
+          "committedDevelopment": 1,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": 636288,
+          "establishedAt": 562668,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 11047,
+            "day": 99,
+            "nutrientUnits": 727170,
+            "detritusUnits": 182048,
+            "coverUnits": 148757,
+            "moisture": 4115,
+            "base": 351,
+            "rate": 351,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 7071,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 669108,
+          "fallowDays": 2.7068333333333334,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 100,
+        "plots": 1,
+        "example": {
+          "cell": 11047,
+          "epoch": 8,
+          "form": "broadleaf",
+          "stage": "residue",
+          "development": 0,
+          "committedDevelopment": 1,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": 636288,
+          "establishedAt": 562668,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 11047,
+            "day": 100,
+            "nutrientUnits": 726499,
+            "detritusUnits": 181648,
+            "coverUnits": 149828,
+            "moisture": 5007,
+            "base": 353,
+            "rate": 353,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 7064,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 669108,
+          "fallowDays": 3.7068333333333334,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 101,
+        "plots": 1,
+        "example": {
+          "cell": 10284,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10284,
+            "day": 101,
+            "nutrientUnits": 965253,
+            "detritusUnits": 115478,
+            "coverUnits": 169267,
+            "moisture": 9231,
+            "base": 399,
+            "rate": 399,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9452,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 936000,
+          "fallowDays": 1,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 102,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 102,
+            "nutrientUnits": 964610,
+            "detritusUnits": 110737,
+            "coverUnits": 174651,
+            "moisture": 10000,
+            "base": 412,
+            "rate": 412,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9446,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 1008000,
+          "fallowDays": 1,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 103,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 103,
+            "nutrientUnits": 964228,
+            "detritusUnits": 110156,
+            "coverUnits": 175615,
+            "moisture": 10000,
+            "base": 414,
+            "rate": 414,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9442,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 1008000,
+          "fallowDays": 2,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      }
+    ],
+    "control": {
+      "healthy": {
+        "cell": 10410,
+        "day": 87,
+        "nutrientUnits": 972528,
+        "detritusUnits": 107716,
+        "coverUnits": 169754,
+        "moisture": 2898,
+        "base": 400,
+        "rate": 400,
+        "nutrientFactor": 1000,
+        "moistureFactor": 1000,
+        "suitability": 1000,
+        "budget": 9525,
+        "suitable": true
+      },
+      "depleted": {
+        "cell": 10410,
+        "day": 87,
+        "nutrientUnits": 1000,
+        "detritusUnits": 107716,
+        "coverUnits": 169754,
+        "moisture": 2898,
+        "base": 400,
+        "rate": 0,
+        "nutrientFactor": 2,
+        "moistureFactor": 1000,
+        "suitability": 2,
+        "budget": 0,
+        "suitable": false
+      },
+      "blockedSow": true,
+      "healthyUptake": 38338,
+      "depletedUptake": 0,
+      "uptake": {
+        "day": 0,
+        "uptakeUnits": 30000,
+        "returnedUnits": 0,
+        "exportedUnits": 0,
+        "held": 30000,
+        "eventCount": 1,
+        "residual": 0
+      },
+      "return": {
+        "day": 1,
+        "uptakeUnits": 30000,
+        "returnedUnits": 30000,
+        "exportedUnits": 0,
+        "held": 0,
+        "eventCount": 1,
+        "residual": 0
+      },
+      "soilAfterFallow": {
+        "id": "plot:10410",
+        "nutrient": 0.9695020120408024,
+        "detritus": 0.17946978648720383,
+        "cover": [
+          0.02036400252769688,
+          0.02014275685657698,
+          0.020135581762246803,
+          0.02035599575584591,
+          0.020029864569626778
+        ]
+      },
+      "residual": 1.8189894035458565e-11
+    }
+  },
+  "longHorizon": {
+    "trace": [
+      {
+        "day": 102,
+        "population": 23,
+        "food": 11,
+        "paid": 72,
+        "plots": 89,
+        "fieldSoil": {
+          "fallow": 5,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 613171.9213483146,
+          "meanMoisture": 8584.651685393259,
+          "meanSuitability": 997.5056179775281,
+          "uptake": 32012808,
+          "returned": 6151381,
+          "exported": 24409405,
+          "held": 1452022,
+          "fallowMaxDays": 2,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 101,
+          "uptakeUnits": 32012808,
+          "returnedUnits": 6144169,
+          "exportedUnits": 24409405,
+          "held": 1459234,
+          "eventCount": 221,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 32012808,
+          "returnedUnits": 6144169,
+          "exportedUnits": 24409405,
+          "held": 1459234
+        },
+        "ecologyResidual": -4.001776687800884e-11,
+        "cropBalance": {
+          "stock": 2722,
+          "initial": 26512,
+          "grown": 307623,
+          "harvested": 328697,
+          "lost": 158,
+          "propagated": 2558,
+          "residual": 0
+        },
+        "seedTransfers": 14,
+        "halt": null,
+        "sha": "d8bdc6c368abc7662989239c1ed92c270ca59e7505d4d9816ae957a3828981da"
+      },
+      {
+        "day": 103,
+        "population": 23,
+        "food": 8,
+        "paid": 72,
+        "plots": 92,
+        "fieldSoil": {
+          "fallow": 5,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 593254.5108695652,
+          "meanMoisture": 8649.445652173914,
+          "meanSuitability": 997.4565217391304,
+          "uptake": 34922452,
+          "returned": 6401077,
+          "exported": 25382304,
+          "held": 3139071,
+          "fallowMaxDays": 3,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 102,
+          "uptakeUnits": 34922452,
+          "returnedUnits": 6394589,
+          "exportedUnits": 25382304,
+          "held": 3145559,
+          "eventCount": 144,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 34922452,
+          "returnedUnits": 6394589,
+          "exportedUnits": 25382304,
+          "held": 3145559
+        },
+        "ecologyResidual": -2.9103830456733704e-11,
+        "cropBalance": {
+          "stock": 3474,
+          "initial": 26512,
+          "grown": 320523,
+          "harvested": 340408,
+          "lost": 158,
+          "propagated": 2995,
+          "residual": 0
+        },
+        "seedTransfers": 17,
+        "halt": null,
+        "sha": "8565a0cbd23b7d3d188a85dc879fc53cee14bd4ab71289626c3feff7bfea5e93"
+      },
+      {
+        "day": 104,
+        "population": 23,
+        "food": 23,
+        "paid": 72,
+        "plots": 93,
+        "fieldSoil": {
+          "fallow": 3,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 572909.9139784946,
+          "meanMoisture": 8638.79569892473,
+          "meanSuitability": 997.3010752688172,
+          "uptake": 37209718,
+          "returned": 7204180,
+          "exported": 28575108,
+          "held": 1430430,
+          "fallowMaxDays": 4,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 103,
+          "uptakeUnits": 37209718,
+          "returnedUnits": 7199239,
+          "exportedUnits": 28575108,
+          "held": 1435371,
+          "eventCount": 231,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 37209718,
+          "returnedUnits": 7199239,
+          "exportedUnits": 28575108,
+          "held": 1435371
+        },
+        "ecologyResidual": 2.4010660126805305e-10,
+        "cropBalance": {
+          "stock": 1737,
+          "initial": 26512,
+          "grown": 358663,
+          "harvested": 379870,
+          "lost": 158,
+          "propagated": 3410,
+          "residual": 0
+        },
+        "seedTransfers": 20,
+        "halt": null,
+        "sha": "ee7d95ac35f00f64c176dc0f8b31e9662b7e3cdb7c21e473e500a2b1d9e69634"
+      },
+      {
+        "day": 105,
+        "population": 23,
+        "food": 18,
+        "paid": 72,
+        "plots": 93,
+        "fieldSoil": {
+          "fallow": 2,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 540381.9784946237,
+          "meanMoisture": 8585,
+          "meanSuitability": 996.7849462365591,
+          "uptake": 40259212,
+          "returned": 7487263,
+          "exported": 29659977,
+          "held": 3111972,
+          "fallowMaxDays": 5,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 104,
+          "uptakeUnits": 40259212,
+          "returnedUnits": 7475379,
+          "exportedUnits": 29659977,
+          "held": 3123856,
+          "eventCount": 155,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 40259212,
+          "returnedUnits": 7475379,
+          "exportedUnits": 29659977,
+          "held": 3123856
+        },
+        "ecologyResidual": -1.0913936421275139e-11,
+        "cropBalance": {
+          "stock": 1693,
+          "initial": 26512,
+          "grown": 372162,
+          "harvested": 393413,
+          "lost": 158,
+          "propagated": 3410,
+          "residual": 0
+        },
+        "seedTransfers": 21,
+        "halt": null,
+        "sha": "85c71f342b4c86e83106471ab3a4d21dc119c02743f33d7722b37ce2de8c2779"
+      },
+      {
+        "day": 106,
+        "population": 23,
+        "food": 29,
+        "paid": 72,
+        "plots": 93,
+        "fieldSoil": {
+          "fallow": 2,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 513512.6989247312,
+          "meanMoisture": 8503.258064516129,
+          "meanSuitability": 980.0967741935484,
+          "uptake": 42787596,
+          "returned": 8301146,
+          "exported": 32854230,
+          "held": 1632220,
+          "fallowMaxDays": 6,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 105,
+          "uptakeUnits": 42787596,
+          "returnedUnits": 8285791,
+          "exportedUnits": 32854230,
+          "held": 1647575,
+          "eventCount": 244,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 42787596,
+          "returnedUnits": 8285791,
+          "exportedUnits": 32854230,
+          "held": 1647575
+        },
+        "ecologyResidual": -4.729372449219227e-11,
+        "cropBalance": {
+          "stock": 1416,
+          "initial": 26512,
+          "grown": 411776,
+          "harvested": 433304,
+          "lost": 158,
+          "propagated": 3410,
+          "residual": 0
+        },
+        "seedTransfers": 21,
+        "halt": null,
+        "sha": "5af2b9f754dde687d80e7d1288e46b4b89a0b688e9cd5e8b29426902fce89010"
+      },
+      {
+        "day": 107,
+        "population": 23,
+        "food": 33,
+        "paid": 72,
+        "plots": 92,
+        "fieldSoil": {
+          "fallow": 2,
+          "stressed": 24,
+          "blocked": 0,
+          "meanNutrient": 475572.1195652174,
+          "meanMoisture": 8374.608695652174,
+          "meanSuitability": 937.7826086956521,
+          "uptake": 45903486,
+          "returned": 8689853,
+          "exported": 34313404,
+          "held": 2900229,
+          "fallowMaxDays": 7,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 106,
+          "uptakeUnits": 45903486,
+          "returnedUnits": 8665915,
+          "exportedUnits": 34313404,
+          "held": 2924167,
+          "eventCount": 179,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 45903486,
+          "returnedUnits": 8665915,
+          "exportedUnits": 34313404,
+          "held": 2924167
+        },
+        "ecologyResidual": 1.418811734765768e-10,
+        "cropBalance": {
+          "stock": 1583,
+          "initial": 26512,
+          "grown": 430209,
+          "harvested": 451523,
+          "lost": 205,
+          "propagated": 3410,
+          "residual": 0
+        },
+        "seedTransfers": 21,
+        "halt": null,
+        "sha": "b22d68f45b5b8e2ca398afabcf65ed347d2cc8d40191c7c2aab6f7439f48bd02"
+      },
+      {
+        "day": 108,
+        "population": 24,
+        "food": 46,
+        "paid": 72,
+        "plots": 67,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 31,
+          "blocked": 0,
+          "meanNutrient": 359101.05970149254,
+          "meanMoisture": 7976.417910447762,
+          "meanSuitability": 869.1940298507462,
+          "uptake": 48288628,
+          "returned": 9956501,
+          "exported": 37254801,
+          "held": 1077326,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 107,
+          "uptakeUnits": 48288628,
+          "returnedUnits": 9425168,
+          "exportedUnits": 37254801,
+          "held": 1608659,
+          "eventCount": 233,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 48288628,
+          "returnedUnits": 9425168,
+          "exportedUnits": 37254801,
+          "held": 1608659
+        },
+        "ecologyResidual": 1.4551915228366852e-11,
+        "cropBalance": {
+          "stock": 1779,
+          "initial": 26512,
+          "grown": 467777,
+          "harvested": 488257,
+          "lost": 843,
+          "propagated": 3410,
+          "residual": 0
+        },
+        "seedTransfers": 21,
+        "halt": null,
+        "sha": "196d6b7a0d448e3df57eacf63e3297c7a650ec0dada25450a8f5e60f8fbdf434"
+      },
+      {
+        "day": 109,
+        "population": 24,
+        "food": 36,
+        "paid": 72,
+        "plots": 68,
+        "fieldSoil": {
+          "fallow": 1,
+          "stressed": 41,
+          "blocked": 0,
+          "meanNutrient": 329945.95588235295,
+          "meanMoisture": 7833.661764705882,
+          "meanSuitability": 802.0147058823529,
+          "uptake": 50305171,
+          "returned": 10129093,
+          "exported": 37915756,
+          "held": 2260322,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 108,
+          "uptakeUnits": 50305171,
+          "returnedUnits": 10121731,
+          "exportedUnits": 37915756,
+          "held": 2267684,
+          "eventCount": 134,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 50305171,
+          "returnedUnits": 10121731,
+          "exportedUnits": 37915756,
+          "held": 2267684
+        },
+        "ecologyResidual": 0,
+        "cropBalance": {
+          "stock": 2026,
+          "initial": 26512,
+          "grown": 476276,
+          "harvested": 496509,
+          "lost": 843,
+          "propagated": 3410,
+          "residual": 0
+        },
+        "seedTransfers": 21,
+        "halt": null,
+        "sha": "547201a5783654ff86adec0f028d74106102686c5bcf1a5b1c669c6a76b88a4a"
+      },
+      {
+        "day": 110,
+        "population": 24,
+        "food": 42,
+        "paid": 72,
+        "plots": 71,
+        "fieldSoil": {
+          "fallow": 3,
+          "stressed": 47,
+          "blocked": 0,
+          "meanNutrient": 315956.1267605634,
+          "meanMoisture": 7666.661971830986,
+          "meanSuitability": 759.7887323943662,
+          "uptake": 51797317,
+          "returned": 10686502,
+          "exported": 40133821,
+          "held": 976994,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 109,
+          "uptakeUnits": 51797317,
+          "returnedUnits": 10683578,
+          "exportedUnits": 40133821,
+          "held": 979918,
+          "eventCount": 187,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 51797317,
+          "returnedUnits": 10683578,
+          "exportedUnits": 40133821,
+          "held": 979918
+        },
+        "ecologyResidual": 5.820766091346741e-11,
+        "cropBalance": {
+          "stock": 138,
+          "initial": 26512,
+          "grown": 502088,
+          "harvested": 523786,
+          "lost": 844,
+          "propagated": 3832,
+          "residual": 0
+        },
+        "seedTransfers": 22,
+        "halt": null,
+        "sha": "d4f686afa89553c5e13fade0a5698c90d9163b9cc4399be53c2cff9cab52965f"
+      },
+      {
+        "day": 111,
+        "population": 24,
+        "food": 27,
+        "paid": 72,
+        "plots": 74,
+        "fieldSoil": {
+          "fallow": 3,
+          "stressed": 54,
+          "blocked": 0,
+          "meanNutrient": 302381.9864864865,
+          "meanMoisture": 7559.581081081081,
+          "meanSuitability": 709.5675675675676,
+          "uptake": 53658776,
+          "returned": 10840873,
+          "exported": 40704006,
+          "held": 2113897,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 110,
+          "uptakeUnits": 53658776,
+          "returnedUnits": 10829038,
+          "exportedUnits": 40704006,
+          "held": 2125732,
+          "eventCount": 124,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 53658776,
+          "returnedUnits": 10829038,
+          "exportedUnits": 40704006,
+          "held": 2125732
+        },
+        "ecologyResidual": -5.4569682106375694e-11,
+        "cropBalance": {
+          "stock": 2197,
+          "initial": 26512,
+          "grown": 511263,
+          "harvested": 530555,
+          "lost": 845,
+          "propagated": 4178,
+          "residual": 0
+        },
+        "seedTransfers": 24,
+        "halt": null,
+        "sha": "9d5cbd00276ff9cc2d1b5fef34420e778600d09098efc05e7cc37e78040191cc"
+      },
+      {
+        "day": 112,
+        "population": 24,
+        "food": 29,
+        "paid": 72,
+        "plots": 77,
+        "fieldSoil": {
+          "fallow": 3,
+          "stressed": 56,
+          "blocked": 0,
+          "meanNutrient": 300497,
+          "meanMoisture": 7324.545454545455,
+          "meanSuitability": 683.0519480519481,
+          "uptake": 55039363,
+          "returned": 11371823,
+          "exported": 42771510,
+          "held": 896030,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 111,
+          "uptakeUnits": 55039363,
+          "returnedUnits": 11357714,
+          "exportedUnits": 42771510,
+          "held": 910139,
+          "eventCount": 205,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 55039363,
+          "returnedUnits": 11357714,
+          "exportedUnits": 42771510,
+          "held": 910139
+        },
+        "ecologyResidual": -2.2919266484677792e-10,
+        "cropBalance": {
+          "stock": 197,
+          "initial": 26512,
+          "grown": 535211,
+          "harvested": 555977,
+          "lost": 984,
+          "propagated": 4565,
+          "residual": 0
+        },
+        "seedTransfers": 26,
+        "halt": null,
+        "sha": "6a88dd6092cdd111af5b86bfcb8921f277c97b2152b7fbee15bcf506ee0b858a"
+      },
+      {
+        "day": 113,
+        "population": 24,
+        "food": 17,
+        "paid": 72,
+        "plots": 79,
+        "fieldSoil": {
+          "fallow": 3,
+          "stressed": 56,
+          "blocked": 0,
+          "meanNutrient": 295494.2784810127,
+          "meanMoisture": 7179.7468354430375,
+          "meanSuitability": 650.7341772151899,
+          "uptake": 56799718,
+          "returned": 11603357,
+          "exported": 43550565,
+          "held": 1645796,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 112,
+          "uptakeUnits": 56799718,
+          "returnedUnits": 11566576,
+          "exportedUnits": 43550565,
+          "held": 1682577,
+          "eventCount": 137,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 56799718,
+          "returnedUnits": 11566576,
+          "exportedUnits": 43550565,
+          "held": 1682577
+        },
+        "ecologyResidual": 2.000888343900442e-10,
+        "cropBalance": {
+          "stock": 415,
+          "initial": 26512,
+          "grown": 545152,
+          "harvested": 565258,
+          "lost": 985,
+          "propagated": 5006,
+          "residual": 0
+        },
+        "seedTransfers": 29,
+        "halt": null,
+        "sha": "d394edf69cddf858e6f424344604f204d73dcd9cb438f2763bfb26512d7d5780"
+      },
+      {
+        "day": 114,
+        "population": 24,
+        "food": 16,
+        "paid": 72,
+        "plots": 82,
+        "fieldSoil": {
+          "fallow": 3,
+          "stressed": 57,
+          "blocked": 0,
+          "meanNutrient": 296305.14634146343,
+          "meanMoisture": 7016.414634146341,
+          "meanSuitability": 630.8414634146342,
+          "uptake": 58199810,
+          "returned": 12023382,
+          "exported": 45220156,
+          "held": 956272,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 113,
+          "uptakeUnits": 58199810,
+          "returnedUnits": 12020725,
+          "exportedUnits": 45220156,
+          "held": 958929,
+          "eventCount": 207,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 58199810,
+          "returnedUnits": 12020725,
+          "exportedUnits": 45220156,
+          "held": 958929
+        },
+        "ecologyResidual": -1.0186340659856796e-10,
+        "cropBalance": {
+          "stock": 868,
+          "initial": 26512,
+          "grown": 566442,
+          "harvested": 585675,
+          "lost": 985,
+          "propagated": 5426,
+          "residual": 0
+        },
+        "seedTransfers": 31,
+        "halt": null,
+        "sha": "17f5003c0fccbd411d91ef7d7da8de3b94df144cba7b8cc925603af4655e0aa3"
+      },
+      {
+        "day": 115,
+        "population": 24,
+        "food": 1,
+        "paid": 72,
+        "plots": 86,
+        "fieldSoil": {
+          "fallow": 5,
+          "stressed": 59,
+          "blocked": 0,
+          "meanNutrient": 294086.56976744183,
+          "meanMoisture": 6767.139534883721,
+          "meanSuitability": 603.9767441860465,
+          "uptake": 59846610,
+          "returned": 12239338,
+          "exported": 46038129,
+          "held": 1569143,
+          "fallowMaxDays": 1,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 114,
+          "uptakeUnits": 59846610,
+          "returnedUnits": 12227857,
+          "exportedUnits": 46038129,
+          "held": 1580624,
+          "eventCount": 152,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 59846610,
+          "returnedUnits": 12227857,
+          "exportedUnits": 46038129,
+          "held": 1580624
+        },
+        "ecologyResidual": 2.546585164964199e-11,
+        "cropBalance": {
+          "stock": 1399,
+          "initial": 26512,
+          "grown": 577179,
+          "harvested": 595422,
+          "lost": 985,
+          "propagated": 5885,
+          "residual": 0
+        },
+        "seedTransfers": 33,
+        "halt": null,
+        "sha": "8e0f83e3923b6f8d50efff7d8616866834932b2608720237042d0e819a28c73e"
+      },
+      {
+        "day": 116,
+        "population": 23,
+        "food": 0,
+        "paid": 72,
+        "plots": 89,
+        "fieldSoil": {
+          "fallow": 5,
+          "stressed": 61,
+          "blocked": 0,
+          "meanNutrient": 295215.47191011236,
+          "meanMoisture": 6577.943820224719,
+          "meanSuitability": 592.4943820224719,
+          "uptake": 61202314,
+          "returned": 12626647,
+          "exported": 47564708,
+          "held": 1010959,
+          "fallowMaxDays": 2,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 115,
+          "uptakeUnits": 61202314,
+          "returnedUnits": 12620950,
+          "exportedUnits": 47564708,
+          "held": 1016656,
+          "eventCount": 213,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 61202314,
+          "returnedUnits": 12620950,
+          "exportedUnits": 47564708,
+          "held": 1016656
+        },
+        "ecologyResidual": -1.0913936421275139e-11,
+        "cropBalance": {
+          "stock": 2291,
+          "initial": 26512,
+          "grown": 597177,
+          "harvested": 614475,
+          "lost": 1038,
+          "propagated": 5885,
+          "residual": 0
+        },
+        "seedTransfers": 36,
+        "halt": null,
+        "sha": "0bea5f92eee2091eb759552968bb1308d220b433902151c9684ff4ca69e5bd5e"
+      },
+      {
+        "day": 117,
+        "population": 20,
+        "food": 0,
+        "paid": 72,
+        "plots": 84,
+        "fieldSoil": {
+          "fallow": 2,
+          "stressed": 61,
+          "blocked": 0,
+          "meanNutrient": 251500.34523809524,
+          "meanMoisture": 6217.6547619047615,
+          "meanSuitability": 536.0238095238095,
+          "uptake": 62760909,
+          "returned": 12952767,
+          "exported": 48409602,
+          "held": 1398540,
+          "fallowMaxDays": 3,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 116,
+          "uptakeUnits": 62760909,
+          "returnedUnits": 12837853,
+          "exportedUnits": 48409602,
+          "held": 1513454,
+          "eventCount": 159,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 62760909,
+          "returnedUnits": 12837853,
+          "exportedUnits": 48409602,
+          "held": 1513454
+        },
+        "ecologyResidual": -1.0186340659856796e-10,
+        "cropBalance": {
+          "stock": 1129,
+          "initial": 26512,
+          "grown": 606561,
+          "harvested": 625019,
+          "lost": 1040,
+          "propagated": 5885,
+          "residual": 0
+        },
+        "seedTransfers": 38,
+        "halt": null,
+        "sha": "1ae372da98a22f78445e2acfcd2fe9e43a0ebe02e5bedc9e439bdd687d2938be"
+      },
+      {
+        "day": 118,
+        "population": 19,
+        "food": 0,
+        "paid": 72,
+        "plots": 80,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 61,
+          "blocked": 0,
+          "meanNutrient": 212296.8875,
+          "meanMoisture": 5793.9375,
+          "meanSuitability": 490.5875,
+          "uptake": 63935758,
+          "returned": 13362313,
+          "exported": 49855018,
+          "held": 718427,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 117,
+          "uptakeUnits": 63935758,
+          "returnedUnits": 13314086,
+          "exportedUnits": 49855018,
+          "held": 766654,
+          "eventCount": 227,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 63935758,
+          "returnedUnits": 13314086,
+          "exportedUnits": 49855018,
+          "held": 766654
+        },
+        "ecologyResidual": 1.709850039333105e-10,
+        "cropBalance": {
+          "stock": 731,
+          "initial": 26512,
+          "grown": 624196,
+          "harvested": 643050,
+          "lost": 1042,
+          "propagated": 5885,
+          "residual": 0
+        },
+        "seedTransfers": 38,
+        "halt": null,
+        "sha": "8b93a2b24640caa864606a592ef1cfcf3d8d6e7f30f412d11feaf96087eff063"
+      },
+      {
+        "day": 119,
+        "population": 16,
+        "food": 0,
+        "paid": 72,
+        "plots": 68,
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 59,
+          "blocked": 0,
+          "meanNutrient": 161561.67647058822,
+          "meanMoisture": 5282.10294117647,
+          "meanSuitability": 382.1764705882353,
+          "uptake": 65212589,
+          "returned": 13675389,
+          "exported": 50513223,
+          "held": 1023977,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "soilReceipt": {
+          "day": 118,
+          "uptakeUnits": 65212589,
+          "returnedUnits": 13526848,
+          "exportedUnits": 50513223,
+          "held": 1172518,
+          "eventCount": 156,
+          "residual": 0
+        },
+        "ecology": {
+          "uptakeUnits": 65212589,
+          "returnedUnits": 13526848,
+          "exportedUnits": 50513223,
+          "held": 1172518
+        },
+        "ecologyResidual": 1.127773430198431e-10,
+        "cropBalance": {
+          "stock": 930,
+          "initial": 26512,
+          "grown": 632899,
+          "harvested": 651260,
+          "lost": 1336,
+          "propagated": 5885,
+          "residual": 0
+        },
+        "seedTransfers": 38,
+        "halt": null,
+        "sha": "fef9d192dd98151449501905991bd3e8f4898482c5d13ce216e11182fa1e9538"
+      }
+    ],
+    "soilExamples": [
+      {
+        "day": 99,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 99,
+          "nutrientUnits": 638140,
+          "detritusUnits": 174803,
+          "coverUnits": 171354,
+          "moisture": 6234,
+          "base": 369,
+          "rate": 369,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 6181,
+          "suitable": true
+        },
+        "nutrientUnits": 9559,
+        "fallowDays": 0
+      },
+      {
+        "day": 100,
+        "cell": 10410,
+        "stage": "residue",
+        "soil": {
+          "cell": 10410,
+          "day": 100,
+          "nutrientUnits": 610580,
+          "detritusUnits": 182140,
+          "coverUnits": 172451,
+          "moisture": 8056,
+          "base": 223,
+          "rate": 223,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5905,
+          "suitable": true
+        },
+        "nutrientUnits": 0,
+        "fallowDays": 0
+      },
+      {
+        "day": 101,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 101,
+          "nutrientUnits": 597811,
+          "detritusUnits": 180927,
+          "coverUnits": 173549,
+          "moisture": 10000,
+          "base": 75,
+          "rate": 75,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5778,
+          "suitable": true
+        },
+        "nutrientUnits": 4336,
+        "fallowDays": 0
+      },
+      {
+        "day": 102,
+        "cell": 10410,
+        "stage": "mature",
+        "soil": {
+          "cell": 10410,
+          "day": 102,
+          "nutrientUnits": 594826,
+          "detritusUnits": 188193,
+          "coverUnits": 174649,
+          "moisture": 10000,
+          "base": 412,
+          "rate": 412,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5748,
+          "suitable": true
+        },
+        "nutrientUnits": 7503,
+        "fallowDays": 0
+      },
+      {
+        "day": 103,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 103,
+          "nutrientUnits": 573931,
+          "detritusUnits": 188266,
+          "coverUnits": 175612,
+          "moisture": 10000,
+          "base": 414,
+          "rate": 414,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5539,
+          "suitable": true
+        },
+        "nutrientUnits": 21358,
+        "fallowDays": 0
+      },
+      {
+        "day": 104,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 104,
+          "nutrientUnits": 542989,
+          "detritusUnits": 195028,
+          "coverUnits": 176577,
+          "moisture": 10000,
+          "base": 416,
+          "rate": 416,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 5229,
+          "suitable": true
+        },
+        "nutrientUnits": 11537,
+        "fallowDays": 0
+      },
+      {
+        "day": 105,
+        "cell": 10410,
+        "stage": "residue",
+        "soil": {
+          "cell": 10410,
+          "day": 105,
+          "nutrientUnits": 513583,
+          "detritusUnits": 201769,
+          "coverUnits": 177543,
+          "moisture": 10000,
+          "base": 419,
+          "rate": 419,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 4935,
+          "suitable": true
+        },
+        "nutrientUnits": 0,
+        "fallowDays": 0
+      },
+      {
+        "day": 106,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 106,
+          "nutrientUnits": 486606,
+          "detritusUnits": 200222,
+          "coverUnits": 178510,
+          "moisture": 10000,
+          "base": 421,
+          "rate": 421,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 4666,
+          "suitable": true
+        },
+        "nutrientUnits": 27556,
+        "fallowDays": 0
+      },
+      {
+        "day": 107,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 107,
+          "nutrientUnits": 452497,
+          "detritusUnits": 206997,
+          "coverUnits": 179479,
+          "moisture": 10000,
+          "base": 423,
+          "rate": 423,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 4324,
+          "suitable": true
+        },
+        "nutrientUnits": 20346,
+        "fallowDays": 0
+      },
+      {
+        "day": 110,
+        "cell": 10410,
+        "stage": "unplanted",
+        "soil": {
+          "cell": 10410,
+          "day": 110,
+          "nutrientUnits": 422332,
+          "detritusUnits": 220829,
+          "coverUnits": 182396,
+          "moisture": 9126,
+          "base": 430,
+          "rate": 430,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 4023,
+          "suitable": true
+        },
+        "nutrientUnits": 0,
+        "fallowDays": 0
+      },
+      {
+        "day": 111,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 111,
+          "nutrientUnits": 398937,
+          "detritusUnits": 219492,
+          "coverUnits": 183370,
+          "moisture": 8310,
+          "base": 432,
+          "rate": 432,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 3789,
+          "suitable": true
+        },
+        "nutrientUnits": 23757,
+        "fallowDays": 0
+      },
+      {
+        "day": 112,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 112,
+          "nutrientUnits": 369285,
+          "detritusUnits": 226913,
+          "coverUnits": 184347,
+          "moisture": 7479,
+          "base": 435,
+          "rate": 435,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 3492,
+          "suitable": true
+        },
+        "nutrientUnits": 10540,
+        "fallowDays": 0
+      },
+      {
+        "day": 113,
+        "cell": 10410,
+        "stage": "residue",
+        "soil": {
+          "cell": 10410,
+          "day": 113,
+          "nutrientUnits": 336485,
+          "detritusUnits": 234534,
+          "coverUnits": 185325,
+          "moisture": 6731,
+          "base": 437,
+          "rate": 419,
+          "nutrientFactor": 961,
+          "moistureFactor": 1000,
+          "suitability": 961,
+          "budget": 3164,
+          "suitable": true
+        },
+        "nutrientUnits": 0,
+        "fallowDays": 0
+      },
+      {
+        "day": 114,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 114,
+          "nutrientUnits": 317611,
+          "detritusUnits": 233650,
+          "coverUnits": 186304,
+          "moisture": 6058,
+          "base": 439,
+          "rate": 398,
+          "nutrientFactor": 907,
+          "moistureFactor": 1000,
+          "suitability": 907,
+          "budget": 2976,
+          "suitable": true
+        },
+        "nutrientUnits": 18779,
+        "fallowDays": 0
+      },
+      {
+        "day": 115,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 115,
+          "nutrientUnits": 284379,
+          "detritusUnits": 240868,
+          "coverUnits": 187231,
+          "moisture": 5452,
+          "base": 441,
+          "rate": 358,
+          "nutrientFactor": 812,
+          "moistureFactor": 1000,
+          "suitability": 812,
+          "budget": 2643,
+          "suitable": true
+        },
+        "nutrientUnits": 11272,
+        "fallowDays": 0
+      },
+      {
+        "day": 116,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 116,
+          "nutrientUnits": 251078,
+          "detritusUnits": 247451,
+          "coverUnits": 188127,
+          "moisture": 4907,
+          "base": 443,
+          "rate": 317,
+          "nutrientFactor": 717,
+          "moistureFactor": 1000,
+          "suitability": 717,
+          "budget": 2310,
+          "suitable": true
+        },
+        "nutrientUnits": 7548,
+        "fallowDays": 0
+      },
+      {
+        "day": 117,
+        "cell": 10410,
+        "stage": "mature",
+        "soil": {
+          "cell": 10410,
+          "day": 117,
+          "nutrientUnits": 225970,
+          "detritusUnits": 246818,
+          "coverUnits": 188852,
+          "moisture": 4416,
+          "base": 445,
+          "rate": 287,
+          "nutrientFactor": 645,
+          "moistureFactor": 1000,
+          "suitability": 645,
+          "budget": 2059,
+          "suitable": true
+        },
+        "nutrientUnits": 32564,
+        "fallowDays": 0
+      },
+      {
+        "day": 118,
+        "cell": 10410,
+        "stage": "growing",
+        "soil": {
+          "cell": 10410,
+          "day": 118,
+          "nutrientUnits": 212741,
+          "detritusUnits": 252819,
+          "coverUnits": 189421,
+          "moisture": 3975,
+          "base": 447,
+          "rate": 271,
+          "nutrientFactor": 607,
+          "moistureFactor": 1000,
+          "suitability": 607,
+          "budget": 1927,
+          "suitable": true
+        },
+        "nutrientUnits": 13172,
+        "fallowDays": 0
+      }
+    ],
+    "fallowExamples": [
+      {
+        "day": 103,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 103,
+            "nutrientUnits": 964228,
+            "detritusUnits": 110156,
+            "coverUnits": 175615,
+            "moisture": 10000,
+            "base": 414,
+            "rate": 414,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9442,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 1008000,
+          "fallowDays": 2,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 104,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 104,
+            "nutrientUnits": 963835,
+            "detritusUnits": 109585,
+            "coverUnits": 176579,
+            "moisture": 10000,
+            "base": 416,
+            "rate": 416,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9438,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 1008000,
+          "fallowDays": 3,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 105,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 105,
+            "nutrientUnits": 963431,
+            "detritusUnits": 109022,
+            "coverUnits": 177545,
+            "moisture": 10000,
+            "base": 419,
+            "rate": 419,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9434,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 1008000,
+          "fallowDays": 4,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 106,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 106,
+            "nutrientUnits": 963017,
+            "detritusUnits": 108469,
+            "coverUnits": 178513,
+            "moisture": 10000,
+            "base": 421,
+            "rate": 421,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9430,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 1008000,
+          "fallowDays": 5,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 107,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 107,
+            "nutrientUnits": 962593,
+            "detritusUnits": 107924,
+            "coverUnits": 179482,
+            "moisture": 10000,
+            "base": 423,
+            "rate": 423,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9425,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 1008000,
+          "fallowDays": 6,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 115,
+        "plots": 1,
+        "example": {
+          "cell": 10284,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10284,
+            "day": 115,
+            "nutrientUnits": 956801,
+            "detritusUnits": 110565,
+            "coverUnits": 182633,
+            "moisture": 4370,
+            "base": 431,
+            "rate": 431,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9368,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 1944000,
+          "fallowDays": 1,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 116,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 116,
+            "nutrientUnits": 956127,
+            "detritusUnits": 105736,
+            "coverUnits": 188136,
+            "moisture": 4922,
+            "base": 444,
+            "rate": 444,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9361,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 2016000,
+          "fallowDays": 1,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      },
+      {
+        "day": 117,
+        "plots": 2,
+        "example": {
+          "cell": 10283,
+          "epoch": 0,
+          "form": "broadleaf",
+          "stage": "unplanted",
+          "development": 0,
+          "committedDevelopment": 0,
+          "available": 0,
+          "standing": 0,
+          "wet": false,
+          "harvestedAt": null,
+          "establishedAt": null,
+          "seed": null,
+          "plantingEligibleAt": null,
+          "careCount": 0,
+          "soil": {
+            "cell": 10283,
+            "day": 117,
+            "nutrientUnits": 955281,
+            "detritusUnits": 105852,
+            "coverUnits": 188865,
+            "moisture": 4430,
+            "base": 338,
+            "rate": 338,
+            "nutrientFactor": 1000,
+            "moistureFactor": 1000,
+            "suitability": 1000,
+            "budget": 9352,
+            "suitable": true
+          },
+          "nutrientUnits": 0,
+          "fallowSince": 2016000,
+          "fallowDays": 2,
+          "readyAt": null,
+          "latentQuanta": 0
+        }
+      }
+    ],
+    "stressObserved": true,
+    "blockedObserved": false
+  },
+  "browser": {
+    "opening": {
+      "target": 24168,
+      "sha": "6324aa6eb4af7f9aa54d674bdff0c1b6cb31b8431d4341b870ddae3bde909f48"
+    },
+    "day2": {
+      "target": 72001,
+      "sha": "77806825feca677f153ab6a5575abcdf6f7ff6d2c9053905576911467df814d0"
+    },
+    "day3": {
+      "target": 144001,
+      "sha": "5fea3140abf31da906d1b58624e6fd09a06f08405a207908e2aeb0cf3ddcd048"
+    },
+    "initial": {
+      "fallow": 0,
+      "stressed": 0,
+      "blocked": 0,
+      "meanNutrient": 979363.8309859155,
+      "meanMoisture": 3834.239436619718,
+      "meanSuitability": 993.0985915492957,
+      "uptake": 0,
+      "returned": 0,
+      "exported": 0,
+      "held": 0,
+      "fallowMaxDays": 0,
+      "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+    },
+    "second": {
+      "fallow": 0,
+      "stressed": 0,
+      "blocked": 0,
+      "meanNutrient": 962530.0563380282,
+      "meanMoisture": 3450.774647887324,
+      "meanSuitability": 992.6760563380282,
+      "uptake": 1155612,
+      "returned": 706,
+      "exported": 0,
+      "held": 1154906,
+      "fallowMaxDays": 0,
+      "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+    },
+    "third": {
+      "fallow": 0,
+      "stressed": 0,
+      "blocked": 0,
+      "meanNutrient": 927103.4225352113,
+      "meanMoisture": 3105.676056338028,
+      "meanSuitability": 992.1971830985915,
+      "uptake": 3633738,
+      "returned": 197508,
+      "exported": 772149,
+      "held": 2664081,
+      "fallowMaxDays": 0,
+      "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+    },
+    "plot": {
+      "before": {
+        "cell": 10410,
+        "epoch": 1,
+        "form": "broadleaf",
+        "stage": "mature",
+        "development": 1,
+        "committedDevelopment": 1,
+        "available": 400,
+        "standing": 400,
+        "wet": false,
+        "harvestedAt": null,
+        "establishedAt": null,
+        "seed": null,
+        "plantingEligibleAt": null,
+        "careCount": 0,
+        "soil": {
+          "cell": 10410,
+          "day": 87,
+          "nutrientUnits": 972528,
+          "detritusUnits": 107716,
+          "coverUnits": 169754,
+          "moisture": 2898,
+          "base": 400,
+          "rate": 400,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 9525,
+          "suitable": true
+        },
+        "nutrientUnits": 0,
+        "fallowSince": null,
+        "fallowDays": 0,
+        "readyAt": null,
+        "latentQuanta": 0
+      },
+      "after": {
+        "cell": 10410,
+        "epoch": 2,
+        "form": "broadleaf",
+        "stage": "growing",
+        "development": 0.22659722222222223,
+        "committedDevelopment": 0.22658333333333333,
+        "available": 0,
+        "standing": 0,
+        "wet": false,
+        "harvestedAt": null,
+        "establishedAt": 55686,
+        "seed": null,
+        "plantingEligibleAt": null,
+        "careCount": 0,
+        "soil": {
+          "cell": 10410,
+          "day": 88,
+          "nutrientUnits": 963019,
+          "detritusUnits": 108070,
+          "coverUnits": 169846,
+          "moisture": 2608,
+          "base": 400,
+          "rate": 400,
+          "nutrientFactor": 1000,
+          "moistureFactor": 1000,
+          "suitability": 1000,
+          "budget": 9430,
+          "suitable": true
+        },
+        "nutrientUnits": 9063,
+        "fallowSince": null,
+        "fallowDays": 0,
+        "readyAt": 127686,
+        "latentQuanta": 90.63888888888889
+      },
+      "visual": [
+        {
+          "id": "crop:10410:0:0",
+          "cell": 10410,
+          "type": "broadleaf",
+          "base": 1.0733217185921966,
+          "actualY": 0.30546995997428894,
+          "visual": {
+            "stage": "growing",
+            "development": 0.22659722222222223,
+            "cut": 0,
+            "sx": 0.6017769417134757,
+            "sy": 0.28460243055555556,
+            "suitability": 1000
+          }
+        },
+        {
+          "id": "crop:10410:1:-1",
+          "cell": 10410,
+          "type": "broadleaf",
+          "base": 0.9706347100064159,
+          "actualY": 0.27624499797821045,
+          "visual": {
+            "stage": "growing",
+            "development": 0.22659722222222223,
+            "cut": 0,
+            "sx": 0.6017769417134757,
+            "sy": 0.28460243055555556,
+            "suitability": 1000
+          }
+        }
+      ]
+    },
+    "daily": {
+      "day": 88,
+      "uptakeUnits": 3633738,
+      "returnedUnits": 193730,
+      "exportedUnits": 772149,
+      "held": 2667859,
+      "eventCount": 148,
+      "residual": 0
+    },
+    "ecology": {
+      "poolError": 2.1464074961841106e-10,
+      "environmentEquivalent": 20160.458651000215,
+      "exportedEquivalent": 0.019200000000000002,
+      "initialEquivalent": 20161.25,
+      "cropExportedEquivalent": 0.772149,
+      "cropNutrient": {
+        "uptakeUnits": 3633738,
+        "returnedUnits": 193730,
+        "exportedUnits": 772149,
+        "held": 2667859
+      },
+      "guilds": [
+        {
+          "id": "willow",
+          "cover": 485.00567539370695
+        },
+        {
+          "id": "chestnut",
+          "cover": 383.00392914229593
+        },
+        {
+          "id": "rye",
+          "cover": 278.23262142914666
+        },
+        {
+          "id": "sedge",
+          "cover": 540.2486860545573
+        },
+        {
+          "id": "moss",
+          "cover": 235.95925591263574
+        }
+      ]
+    },
+    "ledger": "Field soil: 0 fallow · 0 stressed · 0 soil-blocked plots; native nutrient 0.927 equivalent / parcel · uptake 3.634 · returned to detritus 0.194 settled · 0.004 pending daily settlement.",
+    "errors": []
+  },
+  "comparison": [
+    {
+      "day": 88,
+      "people": 27,
+      "food": 51,
+      "plots": 71,
+      "unplanted": 0,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 120,
+        "initial": 26512,
+        "grown": 0,
+        "harvested": 26336,
+        "lost": 56,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 70,
+      "seedUsed": 70,
+      "paid": 37,
+      "newPlots": [],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 0
+      },
+      "plannedMoves": 0,
+      "plannedNursery": 0,
+      "sha": "11b2b6bfad8eeca1f3852374a364f86b7d41c1083334762b7d32e4b574b6bf57"
+    },
+    {
+      "day": 89,
+      "people": 27,
+      "food": 34,
+      "plots": 71,
+      "unplanted": 0,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 5038,
+        "initial": 26512,
+        "grown": 14739,
+        "harvested": 36152,
+        "lost": 61,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 98,
+      "seedUsed": 96,
+      "paid": 37,
+      "newPlots": [],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 0
+      },
+      "plannedMoves": 0,
+      "plannedNursery": 0,
+      "sha": "5531c4164379738f60aa39f1471a33760582475788cf69d3bfbb36595bf5b722"
+    },
+    {
+      "day": 90,
+      "people": 27,
+      "food": 40,
+      "plots": 71,
+      "unplanted": 0,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 1665,
+        "initial": 26512,
+        "grown": 45029,
+        "harvested": 69815,
+        "lost": 61,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 163,
+      "seedUsed": 157,
+      "paid": 37,
+      "newPlots": [],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 0
+      },
+      "plannedMoves": 0,
+      "plannedNursery": 0,
+      "sha": "da001840448505786818ebe957040ae639579486701fbdaeeb95c9ec8a6c6094"
+    },
+    {
+      "day": 91,
+      "people": 27,
+      "food": 22,
+      "plots": 71,
+      "unplanted": 0,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 2899,
+        "initial": 26512,
+        "grown": 55205,
+        "harvested": 78753,
+        "lost": 65,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 188,
+      "seedUsed": 183,
+      "paid": 43,
+      "newPlots": [],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 0
+      },
+      "plannedMoves": 0,
+      "plannedNursery": 0,
+      "sha": "e1615a76844000204f2234b46fc0aef4bad8dff5db347bf3420bdfcb1bf181b0"
+    },
+    {
+      "day": 92,
+      "people": 27,
+      "food": 16,
+      "plots": 71,
+      "unplanted": 0,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 598,
+        "initial": 26512,
+        "grown": 86995,
+        "harvested": 112842,
+        "lost": 67,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 253,
+      "seedUsed": 244,
+      "paid": 59,
+      "newPlots": [],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 0
+      },
+      "plannedMoves": 0,
+      "plannedNursery": 0,
+      "sha": "200d736fc3f016f9b3fbbd88927b78604c635acadbd7f480506bca722fd85f90"
+    },
+    {
+      "day": 93,
+      "people": 27,
+      "food": 14,
+      "plots": 71,
+      "unplanted": 0,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 2987,
+        "initial": 26512,
+        "grown": 96790,
+        "harvested": 120243,
+        "lost": 72,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 273,
+      "seedUsed": 267,
+      "paid": 65,
+      "newPlots": [],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 0
+      },
+      "plannedMoves": 0,
+      "plannedNursery": 0,
+      "sha": "5e827c4dbd68bee1acc46f09f0baa141b1d22072538e024168922f8576e47d7d"
+    },
+    {
+      "day": 94,
+      "people": 27,
+      "food": 15,
+      "plots": 71,
+      "unplanted": 0,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 1446,
+        "initial": 26512,
+        "grown": 127244,
+        "harvested": 152234,
+        "lost": 76,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 333,
+      "seedUsed": 329,
+      "paid": 66,
+      "newPlots": [],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 0
+      },
+      "plannedMoves": 0,
+      "plannedNursery": 0,
+      "sha": "bbc762603232d9a21f0efa638426a8beb8ca2d475db4fd6b4e799b15fa017301"
+    },
+    {
+      "day": 95,
+      "people": 27,
+      "food": 5,
+      "plots": 71,
+      "unplanted": 0,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 1916,
+        "initial": 26512,
+        "grown": 137549,
+        "harvested": 162065,
+        "lost": 80,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 358,
+      "seedUsed": 354,
+      "paid": 69,
+      "newPlots": [],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 0
+      },
+      "plannedMoves": 0,
+      "plannedNursery": 0,
+      "sha": "283060a8cf484cf2e5fe53bf61b009ff05c3a311045976255701e6b702a1ae43"
+    },
+    {
+      "day": 96,
+      "people": 27,
+      "food": 11,
+      "plots": 72,
+      "unplanted": 1,
+      "seedSurplus": 0,
+      "transfers": 0,
+      "retainedTransfers": 0,
+      "propagations": 0,
+      "propagated": 0,
+      "balance": {
+        "stock": 779,
+        "initial": 26512,
+        "grown": 169045,
+        "harvested": 194697,
+        "lost": 81,
+        "propagated": 0,
+        "residual": 0
+      },
+      "seedIssued": 420,
+      "seedUsed": 418,
+      "paid": 72,
+      "newPlots": [
+        {
+          "cell": 11166,
+          "source": 10660,
+          "seedId": "seed:crop:89:10660",
+          "sourceKind": "local",
+          "form": "broadleaf"
+        }
+      ],
+      "target": {
+        "cereal": 5,
+        "broadleaf": 20
+      },
+      "plannedMoves": 1,
+      "plannedNursery": 3,
+      "sha": "58d3170d7d451ec3cc4189d9dc5a48f516532bbf47263fb029cbcbdc32d91300"
+    },
+    {
+      "day": 97,
+      "people": 24,
+      "food": 0,
+      "plots": 75,
+      "unplanted": 3,
+      "seedSurplus": 3,
+      "transfers": 1,
+      "retainedTransfers": 1,
+      "propagations": 3,
+      "propagated": 396,
+      "balance": {
+        "stock": 1169,
+        "initial": 26512,
+        "grown": 181077,
+        "harvested": 205941,
+        "lost": 83,
+        "propagated": 396,
+        "residual": 0
+      },
+      "seedIssued": 454,
+      "seedUsed": 445,
+      "paid": 72,
+      "newPlots": [
+        {
+          "cell": 12188,
+          "source": 10661,
+          "seedId": "seed:surplus:crop:96:10661",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 12190,
+          "source": 10920,
+          "seedId": "seed:surplus:crop:96:10920",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 10534,
+          "source": 11425,
+          "seedId": "seed:surplus:crop:96:11425",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        }
+      ],
+      "target": {
+        "cereal": 5,
+        "broadleaf": 17
+      },
+      "plannedMoves": 3,
+      "plannedNursery": 3,
+      "sha": "475d3a8dca46d43c1e579e9336289a23910ccfc0fe076dc4319bcad1cae05225"
+    },
+    {
+      "day": 98,
+      "people": 24,
+      "food": 7,
+      "plots": 78,
+      "unplanted": 3,
+      "seedSurplus": 3,
+      "transfers": 4,
+      "retainedTransfers": 1,
+      "propagations": 6,
+      "propagated": 1066,
+      "balance": {
+        "stock": 1445,
+        "initial": 26512,
+        "grown": 212619,
+        "harvested": 236536,
+        "lost": 84,
+        "propagated": 1066,
+        "residual": 0
+      },
+      "seedIssued": 515,
+      "seedUsed": 508,
+      "paid": 72,
+      "newPlots": [
+        {
+          "cell": 10413,
+          "source": 10538,
+          "seedId": "seed:surplus:crop:97:10538",
+          "sourceKind": "cache",
+          "form": "cereal"
+        },
+        {
+          "cell": 10285,
+          "source": 11297,
+          "seedId": "seed:surplus:crop:97:11297",
+          "sourceKind": "cache",
+          "form": "cereal"
+        },
+        {
+          "cell": 12185,
+          "source": 12062,
+          "seedId": "seed:surplus:crop:97:12062",
+          "sourceKind": "cache",
+          "form": "cereal"
+        }
+      ],
+      "target": {
+        "cereal": 1,
+        "broadleaf": 17
+      },
+      "plannedMoves": 3,
+      "plannedNursery": 3,
+      "sha": "862dbcd333ab1c98e4bb880651a232b0879bfe939c77b3abdb542ce0ff1df31b"
+    },
+    {
+      "day": 99,
+      "people": 23,
+      "food": 0,
+      "plots": 81,
+      "unplanted": 3,
+      "seedSurplus": 3,
+      "transfers": 7,
+      "retainedTransfers": 1,
+      "propagations": 9,
+      "propagated": 1464,
+      "balance": {
+        "stock": 1757,
+        "initial": 26512,
+        "grown": 223575,
+        "harvested": 246779,
+        "lost": 87,
+        "propagated": 1464,
+        "residual": 0
+      },
+      "seedIssued": 546,
+      "seedUsed": 537,
+      "paid": 72,
+      "newPlots": [
+        {
+          "cell": 10409,
+          "source": 10534,
+          "seedId": "seed:surplus:crop:98:10534",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 10408,
+          "source": 11047,
+          "seedId": "seed:surplus:crop:98:11047",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 10912,
+          "source": 11424,
+          "seedId": "seed:surplus:crop:98:11424",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        }
+      ],
+      "target": {
+        "cereal": 1,
+        "broadleaf": 14
+      },
+      "plannedMoves": 3,
+      "plannedNursery": 3,
+      "sha": "59e1d36aa18b7de9de27bb21420904af5d8c1180e27152b145bb6c2b9de2f308"
+    },
+    {
+      "day": 100,
+      "people": 23,
+      "food": 12,
+      "plots": 84,
+      "unplanted": 3,
+      "seedSurplus": 3,
+      "transfers": 10,
+      "retainedTransfers": 1,
+      "propagations": 12,
+      "propagated": 1972,
+      "balance": {
+        "stock": 1399,
+        "initial": 26512,
+        "grown": 256333,
+        "harvested": 279386,
+        "lost": 88,
+        "propagated": 1972,
+        "residual": 0
+      },
+      "seedIssued": 610,
+      "seedUsed": 606,
+      "paid": 72,
+      "newPlots": [
+        {
+          "cell": 10533,
+          "source": 11173,
+          "seedId": "seed:surplus:crop:99:11173",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 10659,
+          "source": 11678,
+          "seedId": "seed:surplus:crop:99:11678",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 10286,
+          "source": 11041,
+          "seedId": "seed:surplus:crop:99:11041",
+          "sourceKind": "cache",
+          "form": "cereal"
+        }
+      ],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 11
+      },
+      "plannedMoves": 3,
+      "plannedNursery": 3,
+      "sha": "be00708bf07409f004c4988a042325a8319b0ecd308ba822d1197837ad1fc714"
+    },
+    {
+      "day": 101,
+      "people": 23,
+      "food": 4,
+      "plots": 87,
+      "unplanted": 3,
+      "seedSurplus": 3,
+      "transfers": 13,
+      "retainedTransfers": 1,
+      "propagations": 15,
+      "propagated": 2396,
+      "balance": {
+        "stock": 1650,
+        "initial": 26512,
+        "grown": 271091,
+        "harvested": 293469,
+        "lost": 88,
+        "propagated": 2396,
+        "residual": 0
+      },
+      "seedIssued": 650,
+      "seedUsed": 643,
+      "paid": 72,
+      "newPlots": [
+        {
+          "cell": 10284,
+          "source": 10408,
+          "seedId": "seed:surplus:crop:100:10408",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 12316,
+          "source": 10535,
+          "seedId": "seed:surplus:crop:100:10535",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 10283,
+          "source": 11166,
+          "seedId": "seed:surplus:crop:100:11166",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        }
+      ],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 8
+      },
+      "plannedMoves": 2,
+      "plannedNursery": 3,
+      "sha": "58abf001f5a1d10218a8a37b19105deed6c6fe9e37b0a25dd1e2fe47581489fb"
+    },
+    {
+      "day": 102,
+      "people": 23,
+      "food": 18,
+      "plots": 89,
+      "unplanted": 4,
+      "seedSurplus": 4,
+      "transfers": 15,
+      "retainedTransfers": 1,
+      "propagations": 18,
+      "propagated": 2724,
+      "balance": {
+        "stock": 1921,
+        "initial": 26512,
+        "grown": 306751,
+        "harvested": 328529,
+        "lost": 89,
+        "propagated": 2724,
+        "residual": 0
+      },
+      "seedIssued": 719,
+      "seedUsed": 712,
+      "paid": 72,
+      "newPlots": [
+        {
+          "cell": 10407,
+          "source": 11175,
+          "seedId": "seed:surplus:crop:101:11175",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 12315,
+          "source": 11679,
+          "seedId": "seed:surplus:crop:101:11679",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        }
+      ],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 7
+      },
+      "plannedMoves": 2,
+      "plannedNursery": 3,
+      "sha": "af3599917fbcf49ca78f19dc403f69d03d9aabe661b48dd488e910602183fde1"
+    },
+    {
+      "day": 103,
+      "people": 23,
+      "food": 13,
+      "plots": 92,
+      "unplanted": 5,
+      "seedSurplus": 5,
+      "transfers": 17,
+      "retainedTransfers": 1,
+      "propagations": 21,
+      "propagated": 3125,
+      "balance": {
+        "stock": 2432,
+        "initial": 26512,
+        "grown": 322970,
+        "harvested": 343707,
+        "lost": 218,
+        "propagated": 3125,
+        "residual": 0
+      },
+      "seedIssued": 760,
+      "seedUsed": 746,
+      "paid": 72,
+      "newPlots": [
+        {
+          "cell": 12317,
+          "source": 10919,
+          "seedId": "seed:surplus:crop:102:10919",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 10282,
+          "source": 10920,
+          "seedId": "seed:surplus:crop:102:10920",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        },
+        {
+          "cell": 10532,
+          "source": 11424,
+          "seedId": "seed:surplus:crop:102:11424",
+          "sourceKind": "cache",
+          "form": "broadleaf"
+        }
+      ],
+      "target": {
+        "cereal": 0,
+        "broadleaf": 4
+      },
+      "plannedMoves": 3,
+      "plannedNursery": 3,
+      "sha": "180f11ba066273744720a8921c0c047dbcdce20a2b95f7371688d5f52295e041"
+    }
+  ],
+  "authority": "Actual native nutrient/detritus and moisture diagnostic constrain crop work and growth. Exact crop uptake, retained pool, residue return and external export via conserved original ecology owner; no calibrated biomass or physical soil disturbance. Existing seed/food authority preserved. No private compute; shadows off.",
+  "limitations": [
+    "Warm standing crop has legacy uncharged biomass assumption; subsequent growth uses exact native nutrient uptake.",
+    "One generic crop quanta maps by declared coefficient to 100 one-millionth-equivalent units, not physical biomass; moisture is old diagnostic, not volumetric soil water. Return 20% of tracked crop nutrient at harvested residue, remaining leaves environment as export.",
+    "Withdrawal and partial-area return committed in crop state at barrier, transferred into ecological detritus at next daily settlement; ledger explicitly distinguishes settled and pending.",
+    "Natural guilds continue to compete while fallow; no magically restored fertility, no calibrated crop species, no physical compaction or topological deformation."
+  ]
+}
