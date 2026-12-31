@@ -1,16 +1,19 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 8,
-  "milestone": "L05",
-  "status": "awaiting-human-acceptance",
-  "question": "Does the complete causal machinery present one coherent inhabited settlement to a human without requiring a receipt browser or a separate mode?",
+  "sequence": 9,
+  "milestone": "L06-shadow-diagnosis",
+  "status": "investigating",
+  "question": "What differs in slider vs continuous-time shadow rendering, and which pass or quantization causes the observed flicker?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Await explicit human visual acceptance of the verified living settlement: watch default at 1×, roam/follow, inspect both mills and warehouse, use overview time rates for multiday assembly. A verified source/browser proof is not human visual acceptance. If the human identifies a legibility/performance issue, fix it on this public track against the same native state. On acceptance persist the human receipt and discuss the next functional frontier; no implicit private compute, canonical adoption, LND08 packaging or scope expansion.",
+  "next": "Read-only controlled comparison in actual L05 public view, same fixed camera and sun times, static vs moving actors, full versus direct-only rendering. Diagnose before patching; human baseline accepted with follow-up issue. No private compute/writes or canonical adoption.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
-  "inFlight": null,
+  "inFlight": {
+    "id": "L06-shadow-diagnosis",
+    "mode": "test-only harness; no runtime patch"
+  },
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-integration/",
@@ -127,7 +130,7 @@
   },
   "last": {
     "id": "L05",
-    "status": "qualified-awaiting-human-acceptance",
+    "status": "human-accepted-baseline",
     "at": "2026-12-31T12:10:16.477Z",
     "source": "2fc570ef20dce7861f44fa7b78fd0e2c4c718b3e",
     "openingRun": 52958362809,
@@ -176,7 +179,10 @@
     "livePaid": 37,
     "evidence": "evidence/L05.json",
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement.html?v=9136a18a93f2d78737b4ceb0b9df8d9c9916762e",
-    "humanAcceptance": false
+    "humanAcceptance": true,
+    "acceptedAt": "2026-12-31T12:20:12.101Z",
+    "comment": "Okay. This is good. We have a solid baseline.",
+    "knownIssue": "Flickering shadows with continuously advancing time; prior slider was smoother. No runtime fix made."
   },
   "priorConstruction": {
     "id": "L04",
