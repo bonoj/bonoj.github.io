@@ -1,0 +1,23 @@
+name: Arbitraria integration live observation
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/live-request.json']
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node jit/arbitraria-integration/tests/live.mjs
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 pngjs@7.0.0
+      - run: npx playwright install chromium
+      - run: INTEGRATION_LIVE=1 node jit/arbitraria-integration/tests/iv001-browser.mjs
+      - run: MACHINERY_LIVE=1 node jit/arbitraria-machinery/tests/world-admission-browser.mjs
