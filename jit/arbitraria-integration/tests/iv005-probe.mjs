@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {recoverA007,frameView} from '../recovery.mjs';
+import {resumeSharedSession} from '../shared-iv3.mjs';
+import {gridAccess} from '../operational-actors.mjs';
+import {frozenSnapshot} from '../../arbitraria-machinery/world-admission.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url))),a=recoverA007(),iv2=read('iv002-data.json'),iv3=read('iv003-data.json'),s=resumeSharedSession(a,[...iv2.commands,...iv3.actual.actions]),r=s.snapshot(),frame=s.frame(),c=gridAccess(frame,a.world),face=r.binding.workshop.workface,point=c.point(face),view=frameView(frame),world={...a.world,cultivationFrames:[...a.world.cultivationFrames,{tick:r.tick,plots:r.plots.map(p=>[p.cell,p.coverage])}]},snap=frozenSnapshot(world,view,r.tick);
+const local=snap.obstacles.filter(o=>Math.hypot(o.x-point[0],o.z-point[2])<6),near=snap.buildings.filter(b=>Math.hypot(b.x-point[0],b.z-point[2])<8).map(b=>({id:b.id,x:b.x,z:b.z,width:b.width,depth:b.depth,angle:b.angle,role:b.role}));
+const samples=[];for(let z=-1.5;z<=1.5;z+=.5)for(let x=-1.5;x<=1.5;x+=.5)samples.push({x,z,h:c.elevation(point[0]+x,point[2]+z)-point[1],depth:c.depth(point[0]+x,point[2]+z),safe:c.safe(point[0]+x,point[2]+z)});
+console.log('IV005_PROBE '+JSON.stringify({revision:r.revision,tick:r.tick,site:r.needs.site,roleDemand:r.needs.civic,legacy:r.needs.legacyProxy,food:r.population['site:11300'],face,point,depth:frame.land.water.depth[face],samples,local,near,projects:a.history.fabric.filter(b=>['reserved','foundation','frame','shell'].includes(b.stage)).map(b=>({id:b.id,role:b.role,family:b.family,stage:b.stage,spent:b.spent,reserved:b.reserved,size:b.size})),crew:r.slots['site:11300'].filter(x=>x.kind==='available-industry')}));
