@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "L02",
-  "status": "qualified-await-live",
+  "status": "complete",
   "source": "6c6cf57ff34eb4ae29f994631ac7e1b94462885a",
   "candidate": "b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72",
   "plantRun": 52946499482,
@@ -2346,5 +2346,295 @@
     "errors": []
   },
   "privateCompute": false,
-  "canonicalAdoption": false
+  "canonicalAdoption": false,
+  "publication": {
+    "commit": "b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72",
+    "publisher": 52948426949,
+    "observer": 52948414517,
+    "verifiedFiles": 273,
+    "attempt": 3
+  },
+  "liveBrowser": {
+    "sha": "49f3436413401b9d611ea40ec929dbfea77438c4d2f0c628ae2322a268809c98",
+    "target": 143067,
+    "day": 80,
+    "samples": 7,
+    "maxSpeed": 1.248916313234991,
+    "maxPenetration": 0,
+    "maxStanceError": 1.7763568394002505e-15,
+    "actualCargo": 91,
+    "simultaneous": 0,
+    "leases": 23,
+    "boundarySamples": 20,
+    "counts": {
+      "rawAtMill": 0,
+      "transit": 0,
+      "buffer": 0,
+      "active": 0,
+      "timber": 51,
+      "residue": 20,
+      "installed": 9,
+      "harvested": 80
+    },
+    "farm": {
+      "day": 80,
+      "diagnostics": {
+        "nodes": 27305,
+        "valid": 17490,
+        "edges": 30714,
+        "plots": 72,
+        "stations": 72,
+        "drops": 5,
+        "actors": 15,
+        "workers": 15,
+        "jobs": 267,
+        "harvests": 72,
+        "plannedArea": 180,
+        "plannedQuanta": 26511,
+        "duration": 48000,
+        "unassigned": 0
+      },
+      "totalHarvest": 54657,
+      "totalDelivered": 49635,
+      "held": 5022,
+      "creditedQuanta": 49000,
+      "dayJobs": 47,
+      "harvestedPlots": 15,
+      "seals": [
+        {
+          "day": 78,
+          "units": 24,
+          "deliveries": 13,
+          "completedPlots": 67,
+          "totalHarvest": 24174,
+          "totalDelivered": 24174,
+          "held": 0,
+          "credit": 24000,
+          "plan": "23e4a41a1fefc46f3e80750fc30b197de5c29076de604174becc2809de8001bd"
+        },
+        {
+          "day": 79,
+          "units": 25,
+          "deliveries": 14,
+          "completedPlots": 70,
+          "totalHarvest": 49635,
+          "totalDelivered": 49635,
+          "held": 0,
+          "credit": 49000,
+          "plan": "7ceb14b447f087fc066e4eec7b8cfe3d0a673608f463649d0689a69f98b778a6"
+        }
+      ],
+      "sealed": null
+    },
+    "environment": {
+      "tick": 182,
+      "revision": "faef94595cba08dfb766a112d2190f9e29eba20b5c6aa8272cd4770a1195ebfd",
+      "environmentDigest": "2970e5ecc0c396783215fc514dc53021cd31a5d885e0a2f35dad51d53fe83dc8",
+      "depthDigest": "c349a1874d4635ad61dd6766bd4697aa441aa73cd21ab1dda0e0059ceaaf52fe",
+      "farms": 511,
+      "locality": {
+        "sourceNodes": 2873,
+        "renderVertices": 15625,
+        "renderTriangles": 30752,
+        "dirtyChunks": 107,
+        "totalChunks": 169,
+        "dirtyCells": 9536,
+        "totalCells": 15376,
+        "evaluatedVertices": 9930,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 7604,
+        "waterPositionVertices": 32979,
+        "waterNormalVertices": 32979,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 3,
+        "setupMs": 21,
+        "updateMs": 125.09999999997672,
+        "worldObjectsPreserved": true,
+        "groundGeometryPreserved": true,
+        "waterGeometryPreserved": true,
+        "fullBuilds": 0
+      },
+      "plantVisibilityChanged": 0,
+      "plantVisibilityPreserved": true,
+      "sourceUnchanged": true,
+      "authority": "current native accepted cultivation and quantized water; original vegetation and architecture reference"
+    },
+    "actors": [
+      {
+        "id": "site:11300:slot:021",
+        "phase": "idle",
+        "root": [
+          227.434,
+          14.687292277480704,
+          67.70240000000001
+        ],
+        "held": null
+      },
+      {
+        "id": "site:11300:slot:022",
+        "phase": "idle",
+        "root": [
+          226,
+          14.117679397391756,
+          82
+        ],
+        "held": null
+      },
+      {
+        "id": "site:11300:slot:001",
+        "phase": "carry-walk",
+        "root": [
+          234.97397699868878,
+          14.45346265369473,
+          103.6
+        ],
+        "held": 402
+      },
+      {
+        "id": "site:11300:slot:002",
+        "phase": "carry-walk",
+        "root": [
+          245.5025416840847,
+          14.77505419140128,
+          95.6
+        ],
+        "held": 242
+      },
+      {
+        "id": "site:11300:slot:003",
+        "phase": "tend",
+        "root": [
+          236,
+          14.714124368478796,
+          111.6
+        ],
+        "held": 402
+      },
+      {
+        "id": "site:11300:slot:004",
+        "phase": "carry-walk",
+        "root": [
+          250.89124198615494,
+          15.074369251315206,
+          91.6
+        ],
+        "held": 171
+      },
+      {
+        "id": "site:11300:slot:005",
+        "phase": "carry-walk",
+        "root": [
+          246,
+          15.128426005476136,
+          118.26840404271486
+        ],
+        "held": 320
+      },
+      {
+        "id": "site:11300:slot:006",
+        "phase": "tend",
+        "root": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "held": 402
+      },
+      {
+        "id": "site:11300:slot:007",
+        "phase": "carry-walk",
+        "root": [
+          209.29533544673183,
+          13.384063491571325,
+          80.31730070991553
+        ],
+        "held": 394
+      },
+      {
+        "id": "site:11300:slot:008",
+        "phase": "carry-walk",
+        "root": [
+          248.30158179358327,
+          14.950310611312474,
+          91.6
+        ],
+        "held": 164
+      },
+      {
+        "id": "site:11300:slot:009",
+        "phase": "carry-walk",
+        "root": [
+          238,
+          14.798520652040226,
+          112.9795493625488
+        ],
+        "held": 402
+      },
+      {
+        "id": "site:11300:slot:010",
+        "phase": "carry-walk",
+        "root": [
+          241.6519255345433,
+          15.110113735315467,
+          119.6
+        ],
+        "held": 402
+      },
+      {
+        "id": "site:11300:slot:011",
+        "phase": "carry-walk",
+        "root": [
+          242,
+          15.108068738712163,
+          119.45188615867723
+        ],
+        "held": 402
+      },
+      {
+        "id": "site:11300:slot:012",
+        "phase": "carry-walk",
+        "root": [
+          245.79160765479526,
+          14.834010498676495,
+          91.6
+        ],
+        "held": 350
+      },
+      {
+        "id": "site:11300:slot:013",
+        "phase": "carry-walk",
+        "root": [
+          246,
+          15.225860906708325,
+          120.90511492015878
+        ],
+        "held": 401
+      },
+      {
+        "id": "site:11300:slot:014",
+        "phase": "carry-walk",
+        "root": [
+          233.85911473904503,
+          14.42632950793515,
+          103.6
+        ],
+        "held": 402
+      },
+      {
+        "id": "site:11300:slot:015",
+        "phase": "carry-walk",
+        "root": [
+          250,
+          15.088873823231701,
+          88.81365486741151
+        ],
+        "held": 166
+      }
+    ],
+    "errors": []
+  }
 }
