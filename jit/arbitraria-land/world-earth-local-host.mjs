@@ -298,12 +298,23 @@ export async function createLandHost(){
 // LND03: additive derived-frame seam on the already-qualified actual world host.
 // Reuse build() for original terrain/water/architecture/vegetation/lighting.
 let earthFrameTag='original';const earthBaseHeights=growth.frame.heights.slice(),earthBaseDepth=growth.frame.depth.slice();
-export function applyEarthFrame(frame,receipt,baseline=false){
+export function applyWaterFrame(frame,earthReceipt,waterReceipt,baseline=false){
+ const base=growth.frame,b=waterReceipt.sourceGrid,n=base.size;
+ if(waterReceipt.kind!=='water'||waterReceipt.canonicalChanges!==false||waterReceipt.commissioned!==false||Math.abs(waterReceipt.balance)>1e-7||Math.abs(waterReceipt.collarBalance)>1e-7||b.size!==n||b.spacing!==base.spacing)throw Error('water receipt authority');
+ let delta=0;for(let k=0;k<base.depth.length;k++){const v=frame.depth[k],d=waterReceipt.depthChanges[k]??0,i=k%n,j=Math.floor(k/n);
+ if(!Number.isFinite(v)||v<0||Math.abs(v-base.depth[k]-d)>1e-9||(d!==0&&(i<b.i0||i>b.i1||j<b.j0||j>b.j1||base.ocean[k])))throw Error('unaccounted water '+k);
+ delta+=d*base.spacing**2;
+ }
+ if(Math.abs(delta-waterReceipt.rain+waterReceipt.exported)>1e-7)throw Error('water mass mismatch');
+ return applyDerivedFrame(frame,earthReceipt,baseline,waterReceipt);
+}
+export function applyEarthFrame(frame,receipt,baseline=false){return applyDerivedFrame(frame,receipt,baseline,null);}
+function applyDerivedFrame(frame,receipt,baseline=false,water=null){
  const base=growth.frame,chosen=baseline?base:frame;
  if(!receipt||receipt.canonicalChanges!==false||receipt.commissioned!==false)throw Error('earth receipt authority');
- if(chosen.size!==base.size||chosen.spacing!==base.spacing||chosen.heights.length!==base.heights.length||chosen.depth!==base.depth||chosen.ocean!==base.ocean||chosen.cover!==base.cover)throw Error('earth frame source/depth identity');
+ if(chosen.size!==base.size||chosen.spacing!==base.spacing||chosen.heights.length!==base.heights.length||(!water&&chosen.depth!==base.depth)||chosen.ocean!==base.ocean||chosen.cover!==base.cover)throw Error('earth frame source/depth identity');
  const changes=baseline?{}:receipt.changes,points=[];for(let i=0;i<chosen.heights.length;i++){const expected=base.heights[i]+(changes[i]??0);if(Math.abs(chosen.heights[i]-expected)>1e-9)throw Error('unaccounted height change '+i);}
- const tag=baseline||!Object.keys(changes).length?'original':receipt.revision;
+ const tag=baseline||(!Object.keys(changes).length&&(!water||!Object.keys(water.depthChanges).length))?'original':receipt.revision+(water?':'+water.boundary+':'+water.forcing+':'+water.step:'');
  const updateStart=performance.now();let local=null;
  if(!localTerrainObjects){localTerrainObjects=group.children.slice();localTerrainGround=groundMesh.geometry;localTerrainWater=localTerrainSurface.water;}
  if(tag!==earthFrameTag){
@@ -313,6 +324,6 @@ export function applyEarthFrame(frame,receipt,baseline=false){
  }
  const locality={...localTerrainSurface.inspect(),...(local??{sourceNodes:0,dirtyChunks:0,dirtyCells:0,evaluatedVertices:0,positionVertices:0,normalVertices:0,waterTrianglesReclipped:0,waterTopologyChanged:false,updateMs:0,totalChunks:Math.ceil(124/10)**2,totalCells:124*124}),worldObjectsPreserved:group.children.length===localTerrainObjects.length&&group.children.every((x,i)=>x===localTerrainObjects[i]),groundGeometryPreserved:groundMesh.geometry===localTerrainGround,waterGeometryPreserved:localTerrainSurface.water===localTerrainWater,fullBuilds:0,applyMs:performance.now()-updateStart};
  const n=base.size,s=base.spacing,half=(n-1)*s/2;for(const k of Object.keys(changes).map(Number)){const x=k%n*s-half,z=Math.floor(k/n)*s-half;points.push({index:k,x,z,expected:base.heights[k]+changes[k],actual:elevation(x,z),base:base.heights[k]});}
- const observed={tag:earthFrameTag,baseline:baseline||tag==='original',points,maximumHeightError:Math.max(0,...points.map(p=>Math.abs(p.expected-p.actual))),depthIdentity:chosen.depth===base.depth,topologyRestored:topology.receipt().enabled===Boolean(dynamicLighting&&correctedTopology),locality,sourceUnchanged:base===growth.frame&&base.heights.every((v,i)=>v===earthBaseHeights[i])&&base.depth.every((v,i)=>v===earthBaseDepth[i]),authority:'read-only original plus declared derived frame; no world installation'};
+ const observed={tag:earthFrameTag,baseline:baseline||tag==='original',points,maximumHeightError:Math.max(0,...points.map(p=>Math.abs(p.expected-p.actual))),depthIdentity:chosen.depth===base.depth,waterAccounted:!!water,topologyRestored:topology.receipt().enabled===Boolean(dynamicLighting&&correctedTopology),locality,sourceUnchanged:base===growth.frame&&base.heights.every((v,i)=>v===earthBaseHeights[i])&&base.depth.every((v,i)=>v===earthBaseDepth[i]),authority:'read-only original plus declared derived frame; no world installation'};
  document.body.dataset.earthFrame=JSON.stringify(observed);return observed;
 }

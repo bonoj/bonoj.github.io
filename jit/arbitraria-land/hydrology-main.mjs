@@ -1,0 +1,19 @@
+import {createLandHost,applyWaterFrame} from './world-earth-local-host.mjs';
+import {recoverWaterStudy,runoff,waterOutcome,WATER_POLICY} from './hydrology.mjs';
+const $=id=>document.getElementById('water-'+id),fmt=(x,n=2)=>x.toFixed(n);
+let host,study,variants,series,step=0,baseline=false,timer=null,terrain='original',boundary='sealed',forcing='storm',publishVersion=0;
+const stop=()=>{if(timer!==null){clearTimeout(timer);timer=null;}$('play').textContent='Play';};
+function present(){
+ const {frame,receipt}=series.snapshots[step],earth=variants[terrain].receipt,local=applyWaterFrame(frame,earth,receipt,baseline),outcome=waterOutcome(study,frame,earth),q=++publishVersion;
+ $('step').value=step;$('time').textContent=step+'s';$('store').textContent=fmt(receipt.stored);$('rain').textContent=fmt(receipt.rain);$('export').textContent=fmt(receipt.exported);$('depth').textContent=fmt(receipt.maximumDepth*100,1);
+ $('baseline').textContent=baseline?'Derived world':'Original world';$('status').textContent=baseline?'Original renderer restored; comparator ledger retained':'Actual source terrain + conserved derived surface water';
+ $('detail').textContent='Initial study-rectangle bilinear volume '+fmt(receipt.patchInitial)+' m³ → '+fmt(receipt.patchStorage)+' m³\nFull nodal influence: '+fmt(receipt.initial)+' + '+fmt(receipt.rain)+' − '+fmt(receipt.exported)+' = '+fmt(receipt.stored)+' m³\nMass residual '+receipt.balance.toExponential(2)+' m³; collar '+receipt.collarBalance.toExponential(2)+' m³\nFootprint '+fmt(outcome.footprintWater*100,1)+' cm · access '+fmt(outcome.accessMax*100,1)+' cm · '+outcome.wetSamples+'/'+outcome.samples+' wet approach samples\nDirect support: '+(outcome.support.directEligible?'eligible proposal':outcome.support.reasons.join(', '))+'\nStrand: '+local.locality.dirtyChunks+'/'+local.locality.totalChunks+' chunks; '+local.locality.waterTrianglesReclipped+' water triangles reclipped; '+fmt(local.locality.applyMs,1)+' ms CPU.\nOpen = downhill outflow to declared exterior sink, no incoming source. No infiltration, sediment or canonical changes.';
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{if(q!==publishVersion)return;const w=host.read();document.body.dataset.waterState=JSON.stringify({terrain,boundary,forcing,step,baseline,receipt,outcome,frame:local,world:w});document.body.dataset.waterReady='true';}));
+}
+function reset(){stop();terrain=$('terrain').value;boundary=$('boundary').value;forcing=$('forcing').value;series=runoff(study.frame,variants[terrain].frame,study.patch,{boundary,forcing});step=0;baseline=false;present();}
+function setStep(v){step=Math.max(0,Math.min(WATER_POLICY.steps,v));baseline=false;present();}
+function tick(){if(step>=WATER_POLICY.steps){stop();return;}setStep(step+4);timer=setTimeout(tick,220);}
+try{host=await createLandHost();const survey=await(await fetch('./survey-receipt.json?v=7bb51826')).json();({study,variants}=recoverWaterStudy(host.source.world,host.source.frame,survey));host.focus(study.candidate.pad.x,study.candidate.pad.z);for(const id of ['terrain','boundary','forcing','play','reset','end','step','baseline','focus'])$(id).disabled=false;
+ for(const id of ['terrain','boundary','forcing'])$(id).onchange=reset;$('reset').onclick=()=>{stop();setStep(0);};$('end').onclick=()=>{stop();setStep(WATER_POLICY.steps);};$('step').onchange=()=>{stop();setStep(+$('step').value);};$('baseline').onclick=()=>{stop();baseline=!baseline;present();};$('focus').onclick=()=>host.focus(study.candidate.pad.x,study.candidate.pad.z);
+ $('play').onclick=()=>{if(timer!==null){stop();return;}if(step===WATER_POLICY.steps)setStep(0);$('play').textContent='Pause';timer=setTimeout(tick,0);};reset();
+}catch(e){$('status').textContent='Water study blocked: '+e.message;document.body.dataset.waterError=e.message;throw e;}

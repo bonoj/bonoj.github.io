@@ -55,3 +55,7 @@ Use **Try editable alternative** for the explicit hypothetical scenario. Step/pr
 ## LND03 performance correction — Strand locality
 
 The human observed a freeze on changing terrain and correctly identified the full-region `build()` invalidation problem. Recovered actual Abyss/Strand Arcana terrain and its persistent dirty-chunk extraction. [Source/architecture and measurements](STRAND-LOCAL.md). Same actual 3-node transformation, identical native receipt and exact terrain/vegetation fingerprints. Old synchronous apply 6421.3ms vs 24.6ms local on one matched runner (~261×); 4/169 chunks, 8 actual vertex positions, 22 normals, 28 water triangles reclipped, no whole-region rebuild. Original vegetation/structures, ground and water geometries unchanged. Live phone performance still for human observation. Next hydrology uses this local projection seam, not the superseded full build. 
+
+## LND04: conserved surface water
+
+[Run the native surface-water study](hydrology.html) · [Numerical and rendering contract](HYDROLOGY.md). Original, balanced and route-datum ground; sealed/open boundaries and declared rain versus no rain. No new world renderer or canonical state.

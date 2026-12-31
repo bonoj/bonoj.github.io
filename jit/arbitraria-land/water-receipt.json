@@ -1,0 +1,2899 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "policy": {
+    "dt": 1,
+    "steps": 120,
+    "rainDepth": 0.12,
+    "roughness": 0.045,
+    "maxDonorFraction": 0.25,
+    "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+  },
+  "patch": {
+    "schema": 1,
+    "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+    "tick": 144,
+    "sourceGrid": {
+      "size": 127,
+      "spacing": 4,
+      "half": 252,
+      "i0": 111,
+      "i1": 118,
+      "j0": 90,
+      "j1": 98
+    },
+    "worldBounds": {
+      "x0": 192,
+      "x1": 220,
+      "z0": 108,
+      "z1": 140
+    },
+    "candidateId": "reduction:site:6951→site:14727:5:181/246:right",
+    "facilityId": "site:11300:B6",
+    "routeId": "site:6951→site:14727:5",
+    "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+    "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+    "id": "8bd31d91"
+  },
+  "sourceBefore": "bf7d7bdfc45f26b8df1151091c44e3e0d9b4aec374ee841271c899f23e1ce84d",
+  "observations": 1452,
+  "maxBalance": 2.913225216616411e-13,
+  "rows": [
+    {
+      "terrain": "original",
+      "boundary": "sealed",
+      "forcing": "dry",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "dry",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "dry",
+            "step": 120,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.994785190769996,
+            "balance": 7.105427357601002e-15,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 17.71877759487979,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452494,
+            "collarBalance": -2.1316282072803006e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": 0.44157731527387795,
+              "11542": 0.340320689572924,
+              "11543": 0.2710890150302645,
+              "11544": 0.2288623028280002,
+              "11545": 0.20688915207420794,
+              "11546": 0.19706647008824943,
+              "11547": 0.1905956983788622,
+              "11548": 0.17783075605909926,
+              "11668": -0.033638488452467696,
+              "11669": -0.03454138037874924,
+              "11670": -0.031381667054401256,
+              "11671": -0.029714085846356087,
+              "11672": -0.029565517293716242,
+              "11673": -0.03016008917074832,
+              "11674": -0.03029528201126507,
+              "11675": -0.021320068793294546,
+              "11795": -0.034792678125798254,
+              "11796": -0.0315973865280142,
+              "11797": -0.029848163161687345,
+              "11798": -0.03048923960565557,
+              "11799": -0.03153454902538324,
+              "11800": -0.032622718979853915,
+              "11801": -0.033698888188239726,
+              "11802": -0.02995163386124294,
+              "11922": -0.03192478736359381,
+              "11923": -0.029851160206728518,
+              "11924": -0.030080517578063615,
+              "11925": -0.031145288438290366,
+              "11926": -0.032296237142103695,
+              "11927": -0.033487822437354826,
+              "11928": -0.03471578952332803,
+              "11929": -0.03213360275375671,
+              "12049": -0.030098807742536534,
+              "12050": -0.02939838896863193,
+              "12051": -0.03038681912526263,
+              "12052": -0.03153064963669444,
+              "12053": -0.03274757774979442,
+              "12054": -0.034024659401547815,
+              "12055": -0.0353738451922803,
+              "12056": -0.0338126561858611,
+              "12176": -0.028743339466470078,
+              "12177": -0.02949113696243285,
+              "12178": -0.030533925552306117,
+              "12179": -0.03171792559954401,
+              "12180": -0.03299608801418656,
+              "12181": -0.0343595932098728,
+              "12182": -0.03582583325229431,
+              "12183": -0.03519336363140177,
+              "12303": -0.028703622494556033,
+              "12304": -0.029501637668208142,
+              "12305": -0.030561414906284015,
+              "12306": -0.03178279869895022,
+              "12307": -0.033125319144675675,
+              "12308": -0.03458007878779174,
+              "12309": -0.036167264888885414,
+              "12310": -0.03637888998368427,
+              "12430": -0.02866014780420683,
+              "12431": -0.029469945283729638,
+              "12432": -0.030540887612744004,
+              "12433": -0.03179908600899751,
+              "12434": -0.03320739144459612,
+              "12435": -0.0347573655243565,
+              "12436": -0.036471502465972055,
+              "12437": -0.037445892290706516,
+              "12557": -0.028663982624850124,
+              "12558": -0.02947022518652378,
+              "12559": -0.030547973254894667,
+              "12560": -0.031839317578756514,
+              "12561": -0.03331176786085888,
+              "12562": -0.03495878909989599,
+              "12563": -0.036805651123309496,
+              "12564": -0.03845879595684035
+            },
+            "maximumDepth": 0.4854926384903351,
+            "minimumDepth": 0.00018874759508128138,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.0022403107164850355,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.002178945268112863,
+            "wetSamples": 0,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "unknown substrate"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 17.71877759487979,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "original",
+      "boundary": "sealed",
+      "forcing": "storm",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "storm",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "storm",
+            "step": 120,
+            "rain": 138.23999999999998,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 178.2347851907701,
+            "balance": -1.4210854715202004e-13,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 108.38646571074831,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 190.026537834525,
+            "collarBalance": -8.526512829121202e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": 0.8201876876975337,
+              "11542": 0.9241385960086103,
+              "11543": 0.6419955080369076,
+              "11544": 0.8263400659317003,
+              "11545": 0.5997645642069696,
+              "11546": 0.8288065355816455,
+              "11547": 0.6045931483991981,
+              "11548": 0.7710286346871997,
+              "11668": 0.41648537568446686,
+              "11669": 0.28814395198846976,
+              "11670": 0.3592273660336539,
+              "11671": 0.26522784523703385,
+              "11672": 0.3950798759520518,
+              "11673": 0.3204547397786834,
+              "11674": 0.5243415023080771,
+              "11675": 0.37897420535841025,
+              "11795": 0.000016189639918978704,
+              "11796": -0.007349182541502481,
+              "11797": -0.005908684665565312,
+              "11798": -0.000512518898821604,
+              "11799": 0.003914194710905504,
+              "11800": 0.03484991176577949,
+              "11801": 0.08549058719336994,
+              "11802": 0.20471445326722312,
+              "11922": -0.012333029995921719,
+              "11923": -0.012989234765968034,
+              "11924": -0.010227608315916695,
+              "11925": -0.009363185636185614,
+              "11926": -0.008078997852474477,
+              "11927": -0.007012471790869848,
+              "11928": -0.004367647442446859,
+              "11929": 0.037741046248445126,
+              "12049": -0.015431610273517322,
+              "12050": -0.012662857136034912,
+              "12051": -0.011888688942865079,
+              "12052": -0.011406640504790191,
+              "12053": -0.010495649672943898,
+              "12054": -0.010003919980339497,
+              "12055": -0.009441442815370474,
+              "12056": 0.01905332005427421,
+              "12176": -0.016273049843541717,
+              "12177": -0.014369087621368983,
+              "12178": -0.013834215779890385,
+              "12179": -0.013828713318705305,
+              "12180": -0.013589161870857902,
+              "12181": -0.013597607352534527,
+              "12182": -0.013744594737496774,
+              "12183": 0.008483020058568547,
+              "12303": -0.017996953591408512,
+              "12304": -0.01624240156503403,
+              "12305": -0.015954568939919825,
+              "12306": -0.01622191560743796,
+              "12307": -0.016730757074124886,
+              "12308": -0.01735525283076087,
+              "12309": -0.017842613553979772,
+              "12310": -0.001424782009500962,
+              "12430": -0.019814648892932288,
+              "12431": -0.018522589578520023,
+              "12432": -0.01857272544118628,
+              "12433": -0.01913344122268494,
+              "12434": -0.019935633574652334,
+              "12435": -0.020881701436477315,
+              "12436": -0.021860667084368277,
+              "12437": -0.011737185389423345,
+              "12557": -0.022434238781545265,
+              "12558": -0.02190568648402543,
+              "12559": -0.022381540735207348,
+              "12560": -0.023259665097660705,
+              "12561": -0.02436372845794437,
+              "12562": -0.025640532545715813,
+              "12563": -0.027071500531434766,
+              "12564": -0.02305779364721636
+            },
+            "maximumDepth": 0.965904449485083,
+            "minimumDepth": 0.006418491438386141,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.04095369161958604,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.03668293957734975,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 108.38646571074831,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "original",
+      "boundary": "open",
+      "forcing": "dry",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "dry",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "dry",
+            "step": 120,
+            "rain": 0,
+            "exported": 38.02954250987677,
+            "initial": 39.99478519077,
+            "stored": 1.9652426808933103,
+            "balance": -7.704947790898586e-14,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 1.4522032045933124,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 13.756995324648223,
+            "collarBalance": -7.105427357601002e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": -0.04129570362896204,
+              "11542": -0.03929223678367857,
+              "11543": -0.03674089373794747,
+              "11544": -0.03419905876674006,
+              "11545": -0.03195420671306885,
+              "11546": -0.031006592912352027,
+              "11547": -0.032145661935739256,
+              "11548": -0.0377741639963339,
+              "11668": -0.03834973233559275,
+              "11669": -0.03542877759590336,
+              "11670": -0.03204881318098084,
+              "11671": -0.030246969246790645,
+              "11672": -0.03035796521804358,
+              "11673": -0.03125528390419459,
+              "11674": -0.03216358298264807,
+              "11675": -0.03186873153588958,
+              "11795": -0.035305948248934016,
+              "11796": -0.03160234029464732,
+              "11797": -0.02984991271553329,
+              "11798": -0.030490842643112477,
+              "11799": -0.03153648723514071,
+              "11800": -0.032625785009190625,
+              "11801": -0.03374243053059471,
+              "11802": -0.0345100349669632,
+              "11922": -0.03210877109104748,
+              "11923": -0.02985279232077898,
+              "11924": -0.03008128129036778,
+              "11925": -0.03114573040714076,
+              "11926": -0.0322965053628722,
+              "11927": -0.03348807022949821,
+              "11928": -0.03473367938065663,
+              "11929": -0.035863621672333465,
+              "12049": -0.03009959205081441,
+              "12050": -0.02939876039896643,
+              "12051": -0.03038702509479827,
+              "12052": -0.031530767941553545,
+              "12053": -0.032747646619977956,
+              "12054": -0.03402472702439208,
+              "12055": -0.035382639529183926,
+              "12056": -0.036741967998914306,
+              "12176": -0.028743344851522284,
+              "12177": -0.029491141003797412,
+              "12178": -0.030533928411617527,
+              "12179": -0.03171792759276194,
+              "12180": -0.03299608942873286,
+              "12181": -0.034359604028272484,
+              "12182": -0.03583015349361172,
+              "12183": -0.037379553047706154,
+              "12303": -0.02870362252397529,
+              "12304": -0.029501637697248503,
+              "12305": -0.030561414931821376,
+              "12306": -0.03178279872063101,
+              "12307": -0.03312531917329991,
+              "12308": -0.034580082358608294,
+              "12309": -0.036169285145408375,
+              "12310": -0.037898881804488194,
+              "12430": -0.028660147804360075,
+              "12431": -0.029469945283918185,
+              "12432": -0.03054088761294463,
+              "12433": -0.031799086009214494,
+              "12434": -0.03320739144839967,
+              "12435": -0.034757366768592646,
+              "12436": -0.03647234013910184,
+              "12437": -0.03838407978574589,
+              "12557": -0.028663982624850686,
+              "12558": -0.029470225186524642,
+              "12559": -0.030547973254895767,
+              "12560": -0.031839317578762086,
+              "12561": -0.03331176786208617,
+              "12562": -0.034958789500707896,
+              "12563": -0.03680591862993218,
+              "12564": -0.03890666863147461
+            },
+            "maximumDepth": 0.006594168731424403,
+            "minimumDepth": 0.00018874759508072148,
+            "exportFaces": [
+              {
+                "key": "11541:11540",
+                "volume": 1.3756736844265998
+              },
+              {
+                "key": "11541:11414",
+                "volume": 2.6724315455105
+              },
+              {
+                "key": "11542:11415",
+                "volume": 2.4356013817632522
+              },
+              {
+                "key": "11543:11416",
+                "volume": 2.4274157023104928
+              },
+              {
+                "key": "11544:11417",
+                "volume": 2.56335187730764
+              },
+              {
+                "key": "11545:11418",
+                "volume": 3.0437124072485195
+              },
+              {
+                "key": "11546:11419",
+                "volume": 3.522700604621559
+              },
+              {
+                "key": "11547:11420",
+                "volume": 4.045446113865973
+              },
+              {
+                "key": "11548:11421",
+                "volume": 4.0365547116838805
+              },
+              {
+                "key": "11668:11667",
+                "volume": 0.9358720378192605
+              },
+              {
+                "key": "11675:11676",
+                "volume": 0.8703226273036129
+              },
+              {
+                "key": "11795:11794",
+                "volume": 0.616944157976543
+              },
+              {
+                "key": "11802:11803",
+                "volume": 1.4775290673800066
+              },
+              {
+                "key": "11922:11921",
+                "volume": 0.36219435406377654
+              },
+              {
+                "key": "11929:11930",
+                "volume": 1.6262187623150062
+              },
+              {
+                "key": "12049:12048",
+                "volume": 0.13827558256322126
+              },
+              {
+                "key": "12056:12057",
+                "volume": 1.613393686283737
+              },
+              {
+                "key": "12183:12184",
+                "volume": 1.4906739646774818
+              },
+              {
+                "key": "12310:12311",
+                "volume": 1.2731614468717656
+              },
+              {
+                "key": "12437:12438",
+                "volume": 0.9603219153259782
+              },
+              {
+                "key": "12564:12565",
+                "volume": 0.5417468785578856
+              }
+            ],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.002239134075012585,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.0021780476906053635,
+            "wetSamples": 0,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "unknown substrate"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 1.4522032045933124,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "original",
+      "boundary": "open",
+      "forcing": "storm",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "storm",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "storm",
+            "step": 120,
+            "rain": 138.23999999999998,
+            "exported": 153.22711791602921,
+            "initial": 39.99478519077,
+            "stored": 25.007667274740783,
+            "balance": -2.842170943040401e-14,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 19.434582579637397,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 36.7994199184957,
+            "collarBalance": -1.4210854715202004e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": -0.014640185662286406,
+              "11542": -0.014660470969980265,
+              "11543": -0.011417247069159725,
+              "11544": -0.007269062669812778,
+              "11545": -0.0015185213068685949,
+              "11546": 0.0026909542076542503,
+              "11547": 0.004389780987838848,
+              "11548": -0.001862551357451163,
+              "11668": -0.016601715735538692,
+              "11669": -0.014283399364618476,
+              "11670": -0.010324888248512638,
+              "11671": -0.007397152322779564,
+              "11672": -0.0034280788202585982,
+              "11673": -0.001372194258383877,
+              "11674": 0.0006299693289514366,
+              "11675": 0.002741058876490912,
+              "11795": -0.01639257949218177,
+              "11796": -0.013196631256363858,
+              "11797": -0.010281319887411343,
+              "11798": -0.007456697120747868,
+              "11799": -0.0062541070028523105,
+              "11800": -0.0049458339770689155,
+              "11801": -0.003767888248165041,
+              "11802": -0.0026202863508318214,
+              "11922": -0.015875007539799833,
+              "11923": -0.01329058889262914,
+              "11924": -0.010339872513728608,
+              "11925": -0.009453189033231387,
+              "11926": -0.008127157565211908,
+              "11927": -0.007096624766026988,
+              "11928": -0.006465685143289778,
+              "11929": -0.005786062584550222,
+              "12049": -0.016436066492674904,
+              "12050": -0.01281115821875525,
+              "12051": -0.011924747625740036,
+              "12052": -0.011424667657390423,
+              "12053": -0.010502392748386009,
+              "12054": -0.010010245209668749,
+              "12055": -0.009872579132939159,
+              "12056": -0.009705300863750987,
+              "12176": -0.016277518639906254,
+              "12177": -0.014370744368717814,
+              "12178": -0.013834880823382082,
+              "12179": -0.013829045988949323,
+              "12180": -0.013589388315347072,
+              "12181": -0.013599798105973802,
+              "12182": -0.013941943439069217,
+              "12183": -0.0143367024041864,
+              "12303": -0.017996969762118474,
+              "12304": -0.016242412652931332,
+              "12305": -0.015954575619206025,
+              "12306": -0.016221919964749525,
+              "12307": -0.016730781054336938,
+              "12308": -0.017357527690842135,
+              "12309": -0.01806165055867044,
+              "12310": -0.01852617806747286,
+              "12430": -0.0198146489404728,
+              "12431": -0.01852258963142625,
+              "12432": -0.018572725486287016,
+              "12433": -0.01913344128680225,
+              "12434": -0.019935638081433234,
+              "12435": -0.020882381776086912,
+              "12436": -0.02195537952164602,
+              "12437": -0.022928974968210274,
+              "12557": -0.02243423878164711,
+              "12558": -0.02190568648419481,
+              "12559": -0.022381540735408892,
+              "12560": -0.023259665099801784,
+              "12561": -0.02436372894022021,
+              "12562": -0.025640649588288128,
+              "12563": -0.027098359363374187,
+              "12564": -0.0286327899025548
+            },
+            "maximumDepth": 0.04250578137030714,
+            "minimumDepth": 0.006418491438284294,
+            "exportFaces": [
+              {
+                "key": "11541:11540",
+                "volume": 5.595580060094897
+              },
+              {
+                "key": "11541:11414",
+                "volume": 10.613840796618275
+              },
+              {
+                "key": "11542:11415",
+                "volume": 10.106181326894164
+              },
+              {
+                "key": "11543:11416",
+                "volume": 10.210788322437613
+              },
+              {
+                "key": "11544:11417",
+                "volume": 10.815970045771234
+              },
+              {
+                "key": "11545:11418",
+                "volume": 12.600305066256993
+              },
+              {
+                "key": "11546:11419",
+                "volume": 14.142162763190395
+              },
+              {
+                "key": "11547:11420",
+                "volume": 15.314853021949508
+              },
+              {
+                "key": "11548:11421",
+                "volume": 14.027776225442665
+              },
+              {
+                "key": "11668:11667",
+                "volume": 4.002825874401783
+              },
+              {
+                "key": "11675:11676",
+                "volume": 4.667467880542149
+              },
+              {
+                "key": "11795:11794",
+                "volume": 2.7460271283610727
+              },
+              {
+                "key": "11802:11803",
+                "volume": 6.106186283413996
+              },
+              {
+                "key": "11922:11921",
+                "volume": 1.6808002807878126
+              },
+              {
+                "key": "11929:11930",
+                "volume": 6.536808881943944
+              },
+              {
+                "key": "12049:12048",
+                "volume": 0.6997505134696147
+              },
+              {
+                "key": "12056:12057",
+                "volume": 6.437977751328811
+              },
+              {
+                "key": "12183:12184",
+                "volume": 5.933720219015299
+              },
+              {
+                "key": "12310:12311",
+                "volume": 5.055267941243982
+              },
+              {
+                "key": "12437:12438",
+                "volume": 3.7995139085530525
+              },
+              {
+                "key": "12564:12565",
+                "volume": 2.133313624312053
+              }
+            ],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.02868112643611443,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.028346971965877866,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 19.434582579637397,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "balanced",
+      "boundary": "sealed",
+      "forcing": "dry",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "dry",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "dry",
+            "step": 120,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.994785190770024,
+            "balance": -2.1316282072803006e-14,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 17.838695899516047,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452491,
+            "collarBalance": 1.4210854715202004e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": 0.4404199030366398,
+              "11542": 0.33910162528464377,
+              "11543": 0.2697525341047104,
+              "11544": 0.2272806351629412,
+              "11545": 0.20510919451882365,
+              "11546": 0.1951037209833412,
+              "11547": 0.18848619704484249,
+              "11548": 0.1756292999519503,
+              "11668": -0.0329999383636485,
+              "11669": -0.033760984039551585,
+              "11670": -0.029853130562093544,
+              "11671": -0.030098588368811862,
+              "11672": -0.029432939756168404,
+              "11673": -0.030163272215838317,
+              "11674": -0.030445662770147246,
+              "11675": -0.021704474337064086,
+              "11795": -0.03473052605779383,
+              "11796": -0.03138855058963572,
+              "11797": -0.028346979132024882,
+              "11798": -0.031016974132980126,
+              "11799": -0.03129507152344725,
+              "11800": -0.032629551837772365,
+              "11801": -0.03379467131995522,
+              "11802": -0.030078252250378988,
+              "11922": -0.031924162858392224,
+              "11923": -0.0298489721212871,
+              "11924": -0.02917166695874486,
+              "11925": -0.030425780166401427,
+              "11926": -0.03209340389798716,
+              "11927": -0.03358857833475398,
+              "11928": -0.034836758267464234,
+              "11929": -0.03222756337091705,
+              "12049": -0.030098809644201877,
+              "12050": -0.02939879321569113,
+              "12051": -0.03061262718446977,
+              "12052": -0.021569687910597678,
+              "12053": -0.0334051231243669,
+              "12054": -0.03428566440187031,
+              "12055": -0.035491190603835265,
+              "12056": -0.0338651460315052,
+              "12176": -0.028743339475282896,
+              "12177": -0.029491137778247772,
+              "12178": -0.03053417458789985,
+              "12179": -0.03184920542009024,
+              "12180": -0.03305065874222263,
+              "12181": -0.03438424858185534,
+              "12182": -0.03583758489843196,
+              "12183": -0.035199219882211426,
+              "12303": -0.02870362249458018,
+              "12304": -0.02950163767013855,
+              "12305": -0.03056141516291992,
+              "12306": -0.03178286077644985,
+              "12307": -0.033125387296240635,
+              "12308": -0.03458013834960376,
+              "12309": -0.03616731320237924,
+              "12310": -0.03637894805620247,
+              "12430": -0.02866014780420686,
+              "12431": -0.02946994528373458,
+              "12432": -0.03054088761322393,
+              "12433": -0.03179908605620639,
+              "12434": -0.03320739155058073,
+              "12435": -0.03475736568708569,
+              "12436": -0.03647150268057974,
+              "12437": -0.03744589297660708,
+              "12557": -0.028663982624850124,
+              "12558": -0.02947022518652379,
+              "12559": -0.030547973254895736,
+              "12560": -0.03183931757884529,
+              "12561": -0.03331176786117747,
+              "12562": -0.034958789100680815,
+              "12563": -0.03680565112500867,
+              "12564": -0.03845879597913123
+            },
+            "maximumDepth": 0.48433522625309694,
+            "minimumDepth": 0.00018874759508128133,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.011124285727875386,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.010659906771098798,
+            "wetSamples": 0,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "unknown substrate"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 17.838695899516047,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "balanced",
+      "boundary": "sealed",
+      "forcing": "storm",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "storm",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "storm",
+            "step": 120,
+            "rain": 138.23999999999998,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 178.2347851907701,
+            "balance": -1.4210854715202004e-13,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 108.54733499615904,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 190.0265378345249,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": 0.8270645792791483,
+              "11542": 0.9329176150861112,
+              "11543": 0.6436686911545675,
+              "11544": 0.8283499014341688,
+              "11545": 0.5953842472748054,
+              "11546": 0.8216031225885858,
+              "11547": 0.5976032829368261,
+              "11548": 0.7620104644255302,
+              "11668": 0.42514422523707457,
+              "11669": 0.2952494643734209,
+              "11670": 0.36865546718400355,
+              "11671": 0.26120221628938045,
+              "11672": 0.3894033630847026,
+              "11673": 0.3137873966565435,
+              "11674": 0.5131392781482159,
+              "11675": 0.37061412874491484,
+              "11795": 0.0017171161063843851,
+              "11796": -0.0030730128911711854,
+              "11797": 0.008301934348536107,
+              "11798": -0.013396611932852045,
+              "11799": 0.0005741921096093297,
+              "11800": 0.024895304675110808,
+              "11801": 0.07636493591316776,
+              "11802": 0.19476299980438588,
+              "11922": -0.01228031778973276,
+              "11923": -0.012759674518944657,
+              "11924": -0.002925073351422943,
+              "11925": 0.0016400436634508228,
+              "11926": -0.010836088465965437,
+              "11927": -0.010658042317260155,
+              "11928": -0.0063218494923672035,
+              "11929": 0.03583883598058589,
+              "12049": -0.015431841347661767,
+              "12050": -0.012679721678362822,
+              "12051": -0.01291587732682523,
+              "12052": 0.04298479636156983,
+              "12053": -0.018754775609532395,
+              "12054": -0.01444283955076972,
+              "12055": -0.011481338857263247,
+              "12056": 0.018172464174480665,
+              "12176": -0.016273053498013813,
+              "12177": -0.014369264477833012,
+              "12178": -0.013841663786629006,
+              "12179": -0.013971415336738489,
+              "12180": -0.014647194196895176,
+              "12181": -0.014053241721900794,
+              "12182": -0.013957049772693533,
+              "12183": 0.008385428382605552,
+              "12303": -0.017996953615112714,
+              "12304": -0.01624240270735764,
+              "12305": -0.015954612059301328,
+              "12306": -0.01622274584920651,
+              "12307": -0.016737408975416854,
+              "12308": -0.01736109628292203,
+              "12309": -0.017846882272015342,
+              "12310": -0.0014298827027251007,
+              "12430": -0.01981464889303417,
+              "12431": -0.018522589583826285,
+              "12432": -0.018572725638051013,
+              "12433": -0.019133445146314286,
+              "12434": -0.019935667878676684,
+              "12435": -0.020881748762671428,
+              "12436": -0.021860716817032066,
+              "12437": -0.01173733089067052,
+              "12557": -0.022434238781545546,
+              "12558": -0.021905686484041613,
+              "12559": -0.0223815407358285,
+              "12560": -0.023259665110790306,
+              "12561": -0.02436372858455043,
+              "12562": -0.02564053279094431,
+              "12563": -0.027071500882303753,
+              "12564": -0.023057796052707313
+            },
+            "maximumDepth": 0.9746834685625839,
+            "minimumDepth": 0.00641849143838586,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.07473296205186389,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.07217268733949934,
+            "wetSamples": 58,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 108.54733499615904,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "balanced",
+      "boundary": "open",
+      "forcing": "dry",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "dry",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "dry",
+            "step": 120,
+            "rain": 0,
+            "exported": 37.799082444475914,
+            "initial": 39.99478519077,
+            "stored": 2.1957027462941134,
+            "balance": -2.4868995751603507e-14,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 1.6699202000900675,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 13.987455390049021,
+            "collarBalance": -1.4210854715202004e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": -0.040895664532111166,
+              "11542": -0.03862505000270981,
+              "11543": -0.03581450132185036,
+              "11544": -0.03442339973785916,
+              "11545": -0.03186155747937023,
+              "11546": -0.031027032513200173,
+              "11547": -0.03225370332730544,
+              "11548": -0.03791516152633364,
+              "11668": -0.03814385186349535,
+              "11669": -0.03492429933386312,
+              "11670": -0.030774507163263364,
+              "11671": -0.030569933269407337,
+              "11672": -0.03021508243391638,
+              "11673": -0.031241586341842615,
+              "11674": -0.032243840710736445,
+              "11675": -0.03200128910187232,
+              "11795": -0.03525000995234482,
+              "11796": -0.03139396553479325,
+              "11797": -0.028350072383284214,
+              "11798": -0.031017320351546453,
+              "11799": -0.031296677209302876,
+              "11800": -0.032632409451837444,
+              "11801": -0.033836768430002204,
+              "11802": -0.03461657509689852,
+              "11922": -0.032108262841180825,
+              "11923": -0.029850613880557025,
+              "11924": -0.029172494114980463,
+              "11925": -0.030426078133062032,
+              "11926": -0.032093635178418074,
+              "11927": -0.03358877827273403,
+              "11928": -0.03485421743633024,
+              "11929": -0.03595365611603574,
+              "12049": -0.030099594027067203,
+              "12050": -0.029399164242889245,
+              "12051": -0.03061277942447704,
+              "12052": -0.02157072101104948,
+              "12053": -0.03340512510754269,
+              "12054": -0.03428569477458888,
+              "12055": -0.035499919095417054,
+              "12056": -0.03679833199654374,
+              "12176": -0.02874334486027698,
+              "12177": -0.029491141818531783,
+              "12178": -0.030534177388909706,
+              "12179": -0.0318492073937796,
+              "12180": -0.033050660043127844,
+              "12181": -0.03438425930206303,
+              "12182": -0.03584190094405811,
+              "12183": -0.0373854279976738,
+              "12303": -0.028703622523999696,
+              "12304": -0.029501637699177657,
+              "12305": -0.03056141518838994,
+              "12306": -0.03178286079810017,
+              "12307": -0.03312538732478287,
+              "12308": -0.034580141919962476,
+              "12309": -0.03616933337501073,
+              "12310": -0.03789892055357125,
+              "12430": -0.02866014780436011,
+              "12431": -0.02946994528392314,
+              "12432": -0.0305408876134247,
+              "12433": -0.03179908605642414,
+              "12434": -0.03320739155438549,
+              "12435": -0.03475736693131606,
+              "12436": -0.03647234035240588,
+              "12437": -0.03838408005471321,
+              "12557": -0.028663982624850686,
+              "12558": -0.02947022518652465,
+              "12559": -0.03054797325489684,
+              "12560": -0.03183931757885087,
+              "12561": -0.03331176786240476,
+              "12562": -0.03495878950149254,
+              "12563": -0.03680591863158861,
+              "12564": -0.038906668634745345
+            },
+            "maximumDepth": 0.01133247730982968,
+            "minimumDepth": 0.00018874759508072148,
+            "exportFaces": [
+              {
+                "key": "11541:11540",
+                "volume": 1.497603651962821
+              },
+              {
+                "key": "11541:11414",
+                "volume": 2.9121175925785012
+              },
+              {
+                "key": "11542:11415",
+                "volume": 2.8635378891424628
+              },
+              {
+                "key": "11543:11416",
+                "volume": 2.9993268929069545
+              },
+              {
+                "key": "11544:11417",
+                "volume": 2.066493383853509
+              },
+              {
+                "key": "11545:11418",
+                "volume": 2.764166354963347
+              },
+              {
+                "key": "11546:11419",
+                "volume": 3.255881239355299
+              },
+              {
+                "key": "11547:11420",
+                "volume": 3.814610871850492
+              },
+              {
+                "key": "11548:11421",
+                "volume": 3.876475829638778
+              },
+              {
+                "key": "11668:11667",
+                "volume": 0.9997342874435944
+              },
+              {
+                "key": "11675:11676",
+                "volume": 0.8132893899008725
+              },
+              {
+                "key": "11795:11794",
+                "volume": 0.6367115592252622
+              },
+              {
+                "key": "11802:11803",
+                "volume": 1.4055353281299099
+              },
+              {
+                "key": "11922:11921",
+                "volume": 0.3627556980197401
+              },
+              {
+                "key": "11929:11930",
+                "volume": 1.5598273596409946
+              },
+              {
+                "key": "12049:12048",
+                "volume": 0.13827573772879098
+              },
+              {
+                "key": "12056:12057",
+                "volume": 1.5721477000975708
+              },
+              {
+                "key": "12183:12184",
+                "volume": 1.485514519423419
+              },
+              {
+                "key": "12310:12311",
+                "volume": 1.2730100999939566
+              },
+              {
+                "key": "12437:12438",
+                "volume": 0.9603201861565641
+              },
+              {
+                "key": "12564:12565",
+                "volume": 0.5417468724630474
+              }
+            ],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.01112327089852667,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.010658935989758225,
+            "wetSamples": 0,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "unknown substrate"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 1.6699202000900675,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "balanced",
+      "boundary": "open",
+      "forcing": "storm",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "storm",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "storm",
+            "step": 120,
+            "rain": 138.23999999999998,
+            "exported": 152.41208443257338,
+            "initial": 39.99478519077,
+            "stored": 25.822700758196653,
+            "balance": -6.394884621840902e-14,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 20.2244272800529,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 37.61445340195157,
+            "collarBalance": -4.973799150320701e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": -0.01149158998423526,
+              "11542": -0.009413863742151758,
+              "11543": -0.006954058404785322,
+              "11544": -0.009952311108105343,
+              "11545": -0.003199454819926971,
+              "11546": 0.0010698247020895502,
+              "11547": 0.0029877143744659745,
+              "11548": -0.002907632564369822,
+              "11668": -0.01483432598319525,
+              "11669": -0.01113924069047809,
+              "11670": -0.002830315786219253,
+              "11671": -0.011315987244548801,
+              "11672": -0.005193774286026444,
+              "11673": -0.00319864144163207,
+              "11674": -0.000952995258260883,
+              "11675": 0.0016583771692271349,
+              "11795": -0.015848441784064596,
+              "11796": -0.01090482880237113,
+              "11797": 0.0007866571548826723,
+              "11798": -0.013412160328833158,
+              "11799": -0.007714798097672174,
+              "11800": -0.007302288851934933,
+              "11801": -0.00588227718069563,
+              "11802": -0.0037405869569349937,
+              "11922": -0.01584077379988777,
+              "11923": -0.013080311385976335,
+              "11924": -0.0031132753690268286,
+              "11925": 0.0016128524365818867,
+              "11926": -0.010927914079983614,
+              "11927": -0.01099508507572005,
+              "11928": -0.00912424474343465,
+              "11929": -0.007277059183147687,
+              "12049": -0.01643635652951554,
+              "12050": -0.012828416790147783,
+              "12051": -0.012972381866117117,
+              "12052": 0.04294939047011436,
+              "12053": -0.018754941778334477,
+              "12054": -0.014453802869116256,
+              "12055": -0.011911257975813633,
+              "12056": -0.010579664069072153,
+              "12176": -0.016277522576284724,
+              "12177": -0.014370924637597478,
+              "12178": -0.013842446191831326,
+              "12179": -0.013971841320464463,
+              "12180": -0.01464743180616003,
+              "12181": -0.014055405215720674,
+              "12182": -0.014154399557742052,
+              "12183": -0.014440045298765171,
+              "12303": -0.017996969786927504,
+              "12304": -0.016242413815103253,
+              "12305": -0.015954619317318668,
+              "12306": -0.01622275091199461,
+              "12307": -0.016737433259140275,
+              "12308": -0.017363369266150702,
+              "12309": -0.01806583754751575,
+              "12310": -0.018529006897590187,
+              "12430": -0.01981464894057817,
+              "12431": -0.01852258963681803,
+              "12432": -0.018572725685508676,
+              "12433": -0.019133445214454658,
+              "12434": -0.019935672388430282,
+              "12435": -0.02088242907758253,
+              "12436": -0.021955427486635058,
+              "12437": -0.02292901866774119,
+              "12557": -0.0224342387816474,
+              "12558": -0.021905686484211248,
+              "12559": -0.022381540736036952,
+              "12560": -0.023259665112947046,
+              "12561": -0.024363729066842865,
+              "12562": -0.025640649833340322,
+              "12563": -0.027098359695063533,
+              "12564": -0.028632790297315566
+            },
+            "maximumDepth": 0.07585258879099352,
+            "minimumDepth": 0.006418491438284008,
+            "exportFaces": [
+              {
+                "key": "11541:11540",
+                "volume": 6.106972831870392
+              },
+              {
+                "key": "11541:11414",
+                "volume": 11.498174978822473
+              },
+              {
+                "key": "11542:11415",
+                "volume": 11.681864544952822
+              },
+              {
+                "key": "11543:11416",
+                "volume": 12.044226924056536
+              },
+              {
+                "key": "11544:11417",
+                "volume": 9.260672618221504
+              },
+              {
+                "key": "11545:11418",
+                "volume": 11.520461879691116
+              },
+              {
+                "key": "11546:11419",
+                "volume": 13.143561805245882
+              },
+              {
+                "key": "11547:11420",
+                "volume": 14.498970014709306
+              },
+              {
+                "key": "11548:11421",
+                "volume": 13.489619818403273
+              },
+              {
+                "key": "11668:11667",
+                "volume": 4.328285131596027
+              },
+              {
+                "key": "11675:11676",
+                "volume": 4.394004185476246
+              },
+              {
+                "key": "11795:11794",
+                "volume": 2.865943880986525
+              },
+              {
+                "key": "11802:11803",
+                "volume": 5.791890084691521
+              },
+              {
+                "key": "11922:11921",
+                "volume": 1.6859837750964
+              },
+              {
+                "key": "11929:11930",
+                "volume": 6.250629542962074
+              },
+              {
+                "key": "12049:12048",
+                "volume": 0.6997400203707748
+              },
+              {
+                "key": "12056:12057",
+                "volume": 6.256741802528008
+              },
+              {
+                "key": "12183:12184",
+                "volume": 5.907410557089354
+              },
+              {
+                "key": "12310:12311",
+                "volume": 5.054120054840545
+              },
+              {
+                "key": "12437:12438",
+                "volume": 3.799496469421126
+              },
+              {
+                "key": "12564:12565",
+                "volume": 2.1333135115415383
+              }
+            ],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.07469730976264978,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.07213779400515129,
+            "wetSamples": 58,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 20.2244272800529,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "route",
+      "boundary": "sealed",
+      "forcing": "dry",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "dry",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "dry",
+            "step": 120,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077001,
+            "balance": -7.105427357601002e-15,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 17.849938246066053,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": 0.43997096104822453,
+              "11542": 0.33870161901662976,
+              "11543": 0.269444960250201,
+              "11544": 0.22714266309655348,
+              "11545": 0.2051002703433842,
+              "11546": 0.1951781538454052,
+              "11547": 0.18860966778865756,
+              "11548": 0.17577672640518743,
+              "11668": -0.03336883159491917,
+              "11669": -0.03414627386874845,
+              "11670": -0.030549578119822934,
+              "11671": -0.02951668309777238,
+              "11672": -0.028969148190845197,
+              "11673": -0.02986026160580492,
+              "11674": -0.03025962099918616,
+              "11675": -0.021609565507607884,
+              "11795": -0.03476608935158872,
+              "11796": -0.03150333946653558,
+              "11797": -0.029065078105351548,
+              "11798": -0.03049584311837681,
+              "11799": -0.03095526584826889,
+              "11800": -0.03246842822245974,
+              "11801": -0.033725202772168325,
+              "11802": -0.030058282750881897,
+              "11922": -0.0319249912376754,
+              "11923": -0.029852136556780783,
+              "11924": -0.03024974559230792,
+              "11925": -0.02943722037761641,
+              "11926": -0.03190888910200059,
+              "11927": -0.033525358488662046,
+              "11928": -0.03481881937442816,
+              "11929": -0.0322269528005568,
+              "12049": -0.030098811266788972,
+              "12050": -0.029398870031673657,
+              "12051": -0.03065278791991882,
+              "12052": -0.02102187488810789,
+              "12053": -0.03345831472764775,
+              "12054": -0.034306773985519866,
+              "12055": -0.03550156022850267,
+              "12056": -0.03387046526646037,
+              "12176": -0.0287433394795951,
+              "12177": -0.02949113795185658,
+              "12178": -0.030534227827802875,
+              "12179": -0.03188092071389728,
+              "12180": -0.03306343153058112,
+              "12181": -0.034389957149600636,
+              "12182": -0.03584028933172606,
+              "12183": -0.03520053658493928,
+              "12303": -0.02870362249459193,
+              "12304": -0.029501637670551983,
+              "12305": -0.03056141522089882,
+              "12306": -0.03178287591093433,
+              "12307": -0.03312540376615209,
+              "12308": -0.03458015268332603,
+              "12309": -0.03616732477969853,
+              "12310": -0.036378961579174356,
+              "12430": -0.02866014780420689,
+              "12431": -0.029469945283735543,
+              "12432": -0.030540887613327666,
+              "12433": -0.03179908606780548,
+              "12434": -0.0332073915764118,
+              "12435": -0.034757365726381925,
+              "12436": -0.036471502731898205,
+              "12437": -0.03744589313342819,
+              "12557": -0.028663982624850124,
+              "12558": -0.029470225186523792,
+              "12559": -0.030547973254895926,
+              "12560": -0.03183931757886496,
+              "12561": -0.03331176786124998,
+              "12562": -0.034958789100864904,
+              "12563": -0.03680565112541402,
+              "12564": -0.0384587959840704
+            },
+            "maximumDepth": 0.48388628426468167,
+            "minimumDepth": 0.0001887475950812813,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.01166025302155223,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.011169810622692384,
+            "wetSamples": 0,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "unknown substrate"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 17.849938246066053,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "route",
+      "boundary": "sealed",
+      "forcing": "storm",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "storm",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "sealed",
+            "forcing": "storm",
+            "step": 120,
+            "rain": 138.23999999999998,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 178.23478519077017,
+            "balance": -1.9895196601282805e-13,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 108.62273114557685,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 190.02653783452496,
+            "collarBalance": -5.684341886080802e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": 0.8228297560256778,
+              "11542": 0.9275485767659585,
+              "11543": 0.6419076993725181,
+              "11544": 0.8264158735189984,
+              "11545": 0.5963467452082656,
+              "11546": 0.8234892209804345,
+              "11547": 0.5993702044635343,
+              "11548": 0.76423284054128,
+              "11668": 0.41980634897867575,
+              "11669": 0.29088190826202814,
+              "11670": 0.3632165098423281,
+              "11671": 0.2623643072467527,
+              "11672": 0.39123881149654705,
+              "11673": 0.3159548905467071,
+              "11674": 0.5160668621922537,
+              "11675": 0.37266660427435533,
+              "11795": 0.0007828851630784506,
+              "11796": -0.005197909672180916,
+              "11797": 0.0024797982352542727,
+              "11798": -0.004424511190775977,
+              "11799": 0.0038725382353005725,
+              "11800": 0.027836347584425936,
+              "11801": 0.07848446357087985,
+              "11802": 0.1970364316060615,
+              "11922": -0.0123327155280053,
+              "11923": -0.013026776001120545,
+              "11924": -0.01160907413877918,
+              "11925": 0.0065792561407956585,
+              "11926": -0.00892839122190818,
+              "11927": -0.01029231759225423,
+              "11928": -0.006206636077143758,
+              "11929": 0.03598944845509225,
+              "12049": -0.015432192158223649,
+              "12050": -0.01268138503124662,
+              "12051": -0.012916507162591045,
+              "12052": 0.04639444311434062,
+              "12053": -0.018925447273704807,
+              "12054": -0.014705636241578942,
+              "12055": -0.01167145279403228,
+              "12056": 0.018081273777518413,
+              "12176": -0.016273055169810896,
+              "12177": -0.014369273367018223,
+              "12178": -0.013841670013353888,
+              "12179": -0.013971430016193605,
+              "12180": -0.014896853444328055,
+              "12181": -0.014164722413427717,
+              "12182": -0.014004297326078784,
+              "12183": 0.008368683876900568,
+              "12303": -0.017996953621455654,
+              "12304": -0.016242402748455044,
+              "12305": -0.015954612202244638,
+              "12306": -0.01622275806102673,
+              "12307": -0.016738905451830165,
+              "12308": -0.01736247061600416,
+              "12309": -0.017847862475489848,
+              "12310": -0.001430887451541199,
+              "12430": -0.019814648893053538,
+              "12431": -0.018522589583985075,
+              "12432": -0.01857272563926069,
+              "12433": -0.019133445244409616,
+              "12434": -0.019935675270874635,
+              "12435": -0.020881759594389284,
+              "12436": -0.02186072819186319,
+              "12437": -0.011737360517172685,
+              "12557": -0.022434238781545587,
+              "12558": -0.021905686484042057,
+              "12559": -0.022381540735833712,
+              "12560": -0.02325966511120293,
+              "12561": -0.024363728610766827,
+              "12562": -0.025640532845780946,
+              "12563": -0.027071500961689973,
+              "12564": -0.023057796548282855
+            },
+            "maximumDepth": 0.9693144302424312,
+            "minimumDepth": 0.006418491438385818,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.07807373795137565,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.07536063288660538,
+            "wetSamples": 57,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 108.62273114557685,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "route",
+      "boundary": "open",
+      "forcing": "dry",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "dry",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "dry",
+            "step": 120,
+            "rain": 0,
+            "exported": 37.77568977771147,
+            "initial": 39.99478519077,
+            "stored": 2.2190954130584664,
+            "balance": 6.616929226765933e-14,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 1.691319849798732,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 14.010848056813385,
+            "collarBalance": 6.572520305780927e-14,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": -0.0410859713598924,
+              "11542": -0.03892062785128462,
+              "11543": -0.03616538971532649,
+              "11544": -0.03396656404820341,
+              "11545": -0.031508516053447504,
+              "11546": -0.03081343669570071,
+              "11547": -0.0321372606961942,
+              "11548": -0.037850691208058077,
+              "11668": -0.03825132258473786,
+              "11669": -0.03517564014576815,
+              "11670": -0.03136104253668373,
+              "11671": -0.030079776083703758,
+              "11672": -0.02984820155833083,
+              "11673": -0.03102391391109769,
+              "11674": -0.03213011044336716,
+              "11675": -0.031940733844897755,
+              "11795": -0.03528182530767556,
+              "11796": -0.0315085345125732,
+              "11797": -0.02906783612503267,
+              "11798": -0.030496474666698803,
+              "11799": -0.030957430997359578,
+              "11800": -0.03247183326953002,
+              "11801": -0.0337678416254292,
+              "11802": -0.03458921319652227,
+              "11922": -0.032108955881770776,
+              "11923": -0.02985376680301672,
+              "11924": -0.030250585682036504,
+              "11925": -0.029437807211193323,
+              "11926": -0.031909261118119175,
+              "11927": -0.033525636232756284,
+              "11928": -0.03483628468046313,
+              "11929": -0.03595033382163628,
+              "12049": -0.030099595448549794,
+              "12050": -0.029399240891703586,
+              "12051": -0.03065293131287224,
+              "12052": -0.02102312174221488,
+              "12053": -0.03345831651672107,
+              "12054": -0.034306804434499336,
+              "12055": -0.03551028325815438,
+              "12056": -0.03680380564973565,
+              "12176": -0.02874334486402366,
+              "12177": -0.029491141991443117,
+              "12178": -0.030534230617971055,
+              "12179": -0.03188092262417438,
+              "12180": -0.03306343278248653,
+              "12181": -0.034389967846081136,
+              "12182": -0.03584460458661765,
+              "12183": -0.037386771393393955,
+              "12303": -0.028703622524009622,
+              "12304": -0.029501637699588325,
+              "12305": -0.03056141524635132,
+              "12306": -0.03178287593251097,
+              "12307": -0.03312540379458625,
+              "12308": -0.03458015625350776,
+              "12309": -0.03616934493356484,
+              "12310": -0.03789892977430378,
+              "12430": -0.02866014780436013,
+              "12431": -0.02946994528392409,
+              "12432": -0.030540887613528408,
+              "12433": -0.031799086068023154,
+              "12434": -0.03320739158021643,
+              "12435": -0.03475736697061047,
+              "12436": -0.036472340403438455,
+              "12437": -0.0383840801184848,
+              "12557": -0.028663982624850686,
+              "12558": -0.02947022518652465,
+              "12559": -0.03054797325489703,
+              "12560": -0.031839317578870534,
+              "12561": -0.033311767862477276,
+              "12562": -0.034958789501676586,
+              "12563": -0.036805918631984666,
+              "12564": -0.03890666863553031
+            },
+            "maximumDepth": 0.01188007657866428,
+            "minimumDepth": 0.00018874759508072148,
+            "exportFaces": [
+              {
+                "key": "11541:11540",
+                "volume": 1.4319113049899672
+              },
+              {
+                "key": "11541:11414",
+                "volume": 2.7833900383777506
+              },
+              {
+                "key": "11542:11415",
+                "volume": 2.6394975506486844
+              },
+              {
+                "key": "11543:11416",
+                "volume": 2.714329873076584
+              },
+              {
+                "key": "11544:11417",
+                "volume": 2.3365279712704234
+              },
+              {
+                "key": "11545:11418",
+                "volume": 3.001986647246179
+              },
+              {
+                "key": "11546:11419",
+                "volume": 3.385504535291444
+              },
+              {
+                "key": "11547:11420",
+                "volume": 3.876036442343386
+              },
+              {
+                "key": "11548:11421",
+                "volume": 3.9017127767624435
+              },
+              {
+                "key": "11668:11667",
+                "volume": 0.9642386011608188
+              },
+              {
+                "key": "11675:11676",
+                "volume": 0.8193268971981972
+              },
+              {
+                "key": "11795:11794",
+                "volume": 0.6248456810791797
+              },
+              {
+                "key": "11802:11803",
+                "volume": 1.4100871767511096
+              },
+              {
+                "key": "11922:11921",
+                "volume": 0.36198331887536245
+              },
+              {
+                "key": "11929:11930",
+                "volume": 1.5583726204145938
+              },
+              {
+                "key": "12049:12048",
+                "volume": 0.13827434009464531
+              },
+              {
+                "key": "12056:12057",
+                "volume": 1.568151517247913
+              },
+              {
+                "key": "12183:12184",
+                "volume": 1.484469215653462
+              },
+              {
+                "key": "12310:12311",
+                "volume": 1.2729766109950216
+              },
+              {
+                "key": "12437:12438",
+                "volume": 0.9603197872000316
+              },
+              {
+                "key": "12564:12565",
+                "volume": 0.5417468710343307
+              }
+            ],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.011659028905966007,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.01116864026500299,
+            "wetSamples": 0,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "unknown substrate"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 1.691319849798732,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    },
+    {
+      "terrain": "route",
+      "boundary": "open",
+      "forcing": "storm",
+      "states": [
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "storm",
+            "step": 0,
+            "rain": 0,
+            "exported": 0,
+            "initial": 39.99478519077,
+            "stored": 39.99478519077,
+            "balance": 0,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 30.70693410724477,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 51.78653783452492,
+            "collarBalance": 0,
+            "activeNodes": 72,
+            "depthChanges": {},
+            "maximumDepth": 0.0443683327277583,
+            "minimumDepth": 0.028852730219931406,
+            "exportFaces": [],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.03549872589397689,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.035691000527693154,
+            "wetSamples": 59,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 30.70693410724477,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        },
+        {
+          "receipt": {
+            "schema": 1,
+            "kind": "water",
+            "patch": "8bd31d91",
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "boundary": "open",
+            "forcing": "storm",
+            "step": 120,
+            "rain": 138.23999999999998,
+            "exported": 152.3404810032014,
+            "initial": 39.99478519077,
+            "stored": 25.89430418756875,
+            "balance": -1.8474111129762605e-13,
+            "patchInitial": 30.70693410724477,
+            "patchStorage": 20.324652029320923,
+            "collarInitial": 51.78653783452492,
+            "collarStorage": 37.68605683132366,
+            "collarBalance": -1.6342482922482304e-13,
+            "activeNodes": 72,
+            "depthChanges": {
+              "11541": -0.013051342509701119,
+              "11542": -0.011914641304346683,
+              "11543": -0.009225334201061388,
+              "11544": -0.008581644259017314,
+              "11545": -0.0016067489376007174,
+              "11546": 0.0020328736642880527,
+              "11547": 0.003486411924078253,
+              "11548": -0.0026632441068253007,
+              "11668": -0.015920510749721613,
+              "11669": -0.012697180419605013,
+              "11670": -0.006555940308808388,
+              "11671": -0.009629351838757929,
+              "11672": -0.0031771799193404116,
+              "11673": -0.0020679756516153586,
+              "11674": -0.0004273221783354028,
+              "11675": 0.0018662239824284652,
+              "11795": -0.016171318878731602,
+              "11796": -0.012184848571038357,
+              "11797": -0.004399370908184808,
+              "11798": -0.004462823642644238,
+              "11799": -0.004975244934956626,
+              "11800": -0.0063568658008375176,
+              "11801": -0.005547170684766824,
+              "11802": -0.0036351301246512688,
+              "11922": -0.015880507214609773,
+              "11923": -0.013334799013825161,
+              "11924": -0.011746106371104705,
+              "11925": 0.006514467254345201,
+              "11926": -0.008953661856417612,
+              "11927": -0.010614055756452027,
+              "11928": -0.009036205524752563,
+              "11929": -0.007291896100152559,
+              "12049": -0.016436584749393003,
+              "12050": -0.012829977044093315,
+              "12051": -0.012972970706057865,
+              "12052": 0.0463446731943078,
+              "12053": -0.01892561947875211,
+              "12054": -0.014716288338283947,
+              "12055": -0.012100798826255591,
+              "12056": -0.010664944776279401,
+              "12176": -0.016277523706952134,
+              "12177": -0.014370932903798022,
+              "12178": -0.013842452021743942,
+              "12179": -0.013971855789136869,
+              "12180": -0.014897023969944849,
+              "12181": -0.01416688908520159,
+              "12182": -0.014201645597107744,
+              "12183": -0.014461254455767177,
+              "12303": -0.017996969791341633,
+              "12304": -0.01624241385310644,
+              "12305": -0.015954619457416587,
+              "12306": -0.016222763118390736,
+              "12307": -0.01673892932452955,
+              "12308": -0.017364743034093907,
+              "12309": -0.018066800643132017,
+              "12310": -0.018529633748817866,
+              "12430": -0.019814648940591956,
+              "12431": -0.018522589636964515,
+              "12432": -0.018572725686702974,
+              "12433": -0.01913344531250818,
+              "12434": -0.01993567977855002,
+              "12435": -0.020882439901897552,
+              "12436": -0.021955438492370055,
+              "12437": -0.022929028528896864,
+              "12557": -0.02243423878164743,
+              "12558": -0.021905686484211654,
+              "12559": -0.02238154073604211,
+              "12560": -0.023259665113359487,
+              "12561": -0.0243637290930517,
+              "12562": -0.025640649888126112,
+              "12563": -0.027098359770470593,
+              "12564": -0.02863279038667614
+            },
+            "maximumDepth": 0.07924787151518696,
+            "minimumDepth": 0.006418491438283979,
+            "exportFaces": [
+              {
+                "key": "11541:11540",
+                "volume": 5.84786392159028
+              },
+              {
+                "key": "11541:11414",
+                "volume": 11.052002732057892
+              },
+              {
+                "key": "11542:11415",
+                "volume": 10.92809792960133
+              },
+              {
+                "key": "11543:11416",
+                "volume": 11.304936186060466
+              },
+              {
+                "key": "11544:11417",
+                "volume": 9.884690457542932
+              },
+              {
+                "key": "11545:11418",
+                "volume": 12.349921770628493
+              },
+              {
+                "key": "11546:11419",
+                "volume": 13.649986646833671
+              },
+              {
+                "key": "11547:11420",
+                "volume": 14.75677841703198
+              },
+              {
+                "key": "11548:11421",
+                "volume": 13.604593851851678
+              },
+              {
+                "key": "11668:11667",
+                "volume": 4.1510115077404715
+              },
+              {
+                "key": "11675:11676",
+                "volume": 4.440954008126477
+              },
+              {
+                "key": "11795:11794",
+                "volume": 2.79247313260243
+              },
+              {
+                "key": "11802:11803",
+                "volume": 5.820894903320464
+              },
+              {
+                "key": "11922:11921",
+                "volume": 1.67974011659907
+              },
+              {
+                "key": "11929:11930",
+                "volume": 6.2479423220816415
+              },
+              {
+                "key": "12049:12048",
+                "volume": 0.6997191560787425
+              },
+              {
+                "key": "12056:12057",
+                "volume": 6.239650564868188
+              },
+              {
+                "key": "12183:12184",
+                "volume": 5.902551009078093
+              },
+              {
+                "key": "12310:12311",
+                "volume": 5.05386647675765
+              },
+              {
+                "key": "12437:12438",
+                "volume": 3.7994924079806762
+              },
+              {
+                "key": "12564:12565",
+                "volume": 2.1333134847687294
+              }
+            ],
+            "canonicalChanges": false,
+            "commissioned": false,
+            "authority": "illustrative surface runoff; not calibrated storm duration, infiltration or watershed"
+          },
+          "outcome": {
+            "footprintWater": 0.07802401242202328,
+            "relief": 1.9697619461702374,
+            "accessMax": 0.07531231070748248,
+            "wetSamples": 57,
+            "samples": 59,
+            "support": {
+              "directEligible": false,
+              "reasons": [
+                "direct contact tolerance",
+                "wet direct ground",
+                "unknown substrate",
+                "wet access"
+              ],
+              "naturalRelief": 1.9697619461702374,
+              "accessGrade": 0.03789724521968064,
+              "authority": "actual sampled water and unknown substrate, derived geometry only"
+            },
+            "patchStorage": 20.324652029320923,
+            "authority": "actual sampled depth; access wet threshold .02m; no canonical admission"
+          }
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "flat": 0,
+    "open": 38.82761673595149,
+    "sealed": 0.34645327480628746
+  },
+  "canonicalChanges": false
+}
