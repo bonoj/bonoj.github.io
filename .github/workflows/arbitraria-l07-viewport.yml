@@ -1,0 +1,22 @@
+name: Arbitraria L07 viewport receiver bounds and native tier overlap
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/l07-viewport-request.json']
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0 pngjs@7.0.0
+      - run: node --check jit/arbitraria-integration/temporal-host-v8.mjs && node --check jit/arbitraria-integration/temporal-main-v8.mjs && node jit/arbitraria-integration/tests/l07-viewport-native.mjs
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/l07-viewport-smoke.mjs

@@ -3,14 +3,18 @@
   "track": "arbitraria-integration",
   "sequence": 11,
   "milestone": "L07-viewport-shadows",
-  "status": "ready",
+  "status": "qualifying",
   "question": "Can actual viewport receiver coverage maintain stable useful shadow precision throughout camera pan, orbit and zoom without fixed target-centric falloff?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
   "next": "Fit coverage from actual visible receiver bounds in light space (view frustum intersecting actual terrain/structures, conservative height margin), not camera distance or target radius alone. Use stable quantized coverage tiers with texel snapping/hysteresis, preserving near 80m refinement and finer viewport-wide coverage where visible; avoid continuously scaling projection and reintroducing shimmering. If one fitted map cannot maintain useful screen-space pitch across the whole frustum, use overlapping depth cascades or world/light-space tiles, not a single expanding low-resolution map. Preserve offscreen casters whose light-space rays hit visible receivers, one radiating sun, current fine and fine-soft filters, regional fallback, correct topology, terrain receiver-only, AO and volume semantics. Select coverage by projected footprint/error, not arbitrary 120–300m distance fade. Compare fixed sun camera pulls and slowly moving sun across 9–650m zoom/orbit/pan, actual receiver coverage, temporal edge reversals, no seams/dropout and cost; retain L06 as comparator. No private compute/canonical adoption. Ready for next authorized advancement.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
-  "inFlight": null,
+  "inFlight": {
+    "id": "L07-viewport-shadows",
+    "architecture": "actual receiver tile bounds clipped to native camera frustum; integer light-space anchor; stable extent/resolution tiers; continuous overlap weights; exact legacy mode retaining native single sun",
+    "next": "Native receiver and tier proof, actual L05/L06 legacy comparator, viewport zoom coverage and return proof; then actual temporal shadow edge and full world checks."
+  },
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-integration/",
