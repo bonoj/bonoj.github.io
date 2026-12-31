@@ -235,3 +235,8 @@ Human: “Excellent. Before we continue, what's the draw frequency on shadows?�
 ## 2026-12-31T14:28:49.197Z — Human withheld L08 visual acceptance; established renderer research
 
 Human reports residual building artifacts, excessive close tree shadow flicker and fatigue with shadow iteration. L08 performance and exact-world proof retained; visual quality not accepted. [Research](SHADOW-RESEARCH.md): old r160 CSM has stable cascades but global shader/per-material hook conflicts; modern Three SunLight integrates two atlas cascades and stabilization natively; WebGPU-only Sundial specifically tackles forests, screen-footprint paged shadows, cached static and moving occluders, sun bands (modern renderer migration and actual device capability required). Stop hand-tuning own solar shaders. No runtime changes. Proposed return to AGR02 or a single bounded upstream comparison on actual world if human wants to proceed.
+
+
+## 2026-12-31T14:45:04.103Z — Shadow track parked on human direction
+
+Sundial rejected after human saw a draw-distance wall; other approaches not satisfactory. Preserve accepted coverage and do not reopen the shadow loop by default. AGR02 remains next on the last visually accepted AGR01 baseline, not the unaccepted L08 candidate. No runtime change.
