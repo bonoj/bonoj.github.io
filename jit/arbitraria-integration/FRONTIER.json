@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 17,
-  "milestone": "AGR03-botanical-structure",
+  "sequence": 18,
+  "milestone": "AGR04-native-crop-lifecycle",
   "status": "ready",
-  "question": "Can actual admitted fields carry stable, legible cereal and broadleaf crop cohort morphologies, grounded on the new soil surface and explicitly bound to the existing generic food ledger without inventing produce?",
+  "question": "Can native crop capacity become a bounded, persistent growth and harvest state feeding the one existing food lot ledger, with visible establishment, maturity and actual depletion in continuous time?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Execute AGR03 in CULTIVATION.md on temporal-host-v13/main-v13 settlement-tilth; use real field provenance and common contact query, existing scalable spatial instancing, native generic food binding with no second commodity authority. No automatic soil/crop growth or mass transactions until AGR04; shadows remain optional default off and parked.",
+  "next": "Execute AGR04 in CULTIVATION.md from temporal-host-v14/main-v14. Inspect the actual warm bridge, farm-planner-v4, farm-domain-v4, daily-owner-v5 and temporal-world-v5 before changing ownership. Model available generic harvest quanta per admitted parcel; initialize existing warm crop explicitly, use finite establishment/development and actual work events, once-only debit into the existing lot. No invented species mass or second credit; preserve previous stocks and exact historical witnesses; compare changed native owner deterministically, show any real economic divergence. Plant age and morphology projection use T, not wall/render time; do not reopen shadows. Use targeted causal/restore/browser qualification on the same integrated world.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -126,51 +126,82 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v3.html?v=b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72"
   },
   "last": {
-    "id": "AGR02-physical-tilth",
+    "id": "AGR03-botanical-structure",
     "status": "complete",
-    "at": "2026-12-31T15:53:11.755Z",
-    "source": "d267ff15b154d45c6486603e6d3a7a7130c047bd",
-    "run": 52993756218,
-    "published": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
-    "evidence": "evidence/AGR02-physical-tilth.json",
+    "at": "2026-12-31T16:07:05.643Z",
+    "source": "6b82a754170887a7535c82d68d8059e9a079cb6c",
+    "run": 52995827172,
+    "published": "7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
+    "evidence": "evidence/AGR03-botanical-structure.json",
     "live": {
-      "publisher": 52994100427,
-      "observer": 52994119880,
+      "publisher": 52996189376,
+      "observer": 52996211533,
       "bytes": {
-        "commit": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+        "commit": "7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
         "count": 5,
-        "attempt": 2
+        "attempt": 1
       },
       "boot": {
         "day": 87,
-        "time": 24016,
+        "time": 24000,
         "choice": "off",
-        "tilth": {
-          "updates": 3,
+        "crops": {
+          "updates": 1,
+          "day": 87,
+          "sourceTick": 189,
+          "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+          "planDigest": "a6f0ae3caad7a4b5ec72ba21dcc31071ebfc45dd83ee20e2c3e5242536ceea92",
           "sourceCells": 509,
-          "changedSource": 73,
-          "terrainChanged": 6344,
-          "refinedCells": 889,
-          "chunks": 81,
-          "rebuiltChunks": 81,
-          "removedChunks": 2,
-          "coarseTriangles": 28974,
-          "refinedTriangles": 747088,
-          "clods": 14596,
-          "relief": [
-            -0.05897699031059775,
-            0.058868477459209714
-          ],
-          "sourceTriangles": 30752,
-          "fullBuilds": 0,
-          "indexChanged": true,
-          "seconds": 1.76,
-          "authority": "microrelief projection, native terrain/water/soil stock untouched"
+          "representedCells": 509,
+          "weightedCells": 505.3857518462175,
+          "instances": 10389,
+          "types": {
+            "cereal": 4827,
+            "broadleaf": 5562
+          },
+          "batches": 148,
+          "rebuilt": 148,
+          "reused": 0,
+          "removed": 0,
+          "shared": 0,
+          "stable": 0,
+          "triangles": 1293480,
+          "rejected": {
+            "edge": 6827,
+            "water": 10,
+            "route": 589,
+            "structure": 0
+          },
+          "routeSegments": 782,
+          "structures": 274,
+          "grammar": {
+            "cereal": {
+              "type": "cereal",
+              "stems": 3,
+              "leaves": 6,
+              "heads": 3,
+              "triangles": 132,
+              "form": "tillering cereal with culms, blades and grain heads"
+            },
+            "broadleaf": {
+              "type": "broadleaf",
+              "stems": 1,
+              "leaves": 11,
+              "heads": 0,
+              "triangles": 118,
+              "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+            }
+          },
+          "seconds": 0.068,
+          "authority": "generic native food; morphology representatives only",
+          "foodCredit": 0,
+          "physicalCollision": false,
+          "temporalGrowth": false
         },
         "errors": []
       }
     },
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-tilth.html?v=9c9709e5c25c03ccb56a7d62b628bbd07d1a6772"
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-crops.html?v=7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a"
   },
   "priorConstruction": {
     "id": "L04",
@@ -332,7 +363,7 @@
     "knownIssue": "Pullback reveals edge flicker beyond center; keep fine variant."
   },
   "cultivationPlan": "CULTIVATION.md",
-  "cultivationSequence": 2,
+  "cultivationSequence": 3,
   "qualification": "Impact-directed targeted native + actual-world browser checks; broad suites only on shared contract/release gate or observed regressions. See CULTIVATION.md.",
   "priorViewportShadow": {
     "id": "L07-viewport-shadows",
@@ -841,7 +872,7 @@
     "map": "L07 AGR01 native map modes; L08 split remains historical comparator",
     "humanDecision": "Sentinel_e323af445844819186b7bf72d4ef861e"
   },
-  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-tilth.html?v=9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-crops.html?v=7dc53d1c19f71ed4a3ea7e87261c8fa56179da7a",
   "priorShadowChoice": {
     "id": "CHOICE01-optional-shadow-renderers",
     "status": "complete",
