@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "L07-viewport-shadows",
-  "status": "qualified and published; independent live observation pending",
+  "status": "qualified public viewport candidate; handset visual acceptance pending",
   "baseline": "d2dc4599d414f73db377cfecf13d2c24dde72cbb",
   "human": {
     "at": "2026-12-31T12:58:27.042Z",
@@ -5193,5 +5193,286 @@
     ],
     "authority": "presentation only; human handset acceptance pending; no private compute/writes/canonical adoption"
   },
-  "published": "4a6199f2f430ba3c7692c9bb8fcff414e88c4fab"
+  "published": "4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
+  "publisher": {
+    "run": 52972392123,
+    "conclusion": "success"
+  },
+  "live": {
+    "run": 52972450224,
+    "files": {
+      "commit": "4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
+      "count": 323,
+      "attempt": 1
+    },
+    "pull": {
+      "camera": {
+        "target": [
+          221.5858964600596,
+          14.757186027843403,
+          89.44400527701299
+        ],
+        "distance": 182.9273581460742,
+        "angle": 0.2,
+        "tilt": 0.78,
+        "view": "roam",
+        "flight": false,
+        "tracking": false,
+        "revision": 4,
+        "inputRevision": 2,
+        "viewport": [
+          430,
+          592
+        ],
+        "points": {
+          "saw": {
+            "x": 252.24904921843074,
+            "y": 244.23684984965422,
+            "ndc": [
+              0.17325139171363133,
+              0.1748755072646817,
+              0.9993411944706135
+            ],
+            "inView": true
+          },
+          "finish": {
+            "x": 195.45058290643004,
+            "y": 298.9320977255752,
+            "ndc": [
+              -0.09092752136544163,
+              -0.009905735559375664,
+              0.9992784257096593
+            ],
+            "inView": true
+          },
+          "build": {
+            "x": 181.49050946421633,
+            "y": 279.2287402803504,
+            "ndc": [
+              -0.15585809551527288,
+              0.05665966121503239,
+              0.9992881502142028
+            ],
+            "inView": true
+          },
+          "fields": {
+            "x": 259.9486746324802,
+            "y": 334.4574962595142,
+            "ndc": [
+              0.2090636029417685,
+              -0.12992397384971008,
+              0.9992245344632373
+            ],
+            "inView": true
+          }
+        }
+      },
+      "local": {
+        "mode": "viewport-soft",
+        "active": true,
+        "reason": "active",
+        "viewport": true,
+        "weight": 1,
+        "generation": 67,
+        "radius": 256,
+        "mapSize": 4096,
+        "texel": 0.125,
+        "localRadiance": 0,
+        "soleSolarRadiance": 2,
+        "refresh": true,
+        "maps": [
+          {
+            "slot": 0,
+            "mode": "viewport-soft",
+            "width": 512,
+            "mapSize": 4096,
+            "radius": 256,
+            "texel": 0.125,
+            "weight": 0.8045674649488845,
+            "generation": 21,
+            "refresh": true,
+            "centre": [
+              201.7743729449299,
+              -34.36136709420267,
+              -27.230267071369163
+            ],
+            "lightCentre": [
+              188.125,
+              -84
+            ],
+            "snap": [
+              1505,
+              -672
+            ],
+            "bias": -0.00007582140812688021,
+            "normalBias": 0.035,
+            "localRadiance": 0,
+            "lastMap": {
+              "generation": 21,
+              "draws": 2739,
+              "triangles": 638990,
+              "submissionMs": 582.2000000000698
+            },
+            "texture": true
+          },
+          {
+            "slot": 1,
+            "mode": "viewport-soft",
+            "width": 384,
+            "mapSize": 4096,
+            "radius": 192,
+            "texel": 0.09375,
+            "weight": 0.19543253505111546,
+            "generation": 46,
+            "refresh": true,
+            "centre": [
+              201.72033998911124,
+              -34.36136709420267,
+              -27.198855454322292
+            ],
+            "lightCentre": [
+              188.0625,
+              -84
+            ],
+            "snap": [
+              2006,
+              -896
+            ],
+            "bias": -0.00007582140812688021,
+            "normalBias": 0.035,
+            "localRadiance": 0,
+            "lastMap": {
+              "generation": 46,
+              "draws": 2314,
+              "triangles": 523484,
+              "submissionMs": 582.2000000000698
+            },
+            "texture": true
+          }
+        ],
+        "materials": 742,
+        "receivers": {
+          "revision": 4,
+          "tiles": 272,
+          "terrainCells": 15876,
+          "geometryCount": 3642,
+          "tileSize": 32
+        },
+        "fit": {
+          "bounds": [
+            75.55172667233374,
+            -226.29447734260935,
+            300.6200614908197,
+            58.30146307220583
+          ],
+          "span": [
+            225.06833481848594,
+            284.5959404148152
+          ],
+          "centre": [
+            188.08589408157673,
+            -83.99650713520177
+          ],
+          "neededWidth": 358.3323149871889,
+          "bounded": true,
+          "visibleTiles": 63,
+          "tiles": 272,
+          "vertices": 818,
+          "clipRefresh": false,
+          "coverage": {
+            "vertices": 818,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 818,
+            "fullFraction": 0,
+            "partialFraction": 0.10024449877750612,
+            "meanWeight": 0.033240376250605615,
+            "minWeight": 0
+          },
+          "distance": 214.0675502769873
+        },
+        "coverage": "viewport light-space receiver bounds; native regional fallback; no viewport filtering of upstream casters",
+        "texture": true,
+        "lastMap": {
+          "draws": 5053,
+          "triangles": 1162474,
+          "submissionMs": 582.2000000000698
+        }
+      }
+    },
+    "open": {
+      "target": 24424,
+      "sha": "ab9e1586b5285b0bf1bc5accbd28846f68f88121b1dc0d93a4a559cacd1257c1"
+    },
+    "firstDay": {
+      "target": 76560,
+      "sha": "d8516f0232e3a3a0f3b42d5b06c883f916fcd72c9c513d254da2b05de53dee86"
+    },
+    "day": 88,
+    "paid": 37,
+    "maxSpeed": 1.1998840770103196,
+    "footMax": 0,
+    "local": {
+      "mode": "viewport-soft",
+      "active": false,
+      "reason": "regional sun inactive",
+      "viewport": true,
+      "weight": 0,
+      "generation": 91,
+      "maps": [],
+      "materials": 742,
+      "receivers": {
+        "revision": 5,
+        "tiles": 272,
+        "terrainCells": 15876,
+        "geometryCount": 3642,
+        "tileSize": 32
+      },
+      "texture": false
+    },
+    "environment": {
+      "tick": 190,
+      "revision": "f5606add78382d981c1b2d8906e58e7e44873d9a3ff224b224350db766ccb5bd",
+      "environmentDigest": "deaa7975639b901eca08deef466c931942bdf865ca575d0e2babd19951cfa60a",
+      "depthDigest": "2930626c47513f1c052b079b36320d3abdbb90625e58c5c061e5e34343454c91",
+      "farms": 531,
+      "locality": {
+        "sourceNodes": 735,
+        "renderVertices": 15625,
+        "renderTriangles": 30752,
+        "dirtyChunks": 58,
+        "totalChunks": 169,
+        "dirtyCells": 5236,
+        "totalCells": 15376,
+        "evaluatedVertices": 5660,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 2340,
+        "waterPositionVertices": 31272,
+        "waterNormalVertices": 31272,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 3,
+        "setupMs": 12,
+        "updateMs": 61.5,
+        "worldObjectsPreserved": true,
+        "groundGeometryPreserved": true,
+        "waterGeometryPreserved": true,
+        "fullBuilds": 0
+      },
+      "plantVisibilityChanged": 0,
+      "plantVisibilityPreserved": true,
+      "sourceUnchanged": true,
+      "authority": "current native accepted cultivation and quantized water; original vegetation and architecture reference"
+    },
+    "errors": []
+  },
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-viewport.html?v=4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
+  "handsetAcceptance": false
 }

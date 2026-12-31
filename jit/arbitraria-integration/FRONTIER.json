@@ -1,26 +1,16 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 11,
+  "sequence": 12,
   "milestone": "L07-viewport-shadows",
-  "status": "verifying-live",
+  "status": "awaiting-handset-acceptance",
   "question": "Can actual viewport receiver coverage maintain stable useful shadow precision throughout camera pan, orbit and zoom without fixed target-centric falloff?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Fit coverage from actual visible receiver bounds in light space (view frustum intersecting actual terrain/structures, conservative height margin), not camera distance or target radius alone. Use stable quantized coverage tiers with texel snapping/hysteresis, preserving near 80m refinement and finer viewport-wide coverage where visible; avoid continuously scaling projection and reintroducing shimmering. If one fitted map cannot maintain useful screen-space pitch across the whole frustum, use overlapping depth cascades or world/light-space tiles, not a single expanding low-resolution map. Preserve offscreen casters whose light-space rays hit visible receivers, one radiating sun, current fine and fine-soft filters, regional fallback, correct topology, terrain receiver-only, AO and volume semantics. Select coverage by projected footprint/error, not arbitrary 120–300m distance fade. Compare fixed sun camera pulls and slowly moving sun across 9–650m zoom/orbit/pan, actual receiver coverage, temporal edge reversals, no seams/dropout and cost; retain L06 as comparator. No private compute/canonical adoption. Ready for next authorized advancement.",
+  "next": "Human compare viewport-soft against accepted fine-soft on actual handset while pulling back at 1× and accelerated rates. If residual edge shimmer persists, consider lighter and finer overlapping viewport tiles/depth cascades with smaller texel pitch where screen detail matters; don't simply increase texture size or blur/step sun. Preserve old modes and accepted L06. On human acceptance persist explicit receipt and choose next functional frontier; no automatic canonical adoption or private spend.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
-  "inFlight": {
-    "id": "L07-viewport-shadows",
-    "mode": "viewport-soft",
-    "source": "efa8eaed8591b0a0ddc112466441f245d119afa4",
-    "commit": "4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
-    "coverageRun": 52970632092,
-    "edgeRun": 52971287243,
-    "worldRun": 52971385345,
-    "files": 323,
-    "next": "Independent live exact bytes and actual moving-camera/native day88 proof, then handset A/B."
-  },
+  "inFlight": null,
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-integration/",
@@ -136,59 +126,95 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v3.html?v=b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72"
   },
   "last": {
-    "id": "L06-shadow-stability",
-    "status": "human-preferred-fine-soft-with-pullback-issue",
-    "at": "2026-12-31T12:52:31.696Z",
-    "source": "a5b748352e670f0e8839f10d5ea2457fdddb88d5",
-    "mode": "fine-soft",
-    "texel": 0.0390625,
-    "regionalTexel": 0.18043400336997295,
-    "smokeRun": 52965788291,
-    "edgeRun": 52966974221,
-    "worldRun": 52966359253,
-    "baselinePixelDiff": {
+    "id": "L07-viewport-shadows",
+    "status": "qualified-awaiting-handset-acceptance",
+    "at": "2026-12-31T13:27:08.043Z",
+    "source": "efa8eaed8591b0a0ddc112466441f245d119afa4",
+    "mode": "viewport-soft",
+    "coverageRun": 52970632092,
+    "edgeRun": 52971287243,
+    "worldRun": 52971385345,
+    "legacyFineSoftPixelDiff": {
       "mean": 0,
       "over8": 0,
-      "max": 0,
-      "bounds": [
-        430,
-        592,
-        0,
-        0
-      ]
+      "max": 0
     },
-    "slow": {
-      "oldReversals": 90096,
-      "newReversals": 8033,
-      "oldRate": 0.49804587090033664,
-      "newRate": 0.19739040691959897,
-      "oldJerk": 2.117222026445089,
-      "newJerk": 0.7780614242983113,
-      "bodyRatio": 0.9844367839872213
+    "pullback": {
+      "distance": 182.9273581460742,
+      "coverage": {
+        "vertices": 818,
+        "fullFraction": 1,
+        "partialFraction": 1,
+        "meanWeight": 1,
+        "minWeight": 1
+      },
+      "legacy": {
+        "vertices": 818,
+        "fullFraction": 0,
+        "partialFraction": 0.10024449877750612,
+        "meanWeight": 0.033240376250605615,
+        "minWeight": 0
+      }
     },
-    "fast": {
-      "oldRate": 0.13046943584530796,
-      "newRate": 0.07401110413477344
-    },
+    "edge": [
+      {
+        "label": "155-slow",
+        "oldReversals": 20953,
+        "newReversals": 17700,
+        "oldRate": 0.4858328695974773,
+        "newRate": 0.4643475523374784,
+        "oldLarge": 0.0001763657642448487,
+        "newLarge": 0.00019063813822998096,
+        "bodyRatio": 0.980264197901171
+      },
+      {
+        "label": "155-fast",
+        "oldReversals": 4765,
+        "newReversals": 4359,
+        "oldRate": 0.11668054263186248,
+        "newRate": 0.11749642847516105,
+        "oldLarge": 0.002623592992467749,
+        "newLarge": 0.0006125747079187371,
+        "bodyRatio": 0.9859545575574687
+      },
+      {
+        "label": "220-slow",
+        "oldReversals": 20689,
+        "newReversals": 16839,
+        "oldRate": 0.4484059038990875,
+        "newRate": 0.4362887345838947,
+        "oldLarge": 0.000135498456030751,
+        "newLarge": 0.00012569264671273615,
+        "bodyRatio": 0.9609118584407554
+      },
+      {
+        "label": "220-fast",
+        "oldReversals": 4514,
+        "newReversals": 3942,
+        "oldRate": 0.11428137421200536,
+        "newRate": 0.11984312771714346,
+        "oldLarge": 0.0008084002872739751,
+        "newLarge": 0.00034317211319726736,
+        "bodyRatio": 0.9688981919232017
+      }
+    ],
     "worldProof": {
-      "target": 704858,
-      "sha": "93dc69338cf97efd7ad2e7bc75309c17998e06fe37d53b06bf2e2871c4172e2b"
+      "target": 707505,
+      "sha": "3f20c5326464132df500a78d94176762af52331825ae36677712efc853c61448"
     },
     "paid": 72,
-    "published": "d2dc4599d414f73db377cfecf13d2c24dde72cbb",
-    "publisher": 52967504934,
-    "observer": 52967566313,
-    "verifiedFiles": 315,
+    "published": "4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
+    "publisher": 52972392123,
+    "observer": 52972450224,
+    "verifiedFiles": 323,
     "liveProof": {
-      "target": 80486,
-      "sha": "5332f4976d2f9b737d0833c9db50069b9ad8587e4345d236197dc4cb1032fc83"
+      "target": 76560,
+      "sha": "d8516f0232e3a3a0f3b42d5b06c883f916fcd72c9c513d254da2b05de53dee86"
     },
     "livePaid": 37,
-    "evidence": "evidence/L06-shadow-stability.json",
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-shadows.html?v=d2dc4599d414f73db377cfecf13d2c24dde72cbb",
-    "handsetAcceptance": true,
-    "acceptedAt": "2026-12-31T12:58:27.042Z",
-    "knownIssue": "Pullback reveals edge flicker beyond center; keep fine variant."
+    "evidence": "evidence/L07-viewport-shadows.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-viewport.html?v=4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
+    "handsetAcceptance": false
   },
   "priorConstruction": {
     "id": "L04",
@@ -293,5 +319,60 @@
     "acceptedAt": "2026-12-31T12:20:12.101Z",
     "comment": "Okay. This is good. We have a solid baseline.",
     "knownIssue": "Flickering shadows with continuously advancing time; prior slider was smoother. No runtime fix made."
+  },
+  "priorShadowRefinement": {
+    "id": "L06-shadow-stability",
+    "status": "human-preferred-fine-soft-with-pullback-issue",
+    "at": "2026-12-31T12:52:31.696Z",
+    "source": "a5b748352e670f0e8839f10d5ea2457fdddb88d5",
+    "mode": "fine-soft",
+    "texel": 0.0390625,
+    "regionalTexel": 0.18043400336997295,
+    "smokeRun": 52965788291,
+    "edgeRun": 52966974221,
+    "worldRun": 52966359253,
+    "baselinePixelDiff": {
+      "mean": 0,
+      "over8": 0,
+      "max": 0,
+      "bounds": [
+        430,
+        592,
+        0,
+        0
+      ]
+    },
+    "slow": {
+      "oldReversals": 90096,
+      "newReversals": 8033,
+      "oldRate": 0.49804587090033664,
+      "newRate": 0.19739040691959897,
+      "oldJerk": 2.117222026445089,
+      "newJerk": 0.7780614242983113,
+      "bodyRatio": 0.9844367839872213
+    },
+    "fast": {
+      "oldRate": 0.13046943584530796,
+      "newRate": 0.07401110413477344
+    },
+    "worldProof": {
+      "target": 704858,
+      "sha": "93dc69338cf97efd7ad2e7bc75309c17998e06fe37d53b06bf2e2871c4172e2b"
+    },
+    "paid": 72,
+    "published": "d2dc4599d414f73db377cfecf13d2c24dde72cbb",
+    "publisher": 52967504934,
+    "observer": 52967566313,
+    "verifiedFiles": 315,
+    "liveProof": {
+      "target": 80486,
+      "sha": "5332f4976d2f9b737d0833c9db50069b9ad8587e4345d236197dc4cb1032fc83"
+    },
+    "livePaid": 37,
+    "evidence": "evidence/L06-shadow-stability.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-shadows.html?v=d2dc4599d414f73db377cfecf13d2c24dde72cbb",
+    "handsetAcceptance": true,
+    "acceptedAt": "2026-12-31T12:58:27.042Z",
+    "knownIssue": "Pullback reveals edge flicker beyond center; keep fine variant."
   }
 }
