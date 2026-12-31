@@ -1,4 +1,6 @@
 # Arbitraria · land affordance, preparation and inhabitation
+
+**Superseding decision:** LND01–07 are complete; LND08 is parked pending the [inhabited settlement integration program](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-integration/jit/arbitraria-integration/PROGRAM.md) (IV001–IV006). The human wants general-purpose site preparation and the actual regional world with simultaneous ordinary work, cargo, construction and machinery before further packaging. Preserve this entire plan and its evidence; do not automatically resume LND08.
 ## Autonomous advancement program — LND01–08
 
 Selected by the human after completion of MCH08, 2026-12-30 (Eastern). This is a public experiment and a deliberate continuation of the actual-world negative result. Terrain, construction, resource custody, access and local habitability should become causal constraints on one another. **Do not begin by making a convenient flat plot.** A machine can have a reason to exist without a place to exist, and a place can become suitable only by paying for a defensible change. The laboratory is a precursor to real site/civilization adoption, not a replacement world.
