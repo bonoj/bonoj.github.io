@@ -195,3 +195,8 @@ Human preferred fine-soft and retained fine but reported edge shimmer on pullbac
 ## 2026-12-31T13:33:24.869Z — L07 human accepted; cultivation frontier opened
 
 Human: “Excellent work. We did it.” Accepted viewport shadow baseline; retain fine and fine-soft comparators. Next question: replace floating farm planes/row lines with terrain-owned continuous SDF soil provenance, irregular field boundaries, soil granularity and actual crop morphology. Discussion first; no runtime change or canonical adoption. Preserve native cultivated capacity and actual farmer/production timeline, terrain receive-only until GEO-LIGHT-01, existing accepted lighting.
+
+
+## 2026-12-31T13:39:50.714Z — AGR01–06 autonomous cultivation program ready
+
+Human confirmed integrated-world-only development and impacted-system qualification. [Plan](CULTIVATION.md): continuous terrain-owned field provenance; physical tilth; botanical grammars; native phenology/harvest; embodied agricultural operation; soil/ecology/generalized disturbance. AGR01 removes raised quads and green row lines in the active settlement while preserving native plot coverage and L07 lighting. Broad tests only when changed foundation/contract or release boundary warrants them. Plan only, no runtime, deployment, canonical writes or private compute. Next arrow executes AGR01.
