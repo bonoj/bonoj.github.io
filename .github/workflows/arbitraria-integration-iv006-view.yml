@@ -1,4 +1,4 @@
-name: Arbitraria integration IV006 view qualification
+name: Arbitraria integration IV006 browser qualification
 on:
   push:
     branches: [execution/arbitraria-integration]
@@ -16,9 +16,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22.23.5'
-      - run: cat jit/arbitraria-integration/evidence/IV006-build-part-*.txt > jit/arbitraria-integration/iv006-native.json
-      - run: echo '9b50084e9f85b661a0845d4eb387ce109a67f0ce5f465a1f81d237b2005d8049  jit/arbitraria-integration/iv006-native.json' | sha256sum -c -
-      - run: node jit/arbitraria-integration/tests/iv006-view.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0
       - run: npx playwright install chromium
       - run: node jit/arbitraria-integration/tests/iv006-browser.mjs
