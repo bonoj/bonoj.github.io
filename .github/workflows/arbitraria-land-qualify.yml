@@ -1,0 +1,28 @@
+name: Arbitraria land qualification
+on:
+  push:
+    branches: [execution/arbitraria-land]
+    paths: ['jit/arbitraria-land/request.json']
+permissions:
+  contents: read
+concurrency:
+  group: arbitraria-land-qualification
+  cancel-in-progress: false
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node jit/arbitraria-land/tests/survey-native.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: land-evidence
+          path: land-evidence
+          if-no-files-found: warn
