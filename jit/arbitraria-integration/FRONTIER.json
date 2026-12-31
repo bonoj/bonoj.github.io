@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 16,
-  "milestone": "AGR02-physical-tilth",
+  "sequence": 17,
+  "milestone": "AGR03-botanical-structure",
   "status": "ready",
-  "question": "Can real cultivated soil acquire stable metric furrows, physical clods and granularity through local Strand machinery without an extra floating ground plane?",
+  "question": "Can actual admitted fields carry stable, legible cereal and broadleaf crop cohort morphologies, grounded on the new soil surface and explicitly bound to the existing generic food ledger without inventing produce?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Execute AGR02 in CULTIVATION.md, starting from current living settlement choice01 (temporal-host-v12/main-v12) with direct shadows by default off; same actual native world and existing soil provenance. Reuse local terrain machinery, targeted changed contracts only. Do not reopen shadow work unless human directs.",
+  "next": "Execute AGR03 in CULTIVATION.md on temporal-host-v13/main-v13 settlement-tilth; use real field provenance and common contact query, existing scalable spatial instancing, native generic food binding with no second commodity authority. No automatic soil/crop growth or mass transactions until AGR04; shadows remain optional default off and parked.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -126,75 +126,51 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v3.html?v=b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72"
   },
   "last": {
-    "id": "CHOICE01-optional-shadow-renderers",
+    "id": "AGR02-physical-tilth",
     "status": "complete",
-    "at": "2026-12-31T15:33:20.667Z",
-    "source": "a5fd079acf809cd05610e6b76f17ef0adb99a8c4",
-    "run": 52990950965,
-    "published": "753a71b9352101647ee7f5b9d35ccae6ec8d3583",
-    "evidence": "evidence/CHOICE01-optional-shadows.json",
+    "at": "2026-12-31T15:53:11.755Z",
+    "source": "d267ff15b154d45c6486603e6d3a7a7130c047bd",
+    "run": 52993756218,
+    "published": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+    "evidence": "evidence/AGR02-physical-tilth.json",
     "live": {
-      "publisher": 52991226703,
-      "observer": 52991263144,
+      "publisher": 52994100427,
+      "observer": 52994119880,
       "bytes": {
-        "commit": "753a71b9352101647ee7f5b9d35ccae6ec8d3583",
-        "count": 6,
-        "attempt": 1
+        "commit": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+        "count": 5,
+        "attempt": 2
       },
       "boot": {
         "day": 87,
-        "time": 24000,
+        "time": 24016,
         "choice": "off",
-        "options": [
-          {
-            "value": "off",
-            "disabled": false
-          },
-          {
-            "value": "ray",
-            "disabled": false
-          },
-          {
-            "value": "regional",
-            "disabled": false
-          },
-          {
-            "value": "fine",
-            "disabled": false
-          },
-          {
-            "value": "fine-soft",
-            "disabled": false
-          },
-          {
-            "value": "viewport-fine",
-            "disabled": false
-          },
-          {
-            "value": "viewport-soft",
-            "disabled": false
-          }
-        ],
-        "ray": {
-          "active": false,
-          "supported": true,
-          "reason": "off",
-          "staticBuilds": 0,
-          "dynamicBuilds": 0,
-          "dynamicRefits": 0,
-          "choice": "off",
-          "lightMode": "sun",
-          "shadowRequested": false,
-          "emitters": []
+        "tilth": {
+          "updates": 3,
+          "sourceCells": 509,
+          "changedSource": 73,
+          "terrainChanged": 6344,
+          "refinedCells": 889,
+          "chunks": 81,
+          "rebuiltChunks": 81,
+          "removedChunks": 2,
+          "coarseTriangles": 28974,
+          "refinedTriangles": 747088,
+          "clods": 14596,
+          "relief": [
+            -0.05897699031059775,
+            0.058868477459209714
+          ],
+          "sourceTriangles": 30752,
+          "fullBuilds": 0,
+          "indexChanged": true,
+          "seconds": 1.76,
+          "authority": "microrelief projection, native terrain/water/soil stock untouched"
         },
-        "solar": false,
-        "local": false,
-        "volume": false,
         "errors": []
       }
     },
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-choices.html?v=753a71b9352101647ee7f5b9d35ccae6ec8d3583",
-    "humanDisposition": "authorized default off and deferral; no visual shadow approval gate"
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-tilth.html?v=9c9709e5c25c03ccb56a7d62b628bbd07d1a6772"
   },
   "priorConstruction": {
     "id": "L04",
@@ -356,7 +332,7 @@
     "knownIssue": "Pullback reveals edge flicker beyond center; keep fine variant."
   },
   "cultivationPlan": "CULTIVATION.md",
-  "cultivationSequence": 1,
+  "cultivationSequence": 2,
   "qualification": "Impact-directed targeted native + actual-world browser checks; broad suites only on shared contract/release gate or observed regressions. See CULTIVATION.md.",
   "priorViewportShadow": {
     "id": "L07-viewport-shadows",
@@ -865,5 +841,123 @@
     "map": "L07 AGR01 native map modes; L08 split remains historical comparator",
     "humanDecision": "Sentinel_e323af445844819186b7bf72d4ef861e"
   },
-  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-choices.html?v=753a71b9352101647ee7f5b9d35ccae6ec8d3583"
+  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-tilth.html?v=9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+  "priorShadowChoice": {
+    "id": "CHOICE01-optional-shadow-renderers",
+    "status": "complete",
+    "at": "2026-12-31T15:33:20.667Z",
+    "source": "a5fd079acf809cd05610e6b76f17ef0adb99a8c4",
+    "run": 52990950965,
+    "published": "753a71b9352101647ee7f5b9d35ccae6ec8d3583",
+    "evidence": "evidence/CHOICE01-optional-shadows.json",
+    "live": {
+      "publisher": 52991226703,
+      "observer": 52991263144,
+      "bytes": {
+        "commit": "753a71b9352101647ee7f5b9d35ccae6ec8d3583",
+        "count": 6,
+        "attempt": 1
+      },
+      "boot": {
+        "day": 87,
+        "time": 24000,
+        "choice": "off",
+        "options": [
+          {
+            "value": "off",
+            "disabled": false
+          },
+          {
+            "value": "ray",
+            "disabled": false
+          },
+          {
+            "value": "regional",
+            "disabled": false
+          },
+          {
+            "value": "fine",
+            "disabled": false
+          },
+          {
+            "value": "fine-soft",
+            "disabled": false
+          },
+          {
+            "value": "viewport-fine",
+            "disabled": false
+          },
+          {
+            "value": "viewport-soft",
+            "disabled": false
+          }
+        ],
+        "ray": {
+          "active": false,
+          "supported": true,
+          "reason": "off",
+          "staticBuilds": 0,
+          "dynamicBuilds": 0,
+          "dynamicRefits": 0,
+          "choice": "off",
+          "lightMode": "sun",
+          "shadowRequested": false,
+          "emitters": []
+        },
+        "solar": false,
+        "local": false,
+        "volume": false,
+        "errors": []
+      }
+    },
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-choices.html?v=753a71b9352101647ee7f5b9d35ccae6ec8d3583",
+    "humanDisposition": "authorized default off and deferral; no visual shadow approval gate"
+  },
+  "priorTilth": {
+    "id": "AGR02-physical-tilth",
+    "status": "complete",
+    "at": "2026-12-31T15:53:11.755Z",
+    "source": "d267ff15b154d45c6486603e6d3a7a7130c047bd",
+    "run": 52993756218,
+    "published": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+    "evidence": "evidence/AGR02-physical-tilth.json",
+    "live": {
+      "publisher": 52994100427,
+      "observer": 52994119880,
+      "bytes": {
+        "commit": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+        "count": 5,
+        "attempt": 2
+      },
+      "boot": {
+        "day": 87,
+        "time": 24016,
+        "choice": "off",
+        "tilth": {
+          "updates": 3,
+          "sourceCells": 509,
+          "changedSource": 73,
+          "terrainChanged": 6344,
+          "refinedCells": 889,
+          "chunks": 81,
+          "rebuiltChunks": 81,
+          "removedChunks": 2,
+          "coarseTriangles": 28974,
+          "refinedTriangles": 747088,
+          "clods": 14596,
+          "relief": [
+            -0.05897699031059775,
+            0.058868477459209714
+          ],
+          "sourceTriangles": 30752,
+          "fullBuilds": 0,
+          "indexChanged": true,
+          "seconds": 1.76,
+          "authority": "microrelief projection, native terrain/water/soil stock untouched"
+        },
+        "errors": []
+      }
+    },
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-tilth.html?v=9c9709e5c25c03ccb56a7d62b628bbd07d1a6772"
+  }
 }

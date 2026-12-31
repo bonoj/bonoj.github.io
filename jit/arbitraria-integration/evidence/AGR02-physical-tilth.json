@@ -1,0 +1,177 @@
+{
+  "id": "AGR02-physical-tilth",
+  "status": "complete",
+  "source": "d267ff15b154d45c6486603e6d3a7a7130c047bd",
+  "run": 52993756218,
+  "priorFailedRun": {
+    "id": 52993538357,
+    "outerDiscontinuityMeters": 0.05773823379255205,
+    "fix": "zero continuous relief at every selected/unselected refinement boundary including diagonal corners"
+  },
+  "published": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-tilth.html?v=9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+  "proof": {
+    "opening": {
+      "target": 24133,
+      "sha": "468093bd0623f8e1008741e0c286d87a8836dea4f0fb0412f3081f0e629813bc"
+    },
+    "next": {
+      "target": 99400,
+      "sha": "a8067acab1e2d6e1d7fd02b1a5e27e78db458e784ae022d61fd602b6286dca3f"
+    },
+    "first": {
+      "r": {
+        "updates": 3,
+        "sourceCells": 509,
+        "changedSource": 73,
+        "terrainChanged": 6344,
+        "refinedCells": 889,
+        "chunks": 81,
+        "rebuiltChunks": 81,
+        "removedChunks": 2,
+        "coarseTriangles": 28974,
+        "refinedTriangles": 747088,
+        "clods": 14596,
+        "relief": [
+          -0.05897699031059775,
+          0.058868477459209714
+        ],
+        "sourceTriangles": 30752,
+        "fullBuilds": 0,
+        "indexChanged": true,
+        "seconds": 1.0478000000000174,
+        "authority": "microrelief projection, native terrain/water/soil stock untouched"
+      },
+      "q": {
+        "seam": 0,
+        "outer": 0,
+        "contact": 5.88133808321345e-9,
+        "checked": 60452,
+        "invalidMeshes": 0,
+        "oneSurface": true
+      },
+      "day": 87,
+      "time": 24133,
+      "paid": 0
+    },
+    "stationary": {
+      "r": {
+        "updates": 3,
+        "sourceCells": 509,
+        "changedSource": 73,
+        "terrainChanged": 6344,
+        "refinedCells": 889,
+        "chunks": 81,
+        "rebuiltChunks": 81,
+        "removedChunks": 2,
+        "coarseTriangles": 28974,
+        "refinedTriangles": 747088,
+        "clods": 14596,
+        "relief": [
+          -0.05897699031059775,
+          0.058868477459209714
+        ],
+        "sourceTriangles": 30752,
+        "fullBuilds": 0,
+        "indexChanged": true,
+        "seconds": 1.0478000000000174,
+        "authority": "microrelief projection, native terrain/water/soil stock untouched"
+      },
+      "q": {
+        "seam": 0,
+        "outer": 0,
+        "contact": 5.88133808321345e-9,
+        "checked": 60452,
+        "invalidMeshes": 0,
+        "oneSurface": true
+      },
+      "day": 87,
+      "time": 24133,
+      "paid": 0
+    },
+    "day": {
+      "r": {
+        "updates": 4,
+        "sourceCells": 531,
+        "changedSource": 29,
+        "terrainChanged": 735,
+        "refinedCells": 921,
+        "chunks": 83,
+        "rebuiltChunks": 63,
+        "removedChunks": 0,
+        "coarseTriangles": 28910,
+        "refinedTriangles": 778652,
+        "clods": 15355,
+        "relief": [
+          -0.05897699031059775,
+          0.058868477459209714
+        ],
+        "sourceTriangles": 30752,
+        "fullBuilds": 0,
+        "indexChanged": true,
+        "seconds": 1.4849000000000232,
+        "authority": "microrelief projection, native terrain/water/soil stock untouched"
+      },
+      "q": {
+        "seam": 0,
+        "outer": 0,
+        "contact": 5.88133808321345e-9,
+        "checked": 62628,
+        "invalidMeshes": 0,
+        "oneSurface": true
+      },
+      "day": 88,
+      "time": 99400,
+      "paid": 37
+    },
+    "errors": []
+  },
+  "implementation": {
+    "module": "physical-tilth-v1.mjs",
+    "host": "temporal-host-v13.mjs",
+    "detail": "16 subdivisions per coarse 4.0645m cell; local chunked replacement of coarse triangles; original indexed source and water retained for Strand dirty-surface owner. Deterministic centimetre relief and metre-lattice irregular solid clods, fine spatial grain filtered by projected pixel size. Native plot provenance controls extent and wetness; contour-biased tillage traces are not sowing or crop rows. Surface contact inside field ramps to native elevation at margin. Not a soil volume/mass transfer, crop transaction or granular simulation.",
+    "performance": "No camera-time regeneration or global source rebuild. Software runner opening 1.048s for 81 local chunks; actual day change 63/83 chunks rebuilt in 1.485s. Mobile GPU FPS and handset day-boundary pause unmeasured; revisit local update cost if observed. No shadow retuning or broad regression.",
+    "sourceGroundReceiveOnly": true,
+    "privateCompute": false
+  },
+  "tests": "actual mobile-size integrated settlement two successive native checkpoints exactly match deterministic owner, actual fields 509→531, construction 0→37 parts, same world object and ground/water geometry identities, 60k+ seams and exact replacement topology; camera view transition leaves clod count and update revision unchanged; internal image inspection confirms soil bands and distinct clods at walk scale.",
+  "live": {
+    "publisher": 52994100427,
+    "observer": 52994119880,
+    "bytes": {
+      "commit": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+      "count": 5,
+      "attempt": 2
+    },
+    "boot": {
+      "day": 87,
+      "time": 24016,
+      "choice": "off",
+      "tilth": {
+        "updates": 3,
+        "sourceCells": 509,
+        "changedSource": 73,
+        "terrainChanged": 6344,
+        "refinedCells": 889,
+        "chunks": 81,
+        "rebuiltChunks": 81,
+        "removedChunks": 2,
+        "coarseTriangles": 28974,
+        "refinedTriangles": 747088,
+        "clods": 14596,
+        "relief": [
+          -0.05897699031059775,
+          0.058868477459209714
+        ],
+        "sourceTriangles": 30752,
+        "fullBuilds": 0,
+        "indexChanged": true,
+        "seconds": 1.76,
+        "authority": "microrelief projection, native terrain/water/soil stock untouched"
+      },
+      "errors": []
+    }
+  },
+  "at": "2026-12-31T15:53:11.755Z",
+  "humanAcceptance": "pending ordinary in-world observation; no dedicated gate"
+}
