@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';import {gunzipSync} from 'node:zlib';import {createHash} from 'node:crypto';import {recoverWaterStudy,runoff,waterOutcome,integral,WATER_POLICY} from '../hydrology.mjs';
+const sha=b=>createHash('sha256').update(b).digest('hex'),p='jit/arbitraria-visual/',q=JSON.parse(readFileSync(p+'civilizations-data.json')),raw=gunzipSync(Buffer.from(q.data,'base64'));assert.equal(sha(raw),q.rawSHA256);const world=JSON.parse(raw),frame=JSON.parse(readFileSync(p+'growth-data.json')).frame,before=sha(JSON.stringify({world,frame})),survey=JSON.parse(readFileSync('jit/arbitraria-land/survey-receipt.json')), {study,variants}=recoverWaterStudy(world,frame,survey);
+const close=(a,b,e=1e-7)=>assert.ok(Math.abs(a-b)<e,a+' != '+b),rows=[];let maxBalance=0,observations=0;
+assert.equal(study.patch.id,'8bd31d91');close(integral(frame,study.patch.sourceGrid),30.70693410724477);assert.equal(variants.balanced.receipt.changedNodes,3);assert.equal(variants.route.receipt.changedNodes,3);
+for(const [terrain,earth] of Object.entries(variants))for(const boundary of ['sealed','open'])for(const forcing of ['dry','storm']){
+ const q=runoff(frame,earth.frame,study.patch,{boundary,forcing}),repeat=runoff(frame,earth.frame,study.patch,{boundary,forcing}),states=[];
+ for(const [i,s]of q.snapshots.entries()){
+ const r=s.receipt;observations++;assert.deepEqual(r,repeat.snapshots[i].receipt);close(r.balance,0);close(r.collarBalance,0);maxBalance=Math.max(maxBalance,Math.abs(r.balance),Math.abs(r.collarBalance));assert.ok(r.minimumDepth>=0);assert.strictEqual(s.frame.heights,earth.frame.heights);assert.strictEqual(s.frame.cover,frame.cover);assert.strictEqual(s.frame.ocean,frame.ocean);
+ if(boundary==='sealed')assert.equal(r.exported,0);if(forcing==='dry')assert.equal(r.rain,0);else close(r.rain,i/WATER_POLICY.steps*WATER_POLICY.rainDepth*r.activeNodes*frame.spacing**2);
+ for(const k of Object.keys(r.depthChanges).map(Number)){const b=r.sourceGrid;assert.ok(k%frame.size>=b.i0&&k%frame.size<=b.i1&&Math.floor(k/frame.size)>=b.j0&&Math.floor(k/frame.size)<=b.j1);close(s.frame.depth[k]-frame.depth[k],r.depthChanges[k]);}
+ if([0,30,60,120].includes(i)){const outcome=waterOutcome(study,s.frame,earth.receipt);assert.equal(outcome.support.directEligible,false);states.push({receipt:r,outcome});}
+ }
+ rows.push({terrain,boundary,forcing,states});}
+const end=(t,b,f)=>rows.find(x=>x.terrain===t&&x.boundary===b&&x.forcing===f).states.at(-1);
+assert.ok(end('original','open','storm').receipt.exported>0);assert.ok(end('balanced','sealed','storm').receipt.maximumDepth>.12);assert.notDeepEqual(end('original','sealed','storm').receipt.depthChanges,end('balanced','sealed','storm').receipt.depthChanges);
+const n=7,s=4,control={size:n,spacing:s,heights:Array(n*n).fill(0),depth:Array(n*n).fill(.1),ocean:Array(n*n).fill(false),cover:Array.from({length:n*n},()=>[0])},patch={id:'flat',sourceGrid:{size:n,spacing:s,i0:1,i1:5,j0:1,j1:5}};
+const flat=runoff(control,control,patch,{forcing:'dry'});assert.deepEqual(flat.snapshots.at(-1).frame.depth,control.depth);
+const slope={...control,heights:control.heights.map((_,k)=>(k%n)*.2)},sealed=runoff(slope,slope,patch,{forcing:'dry'}),open=runoff(slope,slope,patch,{forcing:'dry',boundary:'open'});assert.ok(open.snapshots.at(-1).receipt.exported>0);assert.equal(sealed.snapshots.at(-1).receipt.exported,0);assert.ok(sealed.snapshots.at(-1).receipt.maximumDepth>.1);
+assert.throws(()=>runoff(control,{...control,depth:control.depth.slice()},patch),/identity/);assert.equal(sha(JSON.stringify({world,frame})),before);
+const receipt={schema:1,status:'passed',policy:WATER_POLICY,patch:study.patch,sourceBefore:before,observations,maxBalance,rows,controls:{flat:flat.snapshots.at(-1).receipt,open:open.snapshots.at(-1).receipt,sealed:sealed.snapshots.at(-1).receipt},canonicalChanges:false};mkdirSync('land-evidence',{recursive:true});writeFileSync('land-evidence/LND04-water.json',JSON.stringify(receipt,null,2)+'\n');
+console.log('LND04_NATIVE '+JSON.stringify({...receipt,rows:receipt.rows.map(r=>({...r,states:r.states.filter(s=>s.receipt.step===0||s.receipt.step===120)})),controls:{flat:receipt.controls.flat.balance,open:receipt.controls.open.exported,sealed:receipt.controls.sealed.maximumDepth}}));
