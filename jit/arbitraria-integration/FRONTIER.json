@@ -2,11 +2,11 @@
   "schema": 1,
   "track": "arbitraria-integration",
   "sequence": 16,
-  "milestone": "CHOICE01-optional-shadow-renderers",
-  "status": "qualified-publishing",
-  "question": "Can the actual admitted cultivation become terrain-owned, irregular continuous soil with no floating overlay or grid-shaped fields while preserving native cultivation and accepted viewport lighting?",
+  "milestone": "AGR02-physical-tilth",
+  "status": "ready",
+  "question": "Can real cultivated soil acquire stable metric furrows, physical clods and granularity through local Strand machinery without an extra floating ground plane?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Verify live default-off boot, then AGR02 physical tilth in the same living world. No further shadow tuning until human reopens.",
+  "next": "Execute AGR02 in CULTIVATION.md, starting from current living settlement choice01 (temporal-host-v12/main-v12) with direct shadows by default off; same actual native world and existing soil provenance. Reuse local terrain machinery, targeted changed contracts only. Do not reopen shadow work unless human directs.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -127,12 +127,74 @@
   },
   "last": {
     "id": "CHOICE01-optional-shadow-renderers",
-    "status": "qualified-publishing",
-    "at": "2026-12-31T15:32:25.357Z",
+    "status": "complete",
+    "at": "2026-12-31T15:33:20.667Z",
     "source": "a5fd079acf809cd05610e6b76f17ef0adb99a8c4",
     "run": 52990950965,
     "published": "753a71b9352101647ee7f5b9d35ccae6ec8d3583",
-    "evidence": "evidence/CHOICE01-optional-shadows.json"
+    "evidence": "evidence/CHOICE01-optional-shadows.json",
+    "live": {
+      "publisher": 52991226703,
+      "observer": 52991263144,
+      "bytes": {
+        "commit": "753a71b9352101647ee7f5b9d35ccae6ec8d3583",
+        "count": 6,
+        "attempt": 1
+      },
+      "boot": {
+        "day": 87,
+        "time": 24000,
+        "choice": "off",
+        "options": [
+          {
+            "value": "off",
+            "disabled": false
+          },
+          {
+            "value": "ray",
+            "disabled": false
+          },
+          {
+            "value": "regional",
+            "disabled": false
+          },
+          {
+            "value": "fine",
+            "disabled": false
+          },
+          {
+            "value": "fine-soft",
+            "disabled": false
+          },
+          {
+            "value": "viewport-fine",
+            "disabled": false
+          },
+          {
+            "value": "viewport-soft",
+            "disabled": false
+          }
+        ],
+        "ray": {
+          "active": false,
+          "supported": true,
+          "reason": "off",
+          "staticBuilds": 0,
+          "dynamicBuilds": 0,
+          "dynamicRefits": 0,
+          "choice": "off",
+          "lightMode": "sun",
+          "shadowRequested": false,
+          "emitters": []
+        },
+        "solar": false,
+        "local": false,
+        "volume": false,
+        "errors": []
+      }
+    },
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-choices.html?v=753a71b9352101647ee7f5b9d35ccae6ec8d3583",
+    "humanDisposition": "authorized default off and deferral; no visual shadow approval gate"
   },
   "priorConstruction": {
     "id": "L04",
@@ -802,5 +864,6 @@
     "ray": "VIS01 direct geometry experimental",
     "map": "L07 AGR01 native map modes; L08 split remains historical comparator",
     "humanDecision": "Sentinel_e323af445844819186b7bf72d4ef861e"
-  }
+  },
+  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-choices.html?v=753a71b9352101647ee7f5b9d35ccae6ec8d3583"
 }
