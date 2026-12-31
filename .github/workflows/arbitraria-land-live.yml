@@ -21,4 +21,5 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: LAND_LIVE=1 node jit/arbitraria-land/tests/survey-browser.mjs
       - run: LAND_LIVE=1 node jit/arbitraria-land/tests/support-browser.mjs
+      - run: LAND_LIVE=1 node jit/arbitraria-land/tests/earth-browser.mjs
       - run: MACHINERY_LIVE=1 node jit/arbitraria-machinery/tests/world-admission-browser.mjs

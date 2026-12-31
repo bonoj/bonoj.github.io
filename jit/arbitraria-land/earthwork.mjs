@@ -3,6 +3,7 @@
 import {frozenSnapshot} from '../arbitraria-machinery/world-admission.mjs';
 import {mechanism} from '../arbitraria-machinery/portable/v1/index.mjs';
 import {recoverStudy,proposeSupport} from './support.mjs';
+import {patchDescriptor} from './survey.mjs';
 const EPS=1e-8,req=(v,m)=>{if(!v)throw Error(m)},clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),clone=x=>JSON.parse(JSON.stringify(x)),norm=(a,b)=>Math.hypot(a,b),rot=(u,v,a)=>[u*Math.cos(a)+v*Math.sin(a),-u*Math.sin(a)+v*Math.cos(a)],local=(p,x,z)=>{const a=p.angle??0,dx=x-p.x,dz=z-p.z;return [dx*Math.cos(a)-dz*Math.sin(a),dx*Math.sin(a)+dz*Math.cos(a)];},at=(p,u,v)=>{const [x,z]=rot(u,v,p.angle);return [p.x+x,p.z+z];};
 export const EARTH_POLICY=Object.freeze({schema:1,unit:'bank soil equivalent m³; no calibrated physical mass',transitionCells:1,maxNewGrade:.35,dryWorkWaterLimit:.02,hypotheticalWetWorkLimit:.08,cutWork:1.4,fillWork:1.1,importWork:.35,exportWork:.30,soilType:'bulk-soil-equivalent'});
 export const TARGETS=['balanced','route-datum'];
@@ -32,9 +33,9 @@ export function compileEarthPlan(frame,snap,candidate,profile,rect,patch,target)
  const data={schema:1,id:patch.id+':'+target,source,candidate:candidate.id,target,plane,balanced,routeDatum,pad:candidate.pad,rect,patch,nodes,planned:all,clearPlanned:eligible,unrestrictedNodes:nodes.length,hardClearNodes:clear.length,balanceTargetPool:clear.length?'hard-clear nodal basis supports':'all nodes (no hard-clear basis; study only)',policy:EARTH_POLICY,authority:'bounded proposal; original A007 unchanged; no canonical ownership'};
  return {...data,signature:mechanism.fingerprint(data)};
 }
-export function recoverEarthStudy(world,frame,receipt){
- const study=recoverStudy(world,frame,receipt),c=study.candidates.support,profile=study.profile(c),sup=proposeSupport(study.snapshot,c,profile,'pier','observed');
- return {snapshot:study.snapshot,candidate:c,profile,rect:sup.geometry.rect,patch:study.patch,source:study.source,frame,world,supportReference:{level:sup.geometry.level,area:sup.geometry.area,ramp:sup.geometry.ramp.length,reasons:sup.reasons}};
+export function recoverEarthStudy(world,frame,receipt,site='support'){
+ req(['support','dryer'].includes(site),'study site');const study=recoverStudy(world,frame,receipt),c=study.candidates[site],profile=study.profile(c),sup=proposeSupport(study.snapshot,c,profile,'pier','observed'),patch=site==='support'?study.patch:patchDescriptor(c,frame,receipt.patch.sourceCommit);
+ return {site,snapshot:study.snapshot,candidate:c,profile,rect:sup.geometry.rect,patch,source:study.source,frame,world,supportReference:{level:sup.geometry.level,area:sup.geometry.area,ramp:sup.geometry.ramp.length,reasons:sup.reasons}};
 }
 export function scenarioConfig(name){
  req(SCENARIOS.includes(name)||name==='control','scenario');
@@ -122,7 +123,8 @@ function samplesOnRect(frame,pad,r){const out=[],nx=Math.ceil((r.x1-r.x0)/.4),nz
 export function siteOutcome(study,derived,receipt){
  const original=samplesOnRect(study.frame,study.candidate.pad,study.rect),after=samplesOnRect(derived,study.candidate.pad,study.rect),datum=frameHeight(derived,study.candidate.anchor[0],study.candidate.anchor[2]);
  const storage=(f)=>{const n=f.size,a=f.spacing*f.spacing,b=study.patch.sourceGrid;let v=0;for(let j=b.j0;j<b.j1;j++)for(let i=b.i0;i<b.i1;i++){const k=j*n+i;v+=a/4*[k,k+1,k+n,k+n+1].reduce((t,m)=>t+f.depth[m],0);}return v;};
- return {original,after,datum,waterStorage:{original:storage(study.frame),after:storage(derived),balance:storage(derived)-storage(study.frame),authority:'unchanged stored depth integral; no hydrologic redistribution'},reliefDelta:after.relief-original.relief,referenceRise:after.high-datum,originalReferenceRise:original.high-frameHeight(study.frame,study.candidate.anchor[0],study.candidate.anchor[2]),waterDepthUnchanged:derived.depth===study.frame.depth,changedNodes:receipt.changedNodes,authority:'interpolated ground only; no support/admission or hydrological equilibration'};
+ const support=study.world?(()=>{const snap=frozenSnapshot(study.world,derived,144),a=proposeSupport(snap,study.candidate,study.profile,'direct','observed');return {directEligible:a.eligible,reasons:a.reasons,naturalRelief:a.geometry.natural.relief,accessGrade:a.geometry.ramp.grade,authority:'actual sampled water and unknown substrate, derived geometry only'};})():null;
+ return {original,after,datum,support,waterStorage:{original:storage(study.frame),after:storage(derived),balance:storage(derived)-storage(study.frame),authority:'unchanged stored depth integral; no hydrologic redistribution'},reliefDelta:after.relief-original.relief,referenceRise:after.high-datum,originalReferenceRise:original.high-frameHeight(study.frame,study.candidate.anchor[0],study.candidate.anchor[2]),waterDepthUnchanged:derived.depth===study.frame.depth,changedNodes:receipt.changedNodes,authority:'interpolated ground only; no support/admission or hydrological equilibration'};
 }
 export function independentEarthControl(){
  const n=15,s=4,half=(n-1)*s/2,heights=Array.from({length:n*n},(_,k)=>{const x=k%n*s-half,z=Math.floor(k/n)*s-half;return .075*x-.04*z+.3*Math.cos(x*.23)*Math.cos(z*.19);}),frame={size:n,spacing:s,heights,depth:Array(n*n).fill(0),ocean:Array(n*n).fill(false),cover:Array.from({length:n*n},()=>[0,0,0,0,0])},snap={buildings:[],obstacles:[],road:[],half,elevation:(x,z)=>frameHeight(frame,x,z),waterDepth:()=>0},candidate={id:'independent:cut-fill',pad:{x:0,z:0,angle:0,width:10.88,depth:6.4},anchor:[0,0,10]},rect={x0:-6,x1:6,z0:-4.5,z1:4.5},patch={id:'independent-grid',sourceCommit:'declared-control',sourceGrid:{size:n,spacing:s,i0:2,i1:12,j0:2,j1:12}};
