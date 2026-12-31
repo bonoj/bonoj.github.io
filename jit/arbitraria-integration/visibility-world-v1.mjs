@@ -9,16 +9,21 @@ function visible(o){for(let p=o;p;p=p.parent)if(!p.visible)return false;return t
 export function packWorldGeometry(T,meshes,{dynamic=false}={}){
  const entries=[];let nv=0,ni=0;for(const o of meshes){if(!physical(o)||!dynamic&&!visible(o))continue;const g=o.geometry,pos=g.attributes.position,index=g.index,limit=index?.count??pos.count,ds=Math.max(0,g.drawRange.start),de=Math.min(limit,ds+g.drawRange.count),ranges=[];
   if(Array.isArray(o.material)){for(const group of g.groups){if(!o.material[group.materialIndex]?.visible)continue;let a=Math.max(ds,group.start),b=Math.min(de,group.start+group.count);if(b-a>=3)ranges.push([a,b]);}}else if(o.material.visible&&de-ds>=3)ranges.push([ds,de]);if(!ranges.length)continue;
-  const count=o.isInstancedMesh?o.count:1;for(let k=0;k<count;k++){let nIndex=0;for(const [a,b]of ranges)nIndex+=Math.floor((b-a)/3)*3;entries.push({o,pos,index,ranges,instance:o.isInstancedMesh?k:null,vertex:nv,indexOffset:ni,nIndex});nv+=pos.count;ni+=nIndex;}
+  // Spatial vegetation tiles intentionally share original scene-wide vertex attributes.
+  // Expand only the referenced vertices, not entire shared attributes for each tile.
+  const remap=new Map(),used=[],local=[];for(const [a,b]of ranges)for(let j=a;j+2<b;j+=3)for(let k=0;k<3;k++){const src=index?index.getX(j+k):j+k;if(!remap.has(src)){remap.set(src,used.length);used.push(src);}local.push(remap.get(src));}
+  const use=Uint32Array.from(used),indices=Uint32Array.from(local),count=o.isInstancedMesh?o.count:1;for(let k=0;k<count;k++){entries.push({o,pos,used:use,local:indices,instance:o.isInstancedMesh?k:null,vertex:nv,indexOffset:ni,nIndex:indices.length});nv+=use.length;ni+=indices.length;}
  }
  if(!ni)throw Error('no admitted occluders');
+ if(nv>8000000||ni>24000000)throw Error('occlusion geometry exceeds bounded experiment texture budget '+JSON.stringify({vertices:nv,indices:ni,entries:entries.length}));
  const xyz=new Float32Array(nv*3),idx=new Uint32Array(ni),g=new T.BufferGeometry(),p=new T.Vector3(),matrix=new T.Matrix4(),instance=new T.Matrix4();
- g.setAttribute('position',new T.BufferAttribute(xyz,3));g.setIndex(new T.BufferAttribute(idx,1));for(const e of entries){let i=e.indexOffset;for(const [a,b]of e.ranges)for(let j=a;j+2<b;j+=3)for(let k=0;k<3;k++)idx[i++]=e.vertex+(e.index?e.index.getX(j+k):j+k);}
- function refresh({includeHidden=false}={}){let active=0,triangles=0;for(const e of entries){const o=e.o,live=includeHidden||visible(o);if(live){active++;triangles+=e.nIndex/3;}matrix.copy(o.matrixWorld);if(e.instance!==null){o.getMatrixAt(e.instance,instance);matrix.multiply(instance);}if(!live){p.set(0,0,0).applyMatrix4(matrix);for(let i=0,k=e.vertex*3;i<e.pos.count;i++,k+=3){xyz[k]=p.x;xyz[k+1]=p.y;xyz[k+2]=p.z;}continue;}
-   const a=matrix.elements;for(let i=0,k=e.vertex*3;i<e.pos.count;i++,k+=3){const x=e.pos.getX(i),y=e.pos.getY(i),z=e.pos.getZ(i);xyz[k]=a[0]*x+a[4]*y+a[8]*z+a[12];xyz[k+1]=a[1]*x+a[5]*y+a[9]*z+a[13];xyz[k+2]=a[2]*x+a[6]*y+a[10]*z+a[14];}
+ g.setAttribute('position',new T.BufferAttribute(xyz,3));g.setIndex(new T.BufferAttribute(idx,1));for(const e of entries)for(let k=0;k<e.local.length;k++)idx[e.indexOffset+k]=e.vertex+e.local[k];
+ function refresh({includeHidden=false}={}){let active=0,triangles=0;for(const e of entries){const o=e.o,live=includeHidden||visible(o);if(live){active++;triangles+=e.nIndex/3;}matrix.copy(o.matrixWorld);if(e.instance!==null){o.getMatrixAt(e.instance,instance);matrix.multiply(instance);}if(!live){p.set(0,0,0).applyMatrix4(matrix);for(let i=0,k=e.vertex*3;i<e.used.length;i++,k+=3){xyz[k]=p.x;xyz[k+1]=p.y;xyz[k+2]=p.z;}continue;}
+   const a=matrix.elements;for(let i=0,k=e.vertex*3;i<e.used.length;i++,k+=3){const j=e.used[i],x=e.pos.getX(j),y=e.pos.getY(j),z=e.pos.getZ(j);xyz[k]=a[0]*x+a[4]*y+a[8]*z+a[12];xyz[k+1]=a[1]*x+a[5]*y+a[9]*z+a[13];xyz[k+2]=a[2]*x+a[6]*y+a[10]*z+a[14];}
   }g.attributes.position.needsUpdate=true;return {active,triangles};}
- const initial=refresh({includeHidden:dynamic});const bvh=new MeshBVH(g,{strategy:dynamic?CENTER:SAH,maxLeafTris:dynamic?8:4,maxDepth:40});const uniform=new MeshBVHUniformStruct();if(dynamic){refresh();bvh.refit();}uniform.updateFrom(bvh);
+ try{const initial=refresh({includeHidden:dynamic});const bvh=new MeshBVH(g,{strategy:dynamic?CENTER:SAH,maxLeafTris:dynamic?8:4,maxDepth:40});const uniform=new MeshBVHUniformStruct();if(dynamic){refresh();bvh.refit();}uniform.updateFrom(bvh);
  return {geometry:g,bvh,uniform,entries,refresh,vertices:nv,triangles:ni/3,initial,dispose(){uniform.dispose();g.dispose();}};
+ }catch(e){throw Error('BVH pack '+JSON.stringify({dynamic,entries:entries.length,vertices:nv,triangles:ni/3})+' '+e.message);}
 }
 // Pinned v0.8.3 pack format: node = 32 bytes, bounds live at first six float32s.
 // Only changed position and bounds textures uploaded on refit, static topology/index textures persist.
