@@ -14,4 +14,13 @@ Warm exact L03 day 87, not a reset or a new settlement. The initial 27 actual lo
 
 [Native full construction](https://github.com/bonoj/bonoj.github.io/actions/runs/52955641837): T=720000, opening day87 to day97, checkpoint SHA-256 `202156b42ae05ac79944a6b346633c410b036a5f99a8f1da9625fc9d1d21ff2f`, 9,619 events; 2,799 0.2s observations, maximum actual root velocity 1.199915m/activity-second, 105 sampled concurrent construction/active farm/powered mill moments and two part completions while power was active. First paid part at T≈24960. Full installation at T=621426, day96 native owner admits role. 83 deliveries, 72/72 installed (261 timber/80 stone/2 connectors); zero site balance. Native wood account 488=261 building+18 racks+207 byproduct depot+2 trim. 499 cumulative actual food credits, local food46/pop27 on day97. Both machines stop when finite order ends; ordinary social/ecological/farm evolution persists. The control retains exact warm genealogy and all declared route/worker constraints but disables additional native harvest.
 
+## Why this construction track matters
+
+A plausible building is not a placed mesh or a percentage. The rejected closer parcel, finite timber and residue capacity, and full paid footprint are all constraints the simulation must honor. The raised solution preserves geology and hydrology instead of flattening a convenient site. Paying the native component bill makes the same construction contract applicable to another grammar, site and use; this trial neither teaches the designer to bypass the site system nor teaches the renderer to generate stock. Individual canopy mesh depletion and more detailed material appearance remain distinct perception problems; this trial accounts native ecological export but retains prior qualified reference vegetation. Actor slots are persistent operational identities, not yet full Mythogenesis persons.
+
 Prior native regional inputs, earlier public artifacts, canonical Arbitraria, and private compute are untouched. L05 remains separate human whole-world acceptance; no private writes or canonical promotion.
+
+## Browser and horizon qualification
+
+Full remaining native calendar: [run](https://github.com/bonoj/bonoj.github.io/actions/runs/52956484530), SHA `1c10f855c412052196d5f8ccd8bf163d82e3d8198e5be277958fe7929a6ed356`, paid-work restore at T=30000 / 27 parts; final day 132, 27 people, 28 local food.
+Browser qualification: [run](https://github.com/bonoj/bonoj.github.io/actions/runs/52956427773), through day 96, 72 paid and projected parts, native/browser exact SHA `55908913306272481365dbcaef49814ae1e3a72ae2d5f6f6a79bb88fcbb3d7a8` at T=661437.
