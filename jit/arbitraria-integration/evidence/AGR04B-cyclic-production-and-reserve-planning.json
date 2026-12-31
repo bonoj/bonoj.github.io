@@ -1,0 +1,5943 @@
+{
+  "id": "AGR04B-cyclic-production-and-reserve-planning",
+  "status": "complete",
+  "nativeSource": "c8d01c27958ac6eadcbf2bcf0a063ba2f983b4d3",
+  "nativeRun": 53002073544,
+  "cycleOnlyPilot": {
+    "source": "77a2acb2fafc061770aeea12a6107fe27e7c89d9",
+    "run": 53001355296,
+    "proof": {
+      "initial": {
+        "stock": 26512,
+        "initial": 26512,
+        "grown": 0,
+        "harvested": 0,
+        "lost": 0,
+        "residual": 0
+      },
+      "firstJob": {
+        "kind": "harvest",
+        "at": 19767,
+        "end": 20535,
+        "from": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "to": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "fromHeading": 3.141592653589793,
+        "toHeading": 3.141592653589793,
+        "plot": 11556,
+        "area": 1.5980500079399684,
+        "quantity": 235,
+        "lot": "crop:87:11556",
+        "cropEpoch": 1,
+        "readyAt": 0,
+        "heading": 3.141592653589793,
+        "station": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "row": 107.38666666666667
+      },
+      "receipt": {
+        "cell": 11556,
+        "epoch": 1,
+        "lot": "crop:87:11556",
+        "at": 20535,
+        "quantity": 235,
+        "standing": 0,
+        "nextEstablishment": 23415
+      },
+      "restore": "61767221e8039d4a3b7872c667648f3a063871c0a6c4b8a406594594a794cec6",
+      "negative": {
+        "duplicate": true,
+        "wet": true,
+        "immature": true
+      },
+      "trace": [
+        {
+          "day": 88,
+          "counts": {
+            "growing": 70,
+            "mature": 1,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 120,
+            "initial": 26512,
+            "grown": 0,
+            "harvested": 26336,
+            "lost": 56,
+            "residual": 0
+          },
+          "available": 120,
+          "established": 70,
+          "maturations": 0,
+          "harvests": 70,
+          "paid": 37,
+          "population": 27,
+          "food": 51,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "1caad588cb8c91269010f0a6462a7878449b0baa76a7a3efeee10fe31aea98f0"
+        },
+        {
+          "day": 89,
+          "counts": {
+            "growing": 63,
+            "mature": 8,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 4913,
+            "initial": 26512,
+            "grown": 15410,
+            "harvested": 36949,
+            "lost": 60,
+            "residual": 0
+          },
+          "available": 4913,
+          "established": 100,
+          "maturations": 37,
+          "harvests": 100,
+          "paid": 37,
+          "population": 27,
+          "food": 34,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "a0f9ea23f4a07cc91395d82dd791e5af08717d046c21b102b1ae942ce217b56b"
+        },
+        {
+          "day": 90,
+          "counts": {
+            "growing": 71,
+            "mature": 0,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 0,
+            "initial": 26512,
+            "grown": 46623,
+            "harvested": 73075,
+            "lost": 60,
+            "residual": 0
+          },
+          "available": 0,
+          "established": 171,
+          "maturations": 100,
+          "harvests": 171,
+          "paid": 37,
+          "population": 27,
+          "food": 44,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "8cee901b4fa9d480e8f048d5c4b3f7c666a9904e9f26c234ebf2e07ba9b417b1"
+        },
+        {
+          "day": 91,
+          "counts": {
+            "growing": 53,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10475,
+            "initial": 26512,
+            "grown": 66850,
+            "harvested": 82800,
+            "lost": 87,
+            "residual": 0
+          },
+          "available": 10475,
+          "established": 198,
+          "maturations": 145,
+          "harvests": 198,
+          "paid": 43,
+          "population": 27,
+          "food": 26,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "8b661b3b7490d16e0b0aab589727699fd338a48dfca90a615529d20c50523b61"
+        },
+        {
+          "day": 92,
+          "counts": {
+            "growing": 68,
+            "mature": 3,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 824,
+            "initial": 26512,
+            "grown": 92558,
+            "harvested": 118150,
+            "lost": 96,
+            "residual": 0
+          },
+          "available": 824,
+          "established": 266,
+          "maturations": 198,
+          "harvests": 266,
+          "paid": 59,
+          "population": 27,
+          "food": 35,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "28bbe6eaf3575118a456257c17279cf89cbcb3deffb2e1e09cb83aaa4e70a472"
+        },
+        {
+          "day": 93,
+          "counts": {
+            "growing": 53,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10501,
+            "initial": 26512,
+            "grown": 111965,
+            "harvested": 127870,
+            "lost": 106,
+            "residual": 0
+          },
+          "available": 10501,
+          "established": 293,
+          "maturations": 240,
+          "harvests": 293,
+          "paid": 65,
+          "population": 27,
+          "food": 17,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "9a433fe682d31032ac5b9db3ea476dabc155f71c22887616fbf8ca173c6ce5c1"
+        },
+        {
+          "day": 94,
+          "counts": {
+            "growing": 66,
+            "mature": 5,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 1660,
+            "initial": 26512,
+            "grown": 137670,
+            "harvested": 162414,
+            "lost": 108,
+            "residual": 0
+          },
+          "available": 1660,
+          "established": 359,
+          "maturations": 293,
+          "harvests": 359,
+          "paid": 66,
+          "population": 27,
+          "food": 25,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "19dacd9d09c2bc8769aee2b4ef66ce81e4673656c587c15ed76e8d95c39d308c"
+        },
+        {
+          "day": 95,
+          "counts": {
+            "growing": 51,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 11308,
+            "initial": 26512,
+            "grown": 156232,
+            "harvested": 171317,
+            "lost": 119,
+            "residual": 0
+          },
+          "available": 11308,
+          "established": 384,
+          "maturations": 333,
+          "harvests": 384,
+          "paid": 69,
+          "population": 27,
+          "food": 7,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "383154b97dc2cfc79e67ee256ed1ed99d7df8a997ce98d490a316a0b7a93e0f3"
+        },
+        {
+          "day": 96,
+          "counts": {
+            "growing": 60,
+            "mature": 10,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 3334,
+            "initial": 26512,
+            "grown": 181112,
+            "harvested": 204154,
+            "lost": 136,
+            "residual": 0
+          },
+          "available": 3334,
+          "established": 444,
+          "maturations": 384,
+          "harvests": 444,
+          "paid": 72,
+          "population": 27,
+          "food": 13,
+          "halted": null,
+          "workforceGate": null,
+          "sha": "7facc14b4abc90a388a3721d0893101adbae879d6180cb973b474d54bccab559"
+        },
+        {
+          "day": 97,
+          "counts": {
+            "growing": 42,
+            "mature": 19,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10502,
+            "initial": 26512,
+            "grown": 197314,
+            "harvested": 212784,
+            "lost": 540,
+            "residual": 0
+          },
+          "available": 10502,
+          "established": 467,
+          "maturations": 417,
+          "harvests": 467,
+          "paid": 72,
+          "population": 25,
+          "food": 0,
+          "halted": "native workforce reconciliation required",
+          "workforceGate": {
+            "day": 97,
+            "site": "site:11300",
+            "unavailableReservedSlots": [
+              "site:11300:slot:026",
+              "site:11300:slot:027"
+            ],
+            "population": 25,
+            "food": 0,
+            "reason": "native roster no longer supports already reserved operational identities; no fabricated successor or work"
+          },
+          "sha": "de2c5f66a8bf938e18f1deb71fe54fb1ef85d7173f1f1b4aec696b9da64d41f4"
+        }
+      ],
+      "seals": [
+        {
+          "day": 87,
+          "units": 26,
+          "harvested": 70,
+          "totalHarvest": 261345,
+          "credit": 235000,
+          "available": 176,
+          "counts": {
+            "growing": 70,
+            "mature": 1,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 176,
+          "paid": 37,
+          "reserveWorkers": []
+        },
+        {
+          "day": 88,
+          "units": 10,
+          "harvested": 30,
+          "totalHarvest": 271958,
+          "credit": 261000,
+          "available": 4917,
+          "counts": {
+            "growing": 63,
+            "mature": 8,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 4917,
+          "paid": 37,
+          "reserveWorkers": []
+        },
+        {
+          "day": 89,
+          "units": 37,
+          "harvested": 71,
+          "totalHarvest": 308084,
+          "credit": 271000,
+          "available": 0,
+          "counts": {
+            "growing": 71,
+            "mature": 0,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 0,
+          "paid": 37,
+          "reserveWorkers": []
+        },
+        {
+          "day": 90,
+          "units": 9,
+          "harvested": 27,
+          "totalHarvest": 317809,
+          "credit": 308000,
+          "available": 10502,
+          "counts": {
+            "growing": 53,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10502,
+          "paid": 43,
+          "reserveWorkers": []
+        },
+        {
+          "day": 91,
+          "units": 36,
+          "harvested": 68,
+          "totalHarvest": 353159,
+          "credit": 317000,
+          "available": 833,
+          "counts": {
+            "growing": 68,
+            "mature": 3,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 833,
+          "paid": 59,
+          "reserveWorkers": []
+        },
+        {
+          "day": 92,
+          "units": 9,
+          "harvested": 27,
+          "totalHarvest": 362879,
+          "credit": 353000,
+          "available": 10511,
+          "counts": {
+            "growing": 53,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10511,
+          "paid": 65,
+          "reserveWorkers": []
+        },
+        {
+          "day": 93,
+          "units": 35,
+          "harvested": 66,
+          "totalHarvest": 397423,
+          "credit": 362000,
+          "available": 1662,
+          "counts": {
+            "growing": 66,
+            "mature": 5,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 1662,
+          "paid": 66,
+          "reserveWorkers": []
+        },
+        {
+          "day": 94,
+          "units": 9,
+          "harvested": 25,
+          "totalHarvest": 406326,
+          "credit": 397000,
+          "available": 11319,
+          "counts": {
+            "growing": 51,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 11319,
+          "paid": 69,
+          "reserveWorkers": []
+        },
+        {
+          "day": 95,
+          "units": 33,
+          "harvested": 60,
+          "totalHarvest": 439163,
+          "credit": 406000,
+          "available": 3351,
+          "counts": {
+            "growing": 60,
+            "mature": 11,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 3351,
+          "paid": 72,
+          "reserveWorkers": []
+        },
+        {
+          "day": 96,
+          "units": 8,
+          "harvested": 23,
+          "totalHarvest": 447793,
+          "credit": 439000,
+          "available": 10906,
+          "counts": {
+            "growing": 50,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10906,
+          "paid": 72,
+          "reserveWorkers": []
+        }
+      ]
+    }
+  },
+  "matched": {
+    "procurementOff": {
+      "reserveProcurement": false,
+      "initial": {
+        "stock": 26512,
+        "initial": 26512,
+        "grown": 0,
+        "harvested": 0,
+        "lost": 0,
+        "residual": 0
+      },
+      "firstJob": {
+        "kind": "harvest",
+        "at": 19767,
+        "end": 20535,
+        "from": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "to": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "fromHeading": 3.141592653589793,
+        "toHeading": 3.141592653589793,
+        "plot": 11556,
+        "area": 1.5980500079399684,
+        "quantity": 235,
+        "lot": "crop:87:11556",
+        "cropEpoch": 1,
+        "readyAt": 0,
+        "heading": 3.141592653589793,
+        "station": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "row": 107.38666666666667
+      },
+      "receipt": {
+        "cell": 11556,
+        "epoch": 1,
+        "lot": "crop:87:11556",
+        "at": 20535,
+        "quantity": 235,
+        "standing": 0,
+        "nextEstablishment": 23415
+      },
+      "restore": "01aae0d1799a57a2dfe8485fd9d63b753a4ff7921b0667ebf631d10fd517dafd",
+      "negative": {
+        "duplicate": true,
+        "wet": true,
+        "immature": true
+      },
+      "trace": [
+        {
+          "day": 88,
+          "counts": {
+            "growing": 70,
+            "mature": 1,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 120,
+            "initial": 26512,
+            "grown": 0,
+            "harvested": 26336,
+            "lost": 56,
+            "residual": 0
+          },
+          "available": 120,
+          "established": 70,
+          "maturations": 0,
+          "harvests": 70,
+          "paid": 37,
+          "population": 27,
+          "food": 51,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 52,
+              "population": 27,
+              "baselinePlannedQuanta": 26336,
+              "chosenPlannedQuanta": 26336,
+              "forecastGap": 2.6640000000000015,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 51,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "a1d5967ee10da2575cd06503d7248740ab05a87d85cf641cd5557516f369944d"
+        },
+        {
+          "day": 89,
+          "counts": {
+            "growing": 63,
+            "mature": 8,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 4913,
+            "initial": 26512,
+            "grown": 15410,
+            "harvested": 36949,
+            "lost": 60,
+            "residual": 0
+          },
+          "available": 4913,
+          "established": 100,
+          "maturations": 37,
+          "harvests": 100,
+          "paid": 37,
+          "population": 27,
+          "food": 34,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 51,
+              "population": 27,
+              "baselinePlannedQuanta": 10613,
+              "chosenPlannedQuanta": 10613,
+              "forecastGap": 19.387,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 34,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "d1dc4ca416031eb69efc41595151307c05387660fa99266c2aaaf6dcee0beb46"
+        },
+        {
+          "day": 90,
+          "counts": {
+            "growing": 71,
+            "mature": 0,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 0,
+            "initial": 26512,
+            "grown": 46623,
+            "harvested": 73075,
+            "lost": 60,
+            "residual": 0
+          },
+          "available": 0,
+          "established": 171,
+          "maturations": 100,
+          "harvests": 171,
+          "paid": 37,
+          "population": 27,
+          "food": 44,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 34,
+              "population": 27,
+              "baselinePlannedQuanta": 36126,
+              "chosenPlannedQuanta": 36126,
+              "forecastGap": 10.874000000000002,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 44,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "ba5ed20729ed77aa6fb99461ea4cc75d960c5fecf5c4f0c3f81005ddbc46c4d2"
+        },
+        {
+          "day": 91,
+          "counts": {
+            "growing": 53,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10475,
+            "initial": 26512,
+            "grown": 66850,
+            "harvested": 82800,
+            "lost": 87,
+            "residual": 0
+          },
+          "available": 10475,
+          "established": 198,
+          "maturations": 145,
+          "harvests": 198,
+          "paid": 43,
+          "population": 27,
+          "food": 26,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 44,
+              "population": 27,
+              "baselinePlannedQuanta": 9725,
+              "chosenPlannedQuanta": 9725,
+              "forecastGap": 27.275,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 26,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "4afb04cbd89ca2adbc646b1af1a81f894ae4f6c8e085f6de38ff9de4c291e448"
+        },
+        {
+          "day": 92,
+          "counts": {
+            "growing": 68,
+            "mature": 3,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 824,
+            "initial": 26512,
+            "grown": 92558,
+            "harvested": 118150,
+            "lost": 96,
+            "residual": 0
+          },
+          "available": 824,
+          "established": 266,
+          "maturations": 198,
+          "harvests": 266,
+          "paid": 59,
+          "population": 27,
+          "food": 35,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 26,
+              "population": 27,
+              "baselinePlannedQuanta": 35350,
+              "chosenPlannedQuanta": 35350,
+              "forecastGap": 19.65,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 35,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "c6cecc28188d06289d7f9023aa3e9b905a00b900232097ab00ee48af0c22412d"
+        },
+        {
+          "day": 93,
+          "counts": {
+            "growing": 53,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10501,
+            "initial": 26512,
+            "grown": 111965,
+            "harvested": 127870,
+            "lost": 106,
+            "residual": 0
+          },
+          "available": 10501,
+          "established": 293,
+          "maturations": 240,
+          "harvests": 293,
+          "paid": 65,
+          "population": 27,
+          "food": 17,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 35,
+              "population": 27,
+              "baselinePlannedQuanta": 9720,
+              "chosenPlannedQuanta": 9720,
+              "forecastGap": 36.28,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 17,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "52651ca34aecd608d47b03db442b6d840c965725b7b7fd4571390e2cba8e5025"
+        },
+        {
+          "day": 94,
+          "counts": {
+            "growing": 66,
+            "mature": 5,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 1660,
+            "initial": 26512,
+            "grown": 137670,
+            "harvested": 162414,
+            "lost": 108,
+            "residual": 0
+          },
+          "available": 1660,
+          "established": 359,
+          "maturations": 293,
+          "harvests": 359,
+          "paid": 66,
+          "population": 27,
+          "food": 25,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 17,
+              "population": 27,
+              "baselinePlannedQuanta": 34544,
+              "chosenPlannedQuanta": 34544,
+              "forecastGap": 29.456000000000003,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 25,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "6a8f81eacfbfa8274a6373a46209391f267adf8d1ef5291ff9a80c503f6713ad"
+        },
+        {
+          "day": 95,
+          "counts": {
+            "growing": 51,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 11308,
+            "initial": 26512,
+            "grown": 156232,
+            "harvested": 171317,
+            "lost": 119,
+            "residual": 0
+          },
+          "available": 11308,
+          "established": 384,
+          "maturations": 333,
+          "harvests": 384,
+          "paid": 69,
+          "population": 27,
+          "food": 7,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 25,
+              "population": 27,
+              "baselinePlannedQuanta": 8903,
+              "chosenPlannedQuanta": 8903,
+              "forecastGap": 47.097,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 7,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "3495c841c2ccfd923d44417c3311e19bdd43ff83e2d9af3d94997d3091fb4a27"
+        },
+        {
+          "day": 96,
+          "counts": {
+            "growing": 60,
+            "mature": 10,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 3334,
+            "initial": 26512,
+            "grown": 181112,
+            "harvested": 204154,
+            "lost": 136,
+            "residual": 0
+          },
+          "available": 3334,
+          "established": 444,
+          "maturations": 384,
+          "harvests": 444,
+          "paid": 72,
+          "population": 27,
+          "food": 13,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 7,
+              "population": 27,
+              "baselinePlannedQuanta": 32837,
+              "chosenPlannedQuanta": 32837,
+              "forecastGap": 41.163,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 13,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "37df5702b013de43a28915d56242025d317ba124feaf925c40f9a4481ed332e4"
+        },
+        {
+          "day": 97,
+          "counts": {
+            "growing": 50,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10900,
+            "initial": 26512,
+            "grown": 197314,
+            "harvested": 212784,
+            "lost": 142,
+            "residual": 0
+          },
+          "available": 10900,
+          "established": 467,
+          "maturations": 417,
+          "harvests": 467,
+          "paid": 72,
+          "population": 25,
+          "food": 0,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 13,
+              "population": 27,
+              "baselinePlannedQuanta": 8630,
+              "chosenPlannedQuanta": 8630,
+              "forecastGap": 59.37,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 27,
+            "afterConsumption": 0,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "8a2f8931d0d9167a9a4c5cdd54643881b4e112158c2ec6f77f7e1a2cb04efb8d"
+        },
+        {
+          "day": 98,
+          "counts": {
+            "growing": 69,
+            "mature": 1,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 405,
+            "initial": 26512,
+            "grown": 222498,
+            "harvested": 248463,
+            "lost": 142,
+            "residual": 0
+          },
+          "available": 405,
+          "established": 536,
+          "maturations": 467,
+          "harvests": 536,
+          "paid": 72,
+          "population": 25,
+          "food": 11,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 0,
+              "population": 25,
+              "baselinePlannedQuanta": 35679,
+              "chosenPlannedQuanta": 35679,
+              "forecastGap": 39.321,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 25,
+            "afterConsumption": 11,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "b015c8e04ad744ba12e0be78fdab5cf4a7d129b77a6b171563e46886602546ff"
+        },
+        {
+          "day": 99,
+          "counts": {
+            "growing": 58,
+            "mature": 11,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 6774,
+            "initial": 26512,
+            "grown": 239078,
+            "harvested": 258671,
+            "lost": 145,
+            "residual": 0
+          },
+          "available": 6774,
+          "established": 564,
+          "maturations": 505,
+          "harvests": 564,
+          "paid": 72,
+          "population": 23,
+          "food": 0,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 11,
+              "population": 25,
+              "baselinePlannedQuanta": 10208,
+              "chosenPlannedQuanta": 10208,
+              "forecastGap": 53.792,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 25,
+            "afterConsumption": 0,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "084810b7e65c8cb31ba5a6f7b71e51ddbacdd1d17a3cbb1aa15ff634c404fe5b"
+        },
+        {
+          "day": 100,
+          "counts": {
+            "growing": 66,
+            "mature": 3,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 1241,
+            "initial": 26512,
+            "grown": 268288,
+            "harvested": 293414,
+            "lost": 145,
+            "residual": 0
+          },
+          "available": 1241,
+          "established": 630,
+          "maturations": 563,
+          "harvests": 630,
+          "paid": 72,
+          "population": 23,
+          "food": 12,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 0,
+              "population": 23,
+              "baselinePlannedQuanta": 34743,
+              "chosenPlannedQuanta": 34743,
+              "forecastGap": 34.257,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 23,
+            "afterConsumption": 12,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "e17975d5a237947738fc7c52867ea033489eb8bdf8e9cbcbd9b80769b034e80d"
+        },
+        {
+          "day": 101,
+          "counts": {
+            "growing": 53,
+            "mature": 16,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10313,
+            "initial": 26512,
+            "grown": 287487,
+            "harvested": 303540,
+            "lost": 146,
+            "residual": 0
+          },
+          "available": 10313,
+          "established": 658,
+          "maturations": 604,
+          "harvests": 658,
+          "paid": 72,
+          "population": 22,
+          "food": 0,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 12,
+              "population": 23,
+              "baselinePlannedQuanta": 10126,
+              "chosenPlannedQuanta": 10126,
+              "forecastGap": 46.874,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 23,
+            "afterConsumption": 0,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "3168d940bac8361bb3f6703a1691f8d0a9438b757839ebc1c2f2fe1037e1d576"
+        },
+        {
+          "day": 102,
+          "counts": {
+            "growing": 65,
+            "mature": 3,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 1203,
+            "initial": 26512,
+            "grown": 313266,
+            "harvested": 338354,
+            "lost": 221,
+            "residual": 0
+          },
+          "available": 1203,
+          "established": 723,
+          "maturations": 657,
+          "harvests": 723,
+          "paid": 72,
+          "population": 22,
+          "food": 13,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 0,
+              "population": 22,
+              "baselinePlannedQuanta": 34814,
+              "chosenPlannedQuanta": 34814,
+              "forecastGap": 31.186,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 22,
+            "afterConsumption": 13,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "763395e2d09c1d6ad71ceb294658caf7e3565605f2d2a14fd97cc26c9f784f75"
+        },
+        {
+          "day": 103,
+          "counts": {
+            "growing": 51,
+            "mature": 17,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10692,
+            "initial": 26512,
+            "grown": 332426,
+            "harvested": 347897,
+            "lost": 349,
+            "residual": 0
+          },
+          "available": 10692,
+          "established": 749,
+          "maturations": 697,
+          "harvests": 749,
+          "paid": 72,
+          "population": 22,
+          "food": 0,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": false,
+              "targetDays": 3,
+              "openingFood": 13,
+              "population": 22,
+              "baselinePlannedQuanta": 9543,
+              "chosenPlannedQuanta": 9543,
+              "forecastGap": 43.457,
+              "workers": [],
+              "externalWorkers": [],
+              "routes": [],
+              "importPotential": 0,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 0,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [],
+            "acceptedRoutes": [],
+            "delivered": 0,
+            "transfers": [],
+            "reserveTarget": 22,
+            "afterConsumption": 0,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "18650ed8a479c0990de3fd8ace91955805c4591b041c1f74dd8a7b901f924b72"
+        }
+      ],
+      "seals": [
+        {
+          "day": 87,
+          "units": 26,
+          "harvested": 70,
+          "totalHarvest": 261345,
+          "credit": 235000,
+          "available": 176,
+          "counts": {
+            "growing": 70,
+            "mature": 1,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 176,
+          "paid": 37,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 52,
+            "population": 27,
+            "baselinePlannedQuanta": 26336,
+            "chosenPlannedQuanta": 26336,
+            "forecastGap": 2.6640000000000015,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 88,
+          "units": 10,
+          "harvested": 30,
+          "totalHarvest": 271958,
+          "credit": 261000,
+          "available": 4917,
+          "counts": {
+            "growing": 63,
+            "mature": 8,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 4917,
+          "paid": 37,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 51,
+            "population": 27,
+            "baselinePlannedQuanta": 10613,
+            "chosenPlannedQuanta": 10613,
+            "forecastGap": 19.387,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 89,
+          "units": 37,
+          "harvested": 71,
+          "totalHarvest": 308084,
+          "credit": 271000,
+          "available": 0,
+          "counts": {
+            "growing": 71,
+            "mature": 0,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 0,
+          "paid": 37,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 34,
+            "population": 27,
+            "baselinePlannedQuanta": 36126,
+            "chosenPlannedQuanta": 36126,
+            "forecastGap": 10.874000000000002,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 90,
+          "units": 9,
+          "harvested": 27,
+          "totalHarvest": 317809,
+          "credit": 308000,
+          "available": 10502,
+          "counts": {
+            "growing": 53,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10502,
+          "paid": 43,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 44,
+            "population": 27,
+            "baselinePlannedQuanta": 9725,
+            "chosenPlannedQuanta": 9725,
+            "forecastGap": 27.275,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 91,
+          "units": 36,
+          "harvested": 68,
+          "totalHarvest": 353159,
+          "credit": 317000,
+          "available": 833,
+          "counts": {
+            "growing": 68,
+            "mature": 3,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 833,
+          "paid": 59,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 26,
+            "population": 27,
+            "baselinePlannedQuanta": 35350,
+            "chosenPlannedQuanta": 35350,
+            "forecastGap": 19.65,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 92,
+          "units": 9,
+          "harvested": 27,
+          "totalHarvest": 362879,
+          "credit": 353000,
+          "available": 10511,
+          "counts": {
+            "growing": 53,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10511,
+          "paid": 65,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 35,
+            "population": 27,
+            "baselinePlannedQuanta": 9720,
+            "chosenPlannedQuanta": 9720,
+            "forecastGap": 36.28,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 93,
+          "units": 35,
+          "harvested": 66,
+          "totalHarvest": 397423,
+          "credit": 362000,
+          "available": 1662,
+          "counts": {
+            "growing": 66,
+            "mature": 5,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 1662,
+          "paid": 66,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 17,
+            "population": 27,
+            "baselinePlannedQuanta": 34544,
+            "chosenPlannedQuanta": 34544,
+            "forecastGap": 29.456000000000003,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 94,
+          "units": 9,
+          "harvested": 25,
+          "totalHarvest": 406326,
+          "credit": 397000,
+          "available": 11319,
+          "counts": {
+            "growing": 51,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 11319,
+          "paid": 69,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 25,
+            "population": 27,
+            "baselinePlannedQuanta": 8903,
+            "chosenPlannedQuanta": 8903,
+            "forecastGap": 47.097,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 95,
+          "units": 33,
+          "harvested": 60,
+          "totalHarvest": 439163,
+          "credit": 406000,
+          "available": 3351,
+          "counts": {
+            "growing": 60,
+            "mature": 11,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 3351,
+          "paid": 72,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 7,
+            "population": 27,
+            "baselinePlannedQuanta": 32837,
+            "chosenPlannedQuanta": 32837,
+            "forecastGap": 41.163,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 96,
+          "units": 8,
+          "harvested": 23,
+          "totalHarvest": 447793,
+          "credit": 439000,
+          "available": 10906,
+          "counts": {
+            "growing": 50,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10906,
+          "paid": 72,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 13,
+            "population": 27,
+            "baselinePlannedQuanta": 8630,
+            "chosenPlannedQuanta": 8630,
+            "forecastGap": 59.37,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 97,
+          "units": 36,
+          "harvested": 69,
+          "totalHarvest": 483472,
+          "credit": 447000,
+          "available": 405,
+          "counts": {
+            "growing": 69,
+            "mature": 1,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 405,
+          "paid": 72,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 0,
+            "population": 25,
+            "baselinePlannedQuanta": 35679,
+            "chosenPlannedQuanta": 35679,
+            "forecastGap": 39.321,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 98,
+          "units": 10,
+          "harvested": 28,
+          "totalHarvest": 493680,
+          "credit": 483000,
+          "available": 6777,
+          "counts": {
+            "growing": 59,
+            "mature": 11,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 6777,
+          "paid": 72,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 11,
+            "population": 25,
+            "baselinePlannedQuanta": 10208,
+            "chosenPlannedQuanta": 10208,
+            "forecastGap": 53.792,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 99,
+          "units": 35,
+          "harvested": 66,
+          "totalHarvest": 528423,
+          "credit": 493000,
+          "available": 1241,
+          "counts": {
+            "growing": 66,
+            "mature": 3,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 1241,
+          "paid": 72,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 0,
+            "population": 23,
+            "baselinePlannedQuanta": 34743,
+            "chosenPlannedQuanta": 34743,
+            "forecastGap": 34.257,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 100,
+          "units": 10,
+          "harvested": 28,
+          "totalHarvest": 538549,
+          "credit": 528000,
+          "available": 10314,
+          "counts": {
+            "growing": 53,
+            "mature": 16,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10314,
+          "paid": 72,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 12,
+            "population": 23,
+            "baselinePlannedQuanta": 10126,
+            "chosenPlannedQuanta": 10126,
+            "forecastGap": 46.874,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 101,
+          "units": 35,
+          "harvested": 65,
+          "totalHarvest": 573363,
+          "credit": 538000,
+          "available": 1278,
+          "counts": {
+            "growing": 65,
+            "mature": 4,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 1278,
+          "paid": 72,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 0,
+            "population": 22,
+            "baselinePlannedQuanta": 34814,
+            "chosenPlannedQuanta": 34814,
+            "forecastGap": 31.186,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 102,
+          "units": 9,
+          "harvested": 26,
+          "totalHarvest": 582906,
+          "credit": 573000,
+          "available": 10820,
+          "counts": {
+            "growing": 51,
+            "mature": 17,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10820,
+          "paid": 72,
+          "reserveWorkers": [],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": false,
+            "targetDays": 3,
+            "openingFood": 13,
+            "population": 22,
+            "baselinePlannedQuanta": 9543,
+            "chosenPlannedQuanta": 9543,
+            "forecastGap": 43.457,
+            "workers": [],
+            "externalWorkers": [],
+            "routes": [],
+            "importPotential": 0,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 0,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        }
+      ]
+    },
+    "procurementOn": {
+      "reserveProcurement": true,
+      "initial": {
+        "stock": 26512,
+        "initial": 26512,
+        "grown": 0,
+        "harvested": 0,
+        "lost": 0,
+        "residual": 0
+      },
+      "firstJob": {
+        "kind": "harvest",
+        "at": 19767,
+        "end": 20535,
+        "from": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "to": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "fromHeading": 3.141592653589793,
+        "toHeading": 3.141592653589793,
+        "plot": 11556,
+        "area": 1.5980500079399684,
+        "quantity": 235,
+        "lot": "crop:87:11556",
+        "cropEpoch": 1,
+        "readyAt": 0,
+        "heading": 3.141592653589793,
+        "station": [
+          251.6,
+          15.047752078177542,
+          107.6
+        ],
+        "row": 107.38666666666667
+      },
+      "receipt": {
+        "cell": 11556,
+        "epoch": 1,
+        "lot": "crop:87:11556",
+        "at": 20535,
+        "quantity": 235,
+        "standing": 0,
+        "nextEstablishment": 23415
+      },
+      "restore": "0ca81e0850203687b243110fb44614379211f1ba762152683850922f43178d8a",
+      "negative": {
+        "duplicate": true,
+        "wet": true,
+        "immature": true
+      },
+      "trace": [
+        {
+          "day": 88,
+          "counts": {
+            "growing": 70,
+            "mature": 1,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 120,
+            "initial": 26512,
+            "grown": 0,
+            "harvested": 26336,
+            "lost": 56,
+            "residual": 0
+          },
+          "available": 120,
+          "established": 70,
+          "maturations": 0,
+          "harvests": 70,
+          "paid": 37,
+          "population": 27,
+          "food": 53,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 52,
+              "population": 27,
+              "baselinePlannedQuanta": 26336,
+              "chosenPlannedQuanta": 26336,
+              "forecastGap": 2.6640000000000015,
+              "workers": [
+                "site:11300:slot:014",
+                "site:11300:slot:004"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 41,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 79,
+                  "projectedProduction": 42,
+                  "donorReserve": 80
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:014",
+              "site:11300:slot:004"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 190,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 190,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 53,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "79dbccd8cf6dffdde127735ba347edb8523fecbc1000cf7d3c44d2565fdb1a80"
+        },
+        {
+          "day": 89,
+          "counts": {
+            "growing": 62,
+            "mature": 9,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 5587,
+            "initial": 26512,
+            "grown": 16085,
+            "harvested": 36950,
+            "lost": 60,
+            "residual": 0
+          },
+          "available": 5587,
+          "established": 100,
+          "maturations": 38,
+          "harvests": 100,
+          "paid": 37,
+          "population": 27,
+          "food": 38,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 53,
+              "population": 27,
+              "baselinePlannedQuanta": 10614,
+              "chosenPlannedQuanta": 10614,
+              "forecastGap": 17.386,
+              "workers": [
+                "site:11300:slot:001",
+                "site:11300:slot:003"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 40,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 80,
+                  "projectedProduction": 40,
+                  "donorReserve": 80
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:001",
+              "site:11300:slot:003"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 191,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 191,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 38,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "f3ee97eea82ef1384f8e874c884c1bae4ac494a99f622f13c330e699ebe0a749"
+        },
+        {
+          "day": 90,
+          "counts": {
+            "growing": 71,
+            "mature": 0,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 0,
+            "initial": 26512,
+            "grown": 46627,
+            "harvested": 73079,
+            "lost": 60,
+            "residual": 0
+          },
+          "available": 0,
+          "established": 171,
+          "maturations": 100,
+          "harvests": 171,
+          "paid": 37,
+          "population": 27,
+          "food": 50,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 38,
+              "population": 27,
+              "baselinePlannedQuanta": 36129,
+              "chosenPlannedQuanta": 36129,
+              "forecastGap": 6.871000000000002,
+              "workers": [
+                "site:11300:slot:012",
+                "site:11300:slot:002"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 39,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 79,
+                  "projectedProduction": 42,
+                  "donorReserve": 80
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:012",
+              "site:11300:slot:002"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 192,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 192,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 50,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "6dff3663b9e885565c0ccb5d4acaa598e59fabff61aec604bc9bf49011919491"
+        },
+        {
+          "day": 91,
+          "counts": {
+            "growing": 56,
+            "mature": 15,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 8708,
+            "initial": 26512,
+            "grown": 65492,
+            "harvested": 83210,
+            "lost": 86,
+            "residual": 0
+          },
+          "available": 8708,
+          "established": 199,
+          "maturations": 143,
+          "harvests": 199,
+          "paid": 43,
+          "population": 27,
+          "food": 35,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 50,
+              "population": 27,
+              "baselinePlannedQuanta": 10131,
+              "chosenPlannedQuanta": 10131,
+              "forecastGap": 20.869,
+              "workers": [
+                "site:11300:slot:014",
+                "site:11300:slot:015"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 38,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 80,
+                  "projectedProduction": 44,
+                  "donorReserve": 82
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:014",
+              "site:11300:slot:015"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 193,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 193,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 35,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "9d058c19a2f6b72374029e2d57ff9150432f70edf12c4dd604eedef6bf1ea6d7"
+        },
+        {
+          "day": 92,
+          "counts": {
+            "growing": 66,
+            "mature": 5,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 1633,
+            "initial": 26512,
+            "grown": 92966,
+            "harvested": 117748,
+            "lost": 97,
+            "residual": 0
+          },
+          "available": 1633,
+          "established": 265,
+          "maturations": 199,
+          "harvests": 265,
+          "paid": 59,
+          "population": 27,
+          "food": 44,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 35,
+              "population": 27,
+              "baselinePlannedQuanta": 34538,
+              "chosenPlannedQuanta": 34538,
+              "forecastGap": 11.462000000000003,
+              "workers": [
+                "site:11300:slot:014",
+                "site:11300:slot:010"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 37,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 82,
+                  "projectedProduction": 42,
+                  "donorReserve": 82
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:014",
+              "site:11300:slot:010"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 194,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 194,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 44,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "229baa8fa4da6225e13bc648e42e239ab3faf4f1af58c84e21ec5fbab04ebbfd"
+        },
+        {
+          "day": 93,
+          "counts": {
+            "growing": 54,
+            "mature": 17,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 9556,
+            "initial": 26512,
+            "grown": 110193,
+            "harvested": 127042,
+            "lost": 107,
+            "residual": 0
+          },
+          "available": 9556,
+          "established": 291,
+          "maturations": 237,
+          "harvests": 291,
+          "paid": 65,
+          "population": 27,
+          "food": 29,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 44,
+              "population": 27,
+              "baselinePlannedQuanta": 9294,
+              "chosenPlannedQuanta": 9294,
+              "forecastGap": 27.706,
+              "workers": [
+                "site:11300:slot:014",
+                "site:11300:slot:015"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 36,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 82,
+                  "projectedProduction": 42,
+                  "donorReserve": 82
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:014",
+              "site:11300:slot:015"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 195,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 195,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 29,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "532678e487cbe3a7c9e9ac19afcc303af765fce6ecb93bfe4b7297f67e635441"
+        },
+        {
+          "day": 94,
+          "counts": {
+            "growing": 66,
+            "mature": 5,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 1606,
+            "initial": 26512,
+            "grown": 136841,
+            "harvested": 161637,
+            "lost": 110,
+            "residual": 0
+          },
+          "available": 1606,
+          "established": 357,
+          "maturations": 291,
+          "harvests": 357,
+          "paid": 66,
+          "population": 27,
+          "food": 38,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 29,
+              "population": 27,
+              "baselinePlannedQuanta": 34595,
+              "chosenPlannedQuanta": 34595,
+              "forecastGap": 17.405,
+              "workers": [
+                "site:11300:slot:009",
+                "site:11300:slot:012"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 35,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 82,
+                  "projectedProduction": 44,
+                  "donorReserve": 84
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:009",
+              "site:11300:slot:012"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 196,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 196,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 38,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "37bb834162220f94157f526d5e3ee3c4f0aecfe9c0b68ccd2922f2126ab8a498"
+        },
+        {
+          "day": 95,
+          "counts": {
+            "growing": 51,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10693,
+            "initial": 26512,
+            "grown": 154084,
+            "harvested": 169781,
+            "lost": 122,
+            "residual": 0
+          },
+          "available": 10693,
+          "established": 380,
+          "maturations": 329,
+          "harvests": 380,
+          "paid": 69,
+          "population": 27,
+          "food": 20,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 38,
+              "population": 27,
+              "baselinePlannedQuanta": 7955,
+              "chosenPlannedQuanta": 8144,
+              "forecastGap": 35.045,
+              "workers": [
+                "site:11300:slot:014",
+                "site:11300:slot:015"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 34,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 83,
+                  "projectedProduction": 44,
+                  "donorReserve": 84
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": -189,
+              "netExpected": 2.189,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:014",
+              "site:11300:slot:015"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 197,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 197,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 20,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "b22fdf81c6cb92a2d0e9d50b67cfbaf627842c2dd712b8a4f4495d136ccfdd85"
+        },
+        {
+          "day": 96,
+          "counts": {
+            "growing": 62,
+            "mature": 8,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 2826,
+            "initial": 26512,
+            "grown": 179580,
+            "harvested": 203129,
+            "lost": 137,
+            "residual": 0
+          },
+          "available": 2826,
+          "established": 442,
+          "maturations": 380,
+          "harvests": 442,
+          "paid": 72,
+          "population": 27,
+          "food": 30,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 20,
+              "population": 27,
+              "baselinePlannedQuanta": 33348,
+              "chosenPlannedQuanta": 33348,
+              "forecastGap": 27.652,
+              "workers": [
+                "site:11300:slot:014",
+                "site:11300:slot:002"
+              ],
+              "externalWorkers": [],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 33,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 84,
+                  "projectedProduction": 42,
+                  "donorReserve": 84
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:014",
+              "site:11300:slot:002"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 198,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 198,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 30,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "a25a8fa5fe6edad5df3b2eb1aa3c8437b1cdb434b2dce87a88f2d79e1cfb3903"
+        },
+        {
+          "day": 97,
+          "counts": {
+            "growing": 58,
+            "mature": 12,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 6618,
+            "initial": 26512,
+            "grown": 193597,
+            "harvested": 213348,
+            "lost": 143,
+            "residual": 0
+          },
+          "available": 6618,
+          "established": 469,
+          "maturations": 411,
+          "harvests": 469,
+          "paid": 72,
+          "population": 27,
+          "food": 15,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 30,
+              "population": 27,
+              "baselinePlannedQuanta": 10219,
+              "chosenPlannedQuanta": 10219,
+              "forecastGap": 40.781,
+              "workers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "externalWorkers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 32,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 83,
+                  "projectedProduction": 44,
+                  "donorReserve": 84
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 199,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 199,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 15,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "3a933273241914f3467abdd3d83b4de911ebc080b9eaf049ec6cf6c67977745e"
+        },
+        {
+          "day": 98,
+          "counts": {
+            "growing": 68,
+            "mature": 2,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 556,
+            "initial": 26512,
+            "grown": 223072,
+            "harvested": 248884,
+            "lost": 144,
+            "residual": 0
+          },
+          "available": 556,
+          "established": 537,
+          "maturations": 469,
+          "harvests": 537,
+          "paid": 72,
+          "population": 27,
+          "food": 25,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 15,
+              "population": 27,
+              "baselinePlannedQuanta": 35536,
+              "chosenPlannedQuanta": 35536,
+              "forecastGap": 30.464,
+              "workers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "externalWorkers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 31,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 84,
+                  "projectedProduction": 42,
+                  "donorReserve": 84
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 200,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 200,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 25,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "943e972e559bdd97636dbdd37020f544a923965453ef4c15944e067594a53cd1"
+        },
+        {
+          "day": 99,
+          "counts": {
+            "growing": 51,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 10460,
+            "initial": 26512,
+            "grown": 241523,
+            "harvested": 257428,
+            "lost": 147,
+            "residual": 0
+          },
+          "available": 10460,
+          "established": 561,
+          "maturations": 509,
+          "harvests": 561,
+          "paid": 72,
+          "population": 27,
+          "food": 9,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 25,
+              "population": 27,
+              "baselinePlannedQuanta": 8544,
+              "chosenPlannedQuanta": 8544,
+              "forecastGap": 47.456,
+              "workers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "externalWorkers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 30,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 83,
+                  "projectedProduction": 44,
+                  "donorReserve": 84
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 201,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 201,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 9,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "8633dcf21d1524ec3484bb26fec8db27b260d81234157e5004fc98bc44524e4d"
+        },
+        {
+          "day": 100,
+          "counts": {
+            "growing": 67,
+            "mature": 2,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 828,
+            "initial": 26512,
+            "grown": 267040,
+            "harvested": 292577,
+            "lost": 147,
+            "residual": 0
+          },
+          "available": 828,
+          "established": 628,
+          "maturations": 560,
+          "harvests": 628,
+          "paid": 72,
+          "population": 27,
+          "food": 19,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 9,
+              "population": 27,
+              "baselinePlannedQuanta": 35149,
+              "chosenPlannedQuanta": 35149,
+              "forecastGap": 36.851,
+              "workers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "externalWorkers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 29,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 84,
+                  "projectedProduction": 46,
+                  "donorReserve": 86
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 202,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 202,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 19,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "80d746a011687049ce17a95cb4b488311f05b209b65c1ece6962bc1aa016bd2f"
+        },
+        {
+          "day": 101,
+          "counts": {
+            "growing": 54,
+            "mature": 15,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 9901,
+            "initial": 26512,
+            "grown": 286654,
+            "harvested": 303117,
+            "lost": 148,
+            "residual": 0
+          },
+          "available": 9901,
+          "established": 657,
+          "maturations": 602,
+          "harvests": 657,
+          "paid": 72,
+          "population": 27,
+          "food": 5,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 19,
+              "population": 27,
+              "baselinePlannedQuanta": 10540,
+              "chosenPlannedQuanta": 10540,
+              "forecastGap": 51.46,
+              "workers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "externalWorkers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 28,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 86,
+                  "projectedProduction": 44,
+                  "donorReserve": 86
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 203,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 203,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 5,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "5ca12680bce0bf9e4d8ef407182b139024de7f4600f040b45448716ae49fc6cc"
+        },
+        {
+          "day": 102,
+          "counts": {
+            "growing": 66,
+            "mature": 2,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 760,
+            "initial": 26512,
+            "grown": 312849,
+            "harvested": 338306,
+            "lost": 295,
+            "residual": 0
+          },
+          "available": 760,
+          "established": 723,
+          "maturations": 656,
+          "harvests": 723,
+          "paid": 72,
+          "population": 27,
+          "food": 15,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 5,
+              "population": 27,
+              "baselinePlannedQuanta": 35189,
+              "chosenPlannedQuanta": 35189,
+              "forecastGap": 40.811,
+              "workers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "externalWorkers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 27,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 86,
+                  "projectedProduction": 44,
+                  "donorReserve": 86
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 204,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 204,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 15,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "d1b5e5e8b57f0f63575a7fefa8a7a1e5301fb5c39f7b17175edee950d51e2cc3"
+        },
+        {
+          "day": 103,
+          "counts": {
+            "growing": 50,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 11260,
+            "initial": 26512,
+            "grown": 332456,
+            "harvested": 347412,
+            "lost": 296,
+            "residual": 0
+          },
+          "available": 11260,
+          "established": 748,
+          "maturations": 697,
+          "harvests": 748,
+          "paid": 72,
+          "population": 26,
+          "food": 0,
+          "procurement": {
+            "intent": {
+              "schema": 1,
+              "enabled": true,
+              "targetDays": 3,
+              "openingFood": 15,
+              "population": 27,
+              "baselinePlannedQuanta": 9106,
+              "chosenPlannedQuanta": 9106,
+              "forecastGap": 56.894,
+              "workers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "externalWorkers": [
+                "site:11300:slot:016",
+                "site:11300:slot:017"
+              ],
+              "routes": [
+                {
+                  "id": "site:11300|site:13713",
+                  "src": "site:13713",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 88.20551214119074,
+                  "observedStock": 26,
+                  "projectedProduction": 21,
+                  "donorReserve": 42
+                },
+                {
+                  "id": "site:11300|site:12777",
+                  "src": "site:12777",
+                  "dst": "site:11300",
+                  "quantity": 1,
+                  "capacity": 1,
+                  "distance": 192.35293233350941,
+                  "observedStock": 86,
+                  "projectedProduction": 46,
+                  "donorReserve": 88
+                }
+              ],
+              "importPotential": 2,
+              "farmOpportunityQuanta": 0,
+              "netExpected": 2,
+              "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+            },
+            "assignedWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "acceptedRoutes": [
+              "site:11300|site:13713",
+              "site:11300|site:12777"
+            ],
+            "delivered": 2,
+            "transfers": [
+              {
+                "tick": 205,
+                "type": "food-transfer",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "amount": 1
+              },
+              {
+                "tick": 205,
+                "type": "food-transfer",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "amount": 1
+              }
+            ],
+            "reserveTarget": 81,
+            "afterConsumption": 0,
+            "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+          },
+          "released": [
+            "site:11300:slot:016",
+            "site:11300:slot:017",
+            "site:11300:slot:018",
+            "site:11300:slot:019",
+            "site:11300:slot:020",
+            "site:11300:slot:021",
+            "site:11300:slot:022",
+            "site:11300:slot:023",
+            "site:11300:slot:024",
+            "site:11300:slot:025",
+            "site:11300:slot:026",
+            "site:11300:slot:027"
+          ],
+          "releasedNow": [],
+          "halted": null,
+          "workforceGate": null,
+          "sha": "b996383e422c682ac8a2878137b9cd0be31a6a857c3e480acab975095e1ae347"
+        }
+      ],
+      "seals": [
+        {
+          "day": 87,
+          "units": 26,
+          "harvested": 70,
+          "totalHarvest": 261345,
+          "credit": 235000,
+          "available": 176,
+          "counts": {
+            "growing": 70,
+            "mature": 1,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 176,
+          "paid": 37,
+          "reserveWorkers": [
+            "site:11300:slot:014",
+            "site:11300:slot:004"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 52,
+            "population": 27,
+            "baselinePlannedQuanta": 26336,
+            "chosenPlannedQuanta": 26336,
+            "forecastGap": 2.6640000000000015,
+            "workers": [
+              "site:11300:slot:014",
+              "site:11300:slot:004"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 41,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 79,
+                "projectedProduction": 42,
+                "donorReserve": 80
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 88,
+          "units": 10,
+          "harvested": 30,
+          "totalHarvest": 271959,
+          "credit": 261000,
+          "available": 5591,
+          "counts": {
+            "growing": 62,
+            "mature": 9,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 5591,
+          "paid": 37,
+          "reserveWorkers": [
+            "site:11300:slot:001",
+            "site:11300:slot:003"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 53,
+            "population": 27,
+            "baselinePlannedQuanta": 10614,
+            "chosenPlannedQuanta": 10614,
+            "forecastGap": 17.386,
+            "workers": [
+              "site:11300:slot:001",
+              "site:11300:slot:003"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 40,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 80,
+                "projectedProduction": 40,
+                "donorReserve": 80
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 89,
+          "units": 37,
+          "harvested": 71,
+          "totalHarvest": 308088,
+          "credit": 271000,
+          "available": 0,
+          "counts": {
+            "growing": 71,
+            "mature": 0,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 0,
+          "paid": 37,
+          "reserveWorkers": [
+            "site:11300:slot:012",
+            "site:11300:slot:002"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 38,
+            "population": 27,
+            "baselinePlannedQuanta": 36129,
+            "chosenPlannedQuanta": 36129,
+            "forecastGap": 6.871000000000002,
+            "workers": [
+              "site:11300:slot:012",
+              "site:11300:slot:002"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 39,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 79,
+                "projectedProduction": 42,
+                "donorReserve": 80
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 90,
+          "units": 10,
+          "harvested": 28,
+          "totalHarvest": 318219,
+          "credit": 308000,
+          "available": 8734,
+          "counts": {
+            "growing": 56,
+            "mature": 15,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 8734,
+          "paid": 43,
+          "reserveWorkers": [
+            "site:11300:slot:014",
+            "site:11300:slot:015"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 50,
+            "population": 27,
+            "baselinePlannedQuanta": 10131,
+            "chosenPlannedQuanta": 10131,
+            "forecastGap": 20.869,
+            "workers": [
+              "site:11300:slot:014",
+              "site:11300:slot:015"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 38,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 80,
+                "projectedProduction": 44,
+                "donorReserve": 82
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 91,
+          "units": 34,
+          "harvested": 66,
+          "totalHarvest": 352757,
+          "credit": 318000,
+          "available": 1644,
+          "counts": {
+            "growing": 66,
+            "mature": 5,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 1644,
+          "paid": 59,
+          "reserveWorkers": [
+            "site:11300:slot:014",
+            "site:11300:slot:010"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 35,
+            "population": 27,
+            "baselinePlannedQuanta": 34538,
+            "chosenPlannedQuanta": 34538,
+            "forecastGap": 11.462000000000003,
+            "workers": [
+              "site:11300:slot:014",
+              "site:11300:slot:010"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 37,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 82,
+                "projectedProduction": 42,
+                "donorReserve": 82
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 92,
+          "units": 10,
+          "harvested": 26,
+          "totalHarvest": 362051,
+          "credit": 352000,
+          "available": 9566,
+          "counts": {
+            "growing": 54,
+            "mature": 17,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 9566,
+          "paid": 65,
+          "reserveWorkers": [
+            "site:11300:slot:014",
+            "site:11300:slot:015"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 44,
+            "population": 27,
+            "baselinePlannedQuanta": 9294,
+            "chosenPlannedQuanta": 9294,
+            "forecastGap": 27.706,
+            "workers": [
+              "site:11300:slot:014",
+              "site:11300:slot:015"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 36,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 82,
+                "projectedProduction": 42,
+                "donorReserve": 82
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 93,
+          "units": 34,
+          "harvested": 66,
+          "totalHarvest": 396646,
+          "credit": 362000,
+          "available": 1609,
+          "counts": {
+            "growing": 66,
+            "mature": 5,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 1609,
+          "paid": 66,
+          "reserveWorkers": [
+            "site:11300:slot:009",
+            "site:11300:slot:012"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 29,
+            "population": 27,
+            "baselinePlannedQuanta": 34595,
+            "chosenPlannedQuanta": 34595,
+            "forecastGap": 17.405,
+            "workers": [
+              "site:11300:slot:009",
+              "site:11300:slot:012"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 35,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 82,
+                "projectedProduction": 44,
+                "donorReserve": 84
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 94,
+          "units": 7,
+          "harvested": 23,
+          "totalHarvest": 404790,
+          "credit": 396000,
+          "available": 10705,
+          "counts": {
+            "growing": 51,
+            "mature": 20,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10705,
+          "paid": 69,
+          "reserveWorkers": [
+            "site:11300:slot:014",
+            "site:11300:slot:015"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 38,
+            "population": 27,
+            "baselinePlannedQuanta": 7955,
+            "chosenPlannedQuanta": 8144,
+            "forecastGap": 35.045,
+            "workers": [
+              "site:11300:slot:014",
+              "site:11300:slot:015"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 34,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 83,
+                "projectedProduction": 44,
+                "donorReserve": 84
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": -189,
+            "netExpected": 2.189,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 95,
+          "units": 35,
+          "harvested": 62,
+          "totalHarvest": 438138,
+          "credit": 403000,
+          "available": 2841,
+          "counts": {
+            "growing": 62,
+            "mature": 9,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 2841,
+          "paid": 72,
+          "reserveWorkers": [
+            "site:11300:slot:014",
+            "site:11300:slot:002"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 20,
+            "population": 27,
+            "baselinePlannedQuanta": 33348,
+            "chosenPlannedQuanta": 33348,
+            "forecastGap": 27.652,
+            "workers": [
+              "site:11300:slot:014",
+              "site:11300:slot:002"
+            ],
+            "externalWorkers": [],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 33,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 84,
+                "projectedProduction": 42,
+                "donorReserve": 84
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 96,
+          "units": 10,
+          "harvested": 27,
+          "totalHarvest": 448357,
+          "credit": 438000,
+          "available": 6624,
+          "counts": {
+            "growing": 58,
+            "mature": 12,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 6624,
+          "paid": 72,
+          "reserveWorkers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 30,
+            "population": 27,
+            "baselinePlannedQuanta": 10219,
+            "chosenPlannedQuanta": 10219,
+            "forecastGap": 40.781,
+            "workers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "externalWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 32,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 83,
+                "projectedProduction": 44,
+                "donorReserve": 84
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 97,
+          "units": 35,
+          "harvested": 68,
+          "totalHarvest": 483893,
+          "credit": 448000,
+          "available": 557,
+          "counts": {
+            "growing": 68,
+            "mature": 2,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 557,
+          "paid": 72,
+          "reserveWorkers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 15,
+            "population": 27,
+            "baselinePlannedQuanta": 35536,
+            "chosenPlannedQuanta": 35536,
+            "forecastGap": 30.464,
+            "workers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "externalWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 31,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 84,
+                "projectedProduction": 42,
+                "donorReserve": 84
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 98,
+          "units": 9,
+          "harvested": 24,
+          "totalHarvest": 492437,
+          "credit": 483000,
+          "available": 10463,
+          "counts": {
+            "growing": 52,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 10463,
+          "paid": 72,
+          "reserveWorkers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 25,
+            "population": 27,
+            "baselinePlannedQuanta": 8544,
+            "chosenPlannedQuanta": 8544,
+            "forecastGap": 47.456,
+            "workers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "externalWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 30,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 83,
+                "projectedProduction": 44,
+                "donorReserve": 84
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 99,
+          "units": 35,
+          "harvested": 67,
+          "totalHarvest": 527586,
+          "credit": 492000,
+          "available": 828,
+          "counts": {
+            "growing": 67,
+            "mature": 2,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 828,
+          "paid": 72,
+          "reserveWorkers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 9,
+            "population": 27,
+            "baselinePlannedQuanta": 35149,
+            "chosenPlannedQuanta": 35149,
+            "forecastGap": 36.851,
+            "workers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "externalWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 29,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 84,
+                "projectedProduction": 46,
+                "donorReserve": 86
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 100,
+          "units": 11,
+          "harvested": 29,
+          "totalHarvest": 538126,
+          "credit": 527000,
+          "available": 9902,
+          "counts": {
+            "growing": 54,
+            "mature": 15,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 9902,
+          "paid": 72,
+          "reserveWorkers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 19,
+            "population": 27,
+            "baselinePlannedQuanta": 10540,
+            "chosenPlannedQuanta": 10540,
+            "forecastGap": 51.46,
+            "workers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "externalWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 28,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 86,
+                "projectedProduction": 44,
+                "donorReserve": 86
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 101,
+          "units": 35,
+          "harvested": 66,
+          "totalHarvest": 573315,
+          "credit": 538000,
+          "available": 907,
+          "counts": {
+            "growing": 66,
+            "mature": 3,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 907,
+          "paid": 72,
+          "reserveWorkers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 5,
+            "population": 27,
+            "baselinePlannedQuanta": 35189,
+            "chosenPlannedQuanta": 35189,
+            "forecastGap": 40.811,
+            "workers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "externalWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 27,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 86,
+                "projectedProduction": 44,
+                "donorReserve": 86
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        },
+        {
+          "day": 102,
+          "units": 9,
+          "harvested": 25,
+          "totalHarvest": 582421,
+          "credit": 573000,
+          "available": 11261,
+          "counts": {
+            "growing": 50,
+            "mature": 18,
+            "residue": 0,
+            "wet": 0
+          },
+          "stock": 11261,
+          "paid": 72,
+          "reserveWorkers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "reserveIntent": {
+            "schema": 1,
+            "enabled": true,
+            "targetDays": 3,
+            "openingFood": 15,
+            "population": 27,
+            "baselinePlannedQuanta": 9106,
+            "chosenPlannedQuanta": 9106,
+            "forecastGap": 56.894,
+            "workers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "externalWorkers": [
+              "site:11300:slot:016",
+              "site:11300:slot:017"
+            ],
+            "routes": [
+              {
+                "id": "site:11300|site:13713",
+                "src": "site:13713",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 88.20551214119074,
+                "observedStock": 26,
+                "projectedProduction": 21,
+                "donorReserve": 42
+              },
+              {
+                "id": "site:11300|site:12777",
+                "src": "site:12777",
+                "dst": "site:11300",
+                "quantity": 1,
+                "capacity": 1,
+                "distance": 192.35293233350941,
+                "observedStock": 86,
+                "projectedProduction": 46,
+                "donorReserve": 88
+              }
+            ],
+            "importPotential": 2,
+            "farmOpportunityQuanta": 0,
+            "netExpected": 2,
+            "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+          }
+        }
+      ]
+    }
+  },
+  "findings": {
+    "before": "AGR04 initial stock 26512, four-day units 26/0/11/15, reserve zero and workforce gate day91. Preserve exact comparator.",
+    "rate": "Native productive-weighted area rate now integrated over actual admitted dry growing quanta. Exact integer numerator, floor only at maturity; warm initial stock identical (no new historic produce). Cereal 1000/620 native days, broadleaf one day, finite residue 0.04 day; new epoch timed from actual completed harvest; native maturity events and maturity-aware work scheduling on same T. Work time scales with actual earned lot size; dry/blocked and once-only controls. No seed inventory or literal species calibration.",
+    "reserve": "K010-inspired bounded plan based on observed stock, current land/labor, actual open network, donor retention >=2 days, route capacity and opportunity-cost replanning. Up to two actual named worker slots; no double farm work. Actual aggregate food transfer against real donor stock and accepted paths, not embodied shipment or separate emergency inventory. Target 3× population before daily consumption. 2 units/day on 88.2055m and 192.353m routes at capacity1 each; 32 transferred across 16 native days.",
+    "workforce": "Release actual completed project and order reservations only from exact farm seal when commissioned and all candidate roles are idle with no held cargo/lease/work/resume, reconciled at barrier. Both policies complete warehouse 72/72 day96, 12 actual reservations release, continued actual operation to day103 no halt. Subsequent procurement uses released slots 016,017 rather than duplicate farmers. Active missing-worker gate remains valid if unfinished work loses an admitted slot; no invented successor.",
+    "results": "Cycle-only pilot delays previous day91 stop to day97 and commissions warehouse. Matched current policies both finish and continue with release. At day103 reserve-on population26, reserve-off22; both stock zero following low-yield day, constrained two routes and oscillating output remain. No proof of long-term self-sufficiency and no forced outcome. Other regional sites retain aggregate food production; trade aggregate by known path/labor, not animated cargo."
+  },
+  "next": "AGR05 actual cultivation workfaces and tools; give establishment/tending native duration and authority; allocate freed workers to actual reachable farm work where need warrants, use existing ACT/MCH primitives, avoid fake headcount and soil mass. Preserve this causal reserve comparator. AGR06 ecology/soil/fallow and generalized disturbance later.",
+  "source": "af3e80cbc446ceb98875eeae85068aaef633fed0",
+  "browserRun": 53002511000,
+  "browserProof": {
+    "opening": {
+      "target": 24319,
+      "sha": "bb74f5aa24b08d041f855eb99b2a50a94cb68114352c9fa52504c50179e68cb5"
+    },
+    "first": {
+      "day": 87,
+      "time": 24319,
+      "v": {
+        "site": "site:11300",
+        "day": 87,
+        "revision": 21,
+        "time": 24319,
+        "counts": {
+          "growing": 7,
+          "mature": 57,
+          "residue": 7,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 21799,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 4713,
+          "lost": 0,
+          "residual": 0
+        },
+        "harvests": 14,
+        "established": 7,
+        "maturations": 0,
+        "losses": 0,
+        "available": 21799,
+        "policy": "generic daily productive-area rate integrated over dry developmental time; actual harvest starts finite residue interval and continuing admission establishes the next epoch; no calibrated species or physical seed stock",
+        "scope": "operational farm site; remote sites aggregate"
+      },
+      "life": {
+        "day": 87,
+        "time": 24319,
+        "revision": 21,
+        "localCells": 71,
+        "visualLocal": 915,
+        "stageInstances": {
+          "growing": 47,
+          "mature": 773,
+          "residue": 95
+        },
+        "activeHarvests": 10,
+        "changedInstances": 176,
+        "changedBatches": 7,
+        "minimumGrowingDevelopment": 0.00023611111111111112,
+        "maximumGrowingDevelopment": 0.007784379574614656,
+        "available": 21799,
+        "standing": 21799,
+        "transferred": 4713,
+        "seconds": 0.0003999999999941792,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "cropInstances": 10214,
+      "paid": 0,
+      "procurement": null,
+      "released": []
+    },
+    "cutProof": {
+      "target": 26493,
+      "sha": "b6e2f92d76ba4fb1c7bea9eebbe0243ef7f32772d3dfc8b9c7c4378028d35f27"
+    },
+    "harvest": {
+      "job": {
+        "kind": "harvest",
+        "at": 25233,
+        "end": 26222,
+        "from": [
+          240,
+          15.28491029346834,
+          123.6
+        ],
+        "to": [
+          240,
+          15.28491029346834,
+          123.6
+        ],
+        "fromHeading": 3.141592653589793,
+        "toHeading": 3.141592653589793,
+        "plot": 12061,
+        "area": 2.8242525877305242,
+        "quantity": 416,
+        "lot": "crop:87:12061",
+        "cropEpoch": 1,
+        "readyAt": 0,
+        "heading": 3.141592653589793,
+        "station": [
+          240,
+          15.28491029346834,
+          123.6
+        ],
+        "row": 123.38666666666667
+      },
+      "before": [
+        {
+          "id": "crop:12061:0:0",
+          "ratio": 1.0000000238919626,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:0:1",
+          "ratio": 1.0000000018569504,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:0:2",
+          "ratio": 1.0000000308698604,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:3:1",
+          "ratio": 0.9999999782014743,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:3:2",
+          "ratio": 1.0000000053031386,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:4:0",
+          "ratio": 1.000000021597942,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:4:1",
+          "ratio": 0.999999991253862,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:4:2",
+          "ratio": 0.9999999849834115,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:0:-1",
+          "ratio": 1.000000008064098,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:0:-2",
+          "ratio": 1.000000008956327,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:1:-1",
+          "ratio": 0.9999999833846741,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:2:-1",
+          "ratio": 1.0000000562812437,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:2:-2",
+          "ratio": 1.0000000369882434,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:3:-1",
+          "ratio": 1.0000000197325405,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        },
+        {
+          "id": "crop:12061:3:0",
+          "ratio": 0.9999999696173213,
+          "stage": "mature",
+          "development": 1,
+          "cut": 0
+        }
+      ],
+      "after": [
+        {
+          "id": "crop:12061:0:0",
+          "ratio": 0.0449999998339974,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:0:1",
+          "ratio": 0.04500000158275201,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:0:2",
+          "ratio": 0.04499999998556951,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:3:1",
+          "ratio": 0.044999999522593405,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:3:2",
+          "ratio": 0.04500000131855312,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:4:0",
+          "ratio": 0.04500000015976386,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:4:1",
+          "ratio": 0.04499999960642379,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:4:2",
+          "ratio": 0.04500000193583413,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:0:-1",
+          "ratio": 0.04500000068265037,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:0:-2",
+          "ratio": 0.04500000173917672,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:1:-1",
+          "ratio": 0.045000001004435776,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:2:-1",
+          "ratio": 0.04499999937502164,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:2:-2",
+          "ratio": 0.04500000004266457,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:3:-1",
+          "ratio": 0.04499999939637071,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        },
+        {
+          "id": "crop:12061:3:0",
+          "ratio": 0.04500000033369919,
+          "stage": "residue",
+          "development": 0,
+          "cut": 1
+        }
+      ]
+    },
+    "firstGrowthProof": {
+      "target": 100755,
+      "sha": "df7421feb7ba56c55a3276df1e0cdd197f13cfc0bece9689a0ae6ae2cf6ff7c9"
+    },
+    "g1": {
+      "day": 88,
+      "time": 100755,
+      "v": {
+        "site": "site:11300",
+        "day": 88,
+        "revision": 164,
+        "time": 100755,
+        "counts": {
+          "growing": 59,
+          "mature": 9,
+          "residue": 3,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 2874,
+          "initial": 26512,
+          "grown": 4416,
+          "harvested": 27998,
+          "lost": 56,
+          "residual": 0
+        },
+        "harvests": 76,
+        "established": 73,
+        "maturations": 14,
+        "losses": 1,
+        "available": 2874,
+        "policy": "generic daily productive-area rate integrated over dry developmental time; actual harvest starts finite residue interval and continuing admission establishes the next epoch; no calibrated species or physical seed stock",
+        "scope": "operational farm site; remote sites aggregate"
+      },
+      "life": {
+        "day": 88,
+        "time": 100755,
+        "revision": 164,
+        "localCells": 71,
+        "visualLocal": 1122,
+        "stageInstances": {
+          "growing": 989,
+          "mature": 102,
+          "residue": 31
+        },
+        "activeHarvests": 7,
+        "changedInstances": 1080,
+        "changedBatches": 18,
+        "minimumGrowingDevelopment": 0.002097222222222222,
+        "maximumGrowingDevelopment": 0.9873194444444444,
+        "available": 2874,
+        "standing": 2874,
+        "transferred": 27998,
+        "seconds": 0.0007999999999883584,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "cropInstances": 10935,
+      "paid": 37,
+      "procurement": {
+        "intent": {
+          "schema": 1,
+          "enabled": true,
+          "targetDays": 3,
+          "openingFood": 52,
+          "population": 27,
+          "baselinePlannedQuanta": 26336,
+          "chosenPlannedQuanta": 26336,
+          "forecastGap": 2.6640000000000015,
+          "workers": [
+            "site:11300:slot:014",
+            "site:11300:slot:004"
+          ],
+          "externalWorkers": [],
+          "routes": [
+            {
+              "id": "site:11300|site:13713",
+              "src": "site:13713",
+              "dst": "site:11300",
+              "quantity": 1,
+              "capacity": 1,
+              "distance": 88.20551214119074,
+              "observedStock": 41,
+              "projectedProduction": 21,
+              "donorReserve": 42
+            },
+            {
+              "id": "site:11300|site:12777",
+              "src": "site:12777",
+              "dst": "site:11300",
+              "quantity": 1,
+              "capacity": 1,
+              "distance": 192.35293233350941,
+              "observedStock": 79,
+              "projectedProduction": 42,
+              "donorReserve": 80
+            }
+          ],
+          "importPotential": 2,
+          "farmOpportunityQuanta": 0,
+          "netExpected": 2,
+          "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+        },
+        "assignedWorkers": [
+          "site:11300:slot:014",
+          "site:11300:slot:004"
+        ],
+        "acceptedRoutes": [
+          "site:11300|site:13713",
+          "site:11300|site:12777"
+        ],
+        "delivered": 2,
+        "transfers": [
+          {
+            "tick": 190,
+            "type": "food-transfer",
+            "src": "site:13713",
+            "dst": "site:11300",
+            "amount": 1
+          },
+          {
+            "tick": 190,
+            "type": "food-transfer",
+            "src": "site:12777",
+            "dst": "site:11300",
+            "amount": 1
+          }
+        ],
+        "reserveTarget": 81,
+        "afterConsumption": 53,
+        "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+      },
+      "released": []
+    },
+    "secondGrowthProof": {
+      "target": 107952,
+      "sha": "26b41f03a3e0571e3c56a76ba4c10394160c3c6348058059bc2959c769ce6cab"
+    },
+    "g2": {
+      "day": 88,
+      "time": 107952,
+      "v": {
+        "site": "site:11300",
+        "day": 88,
+        "revision": 200,
+        "time": 107952,
+        "counts": {
+          "growing": 67,
+          "mature": 2,
+          "residue": 2,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 805,
+          "initial": 26512,
+          "grown": 7249,
+          "harvested": 32900,
+          "lost": 56,
+          "residual": 0
+        },
+        "harvests": 90,
+        "established": 88,
+        "maturations": 21,
+        "losses": 1,
+        "available": 805,
+        "policy": "generic daily productive-area rate integrated over dry developmental time; actual harvest starts finite residue interval and continuing admission establishes the next epoch; no calibrated species or physical seed stock",
+        "scope": "operational farm site; remote sites aggregate"
+      },
+      "life": {
+        "day": 88,
+        "time": 107952,
+        "revision": 200,
+        "localCells": 71,
+        "visualLocal": 1122,
+        "stageInstances": {
+          "growing": 1066,
+          "mature": 33,
+          "residue": 23
+        },
+        "activeHarvests": 0,
+        "changedInstances": 1066,
+        "changedBatches": 17,
+        "minimumGrowingDevelopment": 0.009944444444444445,
+        "maximumGrowingDevelopment": 0.9754305555555556,
+        "available": 805,
+        "standing": 805,
+        "transferred": 32900,
+        "seconds": 0.0007000000000116415,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "cropInstances": 10935,
+      "paid": 37,
+      "procurement": {
+        "intent": {
+          "schema": 1,
+          "enabled": true,
+          "targetDays": 3,
+          "openingFood": 52,
+          "population": 27,
+          "baselinePlannedQuanta": 26336,
+          "chosenPlannedQuanta": 26336,
+          "forecastGap": 2.6640000000000015,
+          "workers": [
+            "site:11300:slot:014",
+            "site:11300:slot:004"
+          ],
+          "externalWorkers": [],
+          "routes": [
+            {
+              "id": "site:11300|site:13713",
+              "src": "site:13713",
+              "dst": "site:11300",
+              "quantity": 1,
+              "capacity": 1,
+              "distance": 88.20551214119074,
+              "observedStock": 41,
+              "projectedProduction": 21,
+              "donorReserve": 42
+            },
+            {
+              "id": "site:11300|site:12777",
+              "src": "site:12777",
+              "dst": "site:11300",
+              "quantity": 1,
+              "capacity": 1,
+              "distance": 192.35293233350941,
+              "observedStock": 79,
+              "projectedProduction": 42,
+              "donorReserve": 80
+            }
+          ],
+          "importPotential": 2,
+          "farmOpportunityQuanta": 0,
+          "netExpected": 2,
+          "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+        },
+        "assignedWorkers": [
+          "site:11300:slot:014",
+          "site:11300:slot:004"
+        ],
+        "acceptedRoutes": [
+          "site:11300|site:13713",
+          "site:11300|site:12777"
+        ],
+        "delivered": 2,
+        "transfers": [
+          {
+            "tick": 190,
+            "type": "food-transfer",
+            "src": "site:13713",
+            "dst": "site:11300",
+            "amount": 1
+          },
+          {
+            "tick": 190,
+            "type": "food-transfer",
+            "src": "site:12777",
+            "dst": "site:11300",
+            "amount": 1
+          }
+        ],
+        "reserveTarget": 81,
+        "afterConsumption": 53,
+        "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+      },
+      "released": []
+    },
+    "growth": {
+      "cell": 10411,
+      "early": 0.45593731163351414,
+      "later": 0.5179109618530957,
+      "earlyScale": 0.4967420033254264,
+      "laterScale": 0.5540676163345604
+    },
+    "releaseProof": {
+      "target": 744000,
+      "sha": "1f9e0607d271291a693095cc6687187c3ab84f20194876d765a5a536c33be757"
+    },
+    "recurrent": {
+      "day": 97,
+      "time": 744000,
+      "v": {
+        "site": "site:11300",
+        "day": 97,
+        "revision": 1405,
+        "time": 744000,
+        "counts": {
+          "growing": 29,
+          "mature": 30,
+          "residue": 11,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 18542,
+          "initial": 26512,
+          "grown": 212819,
+          "harvested": 220646,
+          "lost": 143,
+          "residual": 0
+        },
+        "harvests": 482,
+        "established": 471,
+        "maturations": 442,
+        "losses": 35,
+        "available": 18542,
+        "policy": "generic daily productive-area rate integrated over dry developmental time; actual harvest starts finite residue interval and continuing admission establishes the next epoch; no calibrated species or physical seed stock",
+        "scope": "operational farm site; remote sites aggregate"
+      },
+      "life": {
+        "day": 97,
+        "time": 744000,
+        "revision": 1405,
+        "localCells": 70,
+        "visualLocal": 884,
+        "stageInstances": {
+          "growing": 370,
+          "mature": 382,
+          "residue": 132
+        },
+        "activeHarvests": 2,
+        "changedInstances": 884,
+        "changedBatches": 18,
+        "minimumGrowingDevelopment": 0.0002916666666666667,
+        "maximumGrowingDevelopment": 0.9970416666666667,
+        "available": 18542,
+        "standing": 18542,
+        "transferred": 220646,
+        "seconds": 0.0012999999999883584,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "cropInstances": 11019,
+      "paid": 72,
+      "procurement": {
+        "intent": {
+          "schema": 1,
+          "enabled": true,
+          "targetDays": 3,
+          "openingFood": 30,
+          "population": 27,
+          "baselinePlannedQuanta": 10219,
+          "chosenPlannedQuanta": 10219,
+          "forecastGap": 40.781,
+          "workers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "externalWorkers": [
+            "site:11300:slot:016",
+            "site:11300:slot:017"
+          ],
+          "routes": [
+            {
+              "id": "site:11300|site:13713",
+              "src": "site:13713",
+              "dst": "site:11300",
+              "quantity": 1,
+              "capacity": 1,
+              "distance": 88.20551214119074,
+              "observedStock": 32,
+              "projectedProduction": 21,
+              "donorReserve": 42
+            },
+            {
+              "id": "site:11300|site:12777",
+              "src": "site:12777",
+              "dst": "site:11300",
+              "quantity": 1,
+              "capacity": 1,
+              "distance": 192.35293233350941,
+              "observedStock": 83,
+              "projectedProduction": 44,
+              "donorReserve": 84
+            }
+          ],
+          "importPotential": 2,
+          "farmOpportunityQuanta": 0,
+          "netExpected": 2,
+          "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+        },
+        "assignedWorkers": [
+          "site:11300:slot:016",
+          "site:11300:slot:017"
+        ],
+        "acceptedRoutes": [
+          "site:11300|site:13713",
+          "site:11300|site:12777"
+        ],
+        "delivered": 2,
+        "transfers": [
+          {
+            "tick": 199,
+            "type": "food-transfer",
+            "src": "site:13713",
+            "dst": "site:11300",
+            "amount": 1
+          },
+          {
+            "tick": 199,
+            "type": "food-transfer",
+            "src": "site:12777",
+            "dst": "site:11300",
+            "amount": 1
+          }
+        ],
+        "reserveTarget": 81,
+        "afterConsumption": 15,
+        "authority": "actual aggregate native transport and donor stock; crop output remains detailed custody"
+      },
+      "released": [
+        "site:11300:slot:016",
+        "site:11300:slot:017",
+        "site:11300:slot:018",
+        "site:11300:slot:019",
+        "site:11300:slot:020",
+        "site:11300:slot:021",
+        "site:11300:slot:022",
+        "site:11300:slot:023",
+        "site:11300:slot:024",
+        "site:11300:slot:025",
+        "site:11300:slot:026",
+        "site:11300:slot:027"
+      ]
+    },
+    "workforce": {
+      "released": [
+        "site:11300:slot:016",
+        "site:11300:slot:017",
+        "site:11300:slot:018",
+        "site:11300:slot:019",
+        "site:11300:slot:020",
+        "site:11300:slot:021",
+        "site:11300:slot:022",
+        "site:11300:slot:023",
+        "site:11300:slot:024",
+        "site:11300:slot:025",
+        "site:11300:slot:026",
+        "site:11300:slot:027"
+      ],
+      "visible": [
+        "site:11300:slot:001",
+        "site:11300:slot:002",
+        "site:11300:slot:003",
+        "site:11300:slot:004",
+        "site:11300:slot:005",
+        "site:11300:slot:006",
+        "site:11300:slot:007",
+        "site:11300:slot:008",
+        "site:11300:slot:009",
+        "site:11300:slot:010",
+        "site:11300:slot:011",
+        "site:11300:slot:012",
+        "site:11300:slot:013",
+        "site:11300:slot:014",
+        "site:11300:slot:015"
+      ]
+    },
+    "seek": {
+      "time": 744000,
+      "halted": null
+    },
+    "errors": []
+  },
+  "published": "a42184c49cc82ce024e8d3ce455e995308d491f6",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-cycles.html?v=a42184c49cc82ce024e8d3ce455e995308d491f6",
+  "live": {
+    "publisher": 53003625738,
+    "publisherSource": "34aabfb3ced7f23e6cd9f460cdc24d618c7f4288",
+    "failedPublisher": 53003345246,
+    "failedAttempts": 2,
+    "fix": "wait for exact uploaded Pages artifact metadata via read-only Actions API before deploy; no runtime or artifact changes",
+    "waitProof": [
+      "2026-12-31T16:55:35.9768000Z \u001b[36;1m    echo \"Exact Pages artifact metadata visible on attempt $attempt\"\u001b[0m",
+      "2026-12-31T16:55:36.6658015Z Exact Pages artifact metadata visible on attempt 1",
+      "2026-12-31T16:55:36.9907961Z Found 1 artifact(s)",
+      "2026-12-31T16:55:57.6473739Z ROOT PUBLIC RELEASE VERIFIED f39cda62551ad4b7fbef2f9e630cb002d0152d4b"
+    ],
+    "observer": 53003371607,
+    "bytes": {
+      "commit": "a42184c49cc82ce024e8d3ce455e995308d491f6",
+      "count": 14,
+      "attempt": 9
+    },
+    "boot": {
+      "day": 87,
+      "time": 24016,
+      "choice": "off",
+      "reserveWorkers": [
+        "site:11300:slot:014",
+        "site:11300:slot:004"
+      ],
+      "reserveIntent": {
+        "schema": 1,
+        "enabled": true,
+        "targetDays": 3,
+        "openingFood": 52,
+        "population": 27,
+        "baselinePlannedQuanta": 26336,
+        "chosenPlannedQuanta": 26336,
+        "forecastGap": 2.6640000000000015,
+        "workers": [
+          "site:11300:slot:014",
+          "site:11300:slot:004"
+        ],
+        "externalWorkers": [],
+        "routes": [
+          {
+            "id": "site:11300|site:13713",
+            "src": "site:13713",
+            "dst": "site:11300",
+            "quantity": 1,
+            "capacity": 1,
+            "distance": 88.20551214119074,
+            "observedStock": 41,
+            "projectedProduction": 21,
+            "donorReserve": 42
+          },
+          {
+            "id": "site:11300|site:12777",
+            "src": "site:12777",
+            "dst": "site:11300",
+            "quantity": 1,
+            "capacity": 1,
+            "distance": 192.35293233350941,
+            "observedStock": 79,
+            "projectedProduction": 42,
+            "donorReserve": 80
+          }
+        ],
+        "importPotential": 2,
+        "farmOpportunityQuanta": 0,
+        "netExpected": 2,
+        "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+      },
+      "crops": {
+        "updates": 1,
+        "day": 87,
+        "sourceTick": 189,
+        "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+        "planDigest": "98dc5c671efee78b79c29b8a70d8fb6d22a0b01ce8f060405a25cb0b64b3da8e",
+        "sourceCells": 509,
+        "representedCells": 509,
+        "weightedCells": 505.3857518462175,
+        "instances": 10214,
+        "types": {
+          "cereal": 4731,
+          "broadleaf": 5483
+        },
+        "batches": 148,
+        "rebuilt": 148,
+        "reused": 0,
+        "removed": 0,
+        "shared": 0,
+        "stable": 0,
+        "triangles": 1271486,
+        "rejected": {
+          "edge": 6693,
+          "boundary": 340,
+          "water": 10,
+          "route": 558,
+          "structure": 0
+        },
+        "routeSegments": 776,
+        "structures": 274,
+        "grammar": {
+          "cereal": {
+            "type": "cereal",
+            "stems": 3,
+            "leaves": 6,
+            "heads": 3,
+            "triangles": 132,
+            "form": "tillering cereal with culms, blades and grain heads"
+          },
+          "broadleaf": {
+            "type": "broadleaf",
+            "stems": 1,
+            "leaves": 11,
+            "heads": 0,
+            "triangles": 118,
+            "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+          }
+        },
+        "seconds": 0.08959999999997671,
+        "authority": "generic native food; morphology representatives only",
+        "foodCredit": 0,
+        "physicalCollision": false,
+        "temporalGrowth": true,
+        "lifecycleScope": "local operational crop owner; remote standing representatives unchanged"
+      },
+      "life": {
+        "site": "site:11300",
+        "day": 87,
+        "revision": 19,
+        "time": 24036,
+        "counts": {
+          "growing": 5,
+          "mature": 57,
+          "residue": 9,
+          "wet": 0
+        },
+        "balance": {
+          "stock": 21799,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 4713,
+          "lost": 0,
+          "residual": 0
+        },
+        "harvests": 14,
+        "established": 5,
+        "maturations": 0,
+        "losses": 0,
+        "available": 21799,
+        "policy": "generic daily productive-area rate integrated over dry developmental time; actual harvest starts finite residue interval and continuing admission establishes the next epoch; no calibrated species or physical seed stock",
+        "scope": "operational farm site; remote sites aggregate"
+      },
+      "projection": {
+        "day": 87,
+        "time": 24045,
+        "revision": 19,
+        "localCells": 71,
+        "visualLocal": 915,
+        "stageInstances": {
+          "growing": 19,
+          "mature": 773,
+          "residue": 123
+        },
+        "activeHarvests": 4,
+        "changedInstances": 70,
+        "changedBatches": 5,
+        "minimumGrowingDevelopment": 0.00020833333333333335,
+        "maximumGrowingDevelopment": 0.0054249547920434,
+        "available": 21799,
+        "standing": 21799,
+        "transferred": 4713,
+        "seconds": 0.00029999999998835846,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "errors": []
+    }
+  },
+  "at": "2026-12-31T16:57:43.271Z"
+}
