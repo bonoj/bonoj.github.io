@@ -1,0 +1,4307 @@
+{
+  "schema": 1,
+  "id": "LND01",
+  "source": "c8a0f37f7dde45eb236db7fd5832fcda8e0aa3bc",
+  "qualification": {
+    "initialNative": 52867701393,
+    "workflow": 52868101501,
+    "status": "passed",
+    "prior": "MCH08 portable native; actual frozen role/world browser; actual tree point shadows"
+  },
+  "native": {
+    "status": "passed",
+    "source": {
+      "size": 127,
+      "spacing": 4,
+      "extent": 504,
+      "terrain": "bilinear interpolation of frozen native grid; no superresolution",
+      "facilities": 271,
+      "buildings": 274,
+      "workshops": 33,
+      "routes": 9,
+      "plants": 3401,
+      "farms": 534
+    },
+    "legacy": {
+      "schema": 1,
+      "tick": 144,
+      "authority": "read-only world geometry spot audit; illustrative scenario only",
+      "rules": {
+        "width": 10.88,
+        "depth": 6.4,
+        "controlX": 3.0500000000000003,
+        "maxRelief": 0.55,
+        "maxWater": 0.06,
+        "routeClearance": 0.65,
+        "conservativePlantRadius": "0.65*h trees or .55 shrubs",
+        "noCanonicalMutation": true
+      },
+      "counts": {
+        "routeSamples": 2010,
+        "nearWorkshop": 674,
+        "actorSupport": 594,
+        "padCandidates": 1188,
+        "water": 342,
+        "relief": 702,
+        "bounds": 126,
+        "building": 13,
+        "plant": 1,
+        "cultivation": 0,
+        "extraction": 4,
+        "route": 0,
+        "admitted": 0
+      },
+      "world": {
+        "facilities": 271,
+        "shops": 33,
+        "routes": 9,
+        "plants": 3401,
+        "farmPlots": 534
+      },
+      "selected": null,
+      "alternatives": [],
+      "status": "blocked:no-compatible-clear-pad"
+    },
+    "stations": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594
+    },
+    "elapsedMs": 1702.3995630000002,
+    "hash": "7bb51826",
+    "repeatHash": "7bb51826",
+    "unchangedSource": "bf7d7bdfc45f26b8df1151091c44e3e0d9b4aec374ee841271c899f23e1ce84d",
+    "canonicalChanges": false,
+    "surveys": [
+      {
+        "profile": {
+          "id": "proxy",
+          "label": "Historical MCH06 proxy",
+          "mode": "crank",
+          "width": 10.88,
+          "depth": 6.4,
+          "controlX": 3.0500000000000003,
+          "anchorZ": 4.15,
+          "reliefLimit": 0.55,
+          "directLimit": 0.1,
+          "waterLimit": 0.06,
+          "actual": false
+        },
+        "counts": {
+          "candidates": 1188,
+          "direct": 0,
+          "studyEligible": 11,
+          "pareto": 10
+        },
+        "joint": {
+          "bounds": 126,
+          "water": 389,
+          "relief": 954,
+          "directPlane": 1188,
+          "building": 601,
+          "plant": 650,
+          "cultivation": 691,
+          "extraction": 1097,
+          "route": 307,
+          "accessBounds": 0,
+          "accessWater": 0,
+          "accessGrade": 0,
+          "accessOccupied": 0,
+          "stance": 0,
+          "servicePlane": 0
+        },
+        "sampleChange": {
+          "coarseToFine": 0,
+          "fineToRefined": 0,
+          "refinementAddsReason": 0,
+          "maximumReliefDelta": 0.004289009998466042,
+          "maximumWaterDelta": 0.0025783862484675124
+        },
+        "combinations": [
+          [
+            "cultivation+directPlane+extraction+plant+relief",
+            106
+          ],
+          [
+            "directPlane+extraction+plant+relief",
+            105
+          ],
+          [
+            "building+cultivation+directPlane+extraction+relief",
+            98
+          ],
+          [
+            "directPlane+plant+relief",
+            79
+          ],
+          [
+            "cultivation+directPlane+extraction+relief",
+            54
+          ],
+          [
+            "building+cultivation+directPlane+extraction+plant+relief",
+            45
+          ],
+          [
+            "building+cultivation+directPlane+extraction+water",
+            40
+          ],
+          [
+            "building+cultivation+directPlane+extraction+relief+route+water",
+            34
+          ],
+          [
+            "bounds+directPlane+extraction+relief",
+            31
+          ],
+          [
+            "building+cultivation+directPlane+extraction+relief+water",
+            30
+          ],
+          [
+            "building+directPlane+extraction+plant+relief+route",
+            30
+          ],
+          [
+            "building+cultivation+directPlane+extraction+relief+route",
+            28
+          ]
+        ],
+        "nomination": {
+          "id": "proxy:site:6951→site:14727:5:181/246:right",
+          "profile": "proxy",
+          "route": "site:6951→site:14727:5",
+          "cycle": 0.7357723577235772,
+          "side": 1,
+          "anchor": [
+            212,
+            15.903131192955701,
+            122.13443228260012
+          ],
+          "facility": {
+            "id": "site:11300:B6",
+            "site": "site:11300",
+            "role": "workshop",
+            "x": 222.35474840221977,
+            "z": 107.04467609372438,
+            "width": 3.1,
+            "depth": 3.7,
+            "angle": 0,
+            "distance": 15.900149004561719
+          },
+          "pad": {
+            "x": 207.85,
+            "z": 125.18443228260011,
+            "angle": 1.5707963267948966,
+            "width": 10.88,
+            "depth": 6.4
+          },
+          "coarse": {
+            "reasons": [
+              "relief",
+              "directPlane"
+            ],
+            "low": 15.649187836282255,
+            "high": 17.380609090963166,
+            "relief": 1.7314212546809102,
+            "water": 0.035410326406891304,
+            "level": 16.51489846362271,
+            "samples": 77,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "fine": {
+            "reasons": [
+              "relief",
+              "directPlane"
+            ],
+            "low": 15.649187836282255,
+            "high": 17.380609090963166,
+            "relief": 1.7314212546809102,
+            "water": 0.035410326406891304,
+            "level": 16.51489846362271,
+            "samples": 273,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "refined": {
+            "reasons": [
+              "relief",
+              "directPlane"
+            ],
+            "low": 15.649187836282255,
+            "high": 17.380609090963166,
+            "relief": 1.7314212546809102,
+            "water": 0.035410326406891304,
+            "level": 16.51489846362271,
+            "samples": 1025,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "access": null,
+          "reasons": [
+            "relief",
+            "directPlane"
+          ],
+          "hardReasons": [],
+          "feasible": false,
+          "studyEligible": true,
+          "trade": [
+            0.035410326406891304,
+            1.7314212546809102,
+            0,
+            0,
+            15.900149004561719
+          ]
+        },
+        "paretoIds": [
+          "proxy:site:6951→site:14727:5:181/246:right",
+          "proxy:site:6951→site:14727:5:180/246:right",
+          "proxy:site:6951→site:13713:7:71/231:right",
+          "proxy:site:6951→site:14727:5:71/246:right",
+          "proxy:site:6951→site:13713:7:70/231:right",
+          "proxy:site:6951→site:14727:5:70/246:right",
+          "proxy:site:6951→site:13713:7:69/231:right",
+          "proxy:site:6951→site:14727:5:69/246:right",
+          "proxy:site:6951→site:13713:7:68/231:right",
+          "proxy:site:6951→site:14727:5:68/246:right"
+        ],
+        "topIds": [
+          "proxy:site:6951→site:14727:5:181/246:right",
+          "proxy:site:6951→site:14727:5:180/246:right",
+          "proxy:site:1847→site:14727:4:298/363:right",
+          "proxy:site:6951→site:13713:7:71/231:right",
+          "proxy:site:6951→site:14727:5:71/246:right",
+          "proxy:site:6951→site:13713:7:70/231:right",
+          "proxy:site:6951→site:14727:5:70/246:right",
+          "proxy:site:6951→site:13713:7:69/231:right",
+          "proxy:site:6951→site:14727:5:69/246:right",
+          "proxy:site:6951→site:13713:7:68/231:right",
+          "proxy:site:6951→site:14727:5:68/246:right",
+          "proxy:site:6951→site:14727:5:52/246:right"
+        ]
+      },
+      {
+        "profile": {
+          "id": "reduction",
+          "label": "Reduction crank / actual envelope",
+          "mode": "crank",
+          "width": 10.88,
+          "depth": 6.4,
+          "controlX": 3.0300000000000002,
+          "anchorZ": 4.550000000000001,
+          "frontZ": 3.58,
+          "serviceZ": -3.58,
+          "reliefLimit": 0.55,
+          "directLimit": 0.1,
+          "waterLimit": 0.02,
+          "accessWaterLimit": 0.02,
+          "accessGradeLimit": 0.25,
+          "assembly": "0d7b6034",
+          "workface": "96f6b039",
+          "frontRouteLength": 5,
+          "serviceEnvelope": {
+            "width": 5.5,
+            "depth": 1.3
+          },
+          "actual": true
+        },
+        "counts": {
+          "candidates": 1188,
+          "direct": 0,
+          "studyEligible": 8,
+          "pareto": 8
+        },
+        "joint": {
+          "bounds": 67,
+          "water": 1124,
+          "relief": 951,
+          "directPlane": 1188,
+          "building": 593,
+          "plant": 653,
+          "cultivation": 689,
+          "extraction": 1095,
+          "route": 309,
+          "accessBounds": 122,
+          "accessWater": 1170,
+          "accessGrade": 1,
+          "accessOccupied": 1162,
+          "stance": 0,
+          "servicePlane": 1090
+        },
+        "sampleChange": {
+          "coarseToFine": 0,
+          "fineToRefined": 0,
+          "refinementAddsReason": 0,
+          "maximumReliefDelta": 0.004699430453374731,
+          "maximumWaterDelta": 0.0018153679422293623
+        },
+        "combinations": [
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+relief+servicePlane+water",
+            121
+          ],
+          [
+            "accessOccupied+accessWater+directPlane+extraction+plant+relief+servicePlane+water",
+            118
+          ],
+          [
+            "accessOccupied+accessWater+cultivation+directPlane+extraction+plant+relief+servicePlane+water",
+            116
+          ],
+          [
+            "accessOccupied+accessWater+directPlane+plant+relief+servicePlane+water",
+            66
+          ],
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+plant+relief+servicePlane+water",
+            65
+          ],
+          [
+            "accessOccupied+accessWater+cultivation+directPlane+extraction+relief+servicePlane+water",
+            54
+          ],
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+relief+route+servicePlane+water",
+            53
+          ],
+          [
+            "accessOccupied+accessWater+building+directPlane+extraction+plant+relief+route+servicePlane+water",
+            38
+          ],
+          [
+            "accessOccupied+accessWater+directPlane+extraction+plant+relief+route+servicePlane+water",
+            37
+          ],
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+servicePlane+water",
+            33
+          ],
+          [
+            "accessBounds+accessOccupied+accessWater+bounds+directPlane+extraction+relief+servicePlane",
+            31
+          ],
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+plant+relief+route+servicePlane+water",
+            31
+          ]
+        ],
+        "nomination": {
+          "id": "reduction:site:6951→site:14727:5:181/246:right",
+          "profile": "reduction",
+          "route": "site:6951→site:14727:5",
+          "cycle": 0.7357723577235772,
+          "side": 1,
+          "anchor": [
+            212,
+            15.903131192955701,
+            122.13443228260012
+          ],
+          "facility": {
+            "id": "site:11300:B6",
+            "site": "site:11300",
+            "role": "workshop",
+            "x": 222.35474840221977,
+            "z": 107.04467609372438,
+            "width": 3.1,
+            "depth": 3.7,
+            "angle": 0,
+            "distance": 15.900149004561719
+          },
+          "pad": {
+            "x": 207.45,
+            "z": 125.16443228260012,
+            "angle": 1.5707963267948966,
+            "width": 10.88,
+            "depth": 6.4
+          },
+          "coarse": {
+            "reasons": [
+              "water",
+              "relief",
+              "directPlane"
+            ],
+            "low": 15.659046390738713,
+            "high": 17.40135972423344,
+            "relief": 1.742313333494728,
+            "water": 0.035263921954518676,
+            "level": 16.530203057486077,
+            "samples": 77,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "fine": {
+            "reasons": [
+              "water",
+              "relief",
+              "directPlane"
+            ],
+            "low": 15.659046390738713,
+            "high": 17.40135972423344,
+            "relief": 1.742313333494728,
+            "water": 0.035263921954518676,
+            "level": 16.530203057486077,
+            "samples": 273,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "refined": {
+            "reasons": [
+              "water",
+              "relief",
+              "directPlane"
+            ],
+            "low": 15.659046390738713,
+            "high": 17.40135972423344,
+            "relief": 1.742313333494728,
+            "water": 0.035263921954518676,
+            "level": 16.530203057486077,
+            "samples": 1025,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "access": {
+            "side": 1,
+            "paths": [
+              [
+                [
+                  212,
+                  122.13443228260012
+                ],
+                [
+                  211.03,
+                  122.13443228260012
+                ]
+              ],
+              [
+                [
+                  211.03,
+                  124.63443228260012
+                ],
+                [
+                  211.03,
+                  122.13443228260012
+                ],
+                [
+                  211.03,
+                  119.63443228260012
+                ]
+              ],
+              [
+                [
+                  203.86999999999998,
+                  119.63443228260012
+                ],
+                [
+                  203.86999999999998,
+                  122.13443228260012
+                ],
+                [
+                  203.86999999999998,
+                  124.63443228260012
+                ]
+              ],
+              [
+                [
+                  211.03,
+                  122.13443228260012
+                ],
+                [
+                  211.03,
+                  118.98443228260011
+                ],
+                [
+                  203.86999999999998,
+                  118.98443228260011
+                ],
+                [
+                  203.86999999999998,
+                  122.13443228260012
+                ]
+              ]
+            ],
+            "length": 24.430000000000035,
+            "water": 0.035691000527693154,
+            "grade": 0.14663851957615012,
+            "hit": 0,
+            "samples": 111,
+            "serviceRelief": 0.8303726108054796,
+            "frontFoot": {
+              "root": [
+                211.03,
+                15.93991932587355,
+                122.13466013029657
+              ],
+              "error": 1.7763568394002505e-15,
+              "penetration": 0
+            },
+            "rearFoot": {
+              "root": [
+                203.86999999999998,
+                16.190017214482495,
+                122.1347285359694
+              ],
+              "error": 0,
+              "penetration": 0
+            },
+            "reasons": [
+              "accessWater",
+              "servicePlane"
+            ],
+            "other": [
+              "accessWater",
+              "accessOccupied",
+              "servicePlane"
+            ]
+          },
+          "reasons": [
+            "water",
+            "relief",
+            "directPlane",
+            "accessWater",
+            "servicePlane"
+          ],
+          "hardReasons": [],
+          "feasible": false,
+          "studyEligible": true,
+          "trade": [
+            0.035263921954518676,
+            1.742313333494728,
+            0.035691000527693154,
+            0.14663851957615012,
+            15.900149004561719
+          ]
+        },
+        "paretoIds": [
+          "reduction:site:6951→site:14727:5:181/246:right",
+          "reduction:site:1847→site:14727:4:298/363:right",
+          "reduction:site:6951→site:13713:7:71/231:right",
+          "reduction:site:6951→site:14727:5:71/246:right",
+          "reduction:site:6951→site:13713:7:70/231:right",
+          "reduction:site:6951→site:14727:5:70/246:right",
+          "reduction:site:6951→site:13713:7:69/231:right",
+          "reduction:site:6951→site:14727:5:69/246:right"
+        ],
+        "topIds": [
+          "reduction:site:6951→site:14727:5:181/246:right",
+          "reduction:site:1847→site:14727:4:298/363:right",
+          "reduction:site:6951→site:13713:7:71/231:right",
+          "reduction:site:6951→site:14727:5:71/246:right",
+          "reduction:site:6951→site:13713:7:70/231:right",
+          "reduction:site:6951→site:14727:5:70/246:right",
+          "reduction:site:6951→site:13713:7:69/231:right",
+          "reduction:site:6951→site:14727:5:69/246:right",
+          "reduction:site:1847→site:14727:4:297/363:right",
+          "reduction:site:6951→site:14727:5:182/246:right",
+          "reduction:site:1847→site:14727:4:299/363:right",
+          "reduction:site:6951→site:14727:5:180/246:right"
+        ]
+      },
+      {
+        "profile": {
+          "id": "compound",
+          "label": "Compound crank / actual envelope",
+          "mode": "compound-crank",
+          "width": 13.040000000000001,
+          "depth": 6.4,
+          "controlX": 4.110000000000001,
+          "anchorZ": 4.550000000000001,
+          "frontZ": 3.58,
+          "serviceZ": -3.58,
+          "reliefLimit": 0.55,
+          "directLimit": 0.1,
+          "waterLimit": 0.02,
+          "accessWaterLimit": 0.02,
+          "accessGradeLimit": 0.25,
+          "assembly": "45a3a1fa",
+          "workface": "b40ae149",
+          "frontRouteLength": 5,
+          "serviceEnvelope": {
+            "width": 5.5,
+            "depth": 1.3
+          },
+          "actual": true
+        },
+        "counts": {
+          "candidates": 1188,
+          "direct": 0,
+          "studyEligible": 3,
+          "pareto": 3
+        },
+        "joint": {
+          "bounds": 69,
+          "water": 1124,
+          "relief": 1012,
+          "directPlane": 1188,
+          "building": 629,
+          "plant": 698,
+          "cultivation": 733,
+          "extraction": 1102,
+          "route": 336,
+          "accessBounds": 122,
+          "accessWater": 1170,
+          "accessGrade": 1,
+          "accessOccupied": 1163,
+          "stance": 0,
+          "servicePlane": 1090
+        },
+        "sampleChange": {
+          "coarseToFine": 0,
+          "fineToRefined": 0,
+          "refinementAddsReason": 0,
+          "maximumReliefDelta": 0.004595587456600825,
+          "maximumWaterDelta": 0.001813143226613828
+        },
+        "combinations": [
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+relief+servicePlane+water",
+            128
+          ],
+          [
+            "accessOccupied+accessWater+cultivation+directPlane+extraction+plant+relief+servicePlane+water",
+            122
+          ],
+          [
+            "accessOccupied+accessWater+directPlane+extraction+plant+relief+servicePlane+water",
+            117
+          ],
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+plant+relief+servicePlane+water",
+            86
+          ],
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+relief+route+servicePlane+water",
+            67
+          ],
+          [
+            "accessOccupied+accessWater+directPlane+plant+relief+servicePlane+water",
+            62
+          ],
+          [
+            "accessOccupied+accessWater+building+directPlane+extraction+plant+relief+route+servicePlane+water",
+            58
+          ],
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+plant+relief+route+servicePlane+water",
+            42
+          ],
+          [
+            "accessBounds+accessOccupied+accessWater+bounds+directPlane+extraction+relief+servicePlane",
+            40
+          ],
+          [
+            "accessOccupied+accessWater+cultivation+directPlane+extraction+relief+servicePlane+water",
+            37
+          ],
+          [
+            "accessOccupied+accessWater+directPlane+extraction+plant+relief+route+servicePlane+water",
+            34
+          ],
+          [
+            "accessOccupied+accessWater+building+cultivation+directPlane+extraction+servicePlane+water",
+            33
+          ]
+        ],
+        "nomination": {
+          "id": "compound:site:6951→site:14727:5:70/246:right",
+          "profile": "compound",
+          "route": "site:6951→site:14727:5",
+          "cycle": 0.2845528455284553,
+          "side": 1,
+          "anchor": [
+            146.40079686740884,
+            13.060142146470607,
+            0
+          ],
+          "facility": {
+            "id": "site:6951:B137",
+            "site": "site:6951",
+            "role": "workshop",
+            "x": 136.28536391877654,
+            "z": -6.952100443539752,
+            "width": 3.1,
+            "depth": 3.7,
+            "angle": 0.1001886043458668,
+            "distance": 9.904363582013712
+          },
+          "pad": {
+            "x": 150.51079686740886,
+            "z": 4.550000000000002,
+            "angle": 3.141592653589793,
+            "width": 13.040000000000001,
+            "depth": 6.4
+          },
+          "coarse": {
+            "reasons": [
+              "water",
+              "relief",
+              "directPlane"
+            ],
+            "low": 12.833001203898867,
+            "high": 13.623016138807358,
+            "relief": 0.7900149349084913,
+            "water": 0.03735979923343511,
+            "level": 13.228008671353113,
+            "samples": 91,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "fine": {
+            "reasons": [
+              "water",
+              "relief",
+              "directPlane"
+            ],
+            "low": 12.833001203898867,
+            "high": 13.623016138807358,
+            "relief": 0.7900149349084913,
+            "water": 0.03735979923343511,
+            "level": 13.228008671353113,
+            "samples": 325,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "refined": {
+            "reasons": [
+              "water",
+              "relief",
+              "directPlane"
+            ],
+            "low": 12.833001203898867,
+            "high": 13.623016138807358,
+            "relief": 0.7900149349084913,
+            "water": 0.03735979923343511,
+            "level": 13.228008671353113,
+            "samples": 1225,
+            "collisions": {
+              "buildings": [],
+              "plant": [],
+              "cultivation": 0,
+              "extraction": 0,
+              "road": 0
+            }
+          },
+          "access": {
+            "side": 1,
+            "paths": [
+              [
+                [
+                  146.40079686740884,
+                  0
+                ],
+                [
+                  146.40079686740884,
+                  0.9700000000000011
+                ]
+              ],
+              [
+                [
+                  148.90079686740884,
+                  0.9700000000000015
+                ],
+                [
+                  146.40079686740884,
+                  0.9700000000000011
+                ],
+                [
+                  143.90079686740884,
+                  0.9700000000000006
+                ]
+              ],
+              [
+                [
+                  143.90079686740884,
+                  8.13
+                ],
+                [
+                  146.40079686740884,
+                  8.13
+                ],
+                [
+                  148.90079686740884,
+                  8.130000000000003
+                ]
+              ],
+              [
+                [
+                  146.40079686740884,
+                  0.9700000000000011
+                ],
+                [
+                  143.25079686740887,
+                  0.9700000000000006
+                ],
+                [
+                  143.25079686740887,
+                  8.13
+                ],
+                [
+                  146.40079686740884,
+                  8.13
+                ]
+              ]
+            ],
+            "length": 24.429999999999957,
+            "water": 0.03796354908822593,
+            "grade": 0.054470726239486934,
+            "hit": 0,
+            "samples": 109,
+            "serviceRelief": 0.32641697782875667,
+            "frontFoot": {
+              "root": [
+                146.40080592975772,
+                13.050939078893796,
+                0.9700000000000011
+              ],
+              "error": 0,
+              "penetration": 0
+            },
+            "rearFoot": {
+              "root": [
+                146.4008019314669,
+                12.95708294449948,
+                8.13
+              ],
+              "error": 0,
+              "penetration": 0
+            },
+            "reasons": [
+              "accessWater",
+              "servicePlane"
+            ],
+            "other": [
+              "accessWater",
+              "accessOccupied",
+              "servicePlane"
+            ]
+          },
+          "reasons": [
+            "water",
+            "relief",
+            "directPlane",
+            "accessWater",
+            "servicePlane"
+          ],
+          "hardReasons": [],
+          "feasible": false,
+          "studyEligible": true,
+          "trade": [
+            0.03735979923343511,
+            0.7900149349084913,
+            0.03796354908822593,
+            0.054470726239486934,
+            9.904363582013712
+          ]
+        },
+        "paretoIds": [
+          "compound:site:6951→site:14727:5:70/246:right",
+          "compound:site:6951→site:13713:7:69/231:right",
+          "compound:site:6951→site:14727:5:69/246:right"
+        ],
+        "topIds": [
+          "compound:site:6951→site:14727:5:70/246:right",
+          "compound:site:6951→site:13713:7:69/231:right",
+          "compound:site:6951→site:14727:5:69/246:right",
+          "compound:site:1847→site:14727:4:297/363:right",
+          "compound:site:6951→site:14727:5:182/246:right",
+          "compound:site:6951→site:14727:5:181/246:right",
+          "compound:site:1847→site:14727:4:299/363:right",
+          "compound:site:1847→site:14727:4:298/363:right",
+          "compound:site:6951→site:13713:7:74/231:right",
+          "compound:site:6951→site:14727:5:74/246:right",
+          "compound:site:6951→site:13713:7:73/231:right",
+          "compound:site:6951→site:14727:5:73/246:right"
+        ]
+      }
+    ],
+    "nomination": {
+      "id": "reduction:site:6951→site:14727:5:69/246:right",
+      "profile": "reduction",
+      "route": "site:6951→site:14727:5",
+      "cycle": 0.2804878048780488,
+      "side": 1,
+      "anchor": [
+        144.70964874552934,
+        12.969465792073986,
+        0
+      ],
+      "facility": {
+        "id": "site:6951:B137",
+        "site": "site:6951",
+        "role": "workshop",
+        "x": 136.28536391877654,
+        "z": -6.952100443539752,
+        "width": 3.1,
+        "depth": 3.7,
+        "angle": 0.1001886043458668,
+        "distance": 8.519691025579066
+      },
+      "pad": {
+        "x": 147.73964874552934,
+        "z": 4.550000000000001,
+        "angle": 3.141592653589793,
+        "width": 10.88,
+        "depth": 6.4
+      },
+      "coarse": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 12.7416331773992,
+        "high": 13.413631721493566,
+        "relief": 0.6719985440943663,
+        "water": 0.03749786942184678,
+        "level": 13.077632449446384,
+        "samples": 77,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "fine": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 12.7416331773992,
+        "high": 13.413631721493566,
+        "relief": 0.6719985440943663,
+        "water": 0.03749786942184678,
+        "level": 13.077632449446384,
+        "samples": 273,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "refined": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 12.7416331773992,
+        "high": 13.413631721493566,
+        "relief": 0.6719985440943663,
+        "water": 0.03749786942184678,
+        "level": 13.077632449446384,
+        "samples": 1025,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "access": {
+        "side": 1,
+        "paths": [
+          [
+            [
+              144.70964874552934,
+              0
+            ],
+            [
+              144.70964874552934,
+              0.9700000000000002
+            ]
+          ],
+          [
+            [
+              147.20964874552934,
+              0.9700000000000006
+            ],
+            [
+              144.70964874552934,
+              0.9700000000000002
+            ],
+            [
+              142.20964874552934,
+              0.9699999999999998
+            ]
+          ],
+          [
+            [
+              142.20964874552934,
+              8.129999999999999
+            ],
+            [
+              144.70964874552934,
+              8.13
+            ],
+            [
+              147.20964874552934,
+              8.13
+            ]
+          ],
+          [
+            [
+              144.70964874552934,
+              0.9700000000000002
+            ],
+            [
+              141.55964874552933,
+              0.9699999999999998
+            ],
+            [
+              141.55964874552933,
+              8.129999999999999
+            ],
+            [
+              144.70964874552934,
+              8.13
+            ]
+          ]
+        ],
+        "length": 24.430000000000014,
+        "water": 0.03809020481972248,
+        "grade": 0.05428835648441729,
+        "hit": 0,
+        "samples": 111,
+        "serviceRelief": 0.32596022797378943,
+        "frontFoot": {
+          "root": [
+            144.7096684914538,
+            12.96010689565127,
+            0.9700000000000002
+          ],
+          "error": 0,
+          "penetration": 0
+        },
+        "rearFoot": {
+          "root": [
+            144.70965983428616,
+            12.86527361946194,
+            8.13
+          ],
+          "error": 0,
+          "penetration": 0
+        },
+        "reasons": [
+          "accessWater",
+          "servicePlane"
+        ],
+        "other": [
+          "accessWater",
+          "servicePlane"
+        ]
+      },
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane",
+        "accessWater",
+        "servicePlane"
+      ],
+      "hardReasons": [],
+      "feasible": false,
+      "studyEligible": true,
+      "trade": [
+        0.03749786942184678,
+        0.6719985440943663,
+        0.03809020481972248,
+        0.05428835648441729,
+        8.519691025579066
+      ]
+    },
+    "waterFirst": {
+      "id": "reduction:site:6951→site:14727:5:181/246:right",
+      "profile": "reduction",
+      "route": "site:6951→site:14727:5",
+      "cycle": 0.7357723577235772,
+      "side": 1,
+      "anchor": [
+        212,
+        15.903131192955701,
+        122.13443228260012
+      ],
+      "facility": {
+        "id": "site:11300:B6",
+        "site": "site:11300",
+        "role": "workshop",
+        "x": 222.35474840221977,
+        "z": 107.04467609372438,
+        "width": 3.1,
+        "depth": 3.7,
+        "angle": 0,
+        "distance": 15.900149004561719
+      },
+      "pad": {
+        "x": 207.45,
+        "z": 125.16443228260012,
+        "angle": 1.5707963267948966,
+        "width": 10.88,
+        "depth": 6.4
+      },
+      "coarse": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 15.659046390738713,
+        "high": 17.40135972423344,
+        "relief": 1.742313333494728,
+        "water": 0.035263921954518676,
+        "level": 16.530203057486077,
+        "samples": 77,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "fine": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 15.659046390738713,
+        "high": 17.40135972423344,
+        "relief": 1.742313333494728,
+        "water": 0.035263921954518676,
+        "level": 16.530203057486077,
+        "samples": 273,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "refined": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 15.659046390738713,
+        "high": 17.40135972423344,
+        "relief": 1.742313333494728,
+        "water": 0.035263921954518676,
+        "level": 16.530203057486077,
+        "samples": 1025,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "access": {
+        "side": 1,
+        "paths": [
+          [
+            [
+              212,
+              122.13443228260012
+            ],
+            [
+              211.03,
+              122.13443228260012
+            ]
+          ],
+          [
+            [
+              211.03,
+              124.63443228260012
+            ],
+            [
+              211.03,
+              122.13443228260012
+            ],
+            [
+              211.03,
+              119.63443228260012
+            ]
+          ],
+          [
+            [
+              203.86999999999998,
+              119.63443228260012
+            ],
+            [
+              203.86999999999998,
+              122.13443228260012
+            ],
+            [
+              203.86999999999998,
+              124.63443228260012
+            ]
+          ],
+          [
+            [
+              211.03,
+              122.13443228260012
+            ],
+            [
+              211.03,
+              118.98443228260011
+            ],
+            [
+              203.86999999999998,
+              118.98443228260011
+            ],
+            [
+              203.86999999999998,
+              122.13443228260012
+            ]
+          ]
+        ],
+        "length": 24.430000000000035,
+        "water": 0.035691000527693154,
+        "grade": 0.14663851957615012,
+        "hit": 0,
+        "samples": 111,
+        "serviceRelief": 0.8303726108054796,
+        "frontFoot": {
+          "root": [
+            211.03,
+            15.93991932587355,
+            122.13466013029657
+          ],
+          "error": 1.7763568394002505e-15,
+          "penetration": 0
+        },
+        "rearFoot": {
+          "root": [
+            203.86999999999998,
+            16.190017214482495,
+            122.1347285359694
+          ],
+          "error": 0,
+          "penetration": 0
+        },
+        "reasons": [
+          "accessWater",
+          "servicePlane"
+        ],
+        "other": [
+          "accessWater",
+          "accessOccupied",
+          "servicePlane"
+        ]
+      },
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane",
+        "accessWater",
+        "servicePlane"
+      ],
+      "hardReasons": [],
+      "feasible": false,
+      "studyEligible": true,
+      "trade": [
+        0.035263921954518676,
+        1.742313333494728,
+        0.035691000527693154,
+        0.14663851957615012,
+        15.900149004561719
+      ]
+    },
+    "selectionPolicy": "support study: fewer hard/total reasons then relief, service relief, access grade, distance, water; not admission or universal utility. Water-first alternative retained.",
+    "patch": {
+      "schema": 1,
+      "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+      "tick": 144,
+      "sourceGrid": {
+        "size": 127,
+        "spacing": 4,
+        "half": 252,
+        "i0": 96,
+        "i1": 104,
+        "j0": 61,
+        "j1": 68
+      },
+      "worldBounds": {
+        "x0": 132,
+        "x1": 164,
+        "z0": -8,
+        "z1": 20
+      },
+      "candidateId": "reduction:site:6951→site:14727:5:69/246:right",
+      "facilityId": "site:6951:B137",
+      "routeId": "site:6951→site:14727:5",
+      "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+      "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+      "id": "ccafdae7"
+    }
+  },
+  "browser": {
+    "status": "passed",
+    "live": false,
+    "url": "http://127.0.0.1:33011/jit/arbitraria-land/",
+    "workerHash": "e5cc6b05",
+    "workerMs": 1331.6000000000058,
+    "source": {
+      "size": 127,
+      "spacing": 4,
+      "extent": 504,
+      "terrain": "bilinear interpolation of frozen native grid; no superresolution",
+      "facilities": 271,
+      "buildings": 274,
+      "workshops": 33,
+      "routes": 9,
+      "plants": 3401,
+      "farms": 534
+    },
+    "legacy": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "profiles": [
+      {
+        "id": "proxy",
+        "counts": {
+          "candidates": 1188,
+          "direct": 0,
+          "studyEligible": 11,
+          "pareto": 10
+        },
+        "joint": {
+          "bounds": 126,
+          "water": 389,
+          "relief": 954,
+          "directPlane": 1188,
+          "building": 601,
+          "plant": 650,
+          "cultivation": 691,
+          "extraction": 1097,
+          "route": 307,
+          "accessBounds": 0,
+          "accessWater": 0,
+          "accessGrade": 0,
+          "accessOccupied": 0,
+          "stance": 0,
+          "servicePlane": 0
+        },
+        "sampleChange": {
+          "coarseToFine": 0,
+          "fineToRefined": 0,
+          "refinementAddsReason": 0,
+          "maximumReliefDelta": 0.004289009998466042,
+          "maximumWaterDelta": 0.0025783862484675124
+        },
+        "nomination": "proxy:site:6951→site:14727:5:181/246:right"
+      },
+      {
+        "id": "reduction",
+        "counts": {
+          "candidates": 1188,
+          "direct": 0,
+          "studyEligible": 8,
+          "pareto": 8
+        },
+        "joint": {
+          "bounds": 67,
+          "water": 1124,
+          "relief": 951,
+          "directPlane": 1188,
+          "building": 593,
+          "plant": 653,
+          "cultivation": 689,
+          "extraction": 1095,
+          "route": 309,
+          "accessBounds": 122,
+          "accessWater": 1170,
+          "accessGrade": 1,
+          "accessOccupied": 1162,
+          "stance": 0,
+          "servicePlane": 1090
+        },
+        "sampleChange": {
+          "coarseToFine": 0,
+          "fineToRefined": 0,
+          "refinementAddsReason": 0,
+          "maximumReliefDelta": 0.004699430453374731,
+          "maximumWaterDelta": 0.0018153679422293623
+        },
+        "nomination": "reduction:site:6951→site:14727:5:181/246:right"
+      },
+      {
+        "id": "compound",
+        "counts": {
+          "candidates": 1188,
+          "direct": 0,
+          "studyEligible": 3,
+          "pareto": 3
+        },
+        "joint": {
+          "bounds": 69,
+          "water": 1124,
+          "relief": 1012,
+          "directPlane": 1188,
+          "building": 629,
+          "plant": 698,
+          "cultivation": 733,
+          "extraction": 1102,
+          "route": 336,
+          "accessBounds": 122,
+          "accessWater": 1170,
+          "accessGrade": 1,
+          "accessOccupied": 1163,
+          "stance": 0,
+          "servicePlane": 1090
+        },
+        "sampleChange": {
+          "coarseToFine": 0,
+          "fineToRefined": 0,
+          "refinementAddsReason": 0,
+          "maximumReliefDelta": 0.004595587456600825,
+          "maximumWaterDelta": 0.001813143226613828
+        },
+        "nomination": "compound:site:6951→site:14727:5:70/246:right"
+      }
+    ],
+    "nomination": "reduction:site:6951→site:14727:5:69/246:right",
+    "waterFirst": "reduction:site:6951→site:14727:5:181/246:right",
+    "selected": {
+      "id": "reduction:site:6951→site:14727:5:69/246:right",
+      "profile": "reduction",
+      "facility": {
+        "id": "site:6951:B137",
+        "site": "site:6951",
+        "role": "workshop",
+        "x": 136.28536391877654,
+        "z": -6.952100443539752,
+        "width": 3.1,
+        "depth": 3.7,
+        "angle": 0.1001886043458668,
+        "distance": 8.519691025579066
+      },
+      "pad": {
+        "x": 147.73964874552934,
+        "z": 4.550000000000001,
+        "angle": 3.141592653589793,
+        "width": 10.88,
+        "depth": 6.4
+      },
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane",
+        "accessWater",
+        "servicePlane"
+      ],
+      "trade": [
+        0.03749786942184678,
+        0.6719985440943663,
+        0.03809020481972248,
+        0.05428835648441729,
+        8.519691025579066
+      ],
+      "coarse": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 12.7416331773992,
+        "high": 13.413631721493566,
+        "relief": 0.6719985440943663,
+        "water": 0.03749786942184678,
+        "level": 13.077632449446384,
+        "samples": 77,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "fine": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 12.7416331773992,
+        "high": 13.413631721493566,
+        "relief": 0.6719985440943663,
+        "water": 0.03749786942184678,
+        "level": 13.077632449446384,
+        "samples": 273,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "refined": {
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane"
+        ],
+        "low": 12.7416331773992,
+        "high": 13.413631721493566,
+        "relief": 0.6719985440943663,
+        "water": 0.03749786942184678,
+        "level": 13.077632449446384,
+        "samples": 1025,
+        "collisions": {
+          "buildings": [],
+          "plant": [],
+          "cultivation": 0,
+          "extraction": 0,
+          "road": 0
+        }
+      },
+      "access": {
+        "side": 1,
+        "paths": [
+          [
+            [
+              144.70964874552934,
+              0
+            ],
+            [
+              144.70964874552934,
+              0.9700000000000002
+            ]
+          ],
+          [
+            [
+              147.20964874552934,
+              0.9700000000000006
+            ],
+            [
+              144.70964874552934,
+              0.9700000000000002
+            ],
+            [
+              142.20964874552934,
+              0.9699999999999998
+            ]
+          ],
+          [
+            [
+              142.20964874552934,
+              8.129999999999999
+            ],
+            [
+              144.70964874552934,
+              8.13
+            ],
+            [
+              147.20964874552934,
+              8.13
+            ]
+          ],
+          [
+            [
+              144.70964874552934,
+              0.9700000000000002
+            ],
+            [
+              141.55964874552933,
+              0.9699999999999998
+            ],
+            [
+              141.55964874552933,
+              8.129999999999999
+            ],
+            [
+              144.70964874552934,
+              8.13
+            ]
+          ]
+        ],
+        "length": 24.430000000000014,
+        "water": 0.03809020481972248,
+        "grade": 0.05428835648441729,
+        "hit": 0,
+        "samples": 111,
+        "serviceRelief": 0.32596022797378943,
+        "frontFoot": {
+          "root": [
+            144.7096684914538,
+            12.96010689565127,
+            0.9700000000000002
+          ],
+          "error": 0,
+          "penetration": 0
+        },
+        "rearFoot": {
+          "root": [
+            144.70965983428616,
+            12.86527361946194,
+            8.13
+          ],
+          "error": 0,
+          "penetration": 0
+        },
+        "reasons": [
+          "accessWater",
+          "servicePlane"
+        ],
+        "other": [
+          "accessWater",
+          "servicePlane"
+        ]
+      },
+      "feasible": false,
+      "studyEligible": true
+    },
+    "overlay": {
+      "candidate": "reduction:site:6951→site:14727:5:69/246:right",
+      "corners": [
+        [
+          153.17964874552933,
+          7.750000000000002
+        ],
+        [
+          142.29964874552934,
+          7.75
+        ],
+        [
+          142.29964874552934,
+          1.3499999999999996
+        ],
+        [
+          153.17964874552933,
+          1.3500000000000014
+        ]
+      ],
+      "referenceLevel": 13.513631721493566,
+      "groundRelief": 0.6719985440943663,
+      "paths": 4,
+      "patch": {
+        "schema": 1,
+        "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+        "tick": 144,
+        "sourceGrid": {
+          "size": 127,
+          "spacing": 4,
+          "half": 252,
+          "i0": 96,
+          "i1": 104,
+          "j0": 61,
+          "j1": 68
+        },
+        "worldBounds": {
+          "x0": 132,
+          "x1": 164,
+          "z0": -8,
+          "z1": 20
+        },
+        "candidateId": "reduction:site:6951→site:14727:5:69/246:right",
+        "facilityId": "site:6951:B137",
+        "routeId": "site:6951→site:14727:5",
+        "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+        "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+        "id": "ccafdae7"
+      },
+      "referenceIsSupport": false,
+      "objects": 14,
+      "visible": true
+    },
+    "world": {
+      "terrain": {
+        "vertices": 16129,
+        "triangles": 31752,
+        "waterTriangles": 9032,
+        "sourceSpacing": 4,
+        "waterDisplayThreshold": 0.1
+      },
+      "plant": 3225,
+      "cultivation": 534,
+      "extraction": 1758,
+      "buildingEnvelopes": 274,
+      "facilities": 271,
+      "routes": 9,
+      "actualPlantCount": 3401,
+      "farms": 534
+    },
+    "regional": {
+      "render": {
+        "calls": 480,
+        "triangles": 280346,
+        "shadow": {
+          "active": false,
+          "reason": "manual",
+          "refresh": false,
+          "lastMap": {
+            "generation": 3,
+            "draws": {
+              "site:14727:B1": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B1": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B1": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B1": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B1": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B2": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B2": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B2": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B2": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B2": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B6": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B6": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B6": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B6": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B6": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B7": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B7": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B7": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B7": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B7": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B8": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B8": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B8": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B8": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B8": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B11": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B11": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B11": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B11": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B11": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B12": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B12": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B12": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B12": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B13": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B13": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B13": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B14": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B16": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B16": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B16": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B16": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B17": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B17": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B17": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B17": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B18": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B18": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B18": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B19": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B19": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B21": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B21": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B21": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B21": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B22": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B22": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B23": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B24": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B24": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B24": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B26": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B26": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B26": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B26": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B27": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B27": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B27": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B27": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B28": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B28": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B28": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B28": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B28": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B29": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B29": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B29": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B29": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B29": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B31": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B31": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B31": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B31": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B31": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B32": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B32": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B32": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B32": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B32": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B33": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B33": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B33": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B33": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B34": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B34": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B34": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B36": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B36": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B36": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B37": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B37": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B37": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B38": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B38": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B38": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B38": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B39": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B39": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B39": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B39": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B41": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B41": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B41": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B41": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B41": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B42": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B42": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B42": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B42": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B42": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B43": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B43": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B43": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B44": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B44": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B44": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B46": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B46": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B47": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B47": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B48": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B48": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B48": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B48": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B48": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B49": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B49": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B49": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B49": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B1": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B51": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B51": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B51": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B52": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B52": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B4": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B53": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B53": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B54": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B54": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B6": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B7": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B56": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B56": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B56": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B57": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B57": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B58": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B59": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B61": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B1": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B2": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B63": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B66": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B66": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B18": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B67": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B68": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B8": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B69": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B9": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B71": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B71": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B74": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B76": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B76": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B76": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B77": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B18": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B79": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B19": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B81": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B21": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B82": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B22": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B83": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B23": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B86": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B86": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B38": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B88": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B89": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B91": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B91": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B43": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B31": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B92": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B93": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B94": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B96": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B96": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B96": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B36": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B97": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B37": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B98": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B98": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B98": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B38": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B99": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B99": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B99": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B101": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B101": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B102": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B103": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B103": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B103": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B104": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:1847:B104": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B56": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B106": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B46": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B107": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B47": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B108": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B48": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B109": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B111": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B111": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B63": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:13713:B51": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B112": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B112": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B64": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B113": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B66": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B116": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B116": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B116": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B117": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B118": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B119": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B71": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B121": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B121": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B121": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B122": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B122": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B123": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B124": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B124": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B76": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B126": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B126": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B127": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B127": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B128": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B129": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B81": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B131": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B131": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:12777:B132": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B133": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B134": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B136": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:9603:B136": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B137": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:14727:B138": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B138": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B139": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B141": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:11300:B93": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "site:6951:B144": {
+                "draws": 1,
+                "triangles": 12
+              },
+              "": {
+                "draws": 10,
+                "triangles": 117810
+              }
+            },
+            "submissionMs": 5.69999999999709,
+            "radius": 365.3679570989719,
+            "texel": 0.35680464560446473,
+            "mapSize": 2048
+          },
+          "submissionMs": 118.70000000001164
+        }
+      },
+      "world": {
+        "terrain": {
+          "vertices": 16129,
+          "triangles": 31752,
+          "waterTriangles": 9032,
+          "sourceSpacing": 4,
+          "waterDisplayThreshold": 0.1
+        },
+        "plant": 3225,
+        "cultivation": 534,
+        "extraction": 1758,
+        "buildingEnvelopes": 274,
+        "facilities": 271,
+        "routes": 9,
+        "actualPlantCount": 3401,
+        "farms": 534
+      }
+    },
+    "render": {
+      "calls": 162,
+      "triangles": 278338,
+      "shadow": {
+        "active": true,
+        "reason": "active",
+        "refresh": false,
+        "radius": 365.3679570989719,
+        "texel": 0.35680464560446473,
+        "generation": 1,
+        "mapSize": 2048,
+        "centre": [
+          0.27500152587890625,
+          10.914534568786621,
+          0
+        ],
+        "architecture": "native-object-only",
+        "comparison": "stock-PCFSoft",
+        "lastMap": {
+          "generation": 1,
+          "draws": {
+            "site:14727:B1": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B1": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B1": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B1": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B1": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B2": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B2": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B2": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B2": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B2": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B6": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B6": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B6": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B6": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B6": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B7": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B7": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B7": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B7": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B7": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B8": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B8": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B8": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B8": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B8": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B11": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B11": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B11": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B11": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B11": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B12": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B12": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B12": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B12": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B13": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B13": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B13": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B14": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B16": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B16": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B16": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B16": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B17": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B17": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B17": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B17": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B18": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B18": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B18": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B19": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B19": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B21": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B21": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B21": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B21": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B22": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B22": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B23": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B24": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B24": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B24": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B26": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B26": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B26": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B26": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B27": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B27": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B27": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B27": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B28": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B28": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B28": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B28": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B28": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B29": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B29": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B29": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B29": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B29": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B31": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B31": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B31": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B31": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B31": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B32": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B32": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B32": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B32": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B32": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B33": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B33": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B33": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B33": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B34": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B34": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B34": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B36": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B36": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B36": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B37": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B37": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B37": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B38": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B38": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B38": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B38": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B39": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B39": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B39": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B39": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B41": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B41": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B41": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B41": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B41": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B42": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B42": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B42": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B42": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B42": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B43": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B43": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B43": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B44": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B44": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B44": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B46": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B46": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B47": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B47": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B48": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B48": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B48": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B48": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B48": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B49": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B49": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B49": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B49": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B1": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B51": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B51": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B51": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B52": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B52": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B4": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B53": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B53": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B54": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B54": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B6": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B7": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B56": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B56": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B56": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B57": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B57": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B58": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B59": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B61": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B1": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B2": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B63": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B66": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B66": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B18": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B67": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B68": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B8": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B69": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B9": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B71": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B71": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B74": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B76": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B76": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B76": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B77": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B18": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B79": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B19": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B81": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B21": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B82": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B22": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B83": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B23": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B86": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B86": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B38": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B88": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B89": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B91": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B91": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B43": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B31": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B92": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B93": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B94": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B96": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B96": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B96": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B36": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B97": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B37": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B98": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B98": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B98": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B38": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B99": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B99": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B99": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B101": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B101": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B102": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B103": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B103": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B103": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B104": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:1847:B104": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B56": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B106": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B46": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B107": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B47": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B108": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B48": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B109": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B111": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B111": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B63": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:13713:B51": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B112": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B112": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B64": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B113": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B66": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B116": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B116": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B116": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B117": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B118": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B119": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B71": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B121": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B121": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B121": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B122": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B122": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B123": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B124": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B124": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B76": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B126": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B126": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B127": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B127": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B128": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B129": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B81": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B131": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B131": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:12777:B132": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B133": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B134": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B136": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:9603:B136": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B137": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:14727:B138": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B138": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B139": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B141": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:11300:B93": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "site:6951:B144": {
+              "draws": 1,
+              "triangles": 12
+            },
+            "": {
+              "draws": 10,
+              "triangles": 117810
+            }
+          },
+          "submissionMs": 174.6999999999971,
+          "radius": 365.3679570989719,
+          "texel": 0.35680464560446473,
+          "mapSize": 2048
+        },
+        "submissionMs": 4.900000000008731
+      }
+    },
+    "baselineHidden": true,
+    "restored": true,
+    "canvas": {
+      "width": 430,
+      "height": 407,
+      "colorBins": 301
+    },
+    "canonicalChanges": false
+  },
+  "crossRuntime": {
+    "reportHashNative": "7bb51826",
+    "reportHashBrowser": "e5cc6b05",
+    "reason": "floating-point full-report hash differs across runtimes; within-runtime exact replay, cross-runtime profile counts/joint, chosen stable IDs and selected native metric values exact",
+    "selectedMetrics": {
+      "low": 0,
+      "high": 0,
+      "relief": 0,
+      "water": 0,
+      "level": 0
+    },
+    "patchExact": true
+  },
+  "portable": {
+    "status": "passed",
+    "files": 24,
+    "copied": 19,
+    "isolated": true
+  },
+  "world": {
+    "status": "passed",
+    "worldAudit": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "unchanged": true,
+    "base": {
+      "count": 271,
+      "roles": {
+        "home": 166,
+        "warehouse": 28,
+        "market": 44,
+        "workshop": 33
+      },
+      "farms": 534,
+      "routes": 9,
+      "vegetation": {
+        "plantCount": 3401,
+        "vertices": 1768746,
+        "triangles": 589582,
+        "woodVertices": 1178442,
+        "crownVertices": 590304,
+        "segments": 785628,
+        "fnv32": "6a1f93c4"
+      },
+      "terrain": {
+        "vertices": 15625,
+        "triangles": 30752,
+        "waterVertices": 30666,
+        "fnv32": "091cf16a"
+      },
+      "profile": "world",
+      "paid": 10966,
+      "history": 144,
+      "ambient": true,
+      "volume": true
+    },
+    "actualRoleContext": {
+      "role": "artisan",
+      "authority": "render-specimen",
+      "route": "site:1847→site:12777:2",
+      "available": true,
+      "facility": {
+        "id": "site:1847:B28",
+        "role": "workshop",
+        "site": "site:1847",
+        "distance": 2.483722195222813,
+        "size": [
+          3.1,
+          3.7
+        ]
+      },
+      "parkCycle": 0.057755775577557754,
+      "position": [
+        20,
+        6.753126512269228,
+        -177.28119144656253
+      ],
+      "clearance": 2.483722195222813,
+      "context": "compatible visible facility",
+      "endpoints": [
+        "site:1847",
+        "site:12777"
+      ]
+    }
+  },
+  "treeShadow": {
+    "status": "observed",
+    "geometry": {
+      "plantCount": 3401,
+      "vertices": 1768746,
+      "triangles": 589582,
+      "woodVertices": 1178442,
+      "crownVertices": 590304,
+      "segments": 785628,
+      "fnv32": "6a1f93c4"
+    },
+    "pairs": [
+      {
+        "which": "amber",
+        "groundOnly": {
+          "dark": 5577,
+          "bright": 0,
+          "mean": 0.24167744020685342,
+          "max": 30
+        },
+        "visibleGround": {
+          "dark": 8261,
+          "bright": 0,
+          "mean": 0.39623464770523803,
+          "max": 40.333333333333336
+        }
+      },
+      {
+        "which": "cyan",
+        "groundOnly": {
+          "dark": 226,
+          "bright": 0,
+          "mean": 0.010610141492494266,
+          "max": 7.666666666666667
+        },
+        "visibleGround": {
+          "dark": 4018,
+          "bright": 0,
+          "mean": 0.1798696401637566,
+          "max": 29.333333333333332
+        }
+      }
+    ]
+  },
+  "visualInspection": "Internal actual source analytical local support candidate, full region and lower-water alternative; triangulated terrain and footprint envelopes, tentative plane above grade; no new world installation. Original detailed actual A007 gate remains primary.",
+  "publication": {
+    "candidate": "e19c3b25d79247bb4e06a7e09f1eab4f215139f5",
+    "files": {
+      "survey.mjs": "987d71c02c3fbeb3d46d4369af9488564a8f99a6",
+      "source.mjs": "3601ff2f19a7c1166e70b30841910a90e9f7fb96",
+      "survey-worker.mjs": "584cdcaf7e3a7a3f8bcad29a044b24e3913a3825",
+      "main.mjs": "48e90580d545aaa69a9347708c6f05c7efafd4d6",
+      "index.html": "46b1f286458aef9cd914acf2c7721ac7a7d41993",
+      "README.md": "dfafb8f9692e42bc2880ffaeb0271319f2d5ff26",
+      "survey-receipt.json": "1f1e3b8e24b3b1aff905dcc152ba422222980d99",
+      "release.json": "30444ee5ce49da53d754baf53c1ee54a9b33f33f"
+    },
+    "donors": {
+      "jit/arbitraria-visual/FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
+      "jit/arbitraria-visual/regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+      "jit/arbitraria-visual/growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+      "jit/arbitraria-visual/civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+      "jit/arbitraria-visual/portable/v2/manifest.json": "581da5ed396270eb6a5d1a823ea3df182fbaebd0",
+      "jit/arbitraria-machinery/portable/v1/manifest.json": "23812be193c005864d439e7a494bf4e838ecdb65",
+      "jit/arbitraria-machinery/world-admission.mjs": "8e3982284f97f246bb3d4522ee530ae1d08359db",
+      "jit/arbitraria-machinery/world-audit.json": "53adf82915c774600b7ccb49a518f9bfbe8e378c",
+      "jit/arbitraria-machinery/release.json": "f9a8b4dee1140fbc0753f1a0b829ab6a8feafdc6",
+      "jit/arbitraria-visual/regional-view.mjs": "08551c74bb9762df38dda0783dfa3a46e7027669",
+      "jit/arbitraria/occupation-frames.json": "e43ce5cd8ada37e353fde63271fa9304d5995ec6",
+      "jit/arbitraria/environment-frames.json": "b5a665a2096a7c6b21823863568283e2cd7bc335",
+      "jit/arbitraria/metabolism-data.json": "81b57d3c89c6a07bfe97ddaa8d6be52bc62e42f0",
+      "jit/arbitraria/terrain.mjs": "fdcd0163cc34afb3305dcfc8d34bb948014df760",
+      "jit/arbitraria/hydrology.mjs": "a952fd492b689c0ca722f9cc11d51bc4615256e9",
+      "jit/arbitraria-visual/portable/v1/manifest.json": "b8446eebe117e5efbbb75415697d10acf1143fd7",
+      "jit/arbitraria-visual/portable/v1/README.md": "60b1363fee4563b07aee0c2f4fd86dd897d36ac2",
+      "jit/arbitraria-visual/portable/v1/index.html": "36dbfc79b41b6d94677090eaaaeca3042ec70abd",
+      "jit/arbitraria-visual/portable/v1/index.mjs": "4bd52cfd02418536e4e712a4b21e2311cb12ec33",
+      "jit/arbitraria-visual/portable/v1/visual-ambient.mjs": "78f04e959d7195f93a4514eba6671fcc637106be",
+      "jit/arbitraria-visual/portable/v1/visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
+      "jit/arbitraria-visual/portable/v1/visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
+      "jit/arbitraria-visual/portable/v1/visual-emitters.mjs": "06f99bee2096a778e6f6459f87b64ee63939f9ce",
+      "jit/arbitraria-visual/portable/v1/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+      "jit/arbitraria-visual/portable/v1/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+      "jit/arbitraria-visual/portable/v1/visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
+      "jit/arbitraria-visual/portable/v1/visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853",
+      "jit/arbitraria-visual/portable/v1/visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+      "jit/arbitraria-visual/portable/v1/visual-spatial.mjs": "3bd8722e13ed7e105636f12453dacb39149015af",
+      "jit/arbitraria-visual/portable/v1/visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
+      "jit/arbitraria-visual/portable/v1/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
+      "jit/arbitraria-visual/portable/v1/visual-volume.mjs": "2bfac10ba9dde92ebb24a127f4b2875c5e98f5c2",
+      "jit/arbitraria-visual/portable/v1/witness.mjs": "4b99bde0dc6e85a0320edb7e2ea4dce7b24b3bb2",
+      "jit/arbitraria-visual/portable/v2/README.md": "9008af1d229144e47a8ea8ca0db833774b09d3fa",
+      "jit/arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+      "jit/arbitraria-visual/portable/v2/index.html": "cf788dce8032e71a4a3c4d0625821355df240d91",
+      "jit/arbitraria-visual/portable/v2/index.mjs": "1997b2c9fe7aa9171a5d8ce10d9733aba59901c9",
+      "jit/arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+      "jit/arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+      "jit/arbitraria-visual/portable/v2/visual-ambient.mjs": "04d0b7a6102cf0c7f176099f0e8d1a11f55eb3e2",
+      "jit/arbitraria-visual/portable/v2/visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
+      "jit/arbitraria-visual/portable/v2/visual-cohort.mjs": "cc3c056ec5beef340d97202ec6b5c888ac94ba61",
+      "jit/arbitraria-visual/portable/v2/visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
+      "jit/arbitraria-visual/portable/v2/visual-emitters.mjs": "39ada4f33729560b61fb4277f941b354b3e6fe9f",
+      "jit/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+      "jit/arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+      "jit/arbitraria-visual/portable/v2/visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
+      "jit/arbitraria-visual/portable/v2/visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853",
+      "jit/arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+      "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+      "jit/arbitraria-visual/portable/v2/visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+      "jit/arbitraria-visual/portable/v2/visual-spatial.mjs": "3bd8722e13ed7e105636f12453dacb39149015af",
+      "jit/arbitraria-visual/portable/v2/visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
+      "jit/arbitraria-visual/portable/v2/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
+      "jit/arbitraria-visual/portable/v2/visual-volume.mjs": "d7b8fea7d445adb5d885bbe2d5c7934b7f0a3849",
+      "jit/arbitraria-visual/portable/v2/witness.mjs": "98bb50d02dc70cde3b14a2e238f19f96d6a99ee3",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/mechanism.mjs": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/linkage.mjs": "110fce01c984d2039da432013c031da7c8d43f0d",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/power.mjs": "ce7b417ebf9aa569703192be194dac2cc60613c9",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/process.mjs": "4c13f36e218f3eddae02ae096beaf7e0474eec7f",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/condition.mjs": "b9541e9c6b869667bfc9babb01a73c78cd34ebac",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/chain.mjs": "3af7265473fc7a568dc413f33e3ab4b90fe9915c",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/operator.mjs": "c54c7e23732b2ed3e586391903e7c8706637a0e7",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/projection.mjs": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/linkage-view.mjs": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/process-view.mjs": "e16a5104921e3f04ce2d64f7f34a9f70ba494c12",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/chain-view.mjs": "4f2afaa80ba425fe03e518b735b00516642f1972",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/operator-view.mjs": "b977490b711d5662b34248d27ca60bbabf85182d",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+      "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+      "jit/arbitraria-machinery/portable/v1/index.mjs": "9971de3f49a3fe40af785293397ccbd78f96c365",
+      "jit/arbitraria-machinery/portable/v1/projection.mjs": "4f3257e7cdf07b5c71d09bdb2ea0d1e5393d2de8",
+      "jit/arbitraria-machinery/portable/v1/host.mjs": "2b18de496b43d906ab88d14815e6b167b663d7d6",
+      "jit/arbitraria-machinery/portable/v1/README.md": "b0e6b6a708e3c6efaefd529d692260b69b3201b6",
+      "jit/arbitraria-visual/stratum-pack.mjs": "dfddb76da34ef9e684487804cfeee99d2b3b5871",
+      "jit/arbitraria-visual/family-grammar.mjs": "64b97d88a951249363d50f19d208dcb3cbbef76d",
+      "jit/arbitraria-visual/component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
+      "jit/arbitraria-visual/component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
+      "jit/arbitraria-visual/baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0"
+    },
+    "status": "awaiting live"
+  },
+  "privateCompute": 0,
+  "canonicalChanges": false
+}
