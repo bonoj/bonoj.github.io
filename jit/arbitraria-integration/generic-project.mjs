@@ -35,6 +35,7 @@ export function verifyGeneral(s){
   req(new Set(bill.map(b=>b.part)).size===bill.length&&Number.isSafeInteger(o.lastInterval),'bill identity');
   for(const b of bill){const a=alloc.filter(a=>a.part===b.part);req(sum(a.map(x=>x.quantity))===b.quantity,'part allocation '+b.part);req(a.every(x=>x.material===b.material&&x.phase===b.phase),'part type');const paid=sum(a.filter(x=>x.custody==='installed').map(x=>x.quantity));req(paid===(paidStages.includes(b.phase)?b.quantity:0),'unpaid geometry '+b.part);}
   for(const a of alloc){const p=s.products.find(x=>x.id===a.product);req(p&&p.kind===a.material&&p.parent===a.origin&&p.custody===o.source&&pos(a.quantity),'origin or source mismatch');req(['reserved','transit','site','installed','released'].includes(a.custody),'allocation custody');}
+  const unpaid=alloc.filter(a=>a.custody!=='installed');const expected=o.stage==='reserved'?'reserved':o.stage==='in-transit'?'transit':o.stage==='cancelled'?'released':'site';req(unpaid.every(a=>a.custody===expected),'unpaid custody phase mismatch');
   if(o.stage==='commissioned')req(alloc.every(a=>a.custody==='installed')&&o.commissioned===o.lastInterval,'commission before payment');
   if(o.stage==='cancelled')req(alloc.every(a=>a.custody==='released'),'cancellation lost product');
   if(o.delivery)req(o.delivery.path[o.delivery.index]===o.delivery.cell,'delivery position');
@@ -51,7 +52,7 @@ export function generalCommand(s,cmd,host,work){
  }
  const o=all.find(x=>x.id===cmd.order);req(o&&o.stage!=='cancelled'&&o.stage!=='commissioned','inactive order');const p=host.plan(o.plan,s);req(p&&p.authorized&&host.check(p,s,cmd.kind),'site not authorized');req(s.interval>o.lastInterval,'one stage per interval');
  if(cmd.kind==='general-cancel'){req(o.stage==='reserved','cannot release dispatched or installed materials');work(s,1);for(const a of o.allocations)a.custody='released';o.stage='cancelled';o.lastInterval=s.interval;o.history.push({phase:o.stage,interval:s.interval,paid:0});verifyGeneral(s);return {order:cp(o)};}
- if(cmd.kind==='general-dispatch'){req(o.stage==='reserved','dispatch out of order');const path=host.route(p,s);req(Array.isArray(path)&&path.length>=2&&path.every((j,i)=>!i||host.edge(path[i-1],j,s)),'no authorized delivery path');work(s,1);o.delivery={path,index:0,cell:path[0],status:'in-transit',arrivedInterval:null};for(const a of o.allocations)a.custody='transit';o.stage='in-transit';o.lastInterval=s.interval;o.history.push({phase:o.stage,interval:s.interval,paid:0});verifyGeneral(s);return {order:cp(o)};}
+ if(cmd.kind==='general-dispatch'){req(o.stage==='reserved','dispatch out of order');const path=host.route(p,s);req(Array.isArray(path)&&path.length>=2&&path.every((j,i)=>!i||host.edge(path[i-1],j,s)),'no authorized delivery path');const capacity=host.capacity(p,s);req(capacity&&Object.entries(o.bill.totals).every(([kind,n])=>Number.isFinite(capacity[kind])&&capacity[kind]>=n),'delivery typed capacity');work(s,host.carryWork??1);o.delivery={path,capacity,index:0,cell:path[0],status:'in-transit',arrivedInterval:null};for(const a of o.allocations)a.custody='transit';o.stage='in-transit';o.lastInterval=s.interval;o.history.push({phase:o.stage,interval:s.interval,paid:0});verifyGeneral(s);return {order:cp(o)};}
  if(cmd.kind==='general-prepare'){
   req(o.stage==='arrived','prepare before delivery');const prep=host.prepare(p,s);req(prep&&prep.eligible&&prep.work>=0,'earthwork not authorized');const units=workUnits(prep.work);work(s,units);const receipt=host.commitPreparation(p,prep,s);req(receipt,'preparation failed');o.stage='prepared';o.lastInterval=s.interval;o.preparation=receipt;o.history.push({phase:o.stage,interval:s.interval,paid:0,crew:units,earthwork:receipt});verifyGeneral(s);return {order:cp(o)};
  }
@@ -64,7 +65,7 @@ export function generalCommand(s,cmd,host,work){
 export function advanceGeneral(s,host,work,available=()=>true){
  const moves=[];for(const o of orders(s).filter(o=>o.stage==='in-transit')){
  const p=host.plan(o.plan,s),d=o.delivery,start=d.cell;let edges=0,reason=null;
- if(!available(1)){reason='no crew';}else{work(s,1);for(let n=0;n<(host.edgesPerInterval??2)&&d.index<d.path.length-1;n++){const next=d.path[d.index+1];if(!host.edge(d.cell,next,s)){reason='closed delivery edge';break;}d.cell=next;d.index++;edges++;}
+ const crew=host.carryWork??1;if(!available(crew)){reason='no crew';}else{work(s,crew);for(let n=0;n<(host.edgesPerInterval??2)&&d.index<d.path.length-1;n++){const next=d.path[d.index+1];if(!host.edge(d.cell,next,s)){reason='closed delivery edge';break;}d.cell=next;d.index++;edges++;}
  if(d.index===d.path.length-1){d.status='arrived';d.arrivedInterval=s.interval;o.stage='arrived';o.lastInterval=s.interval;for(const a of o.allocations)a.custody='site';o.history.push({phase:'arrived',interval:s.interval,paid:0});}}
  moves.push({order:o.id,from:start,to:d.cell,edges,reason,stage:o.stage});}
  verifyGeneral(s);return moves;
