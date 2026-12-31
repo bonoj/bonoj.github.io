@@ -55,11 +55,11 @@ export function createCultivationField({size:n,spacing:s,samples=12}){
  }
  return {bytes,side,span,offset:half+s/2,spacing:s,update,inspect:()=>receipt,components:()=>components.map(g=>({...g,cells:g.cells.slice(),parents:g.parents.slice()})),sample:(x,z)=>dist((x+half)/s,(z+half)/s)*s,decode};
 }
-export function installCultivationSoil(THREE,material,field,texture){
+export function installCultivationSoil(THREE,material,field,texture,depletion){
  const prior=material.onBeforeCompile,key=material.customProgramCacheKey.bind(material);
  material.onBeforeCompile=shader=>{
   prior?.(shader);
-  shader.uniforms.cultivationAtlas={value:texture};shader.uniforms.cultivationDomain={value:new THREE.Vector2(field.offset,field.span)};shader.uniforms.cultivationSpacing={value:field.spacing};
+  shader.uniforms.cultivationAtlas={value:texture};shader.uniforms.depletionAtlas={value:depletion};shader.uniforms.cultivationDomain={value:new THREE.Vector2(field.offset,field.span)};shader.uniforms.cultivationSpacing={value:field.spacing};
   const hasEnv=shader.vertexShader.includes('attribute vec3 terrainEnv');
   shader.vertexShader=shader.vertexShader.replace('#include <common>',`#include <common>
   ${hasEnv?'':'attribute vec3 terrainEnv;'}
@@ -68,7 +68,7 @@ export function installCultivationSoil(THREE,material,field,texture){
   vCultivationXZ=position.xz; vCultivationWet=terrainEnv.z;
   `);
   shader.fragmentShader=shader.fragmentShader.replace('#include <common>',`#include <common>
-  uniform sampler2D cultivationAtlas; uniform vec2 cultivationDomain; uniform float cultivationSpacing;
+  uniform sampler2D cultivationAtlas; uniform sampler2D depletionAtlas; uniform vec2 cultivationDomain; uniform float cultivationSpacing;
   varying vec2 vCultivationXZ; varying float vCultivationWet;
   float agrHash(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
   float agrNoise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(agrHash(i),agrHash(i+vec2(1.,0.)),f.x),mix(agrHash(i+vec2(0.,1.)),agrHash(i+vec2(1.)),f.x),f.y);}
@@ -80,9 +80,22 @@ export function installCultivationSoil(THREE,material,field,texture){
   float agrBroad=agrNoise(vCultivationXZ*.29+31.7),agrLocal=agrNoise(vCultivationXZ*1.7-14.2);
   float agrDetail=mix(agrLocal,.5,smoothstep(.05,.65,length(fwidth(vCultivationXZ))));
   float agrDamp=smoothstep(.01,.32,max(0.,vCultivationWet));
-  vec3 agrSoil=mix(vec3(.32,.205,.115),vec3(.166,.103,.053),agrDamp*.75)*(1.+.23*(agrBroad-.5)+.12*(agrDetail-.5));
+  vec2 depletionState=texture2D(depletionAtlas,agrUV).rg;
+  diffuseColor.rgb*=mix(vec3(1.),vec3(.84,.78,.71),depletionState.r*.55);diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*vec3(1.08,.98,.87),depletionState.g*.28);
+  vec3 agrSoil=mix(vec3(.235,.138,.073),vec3(.125,.075,.038),agrDamp*.75)*(1.+.23*(agrBroad-.5)+.12*(agrDetail-.5));
   diffuseColor.rgb=mix(diffuseColor.rgb,agrSoil,agrMask);
   #include <alphamap_fragment>`);
  };
- material.customProgramCacheKey=()=>key()+'|agr01-soil';material.needsUpdate=true;
+ material.customProgramCacheKey=()=>key()+'|agr01-soil-depletion';material.needsUpdate=true;
+}
+
+// Existing dated extraction is a material observation, not excavated terrain or cultivation.
+// Smooth interpolated provenance tint only; all ledger quantity calculations stay exact.
+export function createDepletionField(size,events,initial){
+ const bytes=new Uint8Array(size*size*4);let last=null,receipt={cells:0,amount:0,active:0,upload:false};
+ function update(tick){if(last===tick)return {...receipt,upload:false};last=tick;const amounts=new Map(),active=new Set();let total=0;
+  for(const [t,cell,site,amount] of events){if(t>tick)break;amounts.set(cell,(amounts.get(cell)??0)+amount);total+=amount;if(t===tick)active.add(cell);}
+  bytes.fill(0);for(const [cell,amount] of amounts){if(!Number.isInteger(cell)||cell<0||cell>=size*size)throw Error('invalid extraction cell');bytes[cell*4]=Number.isFinite(initial.get(cell))?Math.round(255*Math.min(1,amount/Math.max(1,initial.get(cell)))):0;bytes[cell*4+1]=active.has(cell)?255:0;bytes[cell*4+3]=255;}
+  return receipt={cells:amounts.size,amount:total,active:active.size,upload:true};
+ }return {bytes,update};
 }
