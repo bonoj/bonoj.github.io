@@ -3,21 +3,15 @@
   "track": "arbitraria-land",
   "sequence": 1,
   "milestone": "LND02",
-  "status": "qualified-await-live",
+  "status": "ready",
   "question": "Under identical actual sampled land geometry, can reversible finite support proposals relax relief and preserve access without flattening terrain or declaring an unknown substrate safe?",
   "comparator": "Use exact LND01 support-study reduction candidate 69/246:right near site:6951:B137; compare direct grade, proposed piers/deck, stepped support and nearby compound alternative. Dryer reduction at 181/246:right is distinct relief/water comparator. Explicitly compare natural ground vs support surface, footing/contact/load/support limits, actual rear access/service envelope, wetness and component/work bill. Unknown substrate and wet support can reject even geometrically level deck. No terrain change or canonical install.",
-  "next": "Execute LND02 in PROGRAM.md. Recover pinned A007 and LND01 receipt, support patch ccafdae7 world x132..164/z-8..20 native indices 96..104,61..68. Selected reduction 10.88×6.4, relief .672m, max water .03750m, actual approach grade 5.43%, max approach water .03809m/service relief .326m, no hard occupation collision but five blocked dimensions. Nearby compound 13.04×6.4 candidate 70/246:right relief .790m and same workshop; dryer reduction 181/246:right relief1.742m. Build explicit support proposal solver: natural ground separately sampled, finite footings/levels/deck/stepped terrace, contact and access geometry; no inferred bearing strength, use declared illustrative substrate/load/contact limits, unknown/missing/wet negatives. At-grade failed baseline, compare a bounded dry/adequate independent control or actual derived scenario only if clearly qualified; no flattening, no machinery/stock until admission, no canal/earthwork till LND03. Record finite support parts/material/work bill (not paid yet), clearance and stance, real actual patch unchanged. Preserve LND01 witness, actual A007 and pinned visual/machinery donors. Native/browser qualification and scoped public exact-live. No private compute/adoption.",
+  "next": "Execute LND02 in PROGRAM.md. Recover pinned A007 and LND01 receipt, support patch ccafdae7 world x132..164/z-8..20 native indices 96..104,61..68. Selected reduction 10.88×6.4, relief .672m, max water .03750m, actual approach grade 5.43%, max approach water .03809m/service relief .326m, no hard occupation collision but five blocked dimensions. Nearby compound 13.04×6.4 candidate 70/246:right relief .790m and same workshop; dryer reduction 181/246:right relief1.742m. Build explicit support proposal solver: natural ground separately sampled, finite footings/levels/deck/stepped terrace, contact and access geometry; no inferred bearing strength, use declared illustrative substrate/load/contact limits, unknown/missing/wet negatives. At-grade failed baseline, compare a bounded dry/adequate independent control or actual derived scenario only if clearly qualified; no flattening, no machinery/stock until admission, no canal/earthwork till LND03. Record finite support parts/material/work bill (not paid yet), clearance and stance, real actual patch unchanged. Preserve LND01 witness, actual A007 and pinned visual/machinery donors. Native/browser qualification and scoped public exact-live. No private compute/adoption. Reuse the corrected actual-world host (world-host.mjs exact generated ACT06 donor plus seam), no duplicate terrain/trees/buildings/lighting. Numerical exclusion circles are not render stand-ins. For future derived patches extend the existing source/host seam under actual original FNV regression.",
   "program": "PROGRAM.md",
   "donors": "DONORS.json",
   "chronicle": "CHRONICLE.md",
   "evidence": "evidence/LND01.json",
-  "inFlight": {
-    "id": "LND01-HOST",
-    "source": "f1af820628dc00dd96e8dbeaf71215771977a46d",
-    "candidate": "7c5a76d898dc5ea2704859b4657a87433e4bd6b7",
-    "qualification": 52870261214,
-    "why": "human reported diagonal bands and green octagons; restore actual world renderer"
-  },
+  "inFlight": null,
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-land/",
@@ -39,12 +33,20 @@
   "last": {
     "id": "LND01",
     "source": "c8a0f37f7dde45eb236db7fd5832fcda8e0aa3bc",
-    "live": "e19c3b25d79247bb4e06a7e09f1eab4f215139f5",
+    "live": "7c5a76d898dc5ea2704859b4657a87433e4bd6b7",
     "initialNative": 52867701393,
     "workflow": 52868101501,
     "publisher": 52868635779,
     "observer": 52868654502,
-    "evidence": "evidence/LND01.json"
+    "evidence": "evidence/LND01.json",
+    "priorSurveyLive": "e19c3b25d79247bb4e06a7e09f1eab4f215139f5",
+    "correction": {
+      "id": "LND01-HOST",
+      "source": "f1af820628dc00dd96e8dbeaf71215771977a46d",
+      "qualification": 52870261214,
+      "publisher": 52870795092,
+      "observer": 52870822973
+    }
   },
   "study": {
     "policy": "support study: fewer hard/total reasons then relief, service relief, access grade, distance, water; not admission or universal utility. Water-first alternative retained.",
@@ -682,6 +684,14 @@
   "humanVisualObservationLND01": {
     "date": "2026-12-30",
     "observed": "Is there a reason you're not using the arbitraria world machinery? Are you reauthoring? I am seeing artifacts... diagonal lines. That shouldn't be happening. Additionally, there are green octagons everywhere. What are they? Is there a reason we are departing from the visual baseline actual world?",
-    "status": "initial analytical visualization rejected; corrected actual host qualified pending live and human review"
+    "status": "initial analytical visualization rejected; corrected native host independently live verified, human visual review pending"
+  },
+  "visualHost": {
+    "source": "world-host.mjs",
+    "donorBlob": "08551c74bb9762df38dda0783dfa3a46e7027669",
+    "generatedBlob": "5430702ee6f058d853ff0a5012b919787472c33b",
+    "nativeTerrainFNV": "091cf16a",
+    "nativeVegetationFNV": "6a1f93c4",
+    "rule": "existing native world renderer plus nonphysical overlays; no reauthoring"
   }
 }
