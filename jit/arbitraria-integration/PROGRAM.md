@@ -53,3 +53,6 @@ One coherent regional world timeline, honest need, actual land choice/preparatio
 ## Integrated world development and targeted qualification (2026-12-31)
 
 Human accepted L07 and directs all future advancement to occur in the actual integrated world, not isolated development projects. See [CULTIVATION.md](CULTIVATION.md) for the detailed AGR01–06 program and ongoing qualification policy. Every increment identifies changed contracts, tests directly affected native and browser behavior in the integrated entry, persists evidence and uses existing scoped public relay. Broad regressions only for foundational/shared contract changes, observed cross-system issues or meaningful release/adoption gates; do not retest unrelated complete systems each build. Preserve prior accepted evidence without falsely claiming reruns. No automatic private adoption or compute.
+
+
+L08 corrective lighting track: see [SHADOW-CADENCE.md](SHADOW-CADENCE.md). Resume AGR02 after qualification.

@@ -215,3 +215,8 @@ Human confirmed integrated-world-only development and impacted-system qualificat
 ## 2026-12-31T13:59:54.492Z — AGR01 human accepted; shadow cadence reviewed
 
 Human: “Excellent. Before we continue, what's the draw frequency on shadows?” AGR01 accepted; next AGR02 unless shadow cadence is reopened. Source inspection: regional prepare key [continuous solar minute, tick, size]; viewport keys add snapped anchor, tier extent and regional generation. commitActors invalidates both on every new world presentation. Thus per rendered active daylight frame normally one regional 4096² plus one or transiently two viewport maps; no fixed shadow rate cap. At pause cached static region, viewport invalidates when fit/anchor keys change. This is a performance hypothesis, not measured Android FPS. Possible later separation of static and moving casters with independent error-controlled sun refresh, no silent change to accepted lighting. No runtime changes.
+
+
+## 2026-12-31T14:07:40.434Z — L08 split shadow cadence authorized
+
+[Plan](SHADOW-CADENCE.md) persisted before execution. Separate native static/moving caster maps and projected-displacement refresh, continuous radiating sun, actual integrated settlement only. AGR02 held. Scoped qualification; no private compute or canonical adoption.
