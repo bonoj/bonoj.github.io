@@ -19,17 +19,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22.23.5'
-      - run: node jit/arbitraria-land/tests/survey-native.mjs
-      - run: node jit/arbitraria-land/tests/host-native.mjs
-      - run: node jit/arbitraria-land/tests/support-native.mjs
+      - run: node jit/arbitraria-land/tests/local-host-native.mjs
       - run: node jit/arbitraria-land/tests/earth-native.mjs
-      - run: node jit/arbitraria-land/tests/earth-pareto.mjs
-      - run: node jit/arbitraria-land/tests/earth-host-native.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0 pngjs@7.0.0
+      - run: node jit/arbitraria-land/tests/local-surface-native.mjs
       - run: npx playwright install --with-deps chromium
-      - run: node jit/arbitraria-land/tests/survey-browser.mjs
-      - run: node jit/arbitraria-land/tests/support-browser.mjs
       - run: node jit/arbitraria-land/tests/earth-browser.mjs
+      - run: node jit/arbitraria-land/tests/local-comparator.mjs
       - run: node jit/arbitraria-machinery/tests/world-admission-browser.mjs
       - run: node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
       - uses: actions/upload-artifact@v4
