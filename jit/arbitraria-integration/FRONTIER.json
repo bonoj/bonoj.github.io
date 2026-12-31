@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 20,
-  "milestone": "AGR05-situated-cultivator-work",
+  "sequence": 21,
+  "milestone": "AGR05B-workforce-and-seed-routing",
   "status": "ready",
-  "question": "Can actual released labor and qualified crop workfaces execute planting/tending/harvest with physical tools, explicit seed/soil constraints and finite productive capacity, rather than automatic establishment policy?",
+  "question": "Can real released available workers move from their actual last workface into productive farm work, with exclusive custody/permission and no teleportation, and can seed move only by qualified custody?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Execute AGR05 as revised in CULTIVATION.md on temporal-main-v16/host-v15 and crop cycle v2, preserving AGR04B matched reserve outcome. Assign actual admitted workers (including genuinely released slots where reachable and needed) through native route/work orders, no double booking or actor teleport. Replace automatic re-establishment with explicit admitted finite sow/seed/work path as qualified; tie ACT6 rig and portable tool/workface machinery to actual crop events; only change soil where local conserved disturbance exists. Address food output through real productive capacity/constraints, not fabricated yield or unearned imports. Native replay/once-only crop and seed custody, workers/permission/reach/time, actual continuous browser observation of crop and other ordinary work. No shadow work, no isolated project/private compute. AGR06 ecology/fallow/generalized disturbance next.",
+  "next": "Execute AGR05B within the same integrated world. Recover each genuinely released worker's final authoritative work/route endpoint from actual industry/build history. Admit only still-available slots with explicit permission, tools and finite safe transition from that exact endpoint to farm navigation; maintain one actor ID, no teleportation or simultaneous reservation; capacity test against retained AGR05A comparator. Qualification: native restore across release, re-admission and relocation, disjoint farm/industry/procurement duties, population loss/blocked paths, continuous browser projection from original workface into real crop work. If expansion needs seed, retain parcel-local custody until a legitimate propagation or transfer policy supplies an actual finite seed entitlement via native custody and route; no unsupported seed mass or free productivity. AGR05C if needed for seed routing before AGR06. Preserve actual decline, no forced prosperity; no shadow tuning, private compute, isolated demos or broad unrelated retest.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -127,192 +127,36 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v3.html?v=b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72"
   },
   "last": {
-    "id": "AGR04B-cyclic-production-and-reserve-planning",
+    "id": "AGR05A-situated-cultivation-and-tools",
     "status": "complete",
-    "at": "2026-12-31T16:57:43.271Z",
-    "source": "af3e80cbc446ceb98875eeae85068aaef633fed0",
-    "nativeRun": 53002073544,
-    "browserRun": 53002511000,
-    "published": "a42184c49cc82ce024e8d3ce455e995308d491f6",
-    "evidence": "evidence/AGR04B-cyclic-production-and-reserve-planning.json",
+    "at": "2026-12-31T17:17:41.795Z",
+    "source": "7abc0133d196c57c84126b4fb26d74f438eddede",
+    "nativeSource": "ea5e06f00267107566e22c7f1a8b66b7fb9d066a",
+    "nativeRun": 53005587211,
+    "browserRun": 53006141476,
+    "published": "b5a2c00baa0de02a700ff715d33d25e4efe1990d",
+    "evidence": "evidence/AGR05A-situated-cultivators.json",
     "live": {
-      "publisher": 53003625738,
-      "publisherSource": "34aabfb3ced7f23e6cd9f460cdc24d618c7f4288",
-      "failedPublisher": 53003345246,
-      "failedAttempts": 2,
-      "fix": "wait for exact uploaded Pages artifact metadata via read-only Actions API before deploy; no runtime or artifact changes",
-      "waitProof": [
-        "2026-12-31T16:55:35.9768000Z \u001b[36;1m    echo \"Exact Pages artifact metadata visible on attempt $attempt\"\u001b[0m",
-        "2026-12-31T16:55:36.6658015Z Exact Pages artifact metadata visible on attempt 1",
-        "2026-12-31T16:55:36.9907961Z Found 1 artifact(s)",
-        "2026-12-31T16:55:57.6473739Z ROOT PUBLIC RELEASE VERIFIED f39cda62551ad4b7fbef2f9e630cb002d0152d4b"
-      ],
-      "observer": 53003371607,
+      "publisher": 53006667173,
+      "observer": 53006694746,
       "bytes": {
-        "commit": "a42184c49cc82ce024e8d3ce455e995308d491f6",
+        "commit": "b5a2c00baa0de02a700ff715d33d25e4efe1990d",
         "count": 14,
-        "attempt": 9
+        "attempt": 1
       },
       "boot": {
         "day": 87,
-        "time": 24016,
+        "time": 24000,
+        "activeTools": 7,
         "choice": "off",
-        "reserveWorkers": [
-          "site:11300:slot:014",
-          "site:11300:slot:004"
-        ],
-        "reserveIntent": {
-          "schema": 1,
-          "enabled": true,
-          "targetDays": 3,
-          "openingFood": 52,
-          "population": 27,
-          "baselinePlannedQuanta": 26336,
-          "chosenPlannedQuanta": 26336,
-          "forecastGap": 2.6640000000000015,
-          "workers": [
-            "site:11300:slot:014",
-            "site:11300:slot:004"
-          ],
-          "externalWorkers": [],
-          "routes": [
-            {
-              "id": "site:11300|site:13713",
-              "src": "site:13713",
-              "dst": "site:11300",
-              "quantity": 1,
-              "capacity": 1,
-              "distance": 88.20551214119074,
-              "observedStock": 41,
-              "projectedProduction": 21,
-              "donorReserve": 42
-            },
-            {
-              "id": "site:11300|site:12777",
-              "src": "site:12777",
-              "dst": "site:11300",
-              "quantity": 1,
-              "capacity": 1,
-              "distance": 192.35293233350941,
-              "observedStock": 79,
-              "projectedProduction": 42,
-              "donorReserve": 80
-            }
-          ],
-          "importPotential": 2,
-          "farmOpportunityQuanta": 0,
-          "netExpected": 2,
-          "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
-        },
-        "crops": {
-          "updates": 1,
-          "day": 87,
-          "sourceTick": 189,
-          "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
-          "planDigest": "98dc5c671efee78b79c29b8a70d8fb6d22a0b01ce8f060405a25cb0b64b3da8e",
-          "sourceCells": 509,
-          "representedCells": 509,
-          "weightedCells": 505.3857518462175,
-          "instances": 10214,
-          "types": {
-            "cereal": 4731,
-            "broadleaf": 5483
-          },
-          "batches": 148,
-          "rebuilt": 148,
-          "reused": 0,
-          "removed": 0,
-          "shared": 0,
-          "stable": 0,
-          "triangles": 1271486,
-          "rejected": {
-            "edge": 6693,
-            "boundary": 340,
-            "water": 10,
-            "route": 558,
-            "structure": 0
-          },
-          "routeSegments": 776,
-          "structures": 274,
-          "grammar": {
-            "cereal": {
-              "type": "cereal",
-              "stems": 3,
-              "leaves": 6,
-              "heads": 3,
-              "triangles": 132,
-              "form": "tillering cereal with culms, blades and grain heads"
-            },
-            "broadleaf": {
-              "type": "broadleaf",
-              "stems": 1,
-              "leaves": 11,
-              "heads": 0,
-              "triangles": 118,
-              "form": "cupped broadleaf rosette with petioles and emergent central leaves"
-            }
-          },
-          "seconds": 0.08959999999997671,
-          "authority": "generic native food; morphology representatives only",
-          "foodCredit": 0,
-          "physicalCollision": false,
-          "temporalGrowth": true,
-          "lifecycleScope": "local operational crop owner; remote standing representatives unchanged"
-        },
-        "life": {
-          "site": "site:11300",
-          "day": 87,
-          "revision": 19,
-          "time": 24036,
-          "counts": {
-            "growing": 5,
-            "mature": 57,
-            "residue": 9,
-            "wet": 0
-          },
-          "balance": {
-            "stock": 21799,
-            "initial": 26512,
-            "grown": 0,
-            "harvested": 4713,
-            "lost": 0,
-            "residual": 0
-          },
-          "harvests": 14,
-          "established": 5,
-          "maturations": 0,
-          "losses": 0,
-          "available": 21799,
-          "policy": "generic daily productive-area rate integrated over dry developmental time; actual harvest starts finite residue interval and continuing admission establishes the next epoch; no calibrated species or physical seed stock",
-          "scope": "operational farm site; remote sites aggregate"
-        },
-        "projection": {
-          "day": 87,
-          "time": 24045,
-          "revision": 19,
-          "localCells": 71,
-          "visualLocal": 915,
-          "stageInstances": {
-            "growing": 19,
-            "mature": 773,
-            "residue": 123
-          },
-          "activeHarvests": 4,
-          "changedInstances": 70,
-          "changedBatches": 5,
-          "minimumGrowingDevelopment": 0.00020833333333333335,
-          "maximumGrowingDevelopment": 0.0054249547920434,
-          "available": 21799,
-          "standing": 21799,
-          "transferred": 4713,
-          "seconds": 0.00029999999998835846,
-          "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
-        },
+        "seedIssued": 15,
+        "seedUsed": 0,
+        "residual": 0,
         "errors": []
       }
     },
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-cycles.html?v=a42184c49cc82ce024e8d3ce455e995308d491f6",
-    "knownIssue": "Actual reserve trade limited to two units/day; day103 population26 vs22 control and reserves zero. No forced self-sufficiency; ongoing local farm throughput, physical sow/tend and workforce admission are next."
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-cultivators.html?v=b5a2c00baa0de02a700ff715d33d25e4efe1990d",
+    "knownIssue": "Day99 population 23, reserve zero at low-production day; 12 released slots not yet cultivated workforce. No seed transfer/propagation or calibrated seed mass; care recorded without unearned productivity."
   },
   "priorConstruction": {
     "id": "L04",
@@ -983,7 +827,7 @@
     "map": "L07 AGR01 native map modes; L08 split remains historical comparator",
     "humanDecision": "Sentinel_e323af445844819186b7bf72d4ef861e"
   },
-  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-cycles.html?v=a42184c49cc82ce024e8d3ce455e995308d491f6",
+  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-cultivators.html?v=b5a2c00baa0de02a700ff715d33d25e4efe1990d",
   "priorShadowChoice": {
     "id": "CHOICE01-optional-shadow-renderers",
     "status": "complete",
@@ -1315,6 +1159,194 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-lifecycle.html?v=4c40c46c685754b41ff68843ad8160f20d002c02",
     "knownIssue": "Native food reserve falls to zero on day91; reserved slots 026/027 no longer admitted; actual world pauses at the authority boundary. Conservative cycle capacity model not calibrated to daily productivity."
   },
-  "cultivationSubstage": "AGR04B-complete",
-  "deferredVisualPlan": "VISUAL-REVISIT.md"
+  "cultivationSubstage": "AGR05A complete; AGR05B ready",
+  "deferredVisualPlan": "VISUAL-REVISIT.md",
+  "priorCropCycle": {
+    "id": "AGR04B-cyclic-production-and-reserve-planning",
+    "status": "complete",
+    "at": "2026-12-31T16:57:43.271Z",
+    "source": "af3e80cbc446ceb98875eeae85068aaef633fed0",
+    "nativeRun": 53002073544,
+    "browserRun": 53002511000,
+    "published": "a42184c49cc82ce024e8d3ce455e995308d491f6",
+    "evidence": "evidence/AGR04B-cyclic-production-and-reserve-planning.json",
+    "live": {
+      "publisher": 53003625738,
+      "publisherSource": "34aabfb3ced7f23e6cd9f460cdc24d618c7f4288",
+      "failedPublisher": 53003345246,
+      "failedAttempts": 2,
+      "fix": "wait for exact uploaded Pages artifact metadata via read-only Actions API before deploy; no runtime or artifact changes",
+      "waitProof": [
+        "2026-12-31T16:55:35.9768000Z \u001b[36;1m    echo \"Exact Pages artifact metadata visible on attempt $attempt\"\u001b[0m",
+        "2026-12-31T16:55:36.6658015Z Exact Pages artifact metadata visible on attempt 1",
+        "2026-12-31T16:55:36.9907961Z Found 1 artifact(s)",
+        "2026-12-31T16:55:57.6473739Z ROOT PUBLIC RELEASE VERIFIED f39cda62551ad4b7fbef2f9e630cb002d0152d4b"
+      ],
+      "observer": 53003371607,
+      "bytes": {
+        "commit": "a42184c49cc82ce024e8d3ce455e995308d491f6",
+        "count": 14,
+        "attempt": 9
+      },
+      "boot": {
+        "day": 87,
+        "time": 24016,
+        "choice": "off",
+        "reserveWorkers": [
+          "site:11300:slot:014",
+          "site:11300:slot:004"
+        ],
+        "reserveIntent": {
+          "schema": 1,
+          "enabled": true,
+          "targetDays": 3,
+          "openingFood": 52,
+          "population": 27,
+          "baselinePlannedQuanta": 26336,
+          "chosenPlannedQuanta": 26336,
+          "forecastGap": 2.6640000000000015,
+          "workers": [
+            "site:11300:slot:014",
+            "site:11300:slot:004"
+          ],
+          "externalWorkers": [],
+          "routes": [
+            {
+              "id": "site:11300|site:13713",
+              "src": "site:13713",
+              "dst": "site:11300",
+              "quantity": 1,
+              "capacity": 1,
+              "distance": 88.20551214119074,
+              "observedStock": 41,
+              "projectedProduction": 21,
+              "donorReserve": 42
+            },
+            {
+              "id": "site:11300|site:12777",
+              "src": "site:12777",
+              "dst": "site:11300",
+              "quantity": 1,
+              "capacity": 1,
+              "distance": 192.35293233350941,
+              "observedStock": 79,
+              "projectedProduction": 42,
+              "donorReserve": 80
+            }
+          ],
+          "importPotential": 2,
+          "farmOpportunityQuanta": 0,
+          "netExpected": 2,
+          "authority": "planning only; actual route, donor surplus, endpoint labor, and conserved transfer rechecked at daily gate"
+        },
+        "crops": {
+          "updates": 1,
+          "day": 87,
+          "sourceTick": 189,
+          "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+          "planDigest": "98dc5c671efee78b79c29b8a70d8fb6d22a0b01ce8f060405a25cb0b64b3da8e",
+          "sourceCells": 509,
+          "representedCells": 509,
+          "weightedCells": 505.3857518462175,
+          "instances": 10214,
+          "types": {
+            "cereal": 4731,
+            "broadleaf": 5483
+          },
+          "batches": 148,
+          "rebuilt": 148,
+          "reused": 0,
+          "removed": 0,
+          "shared": 0,
+          "stable": 0,
+          "triangles": 1271486,
+          "rejected": {
+            "edge": 6693,
+            "boundary": 340,
+            "water": 10,
+            "route": 558,
+            "structure": 0
+          },
+          "routeSegments": 776,
+          "structures": 274,
+          "grammar": {
+            "cereal": {
+              "type": "cereal",
+              "stems": 3,
+              "leaves": 6,
+              "heads": 3,
+              "triangles": 132,
+              "form": "tillering cereal with culms, blades and grain heads"
+            },
+            "broadleaf": {
+              "type": "broadleaf",
+              "stems": 1,
+              "leaves": 11,
+              "heads": 0,
+              "triangles": 118,
+              "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+            }
+          },
+          "seconds": 0.08959999999997671,
+          "authority": "generic native food; morphology representatives only",
+          "foodCredit": 0,
+          "physicalCollision": false,
+          "temporalGrowth": true,
+          "lifecycleScope": "local operational crop owner; remote standing representatives unchanged"
+        },
+        "life": {
+          "site": "site:11300",
+          "day": 87,
+          "revision": 19,
+          "time": 24036,
+          "counts": {
+            "growing": 5,
+            "mature": 57,
+            "residue": 9,
+            "wet": 0
+          },
+          "balance": {
+            "stock": 21799,
+            "initial": 26512,
+            "grown": 0,
+            "harvested": 4713,
+            "lost": 0,
+            "residual": 0
+          },
+          "harvests": 14,
+          "established": 5,
+          "maturations": 0,
+          "losses": 0,
+          "available": 21799,
+          "policy": "generic daily productive-area rate integrated over dry developmental time; actual harvest starts finite residue interval and continuing admission establishes the next epoch; no calibrated species or physical seed stock",
+          "scope": "operational farm site; remote sites aggregate"
+        },
+        "projection": {
+          "day": 87,
+          "time": 24045,
+          "revision": 19,
+          "localCells": 71,
+          "visualLocal": 915,
+          "stageInstances": {
+            "growing": 19,
+            "mature": 773,
+            "residue": 123
+          },
+          "activeHarvests": 4,
+          "changedInstances": 70,
+          "changedBatches": 5,
+          "minimumGrowingDevelopment": 0.00020833333333333335,
+          "maximumGrowingDevelopment": 0.0054249547920434,
+          "available": 21799,
+          "standing": 21799,
+          "transferred": 4713,
+          "seconds": 0.00029999999998835846,
+          "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+        },
+        "errors": []
+      }
+    },
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-cycles.html?v=a42184c49cc82ce024e8d3ce455e995308d491f6",
+    "knownIssue": "Actual reserve trade limited to two units/day; day103 population26 vs22 control and reserves zero. No forced self-sufficiency; ongoing local farm throughput, physical sow/tend and workforce admission are next."
+  }
 }
