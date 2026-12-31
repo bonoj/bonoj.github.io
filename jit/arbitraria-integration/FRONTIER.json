@@ -3,7 +3,7 @@
   "track": "arbitraria-integration",
   "sequence": 9,
   "milestone": "L06-shadow-stability",
-  "status": "qualifying",
+  "status": "qualified-awaiting-publication",
   "question": "Can regional shadow edge temporal aliasing be reduced without sacrificing continuous solar motion or reintroducing cutoff/cascade artifacts?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
   "next": "Keep continuous solar clock and fixed coarse regional map. Qualify a renderer-only A/B: finer local shadow coverage, stable light-space anchor/texel alignment and overlap blending into unchanged regional coverage; preserve corrected topology, terrain receive-only, actor casters and native AO/volume semantics. Measure matched angular sequences for edge reversals, penumbra continuity, no seams/abrupt cutoff under pan/zoom, actual shadow movement, ray/volume consistency and CPU/GPU submissions. Do not quantize sun or alter world time; no private compute, canonical adoption, or runtime promotion until qualified and human confirms visual result.",
@@ -12,9 +12,30 @@
   "donors": "DONORS.json",
   "inFlight": {
     "id": "L06-shadow-stability",
-    "mode": "presentation-only A/B",
-    "design": "native zero-radiance second map, 2048 square 80m, 3.906cm texel, world-light-space snap, overlap and overview fade, exact fixed regional map retained",
-    "next": "Smoke actual shader compatibility and tests then quantitative temporal edge comparison in native world; only publish qualified candidate."
+    "mode": "fine-soft default",
+    "smokeRun": 52965788291,
+    "edgeRun": 52966974221,
+    "worldRun": 52966359253,
+    "baselineExact": {
+      "mean": 0,
+      "over8": 0,
+      "max": 0,
+      "bounds": [
+        430,
+        592,
+        0,
+        0
+      ]
+    },
+    "slow": {
+      "regional": 90096,
+      "selected": 8033
+    },
+    "worldProof": {
+      "target": 704858,
+      "sha": "93dc69338cf97efd7ad2e7bc75309c17998e06fe37d53b06bf2e2871c4172e2b"
+    },
+    "next": "Exact public relay of additive candidate, independent live verification, then handset A/B observation. Original L05 and regional mode unchanged."
   },
   "publication": {
     "branch": "master",

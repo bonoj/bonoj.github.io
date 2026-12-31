@@ -1,0 +1,1472 @@
+{
+  "schema": 1,
+  "id": "L06-shadow-stability",
+  "status": "qualified pre-publication",
+  "baseline": "9136a18a93f2d78737b4ceb0b9df8d9c9916762e",
+  "diagnosis": "evidence/L06-shadow-diagnosis.json",
+  "nativeSmoke": {
+    "run": 52965788291,
+    "NATIVE": {
+      "stockCSM": {
+        "splits": [
+          0.16785930582762143,
+          0.35738934469030864,
+          1
+        ],
+        "extents": [
+          174.39794571172746,
+          342.01063533729376,
+          1101.3655592001246
+        ],
+        "globalChunkMutation": true,
+        "materialHookReplacement": true,
+        "reason": "do not install stock CSM over existing AO/material callbacks; retain fixed regional map and native secondary shadow caster with one radiance"
+      },
+      "texel": 0.0390625,
+      "snapSamples": 1000,
+      "uniqueAnchors": 45,
+      "weights": [
+        {
+          "x": 0,
+          "w": 0
+        },
+        {
+          "x": 0.02,
+          "w": 0
+        },
+        {
+          "x": 0.025,
+          "w": 0
+        },
+        {
+          "x": 0.05,
+          "w": 0.06965190829445135
+        },
+        {
+          "x": 0.1,
+          "w": 0.4758148434090834
+        },
+        {
+          "x": 0.15,
+          "w": 0.9021180893558458
+        },
+        {
+          "x": 0.18,
+          "w": 1
+        },
+        {
+          "x": 0.5,
+          "w": 1
+        }
+      ],
+      "distance": [
+        {
+          "x": 70,
+          "w": 1
+        },
+        {
+          "x": 120,
+          "w": 1
+        },
+        {
+          "x": 160,
+          "w": 0.8737997256515775
+        },
+        {
+          "x": 200,
+          "w": 0.5829903978052127
+        },
+        {
+          "x": 250,
+          "w": 0.18861454046639237
+        },
+        {
+          "x": 300,
+          "w": 0
+        },
+        {
+          "x": 650,
+          "w": 0
+        }
+      ],
+      "depthAligned": true
+    },
+    "INITIAL": {
+      "local": {
+        "mode": "fine",
+        "active": true,
+        "reason": "active",
+        "refresh": true,
+        "weight": 1,
+        "generation": 10,
+        "radius": 40,
+        "texel": 0.0390625,
+        "mapSize": 2048,
+        "centre": [
+          44.99809758167158,
+          -83.48202202681422,
+          35.82598970314319
+        ],
+        "snap": [
+          -540,
+          -2528
+        ],
+        "bias": -0.00007582140812688021,
+        "normalBias": 0.035,
+        "materials": 742,
+        "soleSolarRadiance": 2,
+        "localRadiance": 0,
+        "coverage": "overlap with unchanged regional native shadow map",
+        "lastMap": {
+          "generation": 10,
+          "draws": 1197,
+          "triangles": 134868,
+          "submissionMs": 521.8000000000466
+        },
+        "texture": true
+      },
+      "regional": {
+        "active": true,
+        "reason": "active",
+        "refresh": true,
+        "radius": 369.5288389017046,
+        "texel": 0.18043400336997295,
+        "generation": 10,
+        "mapSize": 4096,
+        "centre": [
+          2.091278076171875,
+          15.557085990905762,
+          0.22314453125
+        ],
+        "architecture": "native-object-only",
+        "comparison": "stock-PCFSoft",
+        "lastMap": {
+          "generation": 10,
+          "draws": {
+            "vegetation": {
+              "draws": 285,
+              "triangles": 557584
+            },
+            "buildings": {
+              "draws": 1363,
+              "triangles": 111650
+            },
+            "powered-machine": {
+              "draws": 196,
+              "triangles": 27928
+            },
+            "operational-actor": {
+              "draws": 886,
+              "triangles": 23538
+            }
+          },
+          "submissionMs": 521.7000000000698,
+          "radius": 369.5288389017046,
+          "texel": 0.18043400336997295,
+          "mapSize": 4096
+        },
+        "submissionMs": 521.7000000000698
+      },
+      "volume": {
+        "active": true,
+        "reason": "active",
+        "mode": "shadow",
+        "source": "ambient shared depth",
+        "refreshed": false,
+        "depthGeneration": 11,
+        "last": null,
+        "occlusionRequested": true,
+        "baseDensity": 0.0015,
+        "mistDensity": 0,
+        "steps": 64,
+        "occlusion": true,
+        "localBlend": 1,
+        "submissionMs": 3.199999999953434
+      },
+      "world": 271
+    },
+    "MODE": {
+      "fine": {
+        "mean": 0.2077382177402758,
+        "over8": 0.006087672360568018,
+        "max": 26
+      },
+      "soft": {
+        "mean": 0.1691417987240173,
+        "over8": 0.002761885161555876,
+        "max": 21
+      },
+      "local": {
+        "mode": "fine-soft",
+        "active": true,
+        "reason": "active",
+        "refresh": false,
+        "weight": 1,
+        "generation": 12,
+        "radius": 40,
+        "texel": 0.0390625,
+        "mapSize": 2048,
+        "centre": [
+          72.8614332124666,
+          -97.11024690622568,
+          28.14149756875114
+        ],
+        "snap": [
+          43,
+          -3179
+        ],
+        "bias": -0.00007582140812688021,
+        "normalBias": 0.035,
+        "materials": 742,
+        "soleSolarRadiance": 2,
+        "localRadiance": 0,
+        "coverage": "overlap with unchanged regional native shadow map",
+        "lastMap": {
+          "generation": 12,
+          "draws": 1193,
+          "triangles": 123698,
+          "submissionMs": 23.199999999953434
+        },
+        "texture": true
+      }
+    },
+    "COVERAGE": {
+      "coverage": [
+        {
+          "distance": 70,
+          "weight": 1,
+          "active": true
+        },
+        {
+          "distance": 155,
+          "weight": 0.7901770411776698,
+          "active": true
+        },
+        {
+          "distance": 220,
+          "weight": 0.21803800511648863,
+          "active": true
+        },
+        {
+          "distance": 300,
+          "weight": 0,
+          "active": false
+        },
+        {
+          "distance": 650,
+          "weight": 0,
+          "active": false
+        }
+      ],
+      "exact": {
+        "mean": 0,
+        "over8": 0,
+        "max": 0
+      },
+      "checkpoint": "28435c6c39a6c30f70a1cb804ed44e55b91b72eb02ac94c25931e68c4ae98cd4"
+    }
+  },
+  "edge": {
+    "run": 52966974221,
+    "baseline": {
+      "baseline": {
+        "mean": 0,
+        "over8": 0,
+        "max": 0,
+        "bounds": [
+          430,
+          592,
+          0,
+          0
+        ]
+      },
+      "checkpoint": "28435c6c39a6c30f70a1cb804ed44e55b91b72eb02ac94c25931e68c4ae98cd4",
+      "oldView": {
+        "target": [
+          223.8,
+          15.750315578964063,
+          60.5
+        ],
+        "distance": 22,
+        "angle": 3.72,
+        "tilt": 1.14,
+        "view": "grove",
+        "flight": false,
+        "tracking": false,
+        "revision": 3,
+        "inputRevision": 0,
+        "viewport": [
+          430,
+          592
+        ],
+        "points": {
+          "saw": {
+            "x": 208.4486299455679,
+            "y": 82.34964077850353,
+            "ndc": [
+              -0.030471488625265556,
+              0.7217917541266773,
+              0.99316306497567
+            ],
+            "inView": true
+          },
+          "finish": {
+            "x": 715.5538498560406,
+            "y": -145.88714807551287,
+            "ndc": [
+              2.328157441190887,
+              1.4928619867415975,
+              0.9945711147834881
+            ],
+            "inView": false
+          },
+          "build": {
+            "x": 839.707753763169,
+            "y": -94.81998554140678,
+            "ndc": [
+              2.9056174593635764,
+              1.320337788991239,
+              0.9936474074865711
+            ],
+            "inView": false
+          },
+          "fields": {
+            "x": 440.183297571559,
+            "y": -404.61632574890723,
+            "ndc": [
+              1.047364174751437,
+              2.366947046449011,
+              0.9955276270178148
+            ],
+            "inView": false
+          }
+        }
+      },
+      "newView": {
+        "target": [
+          223.8,
+          15.750315578964063,
+          60.5
+        ],
+        "distance": 22,
+        "angle": 3.72,
+        "tilt": 1.14,
+        "view": "grove",
+        "flight": false,
+        "tracking": false,
+        "revision": 3,
+        "inputRevision": 0,
+        "viewport": [
+          430,
+          592
+        ],
+        "points": {
+          "saw": {
+            "x": 208.4486299455679,
+            "y": 82.34964077850353,
+            "ndc": [
+              -0.030471488625265556,
+              0.7217917541266773,
+              0.99316306497567
+            ],
+            "inView": true
+          },
+          "finish": {
+            "x": 715.5538498560406,
+            "y": -145.88714807551287,
+            "ndc": [
+              2.328157441190887,
+              1.4928619867415975,
+              0.9945711147834881
+            ],
+            "inView": false
+          },
+          "build": {
+            "x": 839.707753763169,
+            "y": -94.81998554140678,
+            "ndc": [
+              2.9056174593635764,
+              1.320337788991239,
+              0.9936474074865711
+            ],
+            "inView": false
+          },
+          "fields": {
+            "x": 440.183297571559,
+            "y": -404.61632574890723,
+            "ndc": [
+              1.047364174751437,
+              2.366947046449011,
+              0.9955276270178148
+            ],
+            "inView": false
+          }
+        }
+      }
+    },
+    "slow": {
+      "maskPixels": 54139,
+      "screenPixels": 254560,
+      "regional": {
+        "bodyArea": 63120.17647058824,
+        "bodyContrast": 23.08314221084586,
+        "meanAttenuation": 6.303206942394518,
+        "edgeMedium": 17168.58823529412,
+        "changedEdgePixels": 43765,
+        "variation": 1.161268454538423,
+        "jerk": 2.117222026445089,
+        "backtrack": 0.912936323189418,
+        "reversalRate": 0.49804587090033664,
+        "reversals": 90096,
+        "activePairs": 180899,
+        "over8": 0.0012675705129389166
+      },
+      "fine": {
+        "bodyArea": 62007.05882352941,
+        "bodyContrast": 24.8764952820537,
+        "meanAttenuation": 6.3675961417194955,
+        "edgeMedium": 8496,
+        "changedEdgePixels": 24850,
+        "variation": 0.44916778451907646,
+        "jerk": 0.7355517304119713,
+        "backtrack": 0.6993043835539792,
+        "reversalRate": 0.20276921191823064,
+        "reversals": 9929,
+        "activePairs": 48967,
+        "over8": 0.00012121575943404939
+      },
+      "fine-soft": {
+        "bodyArea": 62137.82352941176,
+        "bodyContrast": 24.452869774920156,
+        "meanAttenuation": 6.350765465140419,
+        "edgeMedium": 10936.29411764706,
+        "changedEdgePixels": 32867,
+        "variation": 0.4531449323833527,
+        "jerk": 0.7780614242983113,
+        "backtrack": 0.7272105146496322,
+        "reversalRate": 0.19739040691959897,
+        "reversals": 8033,
+        "activePairs": 40696,
+        "over8": 0.00019509965089861282
+      },
+      "cost": {
+        "regional": [
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 27.400000000023283,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.300000000046566,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17.900000000023283,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.79999999993015,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17.900000000023283,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 15.5,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.800000000046566,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17.5,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 22.599999999976717,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.79999999993015,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 16.300000000046566,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 16.599999999976717,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.5,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 23.600000000093132,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17,
+            "localWeight": 0
+          }
+        ],
+        "fine": [
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.900000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.800000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.79999999993015,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.099999999976717,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.300000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 24.79999999993015,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.699999999953434,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17.599999999976717,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 23.900000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 25.900000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 25.199999999953434,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 22.800000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 23.5,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.099999999976717,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 26.099999999976717,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.599999999976717,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.79999999993015,
+            "localWeight": 1
+          }
+        ],
+        "fine-soft": [
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 41.800000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 21.5,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 22.800000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.5,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.699999999953434,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 23,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.400000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.599999999976717,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 27.699999999953434,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 24.900000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.300000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.399999999906868,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.5,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 25.70000000006985,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 23.300000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.100000000093132,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 24.800000000046566,
+            "localWeight": 1
+          }
+        ]
+      },
+      "angles": [
+        520,
+        520.12,
+        520.24,
+        520.36,
+        520.48,
+        520.6,
+        520.72,
+        520.84,
+        520.96,
+        521.08,
+        521.2,
+        521.32,
+        521.44,
+        521.56,
+        521.68,
+        521.8,
+        521.92
+      ]
+    },
+    "fast": {
+      "maskPixels": 73978,
+      "screenPixels": 254560,
+      "regional": {
+        "bodyArea": 62638.333333333336,
+        "bodyContrast": 24.29289962409513,
+        "meanAttenuation": 6.541793425293275,
+        "edgeMedium": 17842.88888888889,
+        "changedEdgePixels": 65975,
+        "variation": 1.583996737352339,
+        "jerk": 2.0065776144005922,
+        "backtrack": 0.40230982073729,
+        "reversalRate": 0.13046943584530796,
+        "reversals": 22590,
+        "activePairs": 173144,
+        "over8": 0.00806151828922112
+      },
+      "fine": {
+        "bodyArea": 60991.555555555555,
+        "bodyContrast": 26.303867444242155,
+        "meanAttenuation": 6.6199587632241474,
+        "edgeMedium": 9946.111111111111,
+        "changedEdgePixels": 60137,
+        "variation": 1.962339051245689,
+        "jerk": 2.5331608274198305,
+        "backtrack": 0.41110096336779073,
+        "reversalRate": 0.10701690062155178,
+        "reversals": 12259,
+        "activePairs": 114552,
+        "over8": 0.08428519289518506
+      },
+      "fine-soft": {
+        "bodyArea": 61209,
+        "bodyContrast": 25.84154780202429,
+        "meanAttenuation": 6.602268402894232,
+        "edgeMedium": 12306.333333333334,
+        "changedEdgePixels": 62526,
+        "variation": 1.7994611416144084,
+        "jerk": 1.9401228630003344,
+        "backtrack": 0.3800703830363187,
+        "reversalRate": 0.07401110413477344,
+        "reversals": 10491,
+        "activePairs": 141749,
+        "over8": 0.061106004487820706
+      },
+      "cost": {
+        "regional": [
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 15.20000000006985,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17.900000000023283,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 14,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 15.400000000023283,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.300000000046566,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 15.70000000006985,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 17.099999999976717,
+            "localWeight": 0
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 14,
+            "localWeight": 0
+          }
+        ],
+        "fine": [
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 25.29999999993015,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 23.900000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 838,
+            "localTriangles": 109552,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 22.5,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 838,
+            "localTriangles": 109552,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 21.70000000006985,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 838,
+            "localTriangles": 109552,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 24.699999999953434,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 836,
+            "localTriangles": 100062,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 22.400000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 839,
+            "localTriangles": 109768,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 21.400000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 841,
+            "localTriangles": 109848,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.900000000023283,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 841,
+            "localTriangles": 109848,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.800000000046566,
+            "localWeight": 1
+          }
+        ],
+        "fine-soft": [
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.29999999993015,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 837,
+            "localTriangles": 109544,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 20.599999999976717,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 838,
+            "localTriangles": 109552,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 21.300000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 838,
+            "localTriangles": 109552,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 838,
+            "localTriangles": 109552,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 18.699999999953434,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 836,
+            "localTriangles": 100062,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.599999999976717,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 839,
+            "localTriangles": 109768,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 19.800000000046566,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 841,
+            "localTriangles": 109848,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 23.199999999953434,
+            "localWeight": 1
+          },
+          {
+            "localDraws": 841,
+            "localTriangles": 109848,
+            "regionalDraws": 2732,
+            "regionalTriangles": 720724,
+            "submitMs": 21.599999999976717,
+            "localWeight": 1
+          }
+        ]
+      },
+      "angles": [
+        520,
+        522.4,
+        524.8,
+        527.2,
+        529.6,
+        532,
+        534.4,
+        536.8,
+        539.2
+      ]
+    },
+    "anchor": {
+      "anchored": [
+        746,
+        -2960
+      ],
+      "tiny": [
+        746,
+        -2961
+      ],
+      "moved": [
+        710,
+        -3062
+      ],
+      "returned": [
+        746,
+        -2960
+      ],
+      "returnDiff": {
+        "mean": 0,
+        "over8": 0,
+        "max": 0,
+        "bounds": [
+          430,
+          592,
+          0,
+          0
+        ]
+      },
+      "checkpoint": "28435c6c39a6c30f70a1cb804ed44e55b91b72eb02ac94c25931e68c4ae98cd4"
+    }
+  },
+  "world": {
+    "run": 52966359253,
+    "first": {
+      "open": {
+        "target": 24421,
+        "sha": "093f1e81790c470bb05a7620928e738a2778ad5794b41d5d73cedf2a6a7f4a71"
+      },
+      "firstDay": {
+        "target": 76915,
+        "sha": "dc7899792009c2925c193b73322c2e76c7abb84f18c3ad2b6704e718aa2d1e03"
+      },
+      "paid": 37,
+      "solar": {
+        "minute": 98.29999999999995,
+        "hour": 1,
+        "label": "01:38",
+        "direction": [
+          0.41640091498645,
+          -0.7921767171981497,
+          -0.4461684958932108
+        ],
+        "elevation": -52.38939692502145,
+        "night": 1,
+        "beam": 0,
+        "warmth": 1
+      },
+      "local": {
+        "mode": "fine-soft",
+        "active": false,
+        "reason": "regional sun inactive",
+        "weight": 0,
+        "refresh": false,
+        "generation": 43,
+        "radius": 40,
+        "texel": 0.0390625,
+        "mapSize": 2048,
+        "materials": 742,
+        "lastMap": {
+          "generation": 43,
+          "draws": 1319,
+          "triangles": 242960,
+          "submissionMs": 689.4000000000233
+        },
+        "texture": true
+      },
+      "samples": 9,
+      "maxSpeed": 1.1998840770103043,
+      "footMax": 0,
+      "counts": [
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 134868,
+          "draws": 1197,
+          "regionalTriangles": 720700,
+          "regionalDraws": 2730,
+          "submit": 1636
+        },
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 131066,
+          "draws": 1192,
+          "regionalTriangles": 720664,
+          "regionalDraws": 2727,
+          "submit": 4332.699999999953
+        },
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 123782,
+          "draws": 1200,
+          "regionalTriangles": 720808,
+          "regionalDraws": 2739,
+          "submit": 3181.5
+        },
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 123782,
+          "draws": 1200,
+          "regionalTriangles": 720808,
+          "regionalDraws": 2739,
+          "submit": 286.5999999999767
+        },
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 123782,
+          "draws": 1200,
+          "regionalTriangles": 720808,
+          "regionalDraws": 2739,
+          "submit": 405.5
+        },
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 123722,
+          "draws": 1195,
+          "regionalTriangles": 720748,
+          "regionalDraws": 2734,
+          "submit": 877.4000000000233
+        },
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 123722,
+          "draws": 1195,
+          "regionalTriangles": 720748,
+          "regionalDraws": 2734,
+          "submit": 250.70000000006985
+        },
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 123722,
+          "draws": 1195,
+          "regionalTriangles": 720748,
+          "regionalDraws": 2734,
+          "submit": 1601.0999999999767
+        },
+        {
+          "weight": 1,
+          "texel": 0.0390625,
+          "triangles": 123674,
+          "draws": 1191,
+          "regionalTriangles": 720700,
+          "regionalDraws": 2730,
+          "submit": 980.4000000000233
+        }
+      ],
+      "performance": {
+        "view": "home",
+        "drawMedianMs": 10.29999999993015,
+        "frameGapMedianMs": 1287,
+        "sampleCount": 23,
+        "submission": {
+          "calls": 1908,
+          "triangles": 162436,
+          "lines": 780840,
+          "ms": 980.4000000000233
+        },
+        "source": 271,
+        "requestLag": 0
+      },
+      "errors": []
+    },
+    "open": {
+      "target": 24421,
+      "sha": "093f1e81790c470bb05a7620928e738a2778ad5794b41d5d73cedf2a6a7f4a71"
+    },
+    "firstDay": {
+      "target": 76915,
+      "sha": "dc7899792009c2925c193b73322c2e76c7abb84f18c3ad2b6704e718aa2d1e03"
+    },
+    "finalProof": {
+      "target": 704858,
+      "sha": "93dc69338cf97efd7ad2e7bc75309c17998e06fe37d53b06bf2e2871c4172e2b"
+    },
+    "day": 96,
+    "paid": 72,
+    "material": {
+      "timber": 261,
+      "stone": 80,
+      "connector": 2
+    },
+    "local": {
+      "mode": "fine-soft",
+      "active": false,
+      "reason": "regional sun inactive",
+      "weight": 0,
+      "refresh": false,
+      "generation": 112,
+      "radius": 40,
+      "texel": 0.0390625,
+      "mapSize": 2048,
+      "materials": 742,
+      "lastMap": {
+        "generation": 112,
+        "draws": 1164,
+        "triangles": 122016,
+        "submissionMs": 2308.5
+      },
+      "texture": true
+    },
+    "regional": {
+      "active": false,
+      "reason": "below usable solar altitude",
+      "refresh": false,
+      "lastMap": {
+        "generation": 111,
+        "draws": {
+          "vegetation": {
+            "draws": 285,
+            "triangles": 557584
+          },
+          "buildings": {
+            "draws": 1363,
+            "triangles": 111650
+          },
+          "operational-actor": {
+            "draws": 860,
+            "triangles": 23162
+          },
+          "powered-machine": {
+            "draws": 194,
+            "triangles": 27904
+          }
+        },
+        "submissionMs": 2308.4000000000233,
+        "radius": 369.5288389017046,
+        "texel": 0.18043400336997295,
+        "mapSize": 4096
+      },
+      "submissionMs": 31.300000000046566
+    },
+    "environment": {
+      "tick": 198,
+      "revision": "71cb4a4ba03ac585d11aca98cbe917109f9b9ecfcc02ba17614f0f6342c3c2b7",
+      "environmentDigest": "65f6a7f2654b80b2196019a90a6965dee6846607b2452f038557c95b2ce25701",
+      "depthDigest": "f3f9b0fe8dd008fcfe27bc5ba0f9dd1dce4a235a232d1dc5298282feedafcce6",
+      "farms": 528,
+      "locality": {
+        "sourceNodes": 11469,
+        "renderVertices": 15625,
+        "renderTriangles": 30752,
+        "dirtyChunks": 138,
+        "totalChunks": 169,
+        "dirtyCells": 12456,
+        "totalCells": 15376,
+        "evaluatedVertices": 12705,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 22489,
+        "waterPositionVertices": 30531,
+        "waterNormalVertices": 30531,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 11,
+        "setupMs": 17.5,
+        "updateMs": 78.69999999995343,
+        "worldObjectsPreserved": true,
+        "groundGeometryPreserved": true,
+        "waterGeometryPreserved": true,
+        "fullBuilds": 0
+      },
+      "plantVisibilityChanged": 0,
+      "plantVisibilityPreserved": true,
+      "sourceUnchanged": true,
+      "authority": "current native accepted cultivation and quantized water; original vegetation and architecture reference"
+    },
+    "errors": []
+  },
+  "trialFailures": [
+    {
+      "run": 52966183078,
+      "reason": "Header compare button wrapped; viewport 565px instead of 592px; relocated to floating overlay."
+    },
+    {
+      "run": 52966532979,
+      "reason": "Pixel screenshot included overlay; hid DOM markers and controls for exact render comparison. Confirmed exact pixels without them."
+    }
+  ],
+  "selected": "fine-soft",
+  "authority": {
+    "worldUnchanged": true,
+    "privateCompute": false,
+    "canonicalAdoption": false,
+    "handsetAcceptance": false
+  }
+}
