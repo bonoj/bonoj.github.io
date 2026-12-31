@@ -1,22 +1,17 @@
 {
   "schema": 1,
   "track": "arbitraria-land",
-  "sequence": 2,
-  "milestone": "LND03",
-  "status": "qualified-await-live",
-  "question": "Can terrain preparation change a site's useful support/access relation by finite conserved excavation, deposition and explicit custody rather than a vertex edit?",
-  "comparator": "Use exact LND01 patch ccafdae7 and LND02 support footprint/road access. Compare original unprepared, raised support proposals, volume-balanced cut/fill plane and lower actual route-datum target plane. Same source coordinates, occupation, water, finite budgets. Explicit wet/unknown/admission blockers and independent dry known control; no canonical changes. Compare actual tradeoff with dryer/steeper and compound only where useful.",
-  "next": "Execute LND03 in PROGRAM.md. Use exact A007 frame/patch ccafdae7 x132..164/z-8..20, selected reduction expanded area102.4104m², natural 12.649176..13.419386m (relief .770209m), deck ref13.839386; original pad relief .672. LND02 extended ramp rises .48305m over7.22457m (6.686% grade) but occupies existing road and footing; 30 wet/unknown footings, hypothetical dry/adequate still blocked. Need explicit target plane from actual route datum and volume-balanced target, not replace world heightfield. Define bounded metric cell-integrated cut/fill/soil volume ledger with typed stock and provenance, finite work/import/export, occupied/road/roots/water constraints, no implicit substrate strength or water erasure, immutable border and state revision; deterministic event, partial/blocked/resume/reject duplicates. Compare direct/support/earthwork tradeoffs and downstream actual access, preserve actual water at LND03 for LND04 consequences. Actual observed preparation may be blocked; use clearly declared independent/derived hypothetical controls for positive case, no canonical mutation or fake stock. Visual derived frame/patch through actual host support/terrain seam; retain original untouched A007 and pinned visual/native packs, no replacement scenery. Native + actual-host browser + exact scoped public live, persist evidence and LND04. No private compute/adoption.",
+  "sequence": 3,
+  "milestone": "LND04",
+  "status": "ready",
+  "question": "Does the same finite water input behave differently on the original and actually derived terrain, and what does that do to support/access eligibility?",
+  "comparator": "Original support study ccafdae7 remains unedited because native-grid influence is protected. Use actual dryer alternative patch 8bd31d91, original vs exact LND03 balanced three-node derived frame and route-datum alternate, same initial depth field and explicit rainfall/boundary/storage ledger. 30.706934m³ stored water integral unchanged before flow. Compare sealed/open boundaries, wet access and support, actual read-only source/derived histories. No invented drainage, no canonical changes.",
+  "next": "Execute LND04 in PROGRAM.md. Recover pins, LND03 earth-receipt and exact actual dryer patch 8bd31d91 (browser derived plan patch). Native source grid4m, actual derived balanced changes {11798:+.25081777258103344,11925:+.16178275234514317,12052:-.4126005249261837}; cut=fill6.601608m³, depth unchanged, actual derived terrain941090a3 and original091cf16a, vegetation6a1f93c4. Route-datum exact alternate changes in waterStudy, export5.230175m³. Model finite-volume water on this actual patch with explicit cell/control-area convention matching prior 30.706934m³ depth integral (node-centered half/quarter border weights or equivalently declared cells), head from actual original/derived surface, conservative simultaneous flux and nonnegative depth, finite rainfall input, actual boundary policy (sealed vs explicit open/outflow, no fabricated upstream), optional finite evaporation/infiltration only accounted. Compare identical forcing and boundary schedules, actual retained/exported water, wet route/footprint/support eligibility and neighboring impact; no instant drainage, no invented soil/groundwater, no erosion unless actual separate accounted model. Render the actual water state through existing native host derived-frame seam and native water geometry, preserve actual original profile and vegetation/terrain baseline controls. Extend source seam deliberately to allow accounted depth changes while keeping immutable base and exact restore; not a second scene. Actual selected support patch remains a legitimate blocked earthwork control; if water change creates no admission preserve result. Native deterministic replay, mass balance, matched browser and actual frozen/lighting regression, scoped exact live. No private compute/adoption.",
   "program": "PROGRAM.md",
   "donors": "DONORS.json",
   "chronicle": "CHRONICLE.md",
   "evidence": "evidence/LND03.json",
-  "inFlight": {
-    "id": "LND03",
-    "source": "efc9ae5d2d325a9e364e9300f90e8d0a22287341",
-    "candidate": "1f504bb94bd4ce946b93bc25970bdf92c28b6620",
-    "qualification": 52876589716
-  },
+  "inFlight": null,
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-land/",
@@ -36,15 +31,15 @@
     "status": "plan accepted; LND01 authorized"
   },
   "last": {
-    "id": "LND02",
-    "source": "1d48284eeb786bdd8e84f91aa1f5ed42eb465a47",
-    "live": "fd2043ae1b1c6c54d89c58fac86d00ab4b42e910",
-    "initialNative": 52872701849,
-    "workflow": 52873064523,
-    "publisher": 52873635392,
-    "observer": 52873651961,
-    "observerAttempt": 2,
-    "evidence": "evidence/LND02.json"
+    "id": "LND03",
+    "source": "efc9ae5d2d325a9e364e9300f90e8d0a22287341",
+    "live": "1f504bb94bd4ce946b93bc25970bdf92c28b6620",
+    "initialNative": 52875581629,
+    "paretoAudit": 52875737990,
+    "workflow": 52876589716,
+    "publisher": 52877541061,
+    "observer": 52877559445,
+    "evidence": "evidence/LND03.json"
   },
   "study": {
     "policy": "support study: fewer hard/total reasons then relief, service relief, access grade, distance, water; not admission or universal utility. Water-first alternative retained.",
@@ -1737,5 +1732,66 @@
   "humanVisualObservationLND02": {
     "observed": "➡️",
     "status": "advancement authorized; no explicit visual verdict"
+  },
+  "waterStudy": {
+    "site": "dryer",
+    "patch": {
+      "schema": 1,
+      "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+      "tick": 144,
+      "sourceGrid": {
+        "size": 127,
+        "spacing": 4,
+        "half": 252,
+        "i0": 111,
+        "i1": 118,
+        "j0": 90,
+        "j1": 98
+      },
+      "worldBounds": {
+        "x0": 192,
+        "x1": 220,
+        "z0": 108,
+        "z1": 140
+      },
+      "candidateId": "reduction:site:6951→site:14727:5:181/246:right",
+      "facilityId": "site:11300:B6",
+      "routeId": "site:6951→site:14727:5",
+      "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+      "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+      "id": "8bd31d91"
+    },
+    "receipt": "earth-receipt.json",
+    "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+    "initialWaterStorage": 30.70693410724477,
+    "balanced": {
+      "target": 16.042001603276226,
+      "changes": {
+        "11798": 0.25081777258103344,
+        "11925": 0.16178275234514317,
+        "12052": -0.4126005249261837
+      },
+      "revision": "e6fa4e6f",
+      "cut": 6.601608398818939,
+      "fill": 6.601608398818826,
+      "terrainFNV": "941090a3"
+    },
+    "routeDatum": {
+      "target": 15.903131192955701,
+      "changes": {
+        "11798": 0.20167265514308141,
+        "11925": 0.022912342024618226,
+        "12052": -0.5514709352467086
+      },
+      "revision": "9007eb1e",
+      "cut": 8.823534963947338,
+      "fill": 3.5933599546831942,
+      "export": 5.230175009264144
+    },
+    "originalTerrainFNV": "091cf16a",
+    "vegetationFNV": "6a1f93c4",
+    "host": "world-earth-host.mjs",
+    "noCanonicalChanges": true,
+    "limitation": "Native 4m basis blocks all selected support-site node edits; two Pareto alternatives have only three clear basis nodes; no maximum relief improvement. Local finer derived edit basis can be a later explicit study, not implied new source measurement."
   }
 }
