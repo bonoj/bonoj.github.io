@@ -1,0 +1,6 @@
+// Exact source checkpoint; dynamic temporal engine is a separate module.
+const url=new URL('./l01-anchor.json',import.meta.url);url.searchParams.set('v',new URLSearchParams(location.search).get('v')??'l01a');const response=await fetch(url);if(!response.ok)throw Error('native temporal anchor '+response.status);const bytes=await response.arrayBuffer(),sha=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');if(await sha(bytes)!=='293a765f53efd8610949ca33009690352dd3a4eed27e1d1b3e1b11436ac4bfa5')throw Error('exact temporal anchor identity');
+export const anchor=JSON.parse(new TextDecoder().decode(bytes));if(anchor.status!=='route admitted')throw Error('actual continuous route not admitted');
+const raw=Uint8Array.from(atob(anchor.water.bytes),x=>x.charCodeAt(0));if(await sha(raw)!==anchor.water.sha256||raw.byteLength!==anchor.water.nodes*2)throw Error('native water checkpoint mismatch');const d=new DataView(raw.buffer),depth=Array.from({length:anchor.water.nodes},(_,i)=>d.getUint16(i*2,true)/10000);
+export const water={depth,digest:anchor.water.sha256,environmentDigest:anchor.environmentDigest};
+export const operational={futureFarmCells:new Set(anchor.plots.map(x=>x[0]))};
