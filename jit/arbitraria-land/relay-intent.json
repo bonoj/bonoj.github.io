@@ -1,19 +1,70 @@
 {
   "schema": 1,
-  "id": "LND03-LOCAL",
-  "source": "1f84422fff0c139da3f19963c255d86ee7586ef6",
-  "candidate": "8d3a59d02c025cc9c9bcf4abd0798505cafc3f9f",
-  "priorMaster": "1f504bb94bd4ce946b93bc25970bdf92c28b6620",
+  "id": "LND07",
+  "source": "c93b8ee9eb3ecf3b7a75962b7ba6e49e6cc98157",
+  "qualification": 52890807683,
+  "previousMaster": "90e966ae9d3af83e91c593d44c0362277602b584",
+  "candidate": "2c4a98ad4cc7b15fd1dc1f0d8567e1aeced77b65",
+  "scope": [
+    {
+      "path": "jit/arbitraria-land/survey.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e4ec3e54eda31d455e551d943c2a29401df607b"
+    },
+    {
+      "path": "jit/arbitraria-land/land-use.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9f2617260989037f4d1798df897b820b9de5255"
+    },
+    {
+      "path": "jit/arbitraria-land/land-use-main.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "933e350afcd0cb30683d5bc12ff059d8236366cd"
+    },
+    {
+      "path": "jit/arbitraria-land/land-use.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5e1d46c927a81b86c9d2a9770f5ea62b70c9c90"
+    },
+    {
+      "path": "jit/arbitraria-land/land-use-receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5e4108c694d6c350e82694fe527dd18de597d08"
+    },
+    {
+      "path": "jit/arbitraria-land/LAND-USE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dde5da81ba39f16e35c227bc8f899f0bedd4593"
+    },
+    {
+      "path": "jit/arbitraria-land/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5c6243ab218c06ff23f8f369d3ad318661f0c7d"
+    },
+    {
+      "path": "jit/arbitraria-land/release.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c8343589e3ea5ef1d86b35a6a942fc4797c68c1"
+    }
+  ],
   "files": {
-    "survey.mjs": "987d71c02c3fbeb3d46d4369af9488564a8f99a6",
+    "survey.mjs": "6e4ec3e54eda31d455e551d943c2a29401df607b",
     "source.mjs": "3601ff2f19a7c1166e70b30841910a90e9f7fb96",
     "survey-worker.mjs": "584cdcaf7e3a7a3f8bcad29a044b24e3913a3825",
     "main.mjs": "51625b88732668adc64e5c5409ce13a822440259",
     "index.html": "97cdf7cf5177ed82ee9ace30e797bbd664fd5802",
-    "README.md": "c452087c6ebc0c848e7236e86afa61334e8d7c7b",
+    "README.md": "b5c6243ab218c06ff23f8f369d3ad318661f0c7d",
     "survey-receipt.json": "1f1e3b8e24b3b1aff905dcc152ba422222980d99",
     "world-host.mjs": "5430702ee6f058d853ff0a5012b919787472c33b",
-    "support.mjs": "c03921c84c05d7d152fdf1b7c04032c30777cd29",
+    "support.mjs": "4b1272c38fed7dfa46cc74ff1a8626e42b7d78ae",
     "support-main.mjs": "cac153f1e732dde9dc152cd2ae80ba453404882f",
     "support.html": "5c6e5cd205afed1b92a234a7bf937aba5c6edb15",
     "support-receipt.json": "75ede634101e56e3c2c0e2b3a3a7284be227e236",
@@ -24,9 +75,30 @@
     "earth-receipt.json": "3cfc0761d6a55604ebfb8a781bb54a453a51f919",
     "strand-dirty.mjs": "737128af6e0a6d0b7fa03587d52f3d588dacfb57",
     "strand-local-surface.mjs": "45f35692d406f1d7d7a7b9cb8c4739fd0aade1a3",
-    "world-earth-local-host.mjs": "5bc126c4400565fb7c462877bfc259f4030af7ad",
+    "world-earth-local-host.mjs": "91ceea75fc0ebe048fdac5d316ce3bcb106ca630",
     "STRAND-LOCAL.md": "271bd48472040e271b6b00679a371774026cec8a",
-    "release.json": "fec41474673bac32348cd724e8302574b48272fe"
+    "hydrology.mjs": "e97ccf1c700e3f1a1c15102b024cccaf5b4fdd07",
+    "hydrology-main.mjs": "2d19d1fafa67bcb94e9e53db1ff39ace227d7b92",
+    "hydrology.html": "da6300cf4e6b89a95bad634f3b44e21de91c157d",
+    "water-receipt.json": "fc45e00a6c537cbcf021b7f434cb1c086a0a5902",
+    "HYDROLOGY.md": "896d9f700e36aa2d209be7b0b8dca8ae446d12fd",
+    "site-work.mjs": "8ab09ed6063af7234aa409776bbcb783171c8600",
+    "site-work-main.mjs": "60614021caefe66a5931bcab91ace1d3a4ff8d3c",
+    "site-work.html": "96b2e0101f87c8f4c19775aeba698372feb34817",
+    "work-receipt.json": "2f86fc5c63532fc21c3348451d07d6962b5e3d15",
+    "SITE-WORK.md": "a151a7cb85471c283ae81dbb15dd24d58b39e821",
+    "site-use.mjs": "6080337434eb401a5b4d50c3f44e75321b401827",
+    "site-use-projection.mjs": "9809438566d08e3dc6a6f74a31476806bfde801e",
+    "site-use-main.mjs": "306bee69b0833229a1e722c295b004307504c26c",
+    "site-use.html": "bb81f6fc64ef227dc79409f5d584420f3398b4bc",
+    "use-receipt.json": "5a8af6ba028cae3e74019db83526d7ffd96410b5",
+    "SITE-USE.md": "68302eef818278350508551e2190ba674abaa95e",
+    "land-use.mjs": "b9f2617260989037f4d1798df897b820b9de5255",
+    "land-use-main.mjs": "933e350afcd0cb30683d5bc12ff059d8236366cd",
+    "land-use.html": "a5e1d46c927a81b86c9d2a9770f5ea62b70c9c90",
+    "land-use-receipt.json": "b5e4108c694d6c350e82694fe527dd18de597d08",
+    "LAND-USE.md": "4dde5da81ba39f16e35c227bc8f899f0bedd4593",
+    "release.json": "8c8343589e3ea5ef1d86b35a6a942fc4797c68c1"
   },
   "donors": {
     "jit/arbitraria-visual/FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
@@ -132,6 +204,5 @@
     "jit/arbitraria-visual/visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
     "jit/arbitraria-visual/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
     "jit/arbitraria-visual/visual-volume.mjs": "da0a2d8aee3204da466b33bcb8dcc96d3392e123"
-  },
-  "qualification": 52879896574
+  }
 }

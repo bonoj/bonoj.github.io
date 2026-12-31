@@ -67,3 +67,7 @@ The human observed a freeze on changing terrain and correctly identified the ful
 ## LND06: useful paid support
 
 [Independent paid workface](site-use.html) · [Contract](SITE-USE.md). Actual A007 remains blocked; independent commissioned support hosts the qualified reduction-crank press, finite cargo, authorized operator and replacement-part custody. Preserve native land and portable machinery.
+
+## LND07: competing land reservations
+
+[Settlement land choices](land-use.html) · [Contract](LAND-USE.md). Actual surveyed geometry, disjoint derived water, two explicit resource policies, mutually exclusive land, finite reservation ledger; independent paid-support counterfactual only.

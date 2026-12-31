@@ -6,7 +6,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: arbitraria-land-qualification-recovery
+  group: arbitraria-land-qualification
   cancel-in-progress: false
 jobs:
   qualify:
@@ -37,10 +37,8 @@ jobs:
         if: steps.scope.outputs.browser == 'true'
       - run: node jit/arbitraria-land/tests/local-surface-native.mjs
         if: steps.scope.outputs.full == 'true'
-      - run: npx playwright install --with-deps chromium
-        if: steps.scope.outputs.browser == 'true' && steps.scope.outputs.recovery != 'true'
       - run: npx playwright install chromium
-        if: steps.scope.outputs.recovery == 'true'
+        if: steps.scope.outputs.browser == 'true'
       - run: node jit/arbitraria-land/tests/earth-browser.mjs
         if: steps.scope.outputs.full == 'true'
       - run: node jit/arbitraria-land/tests/hydrology-browser.mjs
