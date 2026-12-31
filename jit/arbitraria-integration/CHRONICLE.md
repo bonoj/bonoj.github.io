@@ -51,3 +51,8 @@ Actual remaining 40 raw units processed in ten batches at B43, using the explici
 ### 2026-12-31T05:35:16.913Z — exact live qualification and camera correction
 
 Initial publisher 52909026116 and independent observer 52909023700 passed all 200 exact files and ten mobile browser states. Internal initial screenshot nevertheless showed a real foreground tree occlusion. Steeper same azimuth 52909286299 improved but did not resolve; opposite azimuth 52909435887 resolves first and final workcell views, preserving vegetation, physics and all 76 native frames. Browser passed all ten states. Camera-only publication b4e6c0c55b8f1e7ee1bedb04955a0d9f751f88ce awaits independent observation.
+
+
+### 2026-12-31T05:36:54.915Z — IV005 live, IV006 ready
+
+Final public publisher 52909588207 and independent live observer 52909584697 passed all 200 exact files and ten browser states; initial/final camera images inspected clear, exact original vegetation and native receipt metadata preserved. State 870542ab38150fb0c529f2e12dfc2642ac29ab40841ee194bffb0435359b99d2 environment 62a9ee6aa6927cbd12e2d0d7a5fae8f50da57ef2450ccdb4a42347a647cfd1db. Witness https://bonoj.github.io/jit/arbitraria-integration/powered.html?v=b4e6c0c55b8f1e7ee1bedb04955a0d9f751f88ce. Actual remaining 40 raw processed, paid rack and finite wear interruption + actual route interruption and recovery; one coherent typed ledger and shared scientific timeline. Not a completed new building. IV006 next actual two-role need-driven construction, paid land preparation, genuine material provision and inhabited concurrent activity; no private compute or canonical adoption.
