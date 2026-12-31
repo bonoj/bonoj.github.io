@@ -1,27 +1,16 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 9,
+  "sequence": 10,
   "milestone": "L06-shadow-stability",
-  "status": "verifying-live",
+  "status": "awaiting-handset-acceptance",
   "question": "Can regional shadow edge temporal aliasing be reduced without sacrificing continuous solar motion or reintroducing cutoff/cascade artifacts?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Keep continuous solar clock and fixed coarse regional map. Qualify a renderer-only A/B: finer local shadow coverage, stable light-space anchor/texel alignment and overlap blending into unchanged regional coverage; preserve corrected topology, terrain receive-only, actor casters and native AO/volume semantics. Measure matched angular sequences for edge reversals, penumbra continuity, no seams/abrupt cutoff under pan/zoom, actual shadow movement, ray/volume consistency and CPU/GPU submissions. Do not quantize sun or alter world time; no private compute, canonical adoption, or runtime promotion until qualified and human confirms visual result.",
+  "next": "Human compares fine-soft/regional/fine in actual handset at 1× and accelerated time; accept explicitly if shadow edges now behave, or report residual artifact/performance. Keep regional comparator and L05 accepted baseline; no private compute or canonical adoption. On acceptance record receipt, consider next selected functional frontier; no further shadow iteration unless evidence requires it.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
-  "inFlight": {
-    "id": "L06-shadow-stability",
-    "source": "a5b748352e670f0e8839f10d5ea2457fdddb88d5",
-    "commit": "d2dc4599d414f73db377cfecf13d2c24dde72cbb",
-    "mode": "fine-soft",
-    "smokeRun": 52965788291,
-    "edgeRun": 52966974221,
-    "worldRun": 52966359253,
-    "files": 315,
-    "scope": "exact additive view-only release; human handset A/B remains",
-    "next": "Check public publisher and independent live exact-byte + native first-day world and camera proof; persist handoff to human."
-  },
+  "inFlight": null,
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-integration/",
@@ -137,6 +126,107 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v3.html?v=b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72"
   },
   "last": {
+    "id": "L06-shadow-stability",
+    "status": "qualified-awaiting-handset-acceptance",
+    "at": "2026-12-31T12:52:31.696Z",
+    "source": "a5b748352e670f0e8839f10d5ea2457fdddb88d5",
+    "mode": "fine-soft",
+    "texel": 0.0390625,
+    "regionalTexel": 0.18043400336997295,
+    "smokeRun": 52965788291,
+    "edgeRun": 52966974221,
+    "worldRun": 52966359253,
+    "baselinePixelDiff": {
+      "mean": 0,
+      "over8": 0,
+      "max": 0,
+      "bounds": [
+        430,
+        592,
+        0,
+        0
+      ]
+    },
+    "slow": {
+      "oldReversals": 90096,
+      "newReversals": 8033,
+      "oldRate": 0.49804587090033664,
+      "newRate": 0.19739040691959897,
+      "oldJerk": 2.117222026445089,
+      "newJerk": 0.7780614242983113,
+      "bodyRatio": 0.9844367839872213
+    },
+    "fast": {
+      "oldRate": 0.13046943584530796,
+      "newRate": 0.07401110413477344
+    },
+    "worldProof": {
+      "target": 704858,
+      "sha": "93dc69338cf97efd7ad2e7bc75309c17998e06fe37d53b06bf2e2871c4172e2b"
+    },
+    "paid": 72,
+    "published": "d2dc4599d414f73db377cfecf13d2c24dde72cbb",
+    "publisher": 52967504934,
+    "observer": 52967566313,
+    "verifiedFiles": 315,
+    "liveProof": {
+      "target": 80486,
+      "sha": "5332f4976d2f9b737d0833c9db50069b9ad8587e4345d236197dc4cb1032fc83"
+    },
+    "livePaid": 37,
+    "evidence": "evidence/L06-shadow-stability.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-shadows.html?v=d2dc4599d414f73db377cfecf13d2c24dde72cbb",
+    "handsetAcceptance": false
+  },
+  "priorConstruction": {
+    "id": "L04",
+    "status": "complete",
+    "at": "2026-12-31T11:40:37.465Z",
+    "source": "a09c9b73194d6cfd629dcb245ef439f3e76f4e05",
+    "bridgeRun": 52954601210,
+    "bridgeSHA": "50067eb4258bf12d8f42f7cfef4918c5778b6af97e2fa7b33a262ce5c0aa33c6",
+    "bridgeCheckpoint": "76dbde31d2db33626a8da72be3685ed879b99dabb3692f28f368e92ce9553f72",
+    "routeRun": 52955372630,
+    "routeSHA": "d2ecca52af582f24397a55548dad12df3a58bc4ccef15de907efb842e62e65d9",
+    "nativeRun": 52955641837,
+    "nativeSHA": "202156b42ae05ac79944a6b346633c410b036a5f99a8f1da9625fc9d1d21ff2f",
+    "commissionedDay": 96,
+    "paid": 72,
+    "material": {
+      "timber": 261,
+      "stone": 80,
+      "connector": 2
+    },
+    "deliveries": 83,
+    "woodTotal": 488,
+    "horizonRun": 52956484530,
+    "horizonSHA": "1c10f855c412052196d5f8ccd8bf163d82e3d8198e5be277958fe7929a6ed356",
+    "browserQualification": 52956427773,
+    "browserSHA": "55908913306272481365dbcaef49814ae1e3a72ae2d5f6f6a79bb88fcbb3d7a8",
+    "published": "bc461ba8ee3fc1ed9626a7baf25eb3b849577b66",
+    "publisher": 52957146747,
+    "publisherAttempt": 2,
+    "observer": 52957209485,
+    "verifiedFiles": 302,
+    "liveTarget": 656521,
+    "liveSHA": "02d1f5400f88e507b530c374ef9a3e79d83995330f5ae7b7fd219d3c2a4a03fa",
+    "evidence": "evidence/L04.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v5.html?v=bc461ba8ee3fc1ed9626a7baf25eb3b849577b66"
+  },
+  "shadowDiagnosis": {
+    "id": "L06-shadow-diagnosis",
+    "at": "2026-12-31T12:24:44.613Z",
+    "run": 52963519476,
+    "source": "6c475626fb994a1ca8e4fd352dcced83b8c15c99",
+    "evidence": "evidence/L06-shadow-diagnosis.json",
+    "finding": "Human confirms edge shimmer, stable shadow body. Actual matched slider/continuous forest output; fixed sun stable; 18cm regional texel; finer stabilized local coverage with overlapping regional fallback ready for comparison.",
+    "human": {
+      "at": "2026-12-31T12:27:29.438Z",
+      "observation": "It's the edges. The body remains stable.",
+      "interpretation": "Edge shimmer with stable shadow body supports temporal sampling/aliasing rather than whole-map dropout; combined software probe ruled out extra forest changes from actor invalidation in sampled condition. Device/rate-specific amplitude remains unmeasured."
+    }
+  },
+  "priorLegibility": {
     "id": "L05",
     "status": "human-accepted-baseline",
     "at": "2026-12-31T12:10:16.477Z",
@@ -191,53 +281,5 @@
     "acceptedAt": "2026-12-31T12:20:12.101Z",
     "comment": "Okay. This is good. We have a solid baseline.",
     "knownIssue": "Flickering shadows with continuously advancing time; prior slider was smoother. No runtime fix made."
-  },
-  "priorConstruction": {
-    "id": "L04",
-    "status": "complete",
-    "at": "2026-12-31T11:40:37.465Z",
-    "source": "a09c9b73194d6cfd629dcb245ef439f3e76f4e05",
-    "bridgeRun": 52954601210,
-    "bridgeSHA": "50067eb4258bf12d8f42f7cfef4918c5778b6af97e2fa7b33a262ce5c0aa33c6",
-    "bridgeCheckpoint": "76dbde31d2db33626a8da72be3685ed879b99dabb3692f28f368e92ce9553f72",
-    "routeRun": 52955372630,
-    "routeSHA": "d2ecca52af582f24397a55548dad12df3a58bc4ccef15de907efb842e62e65d9",
-    "nativeRun": 52955641837,
-    "nativeSHA": "202156b42ae05ac79944a6b346633c410b036a5f99a8f1da9625fc9d1d21ff2f",
-    "commissionedDay": 96,
-    "paid": 72,
-    "material": {
-      "timber": 261,
-      "stone": 80,
-      "connector": 2
-    },
-    "deliveries": 83,
-    "woodTotal": 488,
-    "horizonRun": 52956484530,
-    "horizonSHA": "1c10f855c412052196d5f8ccd8bf163d82e3d8198e5be277958fe7929a6ed356",
-    "browserQualification": 52956427773,
-    "browserSHA": "55908913306272481365dbcaef49814ae1e3a72ae2d5f6f6a79bb88fcbb3d7a8",
-    "published": "bc461ba8ee3fc1ed9626a7baf25eb3b849577b66",
-    "publisher": 52957146747,
-    "publisherAttempt": 2,
-    "observer": 52957209485,
-    "verifiedFiles": 302,
-    "liveTarget": 656521,
-    "liveSHA": "02d1f5400f88e507b530c374ef9a3e79d83995330f5ae7b7fd219d3c2a4a03fa",
-    "evidence": "evidence/L04.json",
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v5.html?v=bc461ba8ee3fc1ed9626a7baf25eb3b849577b66"
-  },
-  "shadowDiagnosis": {
-    "id": "L06-shadow-diagnosis",
-    "at": "2026-12-31T12:24:44.613Z",
-    "run": 52963519476,
-    "source": "6c475626fb994a1ca8e4fd352dcced83b8c15c99",
-    "evidence": "evidence/L06-shadow-diagnosis.json",
-    "finding": "Human confirms edge shimmer, stable shadow body. Actual matched slider/continuous forest output; fixed sun stable; 18cm regional texel; finer stabilized local coverage with overlapping regional fallback ready for comparison.",
-    "human": {
-      "at": "2026-12-31T12:27:29.438Z",
-      "observation": "It's the edges. The body remains stable.",
-      "interpretation": "Edge shimmer with stable shadow body supports temporal sampling/aliasing rather than whole-map dropout; combined software probe ruled out extra forest changes from actor invalidation in sampled condition. Device/rate-specific amplitude remains unmeasured."
-    }
   }
 }

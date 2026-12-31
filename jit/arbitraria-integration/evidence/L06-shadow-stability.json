@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "L06-shadow-stability",
-  "status": "qualified and public relay; independent live observer pending",
+  "status": "qualified public candidate; handset visual acceptance pending",
   "baseline": "9136a18a93f2d78737b4ceb0b9df8d9c9916762e",
   "diagnosis": "evidence/L06-shadow-diagnosis.json",
   "nativeSmoke": {
@@ -1681,5 +1681,88 @@
     ],
     "authority": "presentation only; device visual check pending; no private compute/writes/canonical adoption"
   },
-  "published": "d2dc4599d414f73db377cfecf13d2c24dde72cbb"
+  "published": "d2dc4599d414f73db377cfecf13d2c24dde72cbb",
+  "publisher": {
+    "run": 52967504934,
+    "conclusion": "success"
+  },
+  "live": {
+    "run": 52967566313,
+    "files": {
+      "commit": "d2dc4599d414f73db377cfecf13d2c24dde72cbb",
+      "count": 315,
+      "attempt": 1
+    },
+    "open": {
+      "target": 24549,
+      "sha": "344fbf153368edbbba258091a701915f88f9a51074e56d173ce392999242489b"
+    },
+    "firstDay": {
+      "target": 80486,
+      "sha": "5332f4976d2f9b737d0833c9db50069b9ad8587e4345d236197dc4cb1032fc83"
+    },
+    "day": 88,
+    "paid": 37,
+    "maxSpeed": 1.1481321058392753,
+    "footMax": 0,
+    "local": {
+      "mode": "fine-soft",
+      "active": false,
+      "reason": "regional sun inactive",
+      "weight": 0,
+      "refresh": false,
+      "generation": 38,
+      "radius": 40,
+      "texel": 0.0390625,
+      "mapSize": 2048,
+      "materials": 742,
+      "lastMap": {
+        "generation": 38,
+        "draws": 1151,
+        "triangles": 121924,
+        "submissionMs": 46.80000000001746
+      },
+      "texture": true
+    },
+    "environment": {
+      "tick": 190,
+      "revision": "f5606add78382d981c1b2d8906e58e7e44873d9a3ff224b224350db766ccb5bd",
+      "environmentDigest": "deaa7975639b901eca08deef466c931942bdf865ca575d0e2babd19951cfa60a",
+      "depthDigest": "2930626c47513f1c052b079b36320d3abdbb90625e58c5c061e5e34343454c91",
+      "farms": 531,
+      "locality": {
+        "sourceNodes": 735,
+        "renderVertices": 15625,
+        "renderTriangles": 30752,
+        "dirtyChunks": 58,
+        "totalChunks": 169,
+        "dirtyCells": 5236,
+        "totalCells": 15376,
+        "evaluatedVertices": 5660,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 2340,
+        "waterPositionVertices": 31272,
+        "waterNormalVertices": 31272,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 3,
+        "setupMs": 21.10000000000582,
+        "updateMs": 92.10000000000582,
+        "worldObjectsPreserved": true,
+        "groundGeometryPreserved": true,
+        "waterGeometryPreserved": true,
+        "fullBuilds": 0
+      },
+      "plantVisibilityChanged": 0,
+      "plantVisibilityPreserved": true,
+      "sourceUnchanged": true,
+      "authority": "current native accepted cultivation and quantized water; original vegetation and architecture reference"
+    },
+    "errors": []
+  },
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-shadows.html?v=d2dc4599d414f73db377cfecf13d2c24dde72cbb",
+  "handsetAcceptance": false
 }
