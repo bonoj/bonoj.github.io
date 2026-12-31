@@ -298,8 +298,13 @@ export function applyEarthFrame(frame,receipt,baseline=false){
  if(chosen.size!==base.size||chosen.spacing!==base.spacing||chosen.heights.length!==base.heights.length||chosen.depth!==base.depth||chosen.ocean!==base.ocean||chosen.cover!==base.cover)throw Error('earth frame source/depth identity');
  const changes=baseline?{}:receipt.changes,points=[];for(let i=0;i<chosen.heights.length;i++){const expected=base.heights[i]+(changes[i]??0);if(Math.abs(chosen.heights[i]-expected)>1e-9)throw Error('unaccounted height change '+i);}
  const tag=baseline||!Object.keys(changes).length?'original':receipt.revision;
- if(tag!==earthFrameTag){frames[0]=tag==='original'?base:chosen;stage=0;build();weatherStep(0);solar.invalidate();portable.invalidate();ambientContact.invalidate();solarVolume.invalidate();dirty=true;earthFrameTag=tag;}
+ if(tag!==earthFrameTag){
+  // Native build's vegetation receipt hashes source normals. Initial ACT06 build
+  // runs with topology disabled; a rebuild under the world profile must use the
+  // same source phase, then restore existing corrected topology/spatial controls.
+  topology.setEnabled(false);frames[0]=tag==='original'?base:chosen;stage=0;build();updateTopology();weatherStep(0);dirty=true;earthFrameTag=tag;
+ }
  const n=base.size,s=base.spacing,half=(n-1)*s/2;for(const k of Object.keys(changes).map(Number)){const x=k%n*s-half,z=Math.floor(k/n)*s-half;points.push({index:k,x,z,expected:base.heights[k]+changes[k],actual:elevation(x,z),base:base.heights[k]});}
- const observed={tag:earthFrameTag,baseline:baseline||tag==='original',points,maximumHeightError:Math.max(0,...points.map(p=>Math.abs(p.expected-p.actual))),depthIdentity:chosen.depth===base.depth,sourceUnchanged:base===growth.frame&&base.heights.every((v,i)=>v===earthBaseHeights[i])&&base.depth.every((v,i)=>v===earthBaseDepth[i]),authority:'read-only original plus declared derived frame; no world installation'};
+ const observed={tag:earthFrameTag,baseline:baseline||tag==='original',points,maximumHeightError:Math.max(0,...points.map(p=>Math.abs(p.expected-p.actual))),depthIdentity:chosen.depth===base.depth,topologyRestored:topology.receipt().enabled===Boolean(dynamicLighting&&correctedTopology),sourceUnchanged:base===growth.frame&&base.heights.every((v,i)=>v===earthBaseHeights[i])&&base.depth.every((v,i)=>v===earthBaseDepth[i]),authority:'read-only original plus declared derived frame; no world installation'};
  document.body.dataset.earthFrame=JSON.stringify(observed);return observed;
 }
