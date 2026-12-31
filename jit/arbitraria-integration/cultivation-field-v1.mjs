@@ -30,6 +30,7 @@ export function createCultivationField({size:n,spacing:s,samples=12}){
  function dist(x,z){
   const id=cell(Math.floor(x+.5),Math.floor(z+.5));if(id<0)return limit;
   let d=limit;for(const p of primitives.get(id)??[])d=Math.min(d,metric(p,x,z));
+  if(d>=limit)return limit;
   // Fixed metric warp, bounded inward/outward perturbation, never crosses admitted support.
   d+=.017*Math.sin(x*11.38+z*4.91)+.013*Math.sin(z*13.79-x*3.42)+.009*Math.sin(x*21.7+z*19.6);
   if(!previous.has(id))d=Math.max(d,.002);
