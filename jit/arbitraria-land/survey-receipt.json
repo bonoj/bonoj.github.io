@@ -1,0 +1,1375 @@
+{
+  "status": "passed",
+  "source": {
+    "size": 127,
+    "spacing": 4,
+    "extent": 504,
+    "terrain": "bilinear interpolation of frozen native grid; no superresolution",
+    "facilities": 271,
+    "buildings": 274,
+    "workshops": 33,
+    "routes": 9,
+    "plants": 3401,
+    "farms": 534
+  },
+  "legacy": {
+    "schema": 1,
+    "tick": 144,
+    "authority": "read-only world geometry spot audit; illustrative scenario only",
+    "rules": {
+      "width": 10.88,
+      "depth": 6.4,
+      "controlX": 3.0500000000000003,
+      "maxRelief": 0.55,
+      "maxWater": 0.06,
+      "routeClearance": 0.65,
+      "conservativePlantRadius": "0.65*h trees or .55 shrubs",
+      "noCanonicalMutation": true
+    },
+    "counts": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "world": {
+      "facilities": 271,
+      "shops": 33,
+      "routes": 9,
+      "plants": 3401,
+      "farmPlots": 534
+    },
+    "selected": null,
+    "alternatives": [],
+    "status": "blocked:no-compatible-clear-pad"
+  },
+  "stations": {
+    "routeSamples": 2010,
+    "nearWorkshop": 674,
+    "actorSupport": 594
+  },
+  "elapsedMs": 1702.3995630000002,
+  "hash": "7bb51826",
+  "repeatHash": "7bb51826",
+  "unchangedSource": "bf7d7bdfc45f26b8df1151091c44e3e0d9b4aec374ee841271c899f23e1ce84d",
+  "canonicalChanges": false,
+  "surveys": [
+    {
+      "profile": {
+        "id": "proxy",
+        "label": "Historical MCH06 proxy",
+        "mode": "crank",
+        "width": 10.88,
+        "depth": 6.4,
+        "controlX": 3.0500000000000003,
+        "anchorZ": 4.15,
+        "reliefLimit": 0.55,
+        "directLimit": 0.1,
+        "waterLimit": 0.06,
+        "actual": false
+      },
+      "counts": {
+        "candidates": 1188,
+        "direct": 0,
+        "studyEligible": 11,
+        "pareto": 10
+      },
+      "joint": {
+        "bounds": 126,
+        "water": 389,
+        "relief": 954,
+        "directPlane": 1188,
+        "building": 601,
+        "plant": 650,
+        "cultivation": 691,
+        "extraction": 1097,
+        "route": 307,
+        "accessBounds": 0,
+        "accessWater": 0,
+        "accessGrade": 0,
+        "accessOccupied": 0,
+        "stance": 0,
+        "servicePlane": 0
+      },
+      "sampleChange": {
+        "coarseToFine": 0,
+        "fineToRefined": 0,
+        "refinementAddsReason": 0,
+        "maximumReliefDelta": 0.004289009998466042,
+        "maximumWaterDelta": 0.0025783862484675124
+      },
+      "combinations": [
+        [
+          "cultivation+directPlane+extraction+plant+relief",
+          106
+        ],
+        [
+          "directPlane+extraction+plant+relief",
+          105
+        ],
+        [
+          "building+cultivation+directPlane+extraction+relief",
+          98
+        ],
+        [
+          "directPlane+plant+relief",
+          79
+        ],
+        [
+          "cultivation+directPlane+extraction+relief",
+          54
+        ],
+        [
+          "building+cultivation+directPlane+extraction+plant+relief",
+          45
+        ],
+        [
+          "building+cultivation+directPlane+extraction+water",
+          40
+        ],
+        [
+          "building+cultivation+directPlane+extraction+relief+route+water",
+          34
+        ],
+        [
+          "bounds+directPlane+extraction+relief",
+          31
+        ],
+        [
+          "building+cultivation+directPlane+extraction+relief+water",
+          30
+        ],
+        [
+          "building+directPlane+extraction+plant+relief+route",
+          30
+        ],
+        [
+          "building+cultivation+directPlane+extraction+relief+route",
+          28
+        ]
+      ],
+      "nomination": {
+        "id": "proxy:site:6951→site:14727:5:181/246:right",
+        "profile": "proxy",
+        "route": "site:6951→site:14727:5",
+        "cycle": 0.7357723577235772,
+        "side": 1,
+        "anchor": [
+          212,
+          15.903131192955701,
+          122.13443228260012
+        ],
+        "facility": {
+          "id": "site:11300:B6",
+          "site": "site:11300",
+          "role": "workshop",
+          "x": 222.35474840221977,
+          "z": 107.04467609372438,
+          "width": 3.1,
+          "depth": 3.7,
+          "angle": 0,
+          "distance": 15.900149004561719
+        },
+        "pad": {
+          "x": 207.85,
+          "z": 125.18443228260011,
+          "angle": 1.5707963267948966,
+          "width": 10.88,
+          "depth": 6.4
+        },
+        "coarse": {
+          "reasons": [
+            "relief",
+            "directPlane"
+          ],
+          "low": 15.649187836282255,
+          "high": 17.380609090963166,
+          "relief": 1.7314212546809102,
+          "water": 0.035410326406891304,
+          "level": 16.51489846362271,
+          "samples": 77,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "fine": {
+          "reasons": [
+            "relief",
+            "directPlane"
+          ],
+          "low": 15.649187836282255,
+          "high": 17.380609090963166,
+          "relief": 1.7314212546809102,
+          "water": 0.035410326406891304,
+          "level": 16.51489846362271,
+          "samples": 273,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "refined": {
+          "reasons": [
+            "relief",
+            "directPlane"
+          ],
+          "low": 15.649187836282255,
+          "high": 17.380609090963166,
+          "relief": 1.7314212546809102,
+          "water": 0.035410326406891304,
+          "level": 16.51489846362271,
+          "samples": 1025,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "access": null,
+        "reasons": [
+          "relief",
+          "directPlane"
+        ],
+        "hardReasons": [],
+        "feasible": false,
+        "studyEligible": true,
+        "trade": [
+          0.035410326406891304,
+          1.7314212546809102,
+          0,
+          0,
+          15.900149004561719
+        ]
+      },
+      "paretoIds": [
+        "proxy:site:6951→site:14727:5:181/246:right",
+        "proxy:site:6951→site:14727:5:180/246:right",
+        "proxy:site:6951→site:13713:7:71/231:right",
+        "proxy:site:6951→site:14727:5:71/246:right",
+        "proxy:site:6951→site:13713:7:70/231:right",
+        "proxy:site:6951→site:14727:5:70/246:right",
+        "proxy:site:6951→site:13713:7:69/231:right",
+        "proxy:site:6951→site:14727:5:69/246:right",
+        "proxy:site:6951→site:13713:7:68/231:right",
+        "proxy:site:6951→site:14727:5:68/246:right"
+      ],
+      "topIds": [
+        "proxy:site:6951→site:14727:5:181/246:right",
+        "proxy:site:6951→site:14727:5:180/246:right",
+        "proxy:site:1847→site:14727:4:298/363:right",
+        "proxy:site:6951→site:13713:7:71/231:right",
+        "proxy:site:6951→site:14727:5:71/246:right",
+        "proxy:site:6951→site:13713:7:70/231:right",
+        "proxy:site:6951→site:14727:5:70/246:right",
+        "proxy:site:6951→site:13713:7:69/231:right",
+        "proxy:site:6951→site:14727:5:69/246:right",
+        "proxy:site:6951→site:13713:7:68/231:right",
+        "proxy:site:6951→site:14727:5:68/246:right",
+        "proxy:site:6951→site:14727:5:52/246:right"
+      ]
+    },
+    {
+      "profile": {
+        "id": "reduction",
+        "label": "Reduction crank / actual envelope",
+        "mode": "crank",
+        "width": 10.88,
+        "depth": 6.4,
+        "controlX": 3.0300000000000002,
+        "anchorZ": 4.550000000000001,
+        "frontZ": 3.58,
+        "serviceZ": -3.58,
+        "reliefLimit": 0.55,
+        "directLimit": 0.1,
+        "waterLimit": 0.02,
+        "accessWaterLimit": 0.02,
+        "accessGradeLimit": 0.25,
+        "assembly": "0d7b6034",
+        "workface": "96f6b039",
+        "frontRouteLength": 5,
+        "serviceEnvelope": {
+          "width": 5.5,
+          "depth": 1.3
+        },
+        "actual": true
+      },
+      "counts": {
+        "candidates": 1188,
+        "direct": 0,
+        "studyEligible": 8,
+        "pareto": 8
+      },
+      "joint": {
+        "bounds": 67,
+        "water": 1124,
+        "relief": 951,
+        "directPlane": 1188,
+        "building": 593,
+        "plant": 653,
+        "cultivation": 689,
+        "extraction": 1095,
+        "route": 309,
+        "accessBounds": 122,
+        "accessWater": 1170,
+        "accessGrade": 1,
+        "accessOccupied": 1162,
+        "stance": 0,
+        "servicePlane": 1090
+      },
+      "sampleChange": {
+        "coarseToFine": 0,
+        "fineToRefined": 0,
+        "refinementAddsReason": 0,
+        "maximumReliefDelta": 0.004699430453374731,
+        "maximumWaterDelta": 0.0018153679422293623
+      },
+      "combinations": [
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+relief+servicePlane+water",
+          121
+        ],
+        [
+          "accessOccupied+accessWater+directPlane+extraction+plant+relief+servicePlane+water",
+          118
+        ],
+        [
+          "accessOccupied+accessWater+cultivation+directPlane+extraction+plant+relief+servicePlane+water",
+          116
+        ],
+        [
+          "accessOccupied+accessWater+directPlane+plant+relief+servicePlane+water",
+          66
+        ],
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+plant+relief+servicePlane+water",
+          65
+        ],
+        [
+          "accessOccupied+accessWater+cultivation+directPlane+extraction+relief+servicePlane+water",
+          54
+        ],
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+relief+route+servicePlane+water",
+          53
+        ],
+        [
+          "accessOccupied+accessWater+building+directPlane+extraction+plant+relief+route+servicePlane+water",
+          38
+        ],
+        [
+          "accessOccupied+accessWater+directPlane+extraction+plant+relief+route+servicePlane+water",
+          37
+        ],
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+servicePlane+water",
+          33
+        ],
+        [
+          "accessBounds+accessOccupied+accessWater+bounds+directPlane+extraction+relief+servicePlane",
+          31
+        ],
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+plant+relief+route+servicePlane+water",
+          31
+        ]
+      ],
+      "nomination": {
+        "id": "reduction:site:6951→site:14727:5:181/246:right",
+        "profile": "reduction",
+        "route": "site:6951→site:14727:5",
+        "cycle": 0.7357723577235772,
+        "side": 1,
+        "anchor": [
+          212,
+          15.903131192955701,
+          122.13443228260012
+        ],
+        "facility": {
+          "id": "site:11300:B6",
+          "site": "site:11300",
+          "role": "workshop",
+          "x": 222.35474840221977,
+          "z": 107.04467609372438,
+          "width": 3.1,
+          "depth": 3.7,
+          "angle": 0,
+          "distance": 15.900149004561719
+        },
+        "pad": {
+          "x": 207.45,
+          "z": 125.16443228260012,
+          "angle": 1.5707963267948966,
+          "width": 10.88,
+          "depth": 6.4
+        },
+        "coarse": {
+          "reasons": [
+            "water",
+            "relief",
+            "directPlane"
+          ],
+          "low": 15.659046390738713,
+          "high": 17.40135972423344,
+          "relief": 1.742313333494728,
+          "water": 0.035263921954518676,
+          "level": 16.530203057486077,
+          "samples": 77,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "fine": {
+          "reasons": [
+            "water",
+            "relief",
+            "directPlane"
+          ],
+          "low": 15.659046390738713,
+          "high": 17.40135972423344,
+          "relief": 1.742313333494728,
+          "water": 0.035263921954518676,
+          "level": 16.530203057486077,
+          "samples": 273,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "refined": {
+          "reasons": [
+            "water",
+            "relief",
+            "directPlane"
+          ],
+          "low": 15.659046390738713,
+          "high": 17.40135972423344,
+          "relief": 1.742313333494728,
+          "water": 0.035263921954518676,
+          "level": 16.530203057486077,
+          "samples": 1025,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "access": {
+          "side": 1,
+          "paths": [
+            [
+              [
+                212,
+                122.13443228260012
+              ],
+              [
+                211.03,
+                122.13443228260012
+              ]
+            ],
+            [
+              [
+                211.03,
+                124.63443228260012
+              ],
+              [
+                211.03,
+                122.13443228260012
+              ],
+              [
+                211.03,
+                119.63443228260012
+              ]
+            ],
+            [
+              [
+                203.86999999999998,
+                119.63443228260012
+              ],
+              [
+                203.86999999999998,
+                122.13443228260012
+              ],
+              [
+                203.86999999999998,
+                124.63443228260012
+              ]
+            ],
+            [
+              [
+                211.03,
+                122.13443228260012
+              ],
+              [
+                211.03,
+                118.98443228260011
+              ],
+              [
+                203.86999999999998,
+                118.98443228260011
+              ],
+              [
+                203.86999999999998,
+                122.13443228260012
+              ]
+            ]
+          ],
+          "length": 24.430000000000035,
+          "water": 0.035691000527693154,
+          "grade": 0.14663851957615012,
+          "hit": 0,
+          "samples": 111,
+          "serviceRelief": 0.8303726108054796,
+          "frontFoot": {
+            "root": [
+              211.03,
+              15.93991932587355,
+              122.13466013029657
+            ],
+            "error": 1.7763568394002505e-15,
+            "penetration": 0
+          },
+          "rearFoot": {
+            "root": [
+              203.86999999999998,
+              16.190017214482495,
+              122.1347285359694
+            ],
+            "error": 0,
+            "penetration": 0
+          },
+          "reasons": [
+            "accessWater",
+            "servicePlane"
+          ],
+          "other": [
+            "accessWater",
+            "accessOccupied",
+            "servicePlane"
+          ]
+        },
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane",
+          "accessWater",
+          "servicePlane"
+        ],
+        "hardReasons": [],
+        "feasible": false,
+        "studyEligible": true,
+        "trade": [
+          0.035263921954518676,
+          1.742313333494728,
+          0.035691000527693154,
+          0.14663851957615012,
+          15.900149004561719
+        ]
+      },
+      "paretoIds": [
+        "reduction:site:6951→site:14727:5:181/246:right",
+        "reduction:site:1847→site:14727:4:298/363:right",
+        "reduction:site:6951→site:13713:7:71/231:right",
+        "reduction:site:6951→site:14727:5:71/246:right",
+        "reduction:site:6951→site:13713:7:70/231:right",
+        "reduction:site:6951→site:14727:5:70/246:right",
+        "reduction:site:6951→site:13713:7:69/231:right",
+        "reduction:site:6951→site:14727:5:69/246:right"
+      ],
+      "topIds": [
+        "reduction:site:6951→site:14727:5:181/246:right",
+        "reduction:site:1847→site:14727:4:298/363:right",
+        "reduction:site:6951→site:13713:7:71/231:right",
+        "reduction:site:6951→site:14727:5:71/246:right",
+        "reduction:site:6951→site:13713:7:70/231:right",
+        "reduction:site:6951→site:14727:5:70/246:right",
+        "reduction:site:6951→site:13713:7:69/231:right",
+        "reduction:site:6951→site:14727:5:69/246:right",
+        "reduction:site:1847→site:14727:4:297/363:right",
+        "reduction:site:6951→site:14727:5:182/246:right",
+        "reduction:site:1847→site:14727:4:299/363:right",
+        "reduction:site:6951→site:14727:5:180/246:right"
+      ]
+    },
+    {
+      "profile": {
+        "id": "compound",
+        "label": "Compound crank / actual envelope",
+        "mode": "compound-crank",
+        "width": 13.040000000000001,
+        "depth": 6.4,
+        "controlX": 4.110000000000001,
+        "anchorZ": 4.550000000000001,
+        "frontZ": 3.58,
+        "serviceZ": -3.58,
+        "reliefLimit": 0.55,
+        "directLimit": 0.1,
+        "waterLimit": 0.02,
+        "accessWaterLimit": 0.02,
+        "accessGradeLimit": 0.25,
+        "assembly": "45a3a1fa",
+        "workface": "b40ae149",
+        "frontRouteLength": 5,
+        "serviceEnvelope": {
+          "width": 5.5,
+          "depth": 1.3
+        },
+        "actual": true
+      },
+      "counts": {
+        "candidates": 1188,
+        "direct": 0,
+        "studyEligible": 3,
+        "pareto": 3
+      },
+      "joint": {
+        "bounds": 69,
+        "water": 1124,
+        "relief": 1012,
+        "directPlane": 1188,
+        "building": 629,
+        "plant": 698,
+        "cultivation": 733,
+        "extraction": 1102,
+        "route": 336,
+        "accessBounds": 122,
+        "accessWater": 1170,
+        "accessGrade": 1,
+        "accessOccupied": 1163,
+        "stance": 0,
+        "servicePlane": 1090
+      },
+      "sampleChange": {
+        "coarseToFine": 0,
+        "fineToRefined": 0,
+        "refinementAddsReason": 0,
+        "maximumReliefDelta": 0.004595587456600825,
+        "maximumWaterDelta": 0.001813143226613828
+      },
+      "combinations": [
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+relief+servicePlane+water",
+          128
+        ],
+        [
+          "accessOccupied+accessWater+cultivation+directPlane+extraction+plant+relief+servicePlane+water",
+          122
+        ],
+        [
+          "accessOccupied+accessWater+directPlane+extraction+plant+relief+servicePlane+water",
+          117
+        ],
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+plant+relief+servicePlane+water",
+          86
+        ],
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+relief+route+servicePlane+water",
+          67
+        ],
+        [
+          "accessOccupied+accessWater+directPlane+plant+relief+servicePlane+water",
+          62
+        ],
+        [
+          "accessOccupied+accessWater+building+directPlane+extraction+plant+relief+route+servicePlane+water",
+          58
+        ],
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+plant+relief+route+servicePlane+water",
+          42
+        ],
+        [
+          "accessBounds+accessOccupied+accessWater+bounds+directPlane+extraction+relief+servicePlane",
+          40
+        ],
+        [
+          "accessOccupied+accessWater+cultivation+directPlane+extraction+relief+servicePlane+water",
+          37
+        ],
+        [
+          "accessOccupied+accessWater+directPlane+extraction+plant+relief+route+servicePlane+water",
+          34
+        ],
+        [
+          "accessOccupied+accessWater+building+cultivation+directPlane+extraction+servicePlane+water",
+          33
+        ]
+      ],
+      "nomination": {
+        "id": "compound:site:6951→site:14727:5:70/246:right",
+        "profile": "compound",
+        "route": "site:6951→site:14727:5",
+        "cycle": 0.2845528455284553,
+        "side": 1,
+        "anchor": [
+          146.40079686740884,
+          13.060142146470607,
+          0
+        ],
+        "facility": {
+          "id": "site:6951:B137",
+          "site": "site:6951",
+          "role": "workshop",
+          "x": 136.28536391877654,
+          "z": -6.952100443539752,
+          "width": 3.1,
+          "depth": 3.7,
+          "angle": 0.1001886043458668,
+          "distance": 9.904363582013712
+        },
+        "pad": {
+          "x": 150.51079686740886,
+          "z": 4.550000000000002,
+          "angle": 3.141592653589793,
+          "width": 13.040000000000001,
+          "depth": 6.4
+        },
+        "coarse": {
+          "reasons": [
+            "water",
+            "relief",
+            "directPlane"
+          ],
+          "low": 12.833001203898867,
+          "high": 13.623016138807358,
+          "relief": 0.7900149349084913,
+          "water": 0.03735979923343511,
+          "level": 13.228008671353113,
+          "samples": 91,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "fine": {
+          "reasons": [
+            "water",
+            "relief",
+            "directPlane"
+          ],
+          "low": 12.833001203898867,
+          "high": 13.623016138807358,
+          "relief": 0.7900149349084913,
+          "water": 0.03735979923343511,
+          "level": 13.228008671353113,
+          "samples": 325,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "refined": {
+          "reasons": [
+            "water",
+            "relief",
+            "directPlane"
+          ],
+          "low": 12.833001203898867,
+          "high": 13.623016138807358,
+          "relief": 0.7900149349084913,
+          "water": 0.03735979923343511,
+          "level": 13.228008671353113,
+          "samples": 1225,
+          "collisions": {
+            "buildings": [],
+            "plant": [],
+            "cultivation": 0,
+            "extraction": 0,
+            "road": 0
+          }
+        },
+        "access": {
+          "side": 1,
+          "paths": [
+            [
+              [
+                146.40079686740884,
+                0
+              ],
+              [
+                146.40079686740884,
+                0.9700000000000011
+              ]
+            ],
+            [
+              [
+                148.90079686740884,
+                0.9700000000000015
+              ],
+              [
+                146.40079686740884,
+                0.9700000000000011
+              ],
+              [
+                143.90079686740884,
+                0.9700000000000006
+              ]
+            ],
+            [
+              [
+                143.90079686740884,
+                8.13
+              ],
+              [
+                146.40079686740884,
+                8.13
+              ],
+              [
+                148.90079686740884,
+                8.130000000000003
+              ]
+            ],
+            [
+              [
+                146.40079686740884,
+                0.9700000000000011
+              ],
+              [
+                143.25079686740887,
+                0.9700000000000006
+              ],
+              [
+                143.25079686740887,
+                8.13
+              ],
+              [
+                146.40079686740884,
+                8.13
+              ]
+            ]
+          ],
+          "length": 24.429999999999957,
+          "water": 0.03796354908822593,
+          "grade": 0.054470726239486934,
+          "hit": 0,
+          "samples": 109,
+          "serviceRelief": 0.32641697782875667,
+          "frontFoot": {
+            "root": [
+              146.40080592975772,
+              13.050939078893796,
+              0.9700000000000011
+            ],
+            "error": 0,
+            "penetration": 0
+          },
+          "rearFoot": {
+            "root": [
+              146.4008019314669,
+              12.95708294449948,
+              8.13
+            ],
+            "error": 0,
+            "penetration": 0
+          },
+          "reasons": [
+            "accessWater",
+            "servicePlane"
+          ],
+          "other": [
+            "accessWater",
+            "accessOccupied",
+            "servicePlane"
+          ]
+        },
+        "reasons": [
+          "water",
+          "relief",
+          "directPlane",
+          "accessWater",
+          "servicePlane"
+        ],
+        "hardReasons": [],
+        "feasible": false,
+        "studyEligible": true,
+        "trade": [
+          0.03735979923343511,
+          0.7900149349084913,
+          0.03796354908822593,
+          0.054470726239486934,
+          9.904363582013712
+        ]
+      },
+      "paretoIds": [
+        "compound:site:6951→site:14727:5:70/246:right",
+        "compound:site:6951→site:13713:7:69/231:right",
+        "compound:site:6951→site:14727:5:69/246:right"
+      ],
+      "topIds": [
+        "compound:site:6951→site:14727:5:70/246:right",
+        "compound:site:6951→site:13713:7:69/231:right",
+        "compound:site:6951→site:14727:5:69/246:right",
+        "compound:site:1847→site:14727:4:297/363:right",
+        "compound:site:6951→site:14727:5:182/246:right",
+        "compound:site:6951→site:14727:5:181/246:right",
+        "compound:site:1847→site:14727:4:299/363:right",
+        "compound:site:1847→site:14727:4:298/363:right",
+        "compound:site:6951→site:13713:7:74/231:right",
+        "compound:site:6951→site:14727:5:74/246:right",
+        "compound:site:6951→site:13713:7:73/231:right",
+        "compound:site:6951→site:14727:5:73/246:right"
+      ]
+    }
+  ],
+  "nomination": {
+    "id": "reduction:site:6951→site:14727:5:69/246:right",
+    "profile": "reduction",
+    "route": "site:6951→site:14727:5",
+    "cycle": 0.2804878048780488,
+    "side": 1,
+    "anchor": [
+      144.70964874552934,
+      12.969465792073986,
+      0
+    ],
+    "facility": {
+      "id": "site:6951:B137",
+      "site": "site:6951",
+      "role": "workshop",
+      "x": 136.28536391877654,
+      "z": -6.952100443539752,
+      "width": 3.1,
+      "depth": 3.7,
+      "angle": 0.1001886043458668,
+      "distance": 8.519691025579066
+    },
+    "pad": {
+      "x": 147.73964874552934,
+      "z": 4.550000000000001,
+      "angle": 3.141592653589793,
+      "width": 10.88,
+      "depth": 6.4
+    },
+    "coarse": {
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane"
+      ],
+      "low": 12.7416331773992,
+      "high": 13.413631721493566,
+      "relief": 0.6719985440943663,
+      "water": 0.03749786942184678,
+      "level": 13.077632449446384,
+      "samples": 77,
+      "collisions": {
+        "buildings": [],
+        "plant": [],
+        "cultivation": 0,
+        "extraction": 0,
+        "road": 0
+      }
+    },
+    "fine": {
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane"
+      ],
+      "low": 12.7416331773992,
+      "high": 13.413631721493566,
+      "relief": 0.6719985440943663,
+      "water": 0.03749786942184678,
+      "level": 13.077632449446384,
+      "samples": 273,
+      "collisions": {
+        "buildings": [],
+        "plant": [],
+        "cultivation": 0,
+        "extraction": 0,
+        "road": 0
+      }
+    },
+    "refined": {
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane"
+      ],
+      "low": 12.7416331773992,
+      "high": 13.413631721493566,
+      "relief": 0.6719985440943663,
+      "water": 0.03749786942184678,
+      "level": 13.077632449446384,
+      "samples": 1025,
+      "collisions": {
+        "buildings": [],
+        "plant": [],
+        "cultivation": 0,
+        "extraction": 0,
+        "road": 0
+      }
+    },
+    "access": {
+      "side": 1,
+      "paths": [
+        [
+          [
+            144.70964874552934,
+            0
+          ],
+          [
+            144.70964874552934,
+            0.9700000000000002
+          ]
+        ],
+        [
+          [
+            147.20964874552934,
+            0.9700000000000006
+          ],
+          [
+            144.70964874552934,
+            0.9700000000000002
+          ],
+          [
+            142.20964874552934,
+            0.9699999999999998
+          ]
+        ],
+        [
+          [
+            142.20964874552934,
+            8.129999999999999
+          ],
+          [
+            144.70964874552934,
+            8.13
+          ],
+          [
+            147.20964874552934,
+            8.13
+          ]
+        ],
+        [
+          [
+            144.70964874552934,
+            0.9700000000000002
+          ],
+          [
+            141.55964874552933,
+            0.9699999999999998
+          ],
+          [
+            141.55964874552933,
+            8.129999999999999
+          ],
+          [
+            144.70964874552934,
+            8.13
+          ]
+        ]
+      ],
+      "length": 24.430000000000014,
+      "water": 0.03809020481972248,
+      "grade": 0.05428835648441729,
+      "hit": 0,
+      "samples": 111,
+      "serviceRelief": 0.32596022797378943,
+      "frontFoot": {
+        "root": [
+          144.7096684914538,
+          12.96010689565127,
+          0.9700000000000002
+        ],
+        "error": 0,
+        "penetration": 0
+      },
+      "rearFoot": {
+        "root": [
+          144.70965983428616,
+          12.86527361946194,
+          8.13
+        ],
+        "error": 0,
+        "penetration": 0
+      },
+      "reasons": [
+        "accessWater",
+        "servicePlane"
+      ],
+      "other": [
+        "accessWater",
+        "servicePlane"
+      ]
+    },
+    "reasons": [
+      "water",
+      "relief",
+      "directPlane",
+      "accessWater",
+      "servicePlane"
+    ],
+    "hardReasons": [],
+    "feasible": false,
+    "studyEligible": true,
+    "trade": [
+      0.03749786942184678,
+      0.6719985440943663,
+      0.03809020481972248,
+      0.05428835648441729,
+      8.519691025579066
+    ]
+  },
+  "waterFirst": {
+    "id": "reduction:site:6951→site:14727:5:181/246:right",
+    "profile": "reduction",
+    "route": "site:6951→site:14727:5",
+    "cycle": 0.7357723577235772,
+    "side": 1,
+    "anchor": [
+      212,
+      15.903131192955701,
+      122.13443228260012
+    ],
+    "facility": {
+      "id": "site:11300:B6",
+      "site": "site:11300",
+      "role": "workshop",
+      "x": 222.35474840221977,
+      "z": 107.04467609372438,
+      "width": 3.1,
+      "depth": 3.7,
+      "angle": 0,
+      "distance": 15.900149004561719
+    },
+    "pad": {
+      "x": 207.45,
+      "z": 125.16443228260012,
+      "angle": 1.5707963267948966,
+      "width": 10.88,
+      "depth": 6.4
+    },
+    "coarse": {
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane"
+      ],
+      "low": 15.659046390738713,
+      "high": 17.40135972423344,
+      "relief": 1.742313333494728,
+      "water": 0.035263921954518676,
+      "level": 16.530203057486077,
+      "samples": 77,
+      "collisions": {
+        "buildings": [],
+        "plant": [],
+        "cultivation": 0,
+        "extraction": 0,
+        "road": 0
+      }
+    },
+    "fine": {
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane"
+      ],
+      "low": 15.659046390738713,
+      "high": 17.40135972423344,
+      "relief": 1.742313333494728,
+      "water": 0.035263921954518676,
+      "level": 16.530203057486077,
+      "samples": 273,
+      "collisions": {
+        "buildings": [],
+        "plant": [],
+        "cultivation": 0,
+        "extraction": 0,
+        "road": 0
+      }
+    },
+    "refined": {
+      "reasons": [
+        "water",
+        "relief",
+        "directPlane"
+      ],
+      "low": 15.659046390738713,
+      "high": 17.40135972423344,
+      "relief": 1.742313333494728,
+      "water": 0.035263921954518676,
+      "level": 16.530203057486077,
+      "samples": 1025,
+      "collisions": {
+        "buildings": [],
+        "plant": [],
+        "cultivation": 0,
+        "extraction": 0,
+        "road": 0
+      }
+    },
+    "access": {
+      "side": 1,
+      "paths": [
+        [
+          [
+            212,
+            122.13443228260012
+          ],
+          [
+            211.03,
+            122.13443228260012
+          ]
+        ],
+        [
+          [
+            211.03,
+            124.63443228260012
+          ],
+          [
+            211.03,
+            122.13443228260012
+          ],
+          [
+            211.03,
+            119.63443228260012
+          ]
+        ],
+        [
+          [
+            203.86999999999998,
+            119.63443228260012
+          ],
+          [
+            203.86999999999998,
+            122.13443228260012
+          ],
+          [
+            203.86999999999998,
+            124.63443228260012
+          ]
+        ],
+        [
+          [
+            211.03,
+            122.13443228260012
+          ],
+          [
+            211.03,
+            118.98443228260011
+          ],
+          [
+            203.86999999999998,
+            118.98443228260011
+          ],
+          [
+            203.86999999999998,
+            122.13443228260012
+          ]
+        ]
+      ],
+      "length": 24.430000000000035,
+      "water": 0.035691000527693154,
+      "grade": 0.14663851957615012,
+      "hit": 0,
+      "samples": 111,
+      "serviceRelief": 0.8303726108054796,
+      "frontFoot": {
+        "root": [
+          211.03,
+          15.93991932587355,
+          122.13466013029657
+        ],
+        "error": 1.7763568394002505e-15,
+        "penetration": 0
+      },
+      "rearFoot": {
+        "root": [
+          203.86999999999998,
+          16.190017214482495,
+          122.1347285359694
+        ],
+        "error": 0,
+        "penetration": 0
+      },
+      "reasons": [
+        "accessWater",
+        "servicePlane"
+      ],
+      "other": [
+        "accessWater",
+        "accessOccupied",
+        "servicePlane"
+      ]
+    },
+    "reasons": [
+      "water",
+      "relief",
+      "directPlane",
+      "accessWater",
+      "servicePlane"
+    ],
+    "hardReasons": [],
+    "feasible": false,
+    "studyEligible": true,
+    "trade": [
+      0.035263921954518676,
+      1.742313333494728,
+      0.035691000527693154,
+      0.14663851957615012,
+      15.900149004561719
+    ]
+  },
+  "selectionPolicy": "support study: fewer hard/total reasons then relief, service relief, access grade, distance, water; not admission or universal utility. Water-first alternative retained.",
+  "patch": {
+    "schema": 1,
+    "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+    "tick": 144,
+    "sourceGrid": {
+      "size": 127,
+      "spacing": 4,
+      "half": 252,
+      "i0": 96,
+      "i1": 104,
+      "j0": 61,
+      "j1": 68
+    },
+    "worldBounds": {
+      "x0": 132,
+      "x1": 164,
+      "z0": -8,
+      "z1": 20
+    },
+    "candidateId": "reduction:site:6951→site:14727:5:69/246:right",
+    "facilityId": "site:6951:B137",
+    "routeId": "site:6951→site:14727:5",
+    "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+    "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+    "id": "ccafdae7"
+  }
+}
