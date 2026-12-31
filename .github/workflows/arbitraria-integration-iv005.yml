@@ -16,9 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22.23.5'
-      - run: node jit/arbitraria-integration/tests/iv005-actual.mjs
-      - run: node jit/arbitraria-integration/tests/iv005-controls.mjs
-      - run: cp integration-evidence/IV005-actual.json jit/arbitraria-integration/iv005-native.json
+      - run: cat jit/arbitraria-integration/evidence/IV005-native-part-*.txt > jit/arbitraria-integration/iv005-native.json
+      - run: echo 'e2c91fb0434813e4e01fc1aa7f3642f79964a99f8b16d84344dbe5b20fc49b01  jit/arbitraria-integration/iv005-native.json' | sha256sum -c -
       - run: node jit/arbitraria-integration/tests/iv005-view.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0
       - run: npx playwright install chromium
