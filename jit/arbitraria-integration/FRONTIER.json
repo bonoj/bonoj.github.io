@@ -3,17 +3,14 @@
   "track": "arbitraria-integration",
   "sequence": 9,
   "milestone": "L06-shadow-diagnosis",
-  "status": "investigating",
+  "status": "diagnosed-awaiting-direction",
   "question": "What differs in slider vs continuous-time shadow rendering, and which pass or quantization causes the observed flicker?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Read-only controlled comparison in actual L05 public view, same fixed camera and sun times, static vs moving actors, full versus direct-only rendering. Diagnose before patching; human baseline accepted with follow-up issue. No private compute/writes or canonical adoption.",
+  "next": "Ask whether at 1× or overview and whether shadow edges shimmer or entire shadow disappears/flashes. If needed, use actual handset A/B with fixed sun or temporarily separate direct map from AO/volume; compare same sun angle steps. Prefer world-stable finer local/cascaded shadow coverage with overlap or appropriate temporal filtering, retaining coarse regional coverage, correct topology and terrain receive-only; no blind resolution/bias, no stepwise sun, no private compute.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
-  "inFlight": {
-    "id": "L06-shadow-diagnosis",
-    "mode": "test-only harness; no runtime patch"
-  },
+  "inFlight": null,
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-integration/",
@@ -218,5 +215,13 @@
     "liveSHA": "02d1f5400f88e507b530c374ef9a3e79d83995330f5ae7b7fd219d3c2a4a03fa",
     "evidence": "evidence/L04.json",
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v5.html?v=bc461ba8ee3fc1ed9626a7baf25eb3b849577b66"
+  },
+  "shadowDiagnosis": {
+    "id": "L06-shadow-diagnosis",
+    "at": "2026-12-31T12:24:44.613Z",
+    "run": 52963519476,
+    "source": "6c475626fb994a1ca8e4fd352dcced83b8c15c99",
+    "evidence": "evidence/L06-shadow-diagnosis.json",
+    "finding": "software matched slider and continuous static forest output; fixed sun stable; 18cm regional shadow texel plus cadence plausible, handset symptom not reproduced"
   }
 }
