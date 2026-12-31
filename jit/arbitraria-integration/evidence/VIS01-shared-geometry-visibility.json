@@ -720,6 +720,75 @@
       "result": "sparse reference-only compact packing and actual ray world succeeded; six CPU/GPU ray comparisons"
     }
   ],
-  "live": null,
-  "handsetAcceptance": false
+  "live": {
+    "publisher": 52988057294,
+    "observer": 52988099523,
+    "bytes": {
+      "commit": "9c51a0344b00c6f29286d1ddfeff2bd748a2cb13",
+      "count": 5,
+      "attempt": 1
+    },
+    "boot": {
+      "time": 24315,
+      "day": 87,
+      "sourceCells": 509,
+      "geometry": {
+        "active": true,
+        "supported": true,
+        "reason": "shared bounded ray visibility",
+        "materials": 740,
+        "staticBuilds": 1,
+        "dynamicBuilds": 1,
+        "dynamicRefits": 8,
+        "static": {
+          "meshes": 1250,
+          "vertices": 1896460,
+          "triangles": 669234
+        },
+        "moving": {
+          "meshes": 2061,
+          "vertices": 139038,
+          "triangles": 67794,
+          "active": {
+            "active": 1082,
+            "triangles": 51466
+          }
+        },
+        "staticMs": 0,
+        "dynamicMs": 9,
+        "prepareMs": 10.5,
+        "shadowMaps": 0,
+        "mode": "geometry-raster direct light visibility",
+        "lightMode": "sun",
+        "shadowRequested": true,
+        "emitters": []
+      },
+      "lanterns": [
+        {
+          "kind": "point",
+          "position": [
+            226.12,
+            15.297679397391756,
+            81.52
+          ],
+          "intensity": 110
+        },
+        {
+          "kind": "point",
+          "position": [
+            244.48,
+            16.31650528170656,
+            119.47999999999999
+          ],
+          "intensity": 100
+        }
+      ],
+      "nativeMaps": false,
+      "sha": "d95c3708547b3bdf3796cee3b42f46ca35ba5201e1582f6bbecec18b77738f2c",
+      "errors": []
+    }
+  },
+  "handsetAcceptance": false,
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-visibility.html?v=9c51a0344b00c6f29286d1ddfeff2bd748a2cb13",
+  "comparator": "https://bonoj.github.io/jit/arbitraria-integration/settlement-cultivation.html?v=7ffe18c2e61a66799f3fcaf3dcb9a577090952d7"
 }
