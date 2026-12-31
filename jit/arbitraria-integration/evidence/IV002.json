@@ -1,0 +1,605 @@
+{
+  "id": "IV002",
+  "status": "qualified-await-live",
+  "source": "be844def30c2a00e836fb3c6b4794a693ded2e22",
+  "prefixProbe": 52897757244,
+  "paidRoadPilot": 52898229931,
+  "qualification": 52898643984,
+  "nativeSHA256": "8dd5260ec13c41a6fb6eeabccfb58e4d709088282790df7691dd3a8c192d26dc",
+  "native": {
+    "schema": 1,
+    "kind": "arbitraria-shared-regional-continuation",
+    "status": "passed",
+    "clock": {
+      "anchorRegionalTick": 144,
+      "anchorMetInterval": 30,
+      "anchorEnvironmentDay": 42,
+      "declaredMapping": "starting after exact MET005 replay, one forward civic interval per environmental step; historical A007/MET005 prefixes are not retroactively simultaneous; no calibrated calendar duration",
+      "horizon": 6
+    },
+    "source": {
+      "transportSHA256": "31a94ea8ac19f271aef80e2590ef53ed5c83663fa783191baefda1d9a1c12ee7",
+      "rawSHA256": "b1b0dc5364cb5fe90094f24c5adb167aa63c2839766e77e436c7d8e46cc72e43",
+      "frameSHA256": "b8f64a67a0b1e7426c45fee96390d3170cd417e633dd21b605f94a307365c03d",
+      "regionalTicks": 144,
+      "projects": 274,
+      "depotFrames": 145,
+      "cultivationFrames": 116
+    },
+    "met": {
+      "transportSHA256": "f124cef4a5fe92a26e49f842c31b29c1ef0c500088ce6a7fdc7beb377541f142",
+      "frames": 34,
+      "commands": 33,
+      "arrivedInterval": 28,
+      "lot": "raw:harvest"
+    },
+    "legacy": {
+      "authority": "A007 proxy accounts, legacy reserved projects and extraction are frozen; never spent by new typed owner",
+      "balances": {
+        "site:14727": 11593,
+        "site:6951": 11177,
+        "site:9603": 15778,
+        "site:1847": 14659,
+        "site:12777": 16286,
+        "site:11300": 4833,
+        "site:13713": 4372
+      },
+      "remaining": 78698,
+      "pending": [
+        {
+          "id": "site:6951:B141",
+          "stage": "shell",
+          "reserved": 5,
+          "spent": 28
+        },
+        {
+          "id": "site:11300:B93",
+          "stage": "shell",
+          "reserved": 6,
+          "spent": 31
+        },
+        {
+          "id": "site:6951:B144",
+          "stage": "reserved",
+          "reserved": 28,
+          "spent": 0
+        }
+      ],
+      "source": {
+        "transportSHA256": "31a94ea8ac19f271aef80e2590ef53ed5c83663fa783191baefda1d9a1c12ee7",
+        "rawSHA256": "b1b0dc5364cb5fe90094f24c5adb167aa63c2839766e77e436c7d8e46cc72e43",
+        "frameSHA256": "b8f64a67a0b1e7426c45fee96390d3170cd417e633dd21b605f94a307365c03d",
+        "regionalTicks": 144,
+        "projects": 274,
+        "depotFrames": 145,
+        "cultivationFrames": 116
+      }
+    },
+    "commands": [
+      {
+        "id": "iv2:tick:1",
+        "kind": "advance",
+        "tick": 145,
+        "expectedRevision": "855d12656687d587522b13617654b291527b8ae5f2afe69d5a7dae480bef142a"
+      },
+      {
+        "id": "iv2:tick:2",
+        "kind": "advance",
+        "tick": 146,
+        "expectedRevision": "ad853974b728b18bef0a7b95f1a5b28b34232612d740e5f802b3b11377542384"
+      },
+      {
+        "id": "iv2:tick:3",
+        "kind": "advance",
+        "tick": 147,
+        "expectedRevision": "3c4e7b120dd680550b66f57494f593ad2774265eaffe08db5ae6402d56d59085"
+      },
+      {
+        "id": "iv2:tick:4",
+        "kind": "advance",
+        "tick": 148,
+        "expectedRevision": "3b32f2472817906cb62085d9709da01c0f43402cf26695c9e2666ecc510f60b0"
+      },
+      {
+        "id": "iv2:tick:5",
+        "kind": "advance",
+        "tick": 149,
+        "expectedRevision": "8d18be72f6654cd5d9df160c35f160d2c578bd2e0365e6cf582f53dd41d47ee7"
+      },
+      {
+        "id": "iv2:tick:6",
+        "kind": "advance",
+        "tick": 150,
+        "expectedRevision": "44c73aea5ae2867fa7fefb9692cba0132f7281c9990c5777ee6b12ad64f53d62"
+      }
+    ],
+    "tests": {
+      "exactCapsuleFiles": 47,
+      "replayed": true,
+      "matchedPrefix": true,
+      "rejected": [
+        "only shared advance",
+        "stale shared revision",
+        "nonsequential shared tick",
+        "duplicate shared event",
+        "shared horizon"
+      ],
+      "canonicalChanges": false,
+      "physicalOwner": "replayed MET005 landscape and typed custody",
+      "civicOwner": "exact A007 replayed population/food; original aggregate construction/material frozen",
+      "replayHash": "4149f3cf6a5a1d6de38a1fb032714538ad7ce7b91197a21011da1ff99c740ed6",
+      "stateHash": "0bf52ea72ef5d742c4c7c6f9124c5f3a931ea4b5e4449f7eac6e7f8576edc36e"
+    },
+    "authority": "native deterministic continuation; old A007 static reference plus live physical and civic values; no new building, typed debit or processing.",
+    "summary": [
+      {
+        "tick": 144,
+        "day": 42,
+        "pop": 183,
+        "food": 550,
+        "plots": 534,
+        "workshop": 13,
+        "local": 1,
+        "preferred": "site:11300:B43",
+        "need": [
+          [
+            "workshop",
+            "reuse-candidate"
+          ]
+        ],
+        "openRoutes": 3,
+        "alternativeFoodRoutes": null,
+        "foodTransfers": 0
+      },
+      {
+        "tick": 145,
+        "day": 43,
+        "pop": 180,
+        "food": 503,
+        "plots": 417,
+        "workshop": 14,
+        "local": 1,
+        "preferred": "site:11300:B43",
+        "need": [
+          [
+            "workshop",
+            "reuse-candidate"
+          ]
+        ],
+        "openRoutes": 3,
+        "alternativeFoodRoutes": 3,
+        "foodTransfers": 0
+      },
+      {
+        "tick": 146,
+        "day": 44,
+        "pop": 173,
+        "food": 471,
+        "plots": 420,
+        "workshop": 14,
+        "local": 1,
+        "preferred": "site:11300:B43",
+        "need": [
+          [
+            "workshop",
+            "reuse-candidate"
+          ]
+        ],
+        "openRoutes": 3,
+        "alternativeFoodRoutes": 3,
+        "foodTransfers": 0
+      },
+      {
+        "tick": 147,
+        "day": 45,
+        "pop": 171,
+        "food": 438,
+        "plots": 423,
+        "workshop": 14,
+        "local": 1,
+        "preferred": "site:11300:B43",
+        "need": [
+          [
+            "workshop",
+            "reuse-candidate"
+          ]
+        ],
+        "openRoutes": 3,
+        "alternativeFoodRoutes": 3,
+        "foodTransfers": 1
+      },
+      {
+        "tick": 148,
+        "day": 46,
+        "pop": 169,
+        "food": 404,
+        "plots": 421,
+        "workshop": 14,
+        "local": 1,
+        "preferred": "site:11300:B43",
+        "need": [
+          [
+            "workshop",
+            "reuse-candidate"
+          ]
+        ],
+        "openRoutes": 3,
+        "alternativeFoodRoutes": 3,
+        "foodTransfers": 1
+      },
+      {
+        "tick": 149,
+        "day": 47,
+        "pop": 167,
+        "food": 372,
+        "plots": 423,
+        "workshop": 14,
+        "local": 1,
+        "preferred": "site:11300:B43",
+        "need": [
+          [
+            "workshop",
+            "reuse-candidate"
+          ]
+        ],
+        "openRoutes": 3,
+        "alternativeFoodRoutes": 3,
+        "foodTransfers": 1
+      },
+      {
+        "tick": 150,
+        "day": 48,
+        "pop": 167,
+        "food": 334,
+        "plots": 400,
+        "workshop": 14,
+        "local": 1,
+        "preferred": "site:11300:B43",
+        "need": [
+          [
+            "workshop",
+            "reuse-candidate"
+          ]
+        ],
+        "openRoutes": 3,
+        "alternativeFoodRoutes": 3,
+        "foodTransfers": 1
+      }
+    ]
+  },
+  "browser": {
+    "status": "passed",
+    "live": false,
+    "rows": [
+      {
+        "idx": 0,
+        "tick": 144,
+        "mode": "cargo",
+        "control": false,
+        "headcount": 183,
+        "food": 550,
+        "stock": 80,
+        "local": 1,
+        "regional": 13,
+        "preferred": "site:11300:B43",
+        "overlay": {
+          "lines": 5,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": false,
+          "volume": true,
+          "submission": {
+            "calls": 554,
+            "triangles": 77778,
+            "lines": 787866,
+            "ms": 905.0999999999767
+          }
+        }
+      },
+      {
+        "idx": 6,
+        "tick": 150,
+        "mode": "cargo",
+        "control": false,
+        "headcount": 167,
+        "food": 334,
+        "stock": 80,
+        "local": 1,
+        "regional": 14,
+        "preferred": "site:11300:B43",
+        "overlay": {
+          "lines": 5,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 183,
+            "triangles": 138952,
+            "lines": 759379,
+            "ms": 61.89999999990687
+          }
+        }
+      },
+      {
+        "idx": 6,
+        "tick": 150,
+        "mode": "reuse",
+        "control": false,
+        "headcount": 167,
+        "food": 334,
+        "stock": 80,
+        "local": 1,
+        "regional": 14,
+        "preferred": "site:11300:B43",
+        "overlay": {
+          "lines": 17,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 183,
+            "triangles": 138952,
+            "lines": 759379,
+            "ms": 10.5
+          }
+        }
+      },
+      {
+        "idx": 6,
+        "tick": 150,
+        "mode": "routes",
+        "control": false,
+        "headcount": 167,
+        "food": 334,
+        "stock": 80,
+        "local": 1,
+        "regional": 14,
+        "preferred": "site:11300:B43",
+        "overlay": {
+          "lines": 22,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 94,
+            "triangles": 133030,
+            "lines": 754372,
+            "ms": 13.899999999906868
+          }
+        }
+      },
+      {
+        "idx": 6,
+        "tick": 150,
+        "mode": "reuse",
+        "control": true,
+        "headcount": 167,
+        "food": 334,
+        "stock": 80,
+        "local": 1,
+        "regional": 14,
+        "preferred": "site:11300:B43",
+        "overlay": {
+          "lines": 2,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 89,
+            "triangles": 133030,
+            "lines": 759433,
+            "ms": 6.200000000069849
+          }
+        }
+      },
+      {
+        "idx": 6,
+        "tick": 150,
+        "mode": "reuse",
+        "control": false,
+        "headcount": 167,
+        "food": 334,
+        "stock": 80,
+        "local": 1,
+        "regional": 14,
+        "preferred": "site:11300:B43",
+        "overlay": {
+          "lines": 17,
+          "meshes": 0,
+          "casters": 0
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true,
+          "submission": {
+            "calls": 79,
+            "triangles": 133030,
+            "lines": 753112,
+            "ms": 15.599999999976717
+          }
+        }
+      }
+    ],
+    "errors": []
+  },
+  "receipt": "iv002-data.json",
+  "candidate": "fefd50e6b74ea55df5152a86ef71f0870688e803",
+  "privateCompute": false,
+  "canonicalChanges": false
+}
