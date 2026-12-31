@@ -1,0 +1,1294 @@
+{
+  "schema": 1,
+  "id": "AGR05B",
+  "source": "faee69258c4cb23f34024428ec1c8f713397db44",
+  "previous": "b5a2c00baa0de02a700ff715d33d25e4efe1990d",
+  "scope": [
+    {
+      "path": "jit/arbitraria-integration/farm-planner-v8.mjs",
+      "blob": "68e9706614eecff192b5d1c9c6ddea6adf8379a7"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-domain-v8.mjs",
+      "blob": "b26146a1f05ca8b80a1c6a99b44b9ef8839c360a"
+    },
+    {
+      "path": "jit/arbitraria-integration/daily-owner-v9.mjs",
+      "blob": "bb2424fbc02d3209077f56314a972c7d5f70d2f8"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-world-v9.mjs",
+      "blob": "125067a9c64decec7a70718e43b548802c56b7f6"
+    },
+    {
+      "path": "jit/arbitraria-integration/reserve-policy-v3.mjs",
+      "blob": "e78d553a01414639dcdd4f5f14470f5f7e606e95"
+    },
+    {
+      "path": "jit/arbitraria-integration/daily-civic-v5.mjs",
+      "blob": "cbf58624e4596756306cebc0e58bc54215c61a3e"
+    },
+    {
+      "path": "jit/arbitraria-integration/construction-worker-v5.mjs",
+      "blob": "6bcd2c0a3bef23a884e94d0e071095e379596ad5"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v18.mjs",
+      "blob": "8593bd19f33c4dcf88d8c2a3f2a9e5c82fc6cf48"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-workforce.html",
+      "blob": "b1f36fad3d8eebcd60f82b6552ade07c6fe90157"
+    }
+  ],
+  "run": 53008199314,
+  "nativeRun": 53008199311,
+  "proof": {
+    "initial": {
+      "target": 24222,
+      "sha": "e5193bc7d41cd3fe967c8ccfd861713089b5b1ceb9653938ad072cb46ee706a4"
+    },
+    "boundary": 648000,
+    "admitted": {
+      "id": "site:11300:slot:016",
+      "releaseAt": 643200,
+      "admittedDay": 96,
+      "from": [
+        229.6,
+        14.751370554993596,
+        68.8
+      ],
+      "fromHeading": -1.9255019788058374,
+      "to": [
+        232,
+        14.59268158121093,
+        75.6
+      ],
+      "node": 5919,
+      "route": {
+        "id": "farm:readmit:96:site:11300:slot:016",
+        "from": "site:11300:slot:016",
+        "to": 5919,
+        "points": [
+          [
+            229.6,
+            14.751370554993596,
+            68.8
+          ],
+          [
+            230,
+            14.49276204333276,
+            75.6
+          ],
+          [
+            232,
+            14.59268158121093,
+            75.6
+          ]
+        ]
+      },
+      "travelTicks": 1505,
+      "time": 1583,
+      "headingStart": -1.5120405040791731,
+      "headingEnd": -3.141592653589789,
+      "length": 8.819156242540084,
+      "sourceRole": "porter",
+      "sourceKey": "wastePrimary",
+      "authority": "actual finished workface via qualified industrial corridor to farm station"
+    },
+    "job": {
+      "kind": "relocate",
+      "at": 666000,
+      "end": 667583,
+      "from": [
+        229.6,
+        14.751370554993596,
+        68.8
+      ],
+      "to": [
+        232,
+        14.59268158121093,
+        75.6
+      ],
+      "fromHeading": -1.9255019788058374,
+      "toHeading": -3.141592653589789,
+      "startHeading": -1.5120405040791731,
+      "route": {
+        "id": "farm:readmit:96:site:11300:slot:016",
+        "from": "site:11300:slot:016",
+        "to": 5919,
+        "points": [
+          [
+            229.6,
+            14.751370554993596,
+            68.8
+          ],
+          [
+            230,
+            14.49276204333276,
+            75.6
+          ],
+          [
+            232,
+            14.59268158121093,
+            75.6
+          ]
+        ]
+      },
+      "travelTicks": 1505,
+      "turnTicks": 78,
+      "edges": 2,
+      "releaseAt": 643200
+    },
+    "oldRoot": [
+      229.6,
+      14.751370554993596,
+      68.8
+    ],
+    "newRoot": [
+      229.6,
+      14.751370554993596,
+      68.8
+    ],
+    "samples": [
+      {
+        "time": 666001,
+        "root": [
+          229.6,
+          14.751370554993596,
+          68.8
+        ],
+        "phase": "relocate",
+        "blend": 0
+      },
+      {
+        "time": 666079,
+        "root": [
+          229.60000091039345,
+          14.75136992267912,
+          68.80001547668866
+        ],
+        "phase": "relocate",
+        "blend": 0.015151515151515152
+      },
+      {
+        "time": 666830,
+        "root": [
+          229.90842696657054,
+          14.548054712539294,
+          74.04325843169919
+        ],
+        "phase": "relocate",
+        "blend": 1
+      },
+      {
+        "time": 667582,
+        "root": [
+          231.99998508003955,
+          14.58621601136653,
+          75.6
+        ],
+        "phase": "relocate",
+        "blend": 0.015151515151515152
+      },
+      {
+        "time": 667583,
+        "root": [
+          232,
+          14.58622042860597,
+          75.6
+        ],
+        "phase": "walk",
+        "blend": 0
+      }
+    ],
+    "work": {
+      "kind": "tend",
+      "toolId": "site:11300:slot:016:cultivator-kit",
+      "toolKind": "hoe",
+      "at": 691934,
+      "end": 692729,
+      "from": [
+        236,
+        14.714124368478796,
+        111.6
+      ],
+      "to": [
+        236,
+        14.714124368478796,
+        111.6
+      ],
+      "fromHeading": 3.141592654,
+      "toHeading": 3.141592653589793,
+      "plot": 11679,
+      "area": 2.8935921541542404,
+      "cropEpoch": 9,
+      "heading": 3.141592653589793,
+      "station": [
+        236,
+        14.714124368478796,
+        111.6
+      ],
+      "row": 111.38666666666667
+    },
+    "tool": {
+      "kind": "tend",
+      "toolKind": "hoe",
+      "toolId": "site:11300:slot:016:cultivator-kit",
+      "plot": 11679,
+      "phase": 0.49937106918238994,
+      "engaged": true,
+      "contact": false,
+      "target": [
+        236.00177821833935,
+        14.976733603124424,
+        111.38666666666667
+      ],
+      "actualTip": [
+        236.00177821833935,
+        14.976733603124424,
+        111.38666666666667
+      ],
+      "leftGripError": 0,
+      "rightGripError": 2.7755575615628914e-17,
+      "targetError": 0,
+      "groundClearance": 0.29799016213290663,
+      "desiredClearance": 0.2979901621329057,
+      "workfaceDistance": 0.21333333333332405,
+      "authority": "projection of actual native lease only",
+      "geometryTip": [
+        236.00177821833935,
+        14.976733603124424,
+        111.38666666666667
+      ],
+      "geometryTipError": 0,
+      "geometryLeftGripError": 0,
+      "geometryRightGripError": 0
+    },
+    "proof": {
+      "target": 692730,
+      "sha": "d2ae5473f570552d323224dbafbb60bfb64b57edf4cd8233f9c9fe9e3e31e8a6"
+    },
+    "visible": [
+      "site:11300:slot:016",
+      "site:11300:slot:017",
+      "site:11300:slot:021",
+      "site:11300:slot:018",
+      "site:11300:slot:019",
+      "site:11300:slot:020",
+      "site:11300:slot:001",
+      "site:11300:slot:002",
+      "site:11300:slot:003",
+      "site:11300:slot:004",
+      "site:11300:slot:005",
+      "site:11300:slot:006",
+      "site:11300:slot:007",
+      "site:11300:slot:008",
+      "site:11300:slot:009",
+      "site:11300:slot:010",
+      "site:11300:slot:011",
+      "site:11300:slot:012",
+      "site:11300:slot:013",
+      "site:11300:slot:014",
+      "site:11300:slot:015"
+    ],
+    "errors": []
+  },
+  "nativeProof": {
+    "trace": [
+      {
+        "day": 88,
+        "population": 27,
+        "food": 51,
+        "paid": 37,
+        "activeFarm": 15,
+        "roster": 15,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 26,
+        "remainingSeed": 0,
+        "sha": "c2ec0260ac6d227d451cfe3bd1e8494857caf9b9801d4f625372d18b5b306f83"
+      },
+      {
+        "day": 89,
+        "population": 27,
+        "food": 34,
+        "paid": 37,
+        "activeFarm": 15,
+        "roster": 15,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 8,
+        "remainingSeed": 2,
+        "sha": "89e6ef73ea20c18d6a2c94e7bccd0a97514d920cff62a40c8d06b38778ded43e"
+      },
+      {
+        "day": 90,
+        "population": 27,
+        "food": 40,
+        "paid": 37,
+        "activeFarm": 15,
+        "roster": 15,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 33,
+        "remainingSeed": 6,
+        "sha": "d98f806a097ccc0d5e8e70cdbf03283e17539da07d3c5b364e3a12bff4e4f422"
+      },
+      {
+        "day": 91,
+        "population": 27,
+        "food": 22,
+        "paid": 43,
+        "activeFarm": 15,
+        "roster": 15,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 7,
+        "remainingSeed": 5,
+        "sha": "c57a7db5dbc02c242ea1c76d52de0cf56b69b83b201f527b1ba1bff46acba11e"
+      },
+      {
+        "day": 92,
+        "population": 27,
+        "food": 16,
+        "paid": 59,
+        "activeFarm": 15,
+        "roster": 15,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 21,
+        "remainingSeed": 9,
+        "sha": "22a22cf38eef762f48c54e51ef805bfc30481e5e9744a6141aad2a83b7e1ddeb"
+      },
+      {
+        "day": 93,
+        "population": 27,
+        "food": 14,
+        "paid": 65,
+        "activeFarm": 15,
+        "roster": 15,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 23,
+        "remainingSeed": 6,
+        "sha": "6fa98ab90114c1f0af574767523acb6332ac9b8f4f6e905aaaabdd0c24ad3605"
+      },
+      {
+        "day": 94,
+        "population": 27,
+        "food": 15,
+        "paid": 66,
+        "activeFarm": 15,
+        "roster": 15,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 28,
+        "remainingSeed": 4,
+        "sha": "8f214ee18ac49f85445ae5679fee61322b4f220d7d93323f948d7b3c4d0533f7"
+      },
+      {
+        "day": 95,
+        "population": 27,
+        "food": 5,
+        "paid": 69,
+        "activeFarm": 15,
+        "roster": 15,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 15,
+        "remainingSeed": 4,
+        "sha": "725daadc98dcc8297f6d7cbbc16d0b534c5f83783147ce2cdc206c8a64391a57"
+      },
+      {
+        "day": 96,
+        "population": 27,
+        "food": 11,
+        "paid": 72,
+        "activeFarm": 21,
+        "roster": 21,
+        "admissions": 6,
+        "denied": [],
+        "priorWork": 0,
+        "seals": 33,
+        "remainingSeed": 2,
+        "sha": "f9efda2eff8cec56b5cd44b5e881681077f17afd5df5a1bb5c7ba707d880c5a5"
+      },
+      {
+        "day": 97,
+        "population": 24,
+        "food": 0,
+        "paid": 72,
+        "activeFarm": 21,
+        "roster": 21,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 25,
+        "seals": 7,
+        "remainingSeed": 7,
+        "sha": "1692a1489fd5962c4e932a0ee58e82237c9aa35236b85066a13e7ff4ebf89abf"
+      },
+      {
+        "day": 98,
+        "population": 24,
+        "food": 10,
+        "paid": 72,
+        "activeFarm": 21,
+        "roster": 21,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 41,
+        "seals": 32,
+        "remainingSeed": 5,
+        "sha": "cc4dfa5388336e8d74972d24eda0051e0663805fdb80f945d84797fc58c6e5f6"
+      },
+      {
+        "day": 99,
+        "population": 23,
+        "food": 0,
+        "paid": 72,
+        "activeFarm": 21,
+        "roster": 21,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 20,
+        "seals": 11,
+        "remainingSeed": 6,
+        "sha": "b54d65f3e10c0af36256519aac247cbb92aa8730656305fece3fa4e12d507698"
+      },
+      {
+        "day": 100,
+        "population": 23,
+        "food": 13,
+        "paid": 72,
+        "activeFarm": 21,
+        "roster": 21,
+        "admissions": 0,
+        "denied": [],
+        "priorWork": 43,
+        "seals": 34,
+        "remainingSeed": 5,
+        "sha": "61aeee12e788c5ad26e79d0fe1748eb3346b2d03f761d68a7bf293e9cb9ace01"
+      }
+    ],
+    "admissions": [
+      {
+        "day": 96,
+        "root": {
+          "id": "site:11300:slot:016",
+          "role": "porter",
+          "key": "wastePrimary",
+          "point": [
+            229.6,
+            14.751370554993596,
+            68.8
+          ],
+          "heading": -1.9255019788058374,
+          "releaseAt": 643200
+        },
+        "a": {
+          "id": "site:11300:slot:016",
+          "releaseAt": 643200,
+          "admittedDay": 96,
+          "from": [
+            229.6,
+            14.751370554993596,
+            68.8
+          ],
+          "fromHeading": -1.9255019788058374,
+          "to": [
+            232,
+            14.59268158121093,
+            75.6
+          ],
+          "node": 5919,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:016",
+            "from": "site:11300:slot:016",
+            "to": 5919,
+            "points": [
+              [
+                229.6,
+                14.751370554993596,
+                68.8
+              ],
+              [
+                230,
+                14.49276204333276,
+                75.6
+              ],
+              [
+                232,
+                14.59268158121093,
+                75.6
+              ]
+            ]
+          },
+          "travelTicks": 1505,
+          "time": 1583,
+          "headingStart": -1.5120405040791731,
+          "headingEnd": -3.141592653589789,
+          "length": 8.819156242540084,
+          "sourceRole": "porter",
+          "sourceKey": "wastePrimary",
+          "authority": "actual finished workface via qualified industrial corridor to farm station"
+        },
+        "job": {
+          "kind": "relocate",
+          "at": 666000,
+          "end": 667583,
+          "from": [
+            229.6,
+            14.751370554993596,
+            68.8
+          ],
+          "to": [
+            232,
+            14.59268158121093,
+            75.6
+          ],
+          "fromHeading": -1.9255019788058374,
+          "toHeading": -3.141592653589789,
+          "startHeading": -1.5120405040791731,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:016",
+            "from": "site:11300:slot:016",
+            "to": 5919,
+            "points": [
+              [
+                229.6,
+                14.751370554993596,
+                68.8
+              ],
+              [
+                230,
+                14.49276204333276,
+                75.6
+              ],
+              [
+                232,
+                14.59268158121093,
+                75.6
+              ]
+            ]
+          },
+          "travelTicks": 1505,
+          "turnTicks": 78,
+          "edges": 2,
+          "releaseAt": 643200
+        }
+      },
+      {
+        "day": 96,
+        "root": {
+          "id": "site:11300:slot:017",
+          "role": "porter",
+          "key": "wasteSecondary",
+          "point": [
+            215.2,
+            13.692796208423076,
+            93.6
+          ],
+          "heading": -1.7975951748487804,
+          "releaseAt": 643200
+        },
+        "a": {
+          "id": "site:11300:slot:017",
+          "releaseAt": 643200,
+          "admittedDay": 96,
+          "from": [
+            215.2,
+            13.692796208423076,
+            93.6
+          ],
+          "fromHeading": -1.7975951748487804,
+          "to": [
+            220,
+            13.81010061937439,
+            91.6
+          ],
+          "node": 10969,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:017",
+            "from": "site:11300:slot:017",
+            "to": 10969,
+            "points": [
+              [
+                215.2,
+                13.692796208423076,
+                93.6
+              ],
+              [
+                217.6,
+                13.776320619118025,
+                94
+              ],
+              [
+                218,
+                13.741835092855991,
+                91.6
+              ],
+              [
+                220,
+                13.81010061937439,
+                91.6
+              ]
+            ]
+          },
+          "travelTicks": 1399,
+          "time": 1477,
+          "headingStart": -0.1651486774146289,
+          "headingEnd": 3.141592653589793,
+          "length": 6.869052312335906,
+          "sourceRole": "porter",
+          "sourceKey": "wasteSecondary",
+          "authority": "actual finished workface via qualified industrial corridor to farm station"
+        },
+        "job": {
+          "kind": "relocate",
+          "at": 666132,
+          "end": 667609,
+          "from": [
+            215.2,
+            13.692796208423076,
+            93.6
+          ],
+          "to": [
+            220,
+            13.81010061937439,
+            91.6
+          ],
+          "fromHeading": -1.7975951748487804,
+          "toHeading": 3.141592653589793,
+          "startHeading": -0.1651486774146289,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:017",
+            "from": "site:11300:slot:017",
+            "to": 10969,
+            "points": [
+              [
+                215.2,
+                13.692796208423076,
+                93.6
+              ],
+              [
+                217.6,
+                13.776320619118025,
+                94
+              ],
+              [
+                218,
+                13.741835092855991,
+                91.6
+              ],
+              [
+                220,
+                13.81010061937439,
+                91.6
+              ]
+            ]
+          },
+          "travelTicks": 1399,
+          "turnTicks": 78,
+          "edges": 3,
+          "releaseAt": 643200
+        }
+      },
+      {
+        "day": 96,
+        "root": {
+          "id": "site:11300:slot:018",
+          "role": "porter",
+          "key": "timber",
+          "point": [
+            214.4,
+            13.6461689818858,
+            92.8
+          ],
+          "heading": 2.761086276477429,
+          "releaseAt": 643200
+        },
+        "a": {
+          "id": "site:11300:slot:018",
+          "releaseAt": 643200,
+          "admittedDay": 96,
+          "from": [
+            214.4,
+            13.6461689818858,
+            92.8
+          ],
+          "fromHeading": 2.761086276477429,
+          "to": [
+            220,
+            13.879239177983441,
+            95.6
+          ],
+          "node": 12239,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:018",
+            "from": "site:11300:slot:018",
+            "to": 12239,
+            "points": [
+              [
+                214.4,
+                13.6461689818858,
+                92.8
+              ],
+              [
+                214.4,
+                13.66799944118919,
+                93.6
+              ],
+              [
+                218,
+                13.823199673958456,
+                95.6
+              ],
+              [
+                220,
+                13.879239177983441,
+                95.6
+              ]
+            ]
+          },
+          "travelTicks": 1217,
+          "time": 1295,
+          "headingStart": -1.570796326794897,
+          "headingEnd": 3.141592653589793,
+          "length": 6.922258205371193,
+          "sourceRole": "porter",
+          "sourceKey": "timber",
+          "authority": "actual finished workface via qualified industrial corridor to farm station"
+        },
+        "job": {
+          "kind": "relocate",
+          "at": 666264,
+          "end": 667559,
+          "from": [
+            214.4,
+            13.6461689818858,
+            92.8
+          ],
+          "to": [
+            220,
+            13.879239177983441,
+            95.6
+          ],
+          "fromHeading": 2.761086276477429,
+          "toHeading": 3.141592653589793,
+          "startHeading": -1.570796326794897,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:018",
+            "from": "site:11300:slot:018",
+            "to": 12239,
+            "points": [
+              [
+                214.4,
+                13.6461689818858,
+                92.8
+              ],
+              [
+                214.4,
+                13.66799944118919,
+                93.6
+              ],
+              [
+                218,
+                13.823199673958456,
+                95.6
+              ],
+              [
+                220,
+                13.879239177983441,
+                95.6
+              ]
+            ]
+          },
+          "travelTicks": 1217,
+          "turnTicks": 78,
+          "edges": 3,
+          "releaseAt": 643200
+        }
+      },
+      {
+        "day": 96,
+        "root": {
+          "id": "site:11300:slot:019",
+          "role": "porter",
+          "key": "stone",
+          "point": [
+            236,
+            14.391601170318767,
+            96
+          ],
+          "heading": 2.3906635911918532,
+          "releaseAt": 643200
+        },
+        "a": {
+          "id": "site:11300:slot:019",
+          "releaseAt": 643200,
+          "admittedDay": 96,
+          "from": [
+            236,
+            14.391601170318767,
+            96
+          ],
+          "fromHeading": 2.3906635911918532,
+          "to": [
+            236,
+            14.416384998374468,
+            99.6
+          ],
+          "node": 13549,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:019",
+            "from": "site:11300:slot:019",
+            "to": 13549,
+            "points": [
+              [
+                236,
+                14.391601170318767,
+                96
+              ],
+              [
+                234,
+                14.344236519270218,
+                98.4
+              ],
+              [
+                234,
+                14.355673521919465,
+                99.6
+              ],
+              [
+                236,
+                14.416384998374468,
+                99.6
+              ]
+            ]
+          },
+          "travelTicks": 1253,
+          "time": 1331,
+          "headingStart": -2.2655346029915986,
+          "headingEnd": 3.1415926535897905,
+          "length": 6.325434658302519,
+          "sourceRole": "porter",
+          "sourceKey": "stone",
+          "authority": "actual finished workface via qualified industrial corridor to farm station"
+        },
+        "job": {
+          "kind": "relocate",
+          "at": 666396,
+          "end": 667727,
+          "from": [
+            236,
+            14.391601170318767,
+            96
+          ],
+          "to": [
+            236,
+            14.416384998374468,
+            99.6
+          ],
+          "fromHeading": 2.3906635911918532,
+          "toHeading": 3.1415926535897905,
+          "startHeading": -2.2655346029915986,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:019",
+            "from": "site:11300:slot:019",
+            "to": 13549,
+            "points": [
+              [
+                236,
+                14.391601170318767,
+                96
+              ],
+              [
+                234,
+                14.344236519270218,
+                98.4
+              ],
+              [
+                234,
+                14.355673521919465,
+                99.6
+              ],
+              [
+                236,
+                14.416384998374468,
+                99.6
+              ]
+            ]
+          },
+          "travelTicks": 1253,
+          "turnTicks": 78,
+          "edges": 3,
+          "releaseAt": 643200
+        }
+      },
+      {
+        "day": 96,
+        "root": {
+          "id": "site:11300:slot:020",
+          "role": "porter",
+          "key": "connector",
+          "point": [
+            224,
+            14.965115471746907,
+            116
+          ],
+          "heading": 2.8387077852148215,
+          "releaseAt": 643200
+        },
+        "a": {
+          "id": "site:11300:slot:020",
+          "releaseAt": 643200,
+          "admittedDay": 96,
+          "from": [
+            224,
+            14.965115471746907,
+            116
+          ],
+          "fromHeading": 2.8387077852148215,
+          "to": [
+            232,
+            14.673482312630988,
+            111.6
+          ],
+          "node": 17349,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:020",
+            "from": "site:11300:slot:020",
+            "to": 17349,
+            "points": [
+              [
+                224,
+                14.965115471746907,
+                116
+              ],
+              [
+                217.6,
+                14.906225386769862,
+                114
+              ],
+              [
+                213.6,
+                14.557765576698841,
+                109.6
+              ],
+              [
+                214,
+                13.825738935835483,
+                98.4
+              ],
+              [
+                221.6,
+                13.97862734216986,
+                97.6
+              ],
+              [
+                230,
+                14.22256977605968,
+                98.4
+              ],
+              [
+                230,
+                14.665144996438807,
+                111.6
+              ],
+              [
+                232,
+                14.673482312630988,
+                111.6
+              ]
+            ]
+          },
+          "travelTicks": 6828,
+          "time": 6906,
+          "headingStart": 2.8387077852148215,
+          "headingEnd": -3.1415926535897736,
+          "length": 55.18561928938954,
+          "sourceRole": "porter",
+          "sourceKey": "connector",
+          "authority": "actual finished workface via qualified industrial corridor to farm station"
+        },
+        "job": {
+          "kind": "relocate",
+          "at": 666528,
+          "end": 673434,
+          "from": [
+            224,
+            14.965115471746907,
+            116
+          ],
+          "to": [
+            232,
+            14.673482312630988,
+            111.6
+          ],
+          "fromHeading": 2.8387077852148215,
+          "toHeading": -3.1415926535897736,
+          "startHeading": 2.8387077852148215,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:020",
+            "from": "site:11300:slot:020",
+            "to": 17349,
+            "points": [
+              [
+                224,
+                14.965115471746907,
+                116
+              ],
+              [
+                217.6,
+                14.906225386769862,
+                114
+              ],
+              [
+                213.6,
+                14.557765576698841,
+                109.6
+              ],
+              [
+                214,
+                13.825738935835483,
+                98.4
+              ],
+              [
+                221.6,
+                13.97862734216986,
+                97.6
+              ],
+              [
+                230,
+                14.22256977605968,
+                98.4
+              ],
+              [
+                230,
+                14.665144996438807,
+                111.6
+              ],
+              [
+                232,
+                14.673482312630988,
+                111.6
+              ]
+            ]
+          },
+          "travelTicks": 6828,
+          "turnTicks": 78,
+          "edges": 7,
+          "releaseAt": 643200
+        }
+      },
+      {
+        "day": 96,
+        "root": {
+          "id": "site:11300:slot:021",
+          "role": "artisan",
+          "key": "primary",
+          "point": [
+            227.434,
+            14.687292277480704,
+            67.70240000000001
+          ],
+          "heading": 1.5707963267948966,
+          "releaseAt": 643200
+        },
+        "a": {
+          "id": "site:11300:slot:021",
+          "releaseAt": 643200,
+          "admittedDay": 96,
+          "from": [
+            227.434,
+            14.687292277480704,
+            67.70240000000001
+          ],
+          "fromHeading": 1.5707963267948966,
+          "to": [
+            236,
+            14.794891074225477,
+            75.6
+          ],
+          "node": 5929,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:021",
+            "from": "site:11300:slot:021",
+            "to": 5929,
+            "points": [
+              [
+                227.434,
+                14.687292277480704,
+                67.70240000000001
+              ],
+              [
+                227.2,
+                14.67996784333217,
+                67.6
+              ],
+              [
+                228,
+                14.632999210346131,
+                69.6
+              ],
+              [
+                234,
+                14.741710493964863,
+                74.4
+              ],
+              [
+                234,
+                14.693786327718204,
+                75.6
+              ],
+              [
+                236,
+                14.794891074225477,
+                75.6
+              ]
+            ]
+          },
+          "travelTicks": 1991,
+          "time": 2069,
+          "headingStart": 2.7290925419782512,
+          "headingEnd": -3.141592653589789,
+          "length": 13.298136170449242,
+          "sourceRole": "artisan",
+          "sourceKey": "primary",
+          "authority": "actual finished workface via qualified industrial corridor to farm station"
+        },
+        "job": {
+          "kind": "relocate",
+          "at": 666000,
+          "end": 668069,
+          "from": [
+            227.434,
+            14.687292277480704,
+            67.70240000000001
+          ],
+          "to": [
+            236,
+            14.794891074225477,
+            75.6
+          ],
+          "fromHeading": 1.5707963267948966,
+          "toHeading": -3.141592653589789,
+          "startHeading": 2.7290925419782512,
+          "route": {
+            "id": "farm:readmit:96:site:11300:slot:021",
+            "from": "site:11300:slot:021",
+            "to": 5929,
+            "points": [
+              [
+                227.434,
+                14.687292277480704,
+                67.70240000000001
+              ],
+              [
+                227.2,
+                14.67996784333217,
+                67.6
+              ],
+              [
+                228,
+                14.632999210346131,
+                69.6
+              ],
+              [
+                234,
+                14.741710493964863,
+                74.4
+              ],
+              [
+                234,
+                14.693786327718204,
+                75.6
+              ],
+              [
+                236,
+                14.794891074225477,
+                75.6
+              ]
+            ]
+          },
+          "travelTicks": 1991,
+          "turnTicks": 78,
+          "edges": 5,
+          "releaseAt": 643200
+        }
+      }
+    ],
+    "motion": [
+      {
+        "id": "site:11300:slot:016",
+        "samples": [
+          {
+            "t": 666001,
+            "p": [
+              229.6,
+              14.751370554993596,
+              68.8
+            ],
+            "phase": "relocate",
+            "cycle": 0.5
+          },
+          {
+            "t": 666079,
+            "p": [
+              229.60000091039345,
+              14.751369966404857,
+              68.80001547668866
+            ],
+            "phase": "relocate",
+            "cycle": 0.0000017591944470427016
+          },
+          {
+            "t": 666830,
+            "p": [
+              229.90842696657054,
+              14.55196595804141,
+              74.04325843169919
+            ],
+            "phase": "relocate",
+            "cycle": 0.5959873794400099
+          },
+          {
+            "t": 667582,
+            "p": [
+              231.99998508003955,
+              14.592680835813153,
+              75.6
+            ],
+            "phase": "relocate",
+            "cycle": 0.9999983061226735
+          },
+          {
+            "t": 667583,
+            "p": [
+              232,
+              14.59268158121093,
+              75.6
+            ],
+            "phase": "walk",
+            "cycle": 0.5
+          }
+        ],
+        "restore": true
+      }
+    ],
+    "negative": [
+      "forged origin rejected"
+    ],
+    "witnessedWork": 129
+  },
+  "authority": "Actual released crew keeps endpoint and identity, admits an exclusive farm slot with finite qualified route, work and tool access. Existing plot limits retained, no seed mass or unearned crop production, no private compute, shadows off."
+}
