@@ -7,6 +7,7 @@ export function deriveKernels({survey,support,earth,water,identity}){
  const id=head+cut(identity,'export function canonical','export class AssemblyError');
  let surveyCore=head+"import {fingerprint} from './identity.mjs';\n"+cut(survey,'const EPS=','export function deriveProfiles')+cut(survey,'function indices(snapshot)','function stations(snapshot)')+cut(survey,'function facts(snapshot','function access(snapshot')+cut(survey,'export function patchDescriptor','export function surveyLand');
  surveyCore=rep(surveyCore,'mechanism.fingerprint(descriptor)','fingerprint(descriptor)');
+ surveyCore=rep(surveyCore,'facilityId:candidate.facility.id','facilityId:candidate.facility?.id??null');
  let supportCore=head+"import {fingerprint} from './identity.mjs';\nimport * as motion from '../../arbitraria-visual/portable/v2/visual-route-motion.mjs';\n"+cut(support,'const EPS=','export function recoverStudy');
  supportCore=rep(supportCore,cut(support,'function supportRect','function coords'),'');
  const conditions=`function declared(snapshot,c){

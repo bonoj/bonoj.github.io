@@ -44,7 +44,7 @@ export function proposeEarthPreparation(snapshot,frame,proposal,c,assessment,{co
  return {schema:1,status:'preparation-proposal',candidate:c.id,plan:plan.signature,patch,receipt:result.receipt,assessmentBefore:assessment.revision,assessmentAfter:next.revision,after:{direct:next.direct.reasons,pier:next.pier.reasons,verdict:next.verdict,relief:next.footprint.relief},before:{direct:assessment.direct.reasons,pier:assessment.pier.reasons,verdict:assessment.verdict,relief:assessment.footprint.relief},frame:result.frame,installed:false,paid:false,canonicalChanges:false};
 }
 export function fabricAtSite(proposal,c,level){
- const [dx,dz]=rot(...proposal.request.centerLocal,c.pad.angle);return composeFamily({id:proposal.fabric.id,fabricId:proposal.fabric.fabricId,family:proposal.fabric.family,parameters:proposal.fabric.parameters,originalRole:proposal.fabric.originalRole,angle:c.pad.angle,x:c.pad.x-dx,z:c.pad.z-dz,base:level,size:proposal.fabric.extent});
+ return composeFamily({id:proposal.fabric.id,fabricId:proposal.fabric.fabricId,family:proposal.fabric.family,parameters:proposal.fabric.parameters,originalRole:proposal.fabric.originalRole,angle:c.pad.angle,x:c.pad.x,z:c.pad.z,base:level,size:proposal.fabric.extent});
 }
 export const observedConditions=snapshot=>({scenario:'observed',actual:true,capacity:null,budget:null,authority:'actual A007 sampled water; substrate unknown; no construction authority',waterAt:snapshot.waterDepth});
 export const declaredConditions=snapshot=>({scenario:'declared-control',actual:false,capacity:200,budget:{footings:1000,beamM:1000,deckM2:1000,postM:1000,blocks:1000,work:1000},authority:'independently declared dry/adequate modeled substrate and finite budget; not actual land',waterAt:snapshot.waterDepth});
