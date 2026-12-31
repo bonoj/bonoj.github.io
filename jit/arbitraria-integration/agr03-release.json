@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "id": "AGR03",
+  "source": "6b82a754170887a7535c82d68d8059e9a079cb6c",
+  "previous": "9c9709e5c25c03ccb56a7d62b628bbd07d1a6772",
+  "scope": [
+    {
+      "path": "jit/arbitraria-integration/crop-projection-v1.mjs",
+      "blob": "c93328a09b79c43b0acb79118e9147eb66e21f94"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v14.mjs",
+      "blob": "2e8efdea10fae66d83838523360582831017f08c"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v14.mjs",
+      "blob": "afe9dcd72351d06f66fedee56e17574b5107d390"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-crops.html",
+      "blob": "f70c16057625fcc8ad3f1fc21ec5d2d59fca2e68"
+    }
+  ],
+  "run": 52995827172,
+  "proof": {
+    "opening": {
+      "target": 24210,
+      "sha": "2071b8073ea286c1dcb0b4d6e1c9e8386b413509af9aa0609e0eeb354bfc5a44"
+    },
+    "next": {
+      "target": 98945,
+      "sha": "863e3b6850d615a485e43a2f68c840d3a6e03747ea82b81fd7bd862a923eef07"
+    },
+    "first": {
+      "r": {
+        "updates": 1,
+        "day": 87,
+        "sourceTick": 189,
+        "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+        "planDigest": "a6f0ae3caad7a4b5ec72ba21dcc31071ebfc45dd83ee20e2c3e5242536ceea92",
+        "sourceCells": 509,
+        "representedCells": 509,
+        "weightedCells": 505.3857518462175,
+        "instances": 10389,
+        "types": {
+          "cereal": 4827,
+          "broadleaf": 5562
+        },
+        "batches": 148,
+        "rebuilt": 148,
+        "reused": 0,
+        "removed": 0,
+        "shared": 0,
+        "stable": 0,
+        "triangles": 1293480,
+        "rejected": {
+          "edge": 6827,
+          "water": 10,
+          "route": 589,
+          "structure": 0
+        },
+        "routeSegments": 782,
+        "structures": 274,
+        "grammar": {
+          "cereal": {
+            "type": "cereal",
+            "stems": 3,
+            "leaves": 6,
+            "heads": 3,
+            "triangles": 132,
+            "form": "tillering cereal with culms, blades and grain heads"
+          },
+          "broadleaf": {
+            "type": "broadleaf",
+            "stems": 1,
+            "leaves": 11,
+            "heads": 0,
+            "triangles": 118,
+            "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+          }
+        },
+        "seconds": 0.0595,
+        "authority": "generic native food; morphology representatives only",
+        "foodCredit": 0,
+        "physicalCollision": false,
+        "temporalGrowth": false
+      },
+      "q": {
+        "drawn": 10389,
+        "unique": 10389,
+        "outside": 0,
+        "wet": 0,
+        "route": 0,
+        "structure": 0,
+        "rowError": 0,
+        "maxContact": 9.534614378026163e-7,
+        "nonfinite": 0,
+        "planDigest": "a6f0ae3caad7a4b5ec72ba21dcc31071ebfc45dd83ee20e2c3e5242536ceea92",
+        "allStableKeys": true,
+        "physicalGeometry": true
+      },
+      "day": 87,
+      "time": 24210,
+      "paid": 0
+    },
+    "stationary": {
+      "r": {
+        "updates": 1,
+        "day": 87,
+        "sourceTick": 189,
+        "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+        "planDigest": "a6f0ae3caad7a4b5ec72ba21dcc31071ebfc45dd83ee20e2c3e5242536ceea92",
+        "sourceCells": 509,
+        "representedCells": 509,
+        "weightedCells": 505.3857518462175,
+        "instances": 10389,
+        "types": {
+          "cereal": 4827,
+          "broadleaf": 5562
+        },
+        "batches": 148,
+        "rebuilt": 148,
+        "reused": 0,
+        "removed": 0,
+        "shared": 0,
+        "stable": 0,
+        "triangles": 1293480,
+        "rejected": {
+          "edge": 6827,
+          "water": 10,
+          "route": 589,
+          "structure": 0
+        },
+        "routeSegments": 782,
+        "structures": 274,
+        "grammar": {
+          "cereal": {
+            "type": "cereal",
+            "stems": 3,
+            "leaves": 6,
+            "heads": 3,
+            "triangles": 132,
+            "form": "tillering cereal with culms, blades and grain heads"
+          },
+          "broadleaf": {
+            "type": "broadleaf",
+            "stems": 1,
+            "leaves": 11,
+            "heads": 0,
+            "triangles": 118,
+            "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+          }
+        },
+        "seconds": 0.0595,
+        "authority": "generic native food; morphology representatives only",
+        "foodCredit": 0,
+        "physicalCollision": false,
+        "temporalGrowth": false
+      },
+      "q": {
+        "drawn": 10389,
+        "unique": 10389,
+        "outside": 0,
+        "wet": 0,
+        "route": 0,
+        "structure": 0,
+        "rowError": 0,
+        "maxContact": 9.534614378026163e-7,
+        "nonfinite": 0,
+        "planDigest": "a6f0ae3caad7a4b5ec72ba21dcc31071ebfc45dd83ee20e2c3e5242536ceea92",
+        "allStableKeys": true,
+        "physicalGeometry": true
+      },
+      "day": 87,
+      "time": 24210,
+      "paid": 0
+    },
+    "day": {
+      "r": {
+        "updates": 2,
+        "day": 88,
+        "sourceTick": 190,
+        "sourceRevision": "f5606add78382d981c1b2d8906e58e7e44873d9a3ff224b224350db766ccb5bd",
+        "planDigest": "e593b618b2407e379bcb0fc94bcc2adf1947d0045bef1543817aaca7eb37ba88",
+        "sourceCells": 531,
+        "representedCells": 531,
+        "weightedCells": 526.466430178788,
+        "instances": 10888,
+        "types": {
+          "cereal": 5159,
+          "broadleaf": 5729
+        },
+        "batches": 151,
+        "rebuilt": 58,
+        "reused": 93,
+        "removed": 0,
+        "shared": 10365,
+        "stable": 10310,
+        "triangles": 1357010,
+        "rejected": {
+          "edge": 7084,
+          "water": 11,
+          "route": 602,
+          "structure": 0
+        },
+        "routeSegments": 801,
+        "structures": 274,
+        "grammar": {
+          "cereal": {
+            "type": "cereal",
+            "stems": 3,
+            "leaves": 6,
+            "heads": 3,
+            "triangles": 132,
+            "form": "tillering cereal with culms, blades and grain heads"
+          },
+          "broadleaf": {
+            "type": "broadleaf",
+            "stems": 1,
+            "leaves": 11,
+            "heads": 0,
+            "triangles": 118,
+            "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+          }
+        },
+        "seconds": 0.12439999999999418,
+        "authority": "generic native food; morphology representatives only",
+        "foodCredit": 0,
+        "physicalCollision": false,
+        "temporalGrowth": false
+      },
+      "q": {
+        "drawn": 10888,
+        "unique": 10888,
+        "outside": 0,
+        "wet": 0,
+        "route": 0,
+        "structure": 0,
+        "rowError": 0,
+        "maxContact": 9.527010931265067e-7,
+        "nonfinite": 0,
+        "planDigest": "e593b618b2407e379bcb0fc94bcc2adf1947d0045bef1543817aaca7eb37ba88",
+        "allStableKeys": true,
+        "physicalGeometry": true
+      },
+      "day": 88,
+      "time": 98945,
+      "paid": 37
+    },
+    "stable": 10292,
+    "persistent": 10292,
+    "errors": []
+  },
+  "authority": "Native admitted plots and actual planner row/path constraints; illustrative generic-food morphology with no new food credit or growth state; native checkpoint unchanged; shadows parked/default off"
+}
