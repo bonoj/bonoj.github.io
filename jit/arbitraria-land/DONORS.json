@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "sourceRepository": "bonoj/bonoj.github.io",
+  "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+  "exactBlobs": {
+    "jit/arbitraria-visual/FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
+    "jit/arbitraria-visual/regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+    "jit/arbitraria-visual/growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+    "jit/arbitraria-visual/civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+    "jit/arbitraria-visual/portable/v2/manifest.json": "581da5ed396270eb6a5d1a823ea3df182fbaebd0",
+    "jit/arbitraria-machinery/portable/v1/manifest.json": "23812be193c005864d439e7a494bf4e838ecdb65",
+    "jit/arbitraria-machinery/world-admission.mjs": "8e3982284f97f246bb3d4522ee530ae1d08359db",
+    "jit/arbitraria-machinery/world-audit.json": "53adf82915c774600b7ccb49a518f9bfbe8e378c",
+    "jit/arbitraria-machinery/release.json": "f9a8b4dee1140fbc0753f1a0b829ab6a8feafdc6",
+    "jit/arbitraria-visual/regional-view.mjs": "08551c74bb9762df38dda0783dfa3a46e7027669",
+    "jit/arbitraria/occupation-frames.json": "e43ce5cd8ada37e353fde63271fa9304d5995ec6",
+    "jit/arbitraria/environment-frames.json": "b5a665a2096a7c6b21823863568283e2cd7bc335",
+    "jit/arbitraria/metabolism-data.json": "81b57d3c89c6a07bfe97ddaa8d6be52bc62e42f0",
+    "jit/arbitraria/terrain.mjs": "fdcd0163cc34afb3305dcfc8d34bb948014df760",
+    "jit/arbitraria/hydrology.mjs": "a952fd492b689c0ca722f9cc11d51bc4615256e9"
+  },
+  "precedents": {
+    "visualTrack": {
+      "branch": "execution/arbitraria-visual",
+      "commit": "dd6a37f7c8b21dcb26a5d45ec2dbfac79436c042",
+      "roadmap": "jit/arbitraria-visual/ROADMAP.md",
+      "release": "d33f07aefe1603c8dd24367061bd2edaee212331",
+      "observer": 52816016303
+    },
+    "machineryTrack": {
+      "branch": "execution/arbitraria-machinery",
+      "commit": "e494e95474f3d593d5155061bc19af01f9f6ec9e",
+      "release": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+      "observer": 52839578095,
+      "manifest": "jit/arbitraria-machinery/portable/v1/manifest.json",
+      "worldAuditRun": 52832284571,
+      "adoption": "jit/arbitraria-machinery/ADOPTION.md"
+    }
+  },
+  "actualControl": {
+    "schema": 1,
+    "tick": 144,
+    "authority": "read-only world geometry spot audit; illustrative scenario only",
+    "rules": {
+      "width": 10.88,
+      "depth": 6.4,
+      "controlX": 3.0500000000000003,
+      "maxRelief": 0.55,
+      "maxWater": 0.06,
+      "routeClearance": 0.65,
+      "conservativePlantRadius": "0.65*h trees or .55 shrubs",
+      "noCanonicalMutation": true
+    },
+    "counts": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "world": {
+      "facilities": 271,
+      "shops": 33,
+      "routes": 9,
+      "plants": 3401,
+      "farmPlots": 534
+    },
+    "selected": null,
+    "alternatives": [],
+    "status": "blocked:no-compatible-clear-pad"
+  },
+  "privateCompute": false,
+  "notes": "Exact source pin; read-only donors. Prior occupation/environment data are precedents; adapt actual units and schema, never import canonical authority into public scenarios."
+}

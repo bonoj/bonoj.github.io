@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "LND00",
+  "status": "plan-persisted-only",
+  "date": "2026-12-31T00:01:11.351Z",
+  "selection": "human authorized planning after MCH08; public-only",
+  "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+  "sourcePaths": [
+    "jit/arbitraria-visual/FROZEN.json",
+    "jit/arbitraria-visual/regional-data.json",
+    "jit/arbitraria-visual/growth-data.json",
+    "jit/arbitraria-visual/civilizations-data.json",
+    "jit/arbitraria-visual/portable/v2/manifest.json",
+    "jit/arbitraria-machinery/portable/v1/manifest.json",
+    "jit/arbitraria-machinery/world-admission.mjs",
+    "jit/arbitraria-machinery/world-audit.json",
+    "jit/arbitraria-machinery/release.json",
+    "jit/arbitraria-visual/regional-view.mjs",
+    "jit/arbitraria/occupation-frames.json",
+    "jit/arbitraria/environment-frames.json",
+    "jit/arbitraria/metabolism-data.json",
+    "jit/arbitraria/terrain.mjs",
+    "jit/arbitraria/hydrology.mjs"
+  ],
+  "baseline": {
+    "schema": 1,
+    "tick": 144,
+    "authority": "read-only world geometry spot audit; illustrative scenario only",
+    "rules": {
+      "width": 10.88,
+      "depth": 6.4,
+      "controlX": 3.0500000000000003,
+      "maxRelief": 0.55,
+      "maxWater": 0.06,
+      "routeClearance": 0.65,
+      "conservativePlantRadius": "0.65*h trees or .55 shrubs",
+      "noCanonicalMutation": true
+    },
+    "counts": {
+      "routeSamples": 2010,
+      "nearWorkshop": 674,
+      "actorSupport": 594,
+      "padCandidates": 1188,
+      "water": 342,
+      "relief": 702,
+      "bounds": 126,
+      "building": 13,
+      "plant": 1,
+      "cultivation": 0,
+      "extraction": 4,
+      "route": 0,
+      "admitted": 0
+    },
+    "world": {
+      "facilities": 271,
+      "shops": 33,
+      "routes": 9,
+      "plants": 3401,
+      "farmPlots": 534
+    },
+    "selected": null,
+    "alternatives": [],
+    "status": "blocked:no-compatible-clear-pad"
+  },
+  "previous": {
+    "MCH08": "complete",
+    "live": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+    "observer": 52839578095,
+    "visual": "ACT06 portable v2 complete",
+    "private": "MET006 ready, not executed"
+  },
+  "plan": "PROGRAM.md",
+  "frontier": "LND01",
+  "decision": "Treat land as a causal relation between available surfaces/resources/access and a proposed use; conserve state change and admit only supported installations.",
+  "privateCompute": 0,
+  "implementation": "not started",
+  "canonicalChanges": false
+}
