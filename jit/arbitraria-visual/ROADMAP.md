@@ -1,6 +1,8 @@
 # Arbitraria · world development roadmap
 
-Decision recorded 2026-12-30T18:58:33.119Z. The human selected functional machinery as the next public research track; all other opportunities are retained, not implicitly scheduled.
+Decision recorded 2026-12-30T18:58:33.119Z. The human selected functional machinery as the next public research track; all other opportunities were retained, not implicitly scheduled.
+
+Update 2026-12-31T00:01:43.471Z: MCH01–08 complete and verified; the human selected planning for public land affordance/site preparation. Private MET006 remains parked.
 
 This is a capability/priority map, not a declaration that all 67 systems are finished and not a serial 67-item backlog. One world, multiple scales, one causal history. Entity in relation is the fundamental unit. Systems own their state and constraints; rendering projects state. No authored settlement placement, fake resources, or fabricated population/history merely for visual activity.
 
@@ -20,11 +22,15 @@ Original capability areas include ontology, topology, reference frames, constrai
 
 ## Selected and deferred directions
 
-### 1. Functional machinery — selected next
+### 1. Functional machinery — completed, portable v1.0.0
 
 **Why now:** our bodies and buildings need reasons to act. A wheel is meaningful when its finite power actually drives a shaft, a shaft turns a tool, and processing stops when input, support, labor, or power is withdrawn. Work should become legible through coupled simulation rather than looping arbitrary decorations. A modular port/joint/drive graph can support mills, pumps, hoists and workshops across different civilization families and connect naturally to MET006. Keep actual material and canonical energy authority outside illustrative test fixtures; later use bounded adapters to actual custody and workfaces. 
 [Dedicated advancement program](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-machinery/jit/arbitraria-machinery/PROGRAM.md) · [frontier](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-machinery/jit/arbitraria-machinery/FRONTIER.json).
 Public-only branch and native ESM; no private closure updates or private Actions until explicitly selected. No merge into Arbitraria or Mythogenesis in this plan. Use immutable portable v2.
+
+### 1a. Land affordance and site preparation — selected next
+
+The MCH06 actual frozen A007 audit found zero compatible pads in the tested conservative 1,188-candidate envelope. MCH08 proved independent native and browser portability; it did not create a canonical workface. We now need the land/usage relation: survey actual support and occupation, compare supported/graded surfaces and smaller configurations, conserve cut/fill and water, pay for preparation with finite custody/work, then admit machinery only if appropriate. Compare competing uses and package a reusable land contract. Original A007 and v1/v2 visual and machinery v1 packs remain pinned. Deep-time geology remains separate; no authored convenient world, private write or private compute. [Autonomous program](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-land/jit/arbitraria-land/PROGRAM.md) · [Frontier](https://github.com/bonoj/bonoj.github.io/blob/execution/arbitraria-land/jit/arbitraria-land/FRONTIER.json).
 
 ### 2. Deep-time geology — retained, not selected
 
@@ -44,4 +50,4 @@ Material textures, water optics, acoustics/soundscapes, material condition, addi
 
 ## Advancement discipline
 
-Use one substantial question and a before/after comparator per increment. Implement, qualify, internally inspect, persist why/what/evidence, and when a useful visible result exists deploy and independently check exact bytes plus actual running entry point. Reversible blockers are yours to solve; no empty handoffs. Compare only actual measured work, not invented completion. Explicitly name simulated units and approximations; model-mediated intent does not grant state authority. Defer visual polish and avoid speculative expensive optimization. Preserve exact v1/v2 releases, actual frozen world, no private Actions or automatic adoption. The human can steer at any boundary. A new arrow authorizes the active public machinery milestone, not a new private integration or all future milestones automatically.
+Use one substantial question and a before/after comparator per increment. Implement, qualify, internally inspect, persist why/what/evidence, and when a useful visible result exists deploy and independently check exact bytes plus actual running entry point. Reversible blockers are yours to solve; no empty handoffs. Compare only actual measured work, not invented completion. Explicitly name simulated units and approximations; model-mediated intent does not grant state authority. Defer visual polish and avoid speculative expensive optimization. Preserve exact v1/v2 releases, actual frozen world, no private Actions or automatic adoption. The human can steer at any boundary. A new arrow authorizes the active public milestone, not a new private integration or all future milestones automatically. Current track: land affordance LND01–08.
