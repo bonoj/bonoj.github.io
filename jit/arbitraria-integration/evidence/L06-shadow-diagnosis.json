@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "L06-shadow-diagnosis",
-  "status": "qualified; handset-specific flicker not reproduced as additional contiguous-render glitch",
+  "status": "edge shimmer confirmed by human; local stabilization comparison ready",
   "source": "9136a18a93f2d78737b4ceb0b9df8d9c9916762e",
   "probeSource": "6c475626fb994a1ca8e4fd352dcced83b8c15c99",
   "run": 52963519476,
@@ -1744,5 +1744,10 @@
     "Inhabited ROI changes with fixed sun from actual moving actors and their shadows; cannot interpret all high pixel deltas as artifacts",
     "At 1x calendar 2.4 solar min/s; old independent play-sun 15 min/s; 32x is 76.8 min/s. Distinguish cadence and physical GPU from algorithmic glitch."
   ],
-  "next": "Ask whether at 1× or overview and whether shadow edges shimmer or entire shadow disappears/flashes. If needed, use actual handset A/B with fixed sun or temporarily separate direct map from AO/volume; compare same sun angle steps. Prefer world-stable finer local/cascaded shadow coverage with overlap or appropriate temporal filtering, retaining coarse regional coverage, correct topology and terrain receive-only; no blind resolution/bias, no stepwise sun, no private compute."
+  "next": "Keep continuous solar clock and fixed coarse regional map. Qualify a renderer-only A/B: finer local shadow coverage, stable light-space anchor/texel alignment and overlap blending into unchanged regional coverage; preserve corrected topology, terrain receive-only, actor casters and native AO/volume semantics. Measure matched angular sequences for edge reversals, penumbra continuity, no seams/abrupt cutoff under pan/zoom, actual shadow movement, ray/volume consistency and CPU/GPU submissions. Do not quantize sun or alter world time; no private compute, canonical adoption, or runtime promotion until qualified and human confirms visual result.",
+  "human": {
+    "at": "2026-12-31T12:27:29.438Z",
+    "observation": "It's the edges. The body remains stable.",
+    "interpretation": "Edge shimmer with stable shadow body supports temporal sampling/aliasing rather than whole-map dropout; combined software probe ruled out extra forest changes from actor invalidation in sampled condition. Device/rate-specific amplitude remains unmeasured."
+  }
 }

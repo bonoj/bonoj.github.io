@@ -2,11 +2,11 @@
   "schema": 1,
   "track": "arbitraria-integration",
   "sequence": 9,
-  "milestone": "L06-shadow-diagnosis",
-  "status": "diagnosed-awaiting-direction",
-  "question": "What differs in slider vs continuous-time shadow rendering, and which pass or quantization causes the observed flicker?",
+  "milestone": "L06-shadow-stability",
+  "status": "ready",
+  "question": "Can regional shadow edge temporal aliasing be reduced without sacrificing continuous solar motion or reintroducing cutoff/cascade artifacts?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
-  "next": "Ask whether at 1× or overview and whether shadow edges shimmer or entire shadow disappears/flashes. If needed, use actual handset A/B with fixed sun or temporarily separate direct map from AO/volume; compare same sun angle steps. Prefer world-stable finer local/cascaded shadow coverage with overlap or appropriate temporal filtering, retaining coarse regional coverage, correct topology and terrain receive-only; no blind resolution/bias, no stepwise sun, no private compute.",
+  "next": "Keep continuous solar clock and fixed coarse regional map. Qualify a renderer-only A/B: finer local shadow coverage, stable light-space anchor/texel alignment and overlap blending into unchanged regional coverage; preserve corrected topology, terrain receive-only, actor casters and native AO/volume semantics. Measure matched angular sequences for edge reversals, penumbra continuity, no seams/abrupt cutoff under pan/zoom, actual shadow movement, ray/volume consistency and CPU/GPU submissions. Do not quantize sun or alter world time; no private compute, canonical adoption, or runtime promotion until qualified and human confirms visual result.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -222,6 +222,11 @@
     "run": 52963519476,
     "source": "6c475626fb994a1ca8e4fd352dcced83b8c15c99",
     "evidence": "evidence/L06-shadow-diagnosis.json",
-    "finding": "software matched slider and continuous static forest output; fixed sun stable; 18cm regional shadow texel plus cadence plausible, handset symptom not reproduced"
+    "finding": "Human confirms edge shimmer, stable shadow body. Actual matched slider/continuous forest output; fixed sun stable; 18cm regional texel; finer stabilized local coverage with overlapping regional fallback ready for comparison.",
+    "human": {
+      "at": "2026-12-31T12:27:29.438Z",
+      "observation": "It's the edges. The body remains stable.",
+      "interpretation": "Edge shimmer with stable shadow body supports temporal sampling/aliasing rather than whole-map dropout; combined software probe ruled out extra forest changes from actor invalidation in sampled condition. Device/rate-specific amplitude remains unmeasured."
+    }
   }
 }
