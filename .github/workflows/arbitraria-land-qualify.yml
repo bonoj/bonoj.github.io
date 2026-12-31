@@ -47,6 +47,10 @@ jobs:
         if: steps.scope.outputs.full == 'true'
       - run: node jit/arbitraria-land/tests/site-use-browser.mjs
         if: steps.scope.outputs.browser == 'true'
+      - run: cp land-evidence/LND07-use.json jit/arbitraria-land/land-use-receipt.json
+        if: steps.scope.outputs.browser == 'true'
+      - run: node jit/arbitraria-land/tests/land-use-browser.mjs
+        if: steps.scope.outputs.browser == 'true'
       - run: node jit/arbitraria-machinery/tests/world-admission-browser.mjs
         if: steps.scope.outputs.full == 'true'
       - run: node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
