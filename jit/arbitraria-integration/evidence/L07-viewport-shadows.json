@@ -1,0 +1,4837 @@
+{
+  "schema": 1,
+  "id": "L07-viewport-shadows",
+  "status": "qualified pre-publication; handset comparison pending",
+  "baseline": "d2dc4599d414f73db377cfecf13d2c24dde72cbb",
+  "human": {
+    "at": "2026-12-31T12:58:27.042Z",
+    "observation": "Fine soft is better. Keep fine in the engine as well. But there is an issue of flickering as the camera pulls back. So near the center, where the camera object is located, shadows are better. Can we not make shadow draw viewport rather than camera object?",
+    "disposition": "Fine-soft preferred on handset, retain fine and regional comparator. Local-refinement improvement accepted; viewport pullback coverage remains unresolved."
+  },
+  "coverage": {
+    "run": 52970632092,
+    "native": {
+      "receiverGrid": {
+        "revision": 1,
+        "tiles": 256,
+        "terrainCells": 15876,
+        "geometryCount": 0,
+        "tileSize": 32
+      },
+      "rows": [
+        {
+          "distance": 9,
+          "span": [
+            18.718849616531656,
+            13.42924820728399
+          ],
+          "visibleTiles": 3,
+          "points": 24,
+          "testPoints": 2,
+          "tiers": [
+            {
+              "width": 80,
+              "size": 2048,
+              "weight": 1,
+              "centre": [
+                49.453125,
+                -152.421875
+              ],
+              "snap": [
+                1266,
+                -3902
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 24,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 24,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "bounded": true
+        },
+        {
+          "distance": 16,
+          "span": [
+            30.432072805689714,
+            21.397232016364256
+          ],
+          "visibleTiles": 4,
+          "points": 46,
+          "testPoints": 5,
+          "tiers": [
+            {
+              "width": 80,
+              "size": 2048,
+              "weight": 1,
+              "centre": [
+                51.796875,
+                -150.78125
+              ],
+              "snap": [
+                1326,
+                -3860
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 46,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 46,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "bounded": true
+        },
+        {
+          "distance": 30,
+          "span": [
+            52.33782885857562,
+            37.08731974762901
+          ],
+          "visibleTiles": 6,
+          "points": 74,
+          "testPoints": 22,
+          "tiers": [
+            {
+              "width": 80,
+              "size": 2048,
+              "weight": 1,
+              "centre": [
+                55.625,
+                -147.7734375
+              ],
+              "snap": [
+                1424,
+                -3783
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 74,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 74,
+            "fullFraction": 0.8918918918918919,
+            "partialFraction": 1,
+            "meanWeight": 0.9726971943242654,
+            "minWeight": 0.02654615968937313
+          },
+          "bounded": true
+        },
+        {
+          "distance": 67.3,
+          "span": [
+            111.7071225045687,
+            79.8105920027785
+          ],
+          "visibleTiles": 12,
+          "points": 172,
+          "testPoints": 83,
+          "tiers": [
+            {
+              "width": 192,
+              "size": 3072,
+              "weight": 1,
+              "centre": [
+                65.875,
+                -139.25
+              ],
+              "snap": [
+                1054,
+                -2228
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 172,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 172,
+            "fullFraction": 0.3430232558139535,
+            "partialFraction": 0.627906976744186,
+            "meanWeight": 0.508408041517633,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 100,
+          "span": [
+            160.5319602369861,
+            113.08059148162869
+          ],
+          "visibleTiles": 18,
+          "points": 230,
+          "testPoints": 182,
+          "tiers": [
+            {
+              "width": 256,
+              "size": 4096,
+              "weight": 1,
+              "centre": [
+                73.875,
+                -129
+              ],
+              "snap": [
+                1182,
+                -2064
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 230,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 230,
+            "fullFraction": 0.18695652173913044,
+            "partialFraction": 0.4217391304347826,
+            "meanWeight": 0.3149873677123189,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 120,
+          "span": [
+            192.73071269032542,
+            133.2922864220185
+          ],
+          "visibleTiles": 24,
+          "points": 314,
+          "testPoints": 251,
+          "tiers": [
+            {
+              "width": 256,
+              "size": 4096,
+              "weight": 0.3078586136688446,
+              "centre": [
+                79.875,
+                -122.5
+              ],
+              "snap": [
+                1278,
+                -1960
+              ]
+            },
+            {
+              "width": 384,
+              "size": 4096,
+              "weight": 0.6921413863311554,
+              "centre": [
+                79.875,
+                -122.4375
+              ],
+              "snap": [
+                852,
+                -1306
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 314,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 314,
+            "fullFraction": 0,
+            "partialFraction": 0.3248407643312102,
+            "meanWeight": 0.23785405679242871,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 155,
+          "span": [
+            246.16040756436774,
+            168.1482978931046
+          ],
+          "visibleTiles": 35,
+          "points": 446,
+          "testPoints": 400,
+          "tiers": [
+            {
+              "width": 384,
+              "size": 4096,
+              "weight": 1,
+              "centre": [
+                88.78125,
+                -111.09375
+              ],
+              "snap": [
+                947,
+                -1185
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 446,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 446,
+            "fullFraction": 0,
+            "partialFraction": 0.17040358744394618,
+            "meanWeight": 0.09526383393881509,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 180,
+          "span": [
+            282.63173796415833,
+            188.5079558877095
+          ],
+          "visibleTiles": 43,
+          "points": 532,
+          "testPoints": 518,
+          "tiers": [
+            {
+              "width": 384,
+              "size": 4096,
+              "weight": 0.5350853968445239,
+              "centre": [
+                94.5,
+                -104.625
+              ],
+              "snap": [
+                1008,
+                -1116
+              ]
+            },
+            {
+              "width": 512,
+              "size": 4096,
+              "weight": 0.464914603155476,
+              "centre": [
+                94.5,
+                -104.625
+              ],
+              "snap": [
+                756,
+                -837
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 532,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 532,
+            "fullFraction": 0,
+            "partialFraction": 0.13909774436090225,
+            "meanWeight": 0.050125745230337554,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 220,
+          "span": [
+            337.4715753242067,
+            233.6392108828438
+          ],
+          "visibleTiles": 58,
+          "points": 676,
+          "testPoints": 733,
+          "tiers": [
+            {
+              "width": 512,
+              "size": 4096,
+              "weight": 1,
+              "centre": [
+                101.75,
+                -89
+              ],
+              "snap": [
+                814,
+                -712
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 676,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 676,
+            "fullFraction": 0,
+            "partialFraction": 0.08284023668639054,
+            "meanWeight": 0.009364560914811715,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 260,
+          "span": [
+            391.0972049985741,
+            272.0925956119573
+          ],
+          "visibleTiles": 79,
+          "points": 866,
+          "testPoints": 979,
+          "tiers": [
+            {
+              "width": 512,
+              "size": 4096,
+              "weight": 0.1851449235858802,
+              "centre": [
+                108.625,
+                -76.25
+              ],
+              "snap": [
+                869,
+                -610
+              ]
+            },
+            {
+              "width": 640,
+              "size": 4096,
+              "weight": 0.8148550764141198,
+              "centre": [
+                108.59375,
+                -76.25
+              ],
+              "snap": [
+                695,
+                -488
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 866,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 866,
+            "fullFraction": 0,
+            "partialFraction": 0,
+            "meanWeight": 0,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 300,
+          "span": [
+            449.28399435495857,
+            316.2952550679363
+          ],
+          "visibleTiles": 99,
+          "points": 1104,
+          "testPoints": 1269,
+          "tiers": [
+            {
+              "width": 640,
+              "size": 4096,
+              "weight": 1,
+              "centre": [
+                116.875,
+                -62.1875
+              ],
+              "snap": [
+                748,
+                -398
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 1104,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 1104,
+            "fullFraction": 0,
+            "partialFraction": 0,
+            "meanWeight": 0,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 400,
+          "span": [
+            477.89206742478336,
+            363.56146580636994
+          ],
+          "visibleTiles": 117,
+          "points": 1132,
+          "testPoints": 1688,
+          "tiers": [
+            {
+              "width": 640,
+              "size": 4096,
+              "weight": 1,
+              "centre": [
+                109.0625,
+                -46.40625
+              ],
+              "snap": [
+                698,
+                -297
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 1132,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 1132,
+            "fullFraction": 0,
+            "partialFraction": 0,
+            "meanWeight": 0,
+            "minWeight": 0
+          },
+          "bounded": true
+        },
+        {
+          "distance": 650,
+          "span": [
+            413.02933798558115,
+            283.4186602893541
+          ],
+          "visibleTiles": 98,
+          "points": 1004,
+          "testPoints": 1363,
+          "tiers": [
+            {
+              "width": 640,
+              "size": 4096,
+              "weight": 1,
+              "centre": [
+                27.03125,
+                -86.5625
+              ],
+              "snap": [
+                173,
+                -554
+              ]
+            }
+          ],
+          "coverage": {
+            "vertices": 1004,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacy": {
+            "vertices": 1004,
+            "fullFraction": 0,
+            "partialFraction": 0,
+            "meanWeight": 0,
+            "minWeight": 0
+          },
+          "bounded": true
+        }
+      ],
+      "actualHeights": true,
+      "allVisibleTerrainTested": true,
+      "continuousTierWeights": true,
+      "cacheAcrossSun": true
+    },
+    "initial": {
+      "local": {
+        "mode": "viewport-soft",
+        "active": true,
+        "reason": "active",
+        "viewport": true,
+        "weight": 1,
+        "generation": 12,
+        "radius": 128,
+        "mapSize": 4096,
+        "texel": 0.0625,
+        "localRadiance": 0,
+        "soleSolarRadiance": 2,
+        "refresh": true,
+        "maps": [
+          {
+            "slot": 1,
+            "mode": "viewport-soft",
+            "width": 256,
+            "mapSize": 4096,
+            "radius": 128,
+            "texel": 0.0625,
+            "weight": 1,
+            "generation": 10,
+            "refresh": true,
+            "centre": [
+              77.47930928229319,
+              -90.18423489219313,
+              -7.649866741030143
+            ],
+            "lightCentre": [
+              35,
+              -113.4375
+            ],
+            "snap": [
+              560,
+              -1815
+            ],
+            "bias": -0.00007582140812688021,
+            "normalBias": 0.035,
+            "localRadiance": 0,
+            "lastMap": {
+              "generation": 10,
+              "draws": 2026,
+              "triangles": 439596,
+              "submissionMs": 58
+            },
+            "texture": true
+          }
+        ],
+        "materials": 742,
+        "receivers": {
+          "revision": 4,
+          "tiles": 272,
+          "terrainCells": 15876,
+          "geometryCount": 3642,
+          "tileSize": 32
+        },
+        "fit": {
+          "bounds": [
+            -45.206188628641684,
+            -148.61072038631096,
+            115.1726535321815,
+            -78.31323316904002
+          ],
+          "span": [
+            160.37884216082318,
+            70.29748721727094
+          ],
+          "centre": [
+            34.98323245176991,
+            -113.46197677767549
+          ],
+          "neededWidth": 202.08439265512348,
+          "bounded": true,
+          "visibleTiles": 17,
+          "tiles": 272,
+          "vertices": 198,
+          "clipRefresh": false,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3181818181818182,
+            "partialFraction": 0.5404040404040404,
+            "meanWeight": 0.4091727086415456,
+            "minWeight": 0
+          },
+          "distance": 78.75105076883771
+        },
+        "coverage": "viewport light-space receiver bounds; native regional fallback; no viewport filtering of upstream casters",
+        "texture": true,
+        "lastMap": {
+          "draws": 2026,
+          "triangles": 439596,
+          "submissionMs": 58
+        }
+      },
+      "regional": {
+        "active": true,
+        "reason": "active",
+        "refresh": true,
+        "radius": 369.5288389017046,
+        "texel": 0.18043400336997295,
+        "generation": 10,
+        "mapSize": 4096,
+        "centre": [
+          2.091278076171875,
+          15.557085990905762,
+          0.22314453125
+        ],
+        "architecture": "native-object-only",
+        "comparison": "stock-PCFSoft",
+        "lastMap": {
+          "generation": 10,
+          "draws": {
+            "vegetation": {
+              "draws": 285,
+              "triangles": 557584
+            },
+            "buildings": {
+              "draws": 1363,
+              "triangles": 111650
+            },
+            "operational-actor": {
+              "draws": 894,
+              "triangles": 23634
+            },
+            "powered-machine": {
+              "draws": 195,
+              "triangles": 27916
+            }
+          },
+          "submissionMs": 58,
+          "radius": 369.5288389017046,
+          "texel": 0.18043400336997295,
+          "mapSize": 4096
+        },
+        "submissionMs": 58
+      },
+      "volume": {
+        "active": true,
+        "reason": "active",
+        "mode": "shadow",
+        "source": "ambient shared depth",
+        "refreshed": false,
+        "depthGeneration": 10,
+        "last": null,
+        "occlusionRequested": true,
+        "baseDensity": 0.0015,
+        "mistDensity": 0,
+        "steps": 64,
+        "occlusion": true,
+        "localBlend": 1,
+        "localWeights": [
+          1,
+          0
+        ],
+        "localViewport": true,
+        "submissionMs": 0.1999999999825377
+      }
+    },
+    "legacy": {
+      "cmp": {
+        "mean": 0,
+        "over8": 0,
+        "max": 0
+      },
+      "checkpoint": "28435c6c39a6c30f70a1cb804ed44e55b91b72eb02ac94c25931e68c4ae98cd4"
+    },
+    "coverage": [
+      {
+        "distance": 9,
+        "span": [
+          53.88035022333072,
+          24.18449712194581
+        ],
+        "need": 68.12402543815185,
+        "tiles": 5,
+        "vertices": 56,
+        "coverage": {
+          "vertices": 56,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 56,
+          "fullFraction": 0.8571428571428571,
+          "partialFraction": 0.9464285714285714,
+          "meanWeight": 0.9369157901114129,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 0,
+            "width": 80,
+            "mapSize": 2048,
+            "texel": 0.0390625,
+            "weight": 1,
+            "snap": [
+              574,
+              -3265
+            ],
+            "draws": 957,
+            "triangles": 113518
+          }
+        ],
+        "submission": {
+          "calls": 85,
+          "triangles": 80528,
+          "lines": 748950,
+          "ms": 25.10000000000582
+        }
+      },
+      {
+        "distance": 16,
+        "span": [
+          67.22075828232592,
+          30.17017769385923
+        ],
+        "need": 84.90441293374329,
+        "tiles": 6,
+        "vertices": 64,
+        "coverage": {
+          "vertices": 64,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 64,
+          "fullFraction": 0.875,
+          "partialFraction": 0.953125,
+          "meanWeight": 0.9340021716834155,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 1,
+            "width": 128,
+            "mapSize": 3072,
+            "texel": 0.041666666666666664,
+            "weight": 1,
+            "snap": [
+              582,
+              -3032
+            ],
+            "draws": 1215,
+            "triangles": 150522
+          }
+        ],
+        "submission": {
+          "calls": 154,
+          "triangles": 81656,
+          "lines": 749432,
+          "ms": 27.60000000000582
+        }
+      },
+      {
+        "distance": 30,
+        "span": [
+          93.90157440031597,
+          42.141538837685886
+        ],
+        "need": 118.46518792492573,
+        "tiles": 10,
+        "vertices": 118,
+        "coverage": {
+          "vertices": 118,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 118,
+          "fullFraction": 0.5423728813559322,
+          "partialFraction": 0.6101694915254238,
+          "meanWeight": 0.5792920475811242,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 0,
+            "width": 192,
+            "mapSize": 3072,
+            "texel": 0.0625,
+            "weight": 0.45195115751811077,
+            "snap": [
+              447,
+              -1983
+            ],
+            "draws": 1860,
+            "triangles": 300952
+          },
+          {
+            "slot": 1,
+            "width": 128,
+            "mapSize": 3072,
+            "texel": 0.041666666666666664,
+            "weight": 0.5480488424818892,
+            "snap": [
+              670,
+              -2975
+            ],
+            "draws": 1246,
+            "triangles": 156062
+          }
+        ],
+        "submission": {
+          "calls": 894,
+          "triangles": 125348,
+          "lines": 767065,
+          "ms": 111.20000000001164
+        }
+      },
+      {
+        "distance": 67,
+        "span": [
+          159.02613411887617,
+          73.78013614637085
+        ],
+        "need": 200.38287310550461,
+        "tiles": 17,
+        "vertices": 198,
+        "coverage": {
+          "vertices": 198,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 198,
+          "fullFraction": 0.3181818181818182,
+          "partialFraction": 0.5303030303030303,
+          "meanWeight": 0.41211396421674085,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 0,
+            "width": 256,
+            "mapSize": 4096,
+            "texel": 0.0625,
+            "weight": 1,
+            "snap": [
+              645,
+              -1883
+            ],
+            "draws": 2020,
+            "triangles": 439544
+          }
+        ],
+        "submission": {
+          "calls": 1790,
+          "triangles": 160664,
+          "lines": 780042,
+          "ms": 73.29999999998836
+        }
+      },
+      {
+        "distance": 100,
+        "span": [
+          212.5745666280598,
+          98.89817740590324
+        ],
+        "need": 267.7393919849809,
+        "tiles": 30,
+        "vertices": 446,
+        "coverage": {
+          "vertices": 446,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 446,
+          "fullFraction": 0.19282511210762332,
+          "partialFraction": 0.42152466367713004,
+          "meanWeight": 0.2630434238339947,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 1,
+            "width": 384,
+            "mapSize": 4096,
+            "texel": 0.09375,
+            "weight": 1,
+            "snap": [
+              531,
+              -1179
+            ],
+            "draws": 2672,
+            "triangles": 638832
+          }
+        ],
+        "submission": {
+          "calls": 2117,
+          "triangles": 202492,
+          "lines": 782657,
+          "ms": 71.5
+        }
+      },
+      {
+        "distance": 120,
+        "span": [
+          243.58574001909426,
+          112.88966579509278
+        ],
+        "need": 306.74715725672235,
+        "tiles": 39,
+        "vertices": 526,
+        "coverage": {
+          "vertices": 526,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 526,
+          "fullFraction": 0,
+          "partialFraction": 0.279467680608365,
+          "meanWeight": 0.1609723314564157,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 1,
+            "width": 384,
+            "mapSize": 4096,
+            "texel": 0.09375,
+            "weight": 1,
+            "snap": [
+              585,
+              -1126
+            ],
+            "draws": 2654,
+            "triangles": 644010
+          }
+        ],
+        "submission": {
+          "calls": 2276,
+          "triangles": 232764,
+          "lines": 799857,
+          "ms": 99.19999999998254
+        }
+      },
+      {
+        "distance": 155,
+        "span": [
+          297.8552934534047,
+          137.37477047617438
+        ],
+        "need": 375.0107464822701,
+        "tiles": 51,
+        "vertices": 686,
+        "coverage": {
+          "vertices": 686,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 686,
+          "fullFraction": 0,
+          "partialFraction": 0.19825072886297376,
+          "meanWeight": 0.08880581393453262,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 0,
+            "width": 512,
+            "mapSize": 4096,
+            "texel": 0.125,
+            "weight": 0.9254718755030101,
+            "snap": [
+              510,
+              -775
+            ],
+            "draws": 2723,
+            "triangles": 711074
+          },
+          {
+            "slot": 1,
+            "width": 384,
+            "mapSize": 4096,
+            "texel": 0.09375,
+            "weight": 0.07452812449698987,
+            "snap": [
+              680,
+              -1033
+            ],
+            "draws": 2632,
+            "triangles": 623412
+          }
+        ],
+        "submission": {
+          "calls": 2575,
+          "triangles": 281578,
+          "lines": 834113,
+          "ms": 1624.6000000000058
+        }
+      },
+      {
+        "distance": 180,
+        "span": [
+          336.619260192198,
+          154.8641309626613
+        ],
+        "need": 423.77045307194714,
+        "tiles": 61,
+        "vertices": 776,
+        "coverage": {
+          "vertices": 776,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 776,
+          "fullFraction": 0,
+          "partialFraction": 0.13144329896907217,
+          "meanWeight": 0.04039371686351111,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 0,
+            "width": 512,
+            "mapSize": 4096,
+            "texel": 0.125,
+            "weight": 1,
+            "snap": [
+              560,
+              -725
+            ],
+            "draws": 2721,
+            "triangles": 705246
+          }
+        ],
+        "submission": {
+          "calls": 2723,
+          "triangles": 326136,
+          "lines": 851329,
+          "ms": 56.79999999998836
+        }
+      },
+      {
+        "distance": 220,
+        "span": [
+          398.64160697426706,
+          182.84710774104028
+        ],
+        "need": 501.78598361543027,
+        "tiles": 80,
+        "vertices": 1012,
+        "coverage": {
+          "vertices": 1012,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 1012,
+          "fullFraction": 0,
+          "partialFraction": 0.09683794466403162,
+          "meanWeight": 0.00846064361764532,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 0,
+            "width": 512,
+            "mapSize": 4096,
+            "texel": 0.125,
+            "weight": 0.055127545088670016,
+            "snap": [
+              641,
+              -646
+            ],
+            "draws": 2719,
+            "triangles": 698590
+          },
+          {
+            "slot": 1,
+            "width": 640,
+            "mapSize": 4096,
+            "texel": 0.15625,
+            "weight": 0.94487245491133,
+            "snap": [
+              513,
+              -517
+            ],
+            "draws": 2732,
+            "triangles": 720724
+          }
+        ],
+        "submission": {
+          "calls": 3022,
+          "triangles": 415822,
+          "lines": 878737,
+          "ms": 105.20000000001164
+        }
+      },
+      {
+        "distance": 260,
+        "span": [
+          460.66395375633647,
+          210.83008451941944
+        ],
+        "need": 579.8015141589138,
+        "tiles": 102,
+        "vertices": 1250,
+        "coverage": {
+          "vertices": 1250,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 1250,
+          "fullFraction": 0,
+          "partialFraction": 0,
+          "meanWeight": 0,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 1,
+            "width": 640,
+            "mapSize": 4096,
+            "texel": 0.15625,
+            "weight": 1,
+            "snap": [
+              577,
+              -453
+            ],
+            "draws": 2731,
+            "triangles": 720676
+          }
+        ],
+        "submission": {
+          "calls": 3231,
+          "triangles": 445238,
+          "lines": 892885,
+          "ms": 62.89999999999418
+        }
+      },
+      {
+        "distance": 300,
+        "span": [
+          494.6360759756373,
+          238.81306129779847
+        ],
+        "need": 622.5337433655815,
+        "tiles": 116,
+        "vertices": 1410,
+        "coverage": {
+          "vertices": 1410,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 1410,
+          "fullFraction": 0,
+          "partialFraction": 0,
+          "meanWeight": 0,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 1,
+            "width": 640,
+            "mapSize": 4096,
+            "texel": 0.15625,
+            "weight": 1,
+            "snap": [
+              552,
+              -390
+            ],
+            "draws": 2731,
+            "triangles": 720676
+          }
+        ],
+        "submission": {
+          "calls": 3709,
+          "triangles": 483094,
+          "lines": 925845,
+          "ms": 87.5
+        }
+      },
+      {
+        "distance": 400,
+        "span": [
+          512.9887650898902,
+          298.9140737120537
+        ],
+        "need": 645.6188869055222,
+        "tiles": 134,
+        "vertices": 1354,
+        "coverage": {
+          "vertices": 1354,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 0.9999988621248843,
+          "minWeight": 0.9995917530091678
+        },
+        "legacy": {
+          "vertices": 1354,
+          "fullFraction": 0,
+          "partialFraction": 0,
+          "meanWeight": 0,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 1,
+            "width": 640,
+            "mapSize": 4096,
+            "texel": 0.15625,
+            "weight": 1,
+            "snap": [
+              494,
+              -244
+            ],
+            "draws": 2732,
+            "triangles": 720724
+          }
+        ],
+        "submission": {
+          "calls": 3990,
+          "triangles": 562534,
+          "lines": 953733,
+          "ms": 104.60000000000582
+        }
+      },
+      {
+        "distance": 650,
+        "span": [
+          443.40367350586666,
+          276.7465731458605
+        ],
+        "need": 558.0904698187002,
+        "tiles": 124,
+        "vertices": 1340,
+        "coverage": {
+          "vertices": 1340,
+          "fullFraction": 1,
+          "partialFraction": 1,
+          "meanWeight": 1,
+          "minWeight": 1
+        },
+        "legacy": {
+          "vertices": 1340,
+          "fullFraction": 0,
+          "partialFraction": 0,
+          "meanWeight": 0,
+          "minWeight": 0
+        },
+        "maps": [
+          {
+            "slot": 1,
+            "width": 640,
+            "mapSize": 4096,
+            "texel": 0.15625,
+            "weight": 1,
+            "snap": [
+              54,
+              -315
+            ],
+            "draws": 2732,
+            "triangles": 720724
+          }
+        ],
+        "submission": {
+          "calls": 4278,
+          "triangles": 530282,
+          "lines": 983285,
+          "ms": 101.19999999998254
+        }
+      }
+    ],
+    "return": {
+      "a": [
+        [
+          512,
+          [
+            510,
+            -775
+          ]
+        ],
+        [
+          384,
+          [
+            680,
+            -1033
+          ]
+        ]
+      ],
+      "b": [
+        [
+          512,
+          [
+            510,
+            -775
+          ]
+        ],
+        [
+          384,
+          [
+            680,
+            -1033
+          ]
+        ]
+      ],
+      "returnDiff": {
+        "mean": 0,
+        "over8": 0,
+        "max": 0
+      },
+      "checkpoint": "28435c6c39a6c30f70a1cb804ed44e55b91b72eb02ac94c25931e68c4ae98cd4"
+    }
+  },
+  "edge": {
+    "run": 52971287243,
+    "results": [
+      {
+        "label": "155-slow",
+        "all": {
+          "maskPixels": 81743,
+          "screenPixels": 254560,
+          "fine-soft": {
+            "bodyArea": 18977.615384615383,
+            "bodyContrast": 18.920292522325013,
+            "meanAttenuation": 1.9218877824545786,
+            "edgeMedium": 15897.153846153846,
+            "changedEdgePixels": 33041,
+            "variation": 0.37643635190674535,
+            "jerk": 0.686680958174479,
+            "backtrack": 0.8918102475400447,
+            "reversalRate": 0.4858328695974773,
+            "reversals": 20953,
+            "activePairs": 43128,
+            "over8": 0.0001763657642448487
+          },
+          "viewport-fine": {
+            "bodyArea": 19039.384615384617,
+            "bodyContrast": 19.09325177429712,
+            "meanAttenuation": 1.923592641726601,
+            "edgeMedium": 15441.461538461539,
+            "changedEdgePixels": 30171,
+            "variation": 0.3574518357663765,
+            "jerk": 0.6473420912823104,
+            "backtrack": 0.8884041875281935,
+            "reversalRate": 0.4647756119145765,
+            "reversals": 19957,
+            "activePairs": 42939,
+            "over8": 0.00018146304066811022
+          },
+          "viewport-soft": {
+            "bodyArea": 18603.076923076922,
+            "bodyContrast": 18.569311585159756,
+            "meanAttenuation": 1.9157469500411524,
+            "edgeMedium": 17604.69230769231,
+            "changedEdgePixels": 35779,
+            "variation": 0.37772482515525724,
+            "jerk": 0.6914328236401622,
+            "backtrack": 0.8956093513468094,
+            "reversalRate": 0.4643475523374784,
+            "reversals": 17700,
+            "activePairs": 38118,
+            "over8": 0.00019063813822998096
+          }
+        },
+        "outer": {
+          "maskPixels": 58506,
+          "screenPixels": 200704,
+          "fine-soft": {
+            "bodyArea": 13839.692307692309,
+            "bodyContrast": 18.646518704110893,
+            "meanAttenuation": 1.714503799316406,
+            "edgeMedium": 10509.384615384615,
+            "changedEdgePixels": 23397,
+            "variation": 0.37505906445200043,
+            "jerk": 0.6736066465190048,
+            "backtrack": 0.8928093950607984,
+            "reversalRate": 0.4372950686621433,
+            "reversals": 13470,
+            "activePairs": 30803,
+            "over8": 0.0001581034423819779
+          },
+          "viewport-fine": {
+            "bodyArea": 13934.076923076924,
+            "bodyContrast": 18.843703403572825,
+            "meanAttenuation": 1.716099532001273,
+            "edgeMedium": 10015,
+            "changedEdgePixels": 20989,
+            "variation": 0.33762155032517255,
+            "jerk": 0.6044507260356957,
+            "backtrack": 0.884781343250112,
+            "reversalRate": 0.43150461705594784,
+            "reversals": 11916,
+            "activePairs": 27615,
+            "over8": 0.0001652252190658508
+          },
+          "viewport-soft": {
+            "bodyArea": 13558.923076923076,
+            "bodyContrast": 18.33706825310517,
+            "meanAttenuation": 1.7089531641733167,
+            "edgeMedium": 11668.923076923076,
+            "changedEdgePixels": 25122,
+            "variation": 0.3604613909089433,
+            "jerk": 0.6541868364760227,
+            "backtrack": 0.8931815223263291,
+            "reversalRate": 0.4261637564315521,
+            "reversals": 10519,
+            "activePairs": 24683,
+            "over8": 0.0001581034423819779
+          }
+        },
+        "centre": {
+          "maskPixels": 23185,
+          "screenPixels": 53856,
+          "fine-soft": {
+            "bodyArea": 5137.923076923077,
+            "bodyContrast": 19.657739414631266,
+            "meanAttenuation": 2.694741224072296,
+            "edgeMedium": 5387.7692307692305,
+            "changedEdgePixels": 9641,
+            "variation": 0.38067993842272607,
+            "jerk": 0.7210781152741,
+            "backtrack": 0.8893510551864764,
+            "reversalRate": 0.6071399594320487,
+            "reversals": 7483,
+            "activePairs": 12325,
+            "over8": 0.000222845230393214
+          },
+          "viewport-fine": {
+            "bodyArea": 5105.307692307692,
+            "bodyContrast": 19.774351994552212,
+            "meanAttenuation": 2.6968527630559267,
+            "edgeMedium": 5426.461538461538,
+            "changedEdgePixels": 9179,
+            "variation": 0.4082199584890617,
+            "jerk": 0.7568970866311002,
+            "backtrack": 0.8959882982394555,
+            "reversalRate": 0.5247324458365962,
+            "reversals": 8041,
+            "activePairs": 15324,
+            "over8": 0.000222845230393214
+          },
+          "viewport-soft": {
+            "bodyArea": 5044.153846153846,
+            "bodyContrast": 19.1935925984872,
+            "meanAttenuation": 2.6864009161511144,
+            "edgeMedium": 5935.7692307692305,
+            "changedEdgePixels": 10654,
+            "variation": 0.4220575413526274,
+            "jerk": 0.7868342389468106,
+            "backtrack": 0.9008644621687663,
+            "reversalRate": 0.5344994417566059,
+            "reversals": 7181,
+            "activePairs": 13435,
+            "over8": 0.00027316512112716555
+          }
+        },
+        "cost": {
+          "fine-soft": [
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 59.5
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 59.29999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 53.10000000000582
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 53.69999999998254
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 57.29999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 43.40000000002328
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 43.29999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 45.89999999999418
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 57.60000000000582
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 51.29999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 44.59999999997672
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 45.39999999999418
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 53.5
+            }
+          ],
+          "viewport-fine": [
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08880581393453262,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 56.10000000000582
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08864210051487495,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 61.5
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.0885804301422811,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 52
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08851929930976224,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 53.80000000001746
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08840730847811036,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 53.80000000001746
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08829334511087385,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 56.39999999999418
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08823282025747987,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 50.60000000000582
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08812073065876123,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 53.29999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08806068983212044,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 54.20000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08794630246496465,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 61.20000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08783416149533574,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 60.20000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08777480229929048,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 78.5
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08771600875067351,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 52.29999999998836
+            }
+          ],
+          "viewport-soft": [
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08880581393453262,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 67.19999999998254
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08864210051487495,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 60.39999999999418
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.0885804301422811,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 58.10000000000582
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08851929930976224,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 50.39999999999418
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08840730847811036,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 56.70000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08829334511087385,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 57.10000000000582
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08823282025747987,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 58.70000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08812073065876123,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 54.39999999999418
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08806068983212044,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 56.09999999997672
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08794630246496465,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 51.90000000002328
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08783416149533574,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 59.69999999998254
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08777480229929048,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 56.80000000001746
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08771600875067351,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 62.79999999998836
+            }
+          ]
+        },
+        "angles": [
+          520,
+          520.12,
+          520.24,
+          520.36,
+          520.48,
+          520.6,
+          520.72,
+          520.84,
+          520.96,
+          521.08,
+          521.2,
+          521.32,
+          521.44
+        ]
+      },
+      {
+        "label": "155-fast",
+        "all": {
+          "maskPixels": 82711,
+          "screenPixels": 254560,
+          "fine-soft": {
+            "bodyArea": 19314.85714285714,
+            "bodyContrast": 19.508630825130865,
+            "meanAttenuation": 1.9666348243184248,
+            "edgeMedium": 15114,
+            "changedEdgePixels": 38220,
+            "variation": 0.6048292685723111,
+            "jerk": 0.8192171867713767,
+            "backtrack": 0.4239673303752758,
+            "reversalRate": 0.11668054263186248,
+            "reversals": 4765,
+            "activePairs": 40838,
+            "over8": 0.002623592992467749
+          },
+          "viewport-soft": {
+            "bodyArea": 19043.571428571428,
+            "bodyContrast": 19.126442529817062,
+            "meanAttenuation": 1.9607798307009165,
+            "edgeMedium": 16713,
+            "changedEdgePixels": 40747,
+            "variation": 0.5820366546438925,
+            "jerk": 0.813792076778986,
+            "backtrack": 0.43957804792599287,
+            "reversalRate": 0.11749642847516105,
+            "reversals": 4359,
+            "activePairs": 37099,
+            "over8": 0.0006125747079187371
+          }
+        },
+        "outer": {
+          "maskPixels": 59185,
+          "screenPixels": 200704,
+          "fine-soft": {
+            "bodyArea": 13830.42857142857,
+            "bodyContrast": 19.30982819960743,
+            "meanAttenuation": 1.7497173403333326,
+            "edgeMedium": 10177.57142857143,
+            "changedEdgePixels": 26761,
+            "variation": 0.5924663894583213,
+            "jerk": 0.7983442208929482,
+            "backtrack": 0.41748160477830065,
+            "reversalRate": 0.11063461871001211,
+            "reversals": 3199,
+            "activePairs": 28915,
+            "over8": 0.0023513840781729605
+          },
+          "viewport-soft": {
+            "bodyArea": 13635.57142857143,
+            "bodyContrast": 18.97104220900933,
+            "meanAttenuation": 1.74523124120262,
+            "edgeMedium": 11240.857142857143,
+            "changedEdgePixels": 28519,
+            "variation": 0.5658864109539172,
+            "jerk": 0.783389700078638,
+            "backtrack": 0.4292542325883498,
+            "reversalRate": 0.1054830899008045,
+            "reversals": 2701,
+            "activePairs": 25606,
+            "over8": 0.0006336064881304384
+          }
+        },
+        "centre": {
+          "maskPixels": 23476,
+          "screenPixels": 53856,
+          "fine-soft": {
+            "bodyArea": 5484.428571428572,
+            "bodyContrast": 20.009963913219234,
+            "meanAttenuation": 2.775016559050747,
+            "edgeMedium": 4936.428571428572,
+            "changedEdgePixels": 11449,
+            "variation": 0.6370053774028036,
+            "jerk": 0.8731394404364843,
+            "backtrack": 0.4392150041348518,
+            "reversalRate": 0.13136481838771916,
+            "reversals": 1566,
+            "activePairs": 11921,
+            "over8": 0.0033154427216448004
+          },
+          "viewport-soft": {
+            "bodyArea": 5408,
+            "bodyContrast": 19.51826430762711,
+            "meanAttenuation": 2.7640601357117998,
+            "edgeMedium": 5472.142857142857,
+            "changedEdgePixels": 12219,
+            "variation": 0.6237312607213702,
+            "jerk": 0.8917601799955764,
+            "backtrack": 0.4632748327378548,
+            "reversalRate": 0.14427427775844065,
+            "reversals": 1658,
+            "activePairs": 11492,
+            "over8": 0.0005608564775373431
+          }
+        },
+        "cost": {
+          "fine-soft": [
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 62.59999999997672
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 45.5
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 48.29999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 44.10000000000582
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 49.89999999999418
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 44
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.7304153487220277,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 43.39999999999418
+            }
+          ],
+          "viewport-soft": [
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2723,
+                  "triangles": 711074
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08880581393453262,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 72.29999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2721,
+                  "triangles": 705246
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08697878487186904,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 57
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2721,
+                  "triangles": 705246
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08515612623622988,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 56.80000000001746
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 1,
+                  "draws": 2721,
+                  "triangles": 705246
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.0835197539822831,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 52.69999999998254
+            },
+            {
+              "maps": [
+                {
+                  "width": 384,
+                  "size": 4096,
+                  "texel": 0.09375,
+                  "weight": 0.0005364596546576506,
+                  "draws": 2617,
+                  "triangles": 617198
+                },
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 0.9994635403453423,
+                  "draws": 2719,
+                  "triangles": 698590
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.082072633291034,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 73.60000000000582
+            },
+            {
+              "maps": [
+                {
+                  "width": 384,
+                  "size": 4096,
+                  "texel": 0.09375,
+                  "weight": 0.002838193788495369,
+                  "draws": 2615,
+                  "triangles": 616998
+                },
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 0.9971618062115046,
+                  "draws": 2719,
+                  "triangles": 698590
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.19825072886297376,
+                "meanWeight": 0.08087734115627616,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 71.69999999998254
+            },
+            {
+              "maps": [
+                {
+                  "width": 384,
+                  "size": 4096,
+                  "texel": 0.09375,
+                  "weight": 0.007085504527796216,
+                  "draws": 2609,
+                  "triangles": 614848
+                },
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 0.9929144954722038,
+                  "draws": 2719,
+                  "triangles": 698590
+                }
+              ],
+              "fit": {
+                "vertices": 686,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 686,
+                "fullFraction": 0,
+                "partialFraction": 0.18075801749271136,
+                "meanWeight": 0.07984103468391332,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 67.5
+            }
+          ]
+        },
+        "angles": [
+          520,
+          522.4,
+          524.8,
+          527.2,
+          529.6,
+          532,
+          534.4
+        ]
+      },
+      {
+        "label": "220-slow",
+        "all": {
+          "maskPixels": 93482,
+          "screenPixels": 254560,
+          "fine-soft": {
+            "bodyArea": 19405.846153846152,
+            "bodyContrast": 18.45006787132598,
+            "meanAttenuation": 2.0058890190712884,
+            "edgeMedium": 18720.69230769231,
+            "changedEdgePixels": 35812,
+            "variation": 0.352251642636346,
+            "jerk": 0.6386028228842611,
+            "backtrack": 0.8982395616457857,
+            "reversalRate": 0.4484059038990875,
+            "reversals": 20689,
+            "activePairs": 46139,
+            "over8": 0.000135498456030751
+          },
+          "viewport-soft": {
+            "bodyArea": 18647.30769230769,
+            "bodyContrast": 18.080144108436173,
+            "meanAttenuation": 1.9969252122472716,
+            "edgeMedium": 21112.69230769231,
+            "changedEdgePixels": 40385,
+            "variation": 0.35296917107160886,
+            "jerk": 0.6466374694839082,
+            "backtrack": 0.8996529439277335,
+            "reversalRate": 0.4362887345838947,
+            "reversals": 16839,
+            "activePairs": 38596,
+            "over8": 0.00012569264671273615
+          }
+        },
+        "outer": {
+          "maskPixels": 71308,
+          "screenPixels": 200704,
+          "fine-soft": {
+            "bodyArea": 15009.692307692309,
+            "bodyContrast": 18.300371343006955,
+            "meanAttenuation": 1.947632485734382,
+            "edgeMedium": 14352.538461538461,
+            "changedEdgePixels": 27307,
+            "variation": 0.35001696924574166,
+            "jerk": 0.6289547478607019,
+            "backtrack": 0.8986802793601664,
+            "reversalRate": 0.41830839447686174,
+            "reversals": 14481,
+            "activePairs": 34618,
+            "over8": 0.00014607991623193285
+          },
+          "viewport-soft": {
+            "bodyArea": 14336.692307692309,
+            "bodyContrast": 17.972206913817327,
+            "meanAttenuation": 1.9386444258477984,
+            "edgeMedium": 16281.846153846154,
+            "changedEdgePixels": 30874,
+            "variation": 0.3489195455858088,
+            "jerk": 0.6313463161288626,
+            "backtrack": 0.8992936100948143,
+            "reversalRate": 0.390464006638545,
+            "reversals": 11293,
+            "activePairs": 28922,
+            "over8": 0.00014958583422149924
+          }
+        },
+        "centre": {
+          "maskPixels": 22136,
+          "screenPixels": 53856,
+          "fine-soft": {
+            "bodyArea": 4396.153846153846,
+            "bodyContrast": 18.961173466860153,
+            "meanAttenuation": 2.2229923922674124,
+            "edgeMedium": 4368.153846153846,
+            "changedEdgePixels": 8504,
+            "variation": 0.36002253631906017,
+            "jerk": 0.670714546492037,
+            "backtrack": 0.8968523479841154,
+            "reversalRate": 0.5388421143997917,
+            "reversals": 6208,
+            "activePairs": 11521,
+            "over8": 0.00010164438019515721
+          },
+          "viewport-soft": {
+            "bodyArea": 4310.615384615385,
+            "bodyContrast": 18.43913283968062,
+            "meanAttenuation": 2.2141189688114395,
+            "edgeMedium": 4830.846153846154,
+            "changedEdgePixels": 9510,
+            "variation": 0.36658790854203344,
+            "jerk": 0.6969413663042074,
+            "backtrack": 0.9007479875687125,
+            "reversalRate": 0.5732892288608642,
+            "reversals": 5546,
+            "activePairs": 9674,
+            "over8": 0.00004893988676063125
+          }
+        },
+        "cost": {
+          "fine-soft": [
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 62.90000000002328
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 51.20000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 49.70000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 54.40000000002328
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 55.5
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 50.90000000002328
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 51.20000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 53.59999999997672
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 62.09999999997672
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 63.20000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 46.800000000046566
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 44
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 47.800000000046566
+            }
+          ],
+          "viewport-soft": [
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.00846064361764532,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 63.5
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008440646328740139,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 62.899999999965075
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008432339562858234,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 60.29999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008424078751290861,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 74.10000000003492
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008408327836741829,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 64.20000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.0083957526971353,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 64.20000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008387558456574682,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 65.79999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008371793571887493,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 96.5
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008363638851528908,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 59.79999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008351107970076713,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 59.399999999965075
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.00833533583026725,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 62.100000000034925
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008327256890006398,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 62.70000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.008319228770330261,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 58.79999999998836
+            }
+          ]
+        },
+        "angles": [
+          520,
+          520.12,
+          520.24,
+          520.36,
+          520.48,
+          520.6,
+          520.72,
+          520.84,
+          520.96,
+          521.08,
+          521.2,
+          521.32,
+          521.44
+        ]
+      },
+      {
+        "label": "220-fast",
+        "all": {
+          "maskPixels": 94219,
+          "screenPixels": 254560,
+          "fine-soft": {
+            "bodyArea": 19792.14285714286,
+            "bodyContrast": 18.963067979718662,
+            "meanAttenuation": 2.0416980846630555,
+            "edgeMedium": 17637.85714285714,
+            "changedEdgePixels": 40027,
+            "variation": 0.5281304293641012,
+            "jerk": 0.7295847916323724,
+            "backtrack": 0.43446046478794026,
+            "reversalRate": 0.11428137421200536,
+            "reversals": 4514,
+            "activePairs": 39499,
+            "over8": 0.0008084002872739751
+          },
+          "viewport-soft": {
+            "bodyArea": 19176.571428571428,
+            "bodyContrast": 18.542921302450644,
+            "meanAttenuation": 2.0323076505198925,
+            "edgeMedium": 19878.85714285714,
+            "changedEdgePixels": 44253,
+            "variation": 0.5128415941791631,
+            "jerk": 0.7513546432326932,
+            "backtrack": 0.46505523956156464,
+            "reversalRate": 0.11984312771714346,
+            "reversals": 3942,
+            "activePairs": 32893,
+            "over8": 0.00034317211319726736
+          }
+        },
+        "outer": {
+          "maskPixels": 71824,
+          "screenPixels": 200704,
+          "fine-soft": {
+            "bodyArea": 15164.714285714286,
+            "bodyContrast": 18.809423417196868,
+            "meanAttenuation": 1.9727685556955072,
+            "edgeMedium": 13590.857142857143,
+            "changedEdgePixels": 30182,
+            "variation": 0.5215400540612717,
+            "jerk": 0.7247390958669125,
+            "backtrack": 0.44046890764638225,
+            "reversalRate": 0.11580134668626312,
+            "reversals": 3388,
+            "activePairs": 29257,
+            "over8": 0.0009096309497289672
+          },
+          "viewport-soft": {
+            "bodyArea": 14606,
+            "bodyContrast": 18.43045810669913,
+            "meanAttenuation": 1.9632006365234478,
+            "edgeMedium": 15378.857142857143,
+            "changedEdgePixels": 33550,
+            "variation": 0.5063439770653902,
+            "jerk": 0.7458528127968577,
+            "backtrack": 0.472520152761019,
+            "reversalRate": 0.12130849613811903,
+            "reversals": 2937,
+            "activePairs": 24211,
+            "over8": 0.0004014442711814064
+          }
+        },
+        "centre": {
+          "maskPixels": 22358,
+          "screenPixels": 53856,
+          "fine-soft": {
+            "bodyArea": 4627.428571428572,
+            "bodyContrast": 19.46658215745934,
+            "meanAttenuation": 2.2985762817423554,
+            "edgeMedium": 4047,
+            "changedEdgePixels": 9843,
+            "variation": 0.5500984754808034,
+            "jerk": 0.7462417811605859,
+            "backtrack": 0.4161674664258202,
+            "reversalRate": 0.1099394649482523,
+            "reversals": 1126,
+            "activePairs": 10242,
+            "over8": 0.00048453946387571933
+          },
+          "viewport-soft": {
+            "bodyArea": 4570.571428571428,
+            "bodyContrast": 18.90231562826256,
+            "meanAttenuation": 2.2898472772493634,
+            "edgeMedium": 4500,
+            "changedEdgePixels": 10701,
+            "variation": 0.5344863577539274,
+            "jerk": 0.7701554605216308,
+            "backtrack": 0.44234861899742833,
+            "reversalRate": 0.11575673807878369,
+            "reversals": 1005,
+            "activePairs": 8682,
+            "over8": 0.00015654351909830932
+          }
+        },
+        "cost": {
+          "fine-soft": [
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 58
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 53.79999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 59.79999999998836
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 56.5
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 52.70000000001164
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 56
+            },
+            {
+              "maps": [
+                {
+                  "width": 80,
+                  "size": 2048,
+                  "texel": 0.0390625,
+                  "weight": 0.1412134403573404,
+                  "draws": 1193,
+                  "triangles": 123698
+                }
+              ],
+              "regionalTriangles": 720724,
+              "submitMs": 46.79999999993015
+            }
+          ],
+          "viewport-soft": [
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2732,
+                  "triangles": 720724
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.00846064361764532,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 71.09999999997672
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.00822344637109093,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 65.20000000006985
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.007986333816367682,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 58.90000000002328
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.007768321350260078,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 59.29999999993015
+            },
+            {
+              "maps": [
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 1,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.007566863176224064,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 63.79999999993015
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 0.00020787425044199725,
+                  "draws": 2715,
+                  "triangles": 686926
+                },
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 0.999792125749558,
+                  "draws": 2731,
+                  "triangles": 720676
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.09683794466403162,
+                "meanWeight": 0.007392464890707194,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 90.30000000004657
+            },
+            {
+              "maps": [
+                {
+                  "width": 512,
+                  "size": 4096,
+                  "texel": 0.125,
+                  "weight": 0.002226348007964285,
+                  "draws": 2713,
+                  "triangles": 680134
+                },
+                {
+                  "width": 640,
+                  "size": 4096,
+                  "texel": 0.15625,
+                  "weight": 0.9977736519920357,
+                  "draws": 2729,
+                  "triangles": 720246
+                }
+              ],
+              "fit": {
+                "vertices": 1012,
+                "fullFraction": 1,
+                "partialFraction": 1,
+                "meanWeight": 1,
+                "minWeight": 1
+              },
+              "legacy": {
+                "vertices": 1012,
+                "fullFraction": 0,
+                "partialFraction": 0.08893280632411067,
+                "meanWeight": 0.007233527804733897,
+                "minWeight": 0
+              },
+              "regionalTriangles": 720724,
+              "submitMs": 76.90000000002328
+            }
+          ]
+        },
+        "angles": [
+          520,
+          522.4,
+          524.8,
+          527.2,
+          529.6,
+          532,
+          534.4
+        ]
+      }
+    ]
+  },
+  "world": {
+    "run": 52971385345,
+    "first": {
+      "open": {
+        "target": 24424,
+        "sha": "ab9e1586b5285b0bf1bc5accbd28846f68f88121b1dc0d93a4a559cacd1257c1"
+      },
+      "firstDay": {
+        "target": 74595,
+        "sha": "3e8e39e5ee1b862fd0c47bc038a2ecec4460a31dc721dc5c659b5bc88d889320"
+      },
+      "paid": 37,
+      "solar": {
+        "minute": 51.90000000000009,
+        "hour": 0,
+        "label": "00:51",
+        "direction": [
+          0.22484637939499905,
+          -0.8489974284320987,
+          -0.47817096543876825
+        ],
+        "elevation": -58.10279104861935,
+        "night": 1,
+        "beam": 0,
+        "warmth": 1
+      },
+      "local": {
+        "mode": "viewport-soft",
+        "active": false,
+        "reason": "regional sun inactive",
+        "viewport": true,
+        "weight": 0,
+        "generation": 90,
+        "maps": [],
+        "materials": 742,
+        "receivers": {
+          "revision": 5,
+          "tiles": 272,
+          "terrainCells": 15876,
+          "geometryCount": 3642,
+          "tileSize": 32
+        },
+        "texture": false
+      },
+      "samples": 14,
+      "maxSpeed": 1.1998840770103336,
+      "footMax": 0,
+      "counts": [
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 475280,
+          "draws": 2044,
+          "regionalTriangles": 720664,
+          "regionalDraws": 2727,
+          "submit": 1574.4000000001397,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.2777777777777778,
+            "partialFraction": 0.5202020202020202,
+            "meanWeight": 0.40836734144728665,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 475280,
+          "draws": 2044,
+          "regionalTriangles": 720664,
+          "regionalDraws": 2727,
+          "submit": 3151.399999999907,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.2777777777777778,
+            "partialFraction": 0.5202020202020202,
+            "meanWeight": 0.40836734144728665,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 439620,
+          "draws": 2027,
+          "regionalTriangles": 720784,
+          "regionalDraws": 2737,
+          "submit": 3690.1999999999534,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3181818181818182,
+            "partialFraction": 0.5303030303030303,
+            "meanWeight": 0.40896430724967797,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 439340,
+          "draws": 2024,
+          "regionalTriangles": 720808,
+          "regionalDraws": 2739,
+          "submit": 313.19999999995343,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3181818181818182,
+            "partialFraction": 0.5303030303030303,
+            "meanWeight": 0.4098029941639197,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 439532,
+          "draws": 2025,
+          "regionalTriangles": 720808,
+          "regionalDraws": 2739,
+          "submit": 377.19999999995343,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3181818181818182,
+            "partialFraction": 0.5303030303030303,
+            "meanWeight": 0.4101195265306138,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 439300,
+          "draws": 2019,
+          "regionalTriangles": 720748,
+          "regionalDraws": 2734,
+          "submit": 1334.5999999998603,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3181818181818182,
+            "partialFraction": 0.5303030303030303,
+            "meanWeight": 0.4112125773064093,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 428792,
+          "draws": 2018,
+          "regionalTriangles": 720748,
+          "regionalDraws": 2734,
+          "submit": 1237.8000000000466,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3181818181818182,
+            "partialFraction": 0.5303030303030303,
+            "meanWeight": 0.41270309375623304,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 416248,
+          "draws": 2014,
+          "regionalTriangles": 720748,
+          "regionalDraws": 2734,
+          "submit": 523.8999999999069,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3181818181818182,
+            "partialFraction": 0.5202020202020202,
+            "meanWeight": 0.4139630382315051,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 411930,
+          "draws": 2012,
+          "regionalTriangles": 720664,
+          "regionalDraws": 2727,
+          "submit": 1614.5999999998603,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3282828282828283,
+            "partialFraction": 0.5202020202020202,
+            "meanWeight": 0.4155079743865738,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 399468,
+          "draws": 2030,
+          "regionalTriangles": 720724,
+          "regionalDraws": 2732,
+          "submit": 1603.1999999999534,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3484848484848485,
+            "partialFraction": 0.5808080808080808,
+            "meanWeight": 0.414906907750584,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 399764,
+          "draws": 2034,
+          "regionalTriangles": 720724,
+          "regionalDraws": 2732,
+          "submit": 1704.8000000000466,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3484848484848485,
+            "partialFraction": 0.5808080808080808,
+            "meanWeight": 0.41641900515588554,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 397372,
+          "draws": 2038,
+          "regionalTriangles": 720748,
+          "regionalDraws": 2734,
+          "submit": 1319,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3484848484848485,
+            "partialFraction": 0.5808080808080808,
+            "meanWeight": 0.4199663564726536,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 394912,
+          "draws": 2041,
+          "regionalTriangles": 720772,
+          "regionalDraws": 2736,
+          "submit": 1143.5999999998603,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3484848484848485,
+            "partialFraction": 0.5808080808080808,
+            "meanWeight": 0.4252580311955467,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "texel": 0.0625,
+          "triangles": 377914,
+          "draws": 2055,
+          "regionalTriangles": 720796,
+          "regionalDraws": 2738,
+          "submit": 1622.5999999998603,
+          "coverage": {
+            "vertices": 198,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 198,
+            "fullFraction": 0.3484848484848485,
+            "partialFraction": 0.5757575757575758,
+            "meanWeight": 0.43981901573672116,
+            "minWeight": 0
+          },
+          "maps": [
+            {
+              "width": 256,
+              "texel": 0.0625,
+              "weight": 1
+            }
+          ]
+        }
+      ],
+      "performance": {
+        "view": "home",
+        "drawMedianMs": 8,
+        "frameGapMedianMs": 1591.8999999999069,
+        "sampleCount": 29,
+        "submission": {
+          "calls": 1980,
+          "triangles": 163406,
+          "lines": 781311,
+          "ms": 1622.5999999998603
+        },
+        "source": 271,
+        "requestLag": 0
+      },
+      "errors": []
+    },
+    "pull": {
+      "camera": {
+        "target": [
+          221.5858964600596,
+          14.757186027843403,
+          89.44400527701299
+        ],
+        "distance": 182.9273581460742,
+        "angle": 0.2,
+        "tilt": 0.78,
+        "view": "roam",
+        "flight": false,
+        "tracking": false,
+        "revision": 4,
+        "inputRevision": 2,
+        "viewport": [
+          430,
+          592
+        ],
+        "points": {
+          "saw": {
+            "x": 252.24904921843074,
+            "y": 244.23684984965422,
+            "ndc": [
+              0.17325139171363133,
+              0.1748755072646817,
+              0.9993411944706135
+            ],
+            "inView": true
+          },
+          "finish": {
+            "x": 195.45058290643004,
+            "y": 298.9320977255752,
+            "ndc": [
+              -0.09092752136544163,
+              -0.009905735559375664,
+              0.9992784257096593
+            ],
+            "inView": true
+          },
+          "build": {
+            "x": 181.49050946421633,
+            "y": 279.2287402803504,
+            "ndc": [
+              -0.15585809551527288,
+              0.05665966121503239,
+              0.9992881502142028
+            ],
+            "inView": true
+          },
+          "fields": {
+            "x": 259.9486746324802,
+            "y": 334.4574962595142,
+            "ndc": [
+              0.2090636029417685,
+              -0.12992397384971008,
+              0.9992245344632373
+            ],
+            "inView": true
+          }
+        }
+      },
+      "local": {
+        "mode": "viewport-soft",
+        "active": true,
+        "reason": "active",
+        "viewport": true,
+        "weight": 1,
+        "generation": 66,
+        "radius": 256,
+        "mapSize": 4096,
+        "texel": 0.125,
+        "localRadiance": 0,
+        "soleSolarRadiance": 2,
+        "refresh": true,
+        "maps": [
+          {
+            "slot": 0,
+            "mode": "viewport-soft",
+            "width": 512,
+            "mapSize": 4096,
+            "radius": 256,
+            "texel": 0.125,
+            "weight": 0.7949039749458037,
+            "generation": 20,
+            "refresh": true,
+            "centre": [
+              200.7449822630128,
+              -35.05712259455703,
+              -28.04033481960678
+            ],
+            "lightCentre": [
+              186.875,
+              -84.875
+            ],
+            "snap": [
+              1495,
+              -679
+            ],
+            "bias": -0.00007582140812688021,
+            "normalBias": 0.035,
+            "localRadiance": 0,
+            "lastMap": {
+              "generation": 20,
+              "draws": 2739,
+              "triangles": 638990,
+              "submissionMs": 1244.6999999999534
+            },
+            "texture": true
+          },
+          {
+            "slot": 1,
+            "mode": "viewport-soft",
+            "width": 384,
+            "mapSize": 4096,
+            "radius": 192,
+            "texel": 0.09375,
+            "weight": 0.20509602505419633,
+            "generation": 46,
+            "refresh": true,
+            "centre": [
+              200.74484144624196,
+              -35.09137798104404,
+              -27.97943029459211
+            ],
+            "lightCentre": [
+              186.84375,
+              -84.9375
+            ],
+            "snap": [
+              1993,
+              -906
+            ],
+            "bias": -0.00007582140812688021,
+            "normalBias": 0.035,
+            "localRadiance": 0,
+            "lastMap": {
+              "generation": 46,
+              "draws": 2311,
+              "triangles": 523216,
+              "submissionMs": 1244.6999999999534
+            },
+            "texture": true
+          }
+        ],
+        "materials": 742,
+        "receivers": {
+          "revision": 4,
+          "tiles": 272,
+          "terrainCells": 15876,
+          "geometryCount": 3642,
+          "tileSize": 32
+        },
+        "fit": {
+          "bounds": [
+            73.09548042083102,
+            -227.04639737191295,
+            300.67839554314094,
+            57.23739752927763
+          ],
+          "span": [
+            227.5829151223099,
+            284.28379490119056
+          ],
+          "centre": [
+            186.88693798198597,
+            -84.90449992131767
+          ],
+          "neededWidth": 357.9396791209944,
+          "bounded": true,
+          "visibleTiles": 63,
+          "tiles": 272,
+          "vertices": 818,
+          "clipRefresh": false,
+          "coverage": {
+            "vertices": 818,
+            "fullFraction": 1,
+            "partialFraction": 1,
+            "meanWeight": 1,
+            "minWeight": 1
+          },
+          "legacyCoverage": {
+            "vertices": 818,
+            "fullFraction": 0,
+            "partialFraction": 0.10024449877750612,
+            "meanWeight": 0.03359862312546829,
+            "minWeight": 0
+          },
+          "distance": 214.0675502769873
+        },
+        "coverage": "viewport light-space receiver bounds; native regional fallback; no viewport filtering of upstream casters",
+        "texture": true,
+        "lastMap": {
+          "draws": 5050,
+          "triangles": 1162206,
+          "submissionMs": 1244.6999999999534
+        }
+      }
+    },
+    "open": {
+      "target": 24424,
+      "sha": "ab9e1586b5285b0bf1bc5accbd28846f68f88121b1dc0d93a4a559cacd1257c1"
+    },
+    "firstDay": {
+      "target": 74595,
+      "sha": "3e8e39e5ee1b862fd0c47bc038a2ecec4460a31dc721dc5c659b5bc88d889320"
+    },
+    "finalProof": {
+      "target": 707505,
+      "sha": "3f20c5326464132df500a78d94176762af52331825ae36677712efc853c61448"
+    },
+    "day": 96,
+    "paid": 72,
+    "material": {
+      "timber": 261,
+      "stone": 80,
+      "connector": 2
+    },
+    "local": {
+      "mode": "viewport-soft",
+      "active": false,
+      "reason": "regional sun inactive",
+      "viewport": true,
+      "weight": 0,
+      "generation": 171,
+      "maps": [],
+      "materials": 742,
+      "receivers": {
+        "revision": 13,
+        "tiles": 272,
+        "terrainCells": 15876,
+        "geometryCount": 3642,
+        "tileSize": 32
+      },
+      "texture": false
+    },
+    "regional": {
+      "active": false,
+      "reason": "below usable solar altitude",
+      "refresh": false,
+      "lastMap": {
+        "generation": 133,
+        "draws": {
+          "vegetation": {
+            "draws": 285,
+            "triangles": 557584
+          },
+          "buildings": {
+            "draws": 1363,
+            "triangles": 111650
+          },
+          "operational-actor": {
+            "draws": 832,
+            "triangles": 22826
+          },
+          "powered-machine": {
+            "draws": 194,
+            "triangles": 27904
+          }
+        },
+        "submissionMs": 1536,
+        "radius": 369.5288389017046,
+        "texel": 0.18043400336997295,
+        "mapSize": 4096
+      },
+      "submissionMs": 18.199999999953434
+    },
+    "environment": {
+      "tick": 198,
+      "revision": "71cb4a4ba03ac585d11aca98cbe917109f9b9ecfcc02ba17614f0f6342c3c2b7",
+      "environmentDigest": "65f6a7f2654b80b2196019a90a6965dee6846607b2452f038557c95b2ce25701",
+      "depthDigest": "f3f9b0fe8dd008fcfe27bc5ba0f9dd1dce4a235a232d1dc5298282feedafcce6",
+      "farms": 528,
+      "locality": {
+        "sourceNodes": 11469,
+        "renderVertices": 15625,
+        "renderTriangles": 30752,
+        "dirtyChunks": 138,
+        "totalChunks": 169,
+        "dirtyCells": 12456,
+        "totalCells": 15376,
+        "evaluatedVertices": 12705,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 22489,
+        "waterPositionVertices": 30531,
+        "waterNormalVertices": 30531,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 11,
+        "setupMs": 14.100000000093132,
+        "updateMs": 53.5,
+        "worldObjectsPreserved": true,
+        "groundGeometryPreserved": true,
+        "waterGeometryPreserved": true,
+        "fullBuilds": 0
+      },
+      "plantVisibilityChanged": 0,
+      "plantVisibilityPreserved": true,
+      "sourceUnchanged": true,
+      "authority": "current native accepted cultivation and quantized water; original vegetation and architecture reference"
+    },
+    "errors": []
+  },
+  "mode": "viewport-soft",
+  "legacyModes": [
+    "regional",
+    "fine",
+    "fine-soft"
+  ],
+  "newModes": [
+    "viewport-soft",
+    "viewport-fine"
+  ],
+  "authority": {
+    "privateCompute": false,
+    "privateWrites": false,
+    "canonicalAdoption": false,
+    "handsetAcceptance": false
+  }
+}
