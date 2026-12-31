@@ -1,0 +1,10 @@
+// Load immutable native actor and environmental receipts; verify exact shard transport and raw payload.
+const base=new URL('.',import.meta.url),v=new URLSearchParams(location.search).get('v')??'iv006';
+const digest=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
+const decode=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function fetchBytes(name){const u=new URL(name,base);u.searchParams.set('v',v);const r=await fetch(u);if(!r.ok)throw Error('receipt fetch '+name+' '+r.status);return r.arrayBuffer()}
+async function load(){const meta=JSON.parse(new TextDecoder().decode(await fetchBytes('iv006-view.json')));if(meta.kind!=='arbitraria-operational-actors')throw Error('actor receipt identity');
+ const parts=await Promise.all(meta.shards.map(async s=>{const bytes=await fetchBytes(s.name);if(await digest(bytes)!==s.sha256)throw Error('shard integrity '+s.name);const t=JSON.parse(new TextDecoder().decode(bytes)),raw=await new Response(new Blob([decode(t.data)]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();if(raw.byteLength!==t.rawBytes||await digest(raw)!==s.rawSHA256)throw Error('raw actor receipt');return JSON.parse(new TextDecoder().decode(raw));}));
+ const frames=parts.flatMap(x=>x.frames),waters=new Map();for(const p of parts)for(const f of p.water){if(waters.has(f.environmentDigest)){if(waters.get(f.environmentDigest).digest!==f.depthSHA256)throw Error('repeated water receipt differs');continue;}const bytes=decode(f.bytes);if(await digest(bytes)!==f.depthSHA256||bytes.length!==f.nodes*2)throw Error('depth integrity');const view=new DataView(bytes.buffer),depth=Array.from({length:f.nodes},(_,i)=>view.getUint16(i*2,true)/10000);waters.set(f.environmentDigest,{depth,digest:f.depthSHA256,environmentDigest:f.environmentDigest,heightChanges:f.heightChanges??{}});}
+ if(frames.length!==meta.frameCount||waters.size!==meta.waterFrames)throw Error('operational data count');const futureFarmCells=new Set(frames.flatMap(f=>f.plots.map(x=>x[0])));return {meta,frames,waters,futureFarmCells};}
+export const operational=await load();
