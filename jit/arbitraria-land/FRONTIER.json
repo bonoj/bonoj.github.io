@@ -13,9 +13,10 @@
   "evidence": "evidence/LND06.json",
   "inFlight": {
     "id": "LND07",
-    "stage": "full native and actual-world browser qualification",
-    "attempt": 2,
-    "nativePilot": 52889801057
+    "stage": "parallel browser runner recovery",
+    "attempt": 3,
+    "priorRun": 52890067942,
+    "reason": "prior full native success, with-deps installation stalled >4min; new runner uses existing Ubuntu dependencies and Chromium download, actual browser gates"
   },
   "publication": {
     "branch": "master",
