@@ -23,6 +23,7 @@ jobs:
       - run: node jit/arbitraria-land/tests/earth-native.mjs
       - run: node jit/arbitraria-land/tests/hydrology-native.mjs
       - run: node jit/arbitraria-land/tests/site-work-native.mjs
+      - run: node jit/arbitraria-land/tests/site-use-native.mjs
       - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0 pngjs@7.0.0
       - run: node jit/arbitraria-land/tests/local-surface-native.mjs
       - run: npx playwright install --with-deps chromium
