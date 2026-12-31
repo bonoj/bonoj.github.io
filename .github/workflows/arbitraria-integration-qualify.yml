@@ -20,6 +20,12 @@ jobs:
         with:
           node-version: '22.23.5'
       - run: node jit/arbitraria-integration/tests/iv001-native.mjs
+      - run: cp integration-evidence/IV001.json jit/arbitraria-integration/iv001-receipt.json
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0 pngjs@7.0.0
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/iv001-browser.mjs
+      - run: node jit/arbitraria-machinery/tests/world-admission-browser.mjs
+      - run: node jit/arbitraria-visual/tests/visual-tree-shadow.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
