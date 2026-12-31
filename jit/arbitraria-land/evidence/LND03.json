@@ -14824,5 +14824,1750 @@
     }
   },
   "canonicalChanges": false,
-  "privateCompute": 0
+  "privateCompute": 0,
+  "localityCorrection": {
+    "status": "qualified-await-live",
+    "source": "1f84422fff0c139da3f19963c255d86ee7586ef6",
+    "qualification": {
+      "run": 52879896574,
+      "firstTestHaloExpectation": 52879650958,
+      "secondTestElapsedCounter": 52879729650
+    },
+    "strandSource": {
+      "repo": "bonoj/Abyss",
+      "commit": "409c86a6d78738e54007a7273390d4b801d710d6",
+      "path": "shell/arcana/terrain.js",
+      "blob": "0a56805683f5f153a08b100868c983cbace61bd3",
+      "world": "shell/codex/strand/world.js",
+      "painterly": "jit/painterly-world/engine/substrate/strand-terrain.mjs",
+      "painterlyBlob": "2f1324ec5a71a289fd2b22a632362915d2cce50b"
+    },
+    "native": {
+      "status": "passed",
+      "donor": "bonoj/Abyss@409c86a6d78738e54007a7273390d4b801d710d6/shell/arcana/terrain.js",
+      "donorBlob": "0a56805683f5f153a08b100868c983cbace61bd3",
+      "portCases": 1558,
+      "disjointChunks": 3,
+      "nativeHostBase": "c479be2e87fdf9b5ac917be2fb693dcf8c7044c0",
+      "generated": "5bc126c4400565fb7c462877bfc259f4030af7ad",
+      "actualPlan": {
+        "nx": 125,
+        "nz": 125,
+        "chunkCells": 10,
+        "totalChunks": 169,
+        "totalCells": 15376,
+        "dirtyChunks": 4,
+        "dirtyCells": 400,
+        "chunks": [
+          {
+            "id": 114,
+            "cx": 10,
+            "cz": 8,
+            "x0": 100,
+            "x1": 110,
+            "z0": 80,
+            "z1": 90,
+            "cells": 100
+          },
+          {
+            "id": 115,
+            "cx": 11,
+            "cz": 8,
+            "x0": 110,
+            "x1": 120,
+            "z0": 80,
+            "z1": 90,
+            "cells": 100
+          },
+          {
+            "id": 127,
+            "cx": 10,
+            "cz": 9,
+            "x0": 100,
+            "x1": 110,
+            "z0": 90,
+            "z1": 100,
+            "cells": 100
+          },
+          {
+            "id": 128,
+            "cx": 11,
+            "cz": 9,
+            "x0": 110,
+            "x1": 120,
+            "z0": 90,
+            "z1": 100,
+            "cells": 100
+          }
+        ]
+      }
+    },
+    "surface": {
+      "status": "passed",
+      "heightEdit": {
+        "sourceNodes": 2,
+        "sourceIndices": [
+          260,
+          520
+        ],
+        "renderVertices": 625,
+        "renderTriangles": 1152,
+        "dirtyChunks": 7,
+        "totalChunks": 9,
+        "dirtyCells": 496,
+        "totalCells": 576,
+        "chunkIds": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "evaluatedVertices": 545,
+        "positionVertices": 2,
+        "normalVertices": 13,
+        "waterTrianglesReclipped": 12,
+        "waterPositionVertices": 14,
+        "waterNormalVertices": 36,
+        "waterTopologyChanged": false,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 1,
+        "setupMs": 1.8448160000000016,
+        "updateMs": 4.871261999999994
+      },
+      "waterTopologyEdit": {
+        "sourceNodes": 2,
+        "sourceIndices": [
+          260,
+          261
+        ],
+        "renderVertices": 625,
+        "renderTriangles": 1152,
+        "dirtyChunks": 4,
+        "totalChunks": 9,
+        "dirtyCells": 400,
+        "totalCells": 576,
+        "chunkIds": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "evaluatedVertices": 441,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 10,
+        "waterPositionVertices": 2841,
+        "waterNormalVertices": 2841,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 2,
+        "setupMs": 1.8448160000000016,
+        "updateMs": 2.589889999999997
+      },
+      "restore": {
+        "sourceNodes": 3,
+        "sourceIndices": [
+          260,
+          261,
+          520
+        ],
+        "renderVertices": 625,
+        "renderTriangles": 1152,
+        "dirtyChunks": 7,
+        "totalChunks": 9,
+        "dirtyCells": 496,
+        "totalCells": 576,
+        "chunkIds": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "evaluatedVertices": 545,
+        "positionVertices": 2,
+        "normalVertices": 13,
+        "waterTrianglesReclipped": 16,
+        "waterPositionVertices": 2823,
+        "waterNormalVertices": 2823,
+        "waterTopologyChanged": true,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 3,
+        "setupMs": 1.8448160000000016,
+        "updateMs": 2.540336999999994
+      },
+      "unchanged": {
+        "sourceNodes": 0,
+        "sourceIndices": [],
+        "renderVertices": 625,
+        "renderTriangles": 1152,
+        "dirtyChunks": 0,
+        "totalChunks": 9,
+        "dirtyCells": 0,
+        "totalCells": 576,
+        "chunkIds": [],
+        "evaluatedVertices": 0,
+        "positionVertices": 0,
+        "normalVertices": 0,
+        "waterTrianglesReclipped": 0,
+        "waterPositionVertices": 0,
+        "waterNormalVertices": 0,
+        "waterTopologyChanged": false,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updates": 4,
+        "setupMs": 1.8448160000000016,
+        "updateMs": 0.13722400000000334
+      },
+      "exactNativeBuffers": true
+    },
+    "browser": {
+      "status": "passed",
+      "live": false,
+      "url": "http://127.0.0.1:37819/jit/arbitraria-land/earthwork.html",
+      "first": {
+        "schema": 1,
+        "site": "support",
+        "target": "balanced",
+        "scenario": "observed",
+        "count": 0,
+        "commands": 20,
+        "baseline": false,
+        "hide": false,
+        "scope": "local",
+        "host": "actual A007 ACT06 world renderer; pinned relocation and additive seam only",
+        "plan": {
+          "signature": "1fb12755",
+          "plane": 13.035795094481859,
+          "routeDatum": 12.969465792073986,
+          "planned": {
+            "cut": 23.02408187223375,
+            "fill": 23.024081872233268
+          },
+          "clearPlanned": {
+            "cut": 0,
+            "fill": 0
+          },
+          "hardClearNodes": 0,
+          "nodes": 20,
+          "patch": {
+            "schema": 1,
+            "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+            "tick": 144,
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 96,
+              "i1": 104,
+              "j0": 61,
+              "j1": 68
+            },
+            "worldBounds": {
+              "x0": 132,
+              "x1": 164,
+              "z0": -8,
+              "z1": 20
+            },
+            "candidateId": "reduction:site:6951→site:14727:5:69/246:right",
+            "facilityId": "site:6951:B137",
+            "routeId": "site:6951→site:14727:5",
+            "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+            "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+            "id": "ccafdae7"
+          }
+        },
+        "receipt": {
+          "hash": "1735289c",
+          "revision": "ad02cfce",
+          "changes": {},
+          "changedNodes": 0,
+          "cut": 0,
+          "fill": 0,
+          "imported": 0,
+          "exported": 0,
+          "bankVolume": 0,
+          "bankBalance": 0,
+          "volumeBalance": 0,
+          "work": {
+            "initial": 0,
+            "granted": 0,
+            "spent": 0,
+            "remaining": 0,
+            "balance": 0
+          },
+          "remaining": {
+            "cut": 23.02408187223375,
+            "fill": 23.024081872233268
+          },
+          "last": null,
+          "canonicalChanges": false,
+          "commissioned": false,
+          "waterDepthUnchanged": true
+        },
+        "outcome": {
+          "original": {
+            "low": 12.649176275258633,
+            "high": 13.4193856385858,
+            "relief": 0.7702093633271669,
+            "samples": 736
+          },
+          "after": {
+            "low": 12.649176275258633,
+            "high": 13.4193856385858,
+            "relief": 0.7702093633271669,
+            "samples": 736
+          },
+          "datum": 12.969465792073986,
+          "support": {
+            "directEligible": false,
+            "reasons": [
+              "direct contact tolerance",
+              "wet direct ground",
+              "unknown substrate",
+              "wet access"
+            ],
+            "naturalRelief": 0.7702093633271669,
+            "accessGrade": 0.009649440196115702,
+            "authority": "actual sampled water and unknown substrate, derived geometry only"
+          },
+          "waterStorage": {
+            "original": 32.72512134856788,
+            "after": 32.72512134856788,
+            "balance": 0,
+            "authority": "unchanged stored depth integral; no hydrologic redistribution"
+          },
+          "reliefDelta": 0,
+          "referenceRise": 0.44991984651181305,
+          "originalReferenceRise": 0.44991984651181305,
+          "waterDepthUnchanged": true,
+          "changedNodes": 0,
+          "authority": "interpolated ground only; no support/admission or hydrological equilibration"
+        },
+        "frame": {
+          "tag": "original",
+          "baseline": true,
+          "points": [],
+          "maximumHeightError": 0,
+          "depthIdentity": true,
+          "topologyRestored": true,
+          "locality": {
+            "setupMs": 12.799999999995634,
+            "updates": 0,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0.09999999999854481
+          },
+          "sourceUnchanged": true,
+          "authority": "read-only original plus declared derived frame; no world installation"
+        },
+        "overlay": {
+          "nodes": 20,
+          "hardBlocked": 20,
+          "changed": 0,
+          "selected": "node:98:63",
+          "referenceTargetOnly": true,
+          "lines": 64,
+          "meshes": 0,
+          "casters": 0,
+          "visible": true
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true
+        },
+        "render": {
+          "calls": 785,
+          "triangles": 209428,
+          "lines": 815902,
+          "ms": 26.099999999998545
+        },
+        "three": "160"
+      },
+      "blocked": {
+        "schema": 1,
+        "site": "support",
+        "target": "balanced",
+        "scenario": "observed",
+        "count": 20,
+        "commands": 20,
+        "baseline": false,
+        "hide": false,
+        "scope": "local",
+        "host": "actual A007 ACT06 world renderer; pinned relocation and additive seam only",
+        "plan": {
+          "signature": "1fb12755",
+          "plane": 13.035795094481859,
+          "routeDatum": 12.969465792073986,
+          "planned": {
+            "cut": 23.02408187223375,
+            "fill": 23.024081872233268
+          },
+          "clearPlanned": {
+            "cut": 0,
+            "fill": 0
+          },
+          "hardClearNodes": 0,
+          "nodes": 20,
+          "patch": {
+            "schema": 1,
+            "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+            "tick": 144,
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 96,
+              "i1": 104,
+              "j0": 61,
+              "j1": 68
+            },
+            "worldBounds": {
+              "x0": 132,
+              "x1": 164,
+              "z0": -8,
+              "z1": 20
+            },
+            "candidateId": "reduction:site:6951→site:14727:5:69/246:right",
+            "facilityId": "site:6951:B137",
+            "routeId": "site:6951→site:14727:5",
+            "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+            "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+            "id": "ccafdae7"
+          }
+        },
+        "receipt": {
+          "hash": "a238e4ce",
+          "revision": "ad02cfce",
+          "changes": {},
+          "changedNodes": 0,
+          "cut": 0,
+          "fill": 0,
+          "imported": 0,
+          "exported": 0,
+          "bankVolume": 0,
+          "bankBalance": 0,
+          "volumeBalance": 0,
+          "work": {
+            "initial": 0,
+            "granted": 0,
+            "spent": 0,
+            "remaining": 0,
+            "balance": 0
+          },
+          "remaining": {
+            "cut": 23.02408187223375,
+            "fill": 23.024081872233268
+          },
+          "last": {
+            "id": "op:019",
+            "kind": "fill",
+            "requested": 0.368468445055953,
+            "accepted": 0,
+            "unit": "soil m³ equivalent",
+            "status": "rejected",
+            "reasons": [
+              "no work permission",
+              "unknown substrate",
+              "plant influence",
+              "wet influence"
+            ],
+            "node": "node:100:66",
+            "from": 12.960903134104635,
+            "to": null,
+            "origin": null,
+            "destination": null,
+            "lot": null,
+            "allocations": [],
+            "work": 0,
+            "before": "ad02cfce",
+            "after": "ad02cfce",
+            "bankBefore": 0,
+            "bankAfter": 0,
+            "workBefore": 0,
+            "workAfter": 0
+          },
+          "canonicalChanges": false,
+          "commissioned": false,
+          "waterDepthUnchanged": true
+        },
+        "outcome": {
+          "original": {
+            "low": 12.649176275258633,
+            "high": 13.4193856385858,
+            "relief": 0.7702093633271669,
+            "samples": 736
+          },
+          "after": {
+            "low": 12.649176275258633,
+            "high": 13.4193856385858,
+            "relief": 0.7702093633271669,
+            "samples": 736
+          },
+          "datum": 12.969465792073986,
+          "support": {
+            "directEligible": false,
+            "reasons": [
+              "direct contact tolerance",
+              "wet direct ground",
+              "unknown substrate",
+              "wet access"
+            ],
+            "naturalRelief": 0.7702093633271669,
+            "accessGrade": 0.009649440196115702,
+            "authority": "actual sampled water and unknown substrate, derived geometry only"
+          },
+          "waterStorage": {
+            "original": 32.72512134856788,
+            "after": 32.72512134856788,
+            "balance": 0,
+            "authority": "unchanged stored depth integral; no hydrologic redistribution"
+          },
+          "reliefDelta": 0,
+          "referenceRise": 0.44991984651181305,
+          "originalReferenceRise": 0.44991984651181305,
+          "waterDepthUnchanged": true,
+          "changedNodes": 0,
+          "authority": "interpolated ground only; no support/admission or hydrological equilibration"
+        },
+        "frame": {
+          "tag": "original",
+          "baseline": true,
+          "points": [],
+          "maximumHeightError": 0,
+          "depthIdentity": true,
+          "topologyRestored": true,
+          "locality": {
+            "setupMs": 12.799999999995634,
+            "updates": 0,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 0,
+            "dirtyChunks": 0,
+            "dirtyCells": 0,
+            "evaluatedVertices": 0,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 0,
+            "waterTopologyChanged": false,
+            "updateMs": 0,
+            "totalChunks": 169,
+            "totalCells": 15376,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 0.10000000000582077
+          },
+          "sourceUnchanged": true,
+          "authority": "read-only original plus declared derived frame; no world installation"
+        },
+        "overlay": {
+          "nodes": 20,
+          "hardBlocked": 20,
+          "changed": 0,
+          "selected": "node:98:63",
+          "referenceTargetOnly": true,
+          "lines": 64,
+          "meshes": 0,
+          "casters": 0,
+          "visible": true
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true
+        },
+        "render": {
+          "calls": 785,
+          "triangles": 209428,
+          "lines": 815902,
+          "ms": 17.5
+        },
+        "three": "160"
+      },
+      "derived": {
+        "schema": 1,
+        "site": "dryer",
+        "target": "balanced",
+        "scenario": "permitted",
+        "count": 20,
+        "commands": 20,
+        "baseline": false,
+        "hide": false,
+        "scope": "local",
+        "host": "actual A007 ACT06 world renderer; pinned relocation and additive seam only",
+        "plan": {
+          "signature": "72363758",
+          "plane": 16.042001603276226,
+          "routeDatum": 15.903131192955701,
+          "planned": {
+            "cut": 103.20987220891442,
+            "fill": 25.863293719130183
+          },
+          "clearPlanned": {
+            "cut": 6.601608398818939,
+            "fill": 6.601608398818826
+          },
+          "hardClearNodes": 3,
+          "nodes": 20,
+          "patch": {
+            "schema": 1,
+            "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+            "tick": 144,
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "worldBounds": {
+              "x0": 192,
+              "x1": 220,
+              "z0": 108,
+              "z1": 140
+            },
+            "candidateId": "reduction:site:6951→site:14727:5:181/246:right",
+            "facilityId": "site:11300:B6",
+            "routeId": "site:6951→site:14727:5",
+            "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+            "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+            "id": "8bd31d91"
+          }
+        },
+        "receipt": {
+          "hash": "42bed254",
+          "revision": "e6fa4e6f",
+          "changes": {
+            "11798": 0.25081777258103344,
+            "11925": 0.16178275234514317,
+            "12052": -0.4126005249261837
+          },
+          "changedNodes": 3,
+          "cut": 6.601608398818939,
+          "fill": 6.601608398818826,
+          "imported": 0,
+          "exported": 0,
+          "bankVolume": 1.1368683772161603e-13,
+          "bankBalance": 0,
+          "volumeBalance": 7.105427357601002e-15,
+          "work": {
+            "initial": 180,
+            "granted": 0,
+            "spent": 16.504020997047224,
+            "remaining": 163.49597900295277,
+            "balance": 0
+          },
+          "remaining": {
+            "cut": 96.60826381009548,
+            "fill": 19.261685320311358
+          },
+          "last": {
+            "id": "op:019",
+            "kind": "fill",
+            "requested": 5.170764185250221,
+            "accepted": 0,
+            "unit": "soil m³ equivalent",
+            "status": "rejected",
+            "reasons": [
+              "plant influence",
+              "extraction influence",
+              "road influence"
+            ],
+            "node": "node:116:93",
+            "from": 15.649086391631071,
+            "to": null,
+            "origin": null,
+            "destination": null,
+            "lot": null,
+            "allocations": [],
+            "work": 0,
+            "before": "e6fa4e6f",
+            "after": "e6fa4e6f",
+            "bankBefore": 1.1368683772161603e-13,
+            "bankAfter": 1.1368683772161603e-13,
+            "workBefore": 163.49597900295277,
+            "workAfter": 163.49597900295277
+          },
+          "canonicalChanges": false,
+          "commissioned": false,
+          "waterDepthUnchanged": true
+        },
+        "outcome": {
+          "original": {
+            "low": 15.508329952660134,
+            "high": 17.47809189883037,
+            "relief": 1.9697619461702374,
+            "samples": 736
+          },
+          "after": {
+            "low": 15.508329952660134,
+            "high": 17.47809189883037,
+            "relief": 1.9697619461702374,
+            "samples": 736
+          },
+          "datum": 15.903131192955701,
+          "support": {
+            "directEligible": false,
+            "reasons": [
+              "direct contact tolerance",
+              "wet direct ground",
+              "unknown substrate",
+              "wet access"
+            ],
+            "naturalRelief": 1.9697619461702374,
+            "accessGrade": 0.03789724521968064,
+            "authority": "actual sampled water and unknown substrate, derived geometry only"
+          },
+          "waterStorage": {
+            "original": 30.70693410724477,
+            "after": 30.70693410724477,
+            "balance": 0,
+            "authority": "unchanged stored depth integral; no hydrologic redistribution"
+          },
+          "reliefDelta": 0,
+          "referenceRise": 1.5749607058746697,
+          "originalReferenceRise": 1.5749607058746697,
+          "waterDepthUnchanged": true,
+          "changedNodes": 3,
+          "authority": "interpolated ground only; no support/admission or hydrological equilibration"
+        },
+        "frame": {
+          "tag": "e6fa4e6f",
+          "baseline": false,
+          "points": [
+            {
+              "index": 11798,
+              "x": 204,
+              "z": 116,
+              "expected": 15.584078226993718,
+              "actual": 15.584078226993718,
+              "base": 15.333260454412684
+            },
+            {
+              "index": 11925,
+              "x": 204,
+              "z": 120,
+              "expected": 16.042001603276226,
+              "actual": 16.042001603276226,
+              "base": 15.880218850931083
+            },
+            {
+              "index": 12052,
+              "x": 204,
+              "z": 124,
+              "expected": 16.042001603276226,
+              "actual": 16.042001603276226,
+              "base": 16.45460212820241
+            }
+          ],
+          "maximumHeightError": 0,
+          "depthIdentity": true,
+          "topologyRestored": true,
+          "locality": {
+            "setupMs": 12.799999999995634,
+            "updates": 1,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 3,
+            "sourceIndices": [
+              11798,
+              11925,
+              12052
+            ],
+            "dirtyChunks": 4,
+            "totalChunks": 169,
+            "dirtyCells": 400,
+            "totalCells": 15376,
+            "chunkIds": [
+              114,
+              115,
+              127,
+              128
+            ],
+            "evaluatedVertices": 441,
+            "positionVertices": 8,
+            "normalVertices": 22,
+            "waterTrianglesReclipped": 28,
+            "waterPositionVertices": 0,
+            "waterNormalVertices": 0,
+            "waterTopologyChanged": false,
+            "boundsChanged": false,
+            "groundGeometryReused": true,
+            "waterGeometryReused": true,
+            "updateMs": 4.400000000001455,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 18.299999999995634
+          },
+          "sourceUnchanged": true,
+          "authority": "read-only original plus declared derived frame; no world installation"
+        },
+        "overlay": {
+          "nodes": 20,
+          "hardBlocked": 17,
+          "changed": 3,
+          "selected": "node:114:92",
+          "referenceTargetOnly": true,
+          "lines": 70,
+          "meshes": 0,
+          "casters": 0,
+          "visible": true
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "941090a3"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true
+        },
+        "render": {
+          "calls": 169,
+          "triangles": 148152,
+          "lines": 754140,
+          "ms": 18.10000000000582
+        },
+        "three": "160"
+      },
+      "original": {
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "091cf16a"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true
+        },
+        "frame": {
+          "tag": "original",
+          "baseline": true,
+          "points": [],
+          "maximumHeightError": 0,
+          "depthIdentity": true,
+          "topologyRestored": true,
+          "locality": {
+            "setupMs": 12.799999999995634,
+            "updates": 2,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 3,
+            "sourceIndices": [
+              11798,
+              11925,
+              12052
+            ],
+            "dirtyChunks": 4,
+            "totalChunks": 169,
+            "dirtyCells": 400,
+            "totalCells": 15376,
+            "chunkIds": [
+              114,
+              115,
+              127,
+              128
+            ],
+            "evaluatedVertices": 441,
+            "positionVertices": 8,
+            "normalVertices": 22,
+            "waterTrianglesReclipped": 28,
+            "waterPositionVertices": 0,
+            "waterNormalVertices": 0,
+            "waterTopologyChanged": false,
+            "boundsChanged": false,
+            "groundGeometryReused": true,
+            "waterGeometryReused": true,
+            "updateMs": 3.900000000001455,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 16.5
+          },
+          "sourceUnchanged": true,
+          "authority": "read-only original plus declared derived frame; no world installation"
+        },
+        "receipt": {
+          "hash": "42bed254",
+          "revision": "e6fa4e6f",
+          "changes": {
+            "11798": 0.25081777258103344,
+            "11925": 0.16178275234514317,
+            "12052": -0.4126005249261837
+          },
+          "changedNodes": 3,
+          "cut": 6.601608398818939,
+          "fill": 6.601608398818826,
+          "imported": 0,
+          "exported": 0,
+          "bankVolume": 1.1368683772161603e-13,
+          "bankBalance": 0,
+          "volumeBalance": 7.105427357601002e-15,
+          "work": {
+            "initial": 180,
+            "granted": 0,
+            "spent": 16.504020997047224,
+            "remaining": 163.49597900295277,
+            "balance": 0
+          },
+          "remaining": {
+            "cut": 96.60826381009548,
+            "fill": 19.261685320311358
+          },
+          "last": {
+            "id": "op:019",
+            "kind": "fill",
+            "requested": 5.170764185250221,
+            "accepted": 0,
+            "unit": "soil m³ equivalent",
+            "status": "rejected",
+            "reasons": [
+              "plant influence",
+              "extraction influence",
+              "road influence"
+            ],
+            "node": "node:116:93",
+            "from": 15.649086391631071,
+            "to": null,
+            "origin": null,
+            "destination": null,
+            "lot": null,
+            "allocations": [],
+            "work": 0,
+            "before": "e6fa4e6f",
+            "after": "e6fa4e6f",
+            "bankBefore": 1.1368683772161603e-13,
+            "bankAfter": 1.1368683772161603e-13,
+            "workBefore": 163.49597900295277,
+            "workAfter": 163.49597900295277
+          },
+          "canonicalChanges": false,
+          "commissioned": false,
+          "waterDepthUnchanged": true
+        }
+      },
+      "restored": true,
+      "limited": {
+        "hash": "3fb5fb4c",
+        "revision": "db21cc2c",
+        "changes": {
+          "11798": 0.15669024100303908,
+          "12052": -0.4126005249261837
+        },
+        "changedNodes": 2,
+        "cut": 6.601608398818939,
+        "fill": 2.5070438560486235,
+        "imported": 0,
+        "exported": 0,
+        "bankVolume": 4.094564542770316,
+        "bankBalance": 0,
+        "volumeBalance": 1.7763568394002505e-15,
+        "work": {
+          "initial": 12,
+          "granted": 0,
+          "spent": 12,
+          "remaining": 0,
+          "balance": 0
+        },
+        "remaining": {
+          "cut": 96.60826381009548,
+          "fill": 23.35624986308156
+        },
+        "last": {
+          "id": "op:019",
+          "kind": "fill",
+          "requested": 5.170764185250221,
+          "accepted": 0,
+          "unit": "soil m³ equivalent",
+          "status": "rejected",
+          "reasons": [
+            "plant influence",
+            "extraction influence",
+            "road influence"
+          ],
+          "node": "node:116:93",
+          "from": 15.649086391631071,
+          "to": null,
+          "origin": null,
+          "destination": null,
+          "lot": null,
+          "allocations": [],
+          "work": 0,
+          "before": "db21cc2c",
+          "after": "db21cc2c",
+          "bankBefore": 4.094564542770316,
+          "bankAfter": 4.094564542770316,
+          "workBefore": 0,
+          "workAfter": 0
+        },
+        "canonicalChanges": false,
+        "commissioned": false,
+        "waterDepthUnchanged": true
+      },
+      "route": {
+        "schema": 1,
+        "site": "dryer",
+        "target": "route-datum",
+        "scenario": "permitted",
+        "count": 21,
+        "commands": 21,
+        "baseline": false,
+        "hide": false,
+        "scope": "local",
+        "host": "actual A007 ACT06 world renderer; pinned relocation and additive seam only",
+        "plan": {
+          "signature": "4d804a7b",
+          "plane": 15.903131192955701,
+          "routeDatum": 15.903131192955701,
+          "planned": {
+            "cut": 122.1230854809923,
+            "fill": 16.744737698219836
+          },
+          "clearPlanned": {
+            "cut": 8.823534963947338,
+            "fill": 3.5933599546831942
+          },
+          "hardClearNodes": 3,
+          "nodes": 20,
+          "patch": {
+            "schema": 1,
+            "sourceCommit": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+            "tick": 144,
+            "sourceGrid": {
+              "size": 127,
+              "spacing": 4,
+              "half": 252,
+              "i0": 111,
+              "i1": 118,
+              "j0": 90,
+              "j1": 98
+            },
+            "worldBounds": {
+              "x0": 192,
+              "x1": 220,
+              "z0": 108,
+              "z1": 140
+            },
+            "candidateId": "reduction:site:6951→site:14727:5:181/246:right",
+            "facilityId": "site:11300:B6",
+            "routeId": "site:6951→site:14727:5",
+            "role": "read-only survey proposal; no terrain, occupation or inventory mutation",
+            "sourceResolutionNotice": "sub-grid interpolation is not new terrain measurement",
+            "id": "8bd31d91"
+          }
+        },
+        "receipt": {
+          "hash": "0b4a186e",
+          "revision": "9007eb1e",
+          "changes": {
+            "11798": 0.20167265514308141,
+            "11925": 0.022912342024618226,
+            "12052": -0.5514709352467086
+          },
+          "changedNodes": 3,
+          "cut": 8.823534963947338,
+          "fill": 3.5933599546831942,
+          "imported": 0,
+          "exported": 5.230175009264144,
+          "bankVolume": 0,
+          "bankBalance": 0,
+          "volumeBalance": 0,
+          "work": {
+            "initial": 180,
+            "granted": 0,
+            "spent": 17.87469740245703,
+            "remaining": 162.12530259754297,
+            "balance": 0
+          },
+          "remaining": {
+            "cut": 113.29955051704496,
+            "fill": 13.151377743536642
+          },
+          "last": {
+            "id": "op:020",
+            "kind": "export",
+            "requested": 5.230175009264144,
+            "accepted": 5.230175009264144,
+            "unit": "soil m³ equivalent",
+            "status": "accepted",
+            "reasons": [],
+            "node": null,
+            "from": null,
+            "to": null,
+            "origin": [
+              "cut:op:002"
+            ],
+            "destination": "declared external spoil receiver",
+            "lot": null,
+            "allocations": [
+              {
+                "lot": "cut:op:002",
+                "origin": {
+                  "kind": "native-node",
+                  "node": "node:114:94",
+                  "source": "7b3721e052eb0fdfd851e2727e8cd2d45930d7ca",
+                  "priorRevision": "72005308"
+                },
+                "volume": 5.230175009264144,
+                "type": "bulk-soil-equivalent"
+              }
+            ],
+            "work": 1.5690525027792432,
+            "before": "fc13e9c8",
+            "after": "9007eb1e",
+            "bankBefore": 5.230175009264144,
+            "bankAfter": 0,
+            "workBefore": 163.6943551003222,
+            "workAfter": 162.12530259754297
+          },
+          "canonicalChanges": false,
+          "commissioned": false,
+          "waterDepthUnchanged": true
+        },
+        "outcome": {
+          "original": {
+            "low": 15.508329952660134,
+            "high": 17.47809189883037,
+            "relief": 1.9697619461702374,
+            "samples": 736
+          },
+          "after": {
+            "low": 15.508329952660134,
+            "high": 17.47809189883037,
+            "relief": 1.9697619461702374,
+            "samples": 736
+          },
+          "datum": 15.903131192955701,
+          "support": {
+            "directEligible": false,
+            "reasons": [
+              "direct contact tolerance",
+              "wet direct ground",
+              "unknown substrate",
+              "wet access"
+            ],
+            "naturalRelief": 1.9697619461702374,
+            "accessGrade": 0.03789724521968064,
+            "authority": "actual sampled water and unknown substrate, derived geometry only"
+          },
+          "waterStorage": {
+            "original": 30.70693410724477,
+            "after": 30.70693410724477,
+            "balance": 0,
+            "authority": "unchanged stored depth integral; no hydrologic redistribution"
+          },
+          "reliefDelta": 0,
+          "referenceRise": 1.5749607058746697,
+          "originalReferenceRise": 1.5749607058746697,
+          "waterDepthUnchanged": true,
+          "changedNodes": 3,
+          "authority": "interpolated ground only; no support/admission or hydrological equilibration"
+        },
+        "frame": {
+          "tag": "9007eb1e",
+          "baseline": false,
+          "points": [
+            {
+              "index": 11798,
+              "x": 204,
+              "z": 116,
+              "expected": 15.534933109555766,
+              "actual": 15.534933109555766,
+              "base": 15.333260454412684
+            },
+            {
+              "index": 11925,
+              "x": 204,
+              "z": 120,
+              "expected": 15.903131192955701,
+              "actual": 15.903131192955701,
+              "base": 15.880218850931083
+            },
+            {
+              "index": 12052,
+              "x": 204,
+              "z": 124,
+              "expected": 15.903131192955701,
+              "actual": 15.903131192955701,
+              "base": 16.45460212820241
+            }
+          ],
+          "maximumHeightError": 0,
+          "depthIdentity": true,
+          "topologyRestored": true,
+          "locality": {
+            "setupMs": 12.799999999995634,
+            "updates": 7,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "sourceNodes": 3,
+            "sourceIndices": [
+              11798,
+              11925,
+              12052
+            ],
+            "dirtyChunks": 4,
+            "totalChunks": 169,
+            "dirtyCells": 400,
+            "totalCells": 15376,
+            "chunkIds": [
+              114,
+              115,
+              127,
+              128
+            ],
+            "evaluatedVertices": 441,
+            "positionVertices": 8,
+            "normalVertices": 22,
+            "waterTrianglesReclipped": 28,
+            "waterPositionVertices": 0,
+            "waterNormalVertices": 0,
+            "waterTopologyChanged": false,
+            "boundsChanged": false,
+            "groundGeometryReused": true,
+            "waterGeometryReused": true,
+            "updateMs": 4.100000000005821,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0,
+            "applyMs": 27
+          },
+          "sourceUnchanged": true,
+          "authority": "read-only original plus declared derived frame; no world installation"
+        },
+        "overlay": {
+          "nodes": 20,
+          "hardBlocked": 17,
+          "changed": 3,
+          "selected": "node:114:92",
+          "referenceTargetOnly": true,
+          "lines": 70,
+          "meshes": 0,
+          "casters": 0,
+          "visible": true
+        },
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 534,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "6a1f93c4"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 30666,
+            "fnv32": "5b908c57"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": true,
+          "volume": true
+        },
+        "render": {
+          "calls": 169,
+          "triangles": 148152,
+          "lines": 754140,
+          "ms": 24.19999999999709
+        },
+        "three": "160"
+      },
+      "reset": {
+        "count": 271,
+        "roles": {
+          "home": 166,
+          "warehouse": 28,
+          "market": 44,
+          "workshop": 33
+        },
+        "farms": 534,
+        "routes": 9,
+        "vegetation": {
+          "plantCount": 3401,
+          "vertices": 1768746,
+          "triangles": 589582,
+          "woodVertices": 1178442,
+          "crownVertices": 590304,
+          "segments": 785628,
+          "fnv32": "6a1f93c4"
+        },
+        "terrain": {
+          "vertices": 15625,
+          "triangles": 30752,
+          "waterVertices": 30666,
+          "fnv32": "091cf16a"
+        },
+        "profile": "world",
+        "paid": 10966,
+        "history": 144,
+        "ambient": true,
+        "volume": true
+      },
+      "canvas": {
+        "width": 430,
+        "height": 430,
+        "colorBins": 354
+      }
+    },
+    "matchedComparator": {
+      "status": "passed",
+      "source": "same actual A007, same accepted three-node edit, same rendered geometry and native custody",
+      "previousFullBuildMs": 6421.300000000003,
+      "localApplyMs": 24.60000000000582,
+      "ratio": 261.0284552844912,
+      "locality": {
+        "setupMs": 12.80000000000291,
+        "updates": 1,
+        "renderVertices": 15625,
+        "renderTriangles": 30752,
+        "sourceNodes": 3,
+        "sourceIndices": [
+          11798,
+          11925,
+          12052
+        ],
+        "dirtyChunks": 4,
+        "totalChunks": 169,
+        "dirtyCells": 400,
+        "totalCells": 15376,
+        "chunkIds": [
+          114,
+          115,
+          127,
+          128
+        ],
+        "evaluatedVertices": 441,
+        "positionVertices": 8,
+        "normalVertices": 22,
+        "waterTrianglesReclipped": 28,
+        "waterPositionVertices": 0,
+        "waterNormalVertices": 0,
+        "waterTopologyChanged": false,
+        "boundsChanged": false,
+        "groundGeometryReused": true,
+        "waterGeometryReused": true,
+        "updateMs": 7.5,
+        "worldObjectsPreserved": true,
+        "groundGeometryPreserved": true,
+        "waterGeometryPreserved": true,
+        "fullBuilds": 0,
+        "applyMs": 24.60000000000582
+      },
+      "oldWorld": {
+        "count": 271,
+        "roles": {
+          "home": 166,
+          "warehouse": 28,
+          "market": 44,
+          "workshop": 33
+        },
+        "farms": 534,
+        "routes": 9,
+        "vegetation": {
+          "plantCount": 3401,
+          "vertices": 1768746,
+          "triangles": 589582,
+          "woodVertices": 1178442,
+          "crownVertices": 590304,
+          "segments": 785628,
+          "fnv32": "6a1f93c4"
+        },
+        "terrain": {
+          "vertices": 15625,
+          "triangles": 30752,
+          "waterVertices": 30666,
+          "fnv32": "941090a3"
+        },
+        "profile": "world",
+        "paid": 10966,
+        "history": 144,
+        "ambient": true,
+        "volume": true
+      },
+      "newWorld": {
+        "count": 271,
+        "roles": {
+          "home": 166,
+          "warehouse": 28,
+          "market": 44,
+          "workshop": 33
+        },
+        "farms": 534,
+        "routes": 9,
+        "vegetation": {
+          "plantCount": 3401,
+          "vertices": 1768746,
+          "triangles": 589582,
+          "woodVertices": 1178442,
+          "crownVertices": 590304,
+          "segments": 785628,
+          "fnv32": "6a1f93c4"
+        },
+        "terrain": {
+          "vertices": 15625,
+          "triangles": 30752,
+          "waterVertices": 30666,
+          "fnv32": "941090a3"
+        },
+        "profile": "world",
+        "paid": 10966,
+        "history": 144,
+        "ambient": true,
+        "volume": true
+      },
+      "identicalReceipt": true,
+      "limitations": "CPU synchronous apply time on one headless Chromium CI runner; not physical phone frame rate"
+    },
+    "world": {
+      "status": "passed",
+      "unchanged": true,
+      "base": {
+        "count": 271,
+        "roles": {
+          "home": 166,
+          "warehouse": 28,
+          "market": 44,
+          "workshop": 33
+        },
+        "farms": 534,
+        "routes": 9,
+        "vegetation": {
+          "plantCount": 3401,
+          "vertices": 1768746,
+          "triangles": 589582,
+          "woodVertices": 1178442,
+          "crownVertices": 590304,
+          "segments": 785628,
+          "fnv32": "6a1f93c4"
+        },
+        "terrain": {
+          "vertices": 15625,
+          "triangles": 30752,
+          "waterVertices": 30666,
+          "fnv32": "091cf16a"
+        },
+        "profile": "world",
+        "paid": 10966,
+        "history": 144,
+        "ambient": true,
+        "volume": true
+      }
+    },
+    "treeShadow": {
+      "status": "observed",
+      "pairs": [
+        {
+          "which": "amber",
+          "groundOnly": {
+            "dark": 5577,
+            "bright": 0,
+            "mean": 0.24167744020685342,
+            "max": 30
+          },
+          "visibleGround": {
+            "dark": 8261,
+            "bright": 0,
+            "mean": 0.39623464770523803,
+            "max": 40.333333333333336
+          }
+        },
+        {
+          "which": "cyan",
+          "groundOnly": {
+            "dark": 226,
+            "bright": 0,
+            "mean": 0.010610141492494266,
+            "max": 7.666666666666667
+          },
+          "visibleGround": {
+            "dark": 4018,
+            "bright": 0,
+            "mean": 0.1798696401637566,
+            "max": 29.333333333333332
+          }
+        }
+      ]
+    },
+    "visualInspection": "Same actual native derived/original frames inspected; no new geometry authoring; in-place attribute edits and existing lighting/vegetation preserved.",
+    "publication": {
+      "candidate": "8d3a59d02c025cc9c9bcf4abd0798505cafc3f9f",
+      "files": {
+        "survey.mjs": "987d71c02c3fbeb3d46d4369af9488564a8f99a6",
+        "source.mjs": "3601ff2f19a7c1166e70b30841910a90e9f7fb96",
+        "survey-worker.mjs": "584cdcaf7e3a7a3f8bcad29a044b24e3913a3825",
+        "main.mjs": "51625b88732668adc64e5c5409ce13a822440259",
+        "index.html": "97cdf7cf5177ed82ee9ace30e797bbd664fd5802",
+        "README.md": "c452087c6ebc0c848e7236e86afa61334e8d7c7b",
+        "survey-receipt.json": "1f1e3b8e24b3b1aff905dcc152ba422222980d99",
+        "world-host.mjs": "5430702ee6f058d853ff0a5012b919787472c33b",
+        "support.mjs": "c03921c84c05d7d152fdf1b7c04032c30777cd29",
+        "support-main.mjs": "cac153f1e732dde9dc152cd2ae80ba453404882f",
+        "support.html": "5c6e5cd205afed1b92a234a7bf937aba5c6edb15",
+        "support-receipt.json": "75ede634101e56e3c2c0e2b3a3a7284be227e236",
+        "earthwork.mjs": "b2354634512add7c62aa63d96eac957dd0ffb1c5",
+        "earthwork-main.mjs": "1bfef3aba932f82fe43a649e87f265b43e9f7273",
+        "earthwork.html": "4de694cc1213b1db0c2f476840e32eb0e614a65a",
+        "world-earth-host.mjs": "c479be2e87fdf9b5ac917be2fb693dcf8c7044c0",
+        "earth-receipt.json": "3cfc0761d6a55604ebfb8a781bb54a453a51f919",
+        "strand-dirty.mjs": "737128af6e0a6d0b7fa03587d52f3d588dacfb57",
+        "strand-local-surface.mjs": "45f35692d406f1d7d7a7b9cb8c4739fd0aade1a3",
+        "world-earth-local-host.mjs": "5bc126c4400565fb7c462877bfc259f4030af7ad",
+        "STRAND-LOCAL.md": "271bd48472040e271b6b00679a371774026cec8a",
+        "release.json": "fec41474673bac32348cd724e8302574b48272fe"
+      },
+      "donors": {
+        "jit/arbitraria-visual/FROZEN.json": "1d8fc3f7617acffbe3b454b23f1c903b1d51fd05",
+        "jit/arbitraria-visual/regional-data.json": "55ab2cb17e30455f9ddb74aa47f46873a8751976",
+        "jit/arbitraria-visual/growth-data.json": "2e9d692ee979dfc58a93d47daec0fb9bacf345ac",
+        "jit/arbitraria-visual/civilizations-data.json": "e3d621600d7e88c87294e71f5aa032824e5071f6",
+        "jit/arbitraria-visual/portable/v2/manifest.json": "581da5ed396270eb6a5d1a823ea3df182fbaebd0",
+        "jit/arbitraria-machinery/portable/v1/manifest.json": "23812be193c005864d439e7a494bf4e838ecdb65",
+        "jit/arbitraria-machinery/world-admission.mjs": "8e3982284f97f246bb3d4522ee530ae1d08359db",
+        "jit/arbitraria-machinery/world-audit.json": "53adf82915c774600b7ccb49a518f9bfbe8e378c",
+        "jit/arbitraria-machinery/release.json": "f9a8b4dee1140fbc0753f1a0b829ab6a8feafdc6",
+        "jit/arbitraria-visual/regional-view.mjs": "08551c74bb9762df38dda0783dfa3a46e7027669",
+        "jit/arbitraria/occupation-frames.json": "e43ce5cd8ada37e353fde63271fa9304d5995ec6",
+        "jit/arbitraria/environment-frames.json": "b5a665a2096a7c6b21823863568283e2cd7bc335",
+        "jit/arbitraria/metabolism-data.json": "81b57d3c89c6a07bfe97ddaa8d6be52bc62e42f0",
+        "jit/arbitraria/terrain.mjs": "fdcd0163cc34afb3305dcfc8d34bb948014df760",
+        "jit/arbitraria/hydrology.mjs": "a952fd492b689c0ca722f9cc11d51bc4615256e9",
+        "jit/arbitraria-visual/portable/v1/manifest.json": "b8446eebe117e5efbbb75415697d10acf1143fd7",
+        "jit/arbitraria-visual/portable/v1/README.md": "60b1363fee4563b07aee0c2f4fd86dd897d36ac2",
+        "jit/arbitraria-visual/portable/v1/index.html": "36dbfc79b41b6d94677090eaaaeca3042ec70abd",
+        "jit/arbitraria-visual/portable/v1/index.mjs": "4bd52cfd02418536e4e712a4b21e2311cb12ec33",
+        "jit/arbitraria-visual/portable/v1/visual-ambient.mjs": "78f04e959d7195f93a4514eba6671fcc637106be",
+        "jit/arbitraria-visual/portable/v1/visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
+        "jit/arbitraria-visual/portable/v1/visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
+        "jit/arbitraria-visual/portable/v1/visual-emitters.mjs": "06f99bee2096a778e6f6459f87b64ee63939f9ce",
+        "jit/arbitraria-visual/portable/v1/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+        "jit/arbitraria-visual/portable/v1/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+        "jit/arbitraria-visual/portable/v1/visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
+        "jit/arbitraria-visual/portable/v1/visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853",
+        "jit/arbitraria-visual/portable/v1/visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+        "jit/arbitraria-visual/portable/v1/visual-spatial.mjs": "3bd8722e13ed7e105636f12453dacb39149015af",
+        "jit/arbitraria-visual/portable/v1/visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
+        "jit/arbitraria-visual/portable/v1/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
+        "jit/arbitraria-visual/portable/v1/visual-volume.mjs": "2bfac10ba9dde92ebb24a127f4b2875c5e98f5c2",
+        "jit/arbitraria-visual/portable/v1/witness.mjs": "4b99bde0dc6e85a0320edb7e2ea4dce7b24b3bb2",
+        "jit/arbitraria-visual/portable/v2/README.md": "9008af1d229144e47a8ea8ca0db833774b09d3fa",
+        "jit/arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+        "jit/arbitraria-visual/portable/v2/index.html": "cf788dce8032e71a4a3c4d0625821355df240d91",
+        "jit/arbitraria-visual/portable/v2/index.mjs": "1997b2c9fe7aa9171a5d8ce10d9733aba59901c9",
+        "jit/arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+        "jit/arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+        "jit/arbitraria-visual/portable/v2/visual-ambient.mjs": "04d0b7a6102cf0c7f176099f0e8d1a11f55eb3e2",
+        "jit/arbitraria-visual/portable/v2/visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
+        "jit/arbitraria-visual/portable/v2/visual-cohort.mjs": "cc3c056ec5beef340d97202ec6b5c888ac94ba61",
+        "jit/arbitraria-visual/portable/v2/visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
+        "jit/arbitraria-visual/portable/v2/visual-emitters.mjs": "39ada4f33729560b61fb4277f941b354b3e6fe9f",
+        "jit/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+        "jit/arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+        "jit/arbitraria-visual/portable/v2/visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
+        "jit/arbitraria-visual/portable/v2/visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853",
+        "jit/arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+        "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+        "jit/arbitraria-visual/portable/v2/visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+        "jit/arbitraria-visual/portable/v2/visual-spatial.mjs": "3bd8722e13ed7e105636f12453dacb39149015af",
+        "jit/arbitraria-visual/portable/v2/visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
+        "jit/arbitraria-visual/portable/v2/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
+        "jit/arbitraria-visual/portable/v2/visual-volume.mjs": "d7b8fea7d445adb5d885bbe2d5c7934b7f0a3849",
+        "jit/arbitraria-visual/portable/v2/witness.mjs": "98bb50d02dc70cde3b14a2e238f19f96d6a99ee3",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/mechanism.mjs": "e400efb47cb5177a5684995e82b3a7bb9f08534e",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/linkage.mjs": "110fce01c984d2039da432013c031da7c8d43f0d",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/power.mjs": "ce7b417ebf9aa569703192be194dac2cc60613c9",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/process.mjs": "4c13f36e218f3eddae02ae096beaf7e0474eec7f",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/condition.mjs": "b9541e9c6b869667bfc9babb01a73c78cd34ebac",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/chain.mjs": "3af7265473fc7a568dc413f33e3ab4b90fe9915c",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/operator.mjs": "c54c7e23732b2ed3e586391903e7c8706637a0e7",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-route-motion.mjs": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-actor.mjs": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-actions.mjs": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/projection.mjs": "4d23a357b4e88cb275f15bde556f960cc43fdd9c",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/linkage-view.mjs": "73e0c251bbd0359ccaa9f12ca70f8422b2c8e2a0",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/process-view.mjs": "e16a5104921e3f04ce2d64f7f34a9f70ba494c12",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/chain-view.mjs": "4f2afaa80ba425fe03e518b735b00516642f1972",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-machinery/operator-view.mjs": "b977490b711d5662b34248d27ca60bbabf85182d",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/host-actor.mjs": "88eec1ab2a382d3727471748f8835732577f36cc",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-roles.mjs": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+        "jit/arbitraria-machinery/portable/v1/arbitraria-visual/portable/v2/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+        "jit/arbitraria-machinery/portable/v1/index.mjs": "9971de3f49a3fe40af785293397ccbd78f96c365",
+        "jit/arbitraria-machinery/portable/v1/projection.mjs": "4f3257e7cdf07b5c71d09bdb2ea0d1e5393d2de8",
+        "jit/arbitraria-machinery/portable/v1/host.mjs": "2b18de496b43d906ab88d14815e6b167b663d7d6",
+        "jit/arbitraria-machinery/portable/v1/README.md": "b0e6b6a708e3c6efaefd529d692260b69b3201b6",
+        "jit/arbitraria-visual/stratum-pack.mjs": "dfddb76da34ef9e684487804cfeee99d2b3b5871",
+        "jit/arbitraria-visual/family-grammar.mjs": "64b97d88a951249363d50f19d208dcb3cbbef76d",
+        "jit/arbitraria-visual/component-grammar.mjs": "b6e1f26ac850576f6514db01b6e7d15468baf128",
+        "jit/arbitraria-visual/component-operators.mjs": "ab9a7210fdda1a53c31ca49513225afb43f03ea1",
+        "jit/arbitraria-visual/baseline-view.mjs": "903295bc721bc659f2728f54a90ba2dfbe587de0",
+        "jit/arbitraria-visual/index.html": "ebb30914acacb4118027a6e53e1ef734250f1e37",
+        "jit/arbitraria-visual/visual-actions.mjs": "f86808152a7e020a66dc6fba92c88928c0d074fb",
+        "jit/arbitraria-visual/visual-actor.mjs": "64d9aac255f88663ea78817a949f6e9dcae2d12b",
+        "jit/arbitraria-visual/visual-ambient.mjs": "00fc89721fe7145ac7a145543f23ea0b12c603c2",
+        "jit/arbitraria-visual/visual-atmosphere.mjs": "0606806e76d3455fec982897a2079a7eaa72f36c",
+        "jit/arbitraria-visual/visual-cohort.mjs": "c29690903aa1239079d72d46fe4da21ff4d2e5c8",
+        "jit/arbitraria-visual/visual-contact.mjs": "770d50ba247334b229f2aa5f12b0b8739a500a14",
+        "jit/arbitraria-visual/visual-emitters.mjs": "12f06616fc8599d3136cbf065a0e313087a88b34",
+        "jit/arbitraria-visual/visual-ink.mjs": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+        "jit/arbitraria-visual/visual-lighting.mjs": "af26f40c2170de395bd390ba68740a7345a3acec",
+        "jit/arbitraria-visual/visual-materials.mjs": "cc6e432738146b359d405e4536b07a7de02b5ecf",
+        "jit/arbitraria-visual/visual-profile.mjs": "11bf620bfc88c0896b6393244c67f7f313517853",
+        "jit/arbitraria-visual/visual-roles.mjs": "37da71120548d2e43f70037054bc752633735d1f",
+        "jit/arbitraria-visual/visual-route-motion.mjs": "4447d0d4d1d300873b2bb77030038743ef148831",
+        "jit/arbitraria-visual/visual-shadow-topology.mjs": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+        "jit/arbitraria-visual/visual-spatial.mjs": "3bd8722e13ed7e105636f12453dacb39149015af",
+        "jit/arbitraria-visual/visual-terrain.mjs": "b64b4e525c826f643079487e0123ecabe6e4f711",
+        "jit/arbitraria-visual/visual-vegetation.mjs": "c1b72c4767f3db245803445053784bba1cee87ef",
+        "jit/arbitraria-visual/visual-volume.mjs": "da0a2d8aee3204da466b33bcb8dcc96d3392e123"
+      },
+      "status": "awaiting live"
+    },
+    "canonicalChanges": false,
+    "privateCompute": 0
+  }
 }
