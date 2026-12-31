@@ -1,6 +1,6 @@
 {
   "id": "L01A",
-  "status": "qualified-await-live",
+  "status": "complete",
   "source": "11b66ebbf677a7f50fe544ff61ddd53fd58b5dbd",
   "anchorProbes": [
     52916090672,
@@ -1308,5 +1308,940 @@
     "errors": []
   },
   "publication": "3e014e9095f5bef4586935c1b1744de9cee1fa16",
-  "expectedFiles": 225
+  "expectedFiles": 225,
+  "live": {
+    "publication": "3e014e9095f5bef4586935c1b1744de9cee1fa16",
+    "publisher": 52918940932,
+    "observer": 52918938903,
+    "verifiedFiles": 225,
+    "attempt": 3,
+    "browser": {
+      "status": "passed",
+      "live": true,
+      "initial": {
+        "time": 2678,
+        "seconds": 22.316666666666666,
+        "requested": 2678,
+        "calendar": {
+          "day": 78,
+          "minute": 533.5600000000001,
+          "phase": 0.3705277777777778,
+          "solarDegree": 133.39000000000001,
+          "dayBoundary": 48000
+        },
+        "counts": {
+          "rawAtMill": 36,
+          "transit": 0,
+          "buffer": 0,
+          "active": 4,
+          "timber": 21,
+          "residue": 10,
+          "installed": 9,
+          "harvested": 80
+        },
+        "angle": 0,
+        "drive": null,
+        "processed": 0,
+        "energy": {
+          "grantedJ": 20,
+          "drawJ": 0,
+          "workJ": 0,
+          "lossJ": 0,
+          "unusedJ": 20
+        },
+        "finished": false,
+        "halted": null,
+        "actors": [
+          {
+            "id": "site:11300:slot:021",
+            "root": [
+              227.434,
+              14.687292277480704,
+              67.70240000000001
+            ],
+            "heading": 1.5707963267948966,
+            "cycle": 0.5,
+            "phase": "clear-jam",
+            "blend": 0,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  227.434,
+                  14.681346059160985,
+                  67.82740000000001
+                ],
+                "expected": [
+                  227.434,
+                  14.681346059160985,
+                  67.82740000000001
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00005030207324274727,
+                "clearance": 0.00005030207324274727
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  227.434,
+                  14.693290561465904,
+                  67.57740000000001
+                ],
+                "expected": [
+                  227.434,
+                  14.693290561465904,
+                  67.57740000000001
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.000001763592241132983,
+                "clearance": 0.000001763592241132983
+              }
+            },
+            "reachError": 5.551115123125783e-17,
+            "hands": {
+              "left": [
+                0.0644000000000062,
+                1.3483777639191459,
+                0.38479999999998427
+              ],
+              "right": [
+                0.27,
+                0.8544911876404758,
+                0.045
+              ]
+            }
+          },
+          {
+            "id": "site:11300:slot:022",
+            "root": [
+              226,
+              14.347789291039552,
+              74.14048434397422
+            ],
+            "heading": -2.4492935982947064e-16,
+            "cycle": 1.390733595699352,
+            "phase": "return",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  225.875,
+                  14.454192888068773,
+                  74.33166638368853
+                ],
+                "expected": [
+                  225.875,
+                  14.454192888068773,
+                  74.33166638368853
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.11970144351950296,
+                "clearance": 0.000003333199332544723
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  226.125,
+                  14.3574820498186,
+                  74.04755061904935
+                ],
+                "expected": [
+                  226.125,
+                  14.3574820498186,
+                  74.04755061904935
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.000003333110150549601,
+                "clearance": 0.000003333110150549601
+              }
+            },
+            "reachError": null,
+            "hands": {
+              "left": [
+                -0.27,
+                0.851,
+                -0.13529887564329884
+              ],
+              "right": [
+                0.27,
+                0.851,
+                0.22529887564329887
+              ]
+            }
+          },
+          {
+            "id": "site:11300:slot:001",
+            "root": [
+              232.45809860987922,
+              14.757731345530837,
+              72
+            ],
+            "heading": 2.0787761452762896,
+            "cycle": 0.7793284206580573,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  232.05276612253562,
+                  14.866647753847742,
+                  71.98590312245409
+                ],
+                "expected": [
+                  232.05276612253562,
+                  14.866647753847742,
+                  71.98590312245409
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.1292723312568107,
+                "clearance": 0.0003111603609937674
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  232.37391568302198,
+                  14.758606359372656,
+                  71.88655223020548
+                ],
+                "expected": [
+                  232.37391568302198,
+                  14.758606359372656,
+                  71.88655223020548
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00016229908877996024,
+                "clearance": 0.00016229908877996024
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:002",
+            "root": [
+              235.86551535051512,
+              14.934140483376751,
+              72
+            ],
+            "heading": -1.559161933995923,
+            "cycle": 1.582002835051754,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  236.39769256352304,
+                  15.01817418318108,
+                  71.8937533572773
+                ],
+                "expected": [
+                  236.39769256352304,
+                  15.01817418318108,
+                  71.8937533572773
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.0514472030924491,
+                "clearance": 0.00012828546487675396
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  235.62608431697802,
+                  14.91730569458956,
+                  72.11344776979452
+                ],
+                "expected": [
+                  235.62608431697802,
+                  14.91730569458956,
+                  72.11344776979452
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.0001543043515752629,
+                "clearance": 0.0001543043515752629
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:003",
+            "root": [
+              239.40551724739893,
+              15.118958175435115,
+              72
+            ],
+            "heading": 0.6975924413268177,
+            "cycle": 0.13751051670665781,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  239.56225747161238,
+                  15.122401592141584,
+                  72.11694630044404
+                ],
+                "expected": [
+                  239.56225747161238,
+                  15.122401592141584,
+                  72.11694630044404
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.0001287382178105645,
+                "clearance": 0.0001287382178105645
+              },
+              "right": {
+                "stance": false,
+                "center": [
+                  239.73859995897755,
+                  15.223675719995732,
+                  72.07930999694509
+                ],
+                "expected": [
+                  239.73859995897755,
+                  15.223675719995732,
+                  72.07930999694509
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.09062968646080272,
+                "clearance": 0.0002157141699434817
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:004",
+            "root": [
+              244.77024692337406,
+              15.401601385952798,
+              72
+            ],
+            "heading": 2.982987873832415,
+            "cycle": 0.9696627581549145,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  244.42769303928958,
+                  15.414581063920217,
+                  71.88573849825646
+                ],
+                "expected": [
+                  244.42769303928958,
+                  15.414581063920217,
+                  71.88573849825646
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.02577045126697186,
+                "clearance": 0.00012734336214315078
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  244.37391568302198,
+                  15.386049698388602,
+                  71.88655223020548
+                ],
+                "expected": [
+                  244.37391568302198,
+                  15.386049698388602,
+                  71.88655223020548
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00013387846935764003,
+                "clearance": 0.00013387846935764003
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:005",
+            "root": [
+              247.49220379375325,
+              15.546130922987548,
+              72
+            ],
+            "heading": -0.937303964591025,
+            "cycle": 1.809631833077291,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  247.86614841509555,
+                  15.687862063009597,
+                  72.035759485652
+                ],
+                "expected": [
+                  247.86614841509555,
+                  15.687862063009597,
+                  72.035759485652
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.12343228376446369,
+                "clearance": 0.00023103218546083326
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  247.62608431697802,
+                  15.548435519655753,
+                  72.11344776979452
+                ],
+                "expected": [
+                  247.62608431697802,
+                  15.548435519655753,
+                  72.11344776979452
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.000129154475729365,
+                "clearance": 0.000129154475729365
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:007",
+            "root": [
+              224.49507125207185,
+              14.205060093834811,
+              76
+            ],
+            "heading": -2.1712330811375438,
+            "cycle": 1.1981272853220357,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  224.43774252838762,
+                  14.206673450372756,
+                  75.88305369955596
+                ],
+                "expected": [
+                  224.43774252838762,
+                  14.206673450372756,
+                  75.88305369955596
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00020218400899096878,
+                "clearance": 0.00020218400899096878
+              },
+              "right": {
+                "stance": false,
+                "center": [
+                  224.14139149208032,
+                  14.309051064913671,
+                  75.9571011589704
+                ],
+                "expected": [
+                  224.14139149208032,
+                  14.309051064913671,
+                  75.9571011589704
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.11986879066439116,
+                "clearance": 0.00038322385561428973
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:008",
+            "root": [
+              227.3901878030779,
+              14.347706230773964,
+              76
+            ],
+            "heading": -0.652917011123302,
+            "cycle": 1.8718367054402953,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  227.71617363996586,
+                  14.45846690420926,
+                  76.07582640621361
+                ],
+                "expected": [
+                  227.71617363996586,
+                  14.45846690420926,
+                  76.07582640621361
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.09702454296791352,
+                "clearance": 0.0003228026114356908
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  227.62608431697802,
+                  14.356069854322184,
+                  76.11344776979452
+                ],
+                "expected": [
+                  227.62608431697802,
+                  14.356069854322184,
+                  76.11344776979452
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00021442653049597027,
+                "clearance": 0.00021442653049597027
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:009",
+            "root": [
+              232.36054029004745,
+              14.595155215480812,
+              76
+            ],
+            "heading": 1.864210425451662,
+            "cycle": 0.7198416402728347,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  231.89115648843958,
+                  14.696518427127648,
+                  76.02907838553227
+                ],
+                "expected": [
+                  231.89115648843958,
+                  14.696518427127648,
+                  76.02907838553227
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.12591579516246654,
+                "clearance": 0.0003803784791838183
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  232.37391568302198,
+                  14.60049213713599,
+                  75.88655223020548
+                ],
+                "expected": [
+                  232.37391568302198,
+                  14.60049213713599,
+                  75.88655223020548
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00019433803105428638,
+                "clearance": 0.00019433803105428638
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:010",
+            "root": [
+              235.63764489923796,
+              14.760376498756145,
+              76
+            ],
+            "heading": 1.2738250529962778,
+            "cycle": 0.2790517678280212,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": true,
+                "center": [
+                  235.56225747161238,
+                  14.752706935968707,
+                  76.11694630044404
+                ],
+                "expected": [
+                  235.56225747161238,
+                  14.752706935968707,
+                  76.11694630044404
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00016292144454155277,
+                "clearance": 0.00016292144454155277
+              },
+              "right": {
+                "stance": false,
+                "center": [
+                  236.04442994494215,
+                  14.91082667549658,
+                  75.98651974657751
+                ],
+                "expected": [
+                  236.04442994494215,
+                  14.91082667549658,
+                  75.98651974657751
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.1293651443350452,
+                "clearance": 0.00037448645556104054
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:011",
+            "root": [
+              239.69977212250478,
+              14.967553173360686,
+              76
+            ],
+            "heading": -1.3850790934600756,
+            "cycle": 1.683065778960492,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  240.2032739856684,
+                  15.109781031674475,
+                  75.9456937833114
+                ],
+                "expected": [
+                  240.2032739856684,
+                  15.109781031674475,
+                  75.9456937833114
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.11411833059748488,
+                "clearance": 0.0002535232323825909
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  239.62608431697802,
+                  14.959869755776106,
+                  76.11344776979452
+                ],
+                "expected": [
+                  239.62608431697802,
+                  14.959869755776106,
+                  76.11344776979452
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00017201543389688823,
+                "clearance": 0.00017201543389688823
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:012",
+            "root": [
+              244.55831512151195,
+              15.218864486422495,
+              76
+            ],
+            "heading": 2.3411329689630773,
+            "cycle": 0.8404360497024137,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  244.21182462781348,
+                  15.315836208375705,
+                  75.94340941316128
+                ],
+                "expected": [
+                  244.21182462781348,
+                  15.315836208375705,
+                  75.94340941316128
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.11266987989890964,
+                "clearance": 0.0002725416592213037
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  244.37391568302198,
+                  15.21423919651401,
+                  75.88655223020548
+                ],
+                "expected": [
+                  244.37391568302198,
+                  15.21423919651401,
+                  75.88655223020548
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00015877471389025288,
+                "clearance": 0.00015877471389025288
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:013",
+            "root": [
+              247.18016635704308,
+              15.355978766637307,
+              76
+            ],
+            "heading": -0.0005311240401904234,
+            "cycle": 1.9998985627786123,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  247.56225758889158,
+                  15.3716847984623,
+                  76.11694626911199
+                ],
+                "expected": [
+                  247.56225758889158,
+                  15.3716847984623,
+                  76.11694626911199
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00022323358093601087,
+                "clearance": 0.00013692592928293834
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  247.62608431697802,
+                  15.375085047688705,
+                  76.11344776979452
+                ],
+                "expected": [
+                  247.62608431697802,
+                  15.375085047688705,
+                  76.11344776979452
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.00015288206096997214,
+                "clearance": 0.00015288206096997214
+              }
+            }
+          },
+          {
+            "id": "site:11300:slot:015",
+            "root": [
+              224.36309921421034,
+              14.083409219686335,
+              80
+            ],
+            "heading": 1.8692312350494802,
+            "cycle": 0.721401959884362,
+            "phase": "assigned field row",
+            "blend": 1,
+            "actualAttached": false,
+            "visualCargo": false,
+            "grounding": {
+              "left": {
+                "stance": false,
+                "center": [
+                  223.89531041590436,
+                  14.187310730878243,
+                  80.02796863169796
+                ],
+                "expected": [
+                  223.89531041590436,
+                  14.187310730878243,
+                  80.02796863169796
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.1263934451594615,
+                "clearance": 0.0005196447266690996
+              },
+              "right": {
+                "stance": true,
+                "center": [
+                  224.37391568302198,
+                  14.08744961736145,
+                  79.88655223020548
+                ],
+                "expected": [
+                  224.37391568302198,
+                  14.08744961736145,
+                  79.88655223020548
+                ],
+                "error": 0,
+                "maxPenetration": 0,
+                "centerGap": 0.0002652321981120309,
+                "clearance": 0.0002652321981120309
+              }
+            }
+          }
+        ],
+        "events": 8,
+        "delivered": 1,
+        "framesPresented": 4,
+        "playing": true,
+        "rate": 1,
+        "world": {
+          "count": 271,
+          "roles": {
+            "home": 166,
+            "warehouse": 28,
+            "market": 44,
+            "workshop": 33
+          },
+          "farms": 505,
+          "routes": 9,
+          "vegetation": {
+            "plantCount": 3401,
+            "vertices": 1768746,
+            "triangles": 589582,
+            "woodVertices": 1178442,
+            "crownVertices": 590304,
+            "segments": 785628,
+            "fnv32": "2a483dcc"
+          },
+          "terrain": {
+            "vertices": 15625,
+            "triangles": 30752,
+            "waterVertices": 33534,
+            "fnv32": "a25d04a1"
+          },
+          "profile": "world",
+          "paid": 10966,
+          "history": 144,
+          "ambient": false,
+          "volume": true,
+          "submission": {
+            "calls": 474,
+            "triangles": 76718,
+            "lines": 785162,
+            "ms": 21
+          }
+        },
+        "environment": {
+          "tick": 180,
+          "revision": "2626b3500036f872cbd2433a96fd6f3ac5496ca46753207dc739129ba7fb43fd",
+          "environmentDigest": "34207ebeb7abe0a90e336890b93df536f60c74700ed75dd6bc7239dca2ba88a4",
+          "depthDigest": "a754657ed4599b532ef74f9ad62a2035103f9de4d91f19889c7b4e16cc1b1d26",
+          "farms": 505,
+          "locality": {
+            "sourceNodes": 11484,
+            "renderVertices": 15625,
+            "renderTriangles": 30752,
+            "dirtyChunks": 138,
+            "totalChunks": 169,
+            "dirtyCells": 12456,
+            "totalCells": 15376,
+            "evaluatedVertices": 12705,
+            "positionVertices": 0,
+            "normalVertices": 0,
+            "waterTrianglesReclipped": 22489,
+            "waterPositionVertices": 33534,
+            "waterNormalVertices": 33534,
+            "waterTopologyChanged": true,
+            "boundsChanged": false,
+            "groundGeometryReused": true,
+            "waterGeometryReused": true,
+            "updates": 1,
+            "setupMs": 13,
+            "updateMs": 72.69999999999709,
+            "worldObjectsPreserved": true,
+            "groundGeometryPreserved": true,
+            "waterGeometryPreserved": true,
+            "fullBuilds": 0
+          },
+          "sourceUnchanged": true,
+          "authority": "current native accepted cultivation and quantized water; original vegetation and architecture reference"
+        },
+        "authority": "live deterministic task scheduler within native environmental validity window; not historical clip playback"
+      },
+      "mid": {
+        "time": 11334,
+        "processed": 12,
+        "solar": 706.6800000000001
+      },
+      "night": {
+        "time": 37462,
+        "processed": 40,
+        "solar": 1229.2399999999998,
+        "night": 1
+      },
+      "samples": 46,
+      "advancingSamples": 44,
+      "concurrent": 1,
+      "maxSpeed": 1.2499241261113907,
+      "maxAngleStep": 6,
+      "maxSolar": 13.5,
+      "maxFrameMs": 1549.9000000000015,
+      "maxGround": 1.7763568394002505e-15,
+      "maxPen": 0,
+      "pausedTime": 4935,
+      "finalSHA": "6073e358a8a87be3be2aa46ae48d958e25fcf3c5af4b5b8d89d78d4d238087d8",
+      "final": {
+        "rawAtMill": 0,
+        "transit": 0,
+        "buffer": 0,
+        "active": 0,
+        "timber": 51,
+        "residue": 20,
+        "installed": 9,
+        "harvested": 80
+      },
+      "errors": []
+    },
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal.html?v=3e014e9095f5bef4586935c1b1744de9cee1fa16"
+  }
 }
