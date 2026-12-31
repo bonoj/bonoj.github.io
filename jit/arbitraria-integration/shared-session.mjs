@@ -36,6 +36,20 @@ function distanceField(c,start){
 function checkPaidRoutes(world,c){
  return world.infrastructure.map(r=>{let blocked=null;for(let i=0;i<r.path.length;i++){const j=r.path[i];if(!c.dry(j)){blocked={cell:j,reason:'wet route cell',depth:c.w.depth[j]};break;}if(i&&!c.edge(r.path[i-1],j)){blocked={cell:j,from:r.path[i-1],reason:'grade or occupied corridor'};break;}}return {id:r.key,from:r.from,to:r.to,path:r.path,distance:r.distance,status:blocked?'blocked':'open',blocked};});
 }
+// Food routes may use any actual traversable path, as in A007. Paid roads are a
+// comparator, not an artificial monopoly on travel. Anchor at an actual dry
+// market/warehouse workface, preferring market access then distance then identity.
+function currentFoodNetwork(world,active,population,c,frame){
+ const endpoints=[];
+ for(const site of world.sites){if(population[site.id].population<=0)continue;const choices=[];
+  for(const b of active.filter(b=>b.site===site.id&&['market','warehouse'].includes(b.role))){
+   for(const cell of new Set((c.footprints.get(b.id)??[]).flatMap(c.adj))){if(!c.dry(cell)||c.occupied.has(cell))continue;const pos=c.point(cell);choices.push({id:site.id,cell,facility:b.id,role:b.role,distance:Math.hypot(pos[0]-site.x,pos[2]-site.z)});}
+  }
+  choices.sort((a,b)=>Number(b.role==='market')-Number(a.role==='market')||a.distance-b.distance||sort(a.facility,b.facility)||a.cell-b.cell);if(choices.length)endpoints.push(choices[0]);
+ }
+ const network=regionalNetwork(frame,{state:{entities:Object.fromEntries(endpoints.map(e=>[e.id,{type:'settlement',data:e}]))}},{blockedEdge:(i,j)=>c.block(i,j)||c.occupied.has(i)||c.occupied.has(j)});
+ const routes=network.map(r=>{const a=endpoints.find(e=>e.id===r.from),b=endpoints.find(e=>e.id===r.to);if(r.path.length){assert.equal(r.path[0],a.cell);assert.equal(r.path.at(-1),b.cell);assert.ok(r.path.slice(1).every((j,i)=>c.edge(r.path[i],j)&&!c.occupied.has(j)));}return {...r,id:[r.from,r.to].sort().join('|'),status:r.path.length?'open':'blocked',endpoints:[a,b]};});return {endpoints,routes};
+}
 export function evaluateReuse(world,active,population,frame,stock,plots,{exclude=[]}={}){
  const c=graph(frame,activeFabric(world)),b=stock.config.binding,from=b.depot.workface,dist=distanceField(c,from),farmCells=new Set(plots.map(x=>Array.isArray(x)?x[0]:x.cell));
  const candidates=active.filter(x=>x.role==='workshop').map(shop=>{
@@ -64,17 +78,18 @@ function laborSlots(site,headcount,labor,routeAssignments,metUsed){
  const all=[...farm,...construction,...cargo,...food,...available];assert.equal(all.length,headcount);assert.equal(new Set(all.map(x=>x.id)).size,headcount);assert.ok(metUsed+routeAssignments.length<=labor.extraction,'no duplicate extraction/industry labor');return all;
 }
 function planCivic(history,world,active,physical,prior,frame,stock,tick){
- const c=graph(frame,physical),allRoutes=checkPaidRoutes(world,c),parcels={},land=farmland(frame,world.sites,physical,{radius:36,parcels,corridors:world.infrastructure}),labor=allocateLabor(world.sites,prior,land,active,{},1.18),site=stock.config.binding.site,metUsed=stock.state.used;
+ const c=graph(frame,physical),allRoutes=checkPaidRoutes(world,c),parcels={},land=farmland(frame,world.sites,physical,{radius:36,parcels,corridors:world.infrastructure}),labor=allocateLabor(world.sites,prior,land,active,{},1.18),site=stock.config.binding.site,metUsed=stock.state.used,foodNetwork=currentFoodNetwork(world,active,prior,c,frame);
  const remaining=Object.fromEntries(world.sites.map(s=>[s.id,labor[s.id].extraction-(s.id===site?metUsed:0)]));req(Object.values(remaining).every(x=>x>=0),'actual regional industry labor insufficient for typed cargo');
  // Food remains the original aggregate regional interval model. A pair of worker-equivalent
  // slots is reserved for each admitted open paid route; no typed log cargo or actor is duplicated.
  const assignments=Object.fromEntries(world.sites.map(s=>[s.id,[]])),routes=[];
- for(const r of allRoutes.filter(r=>r.status==='open').sort((a,b)=>a.distance-b.distance||sort(a.id,b.id))){const a=prior[r.from],b=prior[r.to];const possible=(a.food>a.population*2&&b.food<b.population)||(b.food>b.population*2&&a.food<a.population);if(!possible||remaining[r.from]<=0||remaining[r.to]<=0)continue;remaining[r.from]--;remaining[r.to]--;assignments[r.from].push(r.id);assignments[r.to].push(r.id);routes.push(r);}
+ const projected=Object.fromEntries(world.sites.map(s=>{const id=s.id,units=Math.min(labor[id].farm,4+active.filter(b=>b.site===id).length*2,Math.floor(land[id]/12));return [id,prior[id].food+Math.floor(units*1.18*(s.score>0?1.5:1.2))];}));
+ for(const r of foodNetwork.routes.filter(r=>r.status==='open').sort((a,b)=>a.distance-b.distance||sort(a.id,b.id))){const a=prior[r.from],b=prior[r.to],af=projected[r.from],bf=projected[r.to];const possible=(af>a.population*2&&bf<b.population)||(bf>b.population*2&&af<a.population);if(!possible||remaining[r.from]<=0||remaining[r.to]<=0)continue;remaining[r.from]--;remaining[r.to]--;assignments[r.from].push(r.id);assignments[r.to].push(r.id);routes.push(r);}
  const slots=Object.fromEntries(world.sites.map(s=>[s.id,laborSlots(s.id,prior[s.id].population,labor[s.id],assignments[s.id],s.id===site?metUsed:0)]));
  const population=cp(prior),plots=[],productions=[],events=advanceEconomy(population,world.sites,active,routes,tick,{productivity:1.18,land,labor,onProduction:o=>{productions.push(o);plots.push(...allocateCultivation(o.site,parcels[o.site]??[],o.units,o.capital));},capacityFor:r=>Math.max(1,Math.floor(100/r.distance)),foodTrade:true,foodReserve:1});
  for(const s of world.sites){const a=prior[s.id],b=population[s.id];assert.equal(b.food,a.food+b.produced-a.produced-(b.consumed-a.consumed)+b.imports-a.imports-(b.exports-a.exports));assert.equal(b.population,a.population+b.births-a.births-(b.deaths-a.deaths));}
  assert.equal(new Set(plots.map(p=>p.cell)).size,plots.length);assert.ok(plots.every(p=>!c.occupied.has(p.cell)&&c.dry(p.cell)));
- return {population,plots,land,labor,slots,events,productions,routes:allRoutes,foodRoutes:routes.map(r=>r.id),foodAuthority:'original aggregate interval food production/consumption and transfer; workers assigned per route but individual trip simulation deferred to IV004'};
+ return {population,plots,land,labor,slots,events,productions,routes:allRoutes,foodRoutes:routes.map(r=>r.id),foodNetwork,foodAuthority:'original aggregate interval food production/consumption and transfer; workers assigned per route but individual trip simulation deferred to IV004'};
 }
 function proposalForNeed(world,physical,current,frame,need,control){
  const precedents=physical.filter(b=>(b.originalRole??b.role)===need.role&&b.grammar==='grounded-v1'&&b.commissioned!==null).sort((a,b)=>Number(b.site===need.site)-Number(a.site===need.site)||sort(a.id,b.id)),p=precedents[0];if(!p)return {need:need.id,status:'no qualified precedent'};
@@ -83,13 +98,13 @@ function proposalForNeed(world,physical,current,frame,need,control){
  const view=frameView(frame),derived={...world,cultivationFrames:[...world.cultivationFrames,{tick:current.tick,plots:current.plots.map(p=>Array.isArray(p)?p:[p.cell,p.coverage])}]},snapshot=frozenSnapshot(derived,view,current.tick),routes=snapshot.routes.filter(r=>[r.from,r.to].includes(need.site)).sort((a,b)=>sort(a.id,b.id));
  // Bounded deterministic survey offers, not a site selection. Probe two ends of real
  // connected actual paid routes, closest to the affected settlement.
- const offers=[];for(const r of routes.slice(0,3))for(const side of [-1,1]){const cycle=r.from===need.site?.12:.88,candidate=makeCandidate(snapshot,proposal,{routeId:r.id,cycle,side,landRef:{source:current.revision,tick:current.tick}}),a=inspectCandidate(snapshot,proposal,candidate,observedConditions(snapshot),view);offers.push({candidate,verdict:a.verdict,hard:a.hard,direct:a.direct.reasons,pier:a.pier.reasons,revision:a.revision});}
+ const offers=[];for(const r of routes.slice(0,3))for(const side of [-1,1]){const cycle=r.from===need.site ? .12 : .88,candidate=makeCandidate(snapshot,proposal,{routeId:r.id,cycle,side,landRef:{source:current.revision,tick:current.tick}}),a=inspectCandidate(snapshot,proposal,candidate,observedConditions(snapshot),view);offers.push({candidate,verdict:a.verdict,hard:a.hard,direct:a.direct.reasons,pier:a.pier.reasons,revision:a.revision});}
  return {need:need.id,control,status:'proposal only',fabric:{id:proposal.id,signature:proposal.signature,intent:proposal.intent,request:proposal.request,extent:proposal.fabric.extent,parts:proposal.fabric.parts.length,materialBillStatus:proposal.materialBill.status},offers};
 }
 function receiptFrame(world,history,population,plots,frame,stock,tick,extra){
  const needs=openNeeds(world,history,population,activeFabric(world).filter(b=>roleAt(b,144)).map(b=>({...b,role:roleAt(b,144)})),frame,stock,plots);
- const frameDigest=hash(frameView(frame)),stateDigest=hash({clock:[tick,stock.state.interval,stock.environmentDay],frameDigest,population,plots,holdings:stock.state.holdings,shipments:stock.state.shipments,products:stock.state.products,events:stock.state.events,needs:needs.needs,slots:extra.slots??null});
- return {tick,metInterval:stock.state.interval,environmentDay:stock.environmentDay,revision:stateDigest,frameDigest,population,plots,counts:stock.counts,lot:stock.state.lots[0],holdings:stock.state.holdings,shipments:stock.state.shipments,water:stock.season.water,weather:stock.season.weather,needs,...extra};
+ const frameDigest=hash(frameView(frame)),environmentDigest=hash(frame),stateDigest=hash({worldSource:world.frameSHA256,environmentDigest,clock:[tick,stock.state.interval,stock.environmentDay],frameDigest,population,plots,holdings:stock.state.holdings,shipments:stock.state.shipments,products:stock.state.products,events:stock.state.events,needs:needs.needs,slots:extra.slots??null});
+ return {tick,metInterval:stock.state.interval,environmentDay:stock.environmentDay,revision:stateDigest,frameDigest,environmentDigest,population,plots,counts:stock.counts,lot:stock.state.lots[0],holdings:stock.state.holdings,shipments:stock.state.shipments,water:stock.season.water,weather:stock.season.weather,needs,...extra};
 }
 export function createSharedSession(recovered){
  const {world,history}=recovered,physical=activeFabric(world),active=physical.filter(b=>roleAt(b,144)).map(b=>({...b,role:roleAt(b,144)})),frozen=hash({world,legacy:history.balances,resources:history.resources,depotLedger:history.depotLedger,projects:history.fabric});let met=recoverMET(world),book=met.book;
@@ -106,3 +121,5 @@ export function createSharedSession(recovered){
  function observe(){const current=last(),stock=book.snapshot(),f=book.frame(),actual=current.needs,control=openNeeds(world,history,population,active,f,stock,plots,true),actualProposals=actual.needs.filter(n=>n.role!=='workshop'||!n.reuse).map(n=>proposalForNeed(world,physical,current,f,n,false)),controlProposals=control.needs.filter(n=>n.role==='workshop'&&!n.reuse).map(n=>proposalForNeed(world,physical,current,f,n,true));return {actual:actualProposals,matchedClosure:{needs:control.needs,available:control.reuse.available,proposals:controlProposals,authority:'counterfactual closure, not actual world state'},sourceUnchanged:verify()};}
  return {snapshot,frame,step,verify,observe,history:()=>cp(frames),commands:()=>cp(commands),prefix:met.source,legacy:{authority:'A007 proxy accounts, legacy reserved projects and extraction are frozen; never spent by new typed owner',balances:cp(history.balances),remaining:history.remaining,pending:physical.filter(b=>['reserved','foundation','frame','shell'].includes(b.stage)).map(b=>({id:b.id,stage:b.stage,reserved:b.reserved,spent:b.spent})),source:recovered.source}};
 }
+
+export function resumeSharedSession(recovered,commands){const session=createSharedSession(recovered);for(const c of commands)session.step(c);return session;}

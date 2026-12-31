@@ -17,3 +17,7 @@ jobs:
         with:
           node-version: '22.23.5'
       - run: node jit/arbitraria-integration/tests/iv002-native.mjs
+      - run: cp integration-evidence/IV002.json jit/arbitraria-integration/iv002-data.json
+      - run: npm install --no-save --no-package-lock playwright@1.51.1 three@0.160.0
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/iv002-browser.mjs
