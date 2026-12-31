@@ -3,7 +3,7 @@
   "track": "arbitraria-integration",
   "sequence": 11,
   "milestone": "L07-viewport-shadows",
-  "status": "qualified-awaiting-publication",
+  "status": "verifying-live",
   "question": "Can actual viewport receiver coverage maintain stable useful shadow precision throughout camera pan, orbit and zoom without fixed target-centric falloff?",
   "comparator": "L04: exact warm day87; actual native warehouse support/site/fabric bill 72 parts, 261 timber,80 stone,2 connectors; finite source/transport/workface/condition shared with 15 farmers and 12 industry/crew members; native full commission day96; previous IV006 receipt ledger retained.",
   "next": "Fit coverage from actual visible receiver bounds in light space (view frustum intersecting actual terrain/structures, conservative height margin), not camera distance or target radius alone. Use stable quantized coverage tiers with texel snapping/hysteresis, preserving near 80m refinement and finer viewport-wide coverage where visible; avoid continuously scaling projection and reintroducing shimmering. If one fitted map cannot maintain useful screen-space pitch across the whole frustum, use overlapping depth cascades or world/light-space tiles, not a single expanding low-resolution map. Preserve offscreen casters whose light-space rays hit visible receivers, one radiating sun, current fine and fine-soft filters, regional fallback, correct topology, terrain receiver-only, AO and volume semantics. Select coverage by projected footprint/error, not arbitrary 120–300m distance fade. Compare fixed sun camera pulls and slowly moving sun across 9–650m zoom/orbit/pan, actual receiver coverage, temporal edge reversals, no seams/dropout and cost; retain L06 as comparator. No private compute/canonical adoption. Ready for next authorized advancement.",
@@ -13,14 +13,13 @@
   "inFlight": {
     "id": "L07-viewport-shadows",
     "mode": "viewport-soft",
+    "source": "efa8eaed8591b0a0ddc112466441f245d119afa4",
+    "commit": "4a6199f2f430ba3c7692c9bb8fcff414e88c4fab",
     "coverageRun": 52970632092,
     "edgeRun": 52971287243,
     "worldRun": 52971385345,
-    "worldProof": {
-      "target": 707505,
-      "sha": "3f20c5326464132df500a78d94176762af52331825ae36677712efc853c61448"
-    },
-    "next": "Scoped public relay and exact independent live camera pullback/native state proof, then actual handset A/B."
+    "files": 323,
+    "next": "Independent live exact bytes and actual moving-camera/native day88 proof, then handset A/B."
   },
   "publication": {
     "branch": "master",

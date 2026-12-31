@@ -127,3 +127,7 @@ Slow-sun raw reversals are down 15.5% and 18.6% at 155/220, normalized reversal 
 ## Continuous actual world qualification
 
 [Full rendered world](https://github.com/bonoj/bonoj.github.io/actions/runs/52971385345) exact native/browser state through opening, day88 and day96. Actual moving camera pullback at distance 182.93 showed 100.0% refined weight on 818 clipped receiver vertices vs 3.4% in L06. Adjacent 384m and 512m tier maps blended smoothly with the original regional fallback. Max root speed 1.199884m/activity-second, foot penetration 0, 72/72 paid warehouse components, no terrain rebuild or reference vegetation changes; exact final SHA 3f20c5326464132df500a78d94176762af52331825ae36677712efc853c61448.
+
+## Actual temporal comparison and world proof
+
+[Pullback differential sweep](https://github.com/bonoj/bonoj.github.io/actions/runs/52971287243) at matched old fine-soft and viewport-soft camera/sun/native time. See persisted edge evidence for exact masks and body/contrast metrics. [Full living world](https://github.com/bonoj/bonoj.github.io/actions/runs/52971385345) through day96 exact browser/native SHA 3f20c5326464132df500a78d94176762af52331825ae36677712efc853c61448, 72 paid parts. Actual camera pullback while running verified coverage and unchanged world. Physical handset comparison awaits.
