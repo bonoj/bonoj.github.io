@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [portal-open, portal-sealed]
+        case: [portal-near-sealed]
     steps:
       - uses: actions/checkout@v4
         with:
