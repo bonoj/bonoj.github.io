@@ -1,29 +1,35 @@
 import {createWorld,replay} from '../substrate/world.mjs';
 import {faultDisplacement,compressiveFold} from '../qualification/beyond/geological-history.mjs';
+import {distinctResponse} from './tectonic-response-v2.mjs';
+import {genesisIdentity,plateProposal} from './geological-provenance.mjs';
 const cfg={domains:['geology'],frames:{regional:{unit:'m',metresPerUnit:1}},relations:{feature:{owner:'geology',from:'feature',to:'region'}},phases:['epoch'],secondsPerTick:31557600};
 const finite=(x)=>typeof x==='number'&&Number.isFinite(x);
 const check=(ok,m)=>{if(!ok)throw Error(m)};
 const noise=()=>0;
-export function createGeology({id='region',size=33,spacing=100,epoch=0,heights,ancestry='unknown'}){
+export function createGeology({id='region',size=33,spacing=100,epoch=0,heights,ancestry='unknown',identity=null}){
  check(Number.isSafeInteger(size)&&size>=2&&size<=257&&finite(spacing)&&spacing>0,'grid');
  check(Number.isSafeInteger(epoch)&&epoch>=0&&['unknown','generated'].includes(ancestry),'ancestry/epoch');
  check(Array.isArray(heights)&&heights.length===size*size&&heights.every(h=>finite(h)&&Math.abs(h)<=20000),'heights');
  const w=createWorld(cfg),data={size,spacing,heights:heights.slice(),ancestry,epoch,units:'m'};
+ if(identity!==null)data.identity=genesisIdentity(identity,ancestry,id);
  w.commit({id:'genesis',tick:epoch,phase:'epoch',ops:[{kind:'create',owner:'geology',id,type:'region',data}]});
- function apply({id:feature,tick,kind,x=0,z=0,radius=500,amplitude=0,angle=0}){
+ function applyFeature({id:feature,tick,kind,x=0,z=0,radius=500,amplitude=0,angle=0,tectonic=null}){
   const d=w.snapshot().entities[id].data;
   check(Number.isSafeInteger(tick)&&tick>d.epoch,'epoch order');
-  check(['fault','fold','impact'].includes(kind)&&[x,z,radius,amplitude,angle].every(finite)&&radius>=spacing&&radius<=size*spacing&&amplitude>=0&&amplitude<=10000,'feature bounds');
+  check((['fault','fold','impact'].includes(kind)||kind==='observation'&&tectonic?.classification==='stationary'||tectonic?.schema===2&&['uplift-fold','rift','shear'].includes(kind))&&[x,z,radius,amplitude,angle].every(finite)&&radius>=spacing&&radius<=size*spacing&&amplitude>=0&&amplitude<=10000,'feature bounds');
   check(Math.abs(x)<=spacing*(size-1)/2&&Math.abs(z)<=spacing*(size-1)/2,'feature location');
-  const h=d.heights.map((v,i)=>{const X=(i%size-(size-1)/2)*spacing-x,Z=(Math.floor(i/size)-(size-1)/2)*spacing-z,r=Math.hypot(X,Z)/radius;
-   if(r>=1)return v;
+  const response=tectonic?.schema===2?distinctResponse(d,{kind,x,z,radius,amplitude,angle,tectonic}):null;
+  const h=response?.heights??d.heights.map((v,i)=>{const X=(i%size-(size-1)/2)*spacing-x,Z=(Math.floor(i/size)-(size-1)/2)*spacing-z,r=Math.hypot(X,Z)/radius;
+   if(r>=1||kind==='observation')return v;
    const taper=(1-r*r)**2;
    const delta=kind==='fault'?faultDisplacement(X/spacing,Z/spacing,noise,{angle,offset:0,throwHeight:amplitude,warp:0}).delta:kind==='fold'?compressiveFold(X/spacing,Z/spacing,noise,{angle,wavelength:radius/spacing,amplitude,noisePhase:0}):amplitude*(-(1-r*r)+.35*Math.exp(-(((r-.8)/.12)**2)));
    return v+taper*delta;
   });
   check(h.every(v=>finite(v)&&Math.abs(v)<=20000),'elevation bounds');
-  return w.commit({id:'epoch:'+feature,tick,phase:'epoch',ops:[{kind:'replace',owner:'geology',id,data:{...d,epoch:tick,heights:h}},{kind:'create',owner:'geology',id:feature,type:'feature',data:{kind,tick,x,z,radius,amplitude,angle,provenance:'generated',model:'regional-proxy-v1'}},{kind:'link',owner:'geology',id:'feature:'+feature,type:'feature',from:feature,to:id}]});
+  return w.commit({id:'epoch:'+feature,tick,phase:'epoch',ops:[{kind:'replace',owner:'geology',id,data:{...d,epoch:tick,heights:h}},{kind:'create',owner:'geology',id:feature,type:'feature',data:{kind,tick,x,z,radius,amplitude,angle,provenance:'generated',model:tectonic?.schema===2?'regional-proxy-v2':'regional-proxy-v1',...(tectonic===null?{}:{tectonic,...(response?{response:response.receipt}:{})})}},{kind:'link',owner:'geology',id:'feature:'+feature,type:'feature',from:feature,to:id}]});
  }
+ function apply({id,tick,kind,x,z,radius,amplitude,angle}){return applyFeature({id,tick,kind,x,z,radius,amplitude,angle});}
+ function applyPlateBoundary(input){const state=w.snapshot(),region=state.entities[id],features=Object.values(state.entities).filter(e=>e.type==='feature'&&e.data.tectonic).sort((a,b)=>a.data.tick-b.data.tick);return applyFeature(plateProposal(region,features,input));}
  function redistribute({id:feature,tick,transfers}){
  const d=w.snapshot().entities[id].data,h=d.heights.slice(),dirty=new Set();
  check(Number.isSafeInteger(tick)&&tick>d.epoch&&Array.isArray(transfers),'redistribution chronology');
@@ -40,5 +46,5 @@ export function createGeology({id='region',size=33,spacing=100,epoch=0,heights,a
  const tick=d.epoch+1;return w.commit({id:'epoch:'+feature,tick,phase:'epoch',ops:[{kind:'replace',owner:'geology',id,data:{...d,epoch:tick,heights:h}},{kind:'create',owner:'geology',id:feature,type:'feature',data:{kind:'paid-site-preparation',tick,changes,dirty:nodes,receipt:receipt.hash,volume,provenance:'modeled paid local redistribution; epoch is revision, not elapsed geologic time'}},{kind:'link',owner:'geology',id:'feature:'+feature,type:'feature',from:feature,to:id}]});
  }
  function surface(x,z){const d=w.snapshot().entities[id].data,u=x/spacing+(size-1)/2,v=z/spacing+(size-1)/2;if(!finite(u)||!finite(v)||u<0||v<0||u>size-1||v>size-1)return null;const i=Math.min(size-2,Math.floor(u)),j=Math.min(size-2,Math.floor(v)),a=u-i,b=v-j,H=(i,j)=>d.heights[i+j*size];return (1-b)*((1-a)*H(i,j)+a*H(i+1,j))+b*((1-a)*H(i,j+1)+a*H(i+1,j+1))}
- return {apply,redistribute,applySitePatch,surface,snapshot:w.snapshot,canonical:w.canonical,verify:()=>replay(cfg,w.snapshot().events).canonical()===w.canonical(),capabilities:{surface:true,occupancy:false,strata:false,thermal:false,volatile:false}};
+ return {apply,applyPlateBoundary,redistribute,applySitePatch,surface,snapshot:w.snapshot,canonical:w.canonical,verify:()=>replay(cfg,w.snapshot().events).canonical()===w.canonical(),capabilities:{surface:true,occupancy:false,strata:false,thermal:false,volatile:false}};
 }
