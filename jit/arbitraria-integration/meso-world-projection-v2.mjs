@@ -1,0 +1,60 @@
+import {clipFlatWaterTriangle} from './meso-water-projection-v1.mjs';
+import {createGeologicalMeso} from './meso-surface-v1.mjs?v=ts04';
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+// Same existing scene, terrain materials, source water and camera. Only ground
+// and source water projection switch to the proven conforming physical surface.
+export function createMesoProjection(T,{root,groundMaterial,waterMaterial,vertexStyle}){
+ const parent=new T.Group();parent.name='native-meso-terrain-chunks';parent.userData.projectionRole='heightfield-receiver';root.add(parent);
+ const chunks=new Map();let surface=null,frame=null,resolved=null;
+ function field(a,x,z,f=frame){const n=f.size,s=f.spacing,h=(n-1)*s/2,u=clamp((x+h)/s,0,n-1),v=clamp((z+h)/s,0,n-1),i=Math.min(n-2,Math.floor(u)),j=Math.min(n-2,Math.floor(v)),p=u-i,q=v-j,k=j*n+i;return a[k]*(1-p)*(1-q)+a[k+1]*p*(1-q)+a[k+n]*(1-p)*q+a[k+n+1]*p*q;}
+ function update(region){
+  const next=createGeologicalMeso(region,surface),oldFrame=frame,f=region.frame,n=f.size,s=f.spacing,h=(n-1)*s/2,N=n-1,dirty=new Set(next.dirtyChunks);
+  const sourceDepth=f.depth.map((d,i)=>f.ocean[i]?Math.max(0,-f.heights[i]):d),datum=f.heights.map((y,i)=>y+sourceDepth[i]);
+  if(oldFrame){const od=oldFrame.depth.map((d,i)=>oldFrame.ocean[i]?Math.max(0,-oldFrame.heights[i]):d);for(let i=0;i<sourceDepth.length;i++)if(sourceDepth[i]!==od[i]||f.ocean[i]!==oldFrame.ocean[i]||f.heights[i]!==oldFrame.heights[i]){
+   const x=i%n,z=Math.floor(i/n);
+   for(let j=Math.max(0,z-2);j<=Math.min(N-1,z+1);j++)for(let k=Math.max(0,x-2);k<=Math.min(N-1,x+1);k++)dirty.add(Math.floor(j/next.chunkCells)*next.chunkN+Math.floor(k/next.chunkCells));
+  }}
+  const nextWater=region.resolvedWater??null;
+  if(nextWater&&(!nextWater.levels||nextWater.levels.length!==N*N||nextWater.epoch!==region.epoch||nextWater.spacing!==s))throw Error('resolved water/meso source identity');
+  if(!!nextWater!==!!resolved){for(const k of next.chunks.keys())dirty.add(k);}
+  else if(nextWater&&resolved){for(let i=0;i<N*N;i++)if(nextWater.levels[i]!==resolved.levels[i]||nextWater.volumes[i]!==resolved.volumes[i]||nextWater.ocean[i]!==resolved.ocean[i]){
+   const x=i%N,z=Math.floor(i/N);for(let j=Math.max(0,z-1);j<=Math.min(N-1,z+1);j++)for(let k=Math.max(0,x-1);k<=Math.min(N-1,x+1);k++)dirty.add(Math.floor(j/next.chunkCells)*next.chunkN+Math.floor(k/next.chunkCells));
+  }}
+  resolved=nextWater;
+  const initial=surface===null;if(initial)for(const k of next.chunks.keys())dirty.add(k);
+  surface=next;frame=f;
+  let replaced=0,retained=0,vertexCount=0,triCount=0,maxError=0;
+  const height=(x,z)=>surface.sample(clamp(x,-h,h),clamp(z,-h,h));
+  const cellAt=(x,z)=>Math.min(N-1,Math.max(0,Math.floor((z+h)/s)))*N+Math.min(N-1,Math.max(0,Math.floor((x+h)/s)));
+  const wet=(x,z,y)=>{if(resolved){const k=cellAt(x,z),w=resolved.levels[k];return {depth:resolved.ocean[k]||resolved.volumes[k]>0?Math.max(0,w-y):0,datum:w};}const d=field(sourceDepth,x,z,f),w=field(datum,x,z,f);return {depth:d>0?Math.max(0,Math.min(d,w-y)):0,datum:w};};
+  function waterTri(a,b,c,out){
+   const poly=[a,b,c],p=[];
+   for(let k=0;k<3;k++){const A=poly[k],B=poly[(k+1)%3],inside=A.w.depth>.12,next=B.w.depth>.12;
+    if(inside)p.push([A.x,A.w.datum+.015,A.z]);
+    if(inside!==next){const t=(.12-A.w.depth)/(B.w.depth-A.w.depth);p.push([A.x+t*(B.x-A.x),A.w.datum+t*(B.w.datum-A.w.datum)+.015,A.z+t*(B.z-A.z)]);}
+   }
+   for(let k=1;k<p.length-1;k++)out.push(...p[0],...p[k],...p[k+1]);
+  }
+  for(const [id,cellIds] of next.chunks){
+   let entry=chunks.get(id);
+   if(entry&&!dirty.has(id)){retained++;vertexCount+=entry.g.geometry.attributes.position.count;triCount+=entry.g.geometry.index.count/3;continue;}
+   const pts=[],pos=[],norm=[],colors=[],palette=[],env=[],indices=[],water=[],lookup=new Map();let waterArea=0,finiteWaterVolume=0,maxDatumError=0;
+   const vertex=p=>{const key=p.x+','+p.z;if(lookup.has(key))return lookup.get(key);const idx=pts.length;
+    const y=p.y,x=p.x,z=p.z,w=wet(x,z,y),dx=height(x+.125,z)-height(x-.125,z),dz=height(x,z+.125)-height(x,z-.125),v=new T.Vector3(-dx,.25,-dz).normalize();
+    const slope=Math.hypot(height(x+1,z)-height(x-1,z),height(x,z+1)-height(x,z-1))/2,a=vertexStyle({x,y,z,wet:w.depth,slope,size:n,spacing:s,half:h});
+    pts.push({x,y,z,w});pos.push(x,y,z);norm.push(v.x,v.y,v.z);colors.push(...a.color);palette.push(...a.palette);env.push(...a.env);lookup.set(key,idx);return idx;};
+   for(const k of cellIds){const m=next.cells[k],ids=m.verts.map(vertex);for(let i=0;i<m.indices.length;i+=3){const a=ids[m.indices[i]],b=ids[m.indices[i+1]],c=ids[m.indices[i+2]];indices.push(a,b,c);if(resolved){if(resolved.ocean[k]||resolved.volumes[k]>0){const L=resolved.levels[k],clip=clipFlatWaterTriangle(pts[a],pts[b],pts[c],L);for(const w of clip.positions)water.push(w);waterArea+=clip.area;if(!resolved.ocean[k])finiteWaterVolume+=clip.volume;maxDatumError=Math.max(maxDatumError,Math.abs(Math.fround(L)-L));}}else waterTri(pts[a],pts[b],pts[c],water);}}
+   const g=new T.BufferGeometry();for(const [name,v] of [['position',pos],['normal',norm],['color',colors],['terrainPalette',palette],['terrainEnv',env]])g.setAttribute(name,new T.Float32BufferAttribute(v,3));g.setIndex(indices);g.computeBoundingBox();g.computeBoundingSphere();
+   const wg=new T.BufferGeometry();wg.setAttribute('position',new T.Float32BufferAttribute(water,3));wg.computeVertexNormals();if(water.length){wg.computeBoundingBox();wg.computeBoundingSphere();}
+   if(!entry){const ground=new T.Mesh(g,groundMaterial()),w=new T.Mesh(wg,waterMaterial);ground.userData.projectionRole='heightfield-receiver';ground.name='meso-ground:'+id;w.name='meso-water:'+id;parent.add(ground,w);entry={g:ground,w};chunks.set(id,entry);}
+   else{entry.g.geometry.dispose();entry.w.geometry.dispose();entry.g.geometry=g;entry.w.geometry=wg;entry.g.material=groundMaterial();replaced++;}
+   entry.waterProof={area:waterArea,finiteVolume:finiteWaterVolume,maxDatumError};entry.w.visible=water.length>0;vertexCount+=g.attributes.position.count;triCount+=indices.length/3;
+  }
+  // Match actual projected Float32 buffer to the native piecewise-triangle query.
+  for(const entry of chunks.values()){const a=entry.g.geometry.attributes.position;for(let i=0;i<a.count;i++)maxError=Math.max(maxError,Math.abs(a.getY(i)-height(a.getX(i),a.getZ(i))));}
+  const witnesses=[];for(let z=-240;z<=240;z+=16)for(let x=-240;x<=240;x+=16)if(Math.abs(x)<=h&&Math.abs(z)<=h)witnesses.push(Math.round(height(x+.125,z+.125)*1e6));
+  const report={...next.report,initial,actualVertices:vertexCount,actualTriangles:triCount,dirtyProjectionChunks:dirty.size,retainedChunks:retained,replacedChunks:replaced,rootPreserved:parent.parent===root,maxVertexErrorM:maxError,witnesses,waterProjection:resolved?'native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation':'legacy coarse source datum projected over resolved land; no duplicate hydraulic stock',resolvedWater:resolved?{area:[...chunks.values()].reduce((a,c)=>a+c.waterProof.area,0),finiteVolume:[...chunks.values()].reduce((a,c)=>a+c.waterProof.finiteVolume,0),nativeArea:resolved.wetArea.reduce((a,b)=>a+b,0),nativeStorage:resolved.storage,maxDatumError:Math.max(...[...chunks.values()].map(c=>c.waterProof.maxDatumError))}:null};
+  return {report,surface:next,elevation:height,waterDepth:(x,z)=>Math.abs(x)>h||Math.abs(z)>h?0:wet(x,z,height(x,z)).depth};
+ }
+ return {update,root:parent};
+}
