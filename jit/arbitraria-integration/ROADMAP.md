@@ -6,7 +6,9 @@
 
 [World-first UI](WORLD-FIRST-HUD.md) — reusable HUD01 shell and mobile acceptance, not a simulation lane.
 
-[Managed animals and fisheries](HERDING.md) — BIO04C1A–B qualified ([relation](MANAGED-ANIMAL-CONTRACT.md), [care](MANAGED-CARE-CONTRACT.md)); C1C selected; conditional BIO04C2 before BIO05/CIV01.
+[Managed animals and fisheries](HERDING.md) — BIO04C1A–C qualified ([relation](MANAGED-ANIMAL-CONTRACT.md), [care](MANAGED-CARE-CONTRACT.md), [civic pressure](CIVIC-PRESSURE-CONTRACT.md)). BIO04C2 parked pending HYD03+ and native aquatic life.
+
+[Regional ecological handoff](ECOLOGICAL-HANDOFF.md) — BIO05A selected, BIO05B actual candidate site/resupply, then CIV01.
 
 [Observation checkpoints and reusable causal anchors](OBSERVATION-CHECKPOINT.md): use an exact accepted prefix for affected-scope tests rather than replaying deep history for each build.
 
