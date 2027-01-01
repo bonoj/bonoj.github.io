@@ -1,0 +1,1270 @@
+{
+  "id": "BIO03A",
+  "source": "1ed39863ab75b0c7f0da006f6b9761989330bc02",
+  "priorMaster": "1f092cfc0ef63c823dae299ce511ae17948ef3d2",
+  "nativeSource": "8df97e33783d692b260142ad322db5ade4009fa9",
+  "nativeRun": 53128262523,
+  "greedySource": "fcff45efd6f3222f8d32dc081a73e19716e49367",
+  "greedyRun": 53128600548,
+  "browserSource": "8b6c1a5ef4e659adf3d5c08398d97c88d88f47f5",
+  "browserRun": 53128880598,
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/habitat-search-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e79a5ca60a43f209c96d27240bc64b436e152a2f"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/wildlife-v4.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "783bb823e0195706d307fbc3070605b32bc50edb"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v11.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24bdf7628a96956a1c4b5b279972a8cca7fbda1b"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-search-owner-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd903788d318c53a9c92dcc408029ce1448c6afa"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-search-worker-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d4e5d59282fbd05c5a6645485541daa1c217651"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-search-loader-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b73d7dce3ce993cd1533f2bf0a53feeb6708952"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v39-habitat.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84168d0d5d1d9b8ab8936d440a996ba531ea3c4c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-search-main-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf9c53b3723cd19ee8bb273a200c2bff9b28bbdd"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-search-entry-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e64b0b94399dbf35bee311db508d5cafc40adfab"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-habitat-search.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c42ad898b9eb5198e39595867f6c232e22cb10db"
+    },
+    {
+      "path": "jit/arbitraria-integration/bio03a-comparison-v1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7721b4ca538e62a710a7f8eb585547b1f681f4b"
+    }
+  ],
+  "comparison": [
+    {
+      "experiment": "rich-trophic",
+      "initialHeads": 18,
+      "finalHeads": 32,
+      "greedyHeads": 0,
+      "finalTrophic": 0,
+      "flow": {
+        "initialAdmissions": 18,
+        "births": 64,
+        "deaths": 50,
+        "intakeUnits": 18480156,
+        "maintenanceReturned": 17208156,
+        "bodyReturned": 0,
+        "bodyArchived": 600000,
+        "starvationDeaths": 42,
+        "predationDeaths": 8,
+        "reserveReturned": 0,
+        "moves": 451,
+        "distanceM": 3083.8839939133118,
+        "feedingEvents": 437,
+        "starvationEvents": 138
+      },
+      "trophicFlow": {
+        "initialAdmissions": 1,
+        "births": 2,
+        "deaths": 3,
+        "intakeUnits": 200094,
+        "fromNaturalUnits": 104094,
+        "fromPredationUnits": 96000,
+        "maintenanceReturned": 173094,
+        "bodyArchived": 27000,
+        "reserveReturned": 0,
+        "moves": 15,
+        "distanceM": 120.14981841916652,
+        "feedingEvents": 22,
+        "predationKills": 8,
+        "starvationEvents": 9,
+        "carcassesCreated": 53,
+        "archivedUnits": 627000,
+        "decayedUnits": 426156,
+        "consumedUnits": 200094
+      },
+      "greedyFlow": {
+        "initialAdmissions": 18,
+        "births": 43,
+        "deaths": 61,
+        "intakeUnits": 13462809,
+        "maintenanceReturned": 12730809,
+        "bodyReturned": 0,
+        "bodyArchived": 732000,
+        "starvationDeaths": 51,
+        "predationDeaths": 10,
+        "reserveReturned": 0,
+        "moves": 283,
+        "distanceM": 1626.001387623206,
+        "feedingEvents": 416,
+        "starvationEvents": 166
+      },
+      "cover": 281.6124659071035,
+      "greedyCover": 286.5921516890251,
+      "patchCover": 3.792806416,
+      "greedyPatchCover": 3.684727104,
+      "search": {
+        "intents": 59,
+        "continues": 91,
+        "arrivals": 29,
+        "blocked": 0,
+        "opportunities": 0,
+        "explore": 19,
+        "seek": 40,
+        "cohorts": [
+          {
+            "ordinal": 0,
+            "visited": 31,
+            "initialCell": 8529,
+            "cell": 8014,
+            "trackM": 388.5251355827638,
+            "days": 67
+          },
+          {
+            "ordinal": 1,
+            "visited": 52,
+            "initialCell": 8533,
+            "cell": 5222,
+            "trackM": 524.6520399176693,
+            "days": 101
+          },
+          {
+            "ordinal": 2,
+            "visited": 44,
+            "initialCell": 9037,
+            "cell": 8157,
+            "trackM": 472.7245320562612,
+            "days": 86
+          },
+          {
+            "ordinal": 3,
+            "visited": 49,
+            "initialCell": 9041,
+            "cell": 5476,
+            "trackM": 564.7113245927173,
+            "days": 98
+          },
+          {
+            "ordinal": 4,
+            "visited": 57,
+            "initialCell": 8404,
+            "cell": 5732,
+            "trackM": 584.6551092056842,
+            "days": 98
+          },
+          {
+            "ordinal": 5,
+            "visited": 52,
+            "initialCell": 9166,
+            "cell": 5607,
+            "trackM": 548.6158525582197,
+            "days": 96
+          }
+        ]
+      },
+      "patchUse": [
+        {
+          "ordinal": 0,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0
+          ],
+          "feedingPatches": [
+            0
+          ],
+          "actualDonorEntries": [
+            0
+          ]
+        },
+        {
+          "ordinal": 1,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3,
+            19
+          ],
+          "feedingPatches": [
+            0,
+            3
+          ],
+          "actualDonorEntries": [
+            0,
+            3
+          ]
+        },
+        {
+          "ordinal": 2,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0
+          ],
+          "feedingPatches": [
+            0
+          ],
+          "actualDonorEntries": [
+            0
+          ]
+        },
+        {
+          "ordinal": 3,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3
+          ],
+          "feedingPatches": [
+            0,
+            3
+          ],
+          "actualDonorEntries": [
+            0,
+            3
+          ]
+        },
+        {
+          "ordinal": 4,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3
+          ],
+          "feedingPatches": [
+            0,
+            3
+          ],
+          "actualDonorEntries": [
+            0,
+            3
+          ]
+        },
+        {
+          "ordinal": 5,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3
+          ],
+          "feedingPatches": [
+            0,
+            3
+          ],
+          "actualDonorEntries": [
+            0,
+            3
+          ]
+        }
+      ],
+      "firstJourney": {
+        "intent": {
+          "day": 132,
+          "cell": 9167,
+          "kind": "depart-intent",
+          "localUnits": 11432,
+          "need": 82500,
+          "id": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:0:journey:0",
+          "destination": 8788,
+          "path": [
+            9167,
+            9040,
+            8913,
+            8786,
+            8787,
+            8788
+          ],
+          "costM": 20.025237093686478,
+          "knownUnits": 253282,
+          "observedDay": 126,
+          "intentKind": "seek",
+          "cohort": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:0",
+          "ordinal": 0
+        },
+        "route": {
+          "id": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:situated:132:herbivore:0",
+          "scope": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek",
+          "actor": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:0",
+          "guild": "herbivore",
+          "ordinal": 0,
+          "day": 132,
+          "from": 9167,
+          "to": 8913,
+          "path": [
+            9167,
+            9040,
+            8913
+          ],
+          "points": [
+            [
+              -160,
+              -4.738889,
+              36
+            ],
+            [
+              -160,
+              -4.578164,
+              32
+            ],
+            [
+              -160,
+              -4.423891,
+              28
+            ]
+          ],
+          "plan": {
+            "id": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:wild:132:move:1155",
+            "scope": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek",
+            "day": 132,
+            "revision": 1286,
+            "operation": "relocate",
+            "entity": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:0",
+            "accounts": [
+              "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:account:cohort:0:body",
+              "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:account:cohort:0:reserve"
+            ],
+            "from": 9167,
+            "to": 8913,
+            "path": [
+              9167,
+              9040,
+              8913
+            ],
+            "distanceM": 8.006201677691402
+          },
+          "depart": 9504960,
+          "arrival": 9507548,
+          "workEnd": 9508748,
+          "duration": 2588,
+          "length": 8.006201677691402,
+          "legs": [
+            {
+              "start": 0,
+              "end": 1294,
+              "length": 4.003227763396057,
+              "heading": 3.141592653589793,
+              "a": [
+                -160,
+                -4.738889,
+                36
+              ],
+              "b": [
+                -160,
+                -4.578164,
+                32
+              ],
+              "metresBefore": 0
+            },
+            {
+              "start": 1294,
+              "end": 2588,
+              "length": 4.002973914295345,
+              "heading": 3.141592653589793,
+              "a": [
+                -160,
+                -4.578164,
+                32
+              ],
+              "b": [
+                -160,
+                -4.423891,
+                28
+              ],
+              "metresBefore": 4.003227763396057
+            }
+          ],
+          "priorHeading": 1.5707963267948966,
+          "finalHeading": 3.141592653589793
+        },
+        "at": 9506254,
+        "position": {
+          "entity": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:0",
+          "heads": 11,
+          "accountWorkface": 9167,
+          "at": 9506254,
+          "position": [
+            -160,
+            -4.578164,
+            32
+          ],
+          "heading": 3.141592653589793,
+          "metres": 4.003227763396057,
+          "speed": 0,
+          "weight": 0,
+          "segment": 1,
+          "progress": 0.5000158532791785,
+          "phase": "travel",
+          "routeId": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:situated:132:herbivore:0",
+          "cell": 9167,
+          "nativeCell": 9167,
+          "action": "travel",
+          "workProgress": 0,
+          "authority": "travel",
+          "route": {
+            "id": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:situated:132:herbivore:0",
+            "scope": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek",
+            "actor": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:0",
+            "guild": "herbivore",
+            "ordinal": 0,
+            "day": 132,
+            "from": 9167,
+            "to": 8913,
+            "path": [
+              9167,
+              9040,
+              8913
+            ],
+            "points": [
+              [
+                -160,
+                -4.738889,
+                36
+              ],
+              [
+                -160,
+                -4.578164,
+                32
+              ],
+              [
+                -160,
+                -4.423891,
+                28
+              ]
+            ],
+            "plan": {
+              "id": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:wild:132:move:1155",
+              "scope": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek",
+              "day": 132,
+              "revision": 1286,
+              "operation": "relocate",
+              "entity": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:0",
+              "accounts": [
+                "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:account:cohort:0:body",
+                "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:account:cohort:0:reserve"
+              ],
+              "from": 9167,
+              "to": 8913,
+              "path": [
+                9167,
+                9040,
+                8913
+              ],
+              "distanceM": 8.006201677691402
+            },
+            "depart": 9504960,
+            "arrival": 9507548,
+            "workEnd": 9508748,
+            "duration": 2588,
+            "length": 8.006201677691402,
+            "legs": [
+              {
+                "start": 0,
+                "end": 1294,
+                "length": 4.003227763396057,
+                "heading": 3.141592653589793,
+                "a": [
+                  -160,
+                  -4.738889,
+                  36
+                ],
+                "b": [
+                  -160,
+                  -4.578164,
+                  32
+                ],
+                "metresBefore": 0
+              },
+              {
+                "start": 1294,
+                "end": 2588,
+                "length": 4.002973914295345,
+                "heading": 3.141592653589793,
+                "a": [
+                  -160,
+                  -4.578164,
+                  32
+                ],
+                "b": [
+                  -160,
+                  -4.423891,
+                  28
+                ],
+                "metresBefore": 4.003227763396057
+              }
+            ],
+            "priorHeading": 1.5707963267948966,
+            "finalHeading": 3.141592653589793
+          }
+        },
+        "departIntake": 12657386,
+        "workIntake": 12697620,
+        "midDigest": "582da340274291acadae6715257d71a92379804cd132c72ba01c3b7ae6ef6e32",
+        "midFrameSHA": "9ececef16ad6298ad103993d8ed5fa30da72e580204776a8b27e0b9e3ef2e9a7",
+        "midMotionSHA": "5b6f8f8c617880d62b72ea024dbd4d6d14c3b61b3d670dcf117095118d07477e",
+        "midMotionStateSHA": "bf229215090a749cb88639e4fe6a3109d41727804a21446ef16f93f1c25b7ebf",
+        "checkpointSHA": "9774520284ede0fc0cc39ce3e8d6455180c4392742b0ba621367343681795ce6",
+        "exactTerminal": true
+      },
+      "daylight": {
+        "id": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:situated:132:herbivore:4",
+        "scope": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek",
+        "actor": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:4",
+        "guild": "herbivore",
+        "ordinal": 4,
+        "day": 132,
+        "from": 8784,
+        "to": 8912,
+        "path": [
+          8784,
+          8785,
+          8912
+        ],
+        "points": [
+          [
+            -168,
+            -4.761771,
+            24
+          ],
+          [
+            -164,
+            -4.52389,
+            24
+          ],
+          [
+            -164,
+            -4.673432,
+            28
+          ]
+        ],
+        "plan": {
+          "id": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:wild:132:move:1229",
+          "scope": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek",
+          "day": 132,
+          "revision": 1360,
+          "operation": "relocate",
+          "entity": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:cohort:4",
+          "accounts": [
+            "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:account:cohort:4:body",
+            "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:account:cohort:4:reserve"
+          ],
+          "from": 8784,
+          "to": 8912,
+          "path": [
+            8784,
+            8785,
+            8912
+          ],
+          "distanceM": 8.009861553298197
+        },
+        "depart": 9523200,
+        "arrival": 9525789,
+        "workEnd": 9526989,
+        "duration": 2589,
+        "length": 8.009861553298197,
+        "legs": [
+          {
+            "start": 0,
+            "end": 1295,
+            "length": 4.0070671781442595,
+            "heading": 1.5707963267948966,
+            "a": [
+              -168,
+              -4.761771,
+              24
+            ],
+            "b": [
+              -164,
+              -4.52389,
+              24
+            ],
+            "metresBefore": 0
+          },
+          {
+            "start": 1295,
+            "end": 2589,
+            "length": 4.002794375153938,
+            "heading": 0,
+            "a": [
+              -164,
+              -4.52389,
+              24
+            ],
+            "b": [
+              -164,
+              -4.673432,
+              28
+            ],
+            "metresBefore": 4.0070671781442595
+          }
+        ],
+        "priorHeading": -1.5707963267948966,
+        "finalHeading": 0
+      },
+      "terminalDigest": "c625252d807f633013aac8076634f3ba13ee658fdb20d41481d4146b0bdb2fe4",
+      "terminalFrameSHA": "30cbe7631597f46fcf00d4f3f446ef804fc3dd07372337263ae377913f937256"
+    },
+    {
+      "experiment": "depleted-trophic",
+      "initialHeads": 18,
+      "finalHeads": 42,
+      "greedyHeads": 0,
+      "finalTrophic": 0,
+      "flow": {
+        "initialAdmissions": 18,
+        "births": 60,
+        "deaths": 36,
+        "intakeUnits": 15595639,
+        "maintenanceReturned": 14296639,
+        "bodyReturned": 0,
+        "bodyArchived": 432000,
+        "starvationDeaths": 32,
+        "predationDeaths": 4,
+        "reserveReturned": 0,
+        "moves": 403,
+        "distanceM": 2723.2131937368135,
+        "feedingEvents": 389,
+        "starvationEvents": 108
+      },
+      "trophicFlow": {
+        "initialAdmissions": 1,
+        "births": 1,
+        "deaths": 2,
+        "intakeUnits": 112204,
+        "fromNaturalUnits": 64204,
+        "fromPredationUnits": 48000,
+        "maintenanceReturned": 94204,
+        "bodyArchived": 18000,
+        "reserveReturned": 0,
+        "moves": 11,
+        "distanceM": 80.08778186162029,
+        "feedingEvents": 14,
+        "predationKills": 4,
+        "starvationEvents": 6,
+        "carcassesCreated": 38,
+        "archivedUnits": 450000,
+        "decayedUnits": 337796,
+        "consumedUnits": 112204
+      },
+      "greedyFlow": {
+        "initialAdmissions": 18,
+        "births": 24,
+        "deaths": 42,
+        "intakeUnits": 6277885,
+        "maintenanceReturned": 5773885,
+        "bodyReturned": 0,
+        "bodyArchived": 504000,
+        "starvationDeaths": 34,
+        "predationDeaths": 8,
+        "reserveReturned": 0,
+        "moves": 170,
+        "distanceM": 1005.227965833439,
+        "feedingEvents": 265,
+        "starvationEvents": 113
+      },
+      "cover": 277.4308817027854,
+      "greedyCover": 286.7190815630138,
+      "patchCover": 3.970881887,
+      "greedyPatchCover": 3.845056323,
+      "search": {
+        "intents": 46,
+        "continues": 75,
+        "arrivals": 27,
+        "blocked": 0,
+        "opportunities": 1,
+        "explore": 18,
+        "seek": 28,
+        "cohorts": [
+          {
+            "ordinal": 0,
+            "visited": 55,
+            "initialCell": 8529,
+            "cell": 5097,
+            "trackM": 544.6344079693291,
+            "days": 96
+          },
+          {
+            "ordinal": 1,
+            "visited": 52,
+            "initialCell": 8533,
+            "cell": 5734,
+            "trackM": 564.696307649532,
+            "days": 98
+          },
+          {
+            "ordinal": 2,
+            "visited": 34,
+            "initialCell": 9037,
+            "cell": 5741,
+            "trackM": 312.3954846193531,
+            "days": 56
+          },
+          {
+            "ordinal": 3,
+            "visited": 24,
+            "initialCell": 9041,
+            "cell": 8275,
+            "trackM": 232.26431451718878,
+            "days": 42
+          },
+          {
+            "ordinal": 4,
+            "visited": 54,
+            "initialCell": 8404,
+            "cell": 5605,
+            "trackM": 524.5921610184353,
+            "days": 96
+          },
+          {
+            "ordinal": 5,
+            "visited": 56,
+            "initialCell": 9166,
+            "cell": 5480,
+            "trackM": 544.6305179629804,
+            "days": 97
+          }
+        ]
+      },
+      "patchUse": [
+        {
+          "ordinal": 0,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3
+          ],
+          "feedingPatches": [
+            0,
+            3
+          ],
+          "actualDonorEntries": [
+            0,
+            3
+          ]
+        },
+        {
+          "ordinal": 1,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3
+          ],
+          "feedingPatches": [
+            0,
+            3
+          ],
+          "actualDonorEntries": [
+            0,
+            3
+          ]
+        },
+        {
+          "ordinal": 2,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3,
+            19
+          ],
+          "feedingPatches": [
+            0
+          ],
+          "actualDonorEntries": [
+            0
+          ]
+        },
+        {
+          "ordinal": 3,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0
+          ],
+          "feedingPatches": [
+            0
+          ],
+          "actualDonorEntries": [
+            0
+          ]
+        },
+        {
+          "ordinal": 4,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3
+          ],
+          "feedingPatches": [
+            0,
+            3
+          ],
+          "actualDonorEntries": [
+            0,
+            3
+          ]
+        },
+        {
+          "ordinal": 5,
+          "initialPatch": 0,
+          "visitedPatches": [
+            0,
+            3,
+            19
+          ],
+          "feedingPatches": [
+            0,
+            3
+          ],
+          "actualDonorEntries": [
+            0,
+            3
+          ]
+        }
+      ],
+      "firstJourney": {
+        "intent": {
+          "day": 114,
+          "cell": 9168,
+          "kind": "depart-intent",
+          "localUnits": 6774,
+          "need": 52500,
+          "id": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:0:journey:0",
+          "destination": 8533,
+          "path": [
+            9168,
+            9041,
+            8914,
+            8787,
+            8660,
+            8533
+          ],
+          "costM": 20.011234161372954,
+          "knownUnits": 140620,
+          "observedDay": 109,
+          "intentKind": "seek",
+          "cohort": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:0",
+          "ordinal": 0
+        },
+        "route": {
+          "id": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:situated:114:herbivore:0",
+          "scope": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek",
+          "actor": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:0",
+          "guild": "herbivore",
+          "ordinal": 0,
+          "day": 114,
+          "from": 9168,
+          "to": 8914,
+          "path": [
+            9168,
+            9041,
+            8914
+          ],
+          "points": [
+            [
+              -156,
+              -4.461961,
+              36
+            ],
+            [
+              -156,
+              -4.310798,
+              32
+            ],
+            [
+              -156,
+              -4.164927,
+              28
+            ]
+          ],
+          "plan": {
+            "id": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:wild:114:move:652",
+            "scope": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek",
+            "day": 114,
+            "revision": 1134,
+            "operation": "relocate",
+            "entity": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:0",
+            "accounts": [
+              "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:account:cohort:0:body",
+              "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:account:cohort:0:reserve"
+            ],
+            "from": 9168,
+            "to": 8914,
+            "path": [
+              9168,
+              9041,
+              8914
+            ],
+            "distanceM": 8.005514172360552
+          },
+          "depart": 8208960,
+          "arrival": 8211548,
+          "workEnd": 8212748,
+          "duration": 2588,
+          "length": 8.005514172360552,
+          "legs": [
+            {
+              "start": 0,
+              "end": 1294,
+              "length": 4.002855262505628,
+              "heading": 3.141592653589793,
+              "a": [
+                -156,
+                -4.461961,
+                36
+              ],
+              "b": [
+                -156,
+                -4.310798,
+                32
+              ],
+              "metresBefore": 0
+            },
+            {
+              "start": 1294,
+              "end": 2588,
+              "length": 4.002658909854924,
+              "heading": 3.141592653589793,
+              "a": [
+                -156,
+                -4.310798,
+                32
+              ],
+              "b": [
+                -156,
+                -4.164927,
+                28
+              ],
+              "metresBefore": 4.002855262505628
+            }
+          ],
+          "priorHeading": 1.5707963267948966,
+          "finalHeading": 3.141592653589793
+        },
+        "at": 8210254,
+        "position": {
+          "entity": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:0",
+          "heads": 7,
+          "accountWorkface": 9168,
+          "at": 8210254,
+          "position": [
+            -156,
+            -4.310798,
+            32
+          ],
+          "heading": 3.141592653589793,
+          "metres": 4.002855262505628,
+          "speed": 0,
+          "weight": 0,
+          "segment": 1,
+          "progress": 0.500012263587727,
+          "phase": "travel",
+          "routeId": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:situated:114:herbivore:0",
+          "cell": 9168,
+          "nativeCell": 9168,
+          "action": "travel",
+          "workProgress": 0,
+          "authority": "travel",
+          "route": {
+            "id": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:situated:114:herbivore:0",
+            "scope": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek",
+            "actor": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:0",
+            "guild": "herbivore",
+            "ordinal": 0,
+            "day": 114,
+            "from": 9168,
+            "to": 8914,
+            "path": [
+              9168,
+              9041,
+              8914
+            ],
+            "points": [
+              [
+                -156,
+                -4.461961,
+                36
+              ],
+              [
+                -156,
+                -4.310798,
+                32
+              ],
+              [
+                -156,
+                -4.164927,
+                28
+              ]
+            ],
+            "plan": {
+              "id": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:wild:114:move:652",
+              "scope": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek",
+              "day": 114,
+              "revision": 1134,
+              "operation": "relocate",
+              "entity": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:0",
+              "accounts": [
+                "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:account:cohort:0:body",
+                "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:account:cohort:0:reserve"
+              ],
+              "from": 9168,
+              "to": 8914,
+              "path": [
+                9168,
+                9041,
+                8914
+              ],
+              "distanceM": 8.005514172360552
+            },
+            "depart": 8208960,
+            "arrival": 8211548,
+            "workEnd": 8212748,
+            "duration": 2588,
+            "length": 8.005514172360552,
+            "legs": [
+              {
+                "start": 0,
+                "end": 1294,
+                "length": 4.002855262505628,
+                "heading": 3.141592653589793,
+                "a": [
+                  -156,
+                  -4.461961,
+                  36
+                ],
+                "b": [
+                  -156,
+                  -4.310798,
+                  32
+                ],
+                "metresBefore": 0
+              },
+              {
+                "start": 1294,
+                "end": 2588,
+                "length": 4.002658909854924,
+                "heading": 3.141592653589793,
+                "a": [
+                  -156,
+                  -4.310798,
+                  32
+                ],
+                "b": [
+                  -156,
+                  -4.164927,
+                  28
+                ],
+                "metresBefore": 4.002855262505628
+              }
+            ],
+            "priorHeading": 1.5707963267948966,
+            "finalHeading": 3.141592653589793
+          }
+        },
+        "departIntake": 5524049,
+        "workIntake": 5527793,
+        "midDigest": "40c719af467dcdba12f30c7003a6f03c1fd88d016a9bf28124baf2452c560a7b",
+        "midFrameSHA": "e7b1af2fd3efdb1f597b49378c1a503a2f64ec374e37018affe496511dca0ce8",
+        "midMotionSHA": "6b959fac75883633cc5dda380314bd3d17104e7be30064112d42e4007f00462f",
+        "midMotionStateSHA": "5a4d34ad0d7c321ae223707f07ccb331a56d472581a3c1f9b2e391de6dd32648",
+        "checkpointSHA": "6ffb5e6d3aad755205cc4606610f735b6b1a4c766a0c18c67fd983e6c397fbae",
+        "exactTerminal": true
+      },
+      "daylight": {
+        "id": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:situated:114:herbivore:4",
+        "scope": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek",
+        "actor": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:4",
+        "guild": "herbivore",
+        "ordinal": 4,
+        "day": 114,
+        "from": 8912,
+        "to": 8658,
+        "path": [
+          8912,
+          8785,
+          8658
+        ],
+        "points": [
+          [
+            -164,
+            -4.673432,
+            28
+          ],
+          [
+            -164,
+            -4.52389,
+            24
+          ],
+          [
+            -164,
+            -4.388916,
+            20
+          ]
+        ],
+        "plan": {
+          "id": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:wild:114:move:712",
+          "scope": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek",
+          "day": 114,
+          "revision": 1194,
+          "operation": "relocate",
+          "entity": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:cohort:4",
+          "accounts": [
+            "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:account:cohort:4:body",
+            "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:account:cohort:4:reserve"
+          ],
+          "from": 8912,
+          "to": 8658,
+          "path": [
+            8912,
+            8785,
+            8658
+          ],
+          "distanceM": 8.005070974875151
+        },
+        "depart": 8227200,
+        "arrival": 8229788,
+        "workEnd": 8230988,
+        "duration": 2588,
+        "length": 8.005070974875151,
+        "legs": [
+          {
+            "start": 0,
+            "end": 1294,
+            "length": 4.002794375153938,
+            "heading": 3.141592653589793,
+            "a": [
+              -164,
+              -4.673432,
+              28
+            ],
+            "b": [
+              -164,
+              -4.52389,
+              24
+            ],
+            "metresBefore": 0
+          },
+          {
+            "start": 1294,
+            "end": 2588,
+            "length": 4.002276599721213,
+            "heading": 3.141592653589793,
+            "a": [
+              -164,
+              -4.52389,
+              24
+            ],
+            "b": [
+              -164,
+              -4.388916,
+              20
+            ],
+            "metresBefore": 4.002794375153938
+          }
+        ],
+        "priorHeading": 3.141592653589793,
+        "finalHeading": 3.141592653589793
+      },
+      "terminalDigest": "0b90707836095c931a889564e4eefff0b93944c03e74ed692d6de674d0329a93",
+      "terminalFrameSHA": "025422738d7e4fa6bd2b4953056bfe7df864afd93120aeb02c22051ba5d7ae9c"
+    }
+  ],
+  "browser": {
+    "results": [
+      {
+        "experiment": "rich-trophic",
+        "final": 32,
+        "day": 180,
+        "environmentDigest": "c625252d807f633013aac8076634f3ba13ee658fdb20d41481d4146b0bdb2fe4",
+        "frameSHA": "30cbe7631597f46fcf00d4f3f446ef804fc3dd07372337263ae377913f937256",
+        "journey": "living:body-one:basin:dt005a:bio03a:rich-trophic:seek:situated:132:herbivore:0",
+        "midpointExact": true,
+        "arrivalCustody": true,
+        "daylightTick": 9523200,
+        "geometryRetained": true,
+        "maxRootError": 0.000006713867179541921,
+        "compare": true
+      },
+      {
+        "experiment": "depleted-trophic",
+        "final": 42,
+        "day": 180,
+        "environmentDigest": "0b90707836095c931a889564e4eefff0b93944c03e74ed692d6de674d0329a93",
+        "frameSHA": "025422738d7e4fa6bd2b4953056bfe7df864afd93120aeb02c22051ba5d7ae9c",
+        "journey": "living:body-one:basin:dt005a:bio03a:depleted-trophic:seek:situated:114:herbivore:0",
+        "midpointExact": true,
+        "arrivalCustody": true,
+        "daylightTick": 8227200,
+        "geometryRetained": true,
+        "maxRootError": 0.0000018310546749944479,
+        "compare": true
+      }
+    ],
+    "boots": [
+      {
+        "experiment": "rich-trophic",
+        "ms": 6039
+      },
+      {
+        "experiment": "depleted-trophic",
+        "ms": 5779
+      }
+    ],
+    "closure": [],
+    "attempt": 0
+  },
+  "restoredLegacy": [
+    {
+      "path": "jit/arbitraria-integration/present-habitat-owner-v1.mjs",
+      "sha": "0dd57dd2b79ae80549bc8b40d9bb4fafee92f66c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-worker-v1.mjs",
+      "sha": "ce3b508e8c3f96434b56fe6ef7259f560f85ebf0"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-loader-v1.mjs",
+      "sha": "78c53543d3cb0a5f69f9f184333eedddd359635c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-main-v1.mjs",
+      "sha": "3ee1d87dae572888546b11c3ad48304fddfaba7d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-entry-v1.mjs",
+      "sha": "d112b1e6a0ad8fdd5c4be6e1ae3ac4c652e49db4"
+    }
+  ],
+  "qualification": "Bounded within-region local perception, known observed stock and multi-day path intent; same paid native body/reserve movement and trophic ledger; no extra stock or cross-region migration. Both matched greedy histories physically exact; both native seek histories exact midjourney restore. Prior public release unchanged."
+}
