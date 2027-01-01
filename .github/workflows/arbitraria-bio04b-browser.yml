@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [carcass-funded-sealed]
+        case: [carcass-funded-open, carcass-funded-none]
     steps:
       - uses: actions/checkout@v4
         with:
