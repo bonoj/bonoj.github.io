@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [civic-none, civic-closed]
+        case: [civic-gather]
     steps:
       - uses: actions/checkout@v4
         with:
