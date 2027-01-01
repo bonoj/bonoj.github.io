@@ -19,24 +19,24 @@ export function sampledTerrain(d,x,z){
 const shape=f=>{
  if(f.kind==='uplift-fold'||f.kind==='rift')return f.tectonic?.schema===2?'analytic-component':'sampled-only';
  if(f.kind==='shear')return 'discrete-inverse-remap';
- if(f.naturalImpact||f.volcanic||f.kind==='redistribution'||f.kind==='paid-site-preparation')return 'discrete-ledger';
+ if(f.naturalImpact||f.volcanic||f.sediment||f.kind==='redistribution'||f.kind==='paid-site-preparation')return 'discrete-ledger';
  if(f.kind==='observation')return 'no-displacement';
  return 'sampled-only';
 };
 const clone=structuredClone;
 function describeFeature(e){
- const f=e.data,t=f.tectonic,n=f.naturalImpact,v=f.volcanic,representation=shape(f);
+ const f=e.data,t=f.tectonic,n=f.naturalImpact,v=f.volcanic,m=f.sediment,representation=shape(f);
  const support=[f.x,f.z,f.radius].every(finite)?{x:f.x,z:f.z,radiusM:n?.supportRadiusM??f.radius}:null;
  return {id:e.id,kind:f.kind,epoch:f.tick,model:f.model??'unversioned-record',representation,support,
-  source:t?{body:t.body,region:t.region,boundary:t.boundary.id,plates:[t.boundary.left,t.boundary.right],previous:t.previousFeature,operation:t.operation}:n?{body:n.body,region:n.region,naturalSource:n.sourceId,previous:n.previousFeature}:v?{body:v.body,region:v.region,vent:v.ventId,source:v.sourceId,previous:v.previousEruption}:null,
-  ledger:n?{cutQuanta:n.cutQuanta,fillQuanta:n.fillQuanta,netQuanta:n.netQuanta,volumeQuantumM3:n.volumePerQuantumM3,material:n.materialIdentity}:v?{depositQuanta:v.depositQuanta,sourceBefore:v.sourceBeforeQuanta,sourceAfter:v.sourceAfterQuanta,thermalDebit:v.thermalDebit,material:v.material}:null,
+  source:t?{body:t.body,region:t.region,boundary:t.boundary.id,plates:[t.boundary.left,t.boundary.right],previous:t.previousFeature,operation:t.operation}:n?{body:n.body,region:n.region,naturalSource:n.sourceId,previous:n.previousFeature}:v?{body:v.body,region:v.region,vent:v.ventId,source:v.sourceId,previous:v.previousEruption}:m?{region:m.region,waterStepId:m.waterStepId}:null,
+  ledger:n?{cutQuanta:n.cutQuanta,fillQuanta:n.fillQuanta,netQuanta:n.netQuanta,volumeQuantumM3:n.volumePerQuantumM3,material:n.materialIdentity}:v?{depositQuanta:v.depositQuanta,sourceBefore:v.sourceBeforeQuanta,sourceAfter:v.sourceAfterQuanta,thermalDebit:v.thermalDebit,material:v.material}:m?{cutQuanta:m.cutQuanta,fillQuanta:m.fillQuanta,netQuanta:m.netQuanta,volumeQuantumM3:m.volumeQuantumM3,grossMovedQuanta:m.grossMovedQuanta}:null,
   sharpness:representation==='analytic-component'?'known smooth bounded source response; not a declared discontinuity':representation==='no-displacement'?'no geometric response':'fine crest/scarp/edge shape not established from discrete history',
   currentForm:'historical feature; later geology may modify present shape'};
 }
 export function createFeatureSurvey(snapshot,regionId){
  const region=snapshot.entities[regionId];check(region?.owner==='geology'&&region.type==='region','survey region');
  const d=region.data,entities=Object.values(snapshot.entities).filter(e=>e.type==='feature'&&snapshot.links['feature:'+e.id]?.to===regionId).sort((a,b)=>a.data.tick-b.data.tick||a.id.localeCompare(b.id));
- const entries=entities.map(e=>({entity:e,descriptor:describeFeature(e),nodes:new Map((e.data.naturalImpact?.nodes??e.data.volcanic?.nodes??[]).map(([i,u])=>[i,u])),horizontal:new Map((e.data.response?.horizontalDisplacement??[]).map(([i,x,z])=>[i,[x,z]]))}));
+ const entries=entities.map(e=>({entity:e,descriptor:describeFeature(e),nodes:new Map((e.data.naturalImpact?.nodes??e.data.volcanic?.nodes??e.data.sediment?.nodes??[]).map(([i,u])=>[i,u])),horizontal:new Map((e.data.response?.horizontalDisplacement??[]).map(([i,x,z])=>[i,[x,z]]))}));
  const last=snapshot.events.at(-1),revision={region:regionId,epoch:d.epoch,event:last?.id??null,fingerprint:fingerprint({region:d,features:entities,sources:Object.values(snapshot.entities).filter(e=>e.type==='volcanic-source'&&e.data.region===regionId),links:snapshot.links})};
  // This is a diagnostic revision key; not a cryptographic identity proof.
  const key=JSON.stringify(revision),initial=snapshot.events[0]?.effects.find(e=>e.kind==='create'&&e.id===regionId)?.data;
