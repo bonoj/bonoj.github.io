@@ -1,0 +1,23 @@
+name: Arbitraria BIO03C2 canonical mobile regional ecology
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/bio03c2-native-request.json']
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [regional-open, regional-sealed, basin]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/bio03c2-native.mjs ${{ matrix.experiment }}
