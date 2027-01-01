@@ -398,7 +398,7 @@ export function applyOperationalFrame(receipt,water,{preservePlants=false}={}){
 let deepGround=null,mesoReport=null;
 export async function geologicalProjection(mode=null){
  if(!deepTime)throw Error('geological region input required');
- const next=mode===null?deepInput:geologicalRegion(mode);
+ const next=mode===null||mode===deepInput.mode?deepInput:geologicalRegion(mode);
  if(next.region!==deepInput.region||next.frame.size!==growth.frame.size||next.frame.spacing!==growth.frame.spacing)throw Error('region identity');
  if(!next.frame.cover.every((a,i)=>a.every((v,j)=>v===deepInput.frame.cover[i][j])))throw Error('geological cover change requires ecology admission');
  if(!mesoProjection){
