@@ -1,0 +1,19 @@
+name: Arbitraria native checkpoint
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/native-checkpoint-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [carcass-funded-open, carcass-funded-sealed]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --max-old-space-size=12288 jit/arbitraria-integration/tests/native-checkpoint-v1.mjs ${{ matrix.experiment }}
