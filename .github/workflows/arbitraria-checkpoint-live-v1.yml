@@ -1,0 +1,17 @@
+name: Arbitraria exact checkpoint live
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/native-checkpoint-live-request.json]
+jobs:
+  live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock three@0.160.0 three-mesh-bvh@0.8.3 playwright@1.51.1
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/native-checkpoint-browser-v1.mjs --live --direct --case=carcass-funded-open
