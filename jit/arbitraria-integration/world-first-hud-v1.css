@@ -1,0 +1,30 @@
+/* World-first shell. Canvas owns the viewport; UI is overlay-only. */
+body.world-first-hud {position:relative;display:block;isolation:isolate;height:100dvh;overflow:hidden}
+.world-first-hud #scene {position:absolute;inset:0;width:100%;height:100%;overflow:hidden;z-index:0}
+.world-first-hud #world {width:100%;height:100%;display:block;touch-action:none}
+.world-first-hud .top {position:absolute;inset:0 0 auto;z-index:2;padding:calc(5px + env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) 5px max(10px,env(safe-area-inset-left,0px));background:rgba(32,34,31,.87);border-bottom:1px solid #6d625177;pointer-events:none}
+.world-first-hud .top button {pointer-events:auto}
+.world-first-hud .title {align-items:center;min-width:0;gap:8px}
+.world-first-hud .title>div {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.world-first-hud #present-day {font-size:13px;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+.world-first-hud #tm-status {font-size:10px;line-height:1.2;margin-top:3px}
+.world-first-hud .hud-bottom {position:absolute;inset:auto 0 0;z-index:4;padding:4px max(8px,env(safe-area-inset-right,0px)) max(4px,env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));background:rgba(32,34,31,.87);border-top:1px solid #6d625177}
+.world-first-hud .hud-dock {display:flex;align-items:center;gap:6px;max-width:100%;min-width:0}
+.world-first-hud .hud-dock button,.world-first-hud .hud-dock select {min-height:40px;flex:none;padding:6px 10px;font-size:13px}
+.world-first-hud .hud-dock .hud-gesture {flex:1;min-width:0;color:#c5bba7;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.world-first-hud [data-hud-toggle] {margin-left:auto}
+.world-first-hud [data-hud-toggle][aria-expanded=true] {border-color:#e4b879;color:#e4b879}
+.world-first-hud .hud-menu {position:absolute;bottom:calc(100% + 5px);right:max(8px,env(safe-area-inset-right,0px));left:auto;width:min(460px,calc(100% - 16px));max-height:min(64dvh,550px);overflow:auto;overscroll-behavior:contain;touch-action:pan-y;background:rgba(32,38,33,.98);border:1px solid #837965;border-radius:8px;padding:0 10px 10px;box-shadow:0 5px 30px #161a1899}
+.world-first-hud .hud-panel-title {position:sticky;top:0;z-index:1;background:#202621;display:flex;align-items:center;justify-content:space-between;padding:6px 0}
+.world-first-hud .hud-group {border-top:1px solid #6d625177;padding:8px 0}
+.world-first-hud .hud-group h2 {margin:0 0 6px;color:#c5bba7;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.world-first-hud .hud-actions {display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.world-first-hud .hud-actions button,.world-first-hud .hud-actions select {min-height:40px;max-width:100%;font-size:13px;touch-action:manipulation}
+.world-first-hud .hud-actions select {flex:1 1 100%;width:100%}
+.world-first-hud .hud-menu .hint {white-space:normal;flex-wrap:wrap;overflow-wrap:anywhere}
+.world-first-hud .hud-menu .hint span {min-width:0}
+.world-first-hud [data-hud-receipt] {position:absolute;z-index:5;bottom:58px;max-height:min(68dvh,560px);overscroll-behavior:contain;touch-action:pan-y}
+.world-first-hud [data-hud-receipt] header {position:sticky;top:-10px;padding:4px 0;background:#222923;z-index:1}
+.world-first-hud [hidden] {display:none!important}
+@media(max-width:600px){.world-first-hud .title small{display:none}.world-first-hud .hud-menu{width:auto;left:max(8px,env(safe-area-inset-left,0px))}.world-first-hud .hud-gesture{font-size:9px}}
+@media(max-height:400px){.world-first-hud .hud-menu{max-height:64dvh}.world-first-hud #tm-status{display:none}.world-first-hud .hud-dock button,.world-first-hud .hud-dock select{min-height:36px}}
