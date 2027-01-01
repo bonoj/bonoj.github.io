@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 33,
+  "sequence": 34,
   "milestone": "HYD01-water-grid-diagnosis",
   "status": "ready",
   "question": "Which physical, reconstruction and projection characteristics of the TS04A region produce the visible water chessboard?",
@@ -2318,7 +2318,12 @@
     "evidence": "CHRONICLE.md",
     "terrainScales": "TERRAIN-SCALES.md",
     "hydrology": "HYDROLOGY.md",
-    "hydrologyFrontier": "HYDROLOGY-FRONTIER.json"
+    "hydrologyFrontier": "HYDROLOGY-FRONTIER.json",
+    "physicalAccounting": "PHYSICAL-ACCOUNTING.md",
+    "physicalAccountingFrontier": "PHYSICAL-ACCOUNTING-FRONTIER.json",
+    "visualMeteorology": "METEOROLOGY.md",
+    "visualMeteorologyFrontier": "METEOROLOGY-FRONTIER.json",
+    "meteorologyDonors": "METEOROLOGY-DONORS.json"
   },
   "activePlan": "HYDROLOGY.md",
   "planSelectedAt": "2027-01-01T02:54:24.664Z",
@@ -4269,6 +4274,20 @@
       "milestone": "HYD01-water-grid-diagnosis",
       "status": "ready-selected",
       "at": "2027-01-01T04:54:27.863Z"
+    },
+    "physical-accounting": {
+      "plan": "PHYSICAL-ACCOUNTING.md",
+      "frontier": "PHYSICAL-ACCOUNTING-FRONTIER.json",
+      "milestone": "PA01-authority-units-donor-audit",
+      "status": "ready-independent",
+      "at": "2027-01-01T05:07:12.541Z"
+    },
+    "visual-meteorology": {
+      "plan": "METEOROLOGY.md",
+      "frontier": "METEOROLOGY-FRONTIER.json",
+      "milestone": "VM01-source-baseline-weather-contract",
+      "status": "ready-independent",
+      "at": "2027-01-01T05:07:12.541Z"
     }
   },
   "parkedGeologyFrontier": {
@@ -4293,5 +4312,25 @@
     "message": "Sentinel_a2301db07afc819188f66a30adf5d03f",
     "priorNative": "TS04A-water-and-erosion-on-authoritative-meso",
     "geologyCursor": "DT004B-material-stratigraphic-exposure"
+  },
+  "weatherLanePlanning": {
+    "at": "2027-01-01T05:07:12.541Z",
+    "planningOnly": true,
+    "scales": [
+      "micro",
+      "meso",
+      "macro",
+      "synoptic",
+      "global"
+    ],
+    "physicalAccounting": "PHYSICAL-ACCOUNTING.md",
+    "physicalAccountingFrontier": "PHYSICAL-ACCOUNTING-FRONTIER.json",
+    "visualMeteorology": "METEOROLOGY.md",
+    "visualMeteorologyFrontier": "METEOROLOGY-FRONTIER.json",
+    "sourceRegister": "METEOROLOGY-DONORS.json",
+    "selectedLaneUnchanged": "hydrology",
+    "lastActualUnchanged": "TS04A-water-and-erosion-on-authoritative-meso",
+    "publicationUnchanged": "9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+    "dispatchPolicy": "one substantial selected increment; independent only during genuine external waits or explicit pivot; serialize shared physical interfaces and host/public relay"
   }
 }

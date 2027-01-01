@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "sequence": 0,
+  "status": "ready-independent",
+  "selected": false,
+  "plannedAt": "2027-01-01T05:07:12.541Z",
+  "predecessorActual": {
+    "id": "TS04A-water-and-erosion-on-authoritative-meso",
+    "source": "7afad53f7e58d3f7348be249d0de21ae08e3f77f",
+    "evidence": "evidence/TS04A-resolved-water-and-conserved-sediment.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624"
+  },
+  "sourceRegister": "METEOROLOGY-DONORS.json",
+  "scales": [
+    "micro",
+    "meso",
+    "macro",
+    "synoptic",
+    "global"
+  ],
+  "lastActual": null,
+  "privateCompute": false,
+  "privateWrites": false,
+  "canonicalAdoption": false,
+  "track": "physical-accounting",
+  "plan": "PHYSICAL-ACCOUNTING.md",
+  "milestone": "PA01-authority-units-donor-audit",
+  "question": "What stores and actual transports are finite or merely visual/proxy, and how can we define one typed conserved authority across phase changes and the five weather scales?",
+  "next": "Execute PA01 in PHYSICAL-ACCOUNTING.md. Recover exact actual TS04A rain/evaporation and sediment receipts, legacy warm season/ecology/water and typed material custody, Betwixt functional terrain T3/T4/G1/G2 and Beyond material/geology, Crucible transport, time kernel. Quantify present finite stock/phase and boundary semantics, compare Betwixt source and deposit kernel integrals/parcel progress without assuming conservation; audit five-scale control volumes, physical units/calibration and density/energy unknowns. Persist actual source pins, ownership and typed accounting contract, reference fixtures and preregistered metrics; don't modify runtime or solve HYD01 again. Next PA02 transactional adapter and conservative nesting; public branch targeted tests/readback, no deployment if diagnostic-only.",
+  "milestones": {
+    "PA01": "ready",
+    "PA02": "planned",
+    "PA03": "planned-after-PA02",
+    "PA04": "planned-after-PA03",
+    "PA05": "planned-after-PA04-and-HYD-interface",
+    "PA06": "planned-atlas-boundaries",
+    "PA07": "planned-global-atlas-gated",
+    "PA08": "planned-DT004B-material-gated",
+    "PA09": "planned-integrated-handoff"
+  },
+  "dependencies": {
+    "hydrology": "surface water authority; serialize shared API",
+    "geology": "finite material/stratigraphic exposure for PA08",
+    "meteorology": "read-only projection of PA receipts",
+    "time": "one T, declared domain cadence"
+  },
+  "exit": "Finite multi-phase water-cycle and real exchanges, conserved nested material and boundary ledgers, actual settlement consequences; later global and exotic species scope explicitly gated."
+}

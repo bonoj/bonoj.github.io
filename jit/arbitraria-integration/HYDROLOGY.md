@@ -202,3 +202,8 @@ This lane can be operated independently of main geological material/stratigraphy
 - The intent is **coherent, legible reservoirs and waterways emerging from conserved native processes, and then rich optical presentation**. Not globally perfect fluid dynamics before building the rest of the world.
 
 **Current frontier:** HYD01 ready. TS04A remains the last measured actual implementation and rejected current visual surface is retained as diagnostic baseline. DT004B remains independently ready; no new private compute or writes; no new runtime, deployment or physical result is claimed by this planning decision.
+
+
+### Parallel atmospheric and material exchange lanes
+
+[Physical accounting](PHYSICAL-ACCOUNTING.md) · [Visual meteorology](METEOROLOGY.md) are independently resumable, with micro/meso/macro/synoptic/global scales. HYD remains the surface-water authority; PA owns finite atmospheric phase, provenance and exchange. TS04A's prescribed rain and evap are external forcing in legacy mode, not a closed water cycle. When coupled, a single accepted atmospheric precipitation debit becomes HYD/soil/snow/qualified interception credit; evaporation debit from surface becomes atmospheric credit. Explicit boundary and area mapping, no double stock or duplicate rain; archive original forcing controls. HYD01–05 priority unchanged, then PA05 and VM05/06 consume qualified HYD interfaces; visible rain particles do not deposit stock. Serialize shared source and scoped publication. No new runtime change by this addition.

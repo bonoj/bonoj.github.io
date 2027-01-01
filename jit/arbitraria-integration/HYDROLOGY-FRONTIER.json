@@ -51,5 +51,20 @@
   "at": "2027-01-01T04:54:27.863Z",
   "privateCompute": false,
   "privateWrites": false,
-  "canonicalAdoption": false
+  "canonicalAdoption": false,
+  "parallelWeather": {
+    "physicalAccounting": {
+      "plan": "PHYSICAL-ACCOUNTING.md",
+      "frontier": "PHYSICAL-ACCOUNTING-FRONTIER.json",
+      "milestone": "PA01-authority-units-donor-audit",
+      "status": "ready-independent"
+    },
+    "visualMeteorology": {
+      "plan": "METEOROLOGY.md",
+      "frontier": "METEOROLOGY-FRONTIER.json",
+      "milestone": "VM01-source-baseline-weather-contract",
+      "status": "ready-independent"
+    },
+    "policy": "HYD remains selected; one surface water owner; couple single accepted phase/flux transfer only after relevant qualifications."
+  }
 }

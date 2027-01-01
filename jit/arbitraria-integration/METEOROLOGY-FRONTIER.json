@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "sequence": 0,
+  "status": "ready-independent",
+  "selected": false,
+  "plannedAt": "2027-01-01T05:07:12.541Z",
+  "predecessorActual": {
+    "id": "TS04A-water-and-erosion-on-authoritative-meso",
+    "source": "7afad53f7e58d3f7348be249d0de21ae08e3f77f",
+    "evidence": "evidence/TS04A-resolved-water-and-conserved-sediment.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624"
+  },
+  "sourceRegister": "METEOROLOGY-DONORS.json",
+  "scales": [
+    "micro",
+    "meso",
+    "macro",
+    "synoptic",
+    "global"
+  ],
+  "lastActual": null,
+  "privateCompute": false,
+  "privateWrites": false,
+  "canonicalAdoption": false,
+  "track": "visual-meteorology",
+  "plan": "METEOROLOGY.md",
+  "milestone": "VM01-source-baseline-weather-contract",
+  "question": "Where do existing visual meteorology effects depart from fixed world-space, actual time, density/phase and depth, and which baseline can be retained?",
+  "next": "Execute VM01 in METEOROLOGY.md. Recover actual Stratum weather-lab and current integrated host v23 weather functions, visual atmosphere and solar-volume passes, Betwixt density and particle transfer, native T clock. Reproduce matched actual-region and living-world clear/mist/cloud/rain/snow views with fixed T and moved camera, isolate target anchoring, separate weather clock, depth and optical double counting; quantify actual frame/pass metrics as possible. Persist exact source pins, optical sample contract and locked comparative visual cases; no arbitrary patches or detached deployment. Next VM02 read-only world-anchored snapshot adapter; true fields depend on PA03/04, surface on PA05/HYD05, parent scales on PA06/07. Shadows default off.",
+  "milestones": {
+    "VM01": "ready",
+    "VM02": "planned-PA02-contract",
+    "VM03": "planned-PA03-fields",
+    "VM04": "planned-PA04-fields",
+    "VM05": "planned-PA04/05-and-HYD05",
+    "VM06": "planned-PA05-HYD05",
+    "VM07": "planned-PA06/07",
+    "VM08": "planned-PA08",
+    "VM09": "planned-PA09",
+    "VM10": "conditional-RV"
+  },
+  "dependencies": {
+    "physicalAccounting": "immutable accepted atmosphere/precipitation, no independent weather state",
+    "hydrology": "water surface receiving/optical authority",
+    "visualRevisit": "later optical/lighting pipeline only",
+    "time": "same T and pause; projection-only"
+  },
+  "exit": "Continuous, legible world-grounded weather across supported scales, coupled to actual physical state, selectable original baseline, no render-generated physical consequences."
+}

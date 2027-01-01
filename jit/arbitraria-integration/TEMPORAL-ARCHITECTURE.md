@@ -60,3 +60,8 @@ The inhabited region has one active T, but distinct **epochs / temporal aperture
 - Acceptance at multiple scales: close hands/shaft/feet, site work and route/blockage, neighborhood and regional settlement, day and season transitions, optional deep-time handoff. Clear visual motion and ongoing purposeful work even with camera still. Use actual existing world and exact prior scene quality.
 
 First execution is L01A; do not attempt all domains at once, nor deliver a standalone scheduler demo. Keep source immutable except the new opt-in temporal continuation; correct problems in the actual native view. Detailed subsequent steps may evolve with evidence.
+
+
+## Weather hierarchy and phase accounting (2027-01-01 UTC)
+
+[Physical accounting](PHYSICAL-ACCOUNTING.md) and [visual meteorology](METEOROLOGY.md) use the same T and explicit calibration across **micro, meso, macro, synoptic, global**. Domain cadence and nested refinement differ; child stock replaces a finite spatial/phase share of a parent, restriction and prolongation preserve inventories and reconcile shared face flux integrated over common intervals. A parent forecast/constraint is not another owner. Atmospheric vapor/cloud/precipitation and surface exchange are transaction receipts with effective intervals; legacy prescribed rain/evap remain explicit external controls. View LOD observes state without altering cadence, material, coverage or causal history. Weather preview wall-clock baseline retained only as comparator; opted-in physical weather sampled at T, camera movement and pause/resume have no stock effect. Render passes can sample continuously between supported committed intervals, never mint rainfall. No new runtime change.

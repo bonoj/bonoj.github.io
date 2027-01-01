@@ -46,3 +46,8 @@ Combine only qualified output, material, volume and water paths in the same livi
 ## Deferred decisions
 
 Renderer upgrade/WebGPU, temporal anti-aliasing, physically calibrated light transport, fully dynamic GI, deep-time terrain shadows and material weathering remain research questions, not requirements to finish this plan. Start with the richest readily testable gain. If a different sequence proves better (e.g. water/volumetrics share an HDR target seam), update the plan with actual evidence. Current selected hydrology lane is HYD01; independent geology cursor DT004B remains ready. Return to the remaining visual work only when naturally selected.
+
+
+## Weather lane interface (2027-01-01 UTC)
+
+[Visual meteorology](METEOROLOGY.md) is independently planned and [physical accounting](PHYSICAL-ACCOUNTING.md) supplies atmospheric/material state. Preserve ink and default shadows off. The meteorology track will qualify common world-space optical inputs (clear air, condensed liquid/ice, dust/other admitted media), depth-clipped fog/cloud and precipitation before general optical refinement. Compatible with RV01/03 linear-light and volumetric/pass ordering; RV04 consumes actual HYD coherent free surface and qualified weather fields. No double extinction, no arbitrary camera-relative atmospheric motion, no material changes from rendering; actual weather and coverage at micro, meso, macro, synoptic and global scales. Global optical scattering conditional on physical atlas, no premature general pipeline redesign. Both ready independently; RV stays parked.
