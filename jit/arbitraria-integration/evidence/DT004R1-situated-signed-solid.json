@@ -1,0 +1,3074 @@
+{
+  "id": "DT004R1-situated-signed-solid",
+  "status": "complete",
+  "at": "2027-01-01T06:33:15.695Z",
+  "source": "a8d144c49cd2c2af16e7e85fc1e951618bd494a5",
+  "nativeSource": "0d8b8779829ca1250e0f507f20276ea617321cb6",
+  "nativeRun": 53100098312,
+  "browserRun": 53100793144,
+  "initialBrowserRun": 53100479448,
+  "observer": 53100990534,
+  "published": "abe6e0e05f711025b5bd77cc63effc6579ee9eb8",
+  "priorPublished": "dcbd1ec157049a4a000d2bc4b6d81f0c0497c480",
+  "verifiedFiles": 9,
+  "evidence": "evidence/DT004R1-situated-signed-solid.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-solid.html?case=solid-undercut&v=abe6e0e05f711025b5bd77cc63effc6579ee9eb8",
+  "summary": {
+    "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+    "coreExtentM": 24,
+    "latticeSpacingM": 0.5,
+    "readOnlyCollarM": 4,
+    "seamEdges": 564,
+    "preCanonicalMaxSeamM": 6.039613253960852e-14,
+    "initialVolumeM3": 10017.670647309507,
+    "parentVolumeResidualM3": 0.1927459761755017,
+    "removedCliffM3": 286.44808603859565,
+    "removedUndercutM3": 86.92746900404018,
+    "finalTriangles": 34920,
+    "verticalFaces": 1190,
+    "undersideFaces": 1006,
+    "intersectionsM": [
+      9.021781169062056,
+      12.979072043644997,
+      19.34121363
+    ],
+    "nativeDirtyEach": 6,
+    "totalChunks": 25,
+    "gpuChanged": {
+      "cliff": 6,
+      "undercut": 4,
+      "nativeDirtyEach": 6
+    },
+    "knownParentMaterialM3": 56000,
+    "warmDay": 87
+  },
+  "qualification": "Geometry-only bounded native positive tetra occupancy; exact collar and actual integrated projection; no extraction, material strength, navigation or hydro authority; original warm runtime retained.",
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/signed-solid-kernel-v1.mjs",
+      "sha": "824c78e6e0868a762fcfe38d54d26e652091e910"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-solid-patch-v1.mjs",
+      "sha": "d16ff4efe12ae855c4c0817be4f23818fe741ac6"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-solid-v1.mjs",
+      "sha": "1c14d8b48278ddbf0f1aefa9ca5728a6c351d25c"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-solid-worker-v1.mjs",
+      "sha": "468ce42f67d905f5de7b89f4b6e02f35b4dbfa3d"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-solid-loader-v1.mjs",
+      "sha": "d39321f1ad598926bf9a6a407489bcdd5d28c22a"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v26-solid.mjs",
+      "sha": "0d59b5a7006b7b6dc29573c09b52e634c0872d34"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-main-solid-v1.mjs",
+      "sha": "1f00b8614333ecf3da2fda5a2323f8bf3c49e839"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-solid.html",
+      "sha": "89ed5d443a7a5a7626c077f9682b2c5176cf1b75"
+    },
+    {
+      "path": "jit/arbitraria-integration/dt004r1-release.json",
+      "sha": "25609b3da252b88f36230918c625e203df9883fb"
+    }
+  ],
+  "nativeManifest": {
+    "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+    "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+    "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+    "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+    "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+    "native": {
+      "solid-collar": {
+        "packetSHA": "1a864c5c1b1483a49a6a6894351b55e6ae8af546e610b6a322e425da386bc942",
+        "fieldSHA": "db676588937725549c8cced808424a7b77886f8b16bfeab50451799b004058ec",
+        "geometrySHA": "f8edc6936ac98456365dda1330cddde2b91f676ef39e07611b53fa0d8a6d8e34",
+        "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+        "volumeM3": 10017.670647309507,
+        "removedM3": 0,
+        "seam": {
+          "rawMicroBoundaryEdges": 564,
+          "matchedSeamEdges": 564,
+          "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+          "rawParentHeightErrorM": 0,
+          "parentEdgeCount": 60,
+          "microEdgeCount": 564,
+          "parentSplitTriangles": 60,
+          "microSplitTriangles": 0,
+          "parentCellsSkipped": 36,
+          "parentCollarCellsRetriangulated": 24,
+          "orientationErrors": 0,
+          "topology": {
+            "triangles": 33460,
+            "edges": 50472,
+            "degenerate": 0,
+            "verticalFaces": 0,
+            "undersideFaces": 0,
+            "upwardFaces": 33460,
+            "meshSignedVolume": 4906.132412642893,
+            "boundary": 564,
+            "internalBoundary": 0,
+            "nonManifold": 0,
+            "orientationMismatch": 0
+          },
+          "seamPoints": [
+            189,
+            163,
+            119,
+            97
+          ],
+          "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+        },
+        "history": [],
+        "column": {
+          "supported": true,
+          "intersectionsM": [
+            19.34121363
+          ],
+          "intervals": [
+            {
+              "from": -0.5,
+              "to": 19.34121363,
+              "occupancy": "modeled-solid"
+            },
+            {
+              "from": 19.34121363,
+              "to": 31.5,
+              "occupancy": "modeled-void"
+            }
+          ],
+          "surfaceOnlySupported": true,
+          "highestSurfaceM": 19.34121363,
+          "belowBand": "unknown",
+          "aboveBand": "unknown",
+          "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+          "authority": "bounded signed tetra occupancy",
+          "legacyHeightQuery": {
+            "supported": true,
+            "heightM": 19.34121363
+          },
+          "material": "unknown",
+          "bearingStrength": null,
+          "extractionAuthorized": false
+        }
+      },
+      "solid-cliff": {
+        "packetSHA": "9e0631a9dfdaec20d0ccc044bafc936d9b906805065ad5a9576707ada77aeb88",
+        "fieldSHA": "8d3a7f6ee130a357eeef2fd93e8694c545fa69e0e48c4faf0da4898e9a954008",
+        "geometrySHA": "7089d69e866ca2574e1b4f7a331a15e7088986f79e22e1284808e916ccdf9a4e",
+        "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+        "volumeM3": 9731.222561270912,
+        "removedM3": 286.44808603859565,
+        "seam": {
+          "rawMicroBoundaryEdges": 564,
+          "matchedSeamEdges": 564,
+          "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+          "rawParentHeightErrorM": 0,
+          "parentEdgeCount": 60,
+          "microEdgeCount": 564,
+          "parentSplitTriangles": 60,
+          "microSplitTriangles": 0,
+          "parentCellsSkipped": 36,
+          "parentCollarCellsRetriangulated": 24,
+          "orientationErrors": 0,
+          "topology": {
+            "triangles": 32624,
+            "edges": 49218,
+            "degenerate": 0,
+            "verticalFaces": 1216,
+            "undersideFaces": 0,
+            "upwardFaces": 31352,
+            "meshSignedVolume": 4619.684326604337,
+            "boundary": 564,
+            "internalBoundary": 0,
+            "nonManifold": 0,
+            "orientationMismatch": 0
+          },
+          "seamPoints": [
+            189,
+            163,
+            119,
+            97
+          ],
+          "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+        },
+        "history": [
+          {
+            "id": "scarp-notch",
+            "revision": 1,
+            "changedNodes": 4210,
+            "positiveNodesRemoved": 2712,
+            "reportedNodeCountIsNotVolume": true,
+            "volumeBeforeM3": 10017.670647309507,
+            "volumeAfterM3": 9731.222561270912,
+            "removedModeledGeometryM3": 286.44808603859565,
+            "materialStockDebitedM3": 0,
+            "extractionAuthorized": false,
+            "minFieldDelta": -6.776688750000002,
+            "dirtyChunks": 6,
+            "dirtyIds": [
+              "1:2",
+              "1:3",
+              "2:2",
+              "2:3",
+              "3:2",
+              "3:3"
+            ],
+            "rebuiltCells": 38400,
+            "totalChunks": 25,
+            "meaning": "declared local geometrical scarp cut, not natural erosion simulation or material extraction",
+            "unaffectedChunksRetained": 19,
+            "sourceRevision": "final",
+            "sourceFingerprint": "af07020a",
+            "seam": {
+              "rawMicroBoundaryEdges": 564,
+              "matchedSeamEdges": 564,
+              "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+              "rawParentHeightErrorM": 0,
+              "parentEdgeCount": 60,
+              "microEdgeCount": 564,
+              "parentSplitTriangles": 60,
+              "microSplitTriangles": 0,
+              "parentCellsSkipped": 36,
+              "parentCollarCellsRetriangulated": 24,
+              "orientationErrors": 0,
+              "topology": {
+                "triangles": 32624,
+                "edges": 49218,
+                "degenerate": 0,
+                "verticalFaces": 1216,
+                "undersideFaces": 0,
+                "upwardFaces": 31352,
+                "meshSignedVolume": 4619.684326604337,
+                "boundary": 564,
+                "internalBoundary": 0,
+                "nonManifold": 0,
+                "orientationMismatch": 0
+              },
+              "seamPoints": [
+                189,
+                163,
+                119,
+                97
+              ],
+              "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+            }
+          }
+        ],
+        "column": {
+          "supported": true,
+          "intersectionsM": [
+            19.34121363
+          ],
+          "intervals": [
+            {
+              "from": -0.5,
+              "to": 19.34121363,
+              "occupancy": "modeled-solid"
+            },
+            {
+              "from": 19.34121363,
+              "to": 31.5,
+              "occupancy": "modeled-void"
+            }
+          ],
+          "surfaceOnlySupported": true,
+          "highestSurfaceM": 19.34121363,
+          "belowBand": "unknown",
+          "aboveBand": "unknown",
+          "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+          "authority": "bounded signed tetra occupancy",
+          "legacyHeightQuery": {
+            "supported": true,
+            "heightM": 19.34121363
+          },
+          "material": "unknown",
+          "bearingStrength": null,
+          "extractionAuthorized": false
+        }
+      },
+      "solid-undercut": {
+        "packetSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+        "fieldSHA": "5646564f018e4894115a0bc86d7769507e722761933df262fd306fdf357920fc",
+        "geometrySHA": "05f2eaa04dfc5f3c1f58260157d303beef75558ac145d59ab790f173c025ddbe",
+        "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+        "volumeM3": 9644.295092266872,
+        "removedM3": 373.3755550426358,
+        "seam": {
+          "rawMicroBoundaryEdges": 564,
+          "matchedSeamEdges": 564,
+          "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+          "rawParentHeightErrorM": 0,
+          "parentEdgeCount": 60,
+          "microEdgeCount": 564,
+          "parentSplitTriangles": 60,
+          "microSplitTriangles": 0,
+          "parentCellsSkipped": 36,
+          "parentCollarCellsRetriangulated": 24,
+          "orientationErrors": 0,
+          "topology": {
+            "triangles": 34920,
+            "edges": 52662,
+            "degenerate": 0,
+            "verticalFaces": 1190,
+            "undersideFaces": 1006,
+            "upwardFaces": 32399,
+            "meshSignedVolume": 4532.75685760026,
+            "boundary": 564,
+            "internalBoundary": 0,
+            "nonManifold": 0,
+            "orientationMismatch": 0
+          },
+          "seamPoints": [
+            189,
+            163,
+            119,
+            97
+          ],
+          "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+        },
+        "history": [
+          {
+            "id": "scarp-notch",
+            "revision": 1,
+            "changedNodes": 4210,
+            "positiveNodesRemoved": 2712,
+            "reportedNodeCountIsNotVolume": true,
+            "volumeBeforeM3": 10017.670647309507,
+            "volumeAfterM3": 9731.222561270912,
+            "removedModeledGeometryM3": 286.44808603859565,
+            "materialStockDebitedM3": 0,
+            "extractionAuthorized": false,
+            "minFieldDelta": -6.776688750000002,
+            "dirtyChunks": 6,
+            "dirtyIds": [
+              "1:2",
+              "1:3",
+              "2:2",
+              "2:3",
+              "3:2",
+              "3:3"
+            ],
+            "rebuiltCells": 38400,
+            "totalChunks": 25,
+            "meaning": "declared local geometrical scarp cut, not natural erosion simulation or material extraction",
+            "unaffectedChunksRetained": 19,
+            "sourceRevision": "final",
+            "sourceFingerprint": "af07020a",
+            "seam": {
+              "rawMicroBoundaryEdges": 564,
+              "matchedSeamEdges": 564,
+              "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+              "rawParentHeightErrorM": 0,
+              "parentEdgeCount": 60,
+              "microEdgeCount": 564,
+              "parentSplitTriangles": 60,
+              "microSplitTriangles": 0,
+              "parentCellsSkipped": 36,
+              "parentCollarCellsRetriangulated": 24,
+              "orientationErrors": 0,
+              "topology": {
+                "triangles": 32624,
+                "edges": 49218,
+                "degenerate": 0,
+                "verticalFaces": 1216,
+                "undersideFaces": 0,
+                "upwardFaces": 31352,
+                "meshSignedVolume": 4619.684326604337,
+                "boundary": 564,
+                "internalBoundary": 0,
+                "nonManifold": 0,
+                "orientationMismatch": 0
+              },
+              "seamPoints": [
+                189,
+                163,
+                119,
+                97
+              ],
+              "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+            }
+          },
+          {
+            "id": "arched-undercut",
+            "revision": 2,
+            "changedNodes": 1472,
+            "positiveNodesRemoved": 686,
+            "reportedNodeCountIsNotVolume": true,
+            "volumeBeforeM3": 9731.222561270912,
+            "volumeAfterM3": 9644.295092266872,
+            "removedModeledGeometryM3": 86.92746900404018,
+            "materialStockDebitedM3": 0,
+            "extractionAuthorized": false,
+            "minFieldDelta": -17.016904618203608,
+            "dirtyChunks": 6,
+            "dirtyIds": [
+              "1:0",
+              "1:1",
+              "1:2",
+              "2:0",
+              "2:1",
+              "2:2"
+            ],
+            "rebuiltCells": 38400,
+            "totalChunks": 25,
+            "meaning": "connected horizontal void beneath parent terrain, actual modeled occupancy, no extraction/material authorization",
+            "unaffectedChunksRetained": 19,
+            "sourceRevision": "final",
+            "sourceFingerprint": "af07020a",
+            "seam": {
+              "rawMicroBoundaryEdges": 564,
+              "matchedSeamEdges": 564,
+              "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+              "rawParentHeightErrorM": 0,
+              "parentEdgeCount": 60,
+              "microEdgeCount": 564,
+              "parentSplitTriangles": 60,
+              "microSplitTriangles": 0,
+              "parentCellsSkipped": 36,
+              "parentCollarCellsRetriangulated": 24,
+              "orientationErrors": 0,
+              "topology": {
+                "triangles": 34920,
+                "edges": 52662,
+                "degenerate": 0,
+                "verticalFaces": 1190,
+                "undersideFaces": 1006,
+                "upwardFaces": 32399,
+                "meshSignedVolume": 4532.75685760026,
+                "boundary": 564,
+                "internalBoundary": 0,
+                "nonManifold": 0,
+                "orientationMismatch": 0
+              },
+              "seamPoints": [
+                189,
+                163,
+                119,
+                97
+              ],
+              "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+            }
+          }
+        ],
+        "column": {
+          "supported": true,
+          "intersectionsM": [
+            9.021781169062056,
+            12.979072043644997,
+            19.34121363
+          ],
+          "intervals": [
+            {
+              "from": -0.5,
+              "to": 9.021781169062056,
+              "occupancy": "modeled-solid"
+            },
+            {
+              "from": 9.021781169062056,
+              "to": 12.979072043644997,
+              "occupancy": "modeled-void"
+            },
+            {
+              "from": 12.979072043644997,
+              "to": 19.34121363,
+              "occupancy": "modeled-solid"
+            },
+            {
+              "from": 19.34121363,
+              "to": 31.5,
+              "occupancy": "modeled-void"
+            }
+          ],
+          "surfaceOnlySupported": false,
+          "highestSurfaceM": 19.34121363,
+          "belowBand": "unknown",
+          "aboveBand": "unknown",
+          "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+          "authority": "bounded signed tetra occupancy",
+          "legacyHeightQuery": {
+            "supported": false,
+            "reason": "multi-valued or no surface; consumer must use occupancy/intersections"
+          },
+          "material": "unknown",
+          "bearingStrength": null,
+          "extractionAuthorized": false
+        }
+      }
+    }
+  },
+  "nativeActual": {
+    "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+    "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+    "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+    "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+    "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+    "results": {
+      "solid-collar": {
+        "mode": "solid-collar",
+        "revision": 0,
+        "source": "af07020a",
+        "fieldSHA": "db676588937725549c8cced808424a7b77886f8b16bfeab50451799b004058ec",
+        "packetSHA": "1a864c5c1b1483a49a6a6894351b55e6ae8af546e610b6a322e425da386bc942",
+        "geometrySHA": "f8edc6936ac98456365dda1330cddde2b91f676ef39e07611b53fa0d8a6d8e34",
+        "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+        "seam": {
+          "rawMicroBoundaryEdges": 564,
+          "matchedSeamEdges": 564,
+          "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+          "rawParentHeightErrorM": 0,
+          "parentEdgeCount": 60,
+          "microEdgeCount": 564,
+          "parentSplitTriangles": 60,
+          "microSplitTriangles": 0,
+          "parentCellsSkipped": 36,
+          "parentCollarCellsRetriangulated": 24,
+          "orientationErrors": 0,
+          "topology": {
+            "triangles": 33460,
+            "edges": 50472,
+            "degenerate": 0,
+            "verticalFaces": 0,
+            "undersideFaces": 0,
+            "upwardFaces": 33460,
+            "meshSignedVolume": 4906.132412642893,
+            "boundary": 564,
+            "internalBoundary": 0,
+            "nonManifold": 0,
+            "orientationMismatch": 0
+          },
+          "seamPoints": [
+            189,
+            163,
+            119,
+            97
+          ],
+          "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+        },
+        "core": {
+          "min": [
+            64,
+            -0.5,
+            0
+          ],
+          "max": [
+            88,
+            31.5,
+            24
+          ]
+        },
+        "fieldGrid": {
+          "spacingM": 0.5,
+          "dims": [
+            65,
+            65,
+            65
+          ],
+          "origin": [
+            60,
+            -0.5,
+            -4
+          ],
+          "sign": "positive modeled solid, nonpositive void; not exact SDF"
+        },
+        "site": {
+          "cx": 76,
+          "cy": 11,
+          "cz": 12,
+          "r": 2,
+          "roofSampleMinM": 14.286502500000001
+        },
+        "initialVolumeM3": 10017.670647309507,
+        "parentVolumeM3": 10017.477901333332,
+        "sourceToMicroVolumeResidualM3": 0.1927459761755017,
+        "volumeM3": 10017.670647309507,
+        "removedM3": 0,
+        "history": [],
+        "probePoint": {
+          "x": 76.17,
+          "z": 8.9
+        },
+        "column": {
+          "supported": true,
+          "intersectionsM": [
+            19.34121363
+          ],
+          "intervals": [
+            {
+              "from": -0.5,
+              "to": 19.34121363,
+              "occupancy": "modeled-solid"
+            },
+            {
+              "from": 19.34121363,
+              "to": 31.5,
+              "occupancy": "modeled-void"
+            }
+          ],
+          "surfaceOnlySupported": true,
+          "highestSurfaceM": 19.34121363,
+          "belowBand": "unknown",
+          "aboveBand": "unknown",
+          "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+          "authority": "bounded signed tetra occupancy",
+          "legacyHeightQuery": {
+            "supported": true,
+            "heightM": 19.34121363
+          },
+          "material": "unknown",
+          "bearingStrength": null,
+          "extractionAuthorized": false
+        },
+        "rays": [
+          19.34121363
+        ],
+        "sourceMaterial": "unknown; no authorization; original central owner unchanged"
+      },
+      "solid-cliff": {
+        "mode": "solid-cliff",
+        "revision": 1,
+        "source": "af07020a",
+        "fieldSHA": "8d3a7f6ee130a357eeef2fd93e8694c545fa69e0e48c4faf0da4898e9a954008",
+        "packetSHA": "9e0631a9dfdaec20d0ccc044bafc936d9b906805065ad5a9576707ada77aeb88",
+        "geometrySHA": "7089d69e866ca2574e1b4f7a331a15e7088986f79e22e1284808e916ccdf9a4e",
+        "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+        "seam": {
+          "rawMicroBoundaryEdges": 564,
+          "matchedSeamEdges": 564,
+          "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+          "rawParentHeightErrorM": 0,
+          "parentEdgeCount": 60,
+          "microEdgeCount": 564,
+          "parentSplitTriangles": 60,
+          "microSplitTriangles": 0,
+          "parentCellsSkipped": 36,
+          "parentCollarCellsRetriangulated": 24,
+          "orientationErrors": 0,
+          "topology": {
+            "triangles": 32624,
+            "edges": 49218,
+            "degenerate": 0,
+            "verticalFaces": 1216,
+            "undersideFaces": 0,
+            "upwardFaces": 31352,
+            "meshSignedVolume": 4619.684326604337,
+            "boundary": 564,
+            "internalBoundary": 0,
+            "nonManifold": 0,
+            "orientationMismatch": 0
+          },
+          "seamPoints": [
+            189,
+            163,
+            119,
+            97
+          ],
+          "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+        },
+        "core": {
+          "min": [
+            64,
+            -0.5,
+            0
+          ],
+          "max": [
+            88,
+            31.5,
+            24
+          ]
+        },
+        "fieldGrid": {
+          "spacingM": 0.5,
+          "dims": [
+            65,
+            65,
+            65
+          ],
+          "origin": [
+            60,
+            -0.5,
+            -4
+          ],
+          "sign": "positive modeled solid, nonpositive void; not exact SDF"
+        },
+        "site": {
+          "cx": 76,
+          "cy": 11,
+          "cz": 12,
+          "r": 2,
+          "roofSampleMinM": 14.286502500000001
+        },
+        "initialVolumeM3": 10017.670647309507,
+        "parentVolumeM3": 10017.477901333332,
+        "sourceToMicroVolumeResidualM3": 0.1927459761755017,
+        "volumeM3": 9731.222561270912,
+        "removedM3": 286.44808603859565,
+        "history": [
+          {
+            "id": "scarp-notch",
+            "revision": 1,
+            "changedNodes": 4210,
+            "positiveNodesRemoved": 2712,
+            "reportedNodeCountIsNotVolume": true,
+            "volumeBeforeM3": 10017.670647309507,
+            "volumeAfterM3": 9731.222561270912,
+            "removedModeledGeometryM3": 286.44808603859565,
+            "materialStockDebitedM3": 0,
+            "extractionAuthorized": false,
+            "minFieldDelta": -6.776688750000002,
+            "dirtyChunks": 6,
+            "dirtyIds": [
+              "1:2",
+              "1:3",
+              "2:2",
+              "2:3",
+              "3:2",
+              "3:3"
+            ],
+            "rebuiltCells": 38400,
+            "totalChunks": 25,
+            "meaning": "declared local geometrical scarp cut, not natural erosion simulation or material extraction",
+            "unaffectedChunksRetained": 19,
+            "sourceRevision": "final",
+            "sourceFingerprint": "af07020a",
+            "seam": {
+              "rawMicroBoundaryEdges": 564,
+              "matchedSeamEdges": 564,
+              "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+              "rawParentHeightErrorM": 0,
+              "parentEdgeCount": 60,
+              "microEdgeCount": 564,
+              "parentSplitTriangles": 60,
+              "microSplitTriangles": 0,
+              "parentCellsSkipped": 36,
+              "parentCollarCellsRetriangulated": 24,
+              "orientationErrors": 0,
+              "topology": {
+                "triangles": 32624,
+                "edges": 49218,
+                "degenerate": 0,
+                "verticalFaces": 1216,
+                "undersideFaces": 0,
+                "upwardFaces": 31352,
+                "meshSignedVolume": 4619.684326604337,
+                "boundary": 564,
+                "internalBoundary": 0,
+                "nonManifold": 0,
+                "orientationMismatch": 0
+              },
+              "seamPoints": [
+                189,
+                163,
+                119,
+                97
+              ],
+              "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+            }
+          }
+        ],
+        "probePoint": {
+          "x": 76.17,
+          "z": 8.9
+        },
+        "column": {
+          "supported": true,
+          "intersectionsM": [
+            19.34121363
+          ],
+          "intervals": [
+            {
+              "from": -0.5,
+              "to": 19.34121363,
+              "occupancy": "modeled-solid"
+            },
+            {
+              "from": 19.34121363,
+              "to": 31.5,
+              "occupancy": "modeled-void"
+            }
+          ],
+          "surfaceOnlySupported": true,
+          "highestSurfaceM": 19.34121363,
+          "belowBand": "unknown",
+          "aboveBand": "unknown",
+          "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+          "authority": "bounded signed tetra occupancy",
+          "legacyHeightQuery": {
+            "supported": true,
+            "heightM": 19.34121363
+          },
+          "material": "unknown",
+          "bearingStrength": null,
+          "extractionAuthorized": false
+        },
+        "rays": [
+          19.34121363
+        ],
+        "sourceMaterial": "unknown; no authorization; original central owner unchanged"
+      },
+      "solid-undercut": {
+        "mode": "solid-undercut",
+        "revision": 2,
+        "source": "af07020a",
+        "fieldSHA": "5646564f018e4894115a0bc86d7769507e722761933df262fd306fdf357920fc",
+        "packetSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+        "geometrySHA": "05f2eaa04dfc5f3c1f58260157d303beef75558ac145d59ab790f173c025ddbe",
+        "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+        "seam": {
+          "rawMicroBoundaryEdges": 564,
+          "matchedSeamEdges": 564,
+          "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+          "rawParentHeightErrorM": 0,
+          "parentEdgeCount": 60,
+          "microEdgeCount": 564,
+          "parentSplitTriangles": 60,
+          "microSplitTriangles": 0,
+          "parentCellsSkipped": 36,
+          "parentCollarCellsRetriangulated": 24,
+          "orientationErrors": 0,
+          "topology": {
+            "triangles": 34920,
+            "edges": 52662,
+            "degenerate": 0,
+            "verticalFaces": 1190,
+            "undersideFaces": 1006,
+            "upwardFaces": 32399,
+            "meshSignedVolume": 4532.75685760026,
+            "boundary": 564,
+            "internalBoundary": 0,
+            "nonManifold": 0,
+            "orientationMismatch": 0
+          },
+          "seamPoints": [
+            189,
+            163,
+            119,
+            97
+          ],
+          "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+        },
+        "core": {
+          "min": [
+            64,
+            -0.5,
+            0
+          ],
+          "max": [
+            88,
+            31.5,
+            24
+          ]
+        },
+        "fieldGrid": {
+          "spacingM": 0.5,
+          "dims": [
+            65,
+            65,
+            65
+          ],
+          "origin": [
+            60,
+            -0.5,
+            -4
+          ],
+          "sign": "positive modeled solid, nonpositive void; not exact SDF"
+        },
+        "site": {
+          "cx": 76,
+          "cy": 11,
+          "cz": 12,
+          "r": 2,
+          "roofSampleMinM": 14.286502500000001
+        },
+        "initialVolumeM3": 10017.670647309507,
+        "parentVolumeM3": 10017.477901333332,
+        "sourceToMicroVolumeResidualM3": 0.1927459761755017,
+        "volumeM3": 9644.295092266872,
+        "removedM3": 373.3755550426358,
+        "history": [
+          {
+            "id": "scarp-notch",
+            "revision": 1,
+            "changedNodes": 4210,
+            "positiveNodesRemoved": 2712,
+            "reportedNodeCountIsNotVolume": true,
+            "volumeBeforeM3": 10017.670647309507,
+            "volumeAfterM3": 9731.222561270912,
+            "removedModeledGeometryM3": 286.44808603859565,
+            "materialStockDebitedM3": 0,
+            "extractionAuthorized": false,
+            "minFieldDelta": -6.776688750000002,
+            "dirtyChunks": 6,
+            "dirtyIds": [
+              "1:2",
+              "1:3",
+              "2:2",
+              "2:3",
+              "3:2",
+              "3:3"
+            ],
+            "rebuiltCells": 38400,
+            "totalChunks": 25,
+            "meaning": "declared local geometrical scarp cut, not natural erosion simulation or material extraction",
+            "unaffectedChunksRetained": 19,
+            "sourceRevision": "final",
+            "sourceFingerprint": "af07020a",
+            "seam": {
+              "rawMicroBoundaryEdges": 564,
+              "matchedSeamEdges": 564,
+              "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+              "rawParentHeightErrorM": 0,
+              "parentEdgeCount": 60,
+              "microEdgeCount": 564,
+              "parentSplitTriangles": 60,
+              "microSplitTriangles": 0,
+              "parentCellsSkipped": 36,
+              "parentCollarCellsRetriangulated": 24,
+              "orientationErrors": 0,
+              "topology": {
+                "triangles": 32624,
+                "edges": 49218,
+                "degenerate": 0,
+                "verticalFaces": 1216,
+                "undersideFaces": 0,
+                "upwardFaces": 31352,
+                "meshSignedVolume": 4619.684326604337,
+                "boundary": 564,
+                "internalBoundary": 0,
+                "nonManifold": 0,
+                "orientationMismatch": 0
+              },
+              "seamPoints": [
+                189,
+                163,
+                119,
+                97
+              ],
+              "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+            }
+          },
+          {
+            "id": "arched-undercut",
+            "revision": 2,
+            "changedNodes": 1472,
+            "positiveNodesRemoved": 686,
+            "reportedNodeCountIsNotVolume": true,
+            "volumeBeforeM3": 9731.222561270912,
+            "volumeAfterM3": 9644.295092266872,
+            "removedModeledGeometryM3": 86.92746900404018,
+            "materialStockDebitedM3": 0,
+            "extractionAuthorized": false,
+            "minFieldDelta": -17.016904618203608,
+            "dirtyChunks": 6,
+            "dirtyIds": [
+              "1:0",
+              "1:1",
+              "1:2",
+              "2:0",
+              "2:1",
+              "2:2"
+            ],
+            "rebuiltCells": 38400,
+            "totalChunks": 25,
+            "meaning": "connected horizontal void beneath parent terrain, actual modeled occupancy, no extraction/material authorization",
+            "unaffectedChunksRetained": 19,
+            "sourceRevision": "final",
+            "sourceFingerprint": "af07020a",
+            "seam": {
+              "rawMicroBoundaryEdges": 564,
+              "matchedSeamEdges": 564,
+              "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+              "rawParentHeightErrorM": 0,
+              "parentEdgeCount": 60,
+              "microEdgeCount": 564,
+              "parentSplitTriangles": 60,
+              "microSplitTriangles": 0,
+              "parentCellsSkipped": 36,
+              "parentCollarCellsRetriangulated": 24,
+              "orientationErrors": 0,
+              "topology": {
+                "triangles": 34920,
+                "edges": 52662,
+                "degenerate": 0,
+                "verticalFaces": 1190,
+                "undersideFaces": 1006,
+                "upwardFaces": 32399,
+                "meshSignedVolume": 4532.75685760026,
+                "boundary": 564,
+                "internalBoundary": 0,
+                "nonManifold": 0,
+                "orientationMismatch": 0
+              },
+              "seamPoints": [
+                189,
+                163,
+                119,
+                97
+              ],
+              "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+            }
+          }
+        ],
+        "probePoint": {
+          "x": 76.17,
+          "z": 8.9
+        },
+        "column": {
+          "supported": true,
+          "intersectionsM": [
+            9.021781169062056,
+            12.979072043644997,
+            19.34121363
+          ],
+          "intervals": [
+            {
+              "from": -0.5,
+              "to": 9.021781169062056,
+              "occupancy": "modeled-solid"
+            },
+            {
+              "from": 9.021781169062056,
+              "to": 12.979072043644997,
+              "occupancy": "modeled-void"
+            },
+            {
+              "from": 12.979072043644997,
+              "to": 19.34121363,
+              "occupancy": "modeled-solid"
+            },
+            {
+              "from": 19.34121363,
+              "to": 31.5,
+              "occupancy": "modeled-void"
+            }
+          ],
+          "surfaceOnlySupported": false,
+          "highestSurfaceM": 19.34121363,
+          "belowBand": "unknown",
+          "aboveBand": "unknown",
+          "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+          "authority": "bounded signed tetra occupancy",
+          "legacyHeightQuery": {
+            "supported": false,
+            "reason": "multi-valued or no surface; consumer must use occupancy/intersections"
+          },
+          "material": "unknown",
+          "bearingStrength": null,
+          "extractionAuthorized": false
+        },
+        "rays": [
+          9.021781169062056,
+          12.979072043644997,
+          19.34121363
+        ],
+        "sourceMaterial": "unknown; no authorization; original central owner unchanged"
+      }
+    },
+    "occupancy": {
+      "void": {
+        "supported": true,
+        "source": "af07020a",
+        "revision": 2,
+        "field": -2,
+        "occupancy": "modeled-void",
+        "material": "unknown",
+        "bearingStrength": null,
+        "extractionAuthorized": false,
+        "physicalDistance": false
+      },
+      "roof": {
+        "supported": true,
+        "source": "af07020a",
+        "revision": 2,
+        "field": 2.377487999999993,
+        "occupancy": "modeled-solid",
+        "material": "unknown",
+        "bearingStrength": null,
+        "extractionAuthorized": false,
+        "physicalDistance": false
+      },
+      "floor": {
+        "supported": true,
+        "source": "af07020a",
+        "revision": 2,
+        "field": 4.777487999999984,
+        "occupancy": "modeled-solid",
+        "material": "unknown",
+        "bearingStrength": null,
+        "extractionAuthorized": false,
+        "physicalDistance": false
+      },
+      "outside": {
+        "supported": false,
+        "reason": "outside bounded solid patch",
+        "parentSurfaceM": 13.80857975,
+        "authority": "native atlas meso outside patch"
+      },
+      "entranceConnected": true,
+      "routeAuthorized": false
+    },
+    "totalKnownParentMaterialM3": 56000,
+    "replay": true,
+    "qualification": "actual atlas center physical terrain, occupancy-only bounded declared scarp and cave geometry; no geological material debited/real excavation; native parent mesh exact outside core"
+  },
+  "nativeControls": {
+    "sphere0.5": {
+      "volume": 19.705816205013935,
+      "analytic": 20.579526276115534,
+      "relativeError": 0.042455305305818467,
+      "topology": {
+        "triangles": 1296,
+        "edges": 1944,
+        "degenerate": 0,
+        "verticalFaces": 0,
+        "undersideFaces": 464,
+        "upwardFaces": 464,
+        "meshSignedVolume": 19.70581620501395,
+        "boundary": 0,
+        "internalBoundary": 0,
+        "nonManifold": 0,
+        "orientationMismatch": 0
+      },
+      "column": {
+        "supported": true,
+        "intersectionsM": [
+          -1.7,
+          1.7
+        ],
+        "intervals": [
+          {
+            "from": -3,
+            "to": -1.7,
+            "occupancy": "modeled-void"
+          },
+          {
+            "from": -1.7,
+            "to": 1.7,
+            "occupancy": "modeled-solid"
+          },
+          {
+            "from": 1.7,
+            "to": 3,
+            "occupancy": "modeled-void"
+          }
+        ],
+        "surfaceOnlySupported": false,
+        "highestSurfaceM": 1.7,
+        "belowBand": "unknown",
+        "aboveBand": "unknown",
+        "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation"
+      }
+    },
+    "sphere0.25": {
+      "volume": 20.357524022089933,
+      "analytic": 20.579526276115534,
+      "relativeError": 0.010787529851124647,
+      "topology": {
+        "triangles": 5184,
+        "edges": 7776,
+        "degenerate": 0,
+        "verticalFaces": 0,
+        "undersideFaces": 1870,
+        "upwardFaces": 1870,
+        "meshSignedVolume": 20.35752402208987,
+        "boundary": 0,
+        "internalBoundary": 0,
+        "nonManifold": 0,
+        "orientationMismatch": 0
+      },
+      "column": {
+        "supported": true,
+        "intersectionsM": [
+          -1.7,
+          1.7
+        ],
+        "intervals": [
+          {
+            "from": -3,
+            "to": -1.7,
+            "occupancy": "modeled-void"
+          },
+          {
+            "from": -1.7,
+            "to": 1.7,
+            "occupancy": "modeled-solid"
+          },
+          {
+            "from": 1.7,
+            "to": 3,
+            "occupancy": "modeled-void"
+          }
+        ],
+        "surfaceOnlySupported": false,
+        "highestSurfaceM": 1.7,
+        "belowBand": "unknown",
+        "aboveBand": "unknown",
+        "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation"
+      }
+    },
+    "box0.5": {
+      "volume": 11.413112871334878,
+      "analytic": 12.6,
+      "relativeError": 0.09419739116389855,
+      "topology": {
+        "triangles": 792,
+        "edges": 1188,
+        "degenerate": 0,
+        "verticalFaces": 354,
+        "undersideFaces": 162,
+        "upwardFaces": 204,
+        "meshSignedVolume": 11.413112871334835,
+        "boundary": 0,
+        "internalBoundary": 0,
+        "nonManifold": 0,
+        "orientationMismatch": 0
+      },
+      "column": {
+        "supported": true,
+        "intersectionsM": [
+          -0.85,
+          1.25
+        ],
+        "intervals": [
+          {
+            "from": -3,
+            "to": -0.85,
+            "occupancy": "modeled-void"
+          },
+          {
+            "from": -0.85,
+            "to": 1.25,
+            "occupancy": "modeled-solid"
+          },
+          {
+            "from": 1.25,
+            "to": 3,
+            "occupancy": "modeled-void"
+          }
+        ],
+        "surfaceOnlySupported": false,
+        "highestSurfaceM": 1.25,
+        "belowBand": "unknown",
+        "aboveBand": "unknown",
+        "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation"
+      }
+    },
+    "box0.25": {
+      "volume": 12.287632547260866,
+      "analytic": 12.6,
+      "relativeError": 0.024791067677708997,
+      "topology": {
+        "triangles": 3190,
+        "edges": 4785,
+        "degenerate": 0,
+        "verticalFaces": 2040,
+        "undersideFaces": 824,
+        "upwardFaces": 252,
+        "meshSignedVolume": 12.287632547260943,
+        "boundary": 0,
+        "internalBoundary": 0,
+        "nonManifold": 0,
+        "orientationMismatch": 0
+      },
+      "column": {
+        "supported": true,
+        "intersectionsM": [
+          -0.85,
+          1.25
+        ],
+        "intervals": [
+          {
+            "from": -3,
+            "to": -0.85,
+            "occupancy": "modeled-void"
+          },
+          {
+            "from": -0.85,
+            "to": 1.25,
+            "occupancy": "modeled-solid"
+          },
+          {
+            "from": 1.25,
+            "to": 3,
+            "occupancy": "modeled-void"
+          }
+        ],
+        "surfaceOnlySupported": false,
+        "highestSurfaceM": 1.25,
+        "belowBand": "unknown",
+        "aboveBand": "unknown",
+        "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation"
+      }
+    },
+    "strandMesa": {
+      "summit": 2.7,
+      "slabVolumeBefore": 2460.057965479993,
+      "bore": {
+        "id": "through-hole",
+        "revision": 1,
+        "changedNodes": 305,
+        "positiveNodesRemoved": 104,
+        "reportedNodeCountIsNotVolume": true,
+        "volumeBeforeM3": 2460.057965479993,
+        "volumeAfterM3": 2445.3317193226594,
+        "removedModeledGeometryM3": 14.726246157333662,
+        "materialStockDebitedM3": 0,
+        "extractionAuthorized": false,
+        "minFieldDelta": -2.8000000000000003,
+        "dirtyChunks": 2,
+        "dirtyIds": [
+          "0:4",
+          "1:4"
+        ],
+        "rebuiltCells": 2400,
+        "totalChunks": 49
+      },
+      "after": {
+        "supported": true,
+        "intersectionsM": [],
+        "intervals": [
+          {
+            "from": -2,
+            "to": 4,
+            "occupancy": "modeled-void"
+          }
+        ],
+        "surfaceOnlySupported": false,
+        "highestSurfaceM": null,
+        "belowBand": "unknown",
+        "aboveBand": "unknown",
+        "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation"
+      },
+      "repeat": {
+        "id": "through-hole-repeat",
+        "revision": 2,
+        "changedNodes": 0,
+        "positiveNodesRemoved": 0,
+        "reportedNodeCountIsNotVolume": true,
+        "volumeBeforeM3": 2445.3317193226594,
+        "volumeAfterM3": 2445.3317193226594,
+        "removedModeledGeometryM3": 0,
+        "materialStockDebitedM3": 0,
+        "extractionAuthorized": false,
+        "minFieldDelta": 0,
+        "dirtyChunks": 0,
+        "dirtyIds": [],
+        "rebuiltCells": 0,
+        "totalChunks": 49
+      },
+      "topology": {
+        "triangles": 67268,
+        "edges": 101414,
+        "degenerate": 0,
+        "verticalFaces": 802,
+        "undersideFaces": 32706,
+        "upwardFaces": 33742,
+        "meshSignedVolume": 875.1983859894585,
+        "boundary": 1024,
+        "internalBoundary": 0,
+        "nonManifold": 0,
+        "orientationMismatch": 0
+      },
+      "qualification": "exact known Strand mesa and donor through-hole sign operation, bounded volume geometry only; not natural geological genesis"
+    }
+  },
+  "browser": {
+    "results": [
+      {
+        "mode": "solid-undercut",
+        "source": {
+          "schema": 1,
+          "owner": "native-situated-solid-worker",
+          "atlas": "atlas:body-one",
+          "revision": "final",
+          "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "meshFingerprint": "af07020a",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "compileMs": 15867.199999999953,
+          "patchSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+          "fieldSHA": "5646564f018e4894115a0bc86d7769507e722761933df262fd306fdf357920fc",
+          "geometrySHA": "05f2eaa04dfc5f3c1f58260157d303beef75558ac145d59ab790f173c025ddbe",
+          "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+          "chunkSHAs": {
+            "0:0": "b5d4c53418b0d0b1a0439c2519ee710ee9fdd3955fed5722b07038c2d8eefdea",
+            "1:0": "78500c0d24bee666e6739ac383f6efa96f686e51aef628ff585339bed785a523",
+            "2:0": "4151b3d636e6d5466abfdac67827d1f9a10fceee056b933513db5d710ecc21a1",
+            "3:0": "9a9d6887718fe954e6aa02d5c40db0d8f5272878e23a0ab11dca5c8d189276bf",
+            "4:0": "d2a8e0c5839fffe2d70f5e8c3118ef70a51d21332e91094f116492c1a4260acb",
+            "0:1": "bf67e6e8dfc0a66ebf1c3b07dea7bbd5aedce72aa25f0ba1e51cbbe6c88ae8fc",
+            "1:1": "da1d8aed533bb516a1ed610da2c14c33f2709b983c5bbef379943cec9661efef",
+            "2:1": "9bd753315182f8bab2d7b894e93a0c676af9a84537d583594452a087fcf9760c",
+            "3:1": "f0f70fa917a2b7396230666ed1f32bd694f02238b95a1d165d83d9c61cda513a",
+            "4:1": "7c288bc92341645d7351383c43f3d09850b51145ae6ebc26dfa2f4205a72cf1c",
+            "0:2": "5e2d0d67b2b15bf6d05355cf1403b5f333e922dd8e4bde2b610fa1427835f9a9",
+            "1:2": "a6cbb9fb5f264decd9ac29010c2183ec1929481088d3ece939e8e107e3b25a83",
+            "2:2": "4c815b26743214cd4e5ff1d3e285d7cbab519a7261750c0091815931d3d8bccd",
+            "3:2": "b1a5819642d5c42c3c0424c688a7d7cfdc00a1cb9796b16dd092a217cbd89ee9",
+            "4:2": "b1ebcfccc620c06da352dac6085d83e6c2ecc7177819e6b67da22132e082f285",
+            "0:3": "3fd5f5f5433c3366e18477c7a74f0d35c674205c0c0bf013a11d04cafa7e8157",
+            "1:3": "241eded003cfb95588099375fa33e6cc56df80c126b6d458c7ae84f0889b0093",
+            "2:3": "92115435bbecb79a48ea047d7fc84e6f7a0886f7e8f4ccd0a0db42170369b7e2",
+            "3:3": "4abf0ba8c936db5f6154a1cb444b61be19b052c9171ab7b95124783f365a616b",
+            "4:3": "3ec74b9d5354b194f09ea169f4528c4ce02adca500e423f26c108b73bb2458c6",
+            "0:4": "8d1ef72d18bd9f4c1821c69f3c51b2df248b4b1100d993e0f0184a3b78508ebf",
+            "1:4": "3b311dc039da48efd67c4c700867a53c0981df88ee713940ada01c90804bc44c",
+            "2:4": "75ce3c29ced1f327f40162e070d0db42bc54a0edabacb89b47c44788e0c4a0ea",
+            "3:4": "d7503ea39f220696087b90d7eb4c0ecad5668b4c2fd329b9946ec701aa46c1df",
+            "4:4": "6aece0b9a3be0f43d11b2e7d21427a85e772813184e91b92e044f29356837bdd"
+          },
+          "requestMs": 17597.100000000093
+        },
+        "projection": {
+          "mode": "solid-undercut",
+          "patchSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+          "geometrySHA": "05f2eaa04dfc5f3c1f58260157d303beef75558ac145d59ab790f173c025ddbe",
+          "fieldSHA": "5646564f018e4894115a0bc86d7769507e722761933df262fd306fdf357920fc",
+          "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+          "source": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "parentTriangles": 101848,
+          "insideParentTriangles": 0,
+          "microTriangles": 34920,
+          "microVertices": 104760,
+          "microChunks": 25,
+          "positionMismatches": 0,
+          "microSeamVertices": 564,
+          "missingSeam": 0,
+          "verticalFaces": 1191,
+          "undersideFaces": 1006,
+          "waterTriangles": 0,
+          "rootPreserved": true,
+          "shadow": "off"
+        },
+        "meso": {
+          "signedProjection": {
+            "id": "patch:crater-south-rim",
+            "revision": 2,
+            "parentCellsSkipped": 36,
+            "parentCollarCells": 24,
+            "parentTriangles": 101848,
+            "microTriangles": 34920,
+            "microVertices": 104760,
+            "microChanged": 0,
+            "microRetained": 25,
+            "microRemoved": 0,
+            "matchedSeamEdges": 564,
+            "qualification": "native bounded occupancy mesh replaces parent cells; no second top surface"
+          },
+          "atlasWindow": {
+            "key": "centre",
+            "region": "world:basin",
+            "owner": "world:basin",
+            "origin": [
+              0,
+              0
+            ],
+            "bounds": {
+              "minX": -252,
+              "maxX": 252,
+              "minZ": -252,
+              "maxZ": 252
+            },
+            "size": 127,
+            "spacing": 4,
+            "kind": "owned-native-tile"
+          },
+          "projectionWorldOrigin": [
+            0,
+            0
+          ],
+          "waterAuthority": "no physical water in this atlas projection; terrain-only observation",
+          "materialProjection": {
+            "classes": [
+              52776,
+              95,
+              123,
+              2277
+            ],
+            "maximumWeightResidual": 0,
+            "qualification": "actual recorded node exposure weights; bilinear presentation only; no subgrid material claim"
+          },
+          "sourceNodes": 16129,
+          "collarSourceNodes": 16641,
+          "refinedCells": 815,
+          "transitionCells": 486,
+          "totalCells": 15876,
+          "triangles": 101958,
+          "cellVertexRefs": 105197,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": -1.1568104807402335e-10,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only",
+          "initial": false,
+          "actualVertices": 160031,
+          "actualTriangles": 136768,
+          "dirtyProjectionChunks": 0,
+          "retainedChunks": 169,
+          "replacedChunks": 0,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000002827258754223294,
+          "waterProjection": "legacy coarse source datum projected over resolved land; no duplicate hydraulic stock",
+          "resolvedWater": null
+        },
+        "draw": 54541,
+        "receipt": {
+          "revision": 2,
+          "modeledVolumeM3": 9644.295092266872,
+          "removedModeledGeometryM3": 373.3755550426358,
+          "material": "unknown; no excavation/extraction/load-bearing authorization",
+          "seam": {
+            "rawMicroBoundaryEdges": 564,
+            "matchedSeamEdges": 564,
+            "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+            "rawParentHeightErrorM": 0,
+            "parentEdgeCount": 60,
+            "microEdgeCount": 564,
+            "parentSplitTriangles": 60,
+            "microSplitTriangles": 0,
+            "parentCellsSkipped": 36,
+            "parentCollarCellsRetriangulated": 24,
+            "orientationErrors": 0,
+            "topology": {
+              "triangles": 34920,
+              "edges": 52662,
+              "degenerate": 0,
+              "verticalFaces": 1190,
+              "undersideFaces": 1006,
+              "upwardFaces": 32399,
+              "meshSignedVolume": 4532.75685760026,
+              "boundary": 564,
+              "internalBoundary": 0,
+              "nonManifold": 0,
+              "orientationMismatch": 0
+            },
+            "seamPoints": [
+              189,
+              163,
+              119,
+              97
+            ],
+            "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+          },
+          "history": [
+            {
+              "id": "scarp-notch",
+              "revision": 1,
+              "changedNodes": 4210,
+              "positiveNodesRemoved": 2712,
+              "reportedNodeCountIsNotVolume": true,
+              "volumeBeforeM3": 10017.670647309507,
+              "volumeAfterM3": 9731.222561270912,
+              "removedModeledGeometryM3": 286.44808603859565,
+              "materialStockDebitedM3": 0,
+              "extractionAuthorized": false,
+              "minFieldDelta": -6.776688750000002,
+              "dirtyChunks": 6,
+              "dirtyIds": [
+                "1:2",
+                "1:3",
+                "2:2",
+                "2:3",
+                "3:2",
+                "3:3"
+              ],
+              "rebuiltCells": 38400,
+              "totalChunks": 25,
+              "meaning": "declared local geometrical scarp cut, not natural erosion simulation or material extraction",
+              "unaffectedChunksRetained": 19,
+              "sourceRevision": "final",
+              "sourceFingerprint": "af07020a",
+              "seam": {
+                "rawMicroBoundaryEdges": 564,
+                "matchedSeamEdges": 564,
+                "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+                "rawParentHeightErrorM": 0,
+                "parentEdgeCount": 60,
+                "microEdgeCount": 564,
+                "parentSplitTriangles": 60,
+                "microSplitTriangles": 0,
+                "parentCellsSkipped": 36,
+                "parentCollarCellsRetriangulated": 24,
+                "orientationErrors": 0,
+                "topology": {
+                  "triangles": 32624,
+                  "edges": 49218,
+                  "degenerate": 0,
+                  "verticalFaces": 1216,
+                  "undersideFaces": 0,
+                  "upwardFaces": 31352,
+                  "meshSignedVolume": 4619.684326604337,
+                  "boundary": 564,
+                  "internalBoundary": 0,
+                  "nonManifold": 0,
+                  "orientationMismatch": 0
+                },
+                "seamPoints": [
+                  189,
+                  163,
+                  119,
+                  97
+                ],
+                "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+              }
+            },
+            {
+              "id": "arched-undercut",
+              "revision": 2,
+              "changedNodes": 1472,
+              "positiveNodesRemoved": 686,
+              "reportedNodeCountIsNotVolume": true,
+              "volumeBeforeM3": 9731.222561270912,
+              "volumeAfterM3": 9644.295092266872,
+              "removedModeledGeometryM3": 86.92746900404018,
+              "materialStockDebitedM3": 0,
+              "extractionAuthorized": false,
+              "minFieldDelta": -17.016904618203608,
+              "dirtyChunks": 6,
+              "dirtyIds": [
+                "1:0",
+                "1:1",
+                "1:2",
+                "2:0",
+                "2:1",
+                "2:2"
+              ],
+              "rebuiltCells": 38400,
+              "totalChunks": 25,
+              "meaning": "connected horizontal void beneath parent terrain, actual modeled occupancy, no extraction/material authorization",
+              "unaffectedChunksRetained": 19,
+              "sourceRevision": "final",
+              "sourceFingerprint": "af07020a",
+              "seam": {
+                "rawMicroBoundaryEdges": 564,
+                "matchedSeamEdges": 564,
+                "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+                "rawParentHeightErrorM": 0,
+                "parentEdgeCount": 60,
+                "microEdgeCount": 564,
+                "parentSplitTriangles": 60,
+                "microSplitTriangles": 0,
+                "parentCellsSkipped": 36,
+                "parentCollarCellsRetriangulated": 24,
+                "orientationErrors": 0,
+                "topology": {
+                  "triangles": 34920,
+                  "edges": 52662,
+                  "degenerate": 0,
+                  "verticalFaces": 1190,
+                  "undersideFaces": 1006,
+                  "upwardFaces": 32399,
+                  "meshSignedVolume": 4532.75685760026,
+                  "boundary": 564,
+                  "internalBoundary": 0,
+                  "nonManifold": 0,
+                  "orientationMismatch": 0
+                },
+                "seamPoints": [
+                  189,
+                  163,
+                  119,
+                  97
+                ],
+                "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+              }
+            }
+          ],
+          "column": {
+            "supported": true,
+            "intersectionsM": [
+              9.021781169062056,
+              12.979072043644997,
+              19.34121363
+            ],
+            "intervals": [
+              {
+                "from": -0.5,
+                "to": 9.021781169062056,
+                "occupancy": "modeled-solid"
+              },
+              {
+                "from": 9.021781169062056,
+                "to": 12.979072043644997,
+                "occupancy": "modeled-void"
+              },
+              {
+                "from": 12.979072043644997,
+                "to": 19.34121363,
+                "occupancy": "modeled-solid"
+              },
+              {
+                "from": 19.34121363,
+                "to": 31.5,
+                "occupancy": "modeled-void"
+              }
+            ],
+            "surfaceOnlySupported": false,
+            "highestSurfaceM": 19.34121363,
+            "belowBand": "unknown",
+            "aboveBand": "unknown",
+            "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+            "authority": "bounded signed tetra occupancy",
+            "legacyHeightQuery": {
+              "supported": false,
+              "reason": "multi-valued or no surface; consumer must use occupancy/intersections"
+            },
+            "material": "unknown",
+            "bearingStrength": null,
+            "extractionAuthorized": false
+          }
+        }
+      },
+      {
+        "mode": "solid-parent",
+        "source": {
+          "schema": 1,
+          "owner": "native-situated-solid-worker",
+          "atlas": "atlas:body-one",
+          "revision": "final",
+          "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "meshFingerprint": "af07020a",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "compileMs": 15867.199999999953,
+          "requestMs": 0
+        },
+        "projection": {
+          "mode": "solid-parent",
+          "patchSHA": null,
+          "geometrySHA": null,
+          "fieldSHA": null,
+          "parentReplacementsSHA": null,
+          "source": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "parentTriangles": 101958,
+          "insideParentTriangles": 734,
+          "microTriangles": 0,
+          "microVertices": 0,
+          "microChunks": 0,
+          "positionMismatches": 0,
+          "microSeamVertices": 0,
+          "missingSeam": 0,
+          "verticalFaces": 0,
+          "undersideFaces": 0,
+          "waterTriangles": 0,
+          "rootPreserved": true,
+          "shadow": "off"
+        },
+        "meso": {
+          "signedProjection": null,
+          "atlasWindow": {
+            "key": "centre",
+            "region": "world:basin",
+            "owner": "world:basin",
+            "origin": [
+              0,
+              0
+            ],
+            "bounds": {
+              "minX": -252,
+              "maxX": 252,
+              "minZ": -252,
+              "maxZ": 252
+            },
+            "size": 127,
+            "spacing": 4,
+            "kind": "owned-native-tile"
+          },
+          "projectionWorldOrigin": [
+            0,
+            0
+          ],
+          "waterAuthority": "no physical water in this atlas projection; terrain-only observation",
+          "materialProjection": {
+            "classes": [
+              52567,
+              95,
+              123,
+              2277
+            ],
+            "maximumWeightResidual": 0,
+            "qualification": "actual recorded node exposure weights; bilinear presentation only; no subgrid material claim"
+          },
+          "sourceNodes": 16129,
+          "collarSourceNodes": 16641,
+          "refinedCells": 815,
+          "transitionCells": 486,
+          "totalCells": 15876,
+          "triangles": 101958,
+          "cellVertexRefs": 105197,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": -1.1568104807402335e-10,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only",
+          "initial": false,
+          "actualVertices": 55062,
+          "actualTriangles": 101958,
+          "dirtyProjectionChunks": 2,
+          "retainedChunks": 167,
+          "replacedChunks": 2,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000001907191823136145,
+          "waterProjection": "legacy coarse source datum projected over resolved land; no duplicate hydraulic stock",
+          "resolvedWater": null
+        },
+        "draw": 19731,
+        "receipt": null
+      },
+      {
+        "mode": "solid-collar",
+        "source": {
+          "schema": 1,
+          "owner": "native-situated-solid-worker",
+          "atlas": "atlas:body-one",
+          "revision": "final",
+          "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "meshFingerprint": "af07020a",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "compileMs": 15867.199999999953,
+          "patchSHA": "1a864c5c1b1483a49a6a6894351b55e6ae8af546e610b6a322e425da386bc942",
+          "fieldSHA": "db676588937725549c8cced808424a7b77886f8b16bfeab50451799b004058ec",
+          "geometrySHA": "f8edc6936ac98456365dda1330cddde2b91f676ef39e07611b53fa0d8a6d8e34",
+          "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+          "chunkSHAs": {
+            "0:0": "b5d4c53418b0d0b1a0439c2519ee710ee9fdd3955fed5722b07038c2d8eefdea",
+            "1:0": "78500c0d24bee666e6739ac383f6efa96f686e51aef628ff585339bed785a523",
+            "2:0": "2bf7e68119c9dbefed4611206ef9f17851eae08e488bf4025cb325f8f1f4dc53",
+            "3:0": "9a9d6887718fe954e6aa02d5c40db0d8f5272878e23a0ab11dca5c8d189276bf",
+            "4:0": "d2a8e0c5839fffe2d70f5e8c3118ef70a51d21332e91094f116492c1a4260acb",
+            "0:1": "bf67e6e8dfc0a66ebf1c3b07dea7bbd5aedce72aa25f0ba1e51cbbe6c88ae8fc",
+            "1:1": "da1d8aed533bb516a1ed610da2c14c33f2709b983c5bbef379943cec9661efef",
+            "2:1": "d52ec61161af4cdf5ba0cce34cc0a0fc5d68544567f313159a9a4c0015dba819",
+            "3:1": "f0f70fa917a2b7396230666ed1f32bd694f02238b95a1d165d83d9c61cda513a",
+            "4:1": "7c288bc92341645d7351383c43f3d09850b51145ae6ebc26dfa2f4205a72cf1c",
+            "0:2": "5e2d0d67b2b15bf6d05355cf1403b5f333e922dd8e4bde2b610fa1427835f9a9",
+            "1:2": "5bbc25ea1c6f83dbfbf7a23aeb967567184f6bf37eca6c88251bb577b8cac78e",
+            "2:2": "60b0801f4bb18a8906a96863bd96acaa29ac2e75048fe0c65c136bc13b0ab00b",
+            "3:2": "ab15d931da51892b7989f9e20b8cb3d60a1423534982e0682a2d0b4c820d5c27",
+            "4:2": "b1ebcfccc620c06da352dac6085d83e6c2ecc7177819e6b67da22132e082f285",
+            "0:3": "3fd5f5f5433c3366e18477c7a74f0d35c674205c0c0bf013a11d04cafa7e8157",
+            "1:3": "7b5513c13fe878a7124328160d0c6fd72d249b5d3924463541cda2146035c88c",
+            "2:3": "62581f72ce1c2f0aec1f82d9f4c1f705ba3b3383f5350bd27eb5519d2bdd69db",
+            "3:3": "9397962cb85b60e04d89c59eb2f4e4973d1aa5c8c70ceef424e5762a9ab854aa",
+            "4:3": "3ec74b9d5354b194f09ea169f4528c4ce02adca500e423f26c108b73bb2458c6",
+            "0:4": "8d1ef72d18bd9f4c1821c69f3c51b2df248b4b1100d993e0f0184a3b78508ebf",
+            "1:4": "3b311dc039da48efd67c4c700867a53c0981df88ee713940ada01c90804bc44c",
+            "2:4": "75ce3c29ced1f327f40162e070d0db42bc54a0edabacb89b47c44788e0c4a0ea",
+            "3:4": "d7503ea39f220696087b90d7eb4c0ecad5668b4c2fd329b9946ec701aa46c1df",
+            "4:4": "6aece0b9a3be0f43d11b2e7d21427a85e772813184e91b92e044f29356837bdd"
+          },
+          "requestMs": 0
+        },
+        "projection": {
+          "mode": "solid-collar",
+          "patchSHA": "1a864c5c1b1483a49a6a6894351b55e6ae8af546e610b6a322e425da386bc942",
+          "geometrySHA": "f8edc6936ac98456365dda1330cddde2b91f676ef39e07611b53fa0d8a6d8e34",
+          "fieldSHA": "db676588937725549c8cced808424a7b77886f8b16bfeab50451799b004058ec",
+          "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+          "source": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "parentTriangles": 101848,
+          "insideParentTriangles": 0,
+          "microTriangles": 33460,
+          "microVertices": 100380,
+          "microChunks": 25,
+          "positionMismatches": 0,
+          "microSeamVertices": 564,
+          "missingSeam": 0,
+          "verticalFaces": 1,
+          "undersideFaces": 0,
+          "waterTriangles": 0,
+          "rootPreserved": true,
+          "shadow": "off"
+        },
+        "meso": {
+          "signedProjection": {
+            "id": "patch:crater-south-rim",
+            "revision": 0,
+            "parentCellsSkipped": 36,
+            "parentCollarCells": 24,
+            "parentTriangles": 101848,
+            "microTriangles": 33460,
+            "microVertices": 100380,
+            "microChanged": 25,
+            "microRetained": 0,
+            "microRemoved": 0,
+            "matchedSeamEdges": 564,
+            "qualification": "native bounded occupancy mesh replaces parent cells; no second top surface"
+          },
+          "atlasWindow": {
+            "key": "centre",
+            "region": "world:basin",
+            "owner": "world:basin",
+            "origin": [
+              0,
+              0
+            ],
+            "bounds": {
+              "minX": -252,
+              "maxX": 252,
+              "minZ": -252,
+              "maxZ": 252
+            },
+            "size": 127,
+            "spacing": 4,
+            "kind": "owned-native-tile"
+          },
+          "projectionWorldOrigin": [
+            0,
+            0
+          ],
+          "waterAuthority": "no physical water in this atlas projection; terrain-only observation",
+          "materialProjection": {
+            "classes": [
+              52776,
+              95,
+              123,
+              2277
+            ],
+            "maximumWeightResidual": 0,
+            "qualification": "actual recorded node exposure weights; bilinear presentation only; no subgrid material claim"
+          },
+          "sourceNodes": 16129,
+          "collarSourceNodes": 16641,
+          "refinedCells": 815,
+          "transitionCells": 486,
+          "totalCells": 15876,
+          "triangles": 101958,
+          "cellVertexRefs": 105197,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": -1.1568104807402335e-10,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only",
+          "initial": false,
+          "actualVertices": 155651,
+          "actualTriangles": 135308,
+          "dirtyProjectionChunks": 2,
+          "retainedChunks": 167,
+          "replacedChunks": 2,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000002827258754223294,
+          "waterProjection": "legacy coarse source datum projected over resolved land; no duplicate hydraulic stock",
+          "resolvedWater": null
+        },
+        "draw": 53081,
+        "receipt": {
+          "revision": 0,
+          "modeledVolumeM3": 10017.670647309507,
+          "removedModeledGeometryM3": 0,
+          "material": "unknown; no excavation/extraction/load-bearing authorization",
+          "seam": {
+            "rawMicroBoundaryEdges": 564,
+            "matchedSeamEdges": 564,
+            "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+            "rawParentHeightErrorM": 0,
+            "parentEdgeCount": 60,
+            "microEdgeCount": 564,
+            "parentSplitTriangles": 60,
+            "microSplitTriangles": 0,
+            "parentCellsSkipped": 36,
+            "parentCollarCellsRetriangulated": 24,
+            "orientationErrors": 0,
+            "topology": {
+              "triangles": 33460,
+              "edges": 50472,
+              "degenerate": 0,
+              "verticalFaces": 0,
+              "undersideFaces": 0,
+              "upwardFaces": 33460,
+              "meshSignedVolume": 4906.132412642893,
+              "boundary": 564,
+              "internalBoundary": 0,
+              "nonManifold": 0,
+              "orientationMismatch": 0
+            },
+            "seamPoints": [
+              189,
+              163,
+              119,
+              97
+            ],
+            "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+          },
+          "history": [],
+          "column": {
+            "supported": true,
+            "intersectionsM": [
+              19.34121363
+            ],
+            "intervals": [
+              {
+                "from": -0.5,
+                "to": 19.34121363,
+                "occupancy": "modeled-solid"
+              },
+              {
+                "from": 19.34121363,
+                "to": 31.5,
+                "occupancy": "modeled-void"
+              }
+            ],
+            "surfaceOnlySupported": true,
+            "highestSurfaceM": 19.34121363,
+            "belowBand": "unknown",
+            "aboveBand": "unknown",
+            "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+            "authority": "bounded signed tetra occupancy",
+            "legacyHeightQuery": {
+              "supported": true,
+              "heightM": 19.34121363
+            },
+            "material": "unknown",
+            "bearingStrength": null,
+            "extractionAuthorized": false
+          }
+        }
+      },
+      {
+        "mode": "solid-cliff",
+        "source": {
+          "schema": 1,
+          "owner": "native-situated-solid-worker",
+          "atlas": "atlas:body-one",
+          "revision": "final",
+          "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "meshFingerprint": "af07020a",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "compileMs": 15867.199999999953,
+          "patchSHA": "9e0631a9dfdaec20d0ccc044bafc936d9b906805065ad5a9576707ada77aeb88",
+          "fieldSHA": "8d3a7f6ee130a357eeef2fd93e8694c545fa69e0e48c4faf0da4898e9a954008",
+          "geometrySHA": "7089d69e866ca2574e1b4f7a331a15e7088986f79e22e1284808e916ccdf9a4e",
+          "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+          "chunkSHAs": {
+            "0:0": "b5d4c53418b0d0b1a0439c2519ee710ee9fdd3955fed5722b07038c2d8eefdea",
+            "1:0": "78500c0d24bee666e6739ac383f6efa96f686e51aef628ff585339bed785a523",
+            "2:0": "2bf7e68119c9dbefed4611206ef9f17851eae08e488bf4025cb325f8f1f4dc53",
+            "3:0": "9a9d6887718fe954e6aa02d5c40db0d8f5272878e23a0ab11dca5c8d189276bf",
+            "4:0": "d2a8e0c5839fffe2d70f5e8c3118ef70a51d21332e91094f116492c1a4260acb",
+            "0:1": "bf67e6e8dfc0a66ebf1c3b07dea7bbd5aedce72aa25f0ba1e51cbbe6c88ae8fc",
+            "1:1": "da1d8aed533bb516a1ed610da2c14c33f2709b983c5bbef379943cec9661efef",
+            "2:1": "d52ec61161af4cdf5ba0cce34cc0a0fc5d68544567f313159a9a4c0015dba819",
+            "3:1": "f0f70fa917a2b7396230666ed1f32bd694f02238b95a1d165d83d9c61cda513a",
+            "4:1": "7c288bc92341645d7351383c43f3d09850b51145ae6ebc26dfa2f4205a72cf1c",
+            "0:2": "5e2d0d67b2b15bf6d05355cf1403b5f333e922dd8e4bde2b610fa1427835f9a9",
+            "1:2": "80aeedd5ab5baeeb9f619da3527a50d4d6f8da0057ac4f98371009fdef5477c1",
+            "2:2": "ff2f38a3cfdf45d6f90e39602c9ca842f58608b80fc6b1f544d895fdd1bba2a8",
+            "3:2": "b1a5819642d5c42c3c0424c688a7d7cfdc00a1cb9796b16dd092a217cbd89ee9",
+            "4:2": "b1ebcfccc620c06da352dac6085d83e6c2ecc7177819e6b67da22132e082f285",
+            "0:3": "3fd5f5f5433c3366e18477c7a74f0d35c674205c0c0bf013a11d04cafa7e8157",
+            "1:3": "241eded003cfb95588099375fa33e6cc56df80c126b6d458c7ae84f0889b0093",
+            "2:3": "92115435bbecb79a48ea047d7fc84e6f7a0886f7e8f4ccd0a0db42170369b7e2",
+            "3:3": "4abf0ba8c936db5f6154a1cb444b61be19b052c9171ab7b95124783f365a616b",
+            "4:3": "3ec74b9d5354b194f09ea169f4528c4ce02adca500e423f26c108b73bb2458c6",
+            "0:4": "8d1ef72d18bd9f4c1821c69f3c51b2df248b4b1100d993e0f0184a3b78508ebf",
+            "1:4": "3b311dc039da48efd67c4c700867a53c0981df88ee713940ada01c90804bc44c",
+            "2:4": "75ce3c29ced1f327f40162e070d0db42bc54a0edabacb89b47c44788e0c4a0ea",
+            "3:4": "d7503ea39f220696087b90d7eb4c0ecad5668b4c2fd329b9946ec701aa46c1df",
+            "4:4": "6aece0b9a3be0f43d11b2e7d21427a85e772813184e91b92e044f29356837bdd"
+          },
+          "requestMs": 0
+        },
+        "projection": {
+          "mode": "solid-cliff",
+          "patchSHA": "9e0631a9dfdaec20d0ccc044bafc936d9b906805065ad5a9576707ada77aeb88",
+          "geometrySHA": "7089d69e866ca2574e1b4f7a331a15e7088986f79e22e1284808e916ccdf9a4e",
+          "fieldSHA": "8d3a7f6ee130a357eeef2fd93e8694c545fa69e0e48c4faf0da4898e9a954008",
+          "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+          "source": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "parentTriangles": 101848,
+          "insideParentTriangles": 0,
+          "microTriangles": 32624,
+          "microVertices": 97872,
+          "microChunks": 25,
+          "positionMismatches": 0,
+          "microSeamVertices": 564,
+          "missingSeam": 0,
+          "verticalFaces": 1217,
+          "undersideFaces": 0,
+          "waterTriangles": 0,
+          "rootPreserved": true,
+          "shadow": "off"
+        },
+        "meso": {
+          "signedProjection": {
+            "id": "patch:crater-south-rim",
+            "revision": 1,
+            "parentCellsSkipped": 36,
+            "parentCollarCells": 24,
+            "parentTriangles": 101848,
+            "microTriangles": 32624,
+            "microVertices": 97872,
+            "microChanged": 6,
+            "microRetained": 19,
+            "microRemoved": 0,
+            "matchedSeamEdges": 564,
+            "qualification": "native bounded occupancy mesh replaces parent cells; no second top surface"
+          },
+          "atlasWindow": {
+            "key": "centre",
+            "region": "world:basin",
+            "owner": "world:basin",
+            "origin": [
+              0,
+              0
+            ],
+            "bounds": {
+              "minX": -252,
+              "maxX": 252,
+              "minZ": -252,
+              "maxZ": 252
+            },
+            "size": 127,
+            "spacing": 4,
+            "kind": "owned-native-tile"
+          },
+          "projectionWorldOrigin": [
+            0,
+            0
+          ],
+          "waterAuthority": "no physical water in this atlas projection; terrain-only observation",
+          "materialProjection": {
+            "classes": [
+              52776,
+              95,
+              123,
+              2277
+            ],
+            "maximumWeightResidual": 0,
+            "qualification": "actual recorded node exposure weights; bilinear presentation only; no subgrid material claim"
+          },
+          "sourceNodes": 16129,
+          "collarSourceNodes": 16641,
+          "refinedCells": 815,
+          "transitionCells": 486,
+          "totalCells": 15876,
+          "triangles": 101958,
+          "cellVertexRefs": 105197,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": -1.1568104807402335e-10,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only",
+          "initial": false,
+          "actualVertices": 153143,
+          "actualTriangles": 134472,
+          "dirtyProjectionChunks": 0,
+          "retainedChunks": 169,
+          "replacedChunks": 0,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000002827258754223294,
+          "waterProjection": "legacy coarse source datum projected over resolved land; no duplicate hydraulic stock",
+          "resolvedWater": null
+        },
+        "draw": 52245,
+        "receipt": {
+          "revision": 1,
+          "modeledVolumeM3": 9731.222561270912,
+          "removedModeledGeometryM3": 286.44808603859565,
+          "material": "unknown; no excavation/extraction/load-bearing authorization",
+          "seam": {
+            "rawMicroBoundaryEdges": 564,
+            "matchedSeamEdges": 564,
+            "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+            "rawParentHeightErrorM": 0,
+            "parentEdgeCount": 60,
+            "microEdgeCount": 564,
+            "parentSplitTriangles": 60,
+            "microSplitTriangles": 0,
+            "parentCellsSkipped": 36,
+            "parentCollarCellsRetriangulated": 24,
+            "orientationErrors": 0,
+            "topology": {
+              "triangles": 32624,
+              "edges": 49218,
+              "degenerate": 0,
+              "verticalFaces": 1216,
+              "undersideFaces": 0,
+              "upwardFaces": 31352,
+              "meshSignedVolume": 4619.684326604337,
+              "boundary": 564,
+              "internalBoundary": 0,
+              "nonManifold": 0,
+              "orientationMismatch": 0
+            },
+            "seamPoints": [
+              189,
+              163,
+              119,
+              97
+            ],
+            "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+          },
+          "history": [
+            {
+              "id": "scarp-notch",
+              "revision": 1,
+              "changedNodes": 4210,
+              "positiveNodesRemoved": 2712,
+              "reportedNodeCountIsNotVolume": true,
+              "volumeBeforeM3": 10017.670647309507,
+              "volumeAfterM3": 9731.222561270912,
+              "removedModeledGeometryM3": 286.44808603859565,
+              "materialStockDebitedM3": 0,
+              "extractionAuthorized": false,
+              "minFieldDelta": -6.776688750000002,
+              "dirtyChunks": 6,
+              "dirtyIds": [
+                "1:2",
+                "1:3",
+                "2:2",
+                "2:3",
+                "3:2",
+                "3:3"
+              ],
+              "rebuiltCells": 38400,
+              "totalChunks": 25,
+              "meaning": "declared local geometrical scarp cut, not natural erosion simulation or material extraction",
+              "unaffectedChunksRetained": 19,
+              "sourceRevision": "final",
+              "sourceFingerprint": "af07020a",
+              "seam": {
+                "rawMicroBoundaryEdges": 564,
+                "matchedSeamEdges": 564,
+                "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+                "rawParentHeightErrorM": 0,
+                "parentEdgeCount": 60,
+                "microEdgeCount": 564,
+                "parentSplitTriangles": 60,
+                "microSplitTriangles": 0,
+                "parentCellsSkipped": 36,
+                "parentCollarCellsRetriangulated": 24,
+                "orientationErrors": 0,
+                "topology": {
+                  "triangles": 32624,
+                  "edges": 49218,
+                  "degenerate": 0,
+                  "verticalFaces": 1216,
+                  "undersideFaces": 0,
+                  "upwardFaces": 31352,
+                  "meshSignedVolume": 4619.684326604337,
+                  "boundary": 564,
+                  "internalBoundary": 0,
+                  "nonManifold": 0,
+                  "orientationMismatch": 0
+                },
+                "seamPoints": [
+                  189,
+                  163,
+                  119,
+                  97
+                ],
+                "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+              }
+            }
+          ],
+          "column": {
+            "supported": true,
+            "intersectionsM": [
+              19.34121363
+            ],
+            "intervals": [
+              {
+                "from": -0.5,
+                "to": 19.34121363,
+                "occupancy": "modeled-solid"
+              },
+              {
+                "from": 19.34121363,
+                "to": 31.5,
+                "occupancy": "modeled-void"
+              }
+            ],
+            "surfaceOnlySupported": true,
+            "highestSurfaceM": 19.34121363,
+            "belowBand": "unknown",
+            "aboveBand": "unknown",
+            "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+            "authority": "bounded signed tetra occupancy",
+            "legacyHeightQuery": {
+              "supported": true,
+              "heightM": 19.34121363
+            },
+            "material": "unknown",
+            "bearingStrength": null,
+            "extractionAuthorized": false
+          }
+        }
+      },
+      {
+        "mode": "solid-undercut",
+        "source": {
+          "schema": 1,
+          "owner": "native-situated-solid-worker",
+          "atlas": "atlas:body-one",
+          "revision": "final",
+          "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "meshFingerprint": "af07020a",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "compileMs": 15867.199999999953,
+          "patchSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+          "fieldSHA": "5646564f018e4894115a0bc86d7769507e722761933df262fd306fdf357920fc",
+          "geometrySHA": "05f2eaa04dfc5f3c1f58260157d303beef75558ac145d59ab790f173c025ddbe",
+          "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+          "chunkSHAs": {
+            "0:0": "b5d4c53418b0d0b1a0439c2519ee710ee9fdd3955fed5722b07038c2d8eefdea",
+            "1:0": "78500c0d24bee666e6739ac383f6efa96f686e51aef628ff585339bed785a523",
+            "2:0": "4151b3d636e6d5466abfdac67827d1f9a10fceee056b933513db5d710ecc21a1",
+            "3:0": "9a9d6887718fe954e6aa02d5c40db0d8f5272878e23a0ab11dca5c8d189276bf",
+            "4:0": "d2a8e0c5839fffe2d70f5e8c3118ef70a51d21332e91094f116492c1a4260acb",
+            "0:1": "bf67e6e8dfc0a66ebf1c3b07dea7bbd5aedce72aa25f0ba1e51cbbe6c88ae8fc",
+            "1:1": "da1d8aed533bb516a1ed610da2c14c33f2709b983c5bbef379943cec9661efef",
+            "2:1": "9bd753315182f8bab2d7b894e93a0c676af9a84537d583594452a087fcf9760c",
+            "3:1": "f0f70fa917a2b7396230666ed1f32bd694f02238b95a1d165d83d9c61cda513a",
+            "4:1": "7c288bc92341645d7351383c43f3d09850b51145ae6ebc26dfa2f4205a72cf1c",
+            "0:2": "5e2d0d67b2b15bf6d05355cf1403b5f333e922dd8e4bde2b610fa1427835f9a9",
+            "1:2": "a6cbb9fb5f264decd9ac29010c2183ec1929481088d3ece939e8e107e3b25a83",
+            "2:2": "4c815b26743214cd4e5ff1d3e285d7cbab519a7261750c0091815931d3d8bccd",
+            "3:2": "b1a5819642d5c42c3c0424c688a7d7cfdc00a1cb9796b16dd092a217cbd89ee9",
+            "4:2": "b1ebcfccc620c06da352dac6085d83e6c2ecc7177819e6b67da22132e082f285",
+            "0:3": "3fd5f5f5433c3366e18477c7a74f0d35c674205c0c0bf013a11d04cafa7e8157",
+            "1:3": "241eded003cfb95588099375fa33e6cc56df80c126b6d458c7ae84f0889b0093",
+            "2:3": "92115435bbecb79a48ea047d7fc84e6f7a0886f7e8f4ccd0a0db42170369b7e2",
+            "3:3": "4abf0ba8c936db5f6154a1cb444b61be19b052c9171ab7b95124783f365a616b",
+            "4:3": "3ec74b9d5354b194f09ea169f4528c4ce02adca500e423f26c108b73bb2458c6",
+            "0:4": "8d1ef72d18bd9f4c1821c69f3c51b2df248b4b1100d993e0f0184a3b78508ebf",
+            "1:4": "3b311dc039da48efd67c4c700867a53c0981df88ee713940ada01c90804bc44c",
+            "2:4": "75ce3c29ced1f327f40162e070d0db42bc54a0edabacb89b47c44788e0c4a0ea",
+            "3:4": "d7503ea39f220696087b90d7eb4c0ecad5668b4c2fd329b9946ec701aa46c1df",
+            "4:4": "6aece0b9a3be0f43d11b2e7d21427a85e772813184e91b92e044f29356837bdd"
+          },
+          "requestMs": 17597.100000000093
+        },
+        "projection": {
+          "mode": "solid-undercut",
+          "patchSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+          "geometrySHA": "05f2eaa04dfc5f3c1f58260157d303beef75558ac145d59ab790f173c025ddbe",
+          "fieldSHA": "5646564f018e4894115a0bc86d7769507e722761933df262fd306fdf357920fc",
+          "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+          "source": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "parentTriangles": 101848,
+          "insideParentTriangles": 0,
+          "microTriangles": 34920,
+          "microVertices": 104760,
+          "microChunks": 25,
+          "positionMismatches": 0,
+          "microSeamVertices": 564,
+          "missingSeam": 0,
+          "verticalFaces": 1191,
+          "undersideFaces": 1006,
+          "waterTriangles": 0,
+          "rootPreserved": true,
+          "shadow": "off"
+        },
+        "meso": {
+          "signedProjection": {
+            "id": "patch:crater-south-rim",
+            "revision": 2,
+            "parentCellsSkipped": 36,
+            "parentCollarCells": 24,
+            "parentTriangles": 101848,
+            "microTriangles": 34920,
+            "microVertices": 104760,
+            "microChanged": 4,
+            "microRetained": 21,
+            "microRemoved": 0,
+            "matchedSeamEdges": 564,
+            "qualification": "native bounded occupancy mesh replaces parent cells; no second top surface"
+          },
+          "atlasWindow": {
+            "key": "centre",
+            "region": "world:basin",
+            "owner": "world:basin",
+            "origin": [
+              0,
+              0
+            ],
+            "bounds": {
+              "minX": -252,
+              "maxX": 252,
+              "minZ": -252,
+              "maxZ": 252
+            },
+            "size": 127,
+            "spacing": 4,
+            "kind": "owned-native-tile"
+          },
+          "projectionWorldOrigin": [
+            0,
+            0
+          ],
+          "waterAuthority": "no physical water in this atlas projection; terrain-only observation",
+          "materialProjection": {
+            "classes": [
+              52776,
+              95,
+              123,
+              2277
+            ],
+            "maximumWeightResidual": 0,
+            "qualification": "actual recorded node exposure weights; bilinear presentation only; no subgrid material claim"
+          },
+          "sourceNodes": 16129,
+          "collarSourceNodes": 16641,
+          "refinedCells": 815,
+          "transitionCells": 486,
+          "totalCells": 15876,
+          "triangles": 101958,
+          "cellVertexRefs": 105197,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": -1.1568104807402335e-10,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only",
+          "initial": false,
+          "actualVertices": 160031,
+          "actualTriangles": 136768,
+          "dirtyProjectionChunks": 0,
+          "retainedChunks": 169,
+          "replacedChunks": 0,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000002827258754223294,
+          "waterProjection": "legacy coarse source datum projected over resolved land; no duplicate hydraulic stock",
+          "resolvedWater": null
+        },
+        "draw": 54541,
+        "receipt": {
+          "revision": 2,
+          "modeledVolumeM3": 9644.295092266872,
+          "removedModeledGeometryM3": 373.3755550426358,
+          "material": "unknown; no excavation/extraction/load-bearing authorization",
+          "seam": {
+            "rawMicroBoundaryEdges": 564,
+            "matchedSeamEdges": 564,
+            "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+            "rawParentHeightErrorM": 0,
+            "parentEdgeCount": 60,
+            "microEdgeCount": 564,
+            "parentSplitTriangles": 60,
+            "microSplitTriangles": 0,
+            "parentCellsSkipped": 36,
+            "parentCollarCellsRetriangulated": 24,
+            "orientationErrors": 0,
+            "topology": {
+              "triangles": 34920,
+              "edges": 52662,
+              "degenerate": 0,
+              "verticalFaces": 1190,
+              "undersideFaces": 1006,
+              "upwardFaces": 32399,
+              "meshSignedVolume": 4532.75685760026,
+              "boundary": 564,
+              "internalBoundary": 0,
+              "nonManifold": 0,
+              "orientationMismatch": 0
+            },
+            "seamPoints": [
+              189,
+              163,
+              119,
+              97
+            ],
+            "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+          },
+          "history": [
+            {
+              "id": "scarp-notch",
+              "revision": 1,
+              "changedNodes": 4210,
+              "positiveNodesRemoved": 2712,
+              "reportedNodeCountIsNotVolume": true,
+              "volumeBeforeM3": 10017.670647309507,
+              "volumeAfterM3": 9731.222561270912,
+              "removedModeledGeometryM3": 286.44808603859565,
+              "materialStockDebitedM3": 0,
+              "extractionAuthorized": false,
+              "minFieldDelta": -6.776688750000002,
+              "dirtyChunks": 6,
+              "dirtyIds": [
+                "1:2",
+                "1:3",
+                "2:2",
+                "2:3",
+                "3:2",
+                "3:3"
+              ],
+              "rebuiltCells": 38400,
+              "totalChunks": 25,
+              "meaning": "declared local geometrical scarp cut, not natural erosion simulation or material extraction",
+              "unaffectedChunksRetained": 19,
+              "sourceRevision": "final",
+              "sourceFingerprint": "af07020a",
+              "seam": {
+                "rawMicroBoundaryEdges": 564,
+                "matchedSeamEdges": 564,
+                "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+                "rawParentHeightErrorM": 0,
+                "parentEdgeCount": 60,
+                "microEdgeCount": 564,
+                "parentSplitTriangles": 60,
+                "microSplitTriangles": 0,
+                "parentCellsSkipped": 36,
+                "parentCollarCellsRetriangulated": 24,
+                "orientationErrors": 0,
+                "topology": {
+                  "triangles": 32624,
+                  "edges": 49218,
+                  "degenerate": 0,
+                  "verticalFaces": 1216,
+                  "undersideFaces": 0,
+                  "upwardFaces": 31352,
+                  "meshSignedVolume": 4619.684326604337,
+                  "boundary": 564,
+                  "internalBoundary": 0,
+                  "nonManifold": 0,
+                  "orientationMismatch": 0
+                },
+                "seamPoints": [
+                  189,
+                  163,
+                  119,
+                  97
+                ],
+                "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+              }
+            },
+            {
+              "id": "arched-undercut",
+              "revision": 2,
+              "changedNodes": 1472,
+              "positiveNodesRemoved": 686,
+              "reportedNodeCountIsNotVolume": true,
+              "volumeBeforeM3": 9731.222561270912,
+              "volumeAfterM3": 9644.295092266872,
+              "removedModeledGeometryM3": 86.92746900404018,
+              "materialStockDebitedM3": 0,
+              "extractionAuthorized": false,
+              "minFieldDelta": -17.016904618203608,
+              "dirtyChunks": 6,
+              "dirtyIds": [
+                "1:0",
+                "1:1",
+                "1:2",
+                "2:0",
+                "2:1",
+                "2:2"
+              ],
+              "rebuiltCells": 38400,
+              "totalChunks": 25,
+              "meaning": "connected horizontal void beneath parent terrain, actual modeled occupancy, no extraction/material authorization",
+              "unaffectedChunksRetained": 19,
+              "sourceRevision": "final",
+              "sourceFingerprint": "af07020a",
+              "seam": {
+                "rawMicroBoundaryEdges": 564,
+                "matchedSeamEdges": 564,
+                "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+                "rawParentHeightErrorM": 0,
+                "parentEdgeCount": 60,
+                "microEdgeCount": 564,
+                "parentSplitTriangles": 60,
+                "microSplitTriangles": 0,
+                "parentCellsSkipped": 36,
+                "parentCollarCellsRetriangulated": 24,
+                "orientationErrors": 0,
+                "topology": {
+                  "triangles": 34920,
+                  "edges": 52662,
+                  "degenerate": 0,
+                  "verticalFaces": 1190,
+                  "undersideFaces": 1006,
+                  "upwardFaces": 32399,
+                  "meshSignedVolume": 4532.75685760026,
+                  "boundary": 564,
+                  "internalBoundary": 0,
+                  "nonManifold": 0,
+                  "orientationMismatch": 0
+                },
+                "seamPoints": [
+                  189,
+                  163,
+                  119,
+                  97
+                ],
+                "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+              }
+            }
+          ],
+          "column": {
+            "supported": true,
+            "intersectionsM": [
+              9.021781169062056,
+              12.979072043644997,
+              19.34121363
+            ],
+            "intervals": [
+              {
+                "from": -0.5,
+                "to": 9.021781169062056,
+                "occupancy": "modeled-solid"
+              },
+              {
+                "from": 9.021781169062056,
+                "to": 12.979072043644997,
+                "occupancy": "modeled-void"
+              },
+              {
+                "from": 12.979072043644997,
+                "to": 19.34121363,
+                "occupancy": "modeled-solid"
+              },
+              {
+                "from": 19.34121363,
+                "to": 31.5,
+                "occupancy": "modeled-void"
+              }
+            ],
+            "surfaceOnlySupported": false,
+            "highestSurfaceM": 19.34121363,
+            "belowBand": "unknown",
+            "aboveBand": "unknown",
+            "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+            "authority": "bounded signed tetra occupancy",
+            "legacyHeightQuery": {
+              "supported": false,
+              "reason": "multi-valued or no surface; consumer must use occupancy/intersections"
+            },
+            "material": "unknown",
+            "bearingStrength": null,
+            "extractionAuthorized": false
+          }
+        }
+      },
+      {
+        "mode": "solid-parent",
+        "source": {
+          "schema": 1,
+          "owner": "native-situated-solid-worker",
+          "atlas": "atlas:body-one",
+          "revision": "final",
+          "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "meshFingerprint": "af07020a",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "compileMs": 15867.199999999953,
+          "requestMs": 0
+        },
+        "projection": {
+          "mode": "solid-parent",
+          "patchSHA": null,
+          "geometrySHA": null,
+          "fieldSHA": null,
+          "parentReplacementsSHA": null,
+          "source": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "parentTriangles": 101958,
+          "insideParentTriangles": 734,
+          "microTriangles": 0,
+          "microVertices": 0,
+          "microChunks": 0,
+          "positionMismatches": 0,
+          "microSeamVertices": 0,
+          "missingSeam": 0,
+          "verticalFaces": 0,
+          "undersideFaces": 0,
+          "waterTriangles": 0,
+          "rootPreserved": true,
+          "shadow": "off"
+        },
+        "meso": {
+          "signedProjection": null,
+          "atlasWindow": {
+            "key": "centre",
+            "region": "world:basin",
+            "owner": "world:basin",
+            "origin": [
+              0,
+              0
+            ],
+            "bounds": {
+              "minX": -252,
+              "maxX": 252,
+              "minZ": -252,
+              "maxZ": 252
+            },
+            "size": 127,
+            "spacing": 4,
+            "kind": "owned-native-tile"
+          },
+          "projectionWorldOrigin": [
+            0,
+            0
+          ],
+          "waterAuthority": "no physical water in this atlas projection; terrain-only observation",
+          "materialProjection": {
+            "classes": [
+              52567,
+              95,
+              123,
+              2277
+            ],
+            "maximumWeightResidual": 0,
+            "qualification": "actual recorded node exposure weights; bilinear presentation only; no subgrid material claim"
+          },
+          "sourceNodes": 16129,
+          "collarSourceNodes": 16641,
+          "refinedCells": 815,
+          "transitionCells": 486,
+          "totalCells": 15876,
+          "triangles": 101958,
+          "cellVertexRefs": 105197,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": -1.1568104807402335e-10,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only",
+          "initial": false,
+          "actualVertices": 55062,
+          "actualTriangles": 101958,
+          "dirtyProjectionChunks": 2,
+          "retainedChunks": 167,
+          "replacedChunks": 2,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000001907191823136145,
+          "waterProjection": "legacy coarse source datum projected over resolved land; no duplicate hydraulic stock",
+          "resolvedWater": null
+        },
+        "draw": 19731,
+        "receipt": null
+      }
+    ],
+    "gpuChunkComparison": {
+      "cliff": 6,
+      "undercut": 4,
+      "nativeDirtyEach": 6
+    },
+    "controls": "actual topology dropdown and patch focus exercised",
+    "errors": []
+  },
+  "live": {
+    "bytes": {
+      "commit": "abe6e0e05f711025b5bd77cc63effc6579ee9eb8",
+      "files": 9,
+      "attempt": 3
+    },
+    "actual": {
+      "reports": [
+        {
+          "mode": "solid-undercut",
+          "projection": {
+            "mode": "solid-undercut",
+            "patchSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+            "geometrySHA": "05f2eaa04dfc5f3c1f58260157d303beef75558ac145d59ab790f173c025ddbe",
+            "fieldSHA": "5646564f018e4894115a0bc86d7769507e722761933df262fd306fdf357920fc",
+            "parentReplacementsSHA": "3c95abc4302da98bc0c70c18ac204870d8d24096e8b6131e3f3906abb4097c33",
+            "source": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+            "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+            "parentTriangles": 101848,
+            "insideParentTriangles": 0,
+            "microTriangles": 34920,
+            "microVertices": 104760,
+            "microChunks": 25,
+            "positionMismatches": 0,
+            "microSeamVertices": 564,
+            "missingSeam": 0,
+            "verticalFaces": 1191,
+            "undersideFaces": 1006,
+            "waterTriangles": 0,
+            "rootPreserved": true,
+            "shadow": "off"
+          },
+          "receipt": {
+            "revision": 2,
+            "modeledVolumeM3": 9644.295092266872,
+            "removedModeledGeometryM3": 373.3755550426358,
+            "material": "unknown; no excavation/extraction/load-bearing authorization",
+            "seam": {
+              "rawMicroBoundaryEdges": 564,
+              "matchedSeamEdges": 564,
+              "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+              "rawParentHeightErrorM": 0,
+              "parentEdgeCount": 60,
+              "microEdgeCount": 564,
+              "parentSplitTriangles": 60,
+              "microSplitTriangles": 0,
+              "parentCellsSkipped": 36,
+              "parentCollarCellsRetriangulated": 24,
+              "orientationErrors": 0,
+              "topology": {
+                "triangles": 34920,
+                "edges": 52662,
+                "degenerate": 0,
+                "verticalFaces": 1190,
+                "undersideFaces": 1006,
+                "upwardFaces": 32399,
+                "meshSignedVolume": 4532.75685760026,
+                "boundary": 564,
+                "internalBoundary": 0,
+                "nonManifold": 0,
+                "orientationMismatch": 0
+              },
+              "seamPoints": [
+                189,
+                163,
+                119,
+                97
+              ],
+              "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+            },
+            "history": [
+              {
+                "id": "scarp-notch",
+                "revision": 1,
+                "changedNodes": 4210,
+                "positiveNodesRemoved": 2712,
+                "reportedNodeCountIsNotVolume": true,
+                "volumeBeforeM3": 10017.670647309507,
+                "volumeAfterM3": 9731.222561270912,
+                "removedModeledGeometryM3": 286.44808603859565,
+                "materialStockDebitedM3": 0,
+                "extractionAuthorized": false,
+                "minFieldDelta": -6.776688750000002,
+                "dirtyChunks": 6,
+                "dirtyIds": [
+                  "1:2",
+                  "1:3",
+                  "2:2",
+                  "2:3",
+                  "3:2",
+                  "3:3"
+                ],
+                "rebuiltCells": 38400,
+                "totalChunks": 25,
+                "meaning": "declared local geometrical scarp cut, not natural erosion simulation or material extraction",
+                "unaffectedChunksRetained": 19,
+                "sourceRevision": "final",
+                "sourceFingerprint": "af07020a",
+                "seam": {
+                  "rawMicroBoundaryEdges": 564,
+                  "matchedSeamEdges": 564,
+                  "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+                  "rawParentHeightErrorM": 0,
+                  "parentEdgeCount": 60,
+                  "microEdgeCount": 564,
+                  "parentSplitTriangles": 60,
+                  "microSplitTriangles": 0,
+                  "parentCellsSkipped": 36,
+                  "parentCollarCellsRetriangulated": 24,
+                  "orientationErrors": 0,
+                  "topology": {
+                    "triangles": 32624,
+                    "edges": 49218,
+                    "degenerate": 0,
+                    "verticalFaces": 1216,
+                    "undersideFaces": 0,
+                    "upwardFaces": 31352,
+                    "meshSignedVolume": 4619.684326604337,
+                    "boundary": 564,
+                    "internalBoundary": 0,
+                    "nonManifold": 0,
+                    "orientationMismatch": 0
+                  },
+                  "seamPoints": [
+                    189,
+                    163,
+                    119,
+                    97
+                  ],
+                  "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+                }
+              },
+              {
+                "id": "arched-undercut",
+                "revision": 2,
+                "changedNodes": 1472,
+                "positiveNodesRemoved": 686,
+                "reportedNodeCountIsNotVolume": true,
+                "volumeBeforeM3": 9731.222561270912,
+                "volumeAfterM3": 9644.295092266872,
+                "removedModeledGeometryM3": 86.92746900404018,
+                "materialStockDebitedM3": 0,
+                "extractionAuthorized": false,
+                "minFieldDelta": -17.016904618203608,
+                "dirtyChunks": 6,
+                "dirtyIds": [
+                  "1:0",
+                  "1:1",
+                  "1:2",
+                  "2:0",
+                  "2:1",
+                  "2:2"
+                ],
+                "rebuiltCells": 38400,
+                "totalChunks": 25,
+                "meaning": "connected horizontal void beneath parent terrain, actual modeled occupancy, no extraction/material authorization",
+                "unaffectedChunksRetained": 19,
+                "sourceRevision": "final",
+                "sourceFingerprint": "af07020a",
+                "seam": {
+                  "rawMicroBoundaryEdges": 564,
+                  "matchedSeamEdges": 564,
+                  "rawMicroParentHeightErrorM": 6.039613253960852e-14,
+                  "rawParentHeightErrorM": 0,
+                  "parentEdgeCount": 60,
+                  "microEdgeCount": 564,
+                  "parentSplitTriangles": 60,
+                  "microSplitTriangles": 0,
+                  "parentCellsSkipped": 36,
+                  "parentCollarCellsRetriangulated": 24,
+                  "orientationErrors": 0,
+                  "topology": {
+                    "triangles": 34920,
+                    "edges": 52662,
+                    "degenerate": 0,
+                    "verticalFaces": 1190,
+                    "undersideFaces": 1006,
+                    "upwardFaces": 32399,
+                    "meshSignedVolume": 4532.75685760026,
+                    "boundary": 564,
+                    "internalBoundary": 0,
+                    "nonManifold": 0,
+                    "orientationMismatch": 0
+                  },
+                  "seamPoints": [
+                    189,
+                    163,
+                    119,
+                    97
+                  ],
+                  "qualification": "whole native parent cells replaced; exact shared polyline, seam vertices inserted on both meshes, no duplicate top geometry"
+                }
+              }
+            ],
+            "column": {
+              "supported": true,
+              "intersectionsM": [
+                9.021781169062056,
+                12.979072043644997,
+                19.34121363
+              ],
+              "intervals": [
+                {
+                  "from": -0.5,
+                  "to": 9.021781169062056,
+                  "occupancy": "modeled-solid"
+                },
+                {
+                  "from": 9.021781169062056,
+                  "to": 12.979072043644997,
+                  "occupancy": "modeled-void"
+                },
+                {
+                  "from": 12.979072043644997,
+                  "to": 19.34121363,
+                  "occupancy": "modeled-solid"
+                },
+                {
+                  "from": 19.34121363,
+                  "to": 31.5,
+                  "occupancy": "modeled-void"
+                }
+              ],
+              "surfaceOnlySupported": false,
+              "highestSurfaceM": 19.34121363,
+              "belowBand": "unknown",
+              "aboveBand": "unknown",
+              "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+              "authority": "bounded signed tetra occupancy",
+              "legacyHeightQuery": {
+                "supported": false,
+                "reason": "multi-valued or no surface; consumer must use occupancy/intersections"
+              },
+              "material": "unknown",
+              "bearingStrength": null,
+              "extractionAuthorized": false
+            }
+          }
+        },
+        {
+          "mode": "solid-parent",
+          "projection": {
+            "mode": "solid-parent",
+            "patchSHA": null,
+            "geometrySHA": null,
+            "fieldSHA": null,
+            "parentReplacementsSHA": null,
+            "source": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+            "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+            "parentTriangles": 101958,
+            "insideParentTriangles": 734,
+            "microTriangles": 0,
+            "microVertices": 0,
+            "microChunks": 0,
+            "positionMismatches": 0,
+            "microSeamVertices": 0,
+            "missingSeam": 0,
+            "verticalFaces": 0,
+            "undersideFaces": 0,
+            "waterTriangles": 0,
+            "rootPreserved": true,
+            "shadow": "off"
+          },
+          "receipt": null
+        }
+      ],
+      "errors": [],
+      "source": "abe6e0e05f711025b5bd77cc63effc6579ee9eb8"
+    },
+    "warm": {
+      "day": 87,
+      "time": 24185,
+      "errors": []
+    }
+  },
+  "failedBrowserQualification": {
+    "run": 53100479448,
+    "reason": "asserted all six changed source field chunks must have changed GPU geometry; four geometry digests actually changed; corrected exact comparison, source/geometry unchanged"
+  },
+  "qualificationNotes": [
+    "Known source lot and all previous runtime files untouched",
+    "No private compute, private writes or canonical adoption",
+    "No artificial natural geological history or extraction/strength entitlement; patch geometry is a declared occupancy control"
+  ],
+  "next": "DT004R2-cross-scale-feature-continuity-and-lod"
+}
