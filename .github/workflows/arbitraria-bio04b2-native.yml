@@ -1,0 +1,23 @@
+name: Arbitraria BIO04B2 native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/bio04b2-native-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {mode: open, experiment: carcass-funded-open}
+          - {mode: sealed, experiment: carcass-funded-open}
+          - {mode: off, experiment: carcass-funded-open}
+          - {mode: open, experiment: carcass-shared-open}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/bio04b2-native.mjs ${{ matrix.mode }} ${{ matrix.experiment }}
