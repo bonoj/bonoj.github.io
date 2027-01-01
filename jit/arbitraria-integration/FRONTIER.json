@@ -12,34 +12,22 @@
   "donors": "DONORS.json",
   "inFlight": {
     "milestone": "BIO03C2B-actual-regional-portal-arrival-control",
-    "phase": "qualified natural survey and original failed pair; alternate stocked native approach advancing",
-    "firstNativeCommit": "89c1772d09d752916dc9604b92479495a8d57ac9",
-    "firstNativeRun": 53139108975,
-    "nearNativeCommit": "127326b2d255cbb6e98b489bd90ed220d2ea7e1b",
-    "nearNativeRun": 53139692778,
-    "naturalBrowserRun": 53139499136,
-    "failedBrowserRun": 53139818320,
-    "rawReceipts": [
-      {
-        "path": "jit/arbitraria-integration/evidence/BIO03C2B-native-survey.json",
-        "mode": "100644",
-        "type": "blob",
-        "sha": "81967fd4f99b9caac26d0e70fb3b18c352ca5ff8"
-      },
-      {
-        "path": "jit/arbitraria-integration/evidence/BIO03C2B-native-portal-open.json",
-        "mode": "100644",
-        "type": "blob",
-        "sha": "cd6f9d83ca38dfcbb7fc291225f3b0f59a11b564"
-      },
-      {
-        "path": "jit/arbitraria-integration/evidence/BIO03C2B-native-portal-sealed.json",
-        "mode": "100644",
-        "type": "blob",
-        "sha": "0a0cf3243e915d22517dea6865112c07a41e2ceb"
-      }
-    ],
-    "priorPublished": "0e400fc3db2113d90fbbe06f8ac9846eded40911"
+    "phase": "live-publication-verification",
+    "source": "ad18b78680b216dc45e03e35a5908fa13625abaa",
+    "published": "02abf2c4412ed3f1e8a44dae789aa8ea96a90636",
+    "exactFiles": 12,
+    "nativeRuns": {
+      "surveyFirst": 53139108975,
+      "alternate": 53139692778
+    },
+    "browserRuns": {
+      "natural": 53139499136,
+      "first": 53139818320,
+      "alternateOpen": 53140538795,
+      "alternateSealed": 53140106140
+    },
+    "qualification": "five actual controlled native arrivals; exact matched same-path sealed denial and local browser continuous arrival",
+    "next": "BIO04A-native-civic-subsistence-and-finite-gathering"
   },
   "publication": {
     "branch": "master",
