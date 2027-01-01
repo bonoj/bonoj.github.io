@@ -1,0 +1,399 @@
+{
+  "schema": 1,
+  "source": "5f78b6949d147d24d7fdbfa3db68b04e51c4f966",
+  "nativeRun": 53097941813,
+  "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+  "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+  "native": [
+    {
+      "mode": "atlas-overview-base",
+      "region": "view:atlas-overview",
+      "kind": "coarse-presentation-only",
+      "origin": [
+        252,
+        252
+      ],
+      "spacing": 8,
+      "epoch": 60013,
+      "heightSHA": "75f198fe14813381156ed5234a963cd884c95700ef6aedd2182f635db9ffbbf1",
+      "collarSHA": "2063cdd1c50003222807554f11856f07f60c956844766058b1df12d0bba5870e",
+      "materialSHA": "c5cc2976df16c1283999a4c8e420067e364d8d88bd5fbb4dca22dfe02c5a9ec0",
+      "mesoSHA": "718d1d2c1fb253bc7cdc4a4d0e871fb7242dda0b4a566eb394546873961f64ec",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 763,
+        "transitionCells": 518,
+        "totalCells": 15876,
+        "triangles": 118232,
+        "cellVertexRefs": 113155,
+        "changedCells": 1907,
+        "dirtyChunks": 37,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 2.7284841053187847e-12,
+        "globalIntegralDeltaM3": -9.294550962213322e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": null,
+      "windowFeatures": [],
+      "localRevision": "overview:"
+    },
+    {
+      "mode": "atlas-overview-cross",
+      "region": "view:atlas-overview",
+      "kind": "coarse-presentation-only",
+      "origin": [
+        252,
+        252
+      ],
+      "spacing": 8,
+      "epoch": 70013,
+      "heightSHA": "7a075479fb7c2fe19fb739aad6934c57fd28844f05e95d739f18e5633c02ae70",
+      "collarSHA": "03442d66a56f462fc19ceb614fd3ca81bade634e5eee259d742646f08d267fc7",
+      "materialSHA": "c5cc2976df16c1283999a4c8e420067e364d8d88bd5fbb4dca22dfe02c5a9ec0",
+      "mesoSHA": "ab9602454ca40ae111d1283967f7d47bfa487b72b6932274bf24663a0eaa98b0",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 890,
+        "transitionCells": 637,
+        "totalCells": 15876,
+        "triangles": 119632,
+        "cellVertexRefs": 114149,
+        "changedCells": 1332,
+        "dirtyChunks": 23,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 2.7284841053187847e-12,
+        "globalIntegralDeltaM3": -9.590163385642114e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": null,
+      "windowFeatures": [
+        "plate:atlas:seam-ridge:70013"
+      ],
+      "localRevision": "overview:plate:atlas:seam-ridge:70013"
+    },
+    {
+      "mode": "atlas-overview-final",
+      "region": "view:atlas-overview",
+      "kind": "coarse-presentation-only",
+      "origin": [
+        252,
+        252
+      ],
+      "spacing": 8,
+      "epoch": 80013,
+      "heightSHA": "a44e690027c08aa191b7c075e6b926b23f2f91a4fca930b8f0ddaedf77cfe53e",
+      "collarSHA": "87aea6eec22a573f0d133c1b09af10fa30076f6474b438d1b7cf5c189352c9aa",
+      "materialSHA": "c5cc2976df16c1283999a4c8e420067e364d8d88bd5fbb4dca22dfe02c5a9ec0",
+      "mesoSHA": "ab9602454ca40ae111d1283967f7d47bfa487b72b6932274bf24663a0eaa98b0",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 1037,
+        "transitionCells": 723,
+        "totalCells": 15876,
+        "triangles": 125016,
+        "cellVertexRefs": 117512,
+        "changedCells": 15876,
+        "dirtyChunks": 169,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 2.7284841053187847e-12,
+        "globalIntegralDeltaM3": -9.549008528342284e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": null,
+      "windowFeatures": [
+        "plate:atlas:seam-ridge:70013",
+        "plate:atlas:north-rift:80013"
+      ],
+      "localRevision": "overview:plate:atlas:seam-ridge:70013|plate:atlas:north-rift:80013"
+    },
+    {
+      "mode": "atlas-centre-base",
+      "region": "world:basin",
+      "kind": "owned-native-tile",
+      "origin": [
+        0,
+        0
+      ],
+      "spacing": 4,
+      "epoch": 60013,
+      "heightSHA": "7db78ca1f84e13cff1437fa46a5a098873bd343e0cf27939d3fa70253e06da7c",
+      "collarSHA": "12b11827d990139e98c8cd34972d04f801856f84c8cc7a8e2d84424ae884aa23",
+      "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+      "mesoSHA": "3555e3c12789e6b842821d6747ba401782d31363223556b7a191eca57a9652a3",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 814,
+        "transitionCells": 487,
+        "totalCells": 15876,
+        "triangles": 101754,
+        "cellVertexRefs": 105085,
+        "changedCells": 2586,
+        "dirtyChunks": 39,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 4.547473508864641e-13,
+        "globalIntegralDeltaM3": -1.0339176736984257e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": 56000,
+      "windowFeatures": [],
+      "localRevision": "centre:"
+    },
+    {
+      "mode": "atlas-centre-final",
+      "region": "world:basin",
+      "kind": "owned-native-tile",
+      "origin": [
+        0,
+        0
+      ],
+      "spacing": 4,
+      "epoch": 80013,
+      "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+      "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+      "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+      "mesoSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 815,
+        "transitionCells": 486,
+        "totalCells": 15876,
+        "triangles": 101958,
+        "cellVertexRefs": 105197,
+        "changedCells": 2586,
+        "dirtyChunks": 39,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 4.547473508864641e-13,
+        "globalIntegralDeltaM3": -1.1568104807402335e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": 56000,
+      "windowFeatures": [
+        "plate:atlas:seam-ridge:70013"
+      ],
+      "localRevision": "centre:plate:atlas:seam-ridge:70013"
+    },
+    {
+      "mode": "atlas-east-final",
+      "region": "world:east",
+      "kind": "owned-native-tile",
+      "origin": [
+        504,
+        0
+      ],
+      "spacing": 4,
+      "epoch": 80013,
+      "heightSHA": "ab5f57ba9356aea2999f1e8d34f5aea8fb501bb1034d9c2453a19798a15bffc1",
+      "collarSHA": "e1527b2d42390abb19984f5ede12e89aa6b5e2fff6269af148cffd2429cad5e4",
+      "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+      "mesoSHA": "d953c2720c67a78ba62660be7aaa67f6b39166be1c771f4de253e6b480bf25e6",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 0,
+        "transitionCells": 0,
+        "totalCells": 15876,
+        "triangles": 31752,
+        "cellVertexRefs": 63504,
+        "changedCells": 15876,
+        "dirtyChunks": 169,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 4.547473508864641e-13,
+        "globalIntegralDeltaM3": -4.3144154915353283e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": 0,
+      "windowFeatures": [
+        "plate:atlas:seam-ridge:70013"
+      ],
+      "localRevision": "east:plate:atlas:seam-ridge:70013"
+    },
+    {
+      "mode": "atlas-north-cross",
+      "region": "world:north",
+      "kind": "owned-native-tile",
+      "origin": [
+        0,
+        504
+      ],
+      "spacing": 4,
+      "epoch": 70013,
+      "heightSHA": "b6d5e0c7c4c5fee3983e1921c25b634ceaf8934d20de5afe7009857127d0d061",
+      "collarSHA": "129b06457854931c975fa63cb7aac509b0858dec697e6fb648d286b83496b5be",
+      "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+      "mesoSHA": "a6fe5230cfc8ed07ec805b818dc1776c6cbdae715907b18ec9d6238c385d3f53",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 0,
+        "transitionCells": 0,
+        "totalCells": 15876,
+        "triangles": 31752,
+        "cellVertexRefs": 63504,
+        "changedCells": 15876,
+        "dirtyChunks": 169,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 1.1368683772161603e-13,
+        "globalIntegralDeltaM3": -4.0211249260901916e-11,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": 0,
+      "windowFeatures": [],
+      "localRevision": "north:"
+    },
+    {
+      "mode": "atlas-north-final",
+      "region": "world:north",
+      "kind": "owned-native-tile",
+      "origin": [
+        0,
+        504
+      ],
+      "spacing": 4,
+      "epoch": 80013,
+      "heightSHA": "69dcd36a2cfdbd3a54873be40666d00a556f03330837eb591377df59a11d131c",
+      "collarSHA": "ee610dfb615649864e0b42e91c4388f213436b0db6e55d54f6ac641a546f9668",
+      "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+      "mesoSHA": "2a6f43601d0112046fa9892daa3b1dd3971dc36d3177807a61ee26f3f44818ba",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 0,
+        "transitionCells": 0,
+        "totalCells": 15876,
+        "triangles": 31752,
+        "cellVertexRefs": 63504,
+        "changedCells": 2192,
+        "dirtyChunks": 37,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 2.2737367544323206e-13,
+        "globalIntegralDeltaM3": -2.9909538387662415e-11,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": 0,
+      "windowFeatures": [
+        "plate:atlas:north-rift:80013"
+      ],
+      "localRevision": "north:plate:atlas:north-rift:80013"
+    },
+    {
+      "mode": "atlas-northeast-final",
+      "region": "world:northeast",
+      "kind": "owned-native-tile",
+      "origin": [
+        504,
+        504
+      ],
+      "spacing": 4,
+      "epoch": 80013,
+      "heightSHA": "dd517c0423a8fb35fa48f53158f26678060e300cfa4c5f26a94f86d46c0a06c5",
+      "collarSHA": "a5be0937a4cc0bc9f91868b17739123359eac4960a7e0a1ca544477a3b41aa6c",
+      "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+      "mesoSHA": "5c42af472ea02082498e87146e65a3f603ecb8a8713079a4ff8c335e9622df11",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 0,
+        "transitionCells": 0,
+        "totalCells": 15876,
+        "triangles": 31752,
+        "cellVertexRefs": 63504,
+        "changedCells": 15876,
+        "dirtyChunks": 169,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 2.2737367544323206e-13,
+        "globalIntegralDeltaM3": -3.9975134313863236e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": 0,
+      "windowFeatures": [],
+      "localRevision": "northeast:"
+    },
+    {
+      "mode": "atlas-seam-cross",
+      "region": "view:central-east-seam",
+      "kind": "overlap-native-view",
+      "origin": [
+        252,
+        0
+      ],
+      "spacing": 4,
+      "epoch": 70013,
+      "heightSHA": "08a8059c12717b8fa71ad5cc406978c607e278410d0c4766eaa8689347aad145",
+      "collarSHA": "bb7a92c78eb56f7bd83ad7b75afff2b03ac044ba10b307fc56e75334fd4c04a6",
+      "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+      "mesoSHA": "aaac62a3681775e99b84f4bcae954c03fe1977b62173f76ef1d4daaa03a243cf",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 679,
+        "transitionCells": 358,
+        "totalCells": 15876,
+        "triangles": 96814,
+        "cellVertexRefs": 101993,
+        "changedCells": 15876,
+        "dirtyChunks": 169,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 4.547473508864641e-13,
+        "globalIntegralDeltaM3": -2.924369912893354e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": null,
+      "windowFeatures": [
+        "plate:atlas:seam-ridge:70013"
+      ],
+      "localRevision": "seam:plate:atlas:seam-ridge:70013"
+    },
+    {
+      "mode": "atlas-seam-final",
+      "region": "view:central-east-seam",
+      "kind": "overlap-native-view",
+      "origin": [
+        252,
+        0
+      ],
+      "spacing": 4,
+      "epoch": 80013,
+      "heightSHA": "08a8059c12717b8fa71ad5cc406978c607e278410d0c4766eaa8689347aad145",
+      "collarSHA": "bb7a92c78eb56f7bd83ad7b75afff2b03ac044ba10b307fc56e75334fd4c04a6",
+      "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+      "mesoSHA": "aaac62a3681775e99b84f4bcae954c03fe1977b62173f76ef1d4daaa03a243cf",
+      "mesh": {
+        "sourceNodes": 16129,
+        "collarSourceNodes": 16641,
+        "refinedCells": 679,
+        "transitionCells": 358,
+        "totalCells": 15876,
+        "triangles": 96814,
+        "cellVertexRefs": 101993,
+        "changedCells": 15876,
+        "dirtyChunks": 169,
+        "totalChunks": 169,
+        "maxCellVolumeResidualM3": 4.547473508864641e-13,
+        "globalIntegralDeltaM3": -2.924369912893354e-10,
+        "boundedFallbacks": 0,
+        "reference": "discrete conservative reconstruction from shared atlas source and one-cell neighbor collar; exact old triangular cell integral/range/seam; coarser overview is presentation only"
+      },
+      "materialOwnedM3": null,
+      "windowFeatures": [
+        "plate:atlas:seam-ridge:70013"
+      ],
+      "localRevision": "seam:plate:atlas:seam-ridge:70013"
+    }
+  ],
+  "qualification": "same actual central source, same sparse macro event owner and source lattice; renderer collared same TS03 meso, global position normals/noise, 8m overview preview only, unknown cross-boundary water, no extra stock."
+}
