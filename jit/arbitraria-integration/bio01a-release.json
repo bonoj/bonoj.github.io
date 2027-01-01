@@ -1,6 +1,6 @@
 {
   "id": "BIO01A-habitat-inputs-and-native-response",
-  "source": "fda7bae7719db5e0a058b0882b5124206d529d1a",
+  "source": "4b374c95d9fd35a28c2ea8238517b4bf28affaee",
   "priorMaster": "8d8f4234021f556facbae3b22aeea4d2cdb2641c",
   "nativeSource": "b420af2959d13f8ad6998bb6a566aa9d8c32b12a",
   "nativeRun": 53112391272,
@@ -26,28 +26,28 @@
       "sha": "ce3b508e8c3f96434b56fe6ef7259f560f85ebf0"
     },
     {
-      "path": "jit/arbitraria-integration/present-habitat-loader-v1.mjs",
-      "sha": "78c53543d3cb0a5f69f9f184333eedddd359635c"
+      "path": "jit/arbitraria-integration/bio01a-comparison-v1.json",
+      "sha": "0c0a2c25f1806e67f4c3193018b3c0ed744139ed"
     },
     {
-      "path": "jit/arbitraria-integration/temporal-host-v31-habitat.mjs",
-      "sha": "90125e4ba4b6b8a172341069c203504241c7783d"
+      "path": "jit/arbitraria-integration/present-habitat-loader-v2.mjs",
+      "sha": "8c88de4d2cb09c653b24fce031f3dde999e2e502"
     },
     {
-      "path": "jit/arbitraria-integration/present-habitat-main-v1.mjs",
-      "sha": "3ee1d87dae572888546b11c3ad48304fddfaba7d"
+      "path": "jit/arbitraria-integration/temporal-host-v32-habitat.mjs",
+      "sha": "187ab0ae7f13db7d175b7af05955cdee4f24fe2f"
     },
     {
-      "path": "jit/arbitraria-integration/present-habitat-entry-v1.mjs",
-      "sha": "d112b1e6a0ad8fdd5c4be6e1ae3ac4c652e49db4"
+      "path": "jit/arbitraria-integration/present-habitat-main-v2.mjs",
+      "sha": "d1c7c76497be83d6b6391ea29a3f1b12a5932f9e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-entry-v2.mjs",
+      "sha": "6c84dfe8b1e6fcfebe8002ea052c414180f62c80"
     },
     {
       "path": "jit/arbitraria-integration/living-habitats.html",
-      "sha": "10181c442af9b108cba1b396e4054445c406a685"
-    },
-    {
-      "path": "jit/arbitraria-integration/bio01a-comparison-v1.json",
-      "sha": "0c0a2c25f1806e67f4c3193018b3c0ed744139ed"
+      "sha": "d70ec8ef4ff01abc41cb999281961551ca556723"
     }
   ],
   "existingDependencies": [
@@ -1431,5 +1431,18 @@
     "geometryRetained": true,
     "exact": true
   },
-  "qualification": "Opt-in actual native habitat-aware growth and turnover with conserved existing equivalent pools, unchanged exact source and warm state. Matched controls and drier forcing actual. Terminal actual noon after 60 native daily barriers, no physics change from initial qualification. No soil or species calibration, political population or extraction, no private compute."
+  "qualification": "Opt-in actual native habitat-aware growth and turnover with conserved existing equivalent pools, unchanged exact source and warm state. Matched controls and drier forcing actual. Terminal actual noon after 60 native daily barriers, no physics change from initial qualification. No soil or species calibration, political population or extraction, no private compute.",
+  "qualifiedBrowserSource": "fda7bae7719db5e0a058b0882b5124206d529d1a",
+  "initialPublished": "22f204ecb826515734aca1b30c07be78fc450b45",
+  "initialLiveRun": 53112795174,
+  "retryRun": 53112981147,
+  "retry": {
+    "workerRequests": 3,
+    "packetRequests": 2,
+    "day": 12,
+    "frameSHA": "f5a5fddf51cf2494d5933d3d534c18ee5b22b6cf8d09ac2a1463eacbd5ada41b",
+    "affordanceSHA": "5b26453057ccadd35655bdaea18a0a15c7e9a467b2007ae3a0a43b90ce58e110",
+    "errors": []
+  },
+  "startup": "Fresh initialization retries transient worker/network failures at most twice with a new worker; source identity failures and accepted state are never retried; observed live HTTP503 on unchanged field-soil module; two injected transient 503s recovered with exact day12."
 }

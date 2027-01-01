@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22.23.5'
-      - run: git fetch --depth=1 origin 22f204ecb826515734aca1b30c07be78fc450b45
+      - run: git fetch --depth=1 origin 4407a9a91ec13619385166c619af5cb44b516d0c
       - run: npm install --no-save --no-package-lock playwright@1.51.1
       - run: npx playwright install chromium
       - run: node jit/arbitraria-integration/tests/bio01a-live.mjs
