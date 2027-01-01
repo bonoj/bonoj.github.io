@@ -1,5 +1,5 @@
 {
-  "commit": "dd3b561755a96e193d04d316bbce909e2389a445",
+  "commit": "779ce0cd0e471d5142f4fbc2e80ea2365ea8e586",
   "files": [
     {
       "path": "jit/arbitraria-integration/present-region-source-v1.mjs",
@@ -42,8 +42,12 @@
       "sha": "09f85c1fe2ef5e6494166180fca1a4d9055bd3ef"
     },
     {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+      "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+    },
+    {
       "path": "jit/arbitraria-integration/dt005a-release.json",
-      "sha": "798523a28d3b698655fd2418a1b3263162708063"
+      "sha": "e128f09e69a59c1eb40bc94aca194d61b65cba3c"
     }
   ],
   "source": {
@@ -3303,5 +3307,9 @@
       "chunks": 169
     }
   },
-  "priorWarm": "https://bonoj.github.io/jit/arbitraria-integration/settlement-soilwork.html"
+  "priorWarm": "https://bonoj.github.io/jit/arbitraria-integration/settlement-soilwork.html",
+  "retry": {
+    "previous": 53104527210,
+    "reason": "Exact published bytes verified but live boot timed out: newly used existing regionalSites module was absent from master; copy exact qualified public execution-branch blob. No runtime source change."
+  }
 }
