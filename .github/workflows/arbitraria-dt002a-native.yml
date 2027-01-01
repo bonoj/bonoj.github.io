@@ -1,0 +1,21 @@
+name: Arbitraria DT002A geological provenance native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/dt002a-native-qualification.json']
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: git show b92a9c39b31bcd643c6653def959ff5b4cbb542d:jit/arbitraria-integration/capsule/environment/geology-site.mjs > jit/arbitraria-integration/capsule/environment/.dt002a-prior-owner.mjs
+      - run: node jit/arbitraria-integration/tests/dt002a-native.mjs
