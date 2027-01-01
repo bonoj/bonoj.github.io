@@ -1,0 +1,953 @@
+{
+  "schema": 1,
+  "id": "AGR06A2-rotation-and-nutrient-return",
+  "status": "complete",
+  "at": "2027-01-01T02:02:13.920Z",
+  "source": "03705fb0822dcd2adf9879ced25e3c4229acc230",
+  "nativeSource": "c35f32a0f3d111855677e760d1e74127455ea59f",
+  "nativeRun": 53071919474,
+  "browserRun": 53072205343,
+  "published": "f77400b55b1ca96eafcfe18b10026f4f80a10793",
+  "evidence": "evidence/AGR06A2-rotation-and-organic-return.json",
+  "live": {
+    "publisher": 53072867832,
+    "observer": 53072890590,
+    "bytes": {
+      "commit": "f77400b55b1ca96eafcfe18b10026f4f80a10793",
+      "count": 13,
+      "attempt": 1
+    },
+    "boot": {
+      "day": 87,
+      "time": 24000,
+      "choice": "off",
+      "activeTools": 7,
+      "workforce": {
+        "released": [],
+        "admissions": [],
+        "visible": [
+          "site:11300:slot:022",
+          "site:11300:slot:024",
+          "site:11300:slot:025",
+          "site:11300:slot:016",
+          "site:11300:slot:017",
+          "site:11300:slot:021",
+          "site:11300:slot:023",
+          "site:11300:slot:018",
+          "site:11300:slot:019",
+          "site:11300:slot:020",
+          "site:11300:slot:026",
+          "site:11300:slot:027",
+          "site:11300:slot:001",
+          "site:11300:slot:002",
+          "site:11300:slot:003",
+          "site:11300:slot:004",
+          "site:11300:slot:005",
+          "site:11300:slot:006",
+          "site:11300:slot:007",
+          "site:11300:slot:008",
+          "site:11300:slot:009",
+          "site:11300:slot:010",
+          "site:11300:slot:011",
+          "site:11300:slot:012",
+          "site:11300:slot:013",
+          "site:11300:slot:014",
+          "site:11300:slot:015"
+        ]
+      },
+      "crops": {
+        "updates": 1,
+        "day": 87,
+        "sourceTick": 189,
+        "sourceRevision": "e1f79f57ee65271db1cc49f76c884e5bcfe8eebd34efd33697d92db797f8c4e6",
+        "planDigest": "0c3a6e47862dfc9b61783884ee767538d73353d864ae7e99db9b8af675b76604",
+        "sourceCells": 509,
+        "representedCells": 509,
+        "weightedCells": 505.3857518462175,
+        "instances": 10153,
+        "types": {
+          "cereal": 4686,
+          "broadleaf": 5467
+        },
+        "batches": 148,
+        "rebuilt": 148,
+        "reused": 0,
+        "removed": 0,
+        "shared": 0,
+        "stable": 0,
+        "triangles": 1263658,
+        "rejected": {
+          "edge": 6693,
+          "boundary": 340,
+          "water": 10,
+          "route": 619,
+          "structure": 0
+        },
+        "routeSegments": 941,
+        "structures": 274,
+        "grammar": {
+          "cereal": {
+            "type": "cereal",
+            "stems": 3,
+            "leaves": 6,
+            "heads": 3,
+            "triangles": 132,
+            "form": "tillering cereal with culms, blades and grain heads"
+          },
+          "broadleaf": {
+            "type": "broadleaf",
+            "stems": 1,
+            "leaves": 11,
+            "heads": 0,
+            "triangles": 118,
+            "form": "cupped broadleaf rosette with petioles and emergent central leaves"
+          }
+        },
+        "seconds": 0.07469999999999709,
+        "authority": "generic native food; morphology representatives only",
+        "foodCredit": 0,
+        "physicalCollision": false,
+        "temporalGrowth": true,
+        "lifecycleScope": "local operational crop owner; remote standing representatives unchanged"
+      },
+      "life": {
+        "site": "site:11300",
+        "day": 87,
+        "revision": 15,
+        "time": 24030,
+        "counts": {
+          "growing": 0,
+          "mature": 56,
+          "residue": 15,
+          "unplanted": 0,
+          "wet": 0,
+          "plantable": 15,
+          "seedBlocked": 0
+        },
+        "fieldSoil": {
+          "fallow": 0,
+          "stressed": 0,
+          "blocked": 0,
+          "meanNutrient": 979363.8309859155,
+          "meanMoisture": 3834.239436619718,
+          "meanSuitability": 993.0985915492957,
+          "uptake": 0,
+          "returned": 0,
+          "exported": 0,
+          "held": 0,
+          "resting": 0,
+          "rotations": 0,
+          "organicHeld": 0,
+          "organicCaptured": 0,
+          "organicApplied": 0,
+          "organicApplications": 0,
+          "fallowMaxDays": 0,
+          "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+        },
+        "balance": {
+          "stock": 21406,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 5106,
+          "lost": 0,
+          "propagated": 0,
+          "residual": 0
+        },
+        "harvests": 15,
+        "established": 0,
+        "maturations": 0,
+        "seedIssued": 15,
+        "seedUsed": 0,
+        "seedAvailable": 15,
+        "seedSurplus": 0,
+        "seedInTransit": 0,
+        "seedTransfers": 0,
+        "retainedTransfers": 0,
+        "propagations": 0,
+        "propagated": 0,
+        "careJobs": 0,
+        "losses": 0,
+        "available": 21406,
+        "policy": "generic productive-area rate; one retained reproductive entitlement per harvest; a declared seed harvest invests one third of mature productive quanta for one additional same-form entitlement; actual bounded custody transport and planting work; no calibrated seed mass or species",
+        "scope": "operational farm site; remote sites aggregate"
+      },
+      "projection": {
+        "day": 87,
+        "time": 24030,
+        "revision": 15,
+        "localCells": 71,
+        "visualLocal": 854,
+        "stageInstances": {
+          "growing": 0,
+          "mature": 708,
+          "residue": 146,
+          "unplanted": 0
+        },
+        "activeHarvests": 3,
+        "changedInstances": 34,
+        "changedBatches": 2,
+        "minimumGrowingDevelopment": null,
+        "maximumGrowingDevelopment": null,
+        "available": 21406,
+        "standing": 21406,
+        "transferred": 5106,
+        "seconds": 0.00020000000001164152,
+        "authority": "actual local crop owner T; cut projection during active qualified harvest lease; debit and residue only on accepted completion"
+      },
+      "errors": []
+    }
+  },
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-management.html?v=f77400b55b1ca96eafcfe18b10026f4f80a10793",
+  "knownIssue": "All three trajectories have zero food reserve at day119; managed fixed-cohort mean is higher but continued depletion and individual field variation remain. Declared generic coefficients, no calibrated compost chemistry, no mineral credit before native decomposition. AGR06B localized physical disturbance next.",
+  "scope": "Actual integrated farm, crop, ecology and organic custody; paired fixed 71 opening cells across same weather; control/rest/managed matrix, native-to-browser exact checkpoint, live bytes. Public-only.",
+  "runtime": [
+    {
+      "path": "jit/arbitraria-integration/land-management-v1.mjs",
+      "blob": "5f1c54e3db9128df0a92245f8fd183789120d399"
+    },
+    {
+      "path": "jit/arbitraria-integration/cultivation-work-v4.mjs",
+      "blob": "353c210705176c65b7be9eb591cc77338ac3c64d"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+      "blob": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-planner-v11.mjs",
+      "blob": "ebd3549f3423c823dc7b4ecf9931473d777f84b5"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-domain-v11.mjs",
+      "blob": "5afdb0490ccbd888dc2a0c85c6e5559088683971"
+    },
+    {
+      "path": "jit/arbitraria-integration/daily-owner-v12.mjs",
+      "blob": "d79c2b4bb6c9c3889ba87762af2f4e276c166e42"
+    },
+    {
+      "path": "jit/arbitraria-integration/seed-expansion-v3.mjs",
+      "blob": "2177c2c54f63fefc5454a27b8fdfc183c251ca52"
+    },
+    {
+      "path": "jit/arbitraria-integration/reserve-policy-v6.mjs",
+      "blob": "4106948eba79fe04295f54763069a5e0d77a75fe"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-world-v12.mjs",
+      "blob": "c58a0fd754dc01dae2992ffc13a948984c549822"
+    },
+    {
+      "path": "jit/arbitraria-integration/construction-worker-v8.mjs",
+      "blob": "809634d4f70d0bb5352bba766f4e63ddebcd0e34"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v21.mjs",
+      "blob": "ee024c53995b5c03696defddaa5df367914c212d"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-management.html",
+      "blob": "860cb6ff92bf58e128a96c75d667bf9a15c4732d"
+    }
+  ],
+  "comparison": {
+    "baselineMatchesPrior": true,
+    "mismatches": [],
+    "final": {
+      "control": {
+        "day": 119,
+        "population": 16,
+        "food": 0,
+        "plots": 68,
+        "activeMean": 161561.67647058822,
+        "fixedMean": 164735.95774647887,
+        "fixedAdmitted": 68,
+        "rotations": 0,
+        "organicApplied": 0,
+        "applications": 0,
+        "soilReceipt": {
+          "day": 118,
+          "uptakeUnits": 65212589,
+          "returnedUnits": 13526848,
+          "exportedUnits": 50513223,
+          "held": 1172518,
+          "organicHeld": 0,
+          "eventCount": 156,
+          "residual": 0
+        }
+      },
+      "rest": {
+        "day": 119,
+        "population": 17,
+        "food": 0,
+        "plots": 72,
+        "activeMean": 174229.93055555556,
+        "fixedMean": 173612.69014084508,
+        "fixedAdmitted": 71,
+        "rotations": 16,
+        "organicApplied": 0,
+        "applications": 0,
+        "soilReceipt": {
+          "day": 118,
+          "uptakeUnits": 65155620,
+          "returnedUnits": 13321199,
+          "exportedUnits": 50410659,
+          "held": 1423762,
+          "organicHeld": 0,
+          "eventCount": 161,
+          "residual": 0
+        }
+      },
+      "managed": {
+        "day": 119,
+        "population": 19,
+        "food": 0,
+        "plots": 80,
+        "activeMean": 202089.5375,
+        "fixedMean": 183051.39436619717,
+        "fixedAdmitted": 71,
+        "rotations": 16,
+        "organicApplied": 754272,
+        "applications": 85,
+        "soilReceipt": {
+          "day": 118,
+          "uptakeUnits": 65553640,
+          "returnedUnits": 14061024,
+          "exportedUnits": 49884868,
+          "held": 1307748,
+          "organicHeld": 300000,
+          "eventCount": 165,
+          "residual": 0
+        }
+      }
+    },
+    "cell": 11551,
+    "matchedParcel": [
+      {
+        "day": 103,
+        "control": [
+          11551,
+          450470,
+          188828,
+          10000,
+          "growing",
+          446,
+          446
+        ],
+        "rest": [
+          11551,
+          450470,
+          188828,
+          10000,
+          "growing",
+          446,
+          446
+        ],
+        "managed": [
+          11551,
+          450470,
+          188828,
+          10000,
+          "growing",
+          446,
+          446
+        ]
+      },
+      {
+        "day": 104,
+        "control": [
+          11551,
+          417627,
+          196271,
+          10000,
+          "residue",
+          448,
+          448
+        ],
+        "rest": [
+          11551,
+          417627,
+          196271,
+          10000,
+          "rest",
+          448,
+          448
+        ],
+        "managed": [
+          11551,
+          417627,
+          196271,
+          10000,
+          "rest",
+          448,
+          448
+        ]
+      },
+      {
+        "day": 105,
+        "control": [
+          11551,
+          389113,
+          194829,
+          10000,
+          "growing",
+          450,
+          450
+        ],
+        "rest": [
+          11551,
+          418096,
+          194829,
+          10000,
+          "rest",
+          450,
+          450
+        ],
+        "managed": [
+          11551,
+          418134,
+          198404,
+          10000,
+          "rest",
+          450,
+          450
+        ]
+      },
+      {
+        "day": 106,
+        "control": [
+          11551,
+          362458,
+          202283,
+          10000,
+          "growing",
+          453,
+          453
+        ],
+        "rest": [
+          11551,
+          418545,
+          193405,
+          10000,
+          "rest",
+          453,
+          453
+        ],
+        "managed": [
+          11551,
+          418714,
+          205432,
+          10000,
+          "rest",
+          453,
+          453
+        ]
+      },
+      {
+        "day": 107,
+        "control": [
+          11551,
+          321537,
+          209729,
+          10000,
+          "growing",
+          417,
+          455
+        ],
+        "rest": [
+          11551,
+          418974,
+          191999,
+          10000,
+          "residue",
+          455,
+          455
+        ],
+        "managed": [
+          11551,
+          419379,
+          213817,
+          10000,
+          "residue",
+          455,
+          455
+        ]
+      },
+      {
+        "day": 108,
+        "control": [
+          11551,
+          287462,
+          208151,
+          10000,
+          "mature",
+          375,
+          457
+        ],
+        "rest": [
+          11551,
+          390057,
+          190611,
+          10000,
+          "growing",
+          457,
+          457
+        ],
+        "managed": [
+          11551,
+          420128,
+          221874,
+          10000,
+          "residue",
+          457,
+          457
+        ]
+      },
+      {
+        "day": 110,
+        "control": [
+          11551,
+          246430,
+          220617,
+          10000,
+          "growing",
+          325,
+          462
+        ],
+        "rest": [
+          11551,
+          321618,
+          205873,
+          10000,
+          "growing",
+          424,
+          462
+        ],
+        "managed": [
+          11551,
+          365529,
+          227547,
+          10000,
+          "growing",
+          462,
+          462
+        ]
+      },
+      {
+        "day": 119,
+        "control": [
+          11551,
+          98957,
+          233013,
+          8137,
+          "mature",
+          135,
+          482
+        ],
+        "rest": [
+          11551,
+          185159,
+          218926,
+          8137,
+          "growing",
+          254,
+          482
+        ],
+        "managed": [
+          11551,
+          168290,
+          257211,
+          8137,
+          "residue",
+          231,
+          482
+        ]
+      }
+    ],
+    "witness": {
+      "day": 104,
+      "actor": "site:11300:slot:001",
+      "pick": {
+        "kind": "organic-pickup",
+        "at": 1253641,
+        "end": 1254001,
+        "from": [
+          246,
+          14.826474165972177,
+          106
+        ],
+        "to": [
+          246,
+          14.826474165972177,
+          106
+        ],
+        "fromHeading": -3.141592654,
+        "toHeading": -2.154569794,
+        "organicId": "organic:crop:88:11302",
+        "organicUnits": 3614,
+        "facility": "site:11300:B4",
+        "face": 15606,
+        "heading": -2.154569794
+      },
+      "carry": {
+        "kind": "organic-carry",
+        "at": 1254001,
+        "end": 1256349,
+        "from": [
+          246,
+          14.826474165972177,
+          106
+        ],
+        "to": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "fromHeading": -2.154569794,
+        "toHeading": 0,
+        "startHeading": -3.108271658,
+        "route": {
+          "id": "104:farm:path:15606:16079",
+          "from": 15606,
+          "to": 16079,
+          "points": [
+            [
+              246,
+              14.826474165972177,
+              106
+            ],
+            [
+              234,
+              14.5079430103123,
+              106.4
+            ],
+            [
+              234,
+              14.543131326133084,
+              107.6
+            ],
+            [
+              232,
+              14.507994395826906,
+              107.6
+            ]
+          ]
+        },
+        "travelTicks": 2270,
+        "turnTicks": 78,
+        "edges": 39
+      },
+      "apply": {
+        "kind": "organic-apply",
+        "at": 1256349,
+        "end": 1256829,
+        "from": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "to": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "fromHeading": 0,
+        "toHeading": 3.141592653589793,
+        "organicId": "organic:crop:88:11302",
+        "organicUnits": 3614,
+        "plot": 11551,
+        "heading": 3.141592653589793,
+        "station": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "row": 107.38666666666667
+      },
+      "mid": {
+        "target": 1255175,
+        "sha": "938d99a256e5806cacaae8441f088a234a9b3ed922e070c359905d14249966fe"
+      },
+      "after": {
+        "target": 1256829,
+        "sha": "6ac653f08c86f7db3c2f7ba6e1352745a404a7d68cf626925f29c2a396d4e16f"
+      },
+      "openingMineral": 417627
+    },
+    "firstRest": {
+      "cell": 11551,
+      "epoch": 14,
+      "seedId": "seed:crop:103:11551",
+      "since": 1224000,
+      "until": 1440000,
+      "openingNutrient": 417627,
+      "food": 23,
+      "population": 23
+    },
+    "controls": [
+      "forged source, wrong carrier, wet destination, duplicate return rejected"
+    ]
+  },
+  "nativeEvidence": [
+    "AGR06A2-control-cohort.json",
+    "AGR06A2-rest-cohort.json",
+    "AGR06A2-managed-cohort.json"
+  ],
+  "browser": {
+    "opening": {
+      "fallow": 0,
+      "stressed": 0,
+      "blocked": 0,
+      "meanNutrient": 979363.8309859155,
+      "meanMoisture": 3834.239436619718,
+      "meanSuitability": 993.0985915492957,
+      "uptake": 0,
+      "returned": 0,
+      "exported": 0,
+      "held": 0,
+      "resting": 0,
+      "rotations": 0,
+      "organicHeld": 0,
+      "organicCaptured": 0,
+      "organicApplied": 0,
+      "organicApplications": 0,
+      "fallowMaxDays": 0,
+      "policy": "native nutrient and detritus pools; moisture is existing landscape diagnostic, not volumetric water; crop uptake mapping and response are declared model coefficients"
+    },
+    "witness": {
+      "day": 104,
+      "actor": "site:11300:slot:001",
+      "pick": {
+        "kind": "organic-pickup",
+        "at": 1253641,
+        "end": 1254001,
+        "from": [
+          246,
+          14.826474165972177,
+          106
+        ],
+        "to": [
+          246,
+          14.826474165972177,
+          106
+        ],
+        "fromHeading": -3.141592654,
+        "toHeading": -2.154569794,
+        "organicId": "organic:crop:88:11302",
+        "organicUnits": 3614,
+        "facility": "site:11300:B4",
+        "face": 15606,
+        "heading": -2.154569794
+      },
+      "carry": {
+        "kind": "organic-carry",
+        "at": 1254001,
+        "end": 1256349,
+        "from": [
+          246,
+          14.826474165972177,
+          106
+        ],
+        "to": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "fromHeading": -2.154569794,
+        "toHeading": 0,
+        "startHeading": -3.108271658,
+        "route": {
+          "id": "104:farm:path:15606:16079",
+          "from": 15606,
+          "to": 16079,
+          "points": [
+            [
+              246,
+              14.826474165972177,
+              106
+            ],
+            [
+              234,
+              14.5079430103123,
+              106.4
+            ],
+            [
+              234,
+              14.543131326133084,
+              107.6
+            ],
+            [
+              232,
+              14.507994395826906,
+              107.6
+            ]
+          ]
+        },
+        "travelTicks": 2270,
+        "turnTicks": 78,
+        "edges": 39
+      },
+      "apply": {
+        "kind": "organic-apply",
+        "at": 1256349,
+        "end": 1256829,
+        "from": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "to": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "fromHeading": 0,
+        "toHeading": 3.141592653589793,
+        "organicId": "organic:crop:88:11302",
+        "organicUnits": 3614,
+        "plot": 11551,
+        "heading": 3.141592653589793,
+        "station": [
+          232,
+          14.507994395826906,
+          107.6
+        ],
+        "row": 107.38666666666667
+      }
+    },
+    "evidence": {
+      "rest": {
+        "target": 1224000,
+        "cell": 11551,
+        "seed": "seed:crop:103:11551",
+        "rotation": {
+          "cell": 11551,
+          "epoch": 14,
+          "seedId": "seed:crop:103:11551",
+          "since": 1224000,
+          "until": 1440000,
+          "openingNutrient": 417627,
+          "food": 23,
+          "population": 23
+        }
+      },
+      "carry": {
+        "target": 1255175,
+        "sha": "938d99a256e5806cacaae8441f088a234a9b3ed922e070c359905d14249966fe",
+        "actor": {
+          "id": "site:11300:slot:001",
+          "root": [
+            237.30078439619672,
+            14.583402319631578,
+            106.28997385346011
+          ],
+          "heading": -1.537475330916649,
+          "cycle": 0.5723950493155406,
+          "phase": "organic-carry",
+          "blend": 1,
+          "actualAttached": true,
+          "organicCarry": 3614,
+          "seedCarry": 0,
+          "visualCargo": true,
+          "grounding": {
+            "left": {
+              "stance": false,
+              "center": [
+                237.41175641254975,
+                14.7112559655582,
+                106.1612053610833
+              ],
+              "expected": [
+                237.41175641254975,
+                14.7112559655582,
+                106.1612053610833
+              ],
+              "error": 0,
+              "maxPenetration": 0,
+              "centerGap": 0.1303071868023924,
+              "clearance": 0.003908937158735526
+            },
+            "right": {
+              "stance": true,
+              "center": [
+                237.25016098882605,
+                14.591676352485251,
+                106.4167307255375
+              ],
+              "expected": [
+                237.25016098882605,
+                14.591676352485251,
+                106.4167307255375
+              ],
+              "error": 0,
+              "maxPenetration": 0,
+              "centerGap": 0.00875459539176937,
+              "clearance": 0.00875459539176937
+            }
+          },
+          "farmTool": null,
+          "plot": null,
+          "held": 0,
+          "facility": null,
+          "jobStart": 1254001,
+          "jobEnd": 1256349
+        },
+        "lot": {
+          "id": "organic:crop:88:11302",
+          "lot": "crop:88:11302",
+          "cell": 11302,
+          "epoch": 2,
+          "units": 3614,
+          "phase": "carried",
+          "owner": "site:11300:slot:001",
+          "at": 98887,
+          "point": [
+            246,
+            14.826474165972177,
+            106
+          ],
+          "face": 15606,
+          "depositedAt": 124933,
+          "readyAt": 268933,
+          "pickedAt": 1254001
+        }
+      },
+      "apply": {
+        "target": 1256829,
+        "sha": "6ac653f08c86f7db3c2f7ba6e1352745a404a7d68cf626925f29c2a396d4e16f",
+        "pending": {
+          "kind": "organic-return",
+          "cell": 11551,
+          "epoch": 14,
+          "units": 3614,
+          "at": 1256829,
+          "organicId": "organic:crop:88:11302"
+        },
+        "mineral": 417627
+      },
+      "settle": {
+        "day": 105,
+        "target": 1296000,
+        "sha": "416b3e471faac81cda25006f90a94ec2156703e060ffca12e4a16fafce606c66",
+        "receipt": {
+          "day": 104,
+          "uptakeUnits": 40150120,
+          "returnedUnits": 7486084,
+          "exportedUnits": 29334567,
+          "held": 3029469,
+          "organicHeld": 300000,
+          "eventCount": 154,
+          "residual": 0
+        },
+        "ledger": "Land management: 4 deliberate rest · 4 rest decisions · 0.300 organic held · 0.014 applied in 2 actual jobs. Application reaches detritus at daily settlement."
+      }
+    },
+    "errors": []
+  },
+  "limitations": [
+    "Rest policy uses actual seed custody, bare dry soil below 0.45 equivalent, at most four active three-day rests, only when opening reserve >= half population. No calibrated agronomic rotation or species effect.",
+    "Newly tracked crop nutrient export includes declared 30% recoverable nonfood processing residue, bounded 0.300 equivalent in external custody and finite carrier capacity; prior historical exports cannot be reclaimed; actual unload, two-day storage eligibility, pickup/route and application to detritus. Existing mineralization then governs availability. No calibrated physical compost mass.",
+    "Entire fixed cohort tracked even if retired. Same parcel both rested days104–106; direct organic effect day105 mineral +38 units and detritus +3575 vs rest alone. Later trajectories diverge in work/planting; not isolated per-parcel material causation past that interval. Day119 managed parcel 11551 mineral lower than rest-only, despite higher fixed-cohort mean. Population outcomes are results, not prescribed.",
+    "No soil movement, no artificial food credit or instant fertility restoration."
+  ]
+}
