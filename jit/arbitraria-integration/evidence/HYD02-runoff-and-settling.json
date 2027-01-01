@@ -1,0 +1,525 @@
+{
+  "schema": 1,
+  "id": "HYD02-runoff-and-settling",
+  "status": "complete-diagnostic",
+  "at": "2027-01-01T05:32:31.215Z",
+  "source": "6292c9963bf81fb8dffb2bab5bb57212122fe350",
+  "candidateGuardSource": "b9cbedc666666565d36b37a2ce8a4648feea6cd2",
+  "longSource": "ccf287cfbac1debcee98536aef31e7939f9f1ae3",
+  "nativeRun": 53094147139,
+  "candidateRun": 53094324990,
+  "longRun": 53094429850,
+  "baselineRunFailures": [
+    "pair",
+    "pair-reverse"
+  ],
+  "candidateRerun": "Both fixed with precommit guard, no threshold relaxation; controls and both orientations passed.",
+  "evidence": "evidence/HYD02-runoff-and-settling.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+  "published": null,
+  "priorPublished": "9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+  "qualification": "Original native finite ledger and controls maintained; 1024 no-evap sweeps still retain substantial water and unresolved head differences. Pairwise candidate qualified under declared limits but not adopted (marginal benefit, cost and directional exchange). No runtime changes. Return to DT004B; HYD03 independent.",
+  "summary": {
+    "original128": {
+      "stockM3": 87711.85913911097,
+      "wetLandPct": 59.21620395126445,
+      "headJumpLengthAbove1cmM": 49642.46056660768,
+      "lastGrossM3": 2189.8241923727523
+    },
+    "evap128": {
+      "stockM3": 11693.702622397303,
+      "wetLandPct": 7.694280476374043,
+      "postRainEvapM3": 82030.97640747941
+    },
+    "long1024": {
+      "stockM3": 70828.01574594711,
+      "wetLandPct": 33.219222752460965,
+      "headJumpLengthAbove1cmM": 24227.552523618604,
+      "finiteSupportComponents": 10186,
+      "veryTinyComponents": {
+        "count": 9780,
+        "stockM3": 8.872915236237544e-9,
+        "areaM2": 0.00013651080507830622
+      },
+      "largeBody": {
+        "cells": 3248,
+        "areaM2": 45630.113114254666,
+        "finiteVolumeM3": 48213.22773988506,
+        "oceanContact": false,
+        "landDatumRangeM": 16.268145387756455
+      },
+      "lastGrossM3": 498.4979441814487,
+      "craterStockM3": 6624.540129346709,
+      "craterDatumM": -1.7962170234048154
+    },
+    "candidate": {
+      "stockM3": 87529.14787996816,
+      "headJumpLengthAbove1cmM": 49211.24712994024,
+      "runtimeRatio": 2.4726493799479363,
+      "reverseRatio": 13.216621151862215,
+      "reverseFirstDifferenceM3": 5.168311750268913
+    }
+  },
+  "nextHydrology": "Execute HYD03 in HYDROLOGY.md against frozen HYD01/HYD02 exact native source, not arbitrary surface smoothing. Recover actual conforming triangle wet supports at measured checkpoints 2/128/1024 and dry/ocean/blocked-sill/equal-datum controls, explicit geometric sill and shared interval, local disconnected pockets. Build stable connected-support identity, actual openings and outlet/spill graph, finite stock/capacity accounting per qualified body and phase (still pool / flowing region / trace / unresolved). At long horizon 10,186 finite-only supports: 9,780 contain <=1e-9 m³ totaling ~8.87e-9m³, never silently delete them; 16 bodies >1m³ and largest flowing network 48,213.228m³ spans 16.268m head range, so do not assign one lake level based on connectivity. Admit common still datum by capacity inversion only where genuinely quiescent with valid connectivity and explicit finite before/after redistribution, handle pool splitting/merge and spill with correct bounds, maintain no cross-ridge/false ocean leak, preserve true geometry and external ocean. Original donor remains reference; pairwise candidate held, not adopted. Reuse exact HYD01/02 support diagnostics, lock thresholds and run targeted native controls. HYD04 continuous surface follows; no new default water promotion or shader work, no private compute/writes. DT004B returned to selected independent geology lane; resume HYD03 on pivot or safe nonconflicting interval.",
+  "nextSelected": "DT004B-material-stratigraphic-exposure",
+  "contract": {
+    "schema": 1,
+    "id": "HYD02-runoff-and-settling",
+    "source": "2e22c7e7ad3bbf61317c4058c2ae3618454ce1f0",
+    "at": "2027-01-01T05:24:07.300Z",
+    "diagnostic": "evidence/HYD01-water-grid-diagnosis.json",
+    "geometry": "actual impact-large terrain exact canonical and heights; fixed bed, no erosion",
+    "initial": "Same five high-rain steps (.12m rain, .008m evaporation per step) as TS04A; low rain .012m per step with same .008m explicit evaporation; zero rain zero evap; post-rain intervals explicit.",
+    "scenarios": {
+      "high-noevap": "original TS04A law; same five high rain intervals then no rain or evap",
+      "high-evap": "original TS04A law; same five high rain intervals, then explicit .008m evaporation per sweep; checkpoint 2 must EXACTLY match TS04A snapshot hash",
+      "low-noevap": "original lower forcing comparison, not substitute for original high rain",
+      "zero": "dry control horizon 8",
+      "pair": "diagnostic-only bounded sequential pair candidate, identical high-rain source + no-evap settling",
+      "pair-reverse": "same candidate with opposite initial sweep orientation and alternating directions for bias comparator",
+      "controls": "both laws, closed flat, uneven common level, actual blocked sill, unequal-head closed convergence, actual one-way coastal outlet, original flat hydraulic offsets and zero sediment"
+    },
+    "checkpoints": [
+      0,
+      2,
+      8,
+      32,
+      64,
+      128
+    ],
+    "maxSweeps": 128,
+    "time": "Abstract iterations, not meteorological time. Pair sweep and original synchronous iteration are not equivalent physical timesteps. No speed/accuracy claim from iteration comparison alone.",
+    "metrics": [
+      "stock/input/export/explicit evaporation/positive finite balances and per-cell geometry residual",
+      "gross transfer and normalized gross; L1 net compartment stock change (includes explicit sink/export); reverse directional flow overlap with previous sweep",
+      "actual wet area, equivalent depth threshold counts, head jump distribution length and magnitude, true shared wet support vs one-sided, connected triangle support/pockets, actual crater/steep/rim and center stock and datums",
+      "elapsed software runner time per step and survey (not handset)",
+      "candidate no per-pair equal-head crossing, no physical sill violation, per-sweep original initial 0.45 donor cap and local .18*s*head bound"
+    ],
+    "gates": {
+      "nativeLedger": "positive finite, relative residual <=1e-8; actual geometry volume abs <=1e-5m³, per-cell <=1e-7; exact TS04A checkpoint 2 hash high evaporation",
+      "closedStill": "last five normalized gross <1e-4 and head range <0.01m on known closed connected unequal-head control (common level and flat zero within numeric); blocked sill separate supports, external ocean actual export",
+      "region": "Report convergence/nonconvergence and retained stock, not force a final dry image. 128 sweep bound; if large connected head range or gross flux remains, no global equilibrium claim. Count wet area including physically thin films, report meaningful thresholds, no artificial drains or removal.",
+      "candidate": "Compare matched high/no-evap source, cumulative gross/reversal, head jumps, drainage/export and retained stock; cannot qualify predictive timing. Pair solve cannot overshoot equal head or give away stock below sill; same initial per-source 0.45 cap; report order sensitivity. Keep as experimental comparator unless later physically qualified and selected. Do not use opacity/smoothing to change receipts.",
+      "runtime": "No visible runtime changes/promotion, no browser needed because all changes native diagnostic files. Original native source and master unchanged."
+    }
+  },
+  "candidateGuard": {
+    "schema": 1,
+    "initialSource": "6292c9963bf81fb8dffb2bab5bb57212122fe350",
+    "initialRun": 53094147139,
+    "failedJobs": [
+      164412232691,
+      164412232696
+    ],
+    "purpose": "Both orientation candidates failed the per-pair constraint only on actual region. Preserve original baseline and controls; add precommit actual capacity-inverted head guard reducing proposed q by monotone bracket if representable donor/receiver would cross equal head or sill by >1e-8m. No thresholds weakened, no mass removal; report first guarded pair and max proposed violation, rerun both orientations and controls.",
+    "at": "2027-01-01T05:25:52.663Z"
+  },
+  "longContract": {
+    "schema": 1,
+    "baselineSource": "6292c9963bf81fb8dffb2bab5bb57212122fe350",
+    "baselineRun": 53094147139,
+    "expected128WaterSHA": "85b8303d4ae7a751e00e51f393cc3bb1b48c53e173f002a52f6812c1d89c19ec",
+    "reason": "128-sweep no-evap reference remains dynamic (~2.5% gross/stock; almost 50 km internal >1cm steps). Extend *only* the original law and matched initial storm to 1024 sweeps to characterize long-horizon retention without tuning parameters; verify exact 128 checkpoint. Report support-component finite-volume bins to distinguish trace pockets from meaningful stock; no new threshold or physical-time claim. Candidate comparator remains 128 sweeps. Actual static convergence not presumed.",
+    "checkpoints": [
+      0,
+      2,
+      8,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "at": "2027-01-01T05:26:54.962Z"
+  },
+  "cases": {
+    "controls": "evidence/HYD02/controls.json",
+    "high-noevap": "evidence/HYD02/high-noevap.json",
+    "high-evap": "evidence/HYD02/high-evap.json",
+    "low-noevap": "evidence/HYD02/low-noevap.json",
+    "zero": "evidence/HYD02/zero.json",
+    "pair": "evidence/HYD02/pair.json",
+    "pair-reverse": "evidence/HYD02/pair-reverse.json",
+    "long-high-noevap": "evidence/HYD02/long-high-noevap.json"
+  },
+  "summaryByCase": {
+    "controls": {
+      "closedStillControls": "all original/pair/reverse positive and finite, last five below threshold",
+      "offset": {
+        "fluxes": 12,
+        "sediment": 0,
+        "storage": 25.600000000000005,
+        "candidateUnsupported": "explicitly physical-only, original preserved"
+      }
+    },
+    "high-noevap": {
+      "sweeps": 128,
+      "initialStockM3": 101921.38394064695,
+      "stockM3": 87711.85913911097,
+      "exportedM3": 15222.03827673193,
+      "evaporatedM3": 5930.102584156831,
+      "residualM3": -2.1376763470470905e-8,
+      "postRainExportM3": 14209.524801535139,
+      "postRainEvapM3": 0,
+      "wetLandPct": 59.21620395126445,
+      "positiveStockCells": 11340,
+      "wetCellsAbove1e8": 8379,
+      "above1mmCells": 7667,
+      "above1cmCells": 7341,
+      "headJumpLengthAbove1cmM": 49642.46056660768,
+      "headP50M": 0.17023967338337087,
+      "headP95M": 0.557703462605863,
+      "finiteSupportComponents": 3946,
+      "bins": null,
+      "largestSupport": {
+        "cells": 6826,
+        "areaM2": 99597.83216604634,
+        "finiteVolumeM3": 74125.36139743277,
+        "oceanContact": false,
+        "landDatumRangeM": 25.25154208890835
+      },
+      "craterStockM3": 6623.786082444195,
+      "craterCentreDatumM": -3.962703213395179,
+      "lastGrossM3": 2189.8241923727523,
+      "lastNormalizedGross": 0.024966113064593606,
+      "last5MaxNormalizedGross": 0.02548263844104617,
+      "grossCumulativeM3": 554874.939830842,
+      "successiveReverseOverlapM3": 89.81249833437256,
+      "runtimeMs": 16747.545819,
+      "candidate": null,
+      "waterSHA": "85b8303d4ae7a751e00e51f393cc3bb1b48c53e173f002a52f6812c1d89c19ec"
+    },
+    "high-evap": {
+      "sweeps": 128,
+      "initialStockM3": 101921.38394064695,
+      "stockM3": 11693.702622397303,
+      "exportedM3": 9209.21838596732,
+      "evaporatedM3": 87961.07899163624,
+      "residualM3": -2.252090780530125e-8,
+      "postRainExportM3": 8196.70491077053,
+      "postRainEvapM3": 82030.97640747941,
+      "wetLandPct": 7.694280476374043,
+      "positiveStockCells": 1709,
+      "wetCellsAbove1e8": 1709,
+      "above1mmCells": 1485,
+      "above1cmCells": 1184,
+      "headJumpLengthAbove1cmM": 5815.076266851783,
+      "headP50M": 0.09493455168493803,
+      "headP95M": 0.6600324405895428,
+      "finiteSupportComponents": 288,
+      "bins": null,
+      "largestSupport": {
+        "cells": 112,
+        "areaM2": 1414.4154390011527,
+        "finiteVolumeM3": 3346.8659070342324,
+        "oceanContact": false,
+        "landDatumRangeM": 3.286264924790659
+      },
+      "craterStockM3": 3347.1686354840663,
+      "craterCentreDatumM": -5.135679286960837,
+      "lastGrossM3": 292.2708264042213,
+      "lastNormalizedGross": 0.024993865146222045,
+      "last5MaxNormalizedGross": 0.025870470474511187,
+      "grossCumulativeM3": 373677.2230676715,
+      "successiveReverseOverlapM3": 75.64744779733995,
+      "runtimeMs": 18762.314703,
+      "candidate": null,
+      "waterSHA": "b5905f8a3f34cc2f0091e4d99a091d06a9a6ea10f5b6dbd8e61b68f7b42aef70"
+    },
+    "low-noevap": {
+      "sweeps": 128,
+      "initialStockM3": 8373.328779819796,
+      "stockM3": 6400.462641706637,
+      "exportedM3": 2143.4353816759326,
+      "evaporatedM3": 2342.5019766174164,
+      "residualM3": 3.901732270605862e-10,
+      "postRainExportM3": 1972.866138113157,
+      "postRainEvapM3": 0,
+      "wetLandPct": 12.231855437348075,
+      "positiveStockCells": 11340,
+      "wetCellsAbove1e8": 4203,
+      "above1mmCells": 2234,
+      "above1cmCells": 1748,
+      "headJumpLengthAbove1cmM": 8165.381568903828,
+      "headP50M": 0.05162958394910788,
+      "headP95M": 0.2087263807030979,
+      "finiteSupportComponents": 9360,
+      "bins": null,
+      "largestSupport": {
+        "cells": 644,
+        "areaM2": 8058.3297829839685,
+        "finiteVolumeM3": 1815.1756283025131,
+        "oceanContact": false,
+        "landDatumRangeM": 5.731658805243191
+      },
+      "craterStockM3": 621.8581131966808,
+      "craterCentreDatumM": -7.089713413191647,
+      "lastGrossM3": 222.53374091143013,
+      "lastNormalizedGross": 0.03476838368860366,
+      "last5MaxNormalizedGross": 0.03583314842033844,
+      "grossCumulativeM3": 106750.88780521012,
+      "successiveReverseOverlapM3": 89.53547330449416,
+      "runtimeMs": 22507.819094000002,
+      "candidate": null,
+      "waterSHA": "be26989c004d9f898f434ff01d2543a31a87175c1ffe0c70cd4f4202d27ca9af"
+    },
+    "zero": {
+      "sweeps": 8,
+      "initialStockM3": 0,
+      "stockM3": 0,
+      "exportedM3": 0,
+      "evaporatedM3": 0,
+      "residualM3": 0,
+      "postRainExportM3": 0,
+      "postRainEvapM3": 0,
+      "wetLandPct": 0,
+      "positiveStockCells": 0,
+      "wetCellsAbove1e8": 0,
+      "above1mmCells": 0,
+      "above1cmCells": 0,
+      "headJumpLengthAbove1cmM": 0,
+      "headP50M": 0,
+      "headP95M": 0,
+      "finiteSupportComponents": 0,
+      "bins": null,
+      "largestSupport": {
+        "cells": 4522,
+        "areaM2": 70663.73819522037,
+        "finiteVolumeM3": 0,
+        "oceanContact": true,
+        "landDatumRangeM": null
+      },
+      "craterStockM3": 0,
+      "craterCentreDatumM": -9.500124,
+      "lastGrossM3": 0,
+      "lastNormalizedGross": 0,
+      "last5MaxNormalizedGross": 0,
+      "grossCumulativeM3": 0,
+      "successiveReverseOverlapM3": 0,
+      "runtimeMs": 766.0577079999998,
+      "candidate": null,
+      "waterSHA": "9f57f065698d4fda56ef54affc05073f5ba581ec9e21f53386bf56ed02d0241e"
+    },
+    "pair": {
+      "sweeps": 128,
+      "initialStockM3": 101921.38394064695,
+      "stockM3": 87529.14787996816,
+      "exportedM3": 15404.749535871862,
+      "evaporatedM3": 5930.102584156831,
+      "residualM3": -1.8510036170482635e-8,
+      "postRainExportM3": 14392.236060675072,
+      "postRainEvapM3": 0,
+      "wetLandPct": 58.79292999945477,
+      "positiveStockCells": 11340,
+      "wetCellsAbove1e8": 8419,
+      "above1mmCells": 7677,
+      "above1cmCells": 7276,
+      "headJumpLengthAbove1cmM": 49211.24712994024,
+      "headP50M": 0.16788724355272944,
+      "headP95M": 0.5457130808883672,
+      "finiteSupportComponents": 3768,
+      "bins": null,
+      "largestSupport": {
+        "cells": 6789,
+        "areaM2": 98933.09733370037,
+        "finiteVolumeM3": 73958.92393874226,
+        "oceanContact": false,
+        "landDatumRangeM": 25.13373855659134
+      },
+      "craterStockM3": 6625.271544254822,
+      "craterCentreDatumM": -3.8440419773945367,
+      "lastGrossM3": 2236.7688004782167,
+      "lastNormalizedGross": 0.02555455930572496,
+      "last5MaxNormalizedGross": 0.026069155963087128,
+      "grossCumulativeM3": 572205.351999386,
+      "successiveReverseOverlapM3": 1187.0177651876584,
+      "runtimeMs": 41410.808785,
+      "candidate": {
+        "steps": 128,
+        "edgeOrder": "forward-first alternating",
+        "maxPairCrossingM": 9.999514105629714e-9,
+        "maxPairSillViolationM": 5.943689984633238e-12,
+        "maximumBudgetOverrunM3": 4.440892098500626e-16,
+        "guardedPairs": 2,
+        "guardRejected": 1,
+        "maximumProposedConstraintM": 0.000003482160746415275,
+        "firstGuard": {
+          "step": 65,
+          "from": 11308,
+          "to": 11182,
+          "head": 12.997283302557733,
+          "receiverHead": 12.997283299883087,
+          "sill": 12.990443,
+          "limit": 12.990443,
+          "proposed": 0.000003482160746415275,
+          "volume": 5.631499128317205,
+          "q": 2.12816431144347e-11
+        }
+      },
+      "waterSHA": "49f7d7440c1715ce2dbfb12c2a6100eca75809153c4116c31eb0b27e17b03e33"
+    },
+    "pair-reverse": {
+      "sweeps": 128,
+      "initialStockM3": 101921.38394064695,
+      "stockM3": 87534.31619171843,
+      "exportedM3": 15399.58122412164,
+      "evaporatedM3": 5930.102584156831,
+      "residualM3": -1.8568243831396103e-8,
+      "postRainExportM3": 14387.06774892485,
+      "postRainEvapM3": 0,
+      "wetLandPct": 58.80450150197556,
+      "positiveStockCells": 11340,
+      "wetCellsAbove1e8": 8420,
+      "above1mmCells": 7681,
+      "above1cmCells": 7279,
+      "headJumpLengthAbove1cmM": 49239.44915124668,
+      "headP50M": 0.16788885662017394,
+      "headP95M": 0.5456231876104969,
+      "finiteSupportComponents": 3764,
+      "bins": null,
+      "largestSupport": {
+        "cells": 6791,
+        "areaM2": 98943.7627449006,
+        "finiteVolumeM3": 73963.62797220668,
+        "oceanContact": false,
+        "landDatumRangeM": 25.19470617274637
+      },
+      "craterStockM3": 6627.632709188337,
+      "craterCentreDatumM": -3.844376530991302,
+      "lastGrossM3": 2243.4437724376075,
+      "lastNormalizedGross": 0.025629305968690008,
+      "last5MaxNormalizedGross": 0.026143892910276485,
+      "grossCumulativeM3": 572093.0072186649,
+      "successiveReverseOverlapM3": 1190.5055008837774,
+      "runtimeMs": 41047.543095,
+      "candidate": {
+        "steps": 128,
+        "edgeOrder": "reverse-first alternating",
+        "maxPairCrossingM": 9.998821326462348e-9,
+        "maxPairSillViolationM": 5.943689984633238e-12,
+        "maximumBudgetOverrunM3": 4.440892098500626e-16,
+        "guardedPairs": 3,
+        "guardRejected": 1,
+        "maximumProposedConstraintM": 6.728858430449236e-7,
+        "firstGuard": {
+          "step": 66,
+          "from": 11308,
+          "to": 11182,
+          "head": 13.005425468671262,
+          "receiverHead": 13.005425467761647,
+          "sill": 12.990443,
+          "limit": 12.990443,
+          "proposed": 6.728858430449236e-7,
+          "volume": 5.6740821365941665,
+          "q": 1.9731771772057982e-11
+        }
+      },
+      "waterSHA": "ac242cb8fdf0a7cba670665df104e611e872e95e04ccccf6eee74eaedd8b3280"
+    },
+    "long-high-noevap": {
+      "sweeps": 1024,
+      "initialStockM3": 101921.38394064695,
+      "stockM3": 70828.01574594711,
+      "exportedM3": 32105.881669896076,
+      "evaporatedM3": 5930.102584156831,
+      "residualM3": -2.1667801775038242e-8,
+      "postRainExportM3": 31093.368194699284,
+      "postRainEvapM3": 0,
+      "wetLandPct": 33.219222752460965,
+      "positiveStockCells": 11340,
+      "wetCellsAbove1e8": 4810,
+      "above1mmCells": 4448,
+      "above1cmCells": 4153,
+      "headJumpLengthAbove1cmM": 24227.552523618604,
+      "headP50M": 0.052879807568126935,
+      "headP95M": 0.21615888886852908,
+      "finiteSupportComponents": 10186,
+      "bins": {
+        "1": {
+          "count": 10170,
+          "stockM3": 25.091124143334245,
+          "areaM2": 381.23558495584945
+        },
+        "10": {
+          "count": 10180,
+          "stockM3": 45.329352157811215,
+          "areaM2": 502.87674789357396
+        },
+        "100": {
+          "count": 10180,
+          "stockM3": 45.329352157811215,
+          "areaM2": 502.87674789357396
+        },
+        "1e-9": {
+          "count": 9780,
+          "stockM3": 8.872915236237544e-9,
+          "areaM2": 0.00013651080507830622
+        },
+        "0.000001": {
+          "count": 9832,
+          "stockM3": 0.00001331529933324776,
+          "areaM2": 0.018912075632003332
+        },
+        "0.001": {
+          "count": 9951,
+          "stockM3": 0.024150862655584335,
+          "areaM2": 4.063729078133711
+        },
+        "0.016": {
+          "count": 10045,
+          "stockM3": 0.6167638790004639,
+          "areaM2": 36.12497021826902
+        },
+        "0.16": {
+          "count": 10129,
+          "stockM3": 4.723658122976894,
+          "areaM2": 156.84183023010522
+        }
+      },
+      "largestSupport": {
+        "cells": 3248,
+        "areaM2": 45630.113114254666,
+        "finiteVolumeM3": 48213.22773988506,
+        "oceanContact": false,
+        "landDatumRangeM": 16.268145387756455
+      },
+      "craterStockM3": 6624.540129346709,
+      "craterCentreDatumM": -1.7962170234048154,
+      "lastGrossM3": 498.4979441814487,
+      "lastNormalizedGross": 0.007038146401976164,
+      "last5MaxNormalizedGross": 0.0070620522536164595,
+      "grossCumulativeM3": 1386538.0688006137,
+      "successiveReverseOverlapM3": 810.1662029658529,
+      "runtimeMs": 200179.013154,
+      "candidate": null,
+      "waterSHA": "54903f76dc37da98013934d8f44537698e3ce9e3443fe2f8d232dffd01e1712f"
+    }
+  },
+  "jobIds": {
+    "initial": {
+      "zero": 164412232487,
+      "pair": 164412232691,
+      "pair-reverse": 164412232696,
+      "controls": 164412232713,
+      "high-evap": 164412232715,
+      "high-noevap": 164412232732,
+      "low-noevap": 164412232773
+    },
+    "guard": {
+      "pair": 164412789330,
+      "controls": 164412789519,
+      "pair-reverse": 164412789534
+    },
+    "long": 164413116917
+  },
+  "findings": [
+    "Original high-rain case exact 2-sweep evap snapshot replay equals TS04A digest. All original controls conserved native stock; closed unequal basin converged, blocked ridge separate, dry no finite water, true flat hydraulic offset 12 transfers zero physical erosion.",
+    "128 no-evap sweeps export only ~14,209.525m³ after rain and retain 87,711.859m³, 59.2% land area wet. Continuing explicit .008m evap through 128 sweeps removes 82,030.976m³ post-rain, not drainage; smaller remaining stock still not static. Lower forcing has 12.23% actually wet land but still >8km head steps and nonconverged flow; can't substitute.",
+    "1024 no-evap sweeps exact checkpoint128 water hash, retain 70,828.016m³ and 33.22% wetted area, 24.228km of >1cm shared-edge jumps, ~498.498m³ gross at last sweep. Crater volume stabilizes ~6,624.54m³ after 256 sweeps, center datum rises from -8.348 at rainfall end to -1.796m; large connected support head range 16.268m elsewhere. No physical-time interpretation or global equilibrium. Original does drain downhill and coalesce but not sufficient to fix physical discretization.",
+    "Of 10,186 finite-only supports at 1024, 9,780 ≤1e-9 m³ volume totaling 8.873e-9 m³; 10,170 ≤1 m³ altogether 25.09m³. Most connected-support count is numerical/very tiny wet traces, not thousands of substantial ponds. Do not delete stock under display threshold. Largest support 48,213.228m³; large flows and shape issues persist even if tiny traces are optically suppressed.",
+    "Pairwise candidate nominal source budget/physical sill (not calibrated time), after guard: valid controls, exact finite native budgets, max pair crossing <1e-8m, sill ~6e-12m. First failures trace to very tiny pair proposals (~2.1e-11m³) and capacity inverse head differences ~3.5µm, not bulk water loss. Precommit monotonic reduction finds admissible q or leaves in donor; no postclamp/mass correction. Qualified comparator, not materially better: ~0.42 percentage-point wet area reduction, ~431m fewer step edges >1cm, ~13x successive reversal overlap and >2x runner time, alternate order modest stock difference. Do not adopt candidate by default or treat sweep count as time equivalence.",
+    "HYD03 needs support classification, capacity and connected body/spill management; separate true basin equilibrium from connected flowing network and trace stock. HYD04 remains necessary for coherent presentation. DT004B can proceed with fixed source and matched native flux obligations, independent of this visual issue; no need wait for HYD05 to study strata."
+  ]
+}

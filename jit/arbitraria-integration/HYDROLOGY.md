@@ -201,7 +201,7 @@ This lane can be operated independently of main geological material/stratigraphy
 - Visual revisit consumes qualified free-surface/normal/depth and flow, then can investigate reflective water, shoreline wetness and weather-responsive detail. Underwater and true volume occupancy follow their own qualified capability. Default shadow off remains the prior human decision.
 - The intent is **coherent, legible reservoirs and waterways emerging from conserved native processes, and then rich optical presentation**. Not globally perfect fluid dynamics before building the rest of the world.
 
-**Current frontier:** HYD02 ready. HYD01 diagnosis qualified; TS04A remains the last measured actual runtime implementation and rejected current visual surface is retained as frozen diagnostic baseline. DT004B remains independently ready; no new private compute or writes; no new runtime, deployment or physical result is claimed by this planning decision.
+**Current frontier:** HYD03 independently ready. HYD01 and HYD02 diagnostic receipts qualified; TS04A remains the previous actual runtime and rejected visual baseline. Main selected lane returns to DT004B after runoff/settling reassessment. No new runtime/deployment.
 
 
 ### Parallel atmospheric and material exchange lanes
@@ -230,3 +230,24 @@ The rain event is not a settled state: all 11,340 land compartments still wet af
 **Visual differential:** internal actual host captures reproduce the checkerboard and long slope bands in both modes. Opaque depth-writing water with original geometry still has staggered cells. Hiding that geometry removes conspicuous grid while retaining terrain/rough optical wetness. Restoring original gives exact identical pixels. Increasing near plane 0.1→10 in test only (roughly 100× stronger depth quantization at target, overview .197m→.00195m, grazing .01555m→.000154m), same source/pose/material, preserves visible bands. 2.58% overview and 0.207% grazing pixels change by >3 RGB on 266,170 pixels; some secondary depth sensitivity plausible but not the main checkerboard. No rendering or runtime patch; no screenshots surfaced to the human or raw user images published.
 
 **Finding:** the renderer faithfully exposes independent compartment flat heads on a not-yet-settled, steep, nearly continuously wet landscape. The regular bands are real discretization boundaries in the current model, not a reason to change shadow mapping, overlying terrain geometry, depth bias or material polish. Do not smooth a single connected water network into a global lake; native body/sill and flow distinctions are necessary. HYD02 first: compare physical runoff/settling, explicit no-evap controls, bounded horizon/convergence; HYD03/04 handle connected supports and reconstructed free surface. After HYD02 reassess resuming DT004B seam-safe. No private compute, runtime changes or new deployment.
+
+
+## HYD02 — qualified runoff and bounded settling (2027-01-01T05:32:31.215Z)
+
+[Evidence](evidence/HYD02-runoff-and-settling.json) · [Native scenario matrix](https://github.com/bonoj/bonoj.github.io/actions/runs/53094147139) · [Pairwise guard rerun](https://github.com/bonoj/bonoj.github.io/actions/runs/53094324990) · [1024-sweep original](https://github.com/bonoj/bonoj.github.io/actions/runs/53094429850). Actual same TS04A impact-large terrain, exact native source, erosion disabled. No runtime adoption.
+
+| Case after rain | Finite stock m³ | Actual wet land | >1cm wet shared step length | Last gross transfer m³ |
+|---|---:|---:|---:|---:|
+| High rain, no post-rain evap 128 | 87,711.859 | 59.216% | 49,642.461m | 2,189.824 |
+| High rain, explicit evap 128 | 11,693.703 | 7.694% | 5,815.076m | 292.271 |
+| Low rain, no post-rain evap 128 | 6,400.463 | 12.232% | 8,165.382m | 222.534 |
+| High rain, pairwise 128 | 87,529.148 | 58.793% | 49,211.247m | 2,236.769 |
+| High rain, original no post-rain evap 1024 | 70,828.016 | 33.219% | 24,227.553m | 498.498 |
+
+Exact TS04A high-evap two-step digest retained; original controls (closed flat/uneven common datum, blocked sill, unequal heads still convergence, actual coastal export and offset-no-sediment) pass. No-rain zero finite stock. High-noevap at 128 exports 14,209.525m³ after rain; explicit evaporation alternative removes 82,030.976m³ after rain, not drainage. Low-rain case is a comparator, not a fix. Same no-evap storm extended to 1024, exact 128 digest; crater stock stabilizes near 6,624.540m³, center datum moves −8.348→−1.796m, genuine local retention; substantial other flow persists. Initial five rain sweeps .6m total with .008m evap each; all counts abstract numerical sweeps; no time/discharge calibration.
+
+At 1024 actual 10,186 inland support components; 9,780 ≤1e-9m³ together only 8.873e-9m³; 10,170 ≤1m³ together 25.091m³. Largest support 48,213.228m³ with 16.268m datum range; >24km internal steps. Thousands of traces are not substantial ponds, but a visual threshold must not lose stock. Need distinguish admissible equilibrium pools, moving network, sill-blocked supports, tiny films/trace or unresolved geometry. Hydrology is clearly not just a waiting problem; retained mass meaningful and free-surface work remains necessary.
+
+Experimental bounded pairwise candidate, exact same start state, local cap/sill/equal-head constraints. Both orientation first runs failed strict per-pair numerical constraint at shallow/tiny transfers; precommit capacity-inverted head guard reduces tiny q or leaves it in source, requalified both plus controls without weakening thresholds; maximum actual crossing <1e-8m, sill violation ~6e-12m. At 128 minor difference: ~432m fewer >1cm steps, ~183m³ extra export, reversal overlap 1187 vs 89.812m³, software runner ~41s vs ~17s. Opposite-order terminal stock differs 5.168m³. Retain original model; candidate is a qualified comparator only. No claim equal time across sweep methods; no global static claim. 
+
+**Reassessment:** resume selected DT004B material/stratigraphy; use exact original matched physical flux and slope conditions, not rejected water rendering or calibrated flow. HYD03 independently ready for support/body identity and finite capacity/spill, then HYD04 continuous reconstruction. HYD05 required before new default water presentation. PA01/VM01 independently ready. All public compute; no private changes or deployment.
