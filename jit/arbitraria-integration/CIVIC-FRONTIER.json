@@ -3,15 +3,15 @@
   "track": "civilization",
   "plan": "CIVILIZATION-CAPABILITIES.md",
   "frontier": "CIVIC-FRONTIER.json",
-  "milestone": "ANIM01-contact-pipeline-and-camp-recovery",
-  "status": "qualification-in-progress",
+  "milestone": "CIVDEV02-portable-life-and-recurring-camps",
+  "status": "ready-selected",
   "question": "Can this now visibly living camp recover and carry finite portable equipment to a second accessible actual site, retain a valid cache, and reassemble through paid native work while preserving smooth time and ongoing behavior?",
   "comparator": "User-reported slow/empty living camp and day turnover pause. Original CIVDEV01 link at tick36000 (midday) had no active jobs: all day0 work ended tick16801, wildlife work first scheduled day1, next camp work at108000. Old renderer clamped presentation at next.at−1 and synchronously requested next native state; daily frame serialized full atlas and repainted every terrain/plant region on main thread. New rhythm-v1 favorable scenario preserves original six-object camp and exact finite opening budget under separate scenario identity. Morning and afternoon work waves, 24 actual arrived tasks/day, extended meaningful actual intervals, up to two paid-route moves per person/day, ordinary daily ration debit exactly once/person/day, six independent native wildlife motion slots and concurrent grazing with actual finite daily upkeep once/cohort. First-day tick24000 five active people and five active cohorts (three forage), midday tick36000 three actual camp workers and three actually grazing cohorts; second-day midday three active people and four actually grazing cohorts. Idle daytime human native local-workface strolls derive from explicit behavior windows and same shared pure sampler on native and browser; remain within actual cell without resource transaction, return to anchor before accepted route; nearby animals' prolonged actual grazing uses repeated coherent feeding poses and bounded representative subcell stance movement, night/rest idle motion unchanged. Actual hunting/trapping abstract existing native prey event, paid food recovery/cooking (300 by day3), camp/cache/fuel conserved; negative no cloth remains valid. No new opening stock, global residual numerical zero, same geometry source, exact concurrent native checkpoint recovery. Old CIVDEV01, prior natural rack and independent lanes unchanged. Two browser histories match actual native states, 12 people locally moving at dawn, midday three actual camp work assignments plus nine locally moving people and eight active grazing animals, next-day midday three camp work assignments and twelve grazing animals in four cohorts. Worker precomputes causally valid event packets before display, no synchronous event boundary RPC on the render clock; compact actor frames, transferred packed terrain/vegetation buffers, budgeted per-chunk upload job, separate native receipt vs appearance paint. Both final software browser tests report zero boundary-held frames and zero starvation, actual midnight crossed; max main causal commit 11.5/18.5ms and paint computation slices 12.4/11.3ms. Software-rendered RAF timing is variable on both sides; favorable boundary frame 232.1ms vs worst pre-boundary 226.6ms and no-cloth boundary frame 100.4ms vs worst pre-boundary 172.1ms; no simulated-time pause claim beyond verified conditions, actual hardware still varies. Previous scoped public bytes unchanged.",
-  "next": "Finish ANIM01 browser actual-matrix trace, scoped live release, and registry gate. Native contact and exact previous causal state qualified in both scenarios; resume CIVDEV02 only after animation recovery. Resume CIVDEV02 portable life and recurring camps on rhythm-v1 scenario only after the correction is accepted. Use actual six paid temporary objects, the same finite opening lots and real people/wildlife. Retain sustained morning and afternoon actual activity, genuine grazing, bounded local motion, continuous play buffering and frame-budgeted environment painting as non-negotiable capabilities. Dismantle/recover and transport actual same-origin shares to a second accessible site, repitch and use finite stores while retaining old cache where appropriate. Direct event-ready start state and live continuous observations, no sparse empty witness window, no duplicated stock or artificial root travel. Reuse existing donor construction/depot and actual native motion; new favorable scenario opening inputs must remain declared. Verify observation window includes simultaneous actual camp and wildlife action and day-turn traversal on subsequent relevant changes. Don't regress to per-event synchronous wait/full atlas repaint; no global full regressions or private compute.",
-  "lastActual": "CIVDEV01B-continuous-native-behavior-and-buffered-day-turnover",
-  "evidence": "evidence/CIVDEV01B-continuous-native-behavior-and-buffered-day-turnover.json",
-  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-camp-rhythm.html?pair=north-northeast&experiment=camp-favorable&at=30000&v=0a75279ce62b54d0dbd67ebf802481855c636bde&play=1",
-  "at": "2027-01-01T19:30:12.391Z",
+  "next": "Resume CIVDEV02 portable life and recurring camps on ANIM01-qualified contact runtime once the human is ready. Use actual six paid temporary objects, the same finite opening lots and real people/wildlife. Retain sustained morning and afternoon actual activity, genuine grazing, bounded local motion, continuous play buffering and frame-budgeted environment painting as non-negotiable capabilities. Dismantle/recover and transport actual same-origin shares to a second accessible site, repitch and use finite stores while retaining old cache where appropriate. Direct event-ready start state and live continuous observations, no sparse empty witness window, no duplicated stock or artificial root travel. Reuse existing donor construction/depot and actual native motion; new favorable scenario opening inputs must remain declared. Verify observation window includes simultaneous actual camp and wildlife action and day-turn traversal on subsequent relevant changes. Don't regress to per-event synchronous wait/full atlas repaint; no global full regressions or private compute.\nEvery new or changed animation must use ANIMATION.md / ANIMATION-REGISTRY.json and the admitted contact planner. Use actual action targets, extend semantic vocabulary in ANIM02 where required, never bypass contact/IK with an ad hoc moving mesh. Run scoped animation trace and admission when affected, not global regression.",
+  "lastActual": "ANIM01-contact-pipeline-and-camp-recovery",
+  "evidence": "evidence/ANIM01-contact-pipeline-and-camp-recovery.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-camp-contact.html?pair=north-northeast&experiment=camp-favorable&at=24000&v=8bdd235683ab21e8f3c7999a864fb3398a326b6e&play=1",
+  "at": "2027-01-01T19:55:47.451Z",
   "sourceContracts": [
     "SITE-RESUPPLY-CONTRACT.md",
     "REGIONAL-ECOLOGICAL-CENSUS-CONTRACT.md",
@@ -475,7 +475,8 @@
         }
       ],
       "next": "CIVDEV02-portable-life-and-recurring-camps"
-    }
+    },
+    "ANIM01-contact-pipeline-and-camp-recovery"
   ],
   "parkedEmergence": {
     "milestone": "CIV01D3A-native-commissioned-ration-storage-and-paid-transfer",
@@ -496,12 +497,15 @@
   "profiles": "CIVILIZATION-DEVELOPMENT-PROFILES.json",
   "animationPipeline": {
     "milestone": "ANIM01-contact-pipeline-and-camp-recovery",
-    "status": "qualification-in-progress",
-    "source": "02f5e6780c340595a51295db89206e8f8b0dd920",
-    "nativeRun": 53190087217,
-    "browserSource": "675bf73fb2ccd95d843fd746f626c0aafb0e8419",
     "plan": "ANIMATION.md",
     "registry": "ANIMATION-REGISTRY.json",
-    "resume": "CIVDEV02-portable-life-and-recurring-camps"
+    "status": "complete",
+    "source": "159b43cb49929d03dc9e3765aa12511f508bb04a",
+    "evidence": "evidence/ANIM01-contact-pipeline-and-camp-recovery.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-camp-contact.html?pair=north-northeast&experiment=camp-favorable&at=24000&v=8bdd235683ab21e8f3c7999a864fb3398a326b6e&play=1",
+    "admissionRun": 53190877888,
+    "nextExtensions": "ANIM02–05 reopen as real action and morphology requirements arise",
+    "observer": 53191145378,
+    "published": "8bdd235683ab21e8f3c7999a864fb3398a326b6e"
   }
 }
