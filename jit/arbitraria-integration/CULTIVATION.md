@@ -1,5 +1,7 @@
 # Integrated cultivation, soil and living crops — autonomous advancement
 
+> [Master world roadmap](ROADMAP.md) · [Current deep-time program](DEEP-TIME.md) · [Frontier](FRONTIER.json). AGR01–06 mechanically complete; this is the preserved program and evidence, not a new active queue.
+
 Human decisions, 2026-12-31: L07 viewport shadows accepted. Replace floating farm plots with real dirt, SDF soil provenance and eventual granularity; squares are out. From now on develop in the actual integrated world, not isolated development projects; qualify impacted systems, not the entire accumulated suite on every build.
 
 ## Starting point and authority

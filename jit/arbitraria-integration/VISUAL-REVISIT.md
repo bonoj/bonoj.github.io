@@ -1,5 +1,7 @@
 # Deferred visual research — light, material, color and water
 
+> [Master world roadmap](ROADMAP.md) · [Current deep-time program](DEEP-TIME.md) · [Frontier](FRONTIER.json). Visual revisit remains parked until selected.
+
 **Status:** parked; human-selected provisional research direction 2026-12-31T17:01:04.256Z. Resume only when the human turns attention back to visuals. The active cultivation frontier remains AGR05, then AGR06 as qualified; no rendering change, new isolated project, private compute or automatic canonical adoption is authorized by this plan. The [accepted integrated crop settlement](https://bonoj.github.io/jit/arbitraria-integration/settlement-cycles.html?v=a42184c49cc82ce024e8d3ce455e995308d491f6) remains the world, not a new art scene. Retain the exact ink baseline, geometry and native event/state authority. Render profiles should be reversible presentation choices over the same world, T, camera, entities, water and material provenance.
 
 ## Starting evidence and intended art direction
