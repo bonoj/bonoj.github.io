@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "scope": "read-only source recovery; existing exact public donor and original true-flat contract; no external protected/unauthorized source copy",
+  "crucible": {
+    "repository": "bonoj/Crucible",
+    "visibility": "public",
+    "commit": "fa1c36d9b4c790d4ab3bfe7557f59f649e8257f5",
+    "paths": [
+      {
+        "path": "src/runtime/shallow-water-system.js",
+        "blob": "e2509baa20e14732c1029bbcaa0fe02dcae1bb7e",
+        "actual": "depth-averaged local inertial candidate, hydrostatic reconstruction, surface polygons clipped to exact terrain rather than forcing solver grid to reproduce ridges",
+        "adopted": "same explicit authority distinction and terrain clipping principle; regional finite compartment solver does not claim momentum/CFL or direct inertial transplant"
+      },
+      {
+        "path": "src/transport-watershed.js",
+        "blob": "03a1fba84db7f2ee1f0c16cbecce87b173e083b1",
+        "actual": "transport watershed authored channel excavation fixture",
+        "adopted": false
+      }
+    ]
+  },
+  "originalHydraulicContract": {
+    "repository": "bonoj/Arbitraria",
+    "path": "programs/environment/HYDRAULIC-GEOMETRY.md",
+    "source": "26a2bc977de33fceefc1bc38754235d92fc8f29a",
+    "receipt": 52461383841,
+    "qualification": "read-only existing true-flat and non-erodible offset contract; no private source relay"
+  },
+  "mesaSource": "terrain-source-donors-v2.json",
+  "evidence": "evidence/TS04A-resolved-water-and-conserved-sediment.json"
+}

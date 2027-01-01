@@ -1,0 +1,1610 @@
+{
+  "schema": 1,
+  "id": "TS04A-water-and-erosion-on-authoritative-meso",
+  "status": "complete",
+  "at": "2027-01-01T04:38:28.405Z",
+  "source": "7afad53f7e58d3f7348be249d0de21ae08e3f77f",
+  "nativeSource": "a85baf45ad1a716db9361c7fab4f38c359235c0b",
+  "nativeRun": 53089043576,
+  "browserRun": 53089178023,
+  "mesaRun": 53089347362,
+  "published": "9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+  "publisher": 53089373603,
+  "observer": 53089389221,
+  "evidence": "evidence/TS04A-resolved-water-and-conserved-sediment.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+  "priorWitness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=ae1916ec50c6d77621f1a43d25146bef756c7184",
+  "proof": {
+    "native": {
+      "schema": 1,
+      "flat": {
+        "uniform": 1.6,
+        "fluxes": 0,
+        "offsetFluxes": 12,
+        "offsetSediment": 0
+      },
+      "analyticTriangle": {
+        "volume": 0.3333333333333333,
+        "area": 1,
+        "clipVolume": 0.33333333333333337
+      },
+      "legacyMap": {
+        "input": 15.200000000000003,
+        "total": 15.200000000000001,
+        "residual": 1.7763568394002505e-15,
+        "legacyNominalAreaM2": 144,
+        "resolvedAreaM2": 64,
+        "qualification": "explicit stock remap only; not equal water levels or automatic warm-world transfer"
+      },
+      "basin": {
+        "storage": 51.20000000000001,
+        "ocean": 0
+      },
+      "openOcean": {
+        "storage": 0,
+        "ocean": 16
+      },
+      "proof": {
+        "water-dry": {
+          "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+          "waterSHA": "b44fbfece0fb5a3e31355ff80e1278d4e44476a248e76715980917ab4212a00f",
+          "landscape": {
+            "mode": "water-dry",
+            "steps": 7,
+            "forcing": [
+              {
+                "rain": 0,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              }
+            ],
+            "erosion": 0,
+            "sedimentReceipts": [],
+            "grossMovedM3": 0,
+            "transfers": 0,
+            "water": {
+              "input": 0,
+              "storage": 0,
+              "exported": 0,
+              "evaporated": 0,
+              "residual": 0,
+              "maxCellCapacityResidualM3": 0,
+              "wetCells": 0,
+              "oceanCells": 4536
+            },
+            "mesh": {
+              "sourceNodes": 16129,
+              "refinedCells": 767,
+              "transitionCells": 443,
+              "totalCells": 15876,
+              "triangles": 99238,
+              "cellVertexRefs": 103560,
+              "changedCells": 15876,
+              "dirtyChunks": 169,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 4.547473508864641e-13,
+              "globalIntegralDeltaM3": 0,
+              "boundedFallbacks": 0,
+              "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+            }
+          },
+          "renderedFiniteVolumeM3": 0,
+          "renderedWetAreaM2": 70709.97126818204,
+          "maxCellGeometryVolumeErrorM3": 0,
+          "centre": {
+            "index": 10036,
+            "volumeM3": 0,
+            "levelM": -9.500124,
+            "wetAreaM2": 0,
+            "ocean": false
+          },
+          "changedNodes": 0,
+          "maximumGeologicChangeM": 0
+        },
+        "water-rain": {
+          "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+          "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+          "landscape": {
+            "mode": "water-rain",
+            "steps": 7,
+            "forcing": [
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              }
+            ],
+            "erosion": 0,
+            "sedimentReceipts": [],
+            "grossMovedM3": 0,
+            "transfers": 0,
+            "water": {
+              "input": 108863.99999997835,
+              "storage": 98782.4482545126,
+              "exported": 1508.1930317823062,
+              "evaporated": 8573.358713704734,
+              "residual": -2.1289451979100704e-8,
+              "maxCellCapacityResidualM3": 3.879030430198327e-11,
+              "wetCells": 11340,
+              "oceanCells": 4536
+            },
+            "mesh": {
+              "sourceNodes": 16129,
+              "refinedCells": 767,
+              "transitionCells": 443,
+              "totalCells": 15876,
+              "triangles": 99238,
+              "cellVertexRefs": 103560,
+              "changedCells": 15876,
+              "dirtyChunks": 169,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 4.547473508864641e-13,
+              "globalIntegralDeltaM3": 0,
+              "boundedFallbacks": 0,
+              "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+            }
+          },
+          "renderedFiniteVolumeM3": 98782.44825451146,
+          "renderedWetAreaM2": 235142.10467958244,
+          "maxCellGeometryVolumeErrorM3": 3.879030430198327e-11,
+          "centre": {
+            "index": 10036,
+            "volumeM3": 12.358605487336549,
+            "levelM": -8.297738157041465,
+            "wetAreaM2": 16,
+            "ocean": false
+          },
+          "changedNodes": 0,
+          "maximumGeologicChangeM": 0
+        },
+        "water-eroded": {
+          "heightSHA": "77fbbe711d5ef7b292870369bbe9d62ff2615d516974665e33b58d3098fb05ce",
+          "canonicalSHA": "de7bcecabea6636f92f6ca648ff3c76a15afdae94f020b32e3acc6821e24cbce",
+          "waterSHA": "2449a012e96a696bc8bca2e7cff9da99fe876237172b3e9f442bf5c8a59590e0",
+          "landscape": {
+            "mode": "water-eroded",
+            "steps": 7,
+            "forcing": [
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              },
+              {
+                "rain": 0,
+                "evap": 0.008
+              }
+            ],
+            "erosion": 0.16,
+            "sedimentReceipts": [
+              {
+                "step": 1,
+                "feature": "sediment:landscape:water-eroded:1",
+                "transfers": 20243,
+                "grossMovedM3": 287.395904,
+                "netQuanta": 0,
+                "cutM3": 51.217904,
+                "fillM3": 51.217904,
+                "dirtyChunks": 136,
+                "waterBefore": 20719.846805498535,
+                "waterAfter": 20719.846805498535,
+                "waterExportedOnRemap": 0
+              },
+              {
+                "step": 2,
+                "feature": "sediment:landscape:water-eroded:2",
+                "transfers": 20302,
+                "grossMovedM3": 467.203008,
+                "netQuanta": 0,
+                "cutM3": 88.248592,
+                "fillM3": 88.248592,
+                "dirtyChunks": 136,
+                "waterBefore": 41180.603061103495,
+                "waterAfter": 41180.603061103495,
+                "waterExportedOnRemap": 0
+              },
+              {
+                "step": 3,
+                "feature": "sediment:landscape:water-eroded:3",
+                "transfers": 20337,
+                "grossMovedM3": 565.579328,
+                "netQuanta": 0,
+                "cutM3": 110.937152,
+                "fillM3": 110.937152,
+                "dirtyChunks": 136,
+                "waterBefore": 61504.87430525075,
+                "waterAfter": 61504.87430525075,
+                "waterExportedOnRemap": 0
+              },
+              {
+                "step": 4,
+                "feature": "sediment:landscape:water-eroded:4",
+                "transfers": 20338,
+                "grossMovedM3": 624.712704,
+                "netQuanta": 0,
+                "cutM3": 126.335808,
+                "fillM3": 126.335808,
+                "dirtyChunks": 136,
+                "waterBefore": 81741.12411204645,
+                "waterAfter": 81741.12411204645,
+                "waterExportedOnRemap": 0
+              },
+              {
+                "step": 5,
+                "feature": "sediment:landscape:water-eroded:5",
+                "transfers": 20325,
+                "grossMovedM3": 652.387648,
+                "netQuanta": 0,
+                "cutM3": 133.821008,
+                "fillM3": 133.821008,
+                "dirtyChunks": 136,
+                "waterBefore": 101919.11296333239,
+                "waterAfter": 101919.11296333239,
+                "waterExportedOnRemap": 0
+              },
+              {
+                "step": 6,
+                "feature": "sediment:landscape:water-eroded:6",
+                "transfers": 20282,
+                "grossMovedM3": 610.060928,
+                "netQuanta": 0,
+                "cutM3": 118.49064,
+                "fillM3": 118.49064,
+                "dirtyChunks": 136,
+                "waterBefore": 100340.19431657778,
+                "waterAfter": 100340.19431657778,
+                "waterExportedOnRemap": 0
+              },
+              {
+                "step": 7,
+                "feature": "sediment:landscape:water-eroded:7",
+                "transfers": 20229,
+                "grossMovedM3": 573.6624,
+                "netQuanta": 0,
+                "cutM3": 106.557856,
+                "fillM3": 106.557856,
+                "dirtyChunks": 136,
+                "waterBefore": 98777.29919339743,
+                "waterAfter": 98777.29919339743,
+                "waterExportedOnRemap": 0
+              }
+            ],
+            "grossMovedM3": 3781.00192,
+            "transfers": 142056,
+            "water": {
+              "input": 108863.99999997835,
+              "storage": 98777.29919339743,
+              "exported": 1511.9757381058612,
+              "evaporated": 8574.7250684963,
+              "residual": -2.1245796233415604e-8,
+              "maxCellCapacityResidualM3": 3.54773987965018e-11,
+              "wetCells": 11340,
+              "oceanCells": 4536
+            },
+            "mesh": {
+              "sourceNodes": 16129,
+              "refinedCells": 757,
+              "transitionCells": 443,
+              "totalCells": 15876,
+              "triangles": 98552,
+              "cellVertexRefs": 103152,
+              "changedCells": 11487,
+              "dirtyChunks": 136,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 5.684341886080801e-13,
+              "globalIntegralDeltaM3": 0,
+              "boundedFallbacks": 0,
+              "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+            }
+          },
+          "renderedFiniteVolumeM3": 98777.29919339756,
+          "renderedWetAreaM2": 235192.37690297034,
+          "maxCellGeometryVolumeErrorM3": 3.54702933691442e-11,
+          "centre": {
+            "index": 10036,
+            "volumeM3": 12.369582229730849,
+            "levelM": -8.29063827730849,
+            "wetAreaM2": 16,
+            "ocean": false
+          },
+          "changedNodes": 11105,
+          "maximumGeologicChangeM": 0.240064
+        }
+      },
+      "negative": [
+        "stale geology",
+        "stale water remap",
+        "physical flat hydraulic offset cannot erode",
+        "dry no-rain control"
+      ]
+    },
+    "mesa": {
+      "summitM": 2.7,
+      "storageM3": 409.6,
+      "geometryVolumeM3": 409.6000000000158,
+      "residual": -4.547473508864641e-13,
+      "fluxCount": 187,
+      "largestPhysicalDropM": 1.0149676388119975,
+      "qualification": "actual geometric reference water flow only; causal resistant caprock and erosion material still unqualified"
+    },
+    "worker": [
+      {
+        "mode": "water-rain",
+        "compileMs": 2862.5,
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+        "resolvedWater": {
+          "area": 235142.1046795809,
+          "finiteVolume": 98782.44825451198,
+          "nativeArea": 235142.10467958055,
+          "nativeStorage": 98782.4482545126,
+          "maxDatumError": 0.0000019059953757505355
+        }
+      },
+      {
+        "mode": "water-eroded",
+        "compileMs": 12968.799999999996,
+        "canonicalSHA": "de7bcecabea6636f92f6ca648ff3c76a15afdae94f020b32e3acc6821e24cbce",
+        "waterSHA": "2449a012e96a696bc8bca2e7cff9da99fe876237172b3e9f442bf5c8a59590e0",
+        "resolvedWater": {
+          "area": 235192.37690297057,
+          "finiteVolume": 98777.29919339764,
+          "nativeArea": 235192.3769029695,
+          "nativeStorage": 98777.29919339743,
+          "maxDatumError": 0.0000019065076770630185
+        }
+      },
+      {
+        "mode": "water-dry",
+        "compileMs": 1951.6000000000058,
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "b44fbfece0fb5a3e31355ff80e1278d4e44476a248e76715980917ab4212a00f",
+        "resolvedWater": {
+          "area": 70709.97126818211,
+          "finiteVolume": 0,
+          "nativeArea": 70709.97126818214,
+          "nativeStorage": 0,
+          "maxDatumError": 0
+        }
+      },
+      {
+        "mode": "water-rain",
+        "compileMs": 2862.5,
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+        "resolvedWater": {
+          "area": 235142.1046795809,
+          "finiteVolume": 98782.44825451198,
+          "nativeArea": 235142.10467958055,
+          "nativeStorage": 98782.4482545126,
+          "maxDatumError": 0.0000019059953757505355
+        }
+      }
+    ]
+  },
+  "knownIssue": "Regional finite coarse compartments over actual meso triangle geometry, exact flat datum capacity/clipping and shared sill. Intra-cell wet pockets share datum; no subcell routing/momentum/calibrated time, actual sediment uniform proxy, no erosion material resistance/strata inventory or ocean sediment export. Worker off-main-thread, first-time erosion compute can take seconds (browser runner ~13s, not handset).",
+  "actualNative": {
+    "schema": 1,
+    "flat": {
+      "uniform": 1.6,
+      "fluxes": 0,
+      "offsetFluxes": 12,
+      "offsetSediment": 0
+    },
+    "analyticTriangle": {
+      "volume": 0.3333333333333333,
+      "area": 1,
+      "clipVolume": 0.33333333333333337
+    },
+    "legacyMap": {
+      "input": 15.200000000000003,
+      "total": 15.200000000000001,
+      "residual": 1.7763568394002505e-15,
+      "legacyNominalAreaM2": 144,
+      "resolvedAreaM2": 64,
+      "qualification": "explicit stock remap only; not equal water levels or automatic warm-world transfer"
+    },
+    "basin": {
+      "storage": 51.20000000000001,
+      "ocean": 0
+    },
+    "openOcean": {
+      "storage": 0,
+      "ocean": 16
+    },
+    "proof": {
+      "water-dry": {
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "b44fbfece0fb5a3e31355ff80e1278d4e44476a248e76715980917ab4212a00f",
+        "landscape": {
+          "mode": "water-dry",
+          "steps": 7,
+          "forcing": [
+            {
+              "rain": 0,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            }
+          ],
+          "erosion": 0,
+          "sedimentReceipts": [],
+          "grossMovedM3": 0,
+          "transfers": 0,
+          "water": {
+            "input": 0,
+            "storage": 0,
+            "exported": 0,
+            "evaporated": 0,
+            "residual": 0,
+            "maxCellCapacityResidualM3": 0,
+            "wetCells": 0,
+            "oceanCells": 4536
+          },
+          "mesh": {
+            "sourceNodes": 16129,
+            "refinedCells": 767,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 99238,
+            "cellVertexRefs": 103560,
+            "changedCells": 15876,
+            "dirtyChunks": 169,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 4.547473508864641e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+          }
+        },
+        "renderedFiniteVolumeM3": 0,
+        "renderedWetAreaM2": 70709.97126818204,
+        "maxCellGeometryVolumeErrorM3": 0,
+        "centre": {
+          "index": 10036,
+          "volumeM3": 0,
+          "levelM": -9.500124,
+          "wetAreaM2": 0,
+          "ocean": false
+        },
+        "changedNodes": 0,
+        "maximumGeologicChangeM": 0
+      },
+      "water-rain": {
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+        "landscape": {
+          "mode": "water-rain",
+          "steps": 7,
+          "forcing": [
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            }
+          ],
+          "erosion": 0,
+          "sedimentReceipts": [],
+          "grossMovedM3": 0,
+          "transfers": 0,
+          "water": {
+            "input": 108863.99999997835,
+            "storage": 98782.4482545126,
+            "exported": 1508.1930317823062,
+            "evaporated": 8573.358713704734,
+            "residual": -2.1289451979100704e-8,
+            "maxCellCapacityResidualM3": 3.879030430198327e-11,
+            "wetCells": 11340,
+            "oceanCells": 4536
+          },
+          "mesh": {
+            "sourceNodes": 16129,
+            "refinedCells": 767,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 99238,
+            "cellVertexRefs": 103560,
+            "changedCells": 15876,
+            "dirtyChunks": 169,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 4.547473508864641e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+          }
+        },
+        "renderedFiniteVolumeM3": 98782.44825451146,
+        "renderedWetAreaM2": 235142.10467958244,
+        "maxCellGeometryVolumeErrorM3": 3.879030430198327e-11,
+        "centre": {
+          "index": 10036,
+          "volumeM3": 12.358605487336549,
+          "levelM": -8.297738157041465,
+          "wetAreaM2": 16,
+          "ocean": false
+        },
+        "changedNodes": 0,
+        "maximumGeologicChangeM": 0
+      },
+      "water-eroded": {
+        "heightSHA": "77fbbe711d5ef7b292870369bbe9d62ff2615d516974665e33b58d3098fb05ce",
+        "canonicalSHA": "de7bcecabea6636f92f6ca648ff3c76a15afdae94f020b32e3acc6821e24cbce",
+        "waterSHA": "2449a012e96a696bc8bca2e7cff9da99fe876237172b3e9f442bf5c8a59590e0",
+        "landscape": {
+          "mode": "water-eroded",
+          "steps": 7,
+          "forcing": [
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0.12,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            },
+            {
+              "rain": 0,
+              "evap": 0.008
+            }
+          ],
+          "erosion": 0.16,
+          "sedimentReceipts": [
+            {
+              "step": 1,
+              "feature": "sediment:landscape:water-eroded:1",
+              "transfers": 20243,
+              "grossMovedM3": 287.395904,
+              "netQuanta": 0,
+              "cutM3": 51.217904,
+              "fillM3": 51.217904,
+              "dirtyChunks": 136,
+              "waterBefore": 20719.846805498535,
+              "waterAfter": 20719.846805498535,
+              "waterExportedOnRemap": 0
+            },
+            {
+              "step": 2,
+              "feature": "sediment:landscape:water-eroded:2",
+              "transfers": 20302,
+              "grossMovedM3": 467.203008,
+              "netQuanta": 0,
+              "cutM3": 88.248592,
+              "fillM3": 88.248592,
+              "dirtyChunks": 136,
+              "waterBefore": 41180.603061103495,
+              "waterAfter": 41180.603061103495,
+              "waterExportedOnRemap": 0
+            },
+            {
+              "step": 3,
+              "feature": "sediment:landscape:water-eroded:3",
+              "transfers": 20337,
+              "grossMovedM3": 565.579328,
+              "netQuanta": 0,
+              "cutM3": 110.937152,
+              "fillM3": 110.937152,
+              "dirtyChunks": 136,
+              "waterBefore": 61504.87430525075,
+              "waterAfter": 61504.87430525075,
+              "waterExportedOnRemap": 0
+            },
+            {
+              "step": 4,
+              "feature": "sediment:landscape:water-eroded:4",
+              "transfers": 20338,
+              "grossMovedM3": 624.712704,
+              "netQuanta": 0,
+              "cutM3": 126.335808,
+              "fillM3": 126.335808,
+              "dirtyChunks": 136,
+              "waterBefore": 81741.12411204645,
+              "waterAfter": 81741.12411204645,
+              "waterExportedOnRemap": 0
+            },
+            {
+              "step": 5,
+              "feature": "sediment:landscape:water-eroded:5",
+              "transfers": 20325,
+              "grossMovedM3": 652.387648,
+              "netQuanta": 0,
+              "cutM3": 133.821008,
+              "fillM3": 133.821008,
+              "dirtyChunks": 136,
+              "waterBefore": 101919.11296333239,
+              "waterAfter": 101919.11296333239,
+              "waterExportedOnRemap": 0
+            },
+            {
+              "step": 6,
+              "feature": "sediment:landscape:water-eroded:6",
+              "transfers": 20282,
+              "grossMovedM3": 610.060928,
+              "netQuanta": 0,
+              "cutM3": 118.49064,
+              "fillM3": 118.49064,
+              "dirtyChunks": 136,
+              "waterBefore": 100340.19431657778,
+              "waterAfter": 100340.19431657778,
+              "waterExportedOnRemap": 0
+            },
+            {
+              "step": 7,
+              "feature": "sediment:landscape:water-eroded:7",
+              "transfers": 20229,
+              "grossMovedM3": 573.6624,
+              "netQuanta": 0,
+              "cutM3": 106.557856,
+              "fillM3": 106.557856,
+              "dirtyChunks": 136,
+              "waterBefore": 98777.29919339743,
+              "waterAfter": 98777.29919339743,
+              "waterExportedOnRemap": 0
+            }
+          ],
+          "grossMovedM3": 3781.00192,
+          "transfers": 142056,
+          "water": {
+            "input": 108863.99999997835,
+            "storage": 98777.29919339743,
+            "exported": 1511.9757381058612,
+            "evaporated": 8574.7250684963,
+            "residual": -2.1245796233415604e-8,
+            "maxCellCapacityResidualM3": 3.54773987965018e-11,
+            "wetCells": 11340,
+            "oceanCells": 4536
+          },
+          "mesh": {
+            "sourceNodes": 16129,
+            "refinedCells": 757,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 98552,
+            "cellVertexRefs": 103152,
+            "changedCells": 11487,
+            "dirtyChunks": 136,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 5.684341886080801e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+          }
+        },
+        "renderedFiniteVolumeM3": 98777.29919339756,
+        "renderedWetAreaM2": 235192.37690297034,
+        "maxCellGeometryVolumeErrorM3": 3.54702933691442e-11,
+        "centre": {
+          "index": 10036,
+          "volumeM3": 12.369582229730849,
+          "levelM": -8.29063827730849,
+          "wetAreaM2": 16,
+          "ocean": false
+        },
+        "changedNodes": 11105,
+        "maximumGeologicChangeM": 0.240064
+      }
+    },
+    "negative": [
+      "stale geology",
+      "stale water remap",
+      "physical flat hydraulic offset cannot erode",
+      "dry no-rain control"
+    ]
+  },
+  "mesaHydrology": {
+    "summitM": 2.7,
+    "storageM3": 409.6,
+    "geometryVolumeM3": 409.6000000000158,
+    "residual": -4.547473508864641e-13,
+    "fluxCount": 187,
+    "largestPhysicalDropM": 1.0149676388119975,
+    "qualification": "actual geometric reference water flow only; causal resistant caprock and erosion material still unqualified"
+  },
+  "browser": {
+    "live": false,
+    "results": [
+      {
+        "mode": "water-rain",
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+        "meshError": 0.000001907191823136145,
+        "meso": {
+          "sourceNodes": 16129,
+          "refinedCells": 767,
+          "transitionCells": 443,
+          "totalCells": 15876,
+          "triangles": 99238,
+          "cellVertexRefs": 103560,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": 0,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+          "initial": false,
+          "actualVertices": 53656,
+          "actualTriangles": 99238,
+          "dirtyProjectionChunks": 0,
+          "retainedChunks": 169,
+          "replacedChunks": 0,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000001907191823136145,
+          "waterProjection": "native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation",
+          "resolvedWater": {
+            "area": 235142.1046795809,
+            "finiteVolume": 98782.44825451198,
+            "nativeArea": 235142.10467958055,
+            "nativeStorage": 98782.4482545126,
+            "maxDatumError": 0.0000019059953757505355
+          }
+        },
+        "draw": 219548,
+        "shadow": "off",
+        "hydrology": {
+          "input": 108863.99999997835,
+          "storage": 98782.4482545126,
+          "exported": 1508.1930317823062,
+          "evaporated": 8573.358713704734,
+          "residual": -2.1289451979100704e-8,
+          "maxCellCapacityResidualM3": 3.879030430198327e-11,
+          "wetCells": 11340,
+          "oceanCells": 4536
+        },
+        "sediment": 0,
+        "worker": {
+          "schema": 1,
+          "owner": "native-resolved-landscape-worker",
+          "representation": "discrete-conservative",
+          "region": "world:basin",
+          "epoch": 40000,
+          "revision": {
+            "region": "world:basin",
+            "epoch": 40000,
+            "event": "epoch:crater:natural:basin-large",
+            "fingerprint": "6dc862b5"
+          },
+          "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+          "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+          "compileMs": 2862.5
+        }
+      },
+      {
+        "mode": "water-eroded",
+        "sha": "77fbbe711d5ef7b292870369bbe9d62ff2615d516974665e33b58d3098fb05ce",
+        "mesoSHA": "023cd9349e5a76b82ce0d1b73163d3865a5e3ebcec672b99631380f12d75e79a",
+        "meshError": 0.0000019066687144686512,
+        "meso": {
+          "sourceNodes": 16129,
+          "refinedCells": 757,
+          "transitionCells": 443,
+          "totalCells": 15876,
+          "triangles": 98552,
+          "cellVertexRefs": 103152,
+          "changedCells": 11488,
+          "dirtyChunks": 136,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 5.684341886080801e-13,
+          "globalIntegralDeltaM3": 0,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+          "initial": false,
+          "actualVertices": 53307,
+          "actualTriangles": 98552,
+          "dirtyProjectionChunks": 136,
+          "retainedChunks": 33,
+          "replacedChunks": 136,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.0000019066687144686512,
+          "waterProjection": "native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation",
+          "resolvedWater": {
+            "area": 235192.37690297057,
+            "finiteVolume": 98777.29919339764,
+            "nativeArea": 235192.3769029695,
+            "nativeStorage": 98777.29919339743,
+            "maxDatumError": 0.0000019065076770630185
+          }
+        },
+        "draw": 217888,
+        "shadow": "off",
+        "hydrology": {
+          "input": 108863.99999997835,
+          "storage": 98777.29919339743,
+          "exported": 1511.9757381058612,
+          "evaporated": 8574.7250684963,
+          "residual": -2.1245796233415604e-8,
+          "maxCellCapacityResidualM3": 3.54773987965018e-11,
+          "wetCells": 11340,
+          "oceanCells": 4536
+        },
+        "sediment": 3781.00192,
+        "worker": {
+          "schema": 1,
+          "owner": "native-resolved-landscape-worker",
+          "representation": "discrete-conservative",
+          "region": "world:basin",
+          "epoch": 40007,
+          "revision": {
+            "region": "world:basin",
+            "epoch": 40007,
+            "event": "epoch:sediment:landscape:water-eroded:7",
+            "fingerprint": "cf469f94"
+          },
+          "canonicalSHA": "de7bcecabea6636f92f6ca648ff3c76a15afdae94f020b32e3acc6821e24cbce",
+          "waterSHA": "2449a012e96a696bc8bca2e7cff9da99fe876237172b3e9f442bf5c8a59590e0",
+          "compileMs": 12968.799999999996
+        }
+      },
+      {
+        "mode": "water-dry",
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+        "meshError": 0.000001907191823136145,
+        "meso": {
+          "sourceNodes": 16129,
+          "refinedCells": 767,
+          "transitionCells": 443,
+          "totalCells": 15876,
+          "triangles": 99238,
+          "cellVertexRefs": 103560,
+          "changedCells": 11488,
+          "dirtyChunks": 136,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": 0,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+          "initial": false,
+          "actualVertices": 53656,
+          "actualTriangles": 99238,
+          "dirtyProjectionChunks": 136,
+          "retainedChunks": 33,
+          "replacedChunks": 136,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000001907191823136145,
+          "waterProjection": "native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation",
+          "resolvedWater": {
+            "area": 70709.97126818211,
+            "finiteVolume": 0,
+            "nativeArea": 70709.97126818214,
+            "nativeStorage": 0,
+            "maxDatumError": 0
+          }
+        },
+        "draw": 104474,
+        "shadow": "off",
+        "hydrology": {
+          "input": 0,
+          "storage": 0,
+          "exported": 0,
+          "evaporated": 0,
+          "residual": 0,
+          "maxCellCapacityResidualM3": 0,
+          "wetCells": 0,
+          "oceanCells": 4536
+        },
+        "sediment": 0,
+        "worker": {
+          "schema": 1,
+          "owner": "native-resolved-landscape-worker",
+          "representation": "discrete-conservative",
+          "region": "world:basin",
+          "epoch": 40000,
+          "revision": {
+            "region": "world:basin",
+            "epoch": 40000,
+            "event": "epoch:crater:natural:basin-large",
+            "fingerprint": "6dc862b5"
+          },
+          "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+          "waterSHA": "b44fbfece0fb5a3e31355ff80e1278d4e44476a248e76715980917ab4212a00f",
+          "compileMs": 1951.6000000000058
+        }
+      },
+      {
+        "mode": "impact-large",
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+        "meshError": 0.000001907191823136145,
+        "meso": {
+          "sourceNodes": 16129,
+          "refinedCells": 767,
+          "transitionCells": 443,
+          "totalCells": 15876,
+          "triangles": 99238,
+          "cellVertexRefs": 103560,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": 0,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+          "initial": false,
+          "actualVertices": 53656,
+          "actualTriangles": 99238,
+          "dirtyProjectionChunks": 169,
+          "retainedChunks": 0,
+          "replacedChunks": 169,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000001907191823136145,
+          "waterProjection": "legacy coarse source datum projected over resolved land; no duplicate hydraulic stock",
+          "resolvedWater": null
+        },
+        "draw": 106316,
+        "shadow": "off",
+        "hydrology": null,
+        "sediment": 0,
+        "worker": null
+      },
+      {
+        "mode": "water-rain",
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+        "meshError": 0.000001907191823136145,
+        "meso": {
+          "sourceNodes": 16129,
+          "refinedCells": 767,
+          "transitionCells": 443,
+          "totalCells": 15876,
+          "triangles": 99238,
+          "cellVertexRefs": 103560,
+          "changedCells": 0,
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "maxCellVolumeResidualM3": 4.547473508864641e-13,
+          "globalIntegralDeltaM3": 0,
+          "boundedFallbacks": 0,
+          "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+          "initial": false,
+          "actualVertices": 53656,
+          "actualTriangles": 99238,
+          "dirtyProjectionChunks": 169,
+          "retainedChunks": 0,
+          "replacedChunks": 169,
+          "rootPreserved": true,
+          "maxVertexErrorM": 0.000001907191823136145,
+          "waterProjection": "native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation",
+          "resolvedWater": {
+            "area": 235142.1046795809,
+            "finiteVolume": 98782.44825451198,
+            "nativeArea": 235142.10467958055,
+            "nativeStorage": 98782.4482545126,
+            "maxDatumError": 0.0000019059953757505355
+          }
+        },
+        "draw": 219548,
+        "shadow": "off",
+        "hydrology": {
+          "input": 108863.99999997835,
+          "storage": 98782.4482545126,
+          "exported": 1508.1930317823062,
+          "evaporated": 8573.358713704734,
+          "residual": -2.1289451979100704e-8,
+          "maxCellCapacityResidualM3": 3.879030430198327e-11,
+          "wetCells": 11340,
+          "oceanCells": 4536
+        },
+        "sediment": 0,
+        "worker": {
+          "schema": 1,
+          "owner": "native-resolved-landscape-worker",
+          "representation": "discrete-conservative",
+          "region": "world:basin",
+          "epoch": 40000,
+          "revision": {
+            "region": "world:basin",
+            "epoch": 40000,
+            "event": "epoch:crater:natural:basin-large",
+            "fingerprint": "6dc862b5"
+          },
+          "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+          "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+          "compileMs": 2862.5
+        }
+      }
+    ],
+    "viewport": [
+      430,
+      740
+    ],
+    "errors": []
+  },
+  "live": {
+    "bytes": {
+      "commit": "9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+      "files": 15,
+      "attempt": 2
+    },
+    "projection": {
+      "live": true,
+      "results": [
+        {
+          "mode": "water-rain",
+          "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+          "meshError": 0.000001907191823136145,
+          "meso": {
+            "sourceNodes": 16129,
+            "refinedCells": 767,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 99238,
+            "cellVertexRefs": 103560,
+            "changedCells": 0,
+            "dirtyChunks": 0,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 4.547473508864641e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+            "initial": false,
+            "actualVertices": 53656,
+            "actualTriangles": 99238,
+            "dirtyProjectionChunks": 0,
+            "retainedChunks": 169,
+            "replacedChunks": 0,
+            "rootPreserved": true,
+            "maxVertexErrorM": 0.000001907191823136145,
+            "waterProjection": "native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation",
+            "resolvedWater": {
+              "area": 235142.1046795809,
+              "finiteVolume": 98782.44825451198,
+              "nativeArea": 235142.10467958055,
+              "nativeStorage": 98782.4482545126,
+              "maxDatumError": 0.0000019059953757505355
+            }
+          },
+          "draw": 219548,
+          "shadow": "off",
+          "hydrology": {
+            "input": 108863.99999997835,
+            "storage": 98782.4482545126,
+            "exported": 1508.1930317823062,
+            "evaporated": 8573.358713704734,
+            "residual": -2.1289451979100704e-8,
+            "maxCellCapacityResidualM3": 3.879030430198327e-11,
+            "wetCells": 11340,
+            "oceanCells": 4536
+          },
+          "sediment": 0,
+          "worker": {
+            "schema": 1,
+            "owner": "native-resolved-landscape-worker",
+            "representation": "discrete-conservative",
+            "region": "world:basin",
+            "epoch": 40000,
+            "revision": {
+              "region": "world:basin",
+              "epoch": 40000,
+              "event": "epoch:crater:natural:basin-large",
+              "fingerprint": "6dc862b5"
+            },
+            "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+            "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+            "compileMs": 4391.599999999977
+          }
+        },
+        {
+          "mode": "water-eroded",
+          "sha": "77fbbe711d5ef7b292870369bbe9d62ff2615d516974665e33b58d3098fb05ce",
+          "mesoSHA": "023cd9349e5a76b82ce0d1b73163d3865a5e3ebcec672b99631380f12d75e79a",
+          "meshError": 0.0000019066687144686512,
+          "meso": {
+            "sourceNodes": 16129,
+            "refinedCells": 757,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 98552,
+            "cellVertexRefs": 103152,
+            "changedCells": 11488,
+            "dirtyChunks": 136,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 5.684341886080801e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+            "initial": false,
+            "actualVertices": 53307,
+            "actualTriangles": 98552,
+            "dirtyProjectionChunks": 136,
+            "retainedChunks": 33,
+            "replacedChunks": 136,
+            "rootPreserved": true,
+            "maxVertexErrorM": 0.0000019066687144686512,
+            "waterProjection": "native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation",
+            "resolvedWater": {
+              "area": 235192.37690297057,
+              "finiteVolume": 98777.29919339764,
+              "nativeArea": 235192.3769029695,
+              "nativeStorage": 98777.29919339743,
+              "maxDatumError": 0.0000019065076770630185
+            }
+          },
+          "draw": 217888,
+          "shadow": "off",
+          "hydrology": {
+            "input": 108863.99999997835,
+            "storage": 98777.29919339743,
+            "exported": 1511.9757381058612,
+            "evaporated": 8574.7250684963,
+            "residual": -2.1245796233415604e-8,
+            "maxCellCapacityResidualM3": 3.54773987965018e-11,
+            "wetCells": 11340,
+            "oceanCells": 4536
+          },
+          "sediment": 3781.00192,
+          "worker": {
+            "schema": 1,
+            "owner": "native-resolved-landscape-worker",
+            "representation": "discrete-conservative",
+            "region": "world:basin",
+            "epoch": 40007,
+            "revision": {
+              "region": "world:basin",
+              "epoch": 40007,
+              "event": "epoch:sediment:landscape:water-eroded:7",
+              "fingerprint": "cf469f94"
+            },
+            "canonicalSHA": "de7bcecabea6636f92f6ca648ff3c76a15afdae94f020b32e3acc6821e24cbce",
+            "waterSHA": "2449a012e96a696bc8bca2e7cff9da99fe876237172b3e9f442bf5c8a59590e0",
+            "compileMs": 20734.600000000035
+          }
+        },
+        {
+          "mode": "water-dry",
+          "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+          "meshError": 0.000001907191823136145,
+          "meso": {
+            "sourceNodes": 16129,
+            "refinedCells": 767,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 99238,
+            "cellVertexRefs": 103560,
+            "changedCells": 11488,
+            "dirtyChunks": 136,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 4.547473508864641e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+            "initial": false,
+            "actualVertices": 53656,
+            "actualTriangles": 99238,
+            "dirtyProjectionChunks": 136,
+            "retainedChunks": 33,
+            "replacedChunks": 136,
+            "rootPreserved": true,
+            "maxVertexErrorM": 0.000001907191823136145,
+            "waterProjection": "native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation",
+            "resolvedWater": {
+              "area": 70709.97126818211,
+              "finiteVolume": 0,
+              "nativeArea": 70709.97126818214,
+              "nativeStorage": 0,
+              "maxDatumError": 0
+            }
+          },
+          "draw": 104474,
+          "shadow": "off",
+          "hydrology": {
+            "input": 0,
+            "storage": 0,
+            "exported": 0,
+            "evaporated": 0,
+            "residual": 0,
+            "maxCellCapacityResidualM3": 0,
+            "wetCells": 0,
+            "oceanCells": 4536
+          },
+          "sediment": 0,
+          "worker": {
+            "schema": 1,
+            "owner": "native-resolved-landscape-worker",
+            "representation": "discrete-conservative",
+            "region": "world:basin",
+            "epoch": 40000,
+            "revision": {
+              "region": "world:basin",
+              "epoch": 40000,
+              "event": "epoch:crater:natural:basin-large",
+              "fingerprint": "6dc862b5"
+            },
+            "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+            "waterSHA": "b44fbfece0fb5a3e31355ff80e1278d4e44476a248e76715980917ab4212a00f",
+            "compileMs": 3132
+          }
+        },
+        {
+          "mode": "impact-large",
+          "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+          "meshError": 0.000001907191823136145,
+          "meso": {
+            "sourceNodes": 16129,
+            "refinedCells": 767,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 99238,
+            "cellVertexRefs": 103560,
+            "changedCells": 0,
+            "dirtyChunks": 0,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 4.547473508864641e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+            "initial": false,
+            "actualVertices": 53656,
+            "actualTriangles": 99238,
+            "dirtyProjectionChunks": 169,
+            "retainedChunks": 0,
+            "replacedChunks": 169,
+            "rootPreserved": true,
+            "maxVertexErrorM": 0.000001907191823136145,
+            "waterProjection": "legacy coarse source datum projected over resolved land; no duplicate hydraulic stock",
+            "resolvedWater": null
+          },
+          "draw": 106316,
+          "shadow": "off",
+          "hydrology": null,
+          "sediment": 0,
+          "worker": null
+        },
+        {
+          "mode": "water-rain",
+          "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+          "meshError": 0.000001907191823136145,
+          "meso": {
+            "sourceNodes": 16129,
+            "refinedCells": 767,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 99238,
+            "cellVertexRefs": 103560,
+            "changedCells": 0,
+            "dirtyChunks": 0,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 4.547473508864641e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+            "initial": false,
+            "actualVertices": 53656,
+            "actualTriangles": 99238,
+            "dirtyProjectionChunks": 169,
+            "retainedChunks": 0,
+            "replacedChunks": 169,
+            "rootPreserved": true,
+            "maxVertexErrorM": 0.000001907191823136145,
+            "waterProjection": "native resolved compartment datum, flat clipped surface; coarse intra-cell connectivity approximation",
+            "resolvedWater": {
+              "area": 235142.1046795809,
+              "finiteVolume": 98782.44825451198,
+              "nativeArea": 235142.10467958055,
+              "nativeStorage": 98782.4482545126,
+              "maxDatumError": 0.0000019059953757505355
+            }
+          },
+          "draw": 219548,
+          "shadow": "off",
+          "hydrology": {
+            "input": 108863.99999997835,
+            "storage": 98782.4482545126,
+            "exported": 1508.1930317823062,
+            "evaporated": 8573.358713704734,
+            "residual": -2.1289451979100704e-8,
+            "maxCellCapacityResidualM3": 3.879030430198327e-11,
+            "wetCells": 11340,
+            "oceanCells": 4536
+          },
+          "sediment": 0,
+          "worker": {
+            "schema": 1,
+            "owner": "native-resolved-landscape-worker",
+            "representation": "discrete-conservative",
+            "region": "world:basin",
+            "epoch": 40000,
+            "revision": {
+              "region": "world:basin",
+              "epoch": 40000,
+              "event": "epoch:crater:natural:basin-large",
+              "fingerprint": "6dc862b5"
+            },
+            "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+            "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+            "compileMs": 4391.599999999977
+          }
+        }
+      ],
+      "viewport": [
+        430,
+        740
+      ],
+      "errors": []
+    },
+    "warm": {
+      "day": 87,
+      "time": 24321,
+      "errors": []
+    },
+    "job": 164397154089
+  },
+  "publicRelay": [
+    {
+      "path": "jit/arbitraria-integration/meso-water-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fde0fae5a7178cf710df3cad9df16afdc151760d"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68db0b3b3c4fa3f55731357e5610e3d48449b293"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed390ab1a72ddd52f30eb0ee311efb9204a535fd"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-landscape-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e91bd5314c84f078e5791d5d239dad421b545b2"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-region-input.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "094c202d8c77c099423537dddd41dbdea37112bb"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-v2.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b421f46be95fbe13d93011c8827f7c93242e396"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+    },
+    {
+      "path": "jit/arbitraria-integration/resolved-water-worker.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd81ccec2133a70eb1c3e8f2c8ebd0ae6efec94e"
+    },
+    {
+      "path": "jit/arbitraria-integration/resolved-region-loader.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38166bd1421de969c9d5f66a4e4c807fecb43898"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v23-water.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e18f6ddf6744e56b1acf13432f519246ed5a7053"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-main-v5.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52672bbf23835750aa7c1888812b93f206e6907c"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-region.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e36875a8ad7c32f222a9268d17358308ed6c044e"
+    },
+    {
+      "path": "jit/arbitraria-integration/ts04a-release.json",
+      "sha": "43a6cd542d822804e7b8850ad826e01cfe96408c",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "sourceDonors": {
+    "schema": 1,
+    "scope": "read-only source recovery; existing exact public donor and original true-flat contract; no external protected/unauthorized source copy",
+    "crucible": {
+      "repository": "bonoj/Crucible",
+      "visibility": "public",
+      "commit": "fa1c36d9b4c790d4ab3bfe7557f59f649e8257f5",
+      "paths": [
+        {
+          "path": "src/runtime/shallow-water-system.js",
+          "blob": "e2509baa20e14732c1029bbcaa0fe02dcae1bb7e",
+          "actual": "depth-averaged local inertial candidate, hydrostatic reconstruction, surface polygons clipped to exact terrain rather than forcing solver grid to reproduce ridges",
+          "adopted": "same explicit authority distinction and terrain clipping principle; regional finite compartment solver does not claim momentum/CFL or direct inertial transplant"
+        },
+        {
+          "path": "src/transport-watershed.js",
+          "blob": "03a1fba84db7f2ee1f0c16cbecce87b173e083b1",
+          "actual": "transport watershed authored channel excavation fixture",
+          "adopted": false
+        }
+      ]
+    },
+    "originalHydraulicContract": {
+      "repository": "bonoj/Arbitraria",
+      "path": "programs/environment/HYDRAULIC-GEOMETRY.md",
+      "source": "26a2bc977de33fceefc1bc38754235d92fc8f29a",
+      "receipt": 52461383841,
+      "qualification": "read-only existing true-flat and non-erodible offset contract; no private source relay"
+    },
+    "mesaSource": "terrain-source-donors-v2.json",
+    "evidence": "evidence/TS04A-resolved-water-and-conserved-sediment.json"
+  },
+  "qualification": {
+    "firstNative": 53088737624,
+    "firstBrowser": 53088807226,
+    "workerNative": 53089043576,
+    "workerBrowser": 53089043548,
+    "cacheBrowser": 53089178023,
+    "mesa": 53089347362,
+    "publisher": 53089373603,
+    "observer": 53089389221,
+    "scope": "native actual mesh capacity, finite volume/physical sediment, existing regional projection and warm entry",
+    "conclusion": "success"
+  },
+  "constraints": {
+    "publicOnly": true,
+    "privateWrites": false,
+    "canonicalAdoption": false,
+    "shadows": "off",
+    "water": "coarse physical compartments over exact conforming triangles, intra-cell pools share datum, no inertial or calibrated time",
+    "sediment": "gross moved is repeated transfer, per-event cut/fill ledger exact, uniform generic policy, no material resistance or ocean sediment export",
+    "worker": "native geological history compiled off UI thread; canonical, water SHA exact; cached read-only projection; browser runner compile not phone time"
+  }
+}
