@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "BIO02A-wild-cohort-capabilities-v1",
+  "authority": "Read-only index of native persistent cohorts and physical source; ecology-site-v8 plus custody-v2 own the only material balances, wildlife-v1 owns count/location journal and renderer only observes.",
+  "priorRegistry": {
+    "path": "WILD-ECOLOGY-REGISTRY.json",
+    "id": "BIO01D-wild-ecology-capabilities-v1"
+  },
+  "geographyRegistry": {
+    "path": "PRESENT-GEOGRAPHY.json",
+    "blob": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db",
+    "sha256": "834f69ae8f5843f7d5b0ee941d0f37ac7f7cf7ca7045ec4aacc5c39816ec19c5"
+  },
+  "release": {
+    "manifest": "bio02a-release.json",
+    "master": "aebee6c7f6166a8497684dc0201e42eb04b6cbd1",
+    "nativeSource": "c35cda2f54fb528d8f072dbba7649ee414d8cf4d",
+    "browserSource": "a5a2e96bdbc6e4df6b85eb5a6e1cc824665cafdb",
+    "liveSource": "1d15b32a486e823034279f8dfdf1373e8397d2ad",
+    "nativeRun": 53120364615,
+    "controlsRun": 53121006066,
+    "browserRun": 53121072351,
+    "observer": 53121407917,
+    "evidence": "evidence/BIO02A-persistent-wild-cohorts.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-wildlife.html?origin=historical&experiment=rich&v=aebee6c7f6166a8497684dc0201e42eb04b6cbd1"
+  },
+  "entries": [
+    {
+      "mode": "historical",
+      "experiment": "control",
+      "worldId": "living:body-one:basin:dt005a:bio02a:control",
+      "region": "world:basin",
+      "sourceDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+      "descriptorSHA": "d1daa92e3aa95fb73b7c92f874800ec3341eaceeb44b75fb76931f6b8a5f74ae",
+      "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+      "epoch": 80013,
+      "frame": {
+        "size": 127,
+        "spacing": 4,
+        "origin": [
+          0,
+          0
+        ],
+        "bounds": {
+          "minX": -252,
+          "maxX": 252,
+          "minZ": -252,
+          "maxZ": 252
+        },
+        "datum": "native regional metre datum",
+        "physicalSurface": "TS03A/DT004C collared PL heightfield"
+      },
+      "source": {
+        "mode": "historical",
+        "revision": "final",
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "ancestry": "generated",
+        "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "featureIds": [
+          "plate:atlas:seam-ridge:70013"
+        ],
+        "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+      },
+      "checkpointKind": "fresh-wild-checkpoint",
+      "day150CheckpointSHA": "23fcc67f2ab982a87f6e75a97a521c69051114070602f39eb937b8af9d96e54e",
+      "day150CustodySHA": "86ed5822f6d5cd8b8115c9724b5e5790931dde8fd1bbd24ae5e204786fea597d",
+      "day150WildlifeSHA": "2664eb934c5e27df9fa7b73c386100d6d125edc6b8ad9fb4364820b16dfe7f0f",
+      "qualified": "native 150-day trajectory; actual integrated browser/live rich and depleted"
+    },
+    {
+      "mode": "historical",
+      "experiment": "depleted",
+      "worldId": "living:body-one:basin:dt005a:bio02a:depleted",
+      "region": "world:basin",
+      "sourceDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+      "descriptorSHA": "28a65bb660add70a909413a290268532fcfe24609ce80ad94c2d322c26aab165",
+      "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+      "epoch": 80013,
+      "frame": {
+        "size": 127,
+        "spacing": 4,
+        "origin": [
+          0,
+          0
+        ],
+        "bounds": {
+          "minX": -252,
+          "maxX": 252,
+          "minZ": -252,
+          "maxZ": 252
+        },
+        "datum": "native regional metre datum",
+        "physicalSurface": "TS03A/DT004C collared PL heightfield"
+      },
+      "source": {
+        "mode": "historical",
+        "revision": "final",
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "ancestry": "generated",
+        "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "featureIds": [
+          "plate:atlas:seam-ridge:70013"
+        ],
+        "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+      },
+      "checkpointKind": "fresh-wild-checkpoint",
+      "day150CheckpointSHA": "828baec88e50d43a3e1e39fb7f13af34df955e3a8987f90355f4b5c65b55be56",
+      "day150CustodySHA": "34e7aa7743858c54bba55d1b1c557f6d8afb8a786889f26a8b39b5b3c48b2773",
+      "day150WildlifeSHA": "02257fa184eaec431c6d9b23f5c367aca3597bf25274edec2ea7aaafe6ad72b8",
+      "qualified": "native 150-day trajectory; actual integrated browser/live rich and depleted"
+    },
+    {
+      "mode": "historical",
+      "experiment": "rich",
+      "worldId": "living:body-one:basin:dt005a:bio02a:rich",
+      "region": "world:basin",
+      "sourceDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+      "descriptorSHA": "2777bf946e1d61280f0ba532c5ba6ca200ef24b3e5db8f32b124b4fce482e8af",
+      "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+      "epoch": 80013,
+      "frame": {
+        "size": 127,
+        "spacing": 4,
+        "origin": [
+          0,
+          0
+        ],
+        "bounds": {
+          "minX": -252,
+          "maxX": 252,
+          "minZ": -252,
+          "maxZ": 252
+        },
+        "datum": "native regional metre datum",
+        "physicalSurface": "TS03A/DT004C collared PL heightfield"
+      },
+      "source": {
+        "mode": "historical",
+        "revision": "final",
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "ancestry": "generated",
+        "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "featureIds": [
+          "plate:atlas:seam-ridge:70013"
+        ],
+        "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+      },
+      "checkpointKind": "fresh-wild-checkpoint",
+      "day150CheckpointSHA": "2d114a9b841f23212430fb9dbcc78f70858c975fabbf0950ae3089751cca8cb6",
+      "day150CustodySHA": "ac545b9777b4e413eea8864489eda88f3d48cc4882116a4cfdca1f1c724b01c5",
+      "day150WildlifeSHA": "8920a1dc617350073d663c21689bfb48e5794596ea0e5ac79110bc999dcba960",
+      "qualified": "native 150-day trajectory; actual integrated browser/live rich and depleted"
+    }
+  ],
+  "capabilities": {
+    "entry": {
+      "module": "present-wild-owner-v1.mjs",
+      "export": "openWildWorld",
+      "qualifiedMode": "historical",
+      "qualifiedExperiments": [
+        "control",
+        "rich",
+        "depleted"
+      ],
+      "fresh": true,
+      "restoreFresh": true,
+      "warm": false,
+      "observer": [
+        "advanceTo",
+        "observation",
+        "query",
+        "queryWorld",
+        "checkpoint"
+      ]
+    },
+    "native": {
+      "owner": "capsule/environment/ecology-site-v8.mjs",
+      "optIn": "wildlifeProgram:true",
+      "custody": "capsule/environment/community-custody-v2.mjs",
+      "cohorts": "capsule/environment/wildlife-v1.mjs",
+      "unit": "millionth nutrient-equivalent",
+      "headcountSeparate": true,
+      "roles": [
+        "wild-body",
+        "wild-reserve"
+      ],
+      "cohortBundleAtomic": true,
+      "movement": {
+        "maxEdgesPerDay": 2,
+        "maxDepthM": 0.1,
+        "maxGrade": 0.2,
+        "maxResourceReachM": 36
+      },
+      "sourceIntake": "actual adjacent native forage or browse stages; no resource from geological material",
+      "commands": "scheduler-owned actual daily journal; source planResource/commitResource, share planCustody/commitCustody, bundle planRelocate/commitRelocate; no unlogged external commands",
+      "mortality": "actual body shares returned to dry native detritus or pending held if inaccessible; carcass stock not yet admitted",
+      "policy": "wild-herbivore-cohort-v1"
+    },
+    "projection": {
+      "module": "wildlife-projection-v1.mjs",
+      "actualNativeHeadcount": true,
+      "actualCellAnchor": true,
+      "slotsNotIndividualIdentity": true,
+      "proceduralRepresentatives": true,
+      "acceptedPathSmoothing": true,
+      "continuousMicroSimulation": false,
+      "shadowsDefault": "off"
+    },
+    "unsupported": [
+      "calibrated diet/mass/calories/species physiology",
+      "individual identity/collision/continuous locomotion",
+      "predator/scavenger or persistent carcass authority",
+      "human hunting or occupation",
+      "cross-region migrations",
+      "soil mineral chemistry or calibrated climate",
+      "material extraction/strength",
+      "unlogged external commands",
+      "warm rebasing",
+      "canonical private adoption"
+    ]
+  },
+  "contract": "WILD-COHORT-CONTRACT.md",
+  "evidence": "evidence/BIO02A-persistent-wild-cohorts.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-wildlife.html?origin=historical&experiment=rich&v=aebee6c7f6166a8497684dc0201e42eb04b6cbd1",
+  "alternateWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-wildlife.html?origin=historical&experiment=depleted&v=aebee6c7f6166a8497684dc0201e42eb04b6cbd1",
+  "next": "BIO02B-predator-scavenger-and-carcass-custody"
+}
