@@ -4,6 +4,8 @@
 
 ## Navigation and advancement
 
+[World-first UI](WORLD-FIRST-HUD.md) — reusable HUD01 shell and mobile acceptance, not a simulation lane.
+
 [Managed animals and fisheries](HERDING.md) — BIO04C1A–C and conditional BIO04C2, before BIO05 and CIV01.
 
 [Observation checkpoints and reusable causal anchors](OBSERVATION-CHECKPOINT.md): use an exact accepted prefix for affected-scope tests rather than replaying deep history for each build.

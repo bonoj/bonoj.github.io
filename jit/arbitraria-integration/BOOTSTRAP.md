@@ -1,5 +1,7 @@
 # Cold entry — Arbitraria integrated world
 
+Presentation requirement: reuse [World-first UI contract](WORLD-FIRST-HUD.md). The world canvas always owns the viewport; future controls live in overlays, never in accumulating footer rows.
+
 Current selected biological frontier: BIO04C1A, read [HERDING.md](HERDING.md), [CIVIC-ENCOUNTER-CONTRACT.md](CIVIC-ENCOUNTER-CONTRACT.md), and [OBS01](OBSERVATION-CHECKPOINT.md). Preserve the accepted prefix and actual prior witness; do not regenerate deep history for unaffected tests.
 
 For the active BIO04B2 lane, [OBS01](OBSERVATION-CHECKPOINT.md) is qualified: restore the exact accepted day-145 source via its native helper if compatible; read the actual preflight evidence before developing. Keep the full history receipt for changed prefixes. 
