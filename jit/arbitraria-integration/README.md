@@ -5,9 +5,10 @@ One persistent world engine, with the public execution branch as the active deve
 ## Start here
 
 - **[Master world roadmap](ROADMAP.md)** — all 67 systems, ownership, scale, five cooperating world-development layers, and priorities.
-- **[Detailed deep-time program](DEEP-TIME.md)** — selected scientific track; exact next milestone is in the frontier.
+- **[Detailed deep-time program](DEEP-TIME.md)** — independently resumable geology track; DT004B remains ready.
 - **[Multiscale geological terrain plan](TERRAIN-SCALES.md)** — macro, meso and micro terrain authority; adaptive feature-preserving refinement and signed-field patches; TS01–08 / DT004R gates.
-- **[Active frontier](FRONTIER.json)** — exact next arrow, last actual receipt, status and current witness.
+- **[Hydrology and water presentation](HYDROLOGY.md)** · [hydrology lane frontier](HYDROLOGY-FRONTIER.json) — selected parallel autonomous lane: physical runoff/connectivity and coherent free surface, then local flow and visual hydrology.
+- **[Active frontier](FRONTIER.json)** — exact selected lane, next arrow, retained geology cursor, last actual receipt and current witness.
 - [Integrated settlement / civilization](PROGRAM.md) · [Cultivation](CULTIVATION.md) · [Visual revisit](VISUAL-REVISIT.md)
 - [Temporal architecture](TEMPORAL-ARCHITECTURE.md) · [Legibility](LEGIBILITY.md) · [Exact donors](DONORS.json) · [Chronicle](CHRONICLE.md) · [Cold entry](BOOTSTRAP.md)
 

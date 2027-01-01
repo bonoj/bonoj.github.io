@@ -7,7 +7,8 @@
 | Read this | When |
 |---|---|
 | [Active frontier](FRONTIER.json) | Exact next authorized increment, source, status and latest receipt. One arrow advances one substantial increment. |
-| [Deep geological time](DEEP-TIME.md) | **Selected next program.** Recover actual DT002 evidence, complete the geological chain and integrate it into an inhabitable region. |
+| [Deep geological time](DEEP-TIME.md) | Independent geology lane; DT004B material/strata ready, recovered from the current frontier's lane cursor. |
+| [Hydrology and water presentation](HYDROLOGY.md) · [Hydrology lane frontier](HYDROLOGY-FRONTIER.json) | **Selected next lane.** Actual water continuity, runoff, connected bodies, volume-constrained free surface, then local flows and visual hydrology. |
 | [Multiscale geological terrain](TERRAIN-SCALES.md) | Detailed macro/meso/micro execution plan, sharp features, conservative refinement, signed-field patches, seams, LOD and DT004 qualification gates. |
 | [Integrated settlement / civilization](PROGRAM.md) | IV001–06, real need→site→paid construction→occupation→production. Retained after agriculture, not abandoned. |
 | [Cultivation](CULTIVATION.md) | AGR01–06 mechanically delivered; long-horizon evidence and known limitations. |
@@ -53,6 +54,10 @@ This groups the existing exact 67-name registry by primary program. Counts are c
 | Verification — 8 | Invariant checking, Semantic validation, Negative fixtures, Visual inspection, Perceptual evaluation, Instrumentation, Experimentation, Persistence | Source-pinned qualification, exact replay, controls and honest limitations. Separate native result, live projection, human visual acceptance and adoption. |
 
 The registry's assignments are provisional. Maintain exactly one primary owner for each system and explicit shared consumption. Thermodynamics, geology, fluid, climate and energy are not "done" because an approximation exists. Actor identity, population slot and social person are distinct until a qualified integration relates them.
+
+## Parallel advancement, one world
+
+The [hydrology lane](HYDROLOGY.md) runs as a parallel autonomous program beside geological material/stratigraphic development and eventual RV04 visual water. TS04A is numerically correct but its actual visible 4m compartment surfaces form a grid pattern in both user views. HYD01–05 diagnose and qualify a coherent physically accounted surface before default promotion; HYD06–08 deepen local flow and optics when useful. [HYDROLOGY-FRONTIER.json](HYDROLOGY-FRONTIER.json) is the detailed water cursor, [FRONTIER.json](FRONTIER.json) records the selected lane and the independently ready DT004B cursor. Explicit shared source/commit/relay boundaries; no simultaneous rewriting of terrain/water owners, no detached new world. An arrow advances the selected substantive increment; only genuinely independent work while an external qualification is pending. The current same world and material/water owners remain authoritative. 
 
 ## Scale architecture: the world itself
 
@@ -160,7 +165,7 @@ These programs cross all prior layers; do not wait until the whole world is "fin
 
 ## Current selection and future pivots
 
-**Selected next:** [DT004B material/stratigraphic exposure](DEEP-TIME.md) — [TS04A](evidence/TS04A-resolved-water-and-conserved-sediment.json) qualifies finite water capacity of actual meso triangles, true-flat controls, shared sills, actual conserved erosion, and integrated flat free surfaces in the [geological region](https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624). Actual Strand mesa reference supports terrain-driven water flow; causal caprock and differential material erosion now next, with finite stock and honest unknown support. Continue DT004–05 as detailed in that plan, not a wholesale restart of the old track. First goal is richer causal geography in regions that the world engine can inhabit, not calibrated planetary physics.
+**Main geological continuation:** [DT004B material/stratigraphic exposure](DEEP-TIME.md) remains ready and independently resumable. **Current selected lane:** [HYD01 water-grid diagnosis](HYDROLOGY-FRONTIER.json). [TS04A](evidence/TS04A-resolved-water-and-conserved-sediment.json) qualified finite water stock and conservative erosion but the rendered per-compartment water is visually unacceptable. [Hydrology plan](HYDROLOGY.md) addresses runoff, body connectivity, coherent flat/flowing water surface and later optics, before advancing that water as a default presentation. Continue actual geology in parallel only through independent source or contract-safe increments; no restart. First goal remains richer causal geography in regions the world engine can inhabit.
 
 Retained: IV006 generalization / recurrent metabolism and MET006 specialization, completed agriculture and physical soil work, original A007/K010/woodland witnesses, wild ecology roadmap, Mythogenesis integration, visual revisit and private adoption decision. When geological handoff proves useful, reassess next best frontier with the human. No automatic project explosion, no new unrelated shadow program.
 
