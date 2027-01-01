@@ -7,7 +7,7 @@ One persistent world engine, with the public execution branch as the active deve
 - **[Master world roadmap](ROADMAP.md)** — all 67 systems, ownership, scale, five cooperating world-development layers, and priorities.
 - **[Detailed deep-time program](DEEP-TIME.md)** — independently resumable geology track; DT004B remains ready.
 - **[Multiscale geological terrain plan](TERRAIN-SCALES.md)** — macro, meso and micro terrain authority; adaptive feature-preserving refinement and signed-field patches; TS01–08 / DT004R gates.
-- **[Hydrology and water presentation](HYDROLOGY.md)** · [hydrology lane frontier](HYDROLOGY-FRONTIER.json) — selected parallel autonomous lane: physical runoff/connectivity and coherent free surface, then local flow and visual hydrology.
+- **[Hydrology and water presentation](HYDROLOGY.md)** · [hydrology lane frontier](HYDROLOGY-FRONTIER.json) — selected parallel autonomous lane: HYD01 diagnosed grid; HYD02 runoff/connectivity and coherent free surface, then local flow and visual hydrology.
 - **[Physical accounting / weather dynamics](PHYSICAL-ACCOUNTING.md)** · [PA frontier](PHYSICAL-ACCOUNTING-FRONTIER.json) — finite phase/material/energy exchanges, micro → meso → macro → synoptic → global; ready independently.
 - **[Visual meteorology](METEOROLOGY.md)** · [VM frontier](METEOROLOGY-FRONTIER.json) — world-anchored atmosphere, clouds, precipitation and surface response at the same five scales; ready independently.
 - [Weather/material exact public source register](METEOROLOGY-DONORS.json)

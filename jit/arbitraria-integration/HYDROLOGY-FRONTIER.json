@@ -2,25 +2,84 @@
   "schema": 1,
   "track": "hydrology",
   "plan": "HYDROLOGY.md",
-  "status": "qualifying",
+  "status": "ready",
   "selected": true,
-  "sequence": 0,
-  "milestone": "HYD01-water-grid-diagnosis",
-  "question": "Which physical, reconstruction and projection characteristics of the TS04A region produce the visible water chessboard?",
-  "next": "Execute HYD01 in HYDROLOGY.md and HYDROLOGY-FRONTIER.json. Recover exact TS04A native rain-only/eroded/dry data, resolved mesh, worker canonical/water digest and current separate-flat projection; reproduce matched camera/viewport views plus true flat, common-level basin and blocked-sill controls. Quantify actual stored water/forcing and settling horizon, wet/wet edge level jumps and connected supports, per-cell/internal visible breaks, physical terrain clipping/volume and dry/ocean baseline. Diagnose model discretization versus reconstruction versus any actual depth/z-fighting defect with differential controls, not global smoothing or shadow tweaks. Persist locked native/browser baseline, metrics and predeclared candidate qualification thresholds; no arbitrary visual patch before cause established. Targeted existing integrated-world fixture/view only, native/browser/live if visible or runtime changes; default shadows off, no private writes/Actions/unapproved source relay. Advance HYD02 when diagnosis qualified; keep DT004B independently ready, use only genuinely nonconflicting independent tasks during external waits.",
+  "sequence": 1,
+  "milestone": "HYD02-runoff-and-settling",
+  "question": "How do finite runoff and settling progress under identical forcing and terrain, and can a bounded conservative operator reduce misleading transient drainage artifacts without manufacturing or deleting water?",
+  "next": "Execute HYD02 in HYDROLOGY.md using frozen HYD01 qualification and actual TS04A unchanged bed/stock baseline. Separate prescribed 0.6m high-rain forcing from runoff settling iterations, compare baseline donor law at matched checkpoints and lower-rain/no-rain/sill/flat controls; no-evap control after rain versus same explicit evaporation to distinguish physical transfer from stock deletion. Quantify gross and net transfer, remaining water, export, wet land area, step length/head distribution, connected supports and actual basin levels at declared 2/8/32/128 or bounded convergent horizons; prove finite ledger/convergence/positivity, no fake draining, no time calibration without evidence. If running a candidate mobility law, lock criteria before tests, compare identical bed/forcing/outlets and record nonconvergence. Actual source erosion off for clean comparison; HYD03 support/redistribution follows. Native baseline/targeted browser only where meaningful; no visible promotion until HYD05. Reassess DT004B after HYD02; it remains independently ready. PA01 and VM01 independently ready. Preserve warm witness, no private writes/compute, no shadow or unrelated optics work.",
   "lastActual": {
-    "id": "TS04A-water-and-erosion-on-authoritative-meso",
-    "source": "7afad53f7e58d3f7348be249d0de21ae08e3f77f",
-    "evidence": "evidence/TS04A-resolved-water-and-conserved-sediment.json",
+    "id": "HYD01-water-grid-diagnosis",
+    "status": "complete",
+    "at": "2027-01-01T05:19:15.881Z",
+    "kind": "diagnostic-only",
+    "source": "2a3923d86c423fbac00ea102eacd7377b0e96e6b",
+    "depthSource": "b156771252727458f464e1b636861a4533ad32be",
+    "nativeRun": 53093178716,
+    "browserRun": 53093178704,
+    "depthRun": 53093398341,
+    "evidence": "evidence/HYD01-water-grid-diagnosis.json",
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624",
-    "nativeRun": 53089043576,
-    "browserRun": 53089178023,
-    "observer": 53089389221,
-    "qualification": "native/geometry conservation verified; visual water continuity rejected; retained diagnostic baseline"
+    "published": null,
+    "priorPublished": "9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+    "sourceRuntimeUnchanged": "7afad53f7e58d3f7348be249d0de21ae08e3f77f",
+    "summary": {
+      "rain": {
+        "stockM3": 98782.4482545126,
+        "landWetPct": 90.62617582197929,
+        "wetLandCells": 11340,
+        "landCells": 11340,
+        "wetSharedEdges": 20459,
+        "wetStockPairsBlockedBySillOrLackOfContact": 1965,
+        "sharedWetLengthM": 69063.64731929508,
+        "lengthAbove1cmM": 67818.38432765333,
+        "pctSharedAbove1cm": 98.19693421940974,
+        "lengthAbove10cmM": 57316.076092775664,
+        "medianJumpM": 0.21990666118115243,
+        "p95JumpM": 1.091975033309435,
+        "maxJumpM": 5.442084231489908,
+        "craterMedianJumpM": 0.8250420188772107,
+        "rimMedianJumpM": 0.8761442741567738,
+        "steepMedianJumpM": 1.15360583783567,
+        "oneSidedWetLengthM": 17435.487045201877,
+        "localSplitCells": 11,
+        "finiteSupportComponents": 148,
+        "largestConnectedVolumeM3": 91918.07069384141,
+        "largestConnectedDatumRangeM": 45.43874754244031,
+        "finalGrossFluxM3": 9423.473348002626,
+        "finalGrossOverStorage": 0.09539623196747547,
+        "geometryVolumeErrorM3": 1.1350493878126144e-9,
+        "worstFloat32PenetrationM": 0.000017854003235839855,
+        "nearBedArea1cmM2": 367.7046677290194
+      },
+      "eroded": {
+        "stockM3": 98777.29919339743,
+        "landWetPct": 90.65868857941172,
+        "lengthAbove1cmM": 67839.8285388299,
+        "medianJumpM": 0.21990839856277056,
+        "craterMedianJumpM": 0.8256206457349275,
+        "localSplitCells": 11,
+        "geoSedimentM3": 3781.00192,
+        "lastFluxNote": "Snapshot reconstructed after final geomorphic remap; flux array cleared by owner, not proof of equilibrium."
+      },
+      "depth": {
+        "overviewChangePct": 2.577300221662847,
+        "craterChangePct": 0.20701055716271555,
+        "overviewDepthQuantumAtTargetM": {
+          "normal": 0.19711053036962284,
+          "precision": 0.0019494207359591548
+        },
+        "craterDepthQuantumAtTargetM": {
+          "normal": 0.015547550390042145,
+          "precision": 0.00015376508331078464
+        }
+      }
+    },
+    "qualification": "Primary defect geometry and physical discretization/transient state; opacity and 100x improved depth precision leave regular bands intact. Small secondary depth-sensitive pixels exist. Native/browser source hashes match TS04A and exact stock; no runtime fix or deployment."
   },
   "milestones": {
-    "HYD01": "ready",
-    "HYD02": "planned",
+    "HYD01": "complete-diagnostic",
+    "HYD02": "ready",
     "HYD03": "planned",
     "HYD04": "planned",
     "HYD05": "planned",
@@ -41,21 +100,14 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624",
     "at": "2027-01-01T04:54:27.863Z"
   },
-  "inFlight": {
-    "id": "HYD01-water-grid-diagnosis",
-    "kind": "diagnostic",
-    "qualification": "hyd01-qualification.json",
-    "at": "2027-01-01T05:14:48.195Z",
-    "status": "public native and browser qualification queued",
-    "source": "62b0210a427f8557dfcc0a9a2f3126d44786c70e"
-  },
+  "inFlight": null,
   "authority": "one water stock owner, actual integrated native terrain, exact public execution branch and scoped master release",
   "qualityHold": {
     "area": "HYD01–05 selected for addressing regular compartment water bands; do not promote a new default until coherent physical/display evidence and relevant human acceptance",
     "independentGeology": "DT004B cursor available for independent nonconflicting source/native material work or user-selected pivot; serialize shared source and release, no forced parallelism",
     "afterCore": "HYD06–08 may continue alongside geology/visual revisit when useful, or be parked with exact frontier"
   },
-  "at": "2027-01-01T04:54:27.863Z",
+  "at": "2027-01-01T05:19:15.881Z",
   "privateCompute": false,
   "privateWrites": false,
   "canonicalAdoption": false,
@@ -73,5 +125,16 @@
       "status": "ready-independent"
     },
     "policy": "HYD remains selected; one surface water owner; couple single accepted phase/flux transfer only after relevant qualifications."
+  },
+  "comparator": "HYD01 exact TS04A rain benchmark: 98,782.448m³ finite stock, 90.626% land wet, 67,818.384m shared wet edge length with jumps >1cm; median .219907m and crater .825042m, max 5.442084m. Final gross flux 9,423.473m³ / 9.54% stock after two dry relaxation iterations. Both opaque and 100x finer depth precision preserve bands; no deployment. Separate still, flowing, blocked and wet/dry supports.",
+  "priorResolvedWater": {
+    "id": "TS04A-water-and-erosion-on-authoritative-meso",
+    "source": "7afad53f7e58d3f7348be249d0de21ae08e3f77f",
+    "evidence": "evidence/TS04A-resolved-water-and-conserved-sediment.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+    "nativeRun": 53089043576,
+    "browserRun": 53089178023,
+    "observer": 53089389221,
+    "qualification": "native/geometry conservation verified; visual water continuity rejected; retained diagnostic baseline"
   }
 }

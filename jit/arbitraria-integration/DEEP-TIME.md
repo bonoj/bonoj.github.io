@@ -226,3 +226,6 @@ Use native/browser matched checks across actual macro region seams, conservative
 ### Atmospheric accounting and weather (parallel plans, 2027-01-01 UTC)
 
 [PA physical accounting](PHYSICAL-ACCOUNTING.md) and [VM visual meteorology](METEOROLOGY.md) coordinate scales from micro to global. Preserve DT004B cursor independently. DT/TS owns dated material layers, geometry, finite solid stock and actual adopted density/strength/thermal properties (unknown explicitly); PA08 will use qualified DT004B weathering/dust/ash transport interfaces, not invent material or mass. Physical water/atmosphere/solid boundary receipts never duplicate owner stock. Weather/climate can make material exposures, surface deposition, forest habitat and water availability consequential; until qualified, explicit external forcing applies. No need to finish global atmospheric science before living-region handoff; the HYD lane remains selected now. No runtime changes.
+
+
+HYD01 complete as diagnostic-only (see [actual evidence](evidence/HYD01-water-grid-diagnosis.json)); hydrology runoff/settling HYD02 next per human alignment, then reassess DT004B. No changed geology, surface water runtime or geology lane cursor. Material resistance should be evaluated against physical transport, not the current flat-cell visual discontinuities.

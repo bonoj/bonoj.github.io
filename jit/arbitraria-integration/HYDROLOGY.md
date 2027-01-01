@@ -201,9 +201,32 @@ This lane can be operated independently of main geological material/stratigraphy
 - Visual revisit consumes qualified free-surface/normal/depth and flow, then can investigate reflective water, shoreline wetness and weather-responsive detail. Underwater and true volume occupancy follow their own qualified capability. Default shadow off remains the prior human decision.
 - The intent is **coherent, legible reservoirs and waterways emerging from conserved native processes, and then rich optical presentation**. Not globally perfect fluid dynamics before building the rest of the world.
 
-**Current frontier:** HYD01 ready. TS04A remains the last measured actual implementation and rejected current visual surface is retained as diagnostic baseline. DT004B remains independently ready; no new private compute or writes; no new runtime, deployment or physical result is claimed by this planning decision.
+**Current frontier:** HYD02 ready. HYD01 diagnosis qualified; TS04A remains the last measured actual runtime implementation and rejected current visual surface is retained as frozen diagnostic baseline. DT004B remains independently ready; no new private compute or writes; no new runtime, deployment or physical result is claimed by this planning decision.
 
 
 ### Parallel atmospheric and material exchange lanes
 
 [Physical accounting](PHYSICAL-ACCOUNTING.md) · [Visual meteorology](METEOROLOGY.md) are independently resumable, with micro/meso/macro/synoptic/global scales. HYD remains the surface-water authority; PA owns finite atmospheric phase, provenance and exchange. TS04A's prescribed rain and evap are external forcing in legacy mode, not a closed water cycle. When coupled, a single accepted atmospheric precipitation debit becomes HYD/soil/snow/qualified interception credit; evaporation debit from surface becomes atmospheric credit. Explicit boundary and area mapping, no double stock or duplicate rain; archive original forcing controls. HYD01–05 priority unchanged, then PA05 and VM05/06 consume qualified HYD interfaces; visible rain particles do not deposit stock. Serialize shared source and scoped publication. No new runtime change by this addition.
+
+
+## HYD01 — qualified diagnosis, not a fix (2027-01-01T05:19:15.881Z)
+
+[Exact evidence](evidence/HYD01-water-grid-diagnosis.json) · [Native run](https://github.com/bonoj/bonoj.github.io/actions/runs/53093178716) · [Matched browser](https://github.com/bonoj/bonoj.github.io/actions/runs/53093178704) · [Depth differential](https://github.com/bonoj/bonoj.github.io/actions/runs/53093398341) · [Predeclared comparison contract](hyd01-qualification.json). Actual unchanged TS04A region and geometry, rain-only, erosion-on, dry and external sea, matched overhead and grazing views.
+
+| Measurement | Rain only | Rain + erosion |
+|---|---:|---:|
+| Finite stock m³ | 98,782.448 | 98,777.299 |
+| Inland wetted area | 90.626% | 90.659% |
+| Shared wet edge with datum jumps >1cm | 67,818.384m | 67,839.829m |
+| Length-weighted median internal datum jump | 0.219907m | 0.219908m |
+| Crater median | 0.825042m | 0.825621m |
+| Maximum | 5.442084m | 5.399674m |
+| Local subcell split cells | 11 | 11 |
+
+Rain-only has 20,459 edges with actual positive shared wet support, 1,965 adjacent wet-stock edges without that support and 17,435.487m of one-sided wet interval between positive-stock cells. 98.20% of 69,063.647m shared wet edge length exceeds 1cm jump. 148 inland connected triangle supports, largest holds 91,918.071m³ and spans 45.439m of datum: not one static lake. True flat and uneven common-datum controls yield zero/numerically negligible head difference; actual blocked sill yields two supports; external sea remains level and dry inland contains zero. Exact clipped volume agrees to ~1.1e-9m³ globally, max cell residual 3.88e-11m³, native geometric clearance down to ~1.24e-13m below at numerically coincident shore, Float32 worst ~18µm. Actual native source SHA and actual browser geometry receipt match TS04A. Both old coarse surfaces detached. No dry false geometry identified by native control.
+
+The rain event is not a settled state: all 11,340 land compartments still wet after five rain and two relaxation steps; final gross flow 9,423.473m³ (~9.54% of remaining stock), 22,541 transfers, 0.6m model rain; this is not a calibrated physical time series. Eroded snapshot after remap clears flux array, so zero last array is not proof of stillness.
+
+**Visual differential:** internal actual host captures reproduce the checkerboard and long slope bands in both modes. Opaque depth-writing water with original geometry still has staggered cells. Hiding that geometry removes conspicuous grid while retaining terrain/rough optical wetness. Restoring original gives exact identical pixels. Increasing near plane 0.1→10 in test only (roughly 100× stronger depth quantization at target, overview .197m→.00195m, grazing .01555m→.000154m), same source/pose/material, preserves visible bands. 2.58% overview and 0.207% grazing pixels change by >3 RGB on 266,170 pixels; some secondary depth sensitivity plausible but not the main checkerboard. No rendering or runtime patch; no screenshots surfaced to the human or raw user images published.
+
+**Finding:** the renderer faithfully exposes independent compartment flat heads on a not-yet-settled, steep, nearly continuously wet landscape. The regular bands are real discretization boundaries in the current model, not a reason to change shadow mapping, overlying terrain geometry, depth bias or material polish. Do not smooth a single connected water network into a global lake; native body/sill and flow distinctions are necessary. HYD02 first: compare physical runoff/settling, explicit no-evap controls, bounded horizon/convergence; HYD03/04 handle connected supports and reconstructed free surface. After HYD02 reassess resuming DT004B seam-safe. No private compute, runtime changes or new deployment.

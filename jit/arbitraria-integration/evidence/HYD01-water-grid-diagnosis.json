@@ -1,0 +1,3537 @@
+{
+  "schema": 1,
+  "id": "HYD01-water-grid-diagnosis",
+  "status": "complete",
+  "at": "2027-01-01T05:19:15.881Z",
+  "kind": "diagnostic-only",
+  "source": "2a3923d86c423fbac00ea102eacd7377b0e96e6b",
+  "depthSource": "b156771252727458f464e1b636861a4533ad32be",
+  "nativeRun": 53093178716,
+  "browserRun": 53093178704,
+  "depthRun": 53093398341,
+  "evidence": "evidence/HYD01-water-grid-diagnosis.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+  "published": null,
+  "priorPublished": "9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+  "sourceRuntimeUnchanged": "7afad53f7e58d3f7348be249d0de21ae08e3f77f",
+  "summary": {
+    "rain": {
+      "stockM3": 98782.4482545126,
+      "landWetPct": 90.62617582197929,
+      "wetLandCells": 11340,
+      "landCells": 11340,
+      "wetSharedEdges": 20459,
+      "wetStockPairsBlockedBySillOrLackOfContact": 1965,
+      "sharedWetLengthM": 69063.64731929508,
+      "lengthAbove1cmM": 67818.38432765333,
+      "pctSharedAbove1cm": 98.19693421940974,
+      "lengthAbove10cmM": 57316.076092775664,
+      "medianJumpM": 0.21990666118115243,
+      "p95JumpM": 1.091975033309435,
+      "maxJumpM": 5.442084231489908,
+      "craterMedianJumpM": 0.8250420188772107,
+      "rimMedianJumpM": 0.8761442741567738,
+      "steepMedianJumpM": 1.15360583783567,
+      "oneSidedWetLengthM": 17435.487045201877,
+      "localSplitCells": 11,
+      "finiteSupportComponents": 148,
+      "largestConnectedVolumeM3": 91918.07069384141,
+      "largestConnectedDatumRangeM": 45.43874754244031,
+      "finalGrossFluxM3": 9423.473348002626,
+      "finalGrossOverStorage": 0.09539623196747547,
+      "geometryVolumeErrorM3": 1.1350493878126144e-9,
+      "worstFloat32PenetrationM": 0.000017854003235839855,
+      "nearBedArea1cmM2": 367.7046677290194
+    },
+    "eroded": {
+      "stockM3": 98777.29919339743,
+      "landWetPct": 90.65868857941172,
+      "lengthAbove1cmM": 67839.8285388299,
+      "medianJumpM": 0.21990839856277056,
+      "craterMedianJumpM": 0.8256206457349275,
+      "localSplitCells": 11,
+      "geoSedimentM3": 3781.00192,
+      "lastFluxNote": "Snapshot reconstructed after final geomorphic remap; flux array cleared by owner, not proof of equilibrium."
+    },
+    "depth": {
+      "overviewChangePct": 2.577300221662847,
+      "craterChangePct": 0.20701055716271555,
+      "overviewDepthQuantumAtTargetM": {
+        "normal": 0.19711053036962284,
+        "precision": 0.0019494207359591548
+      },
+      "craterDepthQuantumAtTargetM": {
+        "normal": 0.015547550390042145,
+        "precision": 0.00015376508331078464
+      }
+    }
+  },
+  "qualification": "Primary defect geometry and physical discretization/transient state; opacity and 100x improved depth precision leave regular bands intact. Small secondary depth-sensitive pixels exist. Native/browser source hashes match TS04A and exact stock; no runtime fix or deployment.",
+  "baseline": {
+    "previousActual": "TS04A-water-and-erosion-on-authoritative-meso",
+    "branchSource": "62b0210a427f8557dfcc0a9a2f3126d44786c70e",
+    "published": "9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+    "TS04AEvidence": "evidence/TS04A-resolved-water-and-conserved-sediment.json",
+    "nativeCaseHashes": {
+      "water-dry": {
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "b44fbfece0fb5a3e31355ff80e1278d4e44476a248e76715980917ab4212a00f"
+      },
+      "water-rain": {
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3"
+      },
+      "water-eroded": {
+        "heightSHA": "77fbbe711d5ef7b292870369bbe9d62ff2615d516974665e33b58d3098fb05ce",
+        "canonicalSHA": "de7bcecabea6636f92f6ca648ff3c76a15afdae94f020b32e3acc6821e24cbce",
+        "waterSHA": "2449a012e96a696bc8bca2e7cff9da99fe876237172b3e9f442bf5c8a59590e0"
+      }
+    }
+  },
+  "contract": {
+    "schema": 1,
+    "milestone": "HYD01-water-grid-diagnosis",
+    "source": "62b0210a427f8557dfcc0a9a2f3126d44786c70e",
+    "sourceLastActual": "TS04A-water-and-erosion-on-authoritative-meso",
+    "at": "2027-01-01T05:14:48.195Z",
+    "native": "tests/hyd01-native.mjs",
+    "browser": "tests/hyd01-browser.mjs",
+    "hypotheses": [
+      "separate flat control-compartment datums with actual wet-overlap produce internal vertical steps",
+      "short forcing horizon produces transient widely wet slope; account quantitative flow not a steady equilibrium",
+      "render-only depth/transparency or overlapping geometry could add artifact; compare exactly same geometry in opaque vs original vs hidden"
+    ],
+    "diagnosticThresholds": {
+      "headStepMeters": [
+        0.001,
+        0.01,
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        1,
+        2,
+        5
+      ],
+      "positiveSharedWetIntervalM": 1e-10,
+      "geometricStockAbsM3": 0.00001,
+      "cellGeometricVolumeAbsM3": 1e-7,
+      "sourceNativeClearanceM": 1e-7,
+      "roundedNativeClearanceM": 0.0001,
+      "browserClearanceM": 0.001,
+      "stillHeadJumpM": 1e-8,
+      "meshSeamM": 1e-7,
+      "restoredMeanPixelDelta": 0.1
+    },
+    "futureGate": {
+      "hyd02": "At minimum 3–5 consecutive stable checkpoints for still connected controls: no greater than 1e-4 normalized gross residual transfer and 1cm connected head range; exact common datum flat fixture within numerical tolerance. Open moving flux cannot be claimed still; compare gross/stock change and head step distribution; fixed rain, explicit no-evap settling and declared time-free iteration limits; conserve and characterize nonconvergence.",
+      "hyd03": "Zero false cross-sill joins; closed still body uniform datum within 1e-6 m numerical, exact stock per body; validate actual subcell support, no inferred equilibrium from visual connectivity.",
+      "hyd04": "Compare length-weighted step histogram and artificial interior gap: still body no visible internal edge >1mm; smooth flowing surface shared edge mismatch <=1mm except physically justified discontinuity; no false dry wet support or ridge leakage, per-body projection volume <=0.1%, absolute wet-volume floor qualified and per-cell error explicitly reported; actual surface clearance >= -1e-4m numerical. Never force criteria by undocumented mass correction.",
+      "hyd05": "Human accepted coherent actual region under dry, rain, basin, coast, steep slope, erosion controls; same native stock and terrain authority; no grid artifact; no arbitrary shadow work."
+    },
+    "retained": "TS04A exact current source master unchanged; no runtime modifications or new deployment."
+  },
+  "native": {
+    "schema": 1,
+    "thresholdsM": [
+      0.001,
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1,
+      2,
+      5
+    ],
+    "rainHistory": [
+      {
+        "step": 1,
+        "rain": 0.12,
+        "evap": 0.008,
+        "storage": 20719.846805498535,
+        "wetCells": 11340,
+        "grossFluxM3": 6213.914265717544,
+        "oceanExportM3": 110.79096591698617,
+        "evaporatedM3": 942.1622285845489,
+        "fluxCount": 22521,
+        "normalizedGross": 0.2999015544877738
+      },
+      {
+        "step": 2,
+        "rain": 0.12,
+        "evap": 0.008,
+        "storage": 41180.70496996777,
+        "wetCells": 11340,
+        "grossFluxM3": 8499.991190323888,
+        "oceanExportM3": 290.33683581272,
+        "evaporatedM3": 2074.5581942194417,
+        "fluxCount": 22541,
+        "normalizedGross": 0.20640713160502608
+      },
+      {
+        "step": 3,
+        "rain": 0.12,
+        "evap": 0.008,
+        "storage": 61505.31010553255,
+        "wetCells": 11340,
+        "grossFluxM3": 9335.372135188767,
+        "oceanExportM3": 508.13977084743476,
+        "evaporatedM3": 3304.9501236199285,
+        "fluxCount": 22563,
+        "normalizedGross": 0.1517815635620871
+      },
+      {
+        "step": 4,
+        "rain": 0.12,
+        "evap": 0.008,
+        "storage": 81742.27811059279,
+        "wetCells": 11340,
+        "grossFluxM3": 9745.378713157173,
+        "oceanExportM3": 751.5535522602388,
+        "evaporatedM3": 4597.368337147207,
+        "fluxCount": 22570,
+        "normalizedGross": 0.11922078682431893
+      },
+      {
+        "step": 5,
+        "rain": 0.12,
+        "evap": 0.008,
+        "storage": 101921.38394064695,
+        "wetCells": 11340,
+        "grossFluxM3": 9931.398306463503,
+        "oceanExportM3": 1012.5134751967914,
+        "evaporatedM3": 5930.102584156831,
+        "fluxCount": 22575,
+        "normalizedGross": 0.09744175287343987
+      },
+      {
+        "step": 6,
+        "rain": 0,
+        "evap": 0.008,
+        "storage": 100343.80283011736,
+        "wetCells": 11340,
+        "grossFluxM3": 9666.02144070659,
+        "oceanExportM3": 1264.593149835075,
+        "evaporatedM3": 7255.604020046991,
+        "fluxCount": 22554,
+        "normalizedGross": 0.09632903246721894
+      },
+      {
+        "step": 7,
+        "rain": 0,
+        "evap": 0.008,
+        "storage": 98782.4482545126,
+        "wetCells": 11340,
+        "grossFluxM3": 9423.473348002626,
+        "oceanExportM3": 1508.1930317823062,
+        "evaporatedM3": 8573.358713704734,
+        "fluxCount": 22541,
+        "normalizedGross": 0.09539623196747547
+      }
+    ],
+    "controls": {
+      "flat": {
+        "stock": {
+          "storage": 25.600000000000023,
+          "input": 25.600000000000023,
+          "exported": 0,
+          "evaporated": 0,
+          "residual": 0,
+          "wetLandCells": 16,
+          "seaCells": 0,
+          "landCells": 16,
+          "wetAreaM2": 256,
+          "seaAreaM2": 0,
+          "wetLandAreaFraction": 1,
+          "meanDepthOnWetAreaM": {
+            "count": 16,
+            "min": 0.10000000000000009,
+            "p50": 0.10000000000000009,
+            "p90": 0.10000000000000009,
+            "p95": 0.10000000000000009,
+            "p99": 0.10000000000000009,
+            "max": 0.10000000000000009,
+            "mean": 0.10000000000000009
+          },
+          "meanDepthOverCellM": {
+            "count": 16,
+            "min": 0.10000000000000009,
+            "p50": 0.10000000000000009,
+            "p90": 0.10000000000000009,
+            "p95": 0.10000000000000009,
+            "p99": 0.10000000000000009,
+            "max": 0.10000000000000009,
+            "mean": 0.10000000000000009
+          },
+          "cellWetFraction": {
+            "count": 16,
+            "min": 1,
+            "p50": 1,
+            "p90": 1,
+            "p95": 1,
+            "p99": 1,
+            "max": 1,
+            "mean": 1
+          },
+          "cellVolumeM3": {
+            "count": 16,
+            "min": 1.6000000000000014,
+            "p50": 1.6000000000000014,
+            "p90": 1.6000000000000014,
+            "p95": 1.6000000000000014,
+            "p99": 1.6000000000000014,
+            "max": 1.6000000000000014,
+            "mean": 1.6000000000000014
+          }
+        },
+        "internal": {
+          "edgeCount": 24,
+          "wetStockPairEdges": 24,
+          "compatibleEdges": 24,
+          "blockedWetStockPairs": 0,
+          "positiveWetSharedM": 96,
+          "headJump": {
+            "segments": 24,
+            "lengthM": 96,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "coastHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "seaHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "rimHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "steepHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterCrossStrip": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "unilateral": {
+            "bothFiniteWetM": 0,
+            "blockedOrDryM": 0,
+            "coastM": 0,
+            "externalSeaM": 0
+          },
+          "maxJumpAt": {
+            "from": 0,
+            "to": 1,
+            "edge": "x",
+            "x": -4,
+            "z": -6,
+            "jumpM": 0,
+            "heads": [
+              2.1,
+              2.1
+            ],
+            "bed": [
+              2,
+              2
+            ],
+            "sillM": 2,
+            "overlapM": 4
+          },
+          "sillClearanceM": {
+            "count": 24,
+            "min": 0.10000000000000009,
+            "p50": 0.10000000000000009,
+            "p90": 0.10000000000000009,
+            "p95": 0.10000000000000009,
+            "p99": 0.10000000000000009,
+            "max": 0.10000000000000009,
+            "mean": 0.10000000000000009
+          },
+          "maxSillMismatch": 0
+        },
+        "connectivity": {
+          "wetTriangles": 32,
+          "components": 1,
+          "finiteOnlyComponents": 1,
+          "seaConnectedComponents": 0,
+          "topByFiniteVolume": [
+            {
+              "cells": 16,
+              "areaM2": 256,
+              "finiteVolumeM3": 25.600000000000023,
+              "oceanContact": false,
+              "landDatumRangeM": 0
+            }
+          ],
+          "localSplitCells": 0,
+          "localExtraPockets": 0,
+          "multipleDisconnectedGlobalSupportsInCell": 0,
+          "extraGlobalSupports": 0,
+          "interpretation": "actual connected wet triangle supports at current distinct datums; connectivity does not assert common equilibrium or native subcell routing"
+        },
+        "geometry": {
+          "waterTriangles": 32,
+          "dryWaterTriangles": 0,
+          "finiteVolume": 25.600000000000023,
+          "area": 256,
+          "maxCellGeometryError": 0,
+          "clipVolumeResidual": 0,
+          "minClearanceM": 0.10000000000000009,
+          "maxNativeBelowM": 0,
+          "nativeBelowSamples": 0,
+          "maximumFloat32BelowM": 0,
+          "floatBelowLarge": 0,
+          "floatBelowAny": 0,
+          "floatSamples": 128,
+          "shorelineNearSamples": 0,
+          "finiteWetAreaWithinPoint1mmM2": 0,
+          "finiteWetAreaWithin1cmM2": 0
+        }
+      },
+      "commonDatumUneven": {
+        "stock": {
+          "storage": 341.33333333333337,
+          "input": 341.33333333333337,
+          "exported": 0,
+          "evaporated": 0,
+          "residual": 0,
+          "wetLandCells": 16,
+          "seaCells": 0,
+          "landCells": 16,
+          "wetAreaM2": 234.66666666665697,
+          "seaAreaM2": 0,
+          "wetLandAreaFraction": 0.9166666666666288,
+          "meanDepthOnWetAreaM": {
+            "count": 16,
+            "min": 0.6500000000001477,
+            "p50": 1.1,
+            "p90": 2.3,
+            "p95": 2.3,
+            "p99": 2.3,
+            "max": 2.3,
+            "mean": 1.387500000000037
+          },
+          "meanDepthOverCellM": {
+            "count": 16,
+            "min": 0.43333333333333324,
+            "p50": 1.1,
+            "p90": 2.3,
+            "p95": 2.3,
+            "p99": 2.3,
+            "max": 2.3,
+            "mean": 1.3333333333333335
+          },
+          "cellWetFraction": {
+            "count": 16,
+            "min": 0.6666666666665151,
+            "p50": 1,
+            "p90": 1,
+            "p95": 1,
+            "p99": 1,
+            "max": 1,
+            "mean": 0.9166666666666288
+          },
+          "cellVolumeM3": {
+            "count": 16,
+            "min": 6.933333333333332,
+            "p50": 17.6,
+            "p90": 36.8,
+            "p95": 36.8,
+            "p99": 36.8,
+            "max": 36.8,
+            "mean": 21.333333333333336
+          }
+        },
+        "internal": {
+          "edgeCount": 24,
+          "wetStockPairEdges": 24,
+          "compatibleEdges": 24,
+          "blockedWetStockPairs": 0,
+          "positiveWetSharedM": 95.99999999999757,
+          "headJump": {
+            "segments": 24,
+            "lengthM": 95.99999999999756,
+            "p50": 0,
+            "p90": 2.7267077484793845e-13,
+            "p95": 2.7267077484793845e-13,
+            "p99": 2.7267077484793845e-13,
+            "max": 2.7267077484793845e-13,
+            "mean": 9.089025828264158e-14,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "coastHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "seaHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "rimHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "steepHeadJump": {
+            "segments": 8,
+            "lengthM": 32,
+            "p50": 0,
+            "p90": 2.7267077484793845e-13,
+            "p95": 2.7267077484793845e-13,
+            "p99": 2.7267077484793845e-13,
+            "max": 2.7267077484793845e-13,
+            "mean": 1.3633538742396922e-13,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterCrossStrip": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "unilateral": {
+            "bothFiniteWetM": 2.4229507289419416e-12,
+            "blockedOrDryM": 0,
+            "coastM": 0,
+            "externalSeaM": 0
+          },
+          "maxJumpAt": {
+            "from": 0,
+            "to": 1,
+            "edge": "x",
+            "x": -4,
+            "z": -6,
+            "jumpM": 2.7267077484793845e-13,
+            "heads": [
+              2.799999999999727,
+              2.8
+            ],
+            "bed": [
+              2.5,
+              1.3000000000000003
+            ],
+            "sillM": 1,
+            "overlapM": 4
+          },
+          "sillClearanceM": {
+            "count": 24,
+            "min": 1.7999999999997272,
+            "p50": 2.1999999999999997,
+            "p90": 2.8,
+            "p95": 2.8,
+            "p99": 2.8,
+            "max": 2.8,
+            "mean": 2.216666666666575
+          },
+          "maxSillMismatch": 0
+        },
+        "connectivity": {
+          "wetTriangles": 32,
+          "components": 1,
+          "finiteOnlyComponents": 1,
+          "seaConnectedComponents": 0,
+          "topByFiniteVolume": [
+            {
+              "cells": 16,
+              "areaM2": 234.66666666665697,
+              "finiteVolumeM3": 341.33333333332166,
+              "oceanContact": false,
+              "landDatumRangeM": 2.7267077484793845e-13
+            }
+          ],
+          "localSplitCells": 0,
+          "localExtraPockets": 0,
+          "multipleDisconnectedGlobalSupportsInCell": 0,
+          "extraGlobalSupports": 0,
+          "interpretation": "actual connected wet triangle supports at current distinct datums; connectivity does not assert common equilibrium or native subcell routing"
+        },
+        "geometry": {
+          "waterTriangles": 36,
+          "dryWaterTriangles": 0,
+          "finiteVolume": 341.3333333333217,
+          "area": 234.66666666665697,
+          "maxCellGeometryError": 2.9096725029376103e-12,
+          "clipVolumeResidual": 3.552713678800501e-15,
+          "minClearanceM": -4.440892098500626e-16,
+          "maxNativeBelowM": 4.440892098500626e-16,
+          "nativeBelowSamples": 3,
+          "maximumFloat32BelowM": 1.1920928955078125e-7,
+          "floatBelowLarge": 0,
+          "floatBelowAny": 26,
+          "floatSamples": 144,
+          "shorelineNearSamples": 26,
+          "finiteWetAreaWithinPoint1mmM2": 0.0035560000000081082,
+          "finiteWetAreaWithin1cmM2": 0.35999999999999277
+        }
+      },
+      "slopeRain": {
+        "stock": {
+          "storage": 256,
+          "input": 256,
+          "exported": 0,
+          "evaporated": 0,
+          "residual": 0,
+          "wetLandCells": 16,
+          "seaCells": 0,
+          "landCells": 16,
+          "wetAreaM2": 256,
+          "seaAreaM2": 0,
+          "wetLandAreaFraction": 1,
+          "meanDepthOnWetAreaM": {
+            "count": 16,
+            "min": 0.97075,
+            "p50": 1,
+            "p90": 1.02925,
+            "p95": 1.02925,
+            "p99": 1.02925,
+            "max": 1.02925,
+            "mean": 0.9999999999999998
+          },
+          "meanDepthOverCellM": {
+            "count": 16,
+            "min": 0.97075,
+            "p50": 1,
+            "p90": 1.02925,
+            "p95": 1.02925,
+            "p99": 1.02925,
+            "max": 1.02925,
+            "mean": 0.9999999999999998
+          },
+          "cellWetFraction": {
+            "count": 16,
+            "min": 1,
+            "p50": 1,
+            "p90": 1,
+            "p95": 1,
+            "p99": 1,
+            "max": 1,
+            "mean": 1
+          },
+          "cellVolumeM3": {
+            "count": 16,
+            "min": 15.532,
+            "p50": 16,
+            "p90": 16.468,
+            "p95": 16.468,
+            "p99": 16.468,
+            "max": 16.468,
+            "mean": 15.999999999999996
+          }
+        },
+        "internal": {
+          "edgeCount": 24,
+          "wetStockPairEdges": 24,
+          "compatibleEdges": 24,
+          "blockedWetStockPairs": 0,
+          "positiveWetSharedM": 96,
+          "headJump": {
+            "segments": 24,
+            "lengthM": 96,
+            "p50": 0,
+            "p90": 0.6499999999999999,
+            "p95": 0.6499999999999999,
+            "p99": 0.6499999999999999,
+            "max": 0.6499999999999999,
+            "mean": 0.3152500000000001,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 48,
+              "0.01": 48,
+              "0.05": 48,
+              "0.1": 48,
+              "0.25": 48,
+              "0.5": 48
+            }
+          },
+          "coastHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "seaHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "rimHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "steepHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterCrossStrip": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "unilateral": {
+            "bothFiniteWetM": 0,
+            "blockedOrDryM": 0,
+            "coastM": 0,
+            "externalSeaM": 0
+          },
+          "maxJumpAt": {
+            "from": 1,
+            "to": 2,
+            "edge": "x",
+            "x": 0,
+            "z": -6,
+            "jumpM": 0.6499999999999999,
+            "heads": [
+              1.975,
+              2.625
+            ],
+            "bed": [
+              0.975,
+              1.625
+            ],
+            "sillM": 1.3,
+            "overlapM": 4
+          },
+          "sillClearanceM": {
+            "count": 24,
+            "min": 0.6749999999999998,
+            "p50": 0.7042499999999999,
+            "p90": 1.3250000000000002,
+            "p95": 1.35425,
+            "p99": 1.35425,
+            "max": 1.35425,
+            "mean": 1.004875
+          },
+          "maxSillMismatch": 0
+        },
+        "connectivity": {
+          "wetTriangles": 32,
+          "components": 1,
+          "finiteOnlyComponents": 1,
+          "seaConnectedComponents": 0,
+          "topByFiniteVolume": [
+            {
+              "cells": 16,
+              "areaM2": 256,
+              "finiteVolumeM3": 256,
+              "oceanContact": false,
+              "landDatumRangeM": 1.8915000000000002
+            }
+          ],
+          "localSplitCells": 0,
+          "localExtraPockets": 0,
+          "multipleDisconnectedGlobalSupportsInCell": 0,
+          "extraGlobalSupports": 0,
+          "interpretation": "actual connected wet triangle supports at current distinct datums; connectivity does not assert common equilibrium or native subcell routing"
+        },
+        "geometry": {
+          "waterTriangles": 32,
+          "dryWaterTriangles": 0,
+          "finiteVolume": 256,
+          "area": 256,
+          "maxCellGeometryError": 3.552713678800501e-15,
+          "clipVolumeResidual": 0,
+          "minClearanceM": 0.64575,
+          "maxNativeBelowM": 0,
+          "nativeBelowSamples": 0,
+          "maximumFloat32BelowM": 0,
+          "floatBelowLarge": 0,
+          "floatBelowAny": 0,
+          "floatSamples": 128,
+          "shorelineNearSamples": 0,
+          "finiteWetAreaWithinPoint1mmM2": 0,
+          "finiteWetAreaWithin1cmM2": 0
+        }
+      },
+      "blockedSill": {
+        "stock": {
+          "storage": 149.33333333333331,
+          "input": 149.33333333333331,
+          "exported": 0,
+          "evaporated": 0,
+          "residual": 0,
+          "wetLandCells": 16,
+          "seaCells": 0,
+          "landCells": 16,
+          "wetAreaM2": 170.66666666668607,
+          "seaAreaM2": 0,
+          "wetLandAreaFraction": 0.6666666666667425,
+          "meanDepthOnWetAreaM": {
+            "count": 16,
+            "min": 0.4999999999997726,
+            "p50": 0.4999999999997726,
+            "p90": 1,
+            "p95": 1,
+            "p99": 1,
+            "max": 1,
+            "mean": 0.7499999999998863
+          },
+          "meanDepthOverCellM": {
+            "count": 16,
+            "min": 0.16666666666666666,
+            "p50": 0.16666666666666666,
+            "p90": 1,
+            "p95": 1,
+            "p99": 1,
+            "max": 1,
+            "mean": 0.5833333333333333
+          },
+          "cellWetFraction": {
+            "count": 16,
+            "min": 0.3333333333334849,
+            "p50": 0.3333333333334849,
+            "p90": 1,
+            "p95": 1,
+            "p99": 1,
+            "max": 1,
+            "mean": 0.6666666666667425
+          },
+          "cellVolumeM3": {
+            "count": 16,
+            "min": 2.6666666666666665,
+            "p50": 2.6666666666666665,
+            "p90": 16,
+            "p95": 16,
+            "p99": 16,
+            "max": 16,
+            "mean": 9.333333333333332
+          }
+        },
+        "internal": {
+          "edgeCount": 24,
+          "wetStockPairEdges": 24,
+          "compatibleEdges": 20,
+          "blockedWetStockPairs": 4,
+          "positiveWetSharedM": 64.00000000000364,
+          "headJump": {
+            "segments": 20,
+            "lengthM": 64.00000000000364,
+            "p50": 0,
+            "p90": 4.547473508864641e-13,
+            "p95": 4.547473508864641e-13,
+            "p99": 4.547473508864641e-13,
+            "max": 4.547473508864641e-13,
+            "mean": 2.2737367544321913e-13,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "coastHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "seaHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "rimHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "steepHeadJump": {
+            "segments": 8,
+            "lengthM": 32,
+            "p50": 4.547473508864641e-13,
+            "p90": 4.547473508864641e-13,
+            "p95": 4.547473508864641e-13,
+            "p99": 4.547473508864641e-13,
+            "max": 4.547473508864641e-13,
+            "mean": 4.547473508864641e-13,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterCrossStrip": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "unilateral": {
+            "bothFiniteWetM": 0,
+            "blockedOrDryM": 0,
+            "coastM": 0,
+            "externalSeaM": 0
+          },
+          "maxJumpAt": {
+            "from": 0,
+            "to": 1,
+            "edge": "x",
+            "x": -4,
+            "z": -6,
+            "jumpM": 4.547473508864641e-13,
+            "heads": [
+              1,
+              1.0000000000004547
+            ],
+            "bed": [
+              0,
+              1.5
+            ],
+            "sillM": 0,
+            "overlapM": 4
+          },
+          "sillClearanceM": {
+            "count": 20,
+            "min": 1,
+            "p50": 1,
+            "p90": 1.0000000000004547,
+            "p95": 1.0000000000004547,
+            "p99": 1.0000000000004547,
+            "max": 1.0000000000004547,
+            "mean": 1.0000000000001363
+          },
+          "maxSillMismatch": 0
+        },
+        "connectivity": {
+          "wetTriangles": 32,
+          "components": 2,
+          "finiteOnlyComponents": 2,
+          "seaConnectedComponents": 0,
+          "topByFiniteVolume": [
+            {
+              "cells": 8,
+              "areaM2": 85.33333333334303,
+              "finiteVolumeM3": 74.66666666667638,
+              "oceanContact": false,
+              "landDatumRangeM": 4.547473508864641e-13
+            },
+            {
+              "cells": 8,
+              "areaM2": 85.33333333334303,
+              "finiteVolumeM3": 74.66666666667636,
+              "oceanContact": false,
+              "landDatumRangeM": 4.547473508864641e-13
+            }
+          ],
+          "localSplitCells": 0,
+          "localExtraPockets": 0,
+          "multipleDisconnectedGlobalSupportsInCell": 0,
+          "extraGlobalSupports": 0,
+          "interpretation": "actual connected wet triangle supports at current distinct datums; connectivity does not assert common equilibrium or native subcell routing"
+        },
+        "geometry": {
+          "waterTriangles": 40,
+          "dryWaterTriangles": 0,
+          "finiteVolume": 149.33333333335275,
+          "area": 170.66666666668607,
+          "maxCellGeometryError": 2.425171174991192e-12,
+          "clipVolumeResidual": 4.440892098500626e-16,
+          "minClearanceM": 0,
+          "maxNativeBelowM": 0,
+          "nativeBelowSamples": 0,
+          "maximumFloat32BelowM": 0,
+          "floatBelowLarge": 0,
+          "floatBelowAny": 0,
+          "floatSamples": 160,
+          "shorelineNearSamples": 40,
+          "finiteWetAreaWithinPoint1mmM2": 0.004266666666662644,
+          "finiteWetAreaWithin1cmM2": 0.42666666666665964
+        }
+      },
+      "openOcean": {
+        "stock": {
+          "storage": 0,
+          "input": 0,
+          "exported": 0,
+          "evaporated": 0,
+          "residual": 0,
+          "wetLandCells": 0,
+          "seaCells": 16,
+          "landCells": 0,
+          "wetAreaM2": 0,
+          "seaAreaM2": 256,
+          "wetLandAreaFraction": 0,
+          "meanDepthOnWetAreaM": {
+            "count": 0,
+            "min": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0
+          },
+          "meanDepthOverCellM": {
+            "count": 0,
+            "min": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0
+          },
+          "cellWetFraction": {
+            "count": 0,
+            "min": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0
+          },
+          "cellVolumeM3": {
+            "count": 0,
+            "min": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0
+          }
+        },
+        "internal": {
+          "edgeCount": 24,
+          "wetStockPairEdges": 0,
+          "compatibleEdges": 0,
+          "blockedWetStockPairs": 0,
+          "positiveWetSharedM": 0,
+          "headJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "coastHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "seaHeadJump": {
+            "segments": 24,
+            "lengthM": 96,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "rimHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "steepHeadJump": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "craterCrossStrip": {
+            "segments": 0,
+            "lengthM": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0,
+            "lengthAboveM": {
+              "1": 0,
+              "2": 0,
+              "5": 0,
+              "0.001": 0,
+              "0.01": 0,
+              "0.05": 0,
+              "0.1": 0,
+              "0.25": 0,
+              "0.5": 0
+            }
+          },
+          "unilateral": {
+            "bothFiniteWetM": 0,
+            "blockedOrDryM": 0,
+            "coastM": 0,
+            "externalSeaM": 0
+          },
+          "maxJumpAt": null,
+          "sillClearanceM": {
+            "count": 0,
+            "min": 0,
+            "p50": 0,
+            "p90": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0,
+            "mean": 0
+          },
+          "maxSillMismatch": 0
+        },
+        "connectivity": {
+          "wetTriangles": 32,
+          "components": 1,
+          "finiteOnlyComponents": 0,
+          "seaConnectedComponents": 1,
+          "topByFiniteVolume": [
+            {
+              "cells": 16,
+              "areaM2": 256,
+              "finiteVolumeM3": 0,
+              "oceanContact": true,
+              "landDatumRangeM": null
+            }
+          ],
+          "localSplitCells": 0,
+          "localExtraPockets": 0,
+          "multipleDisconnectedGlobalSupportsInCell": 0,
+          "extraGlobalSupports": 0,
+          "interpretation": "actual connected wet triangle supports at current distinct datums; connectivity does not assert common equilibrium or native subcell routing"
+        },
+        "geometry": {
+          "waterTriangles": 32,
+          "dryWaterTriangles": 0,
+          "finiteVolume": 0,
+          "area": 256,
+          "maxCellGeometryError": 0,
+          "clipVolumeResidual": 0,
+          "minClearanceM": 1,
+          "maxNativeBelowM": 0,
+          "nativeBelowSamples": 0,
+          "maximumFloat32BelowM": 0,
+          "floatBelowLarge": 0,
+          "floatBelowAny": 0,
+          "floatSamples": 128,
+          "shorelineNearSamples": 0,
+          "finiteWetAreaWithinPoint1mmM2": 0,
+          "finiteWetAreaWithin1cmM2": 0
+        }
+      }
+    },
+    "results": {
+      "water-dry": {
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "b44fbfece0fb5a3e31355ff80e1278d4e44476a248e76715980917ab4212a00f",
+        "forcing": [
+          {
+            "rain": 0,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          }
+        ],
+        "erosionGross": 0,
+        "erosionTransfers": 0,
+        "diagnostic": {
+          "stock": {
+            "storage": 0,
+            "input": 0,
+            "exported": 0,
+            "evaporated": 0,
+            "residual": 0,
+            "wetLandCells": 0,
+            "seaCells": 4536,
+            "landCells": 11340,
+            "wetAreaM2": 0,
+            "seaAreaM2": 70709.97126818214,
+            "wetLandAreaFraction": 0,
+            "meanDepthOnWetAreaM": {
+              "count": 0,
+              "min": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0
+            },
+            "meanDepthOverCellM": {
+              "count": 0,
+              "min": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0
+            },
+            "cellWetFraction": {
+              "count": 0,
+              "min": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0
+            },
+            "cellVolumeM3": {
+              "count": 0,
+              "min": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0
+            }
+          },
+          "internal": {
+            "edgeCount": 31500,
+            "wetStockPairEdges": 0,
+            "compatibleEdges": 0,
+            "blockedWetStockPairs": 0,
+            "positiveWetSharedM": 0,
+            "headJump": {
+              "segments": 0,
+              "lengthM": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "coastHeadJump": {
+              "segments": 0,
+              "lengthM": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "seaHeadJump": {
+              "segments": 8849,
+              "lengthM": 34931.383165520936,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "craterHeadJump": {
+              "segments": 0,
+              "lengthM": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "rimHeadJump": {
+              "segments": 0,
+              "lengthM": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "steepHeadJump": {
+              "segments": 0,
+              "lengthM": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "craterCrossStrip": {
+              "segments": 0,
+              "lengthM": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "unilateral": {
+              "bothFiniteWetM": 0,
+              "blockedOrDryM": 0,
+              "coastM": 0,
+              "externalSeaM": 0
+            },
+            "maxJumpAt": null,
+            "sillClearanceM": {
+              "count": 0,
+              "min": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0
+            },
+            "maxSillMismatch": 0
+          },
+          "connectivity": {
+            "wetTriangles": 9059,
+            "components": 3,
+            "finiteOnlyComponents": 0,
+            "seaConnectedComponents": 3,
+            "topByFiniteVolume": [
+              {
+                "cells": 4522,
+                "areaM2": 70663.73819522037,
+                "finiteVolumeM3": 0,
+                "oceanContact": true,
+                "landDatumRangeM": null
+              },
+              {
+                "cells": 7,
+                "areaM2": 28.359053545393834,
+                "finiteVolumeM3": 0,
+                "oceanContact": true,
+                "landDatumRangeM": null
+              },
+              {
+                "cells": 7,
+                "areaM2": 17.874019416294203,
+                "finiteVolumeM3": 0,
+                "oceanContact": true,
+                "landDatumRangeM": null
+              }
+            ],
+            "localSplitCells": 0,
+            "localExtraPockets": 0,
+            "multipleDisconnectedGlobalSupportsInCell": 0,
+            "extraGlobalSupports": 0,
+            "interpretation": "actual connected wet triangle supports at current distinct datums; connectivity does not assert common equilibrium or native subcell routing"
+          },
+          "geometry": {
+            "waterTriangles": 9257,
+            "dryWaterTriangles": 0,
+            "finiteVolume": 0,
+            "area": 70709.97126818214,
+            "maxCellGeometryError": 0,
+            "clipVolumeResidual": 2.842170943040401e-14,
+            "minClearanceM": -1.0658141036401503e-14,
+            "maxNativeBelowM": 1.0658141036401503e-14,
+            "nativeBelowSamples": 519,
+            "maximumFloat32BelowM": 0.0000025524749755478915,
+            "floatBelowLarge": 0,
+            "floatBelowAny": 542,
+            "floatSamples": 37028,
+            "shorelineNearSamples": 1010,
+            "finiteWetAreaWithinPoint1mmM2": 0,
+            "finiteWetAreaWithin1cmM2": 0
+          },
+          "flux": {
+            "lastSnapshotCount": 0,
+            "lastSnapshotGrossM3": 0,
+            "oceanGrossM3": 0,
+            "headDrop": {
+              "count": 0,
+              "min": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0
+            },
+            "events": [
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 0,
+                "evaporated": 0
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 0,
+                "evaporated": 0
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 0,
+                "evaporated": 0
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 0,
+                "evaporated": 0
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 0,
+                "evaporated": 0
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 0,
+                "evaporated": 0
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 0,
+                "evaporated": 0
+              }
+            ]
+          }
+        }
+      },
+      "water-rain": {
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+        "forcing": [
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          }
+        ],
+        "erosionGross": 0,
+        "erosionTransfers": 0,
+        "diagnostic": {
+          "stock": {
+            "storage": 98782.4482545126,
+            "input": 108863.99999997835,
+            "exported": 1508.1930317823062,
+            "evaporated": 8573.358713704734,
+            "residual": -2.1289451979100704e-8,
+            "wetLandCells": 11340,
+            "seaCells": 4536,
+            "landCells": 11340,
+            "wetAreaM2": 164432.1334113992,
+            "seaAreaM2": 70709.97126818214,
+            "wetLandAreaFraction": 0.9062617582197928,
+            "meanDepthOnWetAreaM": {
+              "count": 11340,
+              "min": 0.0706355405198797,
+              "p50": 0.5575986090424526,
+              "p90": 0.8283693477137083,
+              "p95": 1.0471514670610724,
+              "p99": 1.410924323140018,
+              "max": 2.183518260312426,
+              "mean": 0.617365910563168
+            },
+            "meanDepthOverCellM": {
+              "count": 11340,
+              "min": 0.033751264845590635,
+              "p50": 0.5454751236906735,
+              "p90": 0.6634428528465267,
+              "p95": 0.7705135831104146,
+              "p99": 1.0301879569650663,
+              "max": 1.7693867232146023,
+              "mean": 0.5444358920552941
+            },
+            "cellWetFraction": {
+              "count": 11340,
+              "min": 0.05993525267011616,
+              "p50": 1,
+              "p90": 1,
+              "p95": 1,
+              "p99": 1,
+              "max": 1,
+              "mean": 0.9062617582197904
+            },
+            "cellVolumeM3": {
+              "count": 11340,
+              "min": 0.5400202375294502,
+              "p50": 8.727601979050776,
+              "p90": 10.615085645544427,
+              "p95": 12.328217329766634,
+              "p99": 16.48300731144106,
+              "max": 28.310187571433637,
+              "mean": 8.710974272884705
+            }
+          },
+          "internal": {
+            "edgeCount": 31500,
+            "wetStockPairEdges": 22424,
+            "compatibleEdges": 20459,
+            "blockedWetStockPairs": 1965,
+            "positiveWetSharedM": 69063.64731929565,
+            "headJump": {
+              "segments": 22586,
+              "lengthM": 69063.64731929508,
+              "p50": 0.21990666118115243,
+              "p90": 0.8617717045305877,
+              "p95": 1.091975033309435,
+              "p99": 1.690111411172932,
+              "max": 5.442084231489908,
+              "mean": 0.360929144115062,
+              "lengthAboveM": {
+                "1": 4594.5845374495275,
+                "2": 367.4808806011143,
+                "5": 0.16429021411466227,
+                "0.001": 68979.99896048904,
+                "0.01": 67818.38432765333,
+                "0.05": 63129.83220514884,
+                "0.1": 57316.076092775664,
+                "0.25": 27430.323486928537,
+                "0.5": 16681.73094583217
+              }
+            },
+            "coastHeadJump": {
+              "segments": 0,
+              "lengthM": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "seaHeadJump": {
+              "segments": 8849,
+              "lengthM": 34931.383165520936,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "craterHeadJump": {
+              "segments": 1120,
+              "lengthM": 1946.7364461064308,
+              "p50": 0.8250420188772107,
+              "p90": 1.6696675622021182,
+              "p95": 1.9462438239531803,
+              "p99": 2.4522565025058114,
+              "max": 3.8446748417745535,
+              "mean": 0.8757113799312641,
+              "lengthAboveM": {
+                "1": 770.6469854068883,
+                "2": 77.46497244581865,
+                "5": 0,
+                "0.001": 1946.7364461064308,
+                "0.01": 1942.7364461064305,
+                "0.05": 1896.836157783088,
+                "0.1": 1823.3349092543494,
+                "0.25": 1637.5494009659399,
+                "0.5": 1327.0346071171402
+              }
+            },
+            "rimHeadJump": {
+              "segments": 1582,
+              "lengthM": 1391.165316054018,
+              "p50": 0.8761442741567738,
+              "p90": 2.0252361319440197,
+              "p95": 2.24043522399295,
+              "p99": 2.6552981102483137,
+              "max": 3.8446748417745535,
+              "mean": 0.9885513015837735,
+              "lengthAboveM": {
+                "1": 623.894645668005,
+                "2": 153.30336810411094,
+                "5": 0,
+                "0.001": 1391.165316054018,
+                "0.01": 1383.6766417642048,
+                "0.05": 1336.6827904134254,
+                "0.1": 1293.791254478265,
+                "0.25": 1166.2211267780997,
+                "0.5": 982.8472428866046
+              }
+            },
+            "steepHeadJump": {
+              "segments": 4177,
+              "lengthM": 5396.763772389652,
+              "p50": 1.15360583783567,
+              "p90": 1.805710551818434,
+              "p95": 2.091136427159113,
+              "p99": 2.531418972893846,
+              "max": 5.442084231489908,
+              "mean": 1.250453383796494,
+              "lengthAboveM": {
+                "1": 4429.105691223647,
+                "2": 365.0485787501351,
+                "5": 0.16429021411466227,
+                "0.001": 5396.763772389652,
+                "0.01": 5396.763772389652,
+                "0.05": 5392.589744352038,
+                "0.1": 5384.546583788103,
+                "0.25": 5373.150968941974,
+                "0.5": 5291.443608024982
+              }
+            },
+            "craterCrossStrip": {
+              "segments": 415,
+              "lengthM": 1219.3046040482675,
+              "p50": 0.21437342165427786,
+              "p90": 1.1070519385557809,
+              "p95": 1.3391165181865707,
+              "p99": 2.2262460903157386,
+              "max": 2.400574583849325,
+              "mean": 0.43940036126397236,
+              "lengthAboveM": {
+                "1": 158.75919933894318,
+                "2": 16,
+                "5": 0,
+                "0.001": 1219.3046040482675,
+                "0.01": 1219.3046040482675,
+                "0.05": 1185.75421606851,
+                "0.1": 1139.477661384068,
+                "0.25": 513.454074184086,
+                "0.5": 339.1322338136904
+              }
+            },
+            "unilateral": {
+              "bothFiniteWetM": 17435.487045201877,
+              "blockedOrDryM": 0,
+              "coastM": 907.2772181853896,
+              "externalSeaM": 0
+            },
+            "maxJumpAt": {
+              "from": 8385,
+              "to": 8511,
+              "edge": "z",
+              "x": 27.75,
+              "z": 16,
+              "jumpM": 5.442084231489908,
+              "heads": [
+                27.973407111389967,
+                33.415491342879875
+              ],
+              "bed": [
+                28.137691999999998,
+                34.124535500000015
+              ],
+              "sillM": 27.734631,
+              "overlapM": 0.16429021411466227
+            },
+            "sillClearanceM": {
+              "count": 20459,
+              "min": 0.0005251401550072643,
+              "p50": 0.5584416276989161,
+              "p90": 1.0305831625181954,
+              "p95": 1.3179558836503569,
+              "p99": 2.2411879699535895,
+              "max": 4.6741315677895425,
+              "mean": 0.6369964315408804
+            },
+            "maxSillMismatch": 0
+          },
+          "connectivity": {
+            "wetTriangles": 63507,
+            "components": 151,
+            "finiteOnlyComponents": 148,
+            "seaConnectedComponents": 3,
+            "topByFiniteVolume": [
+              {
+                "cells": 10491,
+                "areaM2": 156427.53339167597,
+                "finiteVolumeM3": 91918.07069384141,
+                "oceanContact": false,
+                "landDatumRangeM": 45.43874754244031
+              },
+              {
+                "cells": 564,
+                "areaM2": 6523.592863416539,
+                "finiteVolumeM3": 5881.693785085257,
+                "oceanContact": false,
+                "landDatumRangeM": 39.38383507703197
+              },
+              {
+                "cells": 42,
+                "areaM2": 369.7703250328771,
+                "finiteVolumeM3": 319.06032794557154,
+                "oceanContact": false,
+                "landDatumRangeM": 15.580060005634554
+              },
+              {
+                "cells": 23,
+                "areaM2": 144.64261398668722,
+                "finiteVolumeM3": 148.29050117149362,
+                "oceanContact": false,
+                "landDatumRangeM": 12.613653296930995
+              },
+              {
+                "cells": 21,
+                "areaM2": 135.92707097286984,
+                "finiteVolumeM3": 100.56049168806597,
+                "oceanContact": false,
+                "landDatumRangeM": 12.6359806472407
+              },
+              {
+                "cells": 16,
+                "areaM2": 144.10089841083322,
+                "finiteVolumeM3": 82.55471321301344,
+                "oceanContact": false,
+                "landDatumRangeM": 5.510149094921644
+              },
+              {
+                "cells": 7,
+                "areaM2": 84.89388128070662,
+                "finiteVolumeM3": 44.746058687781385,
+                "oceanContact": false,
+                "landDatumRangeM": 0.6342653940313734
+              },
+              {
+                "cells": 11,
+                "areaM2": 87.95742807985862,
+                "finiteVolumeM3": 37.68298794205479,
+                "oceanContact": false,
+                "landDatumRangeM": 4.140654919527563
+              }
+            ],
+            "localSplitCells": 11,
+            "localExtraPockets": 12,
+            "multipleDisconnectedGlobalSupportsInCell": 10,
+            "extraGlobalSupports": 11,
+            "interpretation": "actual connected wet triangle supports at current distinct datums; connectivity does not assert common equilibrium or native subcell routing"
+          },
+          "geometry": {
+            "waterTriangles": 73652,
+            "dryWaterTriangles": 0,
+            "finiteVolume": 98782.44825451146,
+            "area": 235142.10467958055,
+            "maxCellGeometryError": 3.879030430198327e-11,
+            "clipVolumeResidual": 1.1368683772161603e-13,
+            "minClearanceM": -1.2434497875801753e-13,
+            "maxNativeBelowM": 1.2434497875801753e-13,
+            "nativeBelowSamples": 16974,
+            "maximumFloat32BelowM": 0.000017854003235839855,
+            "floatBelowLarge": 0,
+            "floatBelowAny": 21864,
+            "floatSamples": 294608,
+            "shorelineNearSamples": 42577,
+            "finiteWetAreaWithinPoint1mmM2": 3.6209986388129076,
+            "finiteWetAreaWithin1cmM2": 367.7046677290194
+          },
+          "flux": {
+            "lastSnapshotCount": 22541,
+            "lastSnapshotGrossM3": 9423.473348002626,
+            "oceanGrossM3": 243.59988194723113,
+            "headDrop": {
+              "count": 22541,
+              "min": 0.00006168018941465903,
+              "p50": 0.2942574331918326,
+              "p90": 1.4806743223617573,
+              "p95": 2.139996868507094,
+              "p99": 4.495697991870138,
+              "max": 11.11338760360773,
+              "mean": 0.6533748042847788
+            },
+            "events": [
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 110.79096591698617,
+                "evaporated": 942.1622285845489
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 179.5458698957338,
+                "evaporated": 1132.395965634893
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 217.8029350347148,
+                "evaporated": 1230.391929400487
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 243.41378141280407,
+                "evaporated": 1292.4182135272788
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 260.9599229365526,
+                "evaporated": 1332.734247009624
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 252.0796746382836,
+                "evaporated": 1325.5014358901594
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 243.59988194723113,
+                "evaporated": 1317.754693657744
+              }
+            ]
+          }
+        }
+      },
+      "water-eroded": {
+        "heightSHA": "77fbbe711d5ef7b292870369bbe9d62ff2615d516974665e33b58d3098fb05ce",
+        "canonicalSHA": "de7bcecabea6636f92f6ca648ff3c76a15afdae94f020b32e3acc6821e24cbce",
+        "waterSHA": "2449a012e96a696bc8bca2e7cff9da99fe876237172b3e9f442bf5c8a59590e0",
+        "forcing": [
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0.12,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          },
+          {
+            "rain": 0,
+            "evap": 0.008
+          }
+        ],
+        "erosionGross": 3781.00192,
+        "erosionTransfers": 142056,
+        "diagnostic": {
+          "stock": {
+            "storage": 98777.29919339743,
+            "input": 108863.99999997835,
+            "exported": 1511.9757381058612,
+            "evaporated": 8574.7250684963,
+            "residual": -2.1245796233415604e-8,
+            "wetLandCells": 11340,
+            "seaCells": 4536,
+            "landCells": 11340,
+            "wetAreaM2": 164491.12455848462,
+            "seaAreaM2": 70701.25234448611,
+            "wetLandAreaFraction": 0.9065868857941172,
+            "meanDepthOnWetAreaM": {
+              "count": 11340,
+              "min": 0.07281326513385124,
+              "p50": 0.5576210274552332,
+              "p90": 0.826039165704899,
+              "p95": 1.0428934719387226,
+              "p99": 1.4009744007825786,
+              "max": 2.1536283459578742,
+              "mean": 0.6168695500358574
+            },
+            "meanDepthOverCellM": {
+              "count": 11340,
+              "min": 0.0337664575660506,
+              "p50": 0.5454783291915671,
+              "p90": 0.6629504345586068,
+              "p95": 0.7698677682519633,
+              "p99": 1.0266340618007546,
+              "max": 1.7564697631137516,
+              "mean": 0.5444075131911258
+            },
+            "cellWetFraction": {
+              "count": 11340,
+              "min": 0.06045568156791805,
+              "p50": 1,
+              "p90": 1,
+              "p95": 1,
+              "p99": 1,
+              "max": 1,
+              "mean": 0.9065868857941164
+            },
+            "cellVolumeM3": {
+              "count": 11340,
+              "min": 0.5402633210568096,
+              "p50": 8.727653267065074,
+              "p90": 10.607206952937709,
+              "p95": 12.317884292031414,
+              "p99": 16.426144988812073,
+              "max": 28.103516209820025,
+              "mean": 8.710520211058013
+            }
+          },
+          "internal": {
+            "edgeCount": 31500,
+            "wetStockPairEdges": 22424,
+            "compatibleEdges": 20475,
+            "blockedWetStockPairs": 1949,
+            "positiveWetSharedM": 69087.19322570696,
+            "headJump": {
+              "segments": 22577,
+              "lengthM": 69087.19322570672,
+              "p50": 0.21990839856277056,
+              "p90": 0.8611565949075106,
+              "p95": 1.0929553485905465,
+              "p99": 1.6879786124160905,
+              "max": 5.399673722126543,
+              "mean": 0.3609982473312388,
+              "lengthAboveM": {
+                "1": 4608.4854766713825,
+                "2": 362.33150950754003,
+                "5": 0.15533657703987658,
+                "0.001": 69004.27956482493,
+                "0.01": 67839.8285388299,
+                "0.05": 63152.999245423045,
+                "0.1": 57347.73473452693,
+                "0.25": 27457.423500755096,
+                "0.5": 16666.941171332
+              }
+            },
+            "coastHeadJump": {
+              "segments": 0,
+              "lengthM": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "seaHeadJump": {
+              "segments": 8849,
+              "lengthM": 34927.91521864729,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0,
+              "lengthAboveM": {
+                "1": 0,
+                "2": 0,
+                "5": 0,
+                "0.001": 0,
+                "0.01": 0,
+                "0.05": 0,
+                "0.1": 0,
+                "0.25": 0,
+                "0.5": 0
+              }
+            },
+            "craterHeadJump": {
+              "segments": 1109,
+              "lengthM": 1939.2360042169018,
+              "p50": 0.8256206457349275,
+              "p90": 1.665579206744646,
+              "p95": 1.9433161070284228,
+              "p99": 2.476086504117659,
+              "max": 3.843351770157625,
+              "mean": 0.8761927190631678,
+              "lengthAboveM": {
+                "1": 771.1758615344868,
+                "2": 74.50640528352227,
+                "5": 0,
+                "0.001": 1939.2360042169018,
+                "0.01": 1939.2360042169018,
+                "0.05": 1887.1483482756983,
+                "0.1": 1815.8659153063202,
+                "0.25": 1630.2536827781016,
+                "0.5": 1322.7372353945123
+              }
+            },
+            "rimHeadJump": {
+              "segments": 1572,
+              "lengthM": 1386.610239297577,
+              "p50": 0.8726240173471389,
+              "p90": 2.0197232308020787,
+              "p95": 2.23249325393056,
+              "p99": 2.6534138081313685,
+              "max": 3.843351770157625,
+              "mean": 0.9876287388174422,
+              "lengthAboveM": {
+                "1": 622.1879271767002,
+                "2": 148.9221353110198,
+                "5": 0,
+                "0.001": 1386.610239297577,
+                "0.01": 1382.1780443862856,
+                "0.05": 1330.2534781721918,
+                "0.1": 1285.9740884419386,
+                "0.25": 1164.6837124205874,
+                "0.5": 981.6814686476998
+              }
+            },
+            "steepHeadJump": {
+              "segments": 4168,
+              "lengthM": 5394.584224723945,
+              "p50": 1.1543663430776485,
+              "p90": 1.8075968731781025,
+              "p95": 2.097076060449936,
+              "p99": 2.551310159865756,
+              "max": 5.399673722126543,
+              "mean": 1.2505536484452369,
+              "lengthAboveM": {
+                "1": 4447.994379479521,
+                "2": 359.9187076485986,
+                "5": 0.15533657703987658,
+                "0.001": 5394.584224723945,
+                "0.01": 5394.584224723945,
+                "0.05": 5391.841648080541,
+                "0.1": 5380.809802833191,
+                "0.25": 5376.571825228642,
+                "0.5": 5268.371113046604
+              }
+            },
+            "craterCrossStrip": {
+              "segments": 415,
+              "lengthM": 1220.2770355903986,
+              "p50": 0.21436731170999224,
+              "p90": 1.109294007325719,
+              "p95": 1.3420420250744303,
+              "p99": 2.224363434483747,
+              "max": 2.42872758211349,
+              "mean": 0.43953417221609636,
+              "lengthAboveM": {
+                "1": 158.8519202796065,
+                "2": 16,
+                "5": 0,
+                "0.001": 1220.2770355903986,
+                "0.01": 1219.507771261235,
+                "0.05": 1183.703649446991,
+                "0.1": 1140.3727589481107,
+                "0.25": 513.6416149349234,
+                "0.5": 339.3109579984184
+              }
+            },
+            "unilateral": {
+              "bothFiniteWetM": 17434.867440894133,
+              "blockedOrDryM": 0,
+              "coastM": 907.1211635118932,
+              "externalSeaM": 0
+            },
+            "maxJumpAt": {
+              "from": 8385,
+              "to": 8511,
+              "edge": "z",
+              "x": 27.75,
+              "z": 16,
+              "jumpM": 5.399673722126543,
+              "heads": [
+                28.103347197108818,
+                33.50302091923536
+              ],
+              "bed": [
+                28.255672499999992,
+                34.17456300000001
+              ],
+              "sillM": 27.880221,
+              "overlapM": 0.15533657703987658
+            },
+            "sillClearanceM": {
+              "count": 20475,
+              "min": 0.000074831849879331,
+              "p50": 0.5583626590838442,
+              "p90": 1.029035258070719,
+              "p95": 1.3150920047267878,
+              "p99": 2.2274499882514647,
+              "max": 4.602457079051129,
+              "mean": 0.6359347470611588
+            },
+            "maxSillMismatch": 0
+          },
+          "connectivity": {
+            "wetTriangles": 63066,
+            "components": 148,
+            "finiteOnlyComponents": 145,
+            "seaConnectedComponents": 3,
+            "topByFiniteVolume": [
+              {
+                "cells": 10495,
+                "areaM2": 156518.0253283546,
+                "finiteVolumeM3": 91928.9523764548,
+                "oceanContact": false,
+                "landDatumRangeM": 45.35624252895431
+              },
+              {
+                "cells": 564,
+                "areaM2": 6525.8641044188,
+                "finiteVolumeM3": 5881.747935241908,
+                "oceanContact": false,
+                "landDatumRangeM": 39.31294874214448
+              },
+              {
+                "cells": 42,
+                "areaM2": 369.0502496248825,
+                "finiteVolumeM3": 317.69160868114295,
+                "oceanContact": false,
+                "landDatumRangeM": 15.506482469959696
+              },
+              {
+                "cells": 23,
+                "areaM2": 145.04122497861866,
+                "finiteVolumeM3": 148.62923423659262,
+                "oceanContact": false,
+                "landDatumRangeM": 12.516363294783563
+              },
+              {
+                "cells": 21,
+                "areaM2": 135.88338955631744,
+                "finiteVolumeM3": 101.2160222749156,
+                "oceanContact": false,
+                "landDatumRangeM": 12.597986174330998
+              },
+              {
+                "cells": 16,
+                "areaM2": 143.97367540802676,
+                "finiteVolumeM3": 82.560661648117,
+                "oceanContact": false,
+                "landDatumRangeM": 5.502267909876572
+              },
+              {
+                "cells": 7,
+                "areaM2": 84.67604715356035,
+                "finiteVolumeM3": 44.52607561236742,
+                "oceanContact": false,
+                "landDatumRangeM": 0.636024148114559
+              },
+              {
+                "cells": 11,
+                "areaM2": 87.83003493710721,
+                "finiteVolumeM3": 37.67445741848215,
+                "oceanContact": false,
+                "landDatumRangeM": 4.130554951273076
+              }
+            ],
+            "localSplitCells": 11,
+            "localExtraPockets": 11,
+            "multipleDisconnectedGlobalSupportsInCell": 10,
+            "extraGlobalSupports": 10,
+            "interpretation": "actual connected wet triangle supports at current distinct datums; connectivity does not assert common equilibrium or native subcell routing"
+          },
+          "geometry": {
+            "waterTriangles": 73165,
+            "dryWaterTriangles": 0,
+            "finiteVolume": 98777.29919339756,
+            "area": 235192.3769029695,
+            "maxCellGeometryError": 3.54702933691442e-11,
+            "clipVolumeResidual": 7.016609515630989e-14,
+            "minClearanceM": -1.2434497875801753e-13,
+            "maxNativeBelowM": 1.2434497875801753e-13,
+            "nativeBelowSamples": 16766,
+            "maximumFloat32BelowM": 0.00001690421112066076,
+            "floatBelowLarge": 0,
+            "floatBelowAny": 20870,
+            "floatSamples": 292660,
+            "shorelineNearSamples": 42300,
+            "finiteWetAreaWithinPoint1mmM2": 3.620146453833555,
+            "finiteWetAreaWithin1cmM2": 367.59260453495153
+          },
+          "flux": {
+            "lastSnapshotCount": 0,
+            "lastSnapshotGrossM3": 0,
+            "oceanGrossM3": 0,
+            "headDrop": {
+              "count": 0,
+              "min": 0,
+              "p50": 0,
+              "p90": 0,
+              "p95": 0,
+              "p99": 0,
+              "max": 0,
+              "mean": 0
+            },
+            "events": [
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 110.79096591698617,
+                "evaporated": 942.1622285845489
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 179.60682531073812,
+                "evaporated": 1132.4369190842954
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 218.01860558468954,
+                "evaporated": 1230.5101502678522
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 243.94054728922683,
+                "evaporated": 1292.6096459153555
+              },
+              {
+                "rain": 0.12,
+                "evap": 0.008,
+                "added": 21772.79999999567,
+                "exported": 261.82796599392293,
+                "evaporated": 1332.9831827196722
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 253.07926070917327,
+                "evaporated": 1325.8393860458295
+              },
+              {
+                "rain": 0,
+                "evap": 0.008,
+                "added": 0,
+                "exported": 244.71156730112418,
+                "evaporated": 1318.1835558787466
+              }
+            ]
+          }
+        }
+      }
+    },
+    "qualification": "exact unchanged TS04A geometry and stock; diagnostic thresholds, not calibrated time or visual acceptance"
+  },
+  "browser": {
+    "viewport": [
+      430,
+      740
+    ],
+    "results": {
+      "water-rain": {
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "waterSHA": "c1339a0199f47aef14c9af40e2f5ce1b939a7646273cd3f83da396508d76a2f3",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "meso": {
+          "area": 235142.1046795809,
+          "finiteVolume": 98782.44825451198,
+          "nativeArea": 235142.10467958055,
+          "nativeStorage": 98782.4482545126,
+          "maxDatumError": 0.0000019059953757505355
+        },
+        "views": {
+          "overview": {
+            "original": {
+              "pose": {
+                "target": [
+                  0,
+                  8,
+                  0
+                ],
+                "distance": 470,
+                "angle": 0.72,
+                "tilt": 1.33
+              },
+              "camera": {
+                "position": [
+                  90.4320967192484,
+                  566.5017859308932,
+                  103.10729275595874
+                ],
+                "near": 0.1,
+                "far": 900,
+                "projection": "PerspectiveCamera"
+              },
+              "style": "original",
+              "shadow": "off",
+              "oldCoarseWaterDetached": true,
+              "oldCoarseGroundDetached": true,
+              "waterMaterial": {
+                "depthTest": true,
+                "transparent": true,
+                "opacity": 0.67,
+                "depthWrite": false,
+                "polygonOffset": false
+              },
+              "webglDepthBits": 24,
+              "waterChunks": 169,
+              "groundChunks": 169,
+              "geometry": {
+                "triangles": 73652,
+                "minClearanceM": -0.000017854003235839855,
+                "maxBelowM": 0.000017854003235839855,
+                "below1mm": 0,
+                "areaM2": 235142.1049993399,
+                "gridEdges": 67500,
+                "digest": "62e9633f8e5ff9372f9294c3953f6ae63092b2496c837fb4e378a79cddbd3bbf"
+              }
+            },
+            "opaqueMaterial": {
+              "depthTest": true,
+              "transparent": false,
+              "opacity": 1,
+              "depthWrite": true,
+              "polygonOffset": false
+            },
+            "hiddenMaterial": {
+              "depthTest": true,
+              "transparent": true,
+              "opacity": 0.67,
+              "depthWrite": false,
+              "polygonOffset": false
+            },
+            "comparison": {
+              "normalVsOpaque": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 6.17078934515494,
+                "pixelsAbove3": 218701,
+                "pixelsAbove20": 200
+              },
+              "normalVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 13.150476512505156,
+                "pixelsAbove3": 234226,
+                "pixelsAbove20": 28350
+              },
+              "opaqueVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 18.838629447345788,
+                "pixelsAbove3": 232391,
+                "pixelsAbove20": 115876
+              },
+              "restoredVsOriginal": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0,
+                "pixelsAbove3": 0,
+                "pixelsAbove20": 0
+              }
+            }
+          },
+          "craterGrazing": {
+            "original": {
+              "pose": {
+                "target": [
+                  76,
+                  0,
+                  64
+                ],
+                "distance": 132,
+                "angle": 0.72,
+                "tilt": 0.56
+              },
+              "camera": {
+                "position": [
+                  166.23356063693774,
+                  85.79497111805026,
+                  166.88092934402795
+                ],
+                "near": 0.1,
+                "far": 900,
+                "projection": "PerspectiveCamera"
+              },
+              "style": "original",
+              "shadow": "off",
+              "oldCoarseWaterDetached": true,
+              "oldCoarseGroundDetached": true,
+              "waterMaterial": {
+                "depthTest": true,
+                "transparent": true,
+                "opacity": 0.67,
+                "depthWrite": false,
+                "polygonOffset": false
+              },
+              "webglDepthBits": 24,
+              "waterChunks": 169,
+              "groundChunks": 169,
+              "geometry": {
+                "triangles": 73652,
+                "minClearanceM": -0.000017854003235839855,
+                "maxBelowM": 0.000017854003235839855,
+                "below1mm": 0,
+                "areaM2": 235142.1049993399,
+                "gridEdges": 67500,
+                "digest": "62e9633f8e5ff9372f9294c3953f6ae63092b2496c837fb4e378a79cddbd3bbf"
+              }
+            },
+            "opaqueMaterial": {
+              "depthTest": true,
+              "transparent": false,
+              "opacity": 1,
+              "depthWrite": true,
+              "polygonOffset": false
+            },
+            "hiddenMaterial": {
+              "depthTest": true,
+              "transparent": true,
+              "opacity": 0.67,
+              "depthWrite": false,
+              "polygonOffset": false
+            },
+            "comparison": {
+              "normalVsOpaque": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 3.7008240347648087,
+                "pixelsAbove3": 109015,
+                "pixelsAbove20": 268
+              },
+              "normalVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 8.352565403063219,
+                "pixelsAbove3": 125211,
+                "pixelsAbove20": 39299
+              },
+              "opaqueVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 12.0400796483449,
+                "pixelsAbove3": 125310,
+                "pixelsAbove20": 96586
+              },
+              "restoredVsOriginal": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0,
+                "pixelsAbove3": 0,
+                "pixelsAbove20": 0
+              }
+            }
+          }
+        }
+      },
+      "water-eroded": {
+        "heightSHA": "77fbbe711d5ef7b292870369bbe9d62ff2615d516974665e33b58d3098fb05ce",
+        "waterSHA": "2449a012e96a696bc8bca2e7cff9da99fe876237172b3e9f442bf5c8a59590e0",
+        "canonicalSHA": "de7bcecabea6636f92f6ca648ff3c76a15afdae94f020b32e3acc6821e24cbce",
+        "meso": {
+          "area": 235192.37690297057,
+          "finiteVolume": 98777.29919339764,
+          "nativeArea": 235192.3769029695,
+          "nativeStorage": 98777.29919339743,
+          "maxDatumError": 0.0000019065076770630185
+        },
+        "views": {
+          "overview": {
+            "original": {
+              "pose": {
+                "target": [
+                  0,
+                  8,
+                  0
+                ],
+                "distance": 470,
+                "angle": 0.72,
+                "tilt": 1.33
+              },
+              "camera": {
+                "position": [
+                  90.4320967192484,
+                  566.5017859308932,
+                  103.10729275595874
+                ],
+                "near": 0.1,
+                "far": 900,
+                "projection": "PerspectiveCamera"
+              },
+              "style": "original",
+              "shadow": "off",
+              "oldCoarseWaterDetached": true,
+              "oldCoarseGroundDetached": true,
+              "waterMaterial": {
+                "depthTest": true,
+                "transparent": true,
+                "opacity": 0.67,
+                "depthWrite": false,
+                "polygonOffset": false
+              },
+              "webglDepthBits": 24,
+              "waterChunks": 169,
+              "groundChunks": 169,
+              "geometry": {
+                "triangles": 73165,
+                "minClearanceM": -0.00001690421112066076,
+                "maxBelowM": 0.00001690421112066076,
+                "below1mm": 0,
+                "areaM2": 235192.37689212992,
+                "gridEdges": 67439,
+                "digest": "5c8aa4afd62c457381e32153d0ffda1f1d3ce6cf0dc52666ecd704dd33385408"
+              }
+            },
+            "opaqueMaterial": {
+              "depthTest": true,
+              "transparent": false,
+              "opacity": 1,
+              "depthWrite": true,
+              "polygonOffset": false
+            },
+            "hiddenMaterial": {
+              "depthTest": true,
+              "transparent": true,
+              "opacity": 0.67,
+              "depthWrite": false,
+              "polygonOffset": false
+            },
+            "comparison": {
+              "normalVsOpaque": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 6.176538803521153,
+                "pixelsAbove3": 219031,
+                "pixelsAbove20": 203
+              },
+              "normalVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 13.16294097757122,
+                "pixelsAbove3": 234410,
+                "pixelsAbove20": 28425
+              },
+              "opaqueVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 18.852946112133996,
+                "pixelsAbove3": 232490,
+                "pixelsAbove20": 115994
+              },
+              "restoredVsOriginal": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0,
+                "pixelsAbove3": 0,
+                "pixelsAbove20": 0
+              }
+            }
+          },
+          "craterGrazing": {
+            "original": {
+              "pose": {
+                "target": [
+                  76,
+                  0,
+                  64
+                ],
+                "distance": 132,
+                "angle": 0.72,
+                "tilt": 0.56
+              },
+              "camera": {
+                "position": [
+                  166.23356063693774,
+                  85.79497111805026,
+                  166.88092934402795
+                ],
+                "near": 0.1,
+                "far": 900,
+                "projection": "PerspectiveCamera"
+              },
+              "style": "original",
+              "shadow": "off",
+              "oldCoarseWaterDetached": true,
+              "oldCoarseGroundDetached": true,
+              "waterMaterial": {
+                "depthTest": true,
+                "transparent": true,
+                "opacity": 0.67,
+                "depthWrite": false,
+                "polygonOffset": false
+              },
+              "webglDepthBits": 24,
+              "waterChunks": 169,
+              "groundChunks": 169,
+              "geometry": {
+                "triangles": 73165,
+                "minClearanceM": -0.00001690421112066076,
+                "maxBelowM": 0.00001690421112066076,
+                "below1mm": 0,
+                "areaM2": 235192.37689212992,
+                "gridEdges": 67439,
+                "digest": "5c8aa4afd62c457381e32153d0ffda1f1d3ce6cf0dc52666ecd704dd33385408"
+              }
+            },
+            "opaqueMaterial": {
+              "depthTest": true,
+              "transparent": false,
+              "opacity": 1,
+              "depthWrite": true,
+              "polygonOffset": false
+            },
+            "hiddenMaterial": {
+              "depthTest": true,
+              "transparent": true,
+              "opacity": 0.67,
+              "depthWrite": false,
+              "polygonOffset": false
+            },
+            "comparison": {
+              "normalVsOpaque": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 3.7246358843345986,
+                "pixelsAbove3": 109777,
+                "pixelsAbove20": 262
+              },
+              "normalVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 8.407655508384407,
+                "pixelsAbove3": 126095,
+                "pixelsAbove20": 39564
+              },
+              "opaqueVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 12.118062391203578,
+                "pixelsAbove3": 126196,
+                "pixelsAbove20": 97364
+              },
+              "restoredVsOriginal": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0,
+                "pixelsAbove3": 0,
+                "pixelsAbove20": 0
+              }
+            }
+          }
+        }
+      },
+      "water-dry": {
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "waterSHA": "b44fbfece0fb5a3e31355ff80e1278d4e44476a248e76715980917ab4212a00f",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "meso": {
+          "area": 70709.97126818211,
+          "finiteVolume": 0,
+          "nativeArea": 70709.97126818214,
+          "nativeStorage": 0,
+          "maxDatumError": 0
+        },
+        "views": {
+          "overview": {
+            "original": {
+              "pose": {
+                "target": [
+                  0,
+                  8,
+                  0
+                ],
+                "distance": 470,
+                "angle": 0.72,
+                "tilt": 1.33
+              },
+              "camera": {
+                "position": [
+                  90.4320967192484,
+                  566.5017859308932,
+                  103.10729275595874
+                ],
+                "near": 0.1,
+                "far": 900,
+                "projection": "PerspectiveCamera"
+              },
+              "style": "original",
+              "shadow": "off",
+              "oldCoarseWaterDetached": true,
+              "oldCoarseGroundDetached": true,
+              "waterMaterial": {
+                "depthTest": true,
+                "transparent": true,
+                "opacity": 0.67,
+                "depthWrite": false,
+                "polygonOffset": false
+              },
+              "webglDepthBits": 24,
+              "waterChunks": 169,
+              "groundChunks": 169,
+              "geometry": {
+                "triangles": 9257,
+                "minClearanceM": -0.0000025524749755478915,
+                "maxBelowM": 0.0000025524749755478915,
+                "below1mm": 0,
+                "areaM2": 70709.97147422578,
+                "gridEdges": 17919,
+                "digest": "594996a0cdd8f3e780367668260e756675867c24e73e3de4771c9ff07eb29b2c"
+              }
+            },
+            "opaqueMaterial": {
+              "depthTest": true,
+              "transparent": false,
+              "opacity": 1,
+              "depthWrite": true,
+              "polygonOffset": false
+            },
+            "hiddenMaterial": {
+              "depthTest": true,
+              "transparent": true,
+              "opacity": 0.67,
+              "depthWrite": false,
+              "polygonOffset": false
+            },
+            "comparison": {
+              "normalVsOpaque": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 1.179283916294061,
+                "pixelsAbove3": 56376,
+                "pixelsAbove20": 0
+              },
+              "normalVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 2.3950232307674035,
+                "pixelsAbove3": 56739,
+                "pixelsAbove20": 993
+              },
+              "opaqueVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 3.5356676810559837,
+                "pixelsAbove3": 56426,
+                "pixelsAbove20": 3267
+              },
+              "restoredVsOriginal": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0,
+                "pixelsAbove3": 0,
+                "pixelsAbove20": 0
+              }
+            }
+          },
+          "craterGrazing": {
+            "original": {
+              "pose": {
+                "target": [
+                  76,
+                  0,
+                  64
+                ],
+                "distance": 132,
+                "angle": 0.72,
+                "tilt": 0.56
+              },
+              "camera": {
+                "position": [
+                  166.23356063693774,
+                  85.79497111805026,
+                  166.88092934402795
+                ],
+                "near": 0.1,
+                "far": 900,
+                "projection": "PerspectiveCamera"
+              },
+              "style": "original",
+              "shadow": "off",
+              "oldCoarseWaterDetached": true,
+              "oldCoarseGroundDetached": true,
+              "waterMaterial": {
+                "depthTest": true,
+                "transparent": true,
+                "opacity": 0.67,
+                "depthWrite": false,
+                "polygonOffset": false
+              },
+              "webglDepthBits": 24,
+              "waterChunks": 169,
+              "groundChunks": 169,
+              "geometry": {
+                "triangles": 9257,
+                "minClearanceM": -0.0000025524749755478915,
+                "maxBelowM": 0.0000025524749755478915,
+                "below1mm": 0,
+                "areaM2": 70709.97147422578,
+                "gridEdges": 17919,
+                "digest": "594996a0cdd8f3e780367668260e756675867c24e73e3de4771c9ff07eb29b2c"
+              }
+            },
+            "opaqueMaterial": {
+              "depthTest": true,
+              "transparent": false,
+              "opacity": 1,
+              "depthWrite": true,
+              "polygonOffset": false
+            },
+            "hiddenMaterial": {
+              "depthTest": true,
+              "transparent": true,
+              "opacity": 0.67,
+              "depthWrite": false,
+              "polygonOffset": false
+            },
+            "comparison": {
+              "normalVsOpaque": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0.03027012811361168,
+                "pixelsAbove3": 1598,
+                "pixelsAbove20": 0
+              },
+              "normalVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0.06155464552729443,
+                "pixelsAbove3": 1757,
+                "pixelsAbove20": 0
+              },
+              "opaqueVsHidden": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0.09182477364090706,
+                "pixelsAbove3": 1762,
+                "pixelsAbove20": 367
+              },
+              "restoredVsOriginal": {
+                "pixels": 266170,
+                "meanAbsoluteRGB": 0,
+                "pixelsAbove3": 0,
+                "pixelsAbove20": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "errors": [],
+    "qualification": "actual integrated host, test-only overrides to material visibility/depth-write and fixed camera, source geometry unchanged; screenshot restoration check"
+  },
+  "depthDifferential": {
+    "results": {
+      "overview": {
+        "normalVsFineDepth": {
+          "pixels": 266170,
+          "meanAbsoluteRGB": 0.17292081501797138,
+          "pixelsAbove3": 6860,
+          "pixelsAbove20": 26
+        },
+        "restoredVsOriginal": {
+          "pixels": 266170,
+          "meanAbsoluteRGB": 0,
+          "pixelsAbove3": 0,
+          "pixelsAbove20": 0
+        },
+        "nearBefore": 0.1,
+        "nearAfter": 10,
+        "depthBits": 24,
+        "far": 900,
+        "cameraDistance": 575.0941860465116,
+        "oneDepthQuantumAtTargetM": {
+          "normal": 0.19711053036962284,
+          "precision": 0.0019494207359591548
+        },
+        "geometry": "62e9633f8e5ff9372f9294c3953f6ae63092b2496c837fb4e378a79cddbd3bbf"
+      },
+      "craterGrazing": {
+        "normalVsFineDepth": {
+          "pixels": 266170,
+          "meanAbsoluteRGB": 0.0128940151031296,
+          "pixelsAbove3": 551,
+          "pixelsAbove20": 11
+        },
+        "restoredVsOriginal": {
+          "pixels": 266170,
+          "meanAbsoluteRGB": 0,
+          "pixelsAbove3": 0,
+          "pixelsAbove20": 0
+        },
+        "nearBefore": 0.1,
+        "nearAfter": 10,
+        "depthBits": 24,
+        "far": 900,
+        "cameraDistance": 161.5158139534884,
+        "oneDepthQuantumAtTargetM": {
+          "normal": 0.015547550390042145,
+          "precision": 0.00015376508331078464
+        },
+        "geometry": "62e9633f8e5ff9372f9294c3953f6ae63092b2496c837fb4e378a79cddbd3bbf"
+      }
+    },
+    "errors": [],
+    "qualification": "test-only near clip .1→10, same source/pose/material/geometry; no ground clipping observed; 24-bit perspective depth estimate at target, not exact per-pixel clearance; no shipped bias or near-plane change"
+  },
+  "inspection": {
+    "method": "Test-local browser injection into real host, existing native geometry unchanged, fixed matching overhead and grazing camera. Internal captures in Actions logs, not user original screenshots.",
+    "observations": [
+      "Overhead checkerboard and grazing sloped/crater bands reproduced with exact same source in both rain and erosion.",
+      "Opaque, depth-writing material retains same staggered patterns, merely changes color and contrast; hiding only actual native water geometry removes the conspicuous bands, leaving smooth actual terrain with wetness coloration.",
+      "100x finer perspective depth quantization preserves pattern at both views; small pixel differences primarily around edges. Depth effects secondary (not proven absent).",
+      "All restored original frames exactly pixel-identical, no time/geometry mutation. Shadows off, prior coarse ground/water detached, water mesh flat faces actually submitted. Native geometry clearance exact up to 1e-13m; Float32 maximum penetration ~18 µm at shoreline within tolerance."
+    ],
+    "images": "Internal generated JPEG samples are in corresponding matched browser and depth job logs; no user screenshots or new publication."
+  },
+  "diagnosis": [
+    "Transient 0.6m cumulative rainfall with only two relaxation steps leaves all 11,340 land compartments with finite water (90.6% land area actually wet); final gross movement 9.42k m³ ~9.54% of stock is not equilibrium, despite conserved ledger.",
+    "Separate flat compartment datums generate 67.82 km of >1cm internal steps along actual overlapping wet supports; length-weighted median 0.220m, p95 1.092m, max 5.442m. 17.44 km one-sided wet support on edges of two positive-stock cells (not necessarily all artificial). Erosion case essentially identical.",
+    "Local disconnected wet pockets in 11 cells, 148 inland support components; largest connected network contains ~91,918m³ and ~45.44m datum range, so blindly imposing one lake datum would misrepresent a transient connected flow. Many positive-stock adjacent cells have no actual positive wet overlap.",
+    "Flat and unequal-bed common-level water produce negligible/zero heads; true sill isolates two wet components; actual sea zero datum jump and dry inland zero stock. No proof of missing mass/terrain clipping, false shadow occluder or overlapping legacy water mesh.",
+    "Preserve finite stock and source geometry; first test physical settling/transport and convergence, then explicitly reconstruct coherent shared surfaces with qualified bodies/sills. Small depth-sensitive edge artifact can be revisited only if remaining after physics/reconstruction."
+  ],
+  "next": "Execute HYD02 in HYDROLOGY.md using frozen HYD01 qualification and actual TS04A unchanged bed/stock baseline. Separate prescribed 0.6m high-rain forcing from runoff settling iterations, compare baseline donor law at matched checkpoints and lower-rain/no-rain/sill/flat controls; no-evap control after rain versus same explicit evaporation to distinguish physical transfer from stock deletion. Quantify gross and net transfer, remaining water, export, wet land area, step length/head distribution, connected supports and actual basin levels at declared 2/8/32/128 or bounded convergent horizons; prove finite ledger/convergence/positivity, no fake draining, no time calibration without evidence. If running a candidate mobility law, lock criteria before tests, compare identical bed/forcing/outlets and record nonconvergence. Actual source erosion off for clean comparison; HYD03 support/redistribution follows. Native baseline/targeted browser only where meaningful; no visible promotion until HYD05. Reassess DT004B after HYD02; it remains independently ready. PA01 and VM01 independently ready. Preserve warm witness, no private writes/compute, no shadow or unrelated optics work."
+}
