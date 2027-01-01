@@ -1,0 +1,4509 @@
+{
+  "schema": 1,
+  "id": "BIO05B-actual-site-resupply-feasibility",
+  "contract": "SITE-RESUPPLY-CONTRACT.md",
+  "release": "bio05b-release.json",
+  "source": "158fb804df3b08b2065e376cec99390c6728e824",
+  "nativeSource": "e9895555f3c38a1cba594670395433a2ea3e7615",
+  "published": "c7366424920e45bf1a1d6a7cf1f723860d6e79fd",
+  "priorPublished": "dd9c7dc5a4688ecd13f09e3a400b7c8a48e681e0",
+  "observer": 53163650646,
+  "exactRuntime": [
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/canonical-route-field-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac8384846ecf2588423f775a6ce42723bcae908a"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/site-resupply-feasibility-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dca4607bf07e01d471755a603721d9ca1953d3cd"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-civic-resupply-owner-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b723fb30d08fd5a7391f95fea7a54ca4548ea03"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-site-resupply.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "257c545bcf252f95f3c3d6f311e6caaa43d2356c"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v52-civic-resupply.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2557390308f913b359f3308e506795b81826dea9"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-civic-resupply-entry-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1af0c920488cbfc5d92c0b54a616ce3f5f39b16"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-civic-resupply-loader-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88b6dc3c1c65bb017898647095c5060a1d98868c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-civic-resupply-worker-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "077154b49eafc887c3b2539088b5c66defadc793"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-civic-resupply-main-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c45446f4a06cd66b743379725a7160841b9feff5"
+    },
+    {
+      "path": "jit/arbitraria-integration/bio05b-release.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14a216ed9ef138156e83778550df2e997a432ab6"
+    }
+  ],
+  "previousMasterBlobsUnchanged": 2671,
+  "observedFileCount": 142,
+  "cases": [
+    {
+      "experiment": "carcass-shared-open",
+      "mode": "open",
+      "anchor": "554936413c16dd3bb45648c82f72d1d2b5e7b215659848b82798e17a41f29952",
+      "observations": [
+        {
+          "label": "anchor",
+          "at": 10476000,
+          "packetSHA": "8f8ca7c336b624f92666c873022d0b3942a9679b2124d432134cd0c2d4843ee4",
+          "globalSHA": "554936413c16dd3bb45648c82f72d1d2b5e7b215659848b82798e17a41f29952",
+          "graph": {
+            "edges": 127512,
+            "open": 99061,
+            "openLocal": 99042,
+            "openCross": 19,
+            "wet": 17981,
+            "steep": 10407,
+            "nativeCrossDenied": 63,
+            "nativeLocalDenied": 0,
+            "components": 2440,
+            "largestComponents": [
+              {
+                "id": 3,
+                "nodes": 33888,
+                "byOwner": {
+                  "world:east": 12433,
+                  "world:northeast": 14288,
+                  "world:north": 7167
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 11749,
+                "byOwner": {
+                  "world:basin": 5170,
+                  "world:north": 6579
+                }
+              },
+              {
+                "id": 2,
+                "nodes": 4251,
+                "byOwner": {
+                  "world:basin": 4251
+                }
+              },
+              {
+                "id": 218,
+                "nodes": 531,
+                "byOwner": {
+                  "world:east": 531
+                }
+              },
+              {
+                "id": 782,
+                "nodes": 226,
+                "byOwner": {
+                  "world:basin": 226
+                }
+              },
+              {
+                "id": 283,
+                "nodes": 207,
+                "byOwner": {
+                  "world:basin": 207
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 164,
+                "byOwner": {
+                  "world:east": 164
+                }
+              },
+              {
+                "id": 698,
+                "nodes": 138,
+                "byOwner": {
+                  "world:basin": 138
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 19,
+                "wet": 455,
+                "steep": 32,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.091551364079546,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 19
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4251,
+                "sourceCounts": {
+                  "civic-seed-proxy": 258,
+                  "forage": 654,
+                  "browse": 605,
+                  "timber": 605
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.012633230684536086,
+                    "ocean": false,
+                    "potentialUnits": 59,
+                    "accessibleUnits": 59
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.012633230684536086,
+                    "ocean": false,
+                    "potentialUnits": 59,
+                    "accessibleUnits": 59
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.009895067763401256,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.009895067763401256,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 11749,
+                "sourceCounts": {
+                  "civic-seed-proxy": 480,
+                  "forage": 1494,
+                  "browse": 1375,
+                  "timber": 1375
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.01442618859126666,
+                    "ocean": false,
+                    "potentialUnits": 50,
+                    "accessibleUnits": 50
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.01442618859126666,
+                    "ocean": false,
+                    "potentialUnits": 50,
+                    "accessibleUnits": 50
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.010043399520657394,
+                    "ocean": false,
+                    "potentialUnits": 185,
+                    "accessibleUnits": 185
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.010043399520657394,
+                    "ocean": false,
+                    "potentialUnits": 185,
+                    "accessibleUnits": 185
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 55,
+            "unreachable": 41,
+            "absent": 0,
+            "paths": 22,
+            "distinctCrossingRoutes": 7,
+            "edgeChecks": 1471
+          },
+          "checkpointStateExact": true
+        },
+        {
+          "label": "terminal",
+          "at": 12996000,
+          "packetSHA": "b8a97e28509f400689dbbf2f63ed12fe53bb8cd25944873a1aceb49029564484",
+          "globalSHA": "1673b144ed143d6dbb89fcca1db64d417afb49b0028c17d31d1e8e853b9ff563",
+          "graph": {
+            "edges": 127512,
+            "open": 95878,
+            "openLocal": 95860,
+            "openCross": 18,
+            "wet": 21428,
+            "steep": 10164,
+            "nativeCrossDenied": 42,
+            "nativeLocalDenied": 0,
+            "components": 2420,
+            "largestComponents": [
+              {
+                "id": 2,
+                "nodes": 32881,
+                "byOwner": {
+                  "world:east": 12071,
+                  "world:northeast": 13845,
+                  "world:north": 6965
+                }
+              },
+              {
+                "id": 255,
+                "nodes": 9738,
+                "byOwner": {
+                  "world:basin": 3318,
+                  "world:north": 6420
+                }
+              },
+              {
+                "id": 1,
+                "nodes": 4077,
+                "byOwner": {
+                  "world:basin": 4077
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 1618,
+                "byOwner": {
+                  "world:basin": 1618
+                }
+              },
+              {
+                "id": 234,
+                "nodes": 499,
+                "byOwner": {
+                  "world:east": 499
+                }
+              },
+              {
+                "id": 783,
+                "nodes": 222,
+                "byOwner": {
+                  "world:basin": 222
+                }
+              },
+              {
+                "id": 284,
+                "nodes": 205,
+                "byOwner": {
+                  "world:basin": 205
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 155,
+                "byOwner": {
+                  "world:east": 155
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 18,
+                "wet": 463,
+                "steep": 25,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.304687649279971,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 18
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4077,
+                "sourceCounts": {
+                  "civic-seed-proxy": 183,
+                  "forage": 733,
+                  "browse": 612,
+                  "timber": 612
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29720,
+                    "address": "body:one:ecology:224:216",
+                    "owner": "world:basin",
+                    "world": [
+                      224,
+                      216
+                    ],
+                    "heightM": 18.861136,
+                    "waterDepthM": 0.02693958401698112,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:29973:source:29720:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.001286,
+                  "outwardPathM": 4.001286,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29720,
+                    "address": "body:one:ecology:224:216",
+                    "owner": "world:basin",
+                    "world": [
+                      224,
+                      216
+                    ],
+                    "heightM": 18.861136,
+                    "waterDepthM": 0.02693958401698112,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:29973:source:29720:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.001286,
+                  "outwardPathM": 4.001286,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 967,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.023691269820762466,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.023691269820762466,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 9738,
+                "sourceCounts": {
+                  "civic-seed-proxy": 265,
+                  "forage": 1415,
+                  "browse": 1170,
+                  "timber": 1170
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 37243,
+                    "address": "body:one:ecology:-44:336",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      336
+                    ],
+                    "heightM": -1.349947,
+                    "waterDepthM": 0.0389120188836356,
+                    "ocean": false,
+                    "potentialUnits": 44,
+                    "accessibleUnits": 44
+                  },
+                  "routeId": "site:36990:source:37243:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000279,
+                  "outwardPathM": 4.000279,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 37243,
+                    "address": "body:one:ecology:-44:336",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      336
+                    ],
+                    "heightM": -1.349947,
+                    "waterDepthM": 0.0389120188836356,
+                    "ocean": false,
+                    "potentialUnits": 44,
+                    "accessibleUnits": 44
+                  },
+                  "routeId": "site:36990:source:37243:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000279,
+                  "outwardPathM": 4.000279,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 967,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.0241397209858141,
+                    "ocean": false,
+                    "potentialUnits": 95,
+                    "accessibleUnits": 95
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.0241397209858141,
+                    "ocean": false,
+                    "potentialUnits": 95,
+                    "accessibleUnits": 95
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15169,
+                "owner": "world:east",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 967,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 15422,
+                    "address": "body:one:ecology:716:-12",
+                    "owner": "world:east",
+                    "world": [
+                      716,
+                      -12
+                    ],
+                    "heightM": 44.316514,
+                    "waterDepthM": 0.025445180225383265,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15169:source:15422:approach:15169",
+                  "walkM": 0,
+                  "accessM": 4.000606,
+                  "outwardPathM": 4.000606,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 15422,
+                    "address": "body:one:ecology:716:-12",
+                    "owner": "world:east",
+                    "world": [
+                      716,
+                      -12
+                    ],
+                    "heightM": 44.316514,
+                    "waterDepthM": 0.025445180225383265,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15169:source:15422:approach:15169",
+                  "walkM": 0,
+                  "accessM": 4.000606,
+                  "outwardPathM": 4.000606,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 71,
+            "unreachable": 49,
+            "absent": 0,
+            "paths": 31,
+            "distinctCrossingRoutes": 10,
+            "edgeChecks": 2009
+          },
+          "checkpointStateExact": null
+        }
+      ],
+      "overlap": [
+        {
+          "index": 29973,
+          "owner": "world:basin",
+          "fromComponent": 4251,
+          "toComponent": 4077,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 29974,
+              "address": "body:one:ecology:228:220",
+              "owner": "world:basin",
+              "world": [
+                228,
+                220
+              ],
+              "heightM": 18.680615,
+              "waterDepthM": 0.012633230684536086,
+              "ocean": false,
+              "potentialUnits": 59,
+              "accessibleUnits": 59
+            },
+            "routeId": "site:29973:source:29974:approach:29973",
+            "walkM": 0,
+            "accessM": 4.000782,
+            "outwardPathM": 4.000782,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 29720,
+              "address": "body:one:ecology:224:216",
+              "owner": "world:basin",
+              "world": [
+                224,
+                216
+              ],
+              "heightM": 18.861136,
+              "waterDepthM": 0.02693958401698112,
+              "ocean": false,
+              "potentialUnits": 58,
+              "accessibleUnits": 58
+            },
+            "routeId": "site:29973:source:29720:approach:29973",
+            "walkM": 0,
+            "accessM": 4.001286,
+            "outwardPathM": 4.001286,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 15853,
+          "owner": "world:east",
+          "fromComponent": 33888,
+          "toComponent": 32881,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 16106,
+              "address": "body:one:ecology:416:0",
+              "owner": "world:east",
+              "world": [
+                416,
+                0
+              ],
+              "heightM": 27.871865,
+              "waterDepthM": 0.009895067763401256,
+              "ocean": false,
+              "potentialUnits": 235,
+              "accessibleUnits": 235
+            },
+            "routeId": "site:15853:source:16106:approach:15853",
+            "walkM": 0,
+            "accessM": 4.000007,
+            "outwardPathM": 4.000007,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 16106,
+              "address": "body:one:ecology:416:0",
+              "owner": "world:east",
+              "world": [
+                416,
+                0
+              ],
+              "heightM": 27.871865,
+              "waterDepthM": 0.023691269820762466,
+              "ocean": false,
+              "potentialUnits": 134,
+              "accessibleUnits": 134
+            },
+            "routeId": "site:15853:source:16106:approach:15853",
+            "walkM": 0,
+            "accessM": 4.000007,
+            "outwardPathM": 4.000007,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 36990,
+          "owner": "world:north",
+          "fromComponent": 11749,
+          "toComponent": 9738,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 36737,
+              "address": "body:one:ecology:-44:328",
+              "owner": "world:north",
+              "world": [
+                -44,
+                328
+              ],
+              "heightM": -1.41863,
+              "waterDepthM": 0.01442618859126666,
+              "ocean": false,
+              "potentialUnits": 50,
+              "accessibleUnits": 50
+            },
+            "routeId": "site:36990:source:36737:approach:36990",
+            "walkM": 0,
+            "accessM": 4.000057,
+            "outwardPathM": 4.000057,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 37243,
+              "address": "body:one:ecology:-44:336",
+              "owner": "world:north",
+              "world": [
+                -44,
+                336
+              ],
+              "heightM": -1.349947,
+              "waterDepthM": 0.0389120188836356,
+              "ocean": false,
+              "potentialUnits": 44,
+              "accessibleUnits": 44
+            },
+            "routeId": "site:36990:source:37243:approach:36990",
+            "walkM": 0,
+            "accessM": 4.000279,
+            "outwardPathM": 4.000279,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 43241,
+          "owner": "world:northeast",
+          "fromComponent": 33888,
+          "toComponent": 32881,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 43494,
+              "address": "body:one:ecology:672:432",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                432
+              ],
+              "heightM": 41.94226,
+              "waterDepthM": 0.010043399520657394,
+              "ocean": false,
+              "potentialUnits": 185,
+              "accessibleUnits": 185
+            },
+            "routeId": "site:43241:source:43494:approach:43241",
+            "walkM": 0,
+            "accessM": 4.000234,
+            "outwardPathM": 4.000234,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 43494,
+              "address": "body:one:ecology:672:432",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                432
+              ],
+              "heightM": 41.94226,
+              "waterDepthM": 0.0241397209858141,
+              "ocean": false,
+              "potentialUnits": 95,
+              "accessibleUnits": 95
+            },
+            "routeId": "site:43241:source:43494:approach:43241",
+            "walkM": 0,
+            "accessM": 4.000234,
+            "outwardPathM": 4.000234,
+            "crossings": 0
+          }
+        }
+      ],
+      "raw": "evidence/BIO05B-native-carcass-shared-open-open.json",
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-site-resupply.html?pair=basin-north&at=10476000&v=c7366424920e45bf1a1d6a7cf1f723860d6e79fd&experiment=carcass-shared-open&care=open"
+    },
+    {
+      "experiment": "carcass-funded-open",
+      "mode": "sealed",
+      "anchor": "7a5237e4baa2f054ce4555daaa55eb3d94355932d9079c1405f735df448fc45b",
+      "observations": [
+        {
+          "label": "anchor",
+          "at": 10476000,
+          "packetSHA": "62dc6ca4f8834a76025977a8f82ba8025c7d40e7664a10f3ce831007e38cc3f1",
+          "globalSHA": "7a5237e4baa2f054ce4555daaa55eb3d94355932d9079c1405f735df448fc45b",
+          "graph": {
+            "edges": 127512,
+            "open": 99061,
+            "openLocal": 99042,
+            "openCross": 19,
+            "wet": 17981,
+            "steep": 10407,
+            "nativeCrossDenied": 63,
+            "nativeLocalDenied": 0,
+            "components": 2440,
+            "largestComponents": [
+              {
+                "id": 3,
+                "nodes": 33888,
+                "byOwner": {
+                  "world:east": 12433,
+                  "world:northeast": 14288,
+                  "world:north": 7167
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 11749,
+                "byOwner": {
+                  "world:basin": 5170,
+                  "world:north": 6579
+                }
+              },
+              {
+                "id": 2,
+                "nodes": 4251,
+                "byOwner": {
+                  "world:basin": 4251
+                }
+              },
+              {
+                "id": 218,
+                "nodes": 531,
+                "byOwner": {
+                  "world:east": 531
+                }
+              },
+              {
+                "id": 782,
+                "nodes": 226,
+                "byOwner": {
+                  "world:basin": 226
+                }
+              },
+              {
+                "id": 283,
+                "nodes": 207,
+                "byOwner": {
+                  "world:basin": 207
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 164,
+                "byOwner": {
+                  "world:east": 164
+                }
+              },
+              {
+                "id": 698,
+                "nodes": 138,
+                "byOwner": {
+                  "world:basin": 138
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 19,
+                "wet": 455,
+                "steep": 32,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.091551364079546,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 19
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4251,
+                "sourceCounts": {
+                  "civic-seed-proxy": 258,
+                  "forage": 654,
+                  "browse": 605,
+                  "timber": 605
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.012633230684536086,
+                    "ocean": false,
+                    "potentialUnits": 59,
+                    "accessibleUnits": 59
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.012633230684536086,
+                    "ocean": false,
+                    "potentialUnits": 59,
+                    "accessibleUnits": 59
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.009895067763401256,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.009895067763401256,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 11749,
+                "sourceCounts": {
+                  "civic-seed-proxy": 480,
+                  "forage": 1494,
+                  "browse": 1375,
+                  "timber": 1375
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.01442618859126666,
+                    "ocean": false,
+                    "potentialUnits": 50,
+                    "accessibleUnits": 50
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.01442618859126666,
+                    "ocean": false,
+                    "potentialUnits": 50,
+                    "accessibleUnits": 50
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.010043399520657394,
+                    "ocean": false,
+                    "potentialUnits": 185,
+                    "accessibleUnits": 185
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.010043399520657394,
+                    "ocean": false,
+                    "potentialUnits": 185,
+                    "accessibleUnits": 185
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 24007,
+                "owner": "world:east",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 23754,
+                    "address": "body:one:ecology:648:120",
+                    "owner": "world:east",
+                    "world": [
+                      648,
+                      120
+                    ],
+                    "heightM": 36.780602,
+                    "waterDepthM": 0.046551398423510214,
+                    "ocean": false,
+                    "potentialUnits": 18,
+                    "accessibleUnits": 18
+                  },
+                  "routeId": "site:24007:source:23754:approach:24007",
+                  "walkM": 0,
+                  "accessM": 4.001155,
+                  "outwardPathM": 4.001155,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 23754,
+                    "address": "body:one:ecology:648:120",
+                    "owner": "world:east",
+                    "world": [
+                      648,
+                      120
+                    ],
+                    "heightM": 36.780602,
+                    "waterDepthM": 0.046551398423510214,
+                    "ocean": false,
+                    "potentialUnits": 18,
+                    "accessibleUnits": 18
+                  },
+                  "routeId": "site:24007:source:23754:approach:24007",
+                  "walkM": 0,
+                  "accessM": 4.001155,
+                  "outwardPathM": 4.001155,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 71,
+            "unreachable": 49,
+            "absent": 0,
+            "paths": 29,
+            "distinctCrossingRoutes": 10,
+            "edgeChecks": 1754
+          },
+          "checkpointStateExact": null
+        },
+        {
+          "label": "terminal",
+          "at": 12996000,
+          "packetSHA": "1b3d751b064a17cd38683bb47ef2572dd39df75eeae6177c9c824b96596ddc52",
+          "globalSHA": "ca2eb132b26d6627bbe1b15dd16ec6b8d1aabe82bed2e7e2b9444ae530e2d846",
+          "graph": {
+            "edges": 127512,
+            "open": 95878,
+            "openLocal": 95860,
+            "openCross": 18,
+            "wet": 21428,
+            "steep": 10164,
+            "nativeCrossDenied": 42,
+            "nativeLocalDenied": 0,
+            "components": 2420,
+            "largestComponents": [
+              {
+                "id": 2,
+                "nodes": 32881,
+                "byOwner": {
+                  "world:east": 12071,
+                  "world:northeast": 13845,
+                  "world:north": 6965
+                }
+              },
+              {
+                "id": 255,
+                "nodes": 9738,
+                "byOwner": {
+                  "world:basin": 3318,
+                  "world:north": 6420
+                }
+              },
+              {
+                "id": 1,
+                "nodes": 4077,
+                "byOwner": {
+                  "world:basin": 4077
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 1618,
+                "byOwner": {
+                  "world:basin": 1618
+                }
+              },
+              {
+                "id": 234,
+                "nodes": 499,
+                "byOwner": {
+                  "world:east": 499
+                }
+              },
+              {
+                "id": 783,
+                "nodes": 222,
+                "byOwner": {
+                  "world:basin": 222
+                }
+              },
+              {
+                "id": 284,
+                "nodes": 205,
+                "byOwner": {
+                  "world:basin": 205
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 155,
+                "byOwner": {
+                  "world:east": 155
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 18,
+                "wet": 463,
+                "steep": 25,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.304687649279971,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 18
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4077,
+                "sourceCounts": {
+                  "civic-seed-proxy": 183,
+                  "forage": 733,
+                  "browse": 612,
+                  "timber": 612
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29720,
+                    "address": "body:one:ecology:224:216",
+                    "owner": "world:basin",
+                    "world": [
+                      224,
+                      216
+                    ],
+                    "heightM": 18.861136,
+                    "waterDepthM": 0.02693958401698112,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:29973:source:29720:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.001286,
+                  "outwardPathM": 4.001286,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29720,
+                    "address": "body:one:ecology:224:216",
+                    "owner": "world:basin",
+                    "world": [
+                      224,
+                      216
+                    ],
+                    "heightM": 18.861136,
+                    "waterDepthM": 0.02693958401698112,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:29973:source:29720:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.001286,
+                  "outwardPathM": 4.001286,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.023691269820762466,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.023691269820762466,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 9738,
+                "sourceCounts": {
+                  "civic-seed-proxy": 265,
+                  "forage": 1415,
+                  "browse": 1170,
+                  "timber": 1170
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 37243,
+                    "address": "body:one:ecology:-44:336",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      336
+                    ],
+                    "heightM": -1.349947,
+                    "waterDepthM": 0.0389120188836356,
+                    "ocean": false,
+                    "potentialUnits": 44,
+                    "accessibleUnits": 44
+                  },
+                  "routeId": "site:36990:source:37243:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000279,
+                  "outwardPathM": 4.000279,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 37243,
+                    "address": "body:one:ecology:-44:336",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      336
+                    ],
+                    "heightM": -1.349947,
+                    "waterDepthM": 0.0389120188836356,
+                    "ocean": false,
+                    "potentialUnits": 44,
+                    "accessibleUnits": 44
+                  },
+                  "routeId": "site:36990:source:37243:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000279,
+                  "outwardPathM": 4.000279,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.0241397209858141,
+                    "ocean": false,
+                    "potentialUnits": 95,
+                    "accessibleUnits": 95
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.0241397209858141,
+                    "ocean": false,
+                    "potentialUnits": 95,
+                    "accessibleUnits": 95
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15169,
+                "owner": "world:east",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 15422,
+                    "address": "body:one:ecology:716:-12",
+                    "owner": "world:east",
+                    "world": [
+                      716,
+                      -12
+                    ],
+                    "heightM": 44.316514,
+                    "waterDepthM": 0.025445180225383265,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15169:source:15422:approach:15169",
+                  "walkM": 0,
+                  "accessM": 4.000606,
+                  "outwardPathM": 4.000606,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 15422,
+                    "address": "body:one:ecology:716:-12",
+                    "owner": "world:east",
+                    "world": [
+                      716,
+                      -12
+                    ],
+                    "heightM": 44.316514,
+                    "waterDepthM": 0.025445180225383265,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15169:source:15422:approach:15169",
+                  "walkM": 0,
+                  "accessM": 4.000606,
+                  "outwardPathM": 4.000606,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 71,
+            "unreachable": 49,
+            "absent": 0,
+            "paths": 31,
+            "distinctCrossingRoutes": 10,
+            "edgeChecks": 2009
+          },
+          "checkpointStateExact": null
+        }
+      ],
+      "overlap": [
+        {
+          "index": 29973,
+          "owner": "world:basin",
+          "fromComponent": 4251,
+          "toComponent": 4077,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 29974,
+              "address": "body:one:ecology:228:220",
+              "owner": "world:basin",
+              "world": [
+                228,
+                220
+              ],
+              "heightM": 18.680615,
+              "waterDepthM": 0.012633230684536086,
+              "ocean": false,
+              "potentialUnits": 59,
+              "accessibleUnits": 59
+            },
+            "routeId": "site:29973:source:29974:approach:29973",
+            "walkM": 0,
+            "accessM": 4.000782,
+            "outwardPathM": 4.000782,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 29720,
+              "address": "body:one:ecology:224:216",
+              "owner": "world:basin",
+              "world": [
+                224,
+                216
+              ],
+              "heightM": 18.861136,
+              "waterDepthM": 0.02693958401698112,
+              "ocean": false,
+              "potentialUnits": 58,
+              "accessibleUnits": 58
+            },
+            "routeId": "site:29973:source:29720:approach:29973",
+            "walkM": 0,
+            "accessM": 4.001286,
+            "outwardPathM": 4.001286,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 15853,
+          "owner": "world:east",
+          "fromComponent": 33888,
+          "toComponent": 32881,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 16106,
+              "address": "body:one:ecology:416:0",
+              "owner": "world:east",
+              "world": [
+                416,
+                0
+              ],
+              "heightM": 27.871865,
+              "waterDepthM": 0.009895067763401256,
+              "ocean": false,
+              "potentialUnits": 235,
+              "accessibleUnits": 235
+            },
+            "routeId": "site:15853:source:16106:approach:15853",
+            "walkM": 0,
+            "accessM": 4.000007,
+            "outwardPathM": 4.000007,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 16106,
+              "address": "body:one:ecology:416:0",
+              "owner": "world:east",
+              "world": [
+                416,
+                0
+              ],
+              "heightM": 27.871865,
+              "waterDepthM": 0.023691269820762466,
+              "ocean": false,
+              "potentialUnits": 134,
+              "accessibleUnits": 134
+            },
+            "routeId": "site:15853:source:16106:approach:15853",
+            "walkM": 0,
+            "accessM": 4.000007,
+            "outwardPathM": 4.000007,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 36990,
+          "owner": "world:north",
+          "fromComponent": 11749,
+          "toComponent": 9738,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 36737,
+              "address": "body:one:ecology:-44:328",
+              "owner": "world:north",
+              "world": [
+                -44,
+                328
+              ],
+              "heightM": -1.41863,
+              "waterDepthM": 0.01442618859126666,
+              "ocean": false,
+              "potentialUnits": 50,
+              "accessibleUnits": 50
+            },
+            "routeId": "site:36990:source:36737:approach:36990",
+            "walkM": 0,
+            "accessM": 4.000057,
+            "outwardPathM": 4.000057,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 37243,
+              "address": "body:one:ecology:-44:336",
+              "owner": "world:north",
+              "world": [
+                -44,
+                336
+              ],
+              "heightM": -1.349947,
+              "waterDepthM": 0.0389120188836356,
+              "ocean": false,
+              "potentialUnits": 44,
+              "accessibleUnits": 44
+            },
+            "routeId": "site:36990:source:37243:approach:36990",
+            "walkM": 0,
+            "accessM": 4.000279,
+            "outwardPathM": 4.000279,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 43241,
+          "owner": "world:northeast",
+          "fromComponent": 33888,
+          "toComponent": 32881,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 43494,
+              "address": "body:one:ecology:672:432",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                432
+              ],
+              "heightM": 41.94226,
+              "waterDepthM": 0.010043399520657394,
+              "ocean": false,
+              "potentialUnits": 185,
+              "accessibleUnits": 185
+            },
+            "routeId": "site:43241:source:43494:approach:43241",
+            "walkM": 0,
+            "accessM": 4.000234,
+            "outwardPathM": 4.000234,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 43494,
+              "address": "body:one:ecology:672:432",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                432
+              ],
+              "heightM": 41.94226,
+              "waterDepthM": 0.0241397209858141,
+              "ocean": false,
+              "potentialUnits": 95,
+              "accessibleUnits": 95
+            },
+            "routeId": "site:43241:source:43494:approach:43241",
+            "walkM": 0,
+            "accessM": 4.000234,
+            "outwardPathM": 4.000234,
+            "crossings": 0
+          }
+        }
+      ],
+      "raw": "evidence/BIO05B-native-carcass-funded-open-sealed.json",
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-site-resupply.html?pair=basin-north&at=10476000&v=c7366424920e45bf1a1d6a7cf1f723860d6e79fd&experiment=carcass-funded-open&care=sealed"
+    },
+    {
+      "experiment": "carcass-funded-open",
+      "mode": "open",
+      "anchor": "7a5237e4baa2f054ce4555daaa55eb3d94355932d9079c1405f735df448fc45b",
+      "observations": [
+        {
+          "label": "anchor",
+          "at": 10476000,
+          "packetSHA": "62dc6ca4f8834a76025977a8f82ba8025c7d40e7664a10f3ce831007e38cc3f1",
+          "globalSHA": "7a5237e4baa2f054ce4555daaa55eb3d94355932d9079c1405f735df448fc45b",
+          "graph": {
+            "edges": 127512,
+            "open": 99061,
+            "openLocal": 99042,
+            "openCross": 19,
+            "wet": 17981,
+            "steep": 10407,
+            "nativeCrossDenied": 63,
+            "nativeLocalDenied": 0,
+            "components": 2440,
+            "largestComponents": [
+              {
+                "id": 3,
+                "nodes": 33888,
+                "byOwner": {
+                  "world:east": 12433,
+                  "world:northeast": 14288,
+                  "world:north": 7167
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 11749,
+                "byOwner": {
+                  "world:basin": 5170,
+                  "world:north": 6579
+                }
+              },
+              {
+                "id": 2,
+                "nodes": 4251,
+                "byOwner": {
+                  "world:basin": 4251
+                }
+              },
+              {
+                "id": 218,
+                "nodes": 531,
+                "byOwner": {
+                  "world:east": 531
+                }
+              },
+              {
+                "id": 782,
+                "nodes": 226,
+                "byOwner": {
+                  "world:basin": 226
+                }
+              },
+              {
+                "id": 283,
+                "nodes": 207,
+                "byOwner": {
+                  "world:basin": 207
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 164,
+                "byOwner": {
+                  "world:east": 164
+                }
+              },
+              {
+                "id": 698,
+                "nodes": 138,
+                "byOwner": {
+                  "world:basin": 138
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 19,
+                "wet": 455,
+                "steep": 32,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.091551364079546,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 19
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4251,
+                "sourceCounts": {
+                  "civic-seed-proxy": 258,
+                  "forage": 654,
+                  "browse": 605,
+                  "timber": 605
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.012633230684536086,
+                    "ocean": false,
+                    "potentialUnits": 59,
+                    "accessibleUnits": 59
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.012633230684536086,
+                    "ocean": false,
+                    "potentialUnits": 59,
+                    "accessibleUnits": 59
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.009895067763401256,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.009895067763401256,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 11749,
+                "sourceCounts": {
+                  "civic-seed-proxy": 480,
+                  "forage": 1494,
+                  "browse": 1375,
+                  "timber": 1375
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.01442618859126666,
+                    "ocean": false,
+                    "potentialUnits": 50,
+                    "accessibleUnits": 50
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.01442618859126666,
+                    "ocean": false,
+                    "potentialUnits": 50,
+                    "accessibleUnits": 50
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.010043399520657394,
+                    "ocean": false,
+                    "potentialUnits": 185,
+                    "accessibleUnits": 185
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.010043399520657394,
+                    "ocean": false,
+                    "potentialUnits": 185,
+                    "accessibleUnits": 185
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 24007,
+                "owner": "world:east",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 23754,
+                    "address": "body:one:ecology:648:120",
+                    "owner": "world:east",
+                    "world": [
+                      648,
+                      120
+                    ],
+                    "heightM": 36.780602,
+                    "waterDepthM": 0.046551398423510214,
+                    "ocean": false,
+                    "potentialUnits": 18,
+                    "accessibleUnits": 18
+                  },
+                  "routeId": "site:24007:source:23754:approach:24007",
+                  "walkM": 0,
+                  "accessM": 4.001155,
+                  "outwardPathM": 4.001155,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 23754,
+                    "address": "body:one:ecology:648:120",
+                    "owner": "world:east",
+                    "world": [
+                      648,
+                      120
+                    ],
+                    "heightM": 36.780602,
+                    "waterDepthM": 0.046551398423510214,
+                    "ocean": false,
+                    "potentialUnits": 18,
+                    "accessibleUnits": 18
+                  },
+                  "routeId": "site:24007:source:23754:approach:24007",
+                  "walkM": 0,
+                  "accessM": 4.001155,
+                  "outwardPathM": 4.001155,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 71,
+            "unreachable": 49,
+            "absent": 0,
+            "paths": 29,
+            "distinctCrossingRoutes": 10,
+            "edgeChecks": 1754
+          },
+          "checkpointStateExact": true
+        },
+        {
+          "label": "first-failure-work",
+          "at": 10914190,
+          "packetSHA": "1134996be53f5d5bdc780cf53ec55a18854dc762867dbaee04a7bf2f2bd0140f",
+          "globalSHA": "0a269ab59b56c715ca4a8bec754a80011d239e2f1dc132999f453c117cf8003c",
+          "graph": {
+            "edges": 127512,
+            "open": 97104,
+            "openLocal": 97086,
+            "openCross": 18,
+            "wet": 20108,
+            "steep": 10254,
+            "nativeCrossDenied": 46,
+            "nativeLocalDenied": 0,
+            "components": 2439,
+            "largestComponents": [
+              {
+                "id": 3,
+                "nodes": 33273,
+                "byOwner": {
+                  "world:east": 12226,
+                  "world:northeast": 14045,
+                  "world:north": 7002
+                }
+              },
+              {
+                "id": 237,
+                "nodes": 9867,
+                "byOwner": {
+                  "world:basin": 3376,
+                  "world:north": 6491
+                }
+              },
+              {
+                "id": 2,
+                "nodes": 4141,
+                "byOwner": {
+                  "world:basin": 4141
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 1643,
+                "byOwner": {
+                  "world:basin": 1643
+                }
+              },
+              {
+                "id": 219,
+                "nodes": 515,
+                "byOwner": {
+                  "world:east": 515
+                }
+              },
+              {
+                "id": 786,
+                "nodes": 220,
+                "byOwner": {
+                  "world:basin": 220
+                }
+              },
+              {
+                "id": 286,
+                "nodes": 204,
+                "byOwner": {
+                  "world:basin": 204
+                }
+              },
+              {
+                "id": 98,
+                "nodes": 161,
+                "byOwner": {
+                  "world:east": 161
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 18,
+                "wet": 476,
+                "steep": 12,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.0979355410885745,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 18
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4141,
+                "sourceCounts": {
+                  "civic-seed-proxy": 257,
+                  "forage": 658,
+                  "browse": 598,
+                  "timber": 598
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.03599278034325228,
+                    "ocean": false,
+                    "potentialUnits": 61,
+                    "accessibleUnits": 61
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.03599278034325228,
+                    "ocean": false,
+                    "potentialUnits": 61,
+                    "accessibleUnits": 61
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 33273,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1523,
+                  "forage": 4744,
+                  "browse": 4290,
+                  "timber": 4290
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.02610884529785791,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.02610884529785791,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 9867,
+                "sourceCounts": {
+                  "civic-seed-proxy": 418,
+                  "forage": 1289,
+                  "browse": 1164,
+                  "timber": 1163
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.049261300897591336,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.049261300897591336,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 33273,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1523,
+                  "forage": 4744,
+                  "browse": 4290,
+                  "timber": 4290
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.026615053841628482,
+                    "ocean": false,
+                    "potentialUnits": 192,
+                    "accessibleUnits": 192
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.026615053841628482,
+                    "ocean": false,
+                    "potentialUnits": 192,
+                    "accessibleUnits": 192
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 24007,
+                "owner": "world:east",
+                "reachableNodes": 33273,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1523,
+                  "forage": 4744,
+                  "browse": 4290,
+                  "timber": 4290
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 23754,
+                    "address": "body:one:ecology:648:120",
+                    "owner": "world:east",
+                    "world": [
+                      648,
+                      120
+                    ],
+                    "heightM": 36.780602,
+                    "waterDepthM": 0.07130713239419903,
+                    "ocean": false,
+                    "potentialUnits": 16,
+                    "accessibleUnits": 16
+                  },
+                  "routeId": "site:24007:source:23754:approach:24007",
+                  "walkM": 0,
+                  "accessM": 4.001155,
+                  "outwardPathM": 4.001155,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 23754,
+                    "address": "body:one:ecology:648:120",
+                    "owner": "world:east",
+                    "world": [
+                      648,
+                      120
+                    ],
+                    "heightM": 36.780602,
+                    "waterDepthM": 0.07130713239419903,
+                    "ocean": false,
+                    "potentialUnits": 16,
+                    "accessibleUnits": 16
+                  },
+                  "routeId": "site:24007:source:23754:approach:24007",
+                  "walkM": 0,
+                  "accessM": 4.001155,
+                  "outwardPathM": 4.001155,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 71,
+            "unreachable": 49,
+            "absent": 0,
+            "paths": 29,
+            "distinctCrossingRoutes": 10,
+            "edgeChecks": 1781
+          },
+          "checkpointStateExact": null
+        },
+        {
+          "label": "terminal",
+          "at": 12996000,
+          "packetSHA": "8acd9d1fef3f7c3d036ab445de2561be8a0996c20b278cf4f5a43fc74aacee3d",
+          "globalSHA": "53d909bbe1cbc9b21cbdca492ddd0993a26ddb189eab146c1d0a5b5fb42b2477",
+          "graph": {
+            "edges": 127512,
+            "open": 95878,
+            "openLocal": 95860,
+            "openCross": 18,
+            "wet": 21428,
+            "steep": 10164,
+            "nativeCrossDenied": 42,
+            "nativeLocalDenied": 0,
+            "components": 2420,
+            "largestComponents": [
+              {
+                "id": 2,
+                "nodes": 32881,
+                "byOwner": {
+                  "world:east": 12071,
+                  "world:northeast": 13845,
+                  "world:north": 6965
+                }
+              },
+              {
+                "id": 255,
+                "nodes": 9738,
+                "byOwner": {
+                  "world:basin": 3318,
+                  "world:north": 6420
+                }
+              },
+              {
+                "id": 1,
+                "nodes": 4077,
+                "byOwner": {
+                  "world:basin": 4077
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 1618,
+                "byOwner": {
+                  "world:basin": 1618
+                }
+              },
+              {
+                "id": 234,
+                "nodes": 499,
+                "byOwner": {
+                  "world:east": 499
+                }
+              },
+              {
+                "id": 783,
+                "nodes": 222,
+                "byOwner": {
+                  "world:basin": 222
+                }
+              },
+              {
+                "id": 284,
+                "nodes": 205,
+                "byOwner": {
+                  "world:basin": 205
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 155,
+                "byOwner": {
+                  "world:east": 155
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 18,
+                "wet": 463,
+                "steep": 25,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.304687649279971,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 18
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4077,
+                "sourceCounts": {
+                  "civic-seed-proxy": 183,
+                  "forage": 733,
+                  "browse": 612,
+                  "timber": 612
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29720,
+                    "address": "body:one:ecology:224:216",
+                    "owner": "world:basin",
+                    "world": [
+                      224,
+                      216
+                    ],
+                    "heightM": 18.861136,
+                    "waterDepthM": 0.02693958401698112,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:29973:source:29720:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.001286,
+                  "outwardPathM": 4.001286,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29720,
+                    "address": "body:one:ecology:224:216",
+                    "owner": "world:basin",
+                    "world": [
+                      224,
+                      216
+                    ],
+                    "heightM": 18.861136,
+                    "waterDepthM": 0.02693958401698112,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:29973:source:29720:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.001286,
+                  "outwardPathM": 4.001286,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.023691269820762466,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.023691269820762466,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 9738,
+                "sourceCounts": {
+                  "civic-seed-proxy": 265,
+                  "forage": 1415,
+                  "browse": 1170,
+                  "timber": 1170
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 37243,
+                    "address": "body:one:ecology:-44:336",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      336
+                    ],
+                    "heightM": -1.349947,
+                    "waterDepthM": 0.0389120188836356,
+                    "ocean": false,
+                    "potentialUnits": 44,
+                    "accessibleUnits": 44
+                  },
+                  "routeId": "site:36990:source:37243:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000279,
+                  "outwardPathM": 4.000279,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 37243,
+                    "address": "body:one:ecology:-44:336",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      336
+                    ],
+                    "heightM": -1.349947,
+                    "waterDepthM": 0.0389120188836356,
+                    "ocean": false,
+                    "potentialUnits": 44,
+                    "accessibleUnits": 44
+                  },
+                  "routeId": "site:36990:source:37243:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000279,
+                  "outwardPathM": 4.000279,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.0241397209858141,
+                    "ocean": false,
+                    "potentialUnits": 95,
+                    "accessibleUnits": 95
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.0241397209858141,
+                    "ocean": false,
+                    "potentialUnits": 95,
+                    "accessibleUnits": 95
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15169,
+                "owner": "world:east",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 15422,
+                    "address": "body:one:ecology:716:-12",
+                    "owner": "world:east",
+                    "world": [
+                      716,
+                      -12
+                    ],
+                    "heightM": 44.316514,
+                    "waterDepthM": 0.025445180225383265,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15169:source:15422:approach:15169",
+                  "walkM": 0,
+                  "accessM": 4.000606,
+                  "outwardPathM": 4.000606,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 15422,
+                    "address": "body:one:ecology:716:-12",
+                    "owner": "world:east",
+                    "world": [
+                      716,
+                      -12
+                    ],
+                    "heightM": 44.316514,
+                    "waterDepthM": 0.025445180225383265,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15169:source:15422:approach:15169",
+                  "walkM": 0,
+                  "accessM": 4.000606,
+                  "outwardPathM": 4.000606,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 71,
+            "unreachable": 49,
+            "absent": 0,
+            "paths": 31,
+            "distinctCrossingRoutes": 10,
+            "edgeChecks": 2009
+          },
+          "checkpointStateExact": null
+        }
+      ],
+      "overlap": [
+        {
+          "index": 29973,
+          "owner": "world:basin",
+          "fromComponent": 4251,
+          "toComponent": 4077,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 29974,
+              "address": "body:one:ecology:228:220",
+              "owner": "world:basin",
+              "world": [
+                228,
+                220
+              ],
+              "heightM": 18.680615,
+              "waterDepthM": 0.012633230684536086,
+              "ocean": false,
+              "potentialUnits": 59,
+              "accessibleUnits": 59
+            },
+            "routeId": "site:29973:source:29974:approach:29973",
+            "walkM": 0,
+            "accessM": 4.000782,
+            "outwardPathM": 4.000782,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 29720,
+              "address": "body:one:ecology:224:216",
+              "owner": "world:basin",
+              "world": [
+                224,
+                216
+              ],
+              "heightM": 18.861136,
+              "waterDepthM": 0.02693958401698112,
+              "ocean": false,
+              "potentialUnits": 58,
+              "accessibleUnits": 58
+            },
+            "routeId": "site:29973:source:29720:approach:29973",
+            "walkM": 0,
+            "accessM": 4.001286,
+            "outwardPathM": 4.001286,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 15853,
+          "owner": "world:east",
+          "fromComponent": 33888,
+          "toComponent": 32881,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 16106,
+              "address": "body:one:ecology:416:0",
+              "owner": "world:east",
+              "world": [
+                416,
+                0
+              ],
+              "heightM": 27.871865,
+              "waterDepthM": 0.009895067763401256,
+              "ocean": false,
+              "potentialUnits": 235,
+              "accessibleUnits": 235
+            },
+            "routeId": "site:15853:source:16106:approach:15853",
+            "walkM": 0,
+            "accessM": 4.000007,
+            "outwardPathM": 4.000007,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 16106,
+              "address": "body:one:ecology:416:0",
+              "owner": "world:east",
+              "world": [
+                416,
+                0
+              ],
+              "heightM": 27.871865,
+              "waterDepthM": 0.023691269820762466,
+              "ocean": false,
+              "potentialUnits": 134,
+              "accessibleUnits": 134
+            },
+            "routeId": "site:15853:source:16106:approach:15853",
+            "walkM": 0,
+            "accessM": 4.000007,
+            "outwardPathM": 4.000007,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 36990,
+          "owner": "world:north",
+          "fromComponent": 11749,
+          "toComponent": 9738,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 36737,
+              "address": "body:one:ecology:-44:328",
+              "owner": "world:north",
+              "world": [
+                -44,
+                328
+              ],
+              "heightM": -1.41863,
+              "waterDepthM": 0.01442618859126666,
+              "ocean": false,
+              "potentialUnits": 50,
+              "accessibleUnits": 50
+            },
+            "routeId": "site:36990:source:36737:approach:36990",
+            "walkM": 0,
+            "accessM": 4.000057,
+            "outwardPathM": 4.000057,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 37243,
+              "address": "body:one:ecology:-44:336",
+              "owner": "world:north",
+              "world": [
+                -44,
+                336
+              ],
+              "heightM": -1.349947,
+              "waterDepthM": 0.0389120188836356,
+              "ocean": false,
+              "potentialUnits": 44,
+              "accessibleUnits": 44
+            },
+            "routeId": "site:36990:source:37243:approach:36990",
+            "walkM": 0,
+            "accessM": 4.000279,
+            "outwardPathM": 4.000279,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 43241,
+          "owner": "world:northeast",
+          "fromComponent": 33888,
+          "toComponent": 32881,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 43494,
+              "address": "body:one:ecology:672:432",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                432
+              ],
+              "heightM": 41.94226,
+              "waterDepthM": 0.010043399520657394,
+              "ocean": false,
+              "potentialUnits": 185,
+              "accessibleUnits": 185
+            },
+            "routeId": "site:43241:source:43494:approach:43241",
+            "walkM": 0,
+            "accessM": 4.000234,
+            "outwardPathM": 4.000234,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 43494,
+              "address": "body:one:ecology:672:432",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                432
+              ],
+              "heightM": 41.94226,
+              "waterDepthM": 0.0241397209858141,
+              "ocean": false,
+              "potentialUnits": 95,
+              "accessibleUnits": 95
+            },
+            "routeId": "site:43241:source:43494:approach:43241",
+            "walkM": 0,
+            "accessM": 4.000234,
+            "outwardPathM": 4.000234,
+            "crossings": 0
+          }
+        }
+      ],
+      "raw": "evidence/BIO05B-native-carcass-funded-open-open.json",
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-site-resupply.html?pair=basin-north&at=10476000&v=c7366424920e45bf1a1d6a7cf1f723860d6e79fd&experiment=carcass-funded-open&care=open"
+    },
+    {
+      "experiment": "carcass-funded-open",
+      "mode": "off",
+      "anchor": "7a5237e4baa2f054ce4555daaa55eb3d94355932d9079c1405f735df448fc45b",
+      "observations": [
+        {
+          "label": "anchor",
+          "at": 10476000,
+          "packetSHA": "62dc6ca4f8834a76025977a8f82ba8025c7d40e7664a10f3ce831007e38cc3f1",
+          "globalSHA": "7a5237e4baa2f054ce4555daaa55eb3d94355932d9079c1405f735df448fc45b",
+          "graph": {
+            "edges": 127512,
+            "open": 99061,
+            "openLocal": 99042,
+            "openCross": 19,
+            "wet": 17981,
+            "steep": 10407,
+            "nativeCrossDenied": 63,
+            "nativeLocalDenied": 0,
+            "components": 2440,
+            "largestComponents": [
+              {
+                "id": 3,
+                "nodes": 33888,
+                "byOwner": {
+                  "world:east": 12433,
+                  "world:northeast": 14288,
+                  "world:north": 7167
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 11749,
+                "byOwner": {
+                  "world:basin": 5170,
+                  "world:north": 6579
+                }
+              },
+              {
+                "id": 2,
+                "nodes": 4251,
+                "byOwner": {
+                  "world:basin": 4251
+                }
+              },
+              {
+                "id": 218,
+                "nodes": 531,
+                "byOwner": {
+                  "world:east": 531
+                }
+              },
+              {
+                "id": 782,
+                "nodes": 226,
+                "byOwner": {
+                  "world:basin": 226
+                }
+              },
+              {
+                "id": 283,
+                "nodes": 207,
+                "byOwner": {
+                  "world:basin": 207
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 164,
+                "byOwner": {
+                  "world:east": 164
+                }
+              },
+              {
+                "id": 698,
+                "nodes": 138,
+                "byOwner": {
+                  "world:basin": 138
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 19,
+                "wet": 455,
+                "steep": 32,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.091551364079546,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 19
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4251,
+                "sourceCounts": {
+                  "civic-seed-proxy": 258,
+                  "forage": 654,
+                  "browse": 605,
+                  "timber": 605
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.012633230684536086,
+                    "ocean": false,
+                    "potentialUnits": 59,
+                    "accessibleUnits": 59
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29974,
+                    "address": "body:one:ecology:228:220",
+                    "owner": "world:basin",
+                    "world": [
+                      228,
+                      220
+                    ],
+                    "heightM": 18.680615,
+                    "waterDepthM": 0.012633230684536086,
+                    "ocean": false,
+                    "potentialUnits": 59,
+                    "accessibleUnits": 59
+                  },
+                  "routeId": "site:29973:source:29974:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.000782,
+                  "outwardPathM": 4.000782,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.009895067763401256,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.009895067763401256,
+                    "ocean": false,
+                    "potentialUnits": 235,
+                    "accessibleUnits": 235
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 11749,
+                "sourceCounts": {
+                  "civic-seed-proxy": 480,
+                  "forage": 1494,
+                  "browse": 1375,
+                  "timber": 1375
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.01442618859126666,
+                    "ocean": false,
+                    "potentialUnits": 50,
+                    "accessibleUnits": 50
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 36737,
+                    "address": "body:one:ecology:-44:328",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      328
+                    ],
+                    "heightM": -1.41863,
+                    "waterDepthM": 0.01442618859126666,
+                    "ocean": false,
+                    "potentialUnits": 50,
+                    "accessibleUnits": 50
+                  },
+                  "routeId": "site:36990:source:36737:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000057,
+                  "outwardPathM": 4.000057,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.010043399520657394,
+                    "ocean": false,
+                    "potentialUnits": 185,
+                    "accessibleUnits": 185
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.010043399520657394,
+                    "ocean": false,
+                    "potentialUnits": 185,
+                    "accessibleUnits": 185
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 24007,
+                "owner": "world:east",
+                "reachableNodes": 33888,
+                "sourceCounts": {
+                  "civic-seed-proxy": 1520,
+                  "forage": 4655,
+                  "browse": 4341,
+                  "timber": 4341
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 23754,
+                    "address": "body:one:ecology:648:120",
+                    "owner": "world:east",
+                    "world": [
+                      648,
+                      120
+                    ],
+                    "heightM": 36.780602,
+                    "waterDepthM": 0.046551398423510214,
+                    "ocean": false,
+                    "potentialUnits": 18,
+                    "accessibleUnits": 18
+                  },
+                  "routeId": "site:24007:source:23754:approach:24007",
+                  "walkM": 0,
+                  "accessM": 4.001155,
+                  "outwardPathM": 4.001155,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 23754,
+                    "address": "body:one:ecology:648:120",
+                    "owner": "world:east",
+                    "world": [
+                      648,
+                      120
+                    ],
+                    "heightM": 36.780602,
+                    "waterDepthM": 0.046551398423510214,
+                    "ocean": false,
+                    "potentialUnits": 18,
+                    "accessibleUnits": 18
+                  },
+                  "routeId": "site:24007:source:23754:approach:24007",
+                  "walkM": 0,
+                  "accessM": 4.001155,
+                  "outwardPathM": 4.001155,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 71,
+            "unreachable": 49,
+            "absent": 0,
+            "paths": 29,
+            "distinctCrossingRoutes": 10,
+            "edgeChecks": 1754
+          },
+          "checkpointStateExact": null
+        },
+        {
+          "label": "terminal",
+          "at": 12996000,
+          "packetSHA": "72c61538f48619f28ef1c208e158df97db60ce11b67a0421a3dccce67f1170cb",
+          "globalSHA": "0585ade374dff4be378a5e5f471a2bad45f6c741e2509833a0799d3bcf9ca888",
+          "graph": {
+            "edges": 127512,
+            "open": 95878,
+            "openLocal": 95860,
+            "openCross": 18,
+            "wet": 21428,
+            "steep": 10164,
+            "nativeCrossDenied": 42,
+            "nativeLocalDenied": 0,
+            "components": 2420,
+            "largestComponents": [
+              {
+                "id": 2,
+                "nodes": 32881,
+                "byOwner": {
+                  "world:east": 12071,
+                  "world:northeast": 13845,
+                  "world:north": 6965
+                }
+              },
+              {
+                "id": 255,
+                "nodes": 9738,
+                "byOwner": {
+                  "world:basin": 3318,
+                  "world:north": 6420
+                }
+              },
+              {
+                "id": 1,
+                "nodes": 4077,
+                "byOwner": {
+                  "world:basin": 4077
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 1618,
+                "byOwner": {
+                  "world:basin": 1618
+                }
+              },
+              {
+                "id": 234,
+                "nodes": 499,
+                "byOwner": {
+                  "world:east": 499
+                }
+              },
+              {
+                "id": 783,
+                "nodes": 222,
+                "byOwner": {
+                  "world:basin": 222
+                }
+              },
+              {
+                "id": 284,
+                "nodes": 205,
+                "byOwner": {
+                  "world:basin": 205
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 155,
+                "byOwner": {
+                  "world:east": 155
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 18,
+                "wet": 463,
+                "steep": 25,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.304687649279971,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 18
+          },
+          "summary": {
+            "sites": [
+              {
+                "site": 29973,
+                "owner": "world:basin",
+                "reachableNodes": 4077,
+                "sourceCounts": {
+                  "civic-seed-proxy": 183,
+                  "forage": 733,
+                  "browse": 612,
+                  "timber": 612
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29720,
+                    "address": "body:one:ecology:224:216",
+                    "owner": "world:basin",
+                    "world": [
+                      224,
+                      216
+                    ],
+                    "heightM": 18.861136,
+                    "waterDepthM": 0.02693958401698112,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:29973:source:29720:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.001286,
+                  "outwardPathM": 4.001286,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 29720,
+                    "address": "body:one:ecology:224:216",
+                    "owner": "world:basin",
+                    "world": [
+                      224,
+                      216
+                    ],
+                    "heightM": 18.861136,
+                    "waterDepthM": 0.02693958401698112,
+                    "ocean": false,
+                    "potentialUnits": 58,
+                    "accessibleUnits": 58
+                  },
+                  "routeId": "site:29973:source:29720:approach:29973",
+                  "walkM": 0,
+                  "accessM": 4.001286,
+                  "outwardPathM": 4.001286,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15853,
+                "owner": "world:east",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.023691269820762466,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 16106,
+                    "address": "body:one:ecology:416:0",
+                    "owner": "world:east",
+                    "world": [
+                      416,
+                      0
+                    ],
+                    "heightM": 27.871865,
+                    "waterDepthM": 0.023691269820762466,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15853:source:16106:approach:15853",
+                  "walkM": 0,
+                  "accessM": 4.000007,
+                  "outwardPathM": 4.000007,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 36990,
+                "owner": "world:north",
+                "reachableNodes": 9738,
+                "sourceCounts": {
+                  "civic-seed-proxy": 265,
+                  "forage": 1415,
+                  "browse": 1170,
+                  "timber": 1170
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 37243,
+                    "address": "body:one:ecology:-44:336",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      336
+                    ],
+                    "heightM": -1.349947,
+                    "waterDepthM": 0.0389120188836356,
+                    "ocean": false,
+                    "potentialUnits": 44,
+                    "accessibleUnits": 44
+                  },
+                  "routeId": "site:36990:source:37243:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000279,
+                  "outwardPathM": 4.000279,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 37243,
+                    "address": "body:one:ecology:-44:336",
+                    "owner": "world:north",
+                    "world": [
+                      -44,
+                      336
+                    ],
+                    "heightM": -1.349947,
+                    "waterDepthM": 0.0389120188836356,
+                    "ocean": false,
+                    "potentialUnits": 44,
+                    "accessibleUnits": 44
+                  },
+                  "routeId": "site:36990:source:37243:approach:36990",
+                  "walkM": 0,
+                  "accessM": 4.000279,
+                  "outwardPathM": 4.000279,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 43241,
+                "owner": "world:northeast",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.0241397209858141,
+                    "ocean": false,
+                    "potentialUnits": 95,
+                    "accessibleUnits": 95
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 43494,
+                    "address": "body:one:ecology:672:432",
+                    "owner": "world:northeast",
+                    "world": [
+                      672,
+                      432
+                    ],
+                    "heightM": 41.94226,
+                    "waterDepthM": 0.0241397209858141,
+                    "ocean": false,
+                    "potentialUnits": 95,
+                    "accessibleUnits": 95
+                  },
+                  "routeId": "site:43241:source:43494:approach:43241",
+                  "walkM": 0,
+                  "accessM": 4.000234,
+                  "outwardPathM": 4.000234,
+                  "crossings": 0
+                }
+              },
+              {
+                "site": 15169,
+                "owner": "world:east",
+                "reachableNodes": 32881,
+                "sourceCounts": {
+                  "civic-seed-proxy": 966,
+                  "forage": 5304,
+                  "browse": 4282,
+                  "timber": 4282
+                },
+                "civicSeed": {
+                  "category": "nearest positive source any owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 15422,
+                    "address": "body:one:ecology:716:-12",
+                    "owner": "world:east",
+                    "world": [
+                      716,
+                      -12
+                    ],
+                    "heightM": 44.316514,
+                    "waterDepthM": 0.025445180225383265,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15169:source:15422:approach:15169",
+                  "walkM": 0,
+                  "accessM": 4.000606,
+                  "outwardPathM": 4.000606,
+                  "crossings": 0
+                },
+                "nearestLocalCivicSeed": {
+                  "category": "nearest positive source same owner",
+                  "kind": "civic-seed-proxy",
+                  "status": "reachable-snapshot",
+                  "source": {
+                    "index": 15422,
+                    "address": "body:one:ecology:716:-12",
+                    "owner": "world:east",
+                    "world": [
+                      716,
+                      -12
+                    ],
+                    "heightM": 44.316514,
+                    "waterDepthM": 0.025445180225383265,
+                    "ocean": false,
+                    "potentialUnits": 134,
+                    "accessibleUnits": 134
+                  },
+                  "routeId": "site:15169:source:15422:approach:15169",
+                  "walkM": 0,
+                  "accessM": 4.000606,
+                  "outwardPathM": 4.000606,
+                  "crossings": 0
+                }
+              }
+            ],
+            "reachable": 71,
+            "unreachable": 49,
+            "absent": 0,
+            "paths": 31,
+            "distinctCrossingRoutes": 10,
+            "edgeChecks": 2009
+          },
+          "checkpointStateExact": null
+        }
+      ],
+      "overlap": [
+        {
+          "index": 29973,
+          "owner": "world:basin",
+          "fromComponent": 4251,
+          "toComponent": 4077,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 29974,
+              "address": "body:one:ecology:228:220",
+              "owner": "world:basin",
+              "world": [
+                228,
+                220
+              ],
+              "heightM": 18.680615,
+              "waterDepthM": 0.012633230684536086,
+              "ocean": false,
+              "potentialUnits": 59,
+              "accessibleUnits": 59
+            },
+            "routeId": "site:29973:source:29974:approach:29973",
+            "walkM": 0,
+            "accessM": 4.000782,
+            "outwardPathM": 4.000782,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 29720,
+              "address": "body:one:ecology:224:216",
+              "owner": "world:basin",
+              "world": [
+                224,
+                216
+              ],
+              "heightM": 18.861136,
+              "waterDepthM": 0.02693958401698112,
+              "ocean": false,
+              "potentialUnits": 58,
+              "accessibleUnits": 58
+            },
+            "routeId": "site:29973:source:29720:approach:29973",
+            "walkM": 0,
+            "accessM": 4.001286,
+            "outwardPathM": 4.001286,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 15853,
+          "owner": "world:east",
+          "fromComponent": 33888,
+          "toComponent": 32881,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 16106,
+              "address": "body:one:ecology:416:0",
+              "owner": "world:east",
+              "world": [
+                416,
+                0
+              ],
+              "heightM": 27.871865,
+              "waterDepthM": 0.009895067763401256,
+              "ocean": false,
+              "potentialUnits": 235,
+              "accessibleUnits": 235
+            },
+            "routeId": "site:15853:source:16106:approach:15853",
+            "walkM": 0,
+            "accessM": 4.000007,
+            "outwardPathM": 4.000007,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 16106,
+              "address": "body:one:ecology:416:0",
+              "owner": "world:east",
+              "world": [
+                416,
+                0
+              ],
+              "heightM": 27.871865,
+              "waterDepthM": 0.023691269820762466,
+              "ocean": false,
+              "potentialUnits": 134,
+              "accessibleUnits": 134
+            },
+            "routeId": "site:15853:source:16106:approach:15853",
+            "walkM": 0,
+            "accessM": 4.000007,
+            "outwardPathM": 4.000007,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 36990,
+          "owner": "world:north",
+          "fromComponent": 11749,
+          "toComponent": 9738,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 36737,
+              "address": "body:one:ecology:-44:328",
+              "owner": "world:north",
+              "world": [
+                -44,
+                328
+              ],
+              "heightM": -1.41863,
+              "waterDepthM": 0.01442618859126666,
+              "ocean": false,
+              "potentialUnits": 50,
+              "accessibleUnits": 50
+            },
+            "routeId": "site:36990:source:36737:approach:36990",
+            "walkM": 0,
+            "accessM": 4.000057,
+            "outwardPathM": 4.000057,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 37243,
+              "address": "body:one:ecology:-44:336",
+              "owner": "world:north",
+              "world": [
+                -44,
+                336
+              ],
+              "heightM": -1.349947,
+              "waterDepthM": 0.0389120188836356,
+              "ocean": false,
+              "potentialUnits": 44,
+              "accessibleUnits": 44
+            },
+            "routeId": "site:36990:source:37243:approach:36990",
+            "walkM": 0,
+            "accessM": 4.000279,
+            "outwardPathM": 4.000279,
+            "crossings": 0
+          }
+        },
+        {
+          "index": 43241,
+          "owner": "world:northeast",
+          "fromComponent": 33888,
+          "toComponent": 32881,
+          "nearestCivicFrom": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 43494,
+              "address": "body:one:ecology:672:432",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                432
+              ],
+              "heightM": 41.94226,
+              "waterDepthM": 0.010043399520657394,
+              "ocean": false,
+              "potentialUnits": 185,
+              "accessibleUnits": 185
+            },
+            "routeId": "site:43241:source:43494:approach:43241",
+            "walkM": 0,
+            "accessM": 4.000234,
+            "outwardPathM": 4.000234,
+            "crossings": 0
+          },
+          "nearestCivicTo": {
+            "category": "nearest positive source any owner",
+            "kind": "civic-seed-proxy",
+            "status": "reachable-snapshot",
+            "source": {
+              "index": 43494,
+              "address": "body:one:ecology:672:432",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                432
+              ],
+              "heightM": 41.94226,
+              "waterDepthM": 0.0241397209858141,
+              "ocean": false,
+              "potentialUnits": 95,
+              "accessibleUnits": 95
+            },
+            "routeId": "site:43241:source:43494:approach:43241",
+            "walkM": 0,
+            "accessM": 4.000234,
+            "outwardPathM": 4.000234,
+            "crossings": 0
+          }
+        }
+      ],
+      "raw": "evidence/BIO05B-native-carcass-funded-open-off.json",
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-site-resupply.html?pair=basin-north&at=10476000&v=c7366424920e45bf1a1d6a7cf1f723860d6e79fd&experiment=carcass-funded-open&care=off"
+    }
+  ],
+  "qualification": "Read-only exact native site/source/route feasibility under current snapshot, not movement, lease, constructed road, building, clean water supply or delivered resource."
+}

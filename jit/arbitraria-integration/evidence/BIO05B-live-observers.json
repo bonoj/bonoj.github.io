@@ -1,0 +1,853 @@
+[
+  {
+    "job": 164629660420,
+    "bytes": {
+      "commit": "c7366424920e45bf1a1d6a7cf1f723860d6e79fd",
+      "files": 142,
+      "attempt": 2
+    },
+    "receipt": {
+      "mode": "open",
+      "experiment": "carcass-shared-open",
+      "bootMs": 11545,
+      "fast": {
+        "at": 10476000,
+        "from": 0,
+        "elapsedMs": 3805.0999999999985,
+        "globalSHA": "554936413c16dd3bb45648c82f72d1d2b5e7b215659848b82798e17a41f29952"
+      },
+      "observations": [
+        {
+          "label": "anchor",
+          "at": 10476000,
+          "packetSHA": "8f8ca7c336b624f92666c873022d0b3942a9679b2124d432134cd0c2d4843ee4",
+          "graph": {
+            "edges": 127512,
+            "open": 99061,
+            "openLocal": 99042,
+            "openCross": 19,
+            "wet": 17981,
+            "steep": 10407,
+            "nativeCrossDenied": 63,
+            "nativeLocalDenied": 0,
+            "components": 2440,
+            "largestComponents": [
+              {
+                "id": 3,
+                "nodes": 33888,
+                "byOwner": {
+                  "world:east": 12433,
+                  "world:northeast": 14288,
+                  "world:north": 7167
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 11749,
+                "byOwner": {
+                  "world:basin": 5170,
+                  "world:north": 6579
+                }
+              },
+              {
+                "id": 2,
+                "nodes": 4251,
+                "byOwner": {
+                  "world:basin": 4251
+                }
+              },
+              {
+                "id": 218,
+                "nodes": 531,
+                "byOwner": {
+                  "world:east": 531
+                }
+              },
+              {
+                "id": 782,
+                "nodes": 226,
+                "byOwner": {
+                  "world:basin": 226
+                }
+              },
+              {
+                "id": 283,
+                "nodes": 207,
+                "byOwner": {
+                  "world:basin": 207
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 164,
+                "byOwner": {
+                  "world:east": 164
+                }
+              },
+              {
+                "id": 698,
+                "nodes": 138,
+                "byOwner": {
+                  "world:basin": 138
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 19,
+                "wet": 455,
+                "steep": 32,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.091551364079546,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 19
+          },
+          "route": {
+            "id": "site:15853:source:42988:approach:42735",
+            "at": 10476000,
+            "site": 15853,
+            "source": 42988,
+            "workface": 42735,
+            "vertices": 205,
+            "crossings": 1,
+            "walkM": 808.936852,
+            "accessM": 4.00108,
+            "diagnostic": true,
+            "castsShadow": false
+          },
+          "visual": {
+            "visible": true,
+            "at": 10476000,
+            "lines": [
+              {
+                "count": 203,
+                "first": [
+                  416,
+                  28.37942123413086,
+                  -4
+                ],
+                "last": [
+                  672,
+                  42.23753356933594,
+                  420
+                ],
+                "castShadow": false,
+                "receiveShadow": false,
+                "isLine": true,
+                "fog": false
+              },
+              {
+                "count": 2,
+                "first": [
+                  672,
+                  42.23753356933594,
+                  420
+                ],
+                "last": [
+                  672,
+                  42.33047866821289,
+                  424
+                ],
+                "castShadow": false,
+                "receiveShadow": false,
+                "isLine": true,
+                "fog": false
+              }
+            ]
+          },
+          "unreachableSource": 25914
+        }
+      ],
+      "layout": {
+        "w": 393,
+        "h": 700,
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 393,
+          "h": 700,
+          "bottom": 700
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 393,
+          "h": 700,
+          "bottom": 700
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "w": 393,
+          "h": 42,
+          "bottom": 42
+        },
+        "dock": {
+          "x": 0,
+          "y": 651,
+          "w": 393,
+          "h": 49,
+          "bottom": 700
+        },
+        "menu": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "bottom": 0
+        },
+        "closed": true,
+        "receiptClosed": true,
+        "expanded": "false",
+        "usable": 0.87,
+        "overflow": false
+      },
+      "noReload": true,
+      "observed": [
+        "jit/arbitraria-integration/living-site-resupply.html",
+        "jit/arbitraria-integration/world-first-hud-v1.css",
+        "jit/arbitraria-integration/world-first-hud-v1.mjs",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-entry-v1.mjs",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-main-v1.mjs",
+        "jit/arbitraria-integration/temporal-host-v52-civic-resupply.mjs",
+        "jit/arbitraria-integration/capsule/civilization/regional-ecological-census-v1.mjs",
+        "jit/arbitraria-integration/time-kernel-v4.mjs",
+        "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+        "jit/arbitraria-integration/capsule/environment/community-resources-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+        "jit/arbitraria-integration/crop-projection-v5.mjs",
+        "jit/arbitraria-integration/physical-tilth-v2.mjs",
+        "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+        "jit/arbitraria-integration/cultivation-field-v1.mjs",
+        "jit/arbitraria-land/strand-local-surface-v2.mjs",
+        "jit/arbitraria-integration/temporal-data.mjs",
+        "jit/arbitraria-integration/settlement-camera.mjs",
+        "jit/arbitraria-visual/stratum-pack.mjs",
+        "jit/arbitraria-visual/visual-materials.mjs",
+        "jit/arbitraria-visual/visual-shadow-topology.mjs",
+        "jit/arbitraria-visual/visual-spatial.mjs",
+        "jit/arbitraria-visual/visual-profile.mjs",
+        "jit/arbitraria-visual/visual-ink.mjs",
+        "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+        "jit/arbitraria-integration/solar-volume-viewport-v1.mjs",
+        "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+        "jit/arbitraria-visual/visual-ambient.mjs",
+        "jit/arbitraria-visual/visual-emitters.mjs",
+        "jit/arbitraria-visual/visual-cohort.mjs",
+        "jit/arbitraria-visual/visual-roles.mjs",
+        "jit/arbitraria-visual/visual-lighting.mjs",
+        "jit/arbitraria-visual/visual-atmosphere.mjs",
+        "jit/arbitraria-visual/visual-vegetation.mjs",
+        "jit/arbitraria-visual/visual-contact.mjs",
+        "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+        "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+        "jit/arbitraria-integration/situated-animal-projection-v1.mjs",
+        "jit/arbitraria-integration/situated-civic-projection-v1.mjs",
+        "jit/arbitraria-integration/carcass-projection-v1.mjs",
+        "jit/arbitraria-integration/present-community-projection-v1.mjs",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-loader-v1.mjs",
+        "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+        "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+        "jit/arbitraria-integration/capsule/metabolism/mill.mjs",
+        "jit/arbitraria-integration/cultivation-work-v1.mjs",
+        "jit/arbitraria-integration/soil-work-v1.mjs",
+        "jit/arbitraria-land/strand-dirty.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+        "jit/arbitraria-integration/local-sun-refinement-v1.mjs",
+        "jit/arbitraria-integration/viewport-receiver-v1.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-ambient.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-emitters.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-cohort.mjs",
+        "jit/arbitraria-integration/temporal-actor-v6.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+        "jit/arbitraria-integration/situated-civic-motion-v1.mjs",
+        "jit/arbitraria-integration/meso-surface-v1.mjs",
+        "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+        "jit/arbitraria-integration/terrain-lod-v1.mjs",
+        "jit/arbitraria-integration/situated-wild-motion-v1.mjs",
+        "jit/arbitraria-integration/trophic-placement-v1.mjs",
+        "jit/arbitraria-integration/situated-animal-pose-v1.mjs",
+        "jit/arbitraria-integration/present-community-sampling-v1.mjs",
+        "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+        "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+        "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+        "jit/arbitraria-integration/farm-tools-v1.mjs",
+        "jit/arbitraria-visual/portable/v2/host-actor.mjs",
+        "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+        "jit/arbitraria-integration/capsule/metabolism/custody.mjs",
+        "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+        "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+        "jit/arbitraria-integration/capsule/architecture/route-blocker.mjs",
+        "jit/arbitraria-integration/capsule/architecture/occupation.mjs",
+        "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+        "jit/arbitraria-integration/capsule/environment/landscape.mjs",
+        "jit/arbitraria-integration/capsule/environment/geology.mjs",
+        "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+        "jit/arbitraria-integration/capsule/substrate/world.mjs",
+        "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+        "jit/arbitraria-integration/l01-anchor.json",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-worker-v1.mjs",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-owner-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/site-resupply-feasibility-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/civic-ecological-pressure-v1.mjs",
+        "jit/arbitraria-integration/present-geography-registry-v1.mjs",
+        "jit/arbitraria-integration/present-source-transport-v1.mjs",
+        "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/regional-habitat-seam-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+        "jit/arbitraria-integration/present-affordance-v1.mjs",
+        "jit/arbitraria-integration/situated-wild-motion-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/wildlife-managed-care-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/trophic-civic-encounter-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/canonical-portal-intent-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/native-civic-care-v1.mjs",
+        "jit/arbitraria-integration/situated-civic-motion-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/canonical-route-field-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/landscape-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/community-custody-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/present-world-owner-v3.mjs",
+        "jit/arbitraria-integration/regional-address-audit-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+        "jit/arbitraria-integration/field-soil-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/habitat-search-canonical-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/wildlife-civic-encounter-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/habitat-search-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/native-management-registry-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+        "jit/arbitraria-integration/capsule/environment/hydrology-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+        "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+        "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+        "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+        "jit/arbitraria-integration/capsule/environment/landscape-site.mjs",
+        "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+        "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+        "jit/arbitraria-integration/kernel/identity.mjs",
+        "jit/arbitraria-integration/native-checkpoint-index-v1.json",
+        "jit/arbitraria-integration/native-checkpoints-v1/carcass-shared-open-145.json.gz",
+        "jit/arbitraria-integration/PRESENT-GEOGRAPHY.json",
+        "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+        "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+        "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+        "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+        "jit/arbitraria-integration/bio04b-comparison-v1.json",
+        "jit/arbitraria-integration/bio04c1a-comparison-v1.json",
+        "jit/arbitraria-integration/bio04c1b-comparison-v1.json",
+        "jit/arbitraria-integration/bio04c1c-comparison-v1.json"
+      ]
+    }
+  },
+  {
+    "job": 164629660841,
+    "bytes": {
+      "commit": "c7366424920e45bf1a1d6a7cf1f723860d6e79fd",
+      "files": 142,
+      "attempt": 2
+    },
+    "receipt": {
+      "mode": "open",
+      "experiment": "carcass-funded-open",
+      "bootMs": 9030,
+      "fast": {
+        "at": 10476000,
+        "from": 0,
+        "elapsedMs": 3125,
+        "globalSHA": "7a5237e4baa2f054ce4555daaa55eb3d94355932d9079c1405f735df448fc45b"
+      },
+      "observations": [
+        {
+          "label": "anchor",
+          "at": 10476000,
+          "packetSHA": "62dc6ca4f8834a76025977a8f82ba8025c7d40e7664a10f3ce831007e38cc3f1",
+          "graph": {
+            "edges": 127512,
+            "open": 99061,
+            "openLocal": 99042,
+            "openCross": 19,
+            "wet": 17981,
+            "steep": 10407,
+            "nativeCrossDenied": 63,
+            "nativeLocalDenied": 0,
+            "components": 2440,
+            "largestComponents": [
+              {
+                "id": 3,
+                "nodes": 33888,
+                "byOwner": {
+                  "world:east": 12433,
+                  "world:northeast": 14288,
+                  "world:north": 7167
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 11749,
+                "byOwner": {
+                  "world:basin": 5170,
+                  "world:north": 6579
+                }
+              },
+              {
+                "id": 2,
+                "nodes": 4251,
+                "byOwner": {
+                  "world:basin": 4251
+                }
+              },
+              {
+                "id": 218,
+                "nodes": 531,
+                "byOwner": {
+                  "world:east": 531
+                }
+              },
+              {
+                "id": 782,
+                "nodes": 226,
+                "byOwner": {
+                  "world:basin": 226
+                }
+              },
+              {
+                "id": 283,
+                "nodes": 207,
+                "byOwner": {
+                  "world:basin": 207
+                }
+              },
+              {
+                "id": 97,
+                "nodes": 164,
+                "byOwner": {
+                  "world:east": 164
+                }
+              },
+              {
+                "id": 698,
+                "nodes": 138,
+                "byOwner": {
+                  "world:basin": 138
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 19,
+                "wet": 455,
+                "steep": 32,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.091551364079546,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 19
+          },
+          "route": {
+            "id": "site:15853:source:42988:approach:42735",
+            "at": 10476000,
+            "site": 15853,
+            "source": 42988,
+            "workface": 42735,
+            "vertices": 205,
+            "crossings": 1,
+            "walkM": 808.936852,
+            "accessM": 4.00108,
+            "diagnostic": true,
+            "castsShadow": false
+          },
+          "visual": {
+            "visible": true,
+            "at": 10476000,
+            "lines": [
+              {
+                "count": 203,
+                "first": [
+                  416,
+                  28.37942123413086,
+                  -4
+                ],
+                "last": [
+                  672,
+                  42.23753356933594,
+                  420
+                ],
+                "castShadow": false,
+                "receiveShadow": false,
+                "isLine": true,
+                "fog": false
+              },
+              {
+                "count": 2,
+                "first": [
+                  672,
+                  42.23753356933594,
+                  420
+                ],
+                "last": [
+                  672,
+                  42.33047866821289,
+                  424
+                ],
+                "castShadow": false,
+                "receiveShadow": false,
+                "isLine": true,
+                "fog": false
+              }
+            ]
+          },
+          "unreachableSource": 25914
+        },
+        {
+          "label": "first-failure-work",
+          "at": 10914190,
+          "packetSHA": "1134996be53f5d5bdc780cf53ec55a18854dc762867dbaee04a7bf2f2bd0140f",
+          "graph": {
+            "edges": 127512,
+            "open": 97104,
+            "openLocal": 97086,
+            "openCross": 18,
+            "wet": 20108,
+            "steep": 10254,
+            "nativeCrossDenied": 46,
+            "nativeLocalDenied": 0,
+            "components": 2439,
+            "largestComponents": [
+              {
+                "id": 3,
+                "nodes": 33273,
+                "byOwner": {
+                  "world:east": 12226,
+                  "world:northeast": 14045,
+                  "world:north": 7002
+                }
+              },
+              {
+                "id": 237,
+                "nodes": 9867,
+                "byOwner": {
+                  "world:basin": 3376,
+                  "world:north": 6491
+                }
+              },
+              {
+                "id": 2,
+                "nodes": 4141,
+                "byOwner": {
+                  "world:basin": 4141
+                }
+              },
+              {
+                "id": 0,
+                "nodes": 1643,
+                "byOwner": {
+                  "world:basin": 1643
+                }
+              },
+              {
+                "id": 219,
+                "nodes": 515,
+                "byOwner": {
+                  "world:east": 515
+                }
+              },
+              {
+                "id": 786,
+                "nodes": 220,
+                "byOwner": {
+                  "world:basin": 220
+                }
+              },
+              {
+                "id": 286,
+                "nodes": 204,
+                "byOwner": {
+                  "world:basin": 204
+                }
+              },
+              {
+                "id": 98,
+                "nodes": 161,
+                "byOwner": {
+                  "world:east": 161
+                }
+              }
+            ],
+            "nativeSeams": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 18,
+                "wet": 476,
+                "steep": 12,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 2.0979355410885745,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "qualifiedCrossEdges": 18
+          },
+          "route": {
+            "id": "site:15853:source:42988:approach:42735",
+            "at": 10914190,
+            "site": 15853,
+            "source": 42988,
+            "workface": 42735,
+            "vertices": 205,
+            "crossings": 1,
+            "walkM": 808.936852,
+            "accessM": 4.00108,
+            "diagnostic": true,
+            "castsShadow": false
+          },
+          "visual": {
+            "visible": true,
+            "at": 10914190,
+            "lines": [
+              {
+                "count": 203,
+                "first": [
+                  416,
+                  28.37942123413086,
+                  -4
+                ],
+                "last": [
+                  672,
+                  42.23753356933594,
+                  420
+                ],
+                "castShadow": false,
+                "receiveShadow": false,
+                "isLine": true,
+                "fog": false
+              },
+              {
+                "count": 2,
+                "first": [
+                  672,
+                  42.23753356933594,
+                  420
+                ],
+                "last": [
+                  672,
+                  42.33047866821289,
+                  424
+                ],
+                "castShadow": false,
+                "receiveShadow": false,
+                "isLine": true,
+                "fog": false
+              }
+            ]
+          },
+          "unreachableSource": 6139
+        }
+      ],
+      "layout": {
+        "w": 393,
+        "h": 700,
+        "scene": {
+          "x": 0,
+          "y": 0,
+          "w": 393,
+          "h": 700,
+          "bottom": 700
+        },
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 393,
+          "h": 700,
+          "bottom": 700
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "w": 393,
+          "h": 42,
+          "bottom": 42
+        },
+        "dock": {
+          "x": 0,
+          "y": 651,
+          "w": 393,
+          "h": 49,
+          "bottom": 700
+        },
+        "menu": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "bottom": 0
+        },
+        "closed": true,
+        "receiptClosed": true,
+        "expanded": "false",
+        "usable": 0.87,
+        "overflow": false
+      },
+      "noReload": true,
+      "observed": [
+        "jit/arbitraria-integration/living-site-resupply.html",
+        "jit/arbitraria-integration/world-first-hud-v1.css",
+        "jit/arbitraria-integration/world-first-hud-v1.mjs",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-entry-v1.mjs",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-main-v1.mjs",
+        "jit/arbitraria-integration/temporal-host-v52-civic-resupply.mjs",
+        "jit/arbitraria-integration/capsule/civilization/regional-ecological-census-v1.mjs",
+        "jit/arbitraria-integration/time-kernel-v4.mjs",
+        "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+        "jit/arbitraria-integration/capsule/environment/community-resources-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+        "jit/arbitraria-integration/crop-projection-v5.mjs",
+        "jit/arbitraria-integration/physical-tilth-v2.mjs",
+        "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+        "jit/arbitraria-integration/cultivation-field-v1.mjs",
+        "jit/arbitraria-land/strand-local-surface-v2.mjs",
+        "jit/arbitraria-integration/temporal-data.mjs",
+        "jit/arbitraria-integration/settlement-camera.mjs",
+        "jit/arbitraria-visual/stratum-pack.mjs",
+        "jit/arbitraria-visual/visual-materials.mjs",
+        "jit/arbitraria-visual/visual-shadow-topology.mjs",
+        "jit/arbitraria-visual/visual-spatial.mjs",
+        "jit/arbitraria-visual/visual-profile.mjs",
+        "jit/arbitraria-visual/visual-ink.mjs",
+        "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+        "jit/arbitraria-integration/solar-volume-viewport-v1.mjs",
+        "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+        "jit/arbitraria-visual/visual-ambient.mjs",
+        "jit/arbitraria-visual/visual-emitters.mjs",
+        "jit/arbitraria-visual/visual-cohort.mjs",
+        "jit/arbitraria-visual/visual-roles.mjs",
+        "jit/arbitraria-visual/visual-lighting.mjs",
+        "jit/arbitraria-visual/visual-atmosphere.mjs",
+        "jit/arbitraria-visual/visual-vegetation.mjs",
+        "jit/arbitraria-visual/visual-contact.mjs",
+        "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+        "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+        "jit/arbitraria-integration/situated-animal-projection-v1.mjs",
+        "jit/arbitraria-integration/situated-civic-projection-v1.mjs",
+        "jit/arbitraria-integration/carcass-projection-v1.mjs",
+        "jit/arbitraria-integration/present-community-projection-v1.mjs",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-loader-v1.mjs",
+        "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+        "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+        "jit/arbitraria-integration/capsule/metabolism/mill.mjs",
+        "jit/arbitraria-integration/cultivation-work-v1.mjs",
+        "jit/arbitraria-land/strand-dirty.mjs",
+        "jit/arbitraria-integration/local-sun-refinement-v1.mjs",
+        "jit/arbitraria-integration/viewport-receiver-v1.mjs",
+        "jit/arbitraria-integration/soil-work-v1.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-ambient.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-cohort.mjs",
+        "jit/arbitraria-integration/present-community-sampling-v1.mjs",
+        "jit/arbitraria-integration/meso-surface-v1.mjs",
+        "jit/arbitraria-integration/situated-wild-motion-v1.mjs",
+        "jit/arbitraria-integration/trophic-placement-v1.mjs",
+        "jit/arbitraria-integration/situated-animal-pose-v1.mjs",
+        "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+        "jit/arbitraria-integration/terrain-lod-v1.mjs",
+        "jit/arbitraria-integration/temporal-actor-v6.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+        "jit/arbitraria-integration/situated-civic-motion-v1.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-emitters.mjs",
+        "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+        "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+        "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+        "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+        "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+        "jit/arbitraria-integration/farm-tools-v1.mjs",
+        "jit/arbitraria-visual/portable/v2/host-actor.mjs",
+        "jit/arbitraria-integration/capsule/metabolism/custody.mjs",
+        "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+        "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+        "jit/arbitraria-integration/capsule/architecture/route-blocker.mjs",
+        "jit/arbitraria-integration/capsule/architecture/occupation.mjs",
+        "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+        "jit/arbitraria-integration/capsule/environment/landscape.mjs",
+        "jit/arbitraria-integration/capsule/environment/geology.mjs",
+        "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+        "jit/arbitraria-integration/capsule/substrate/world.mjs",
+        "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+        "jit/arbitraria-integration/l01-anchor.json",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-worker-v1.mjs",
+        "jit/arbitraria-integration/present-canonical-civic-resupply-owner-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/site-resupply-feasibility-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/civic-ecological-pressure-v1.mjs",
+        "jit/arbitraria-integration/present-geography-registry-v1.mjs",
+        "jit/arbitraria-integration/present-source-transport-v1.mjs",
+        "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/regional-habitat-seam-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+        "jit/arbitraria-integration/present-affordance-v1.mjs",
+        "jit/arbitraria-integration/situated-wild-motion-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/wildlife-managed-care-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/trophic-civic-encounter-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/canonical-portal-intent-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/native-civic-care-v1.mjs",
+        "jit/arbitraria-integration/situated-civic-motion-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/canonical-route-field-v1.mjs",
+        "jit/arbitraria-integration/present-world-owner-v3.mjs",
+        "jit/arbitraria-integration/capsule/environment/landscape-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/community-custody-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/regional-address-audit-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/habitat-search-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/habitat-search-canonical-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/native-management-registry-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/wildlife-civic-encounter-v1.mjs",
+        "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+        "jit/arbitraria-integration/field-soil-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+        "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+        "jit/arbitraria-integration/capsule/environment/hydrology-checkpoint-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/landscape-site.mjs",
+        "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+        "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+        "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+        "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+        "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+        "jit/arbitraria-integration/kernel/identity.mjs",
+        "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+        "jit/arbitraria-integration/native-checkpoint-index-v1.json",
+        "jit/arbitraria-integration/native-checkpoints-v1/carcass-funded-open-145.json.gz",
+        "jit/arbitraria-integration/PRESENT-GEOGRAPHY.json",
+        "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+        "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+        "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+        "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+        "jit/arbitraria-integration/bio04b-comparison-v1.json",
+        "jit/arbitraria-integration/bio04c1a-comparison-v1.json",
+        "jit/arbitraria-integration/bio04c1b-comparison-v1.json",
+        "jit/arbitraria-integration/bio04c1c-comparison-v1.json"
+      ]
+    }
+  }
+]

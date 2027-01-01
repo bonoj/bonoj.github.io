@@ -8,15 +8,17 @@
 
 [Managed animals and fisheries](HERDING.md) — BIO04C1A–C qualified ([relation](MANAGED-ANIMAL-CONTRACT.md), [care](MANAGED-CARE-CONTRACT.md), [civic pressure](CIVIC-PRESSURE-CONTRACT.md)). BIO04C2 parked pending HYD03+ and native aquatic life.
 
-[Regional ecological handoff](ECOLOGICAL-HANDOFF.md) — [BIO05A regional census qualified](REGIONAL-ECOLOGICAL-CENSUS-CONTRACT.md), BIO05B actual candidate site/resupply selected, then CIV01.
+[Regional ecological handoff](ECOLOGICAL-HANDOFF.md) — [BIO05A census](REGIONAL-ECOLOGICAL-CENSUS-CONTRACT.md) and [BIO05B native site/resupply](SITE-RESUPPLY-CONTRACT.md) qualified.
+
+[Native civic emergence](CIVIC-EMERGENCE.md) · [Civic frontier](CIVIC-FRONTIER.json) — CIV01A selected, actual unmet need and place intent before paid survey/founding/fabric.
 
 [Observation checkpoints and reusable causal anchors](OBSERVATION-CHECKPOINT.md): use an exact accepted prefix for affected-scope tests rather than replaying deep history for each build.
 
 | Read this | When |
 |---|---|
 | [Active frontier](FRONTIER.json) | Exact next authorized increment, source, status and latest receipt. One arrow advances one substantial increment. |
-| [Deep geological time](DEEP-TIME.md) | **DT001–DT005C qualified and parked**; immutable geological present admission and native regions. BIO03A–B and BIO03C1 qualified; BIO03C2 is selected. |
-| [Wild ecology](BIOLOGY.md) · [BIO cursor](BIOLOGY-FRONTIER.json) · [wild registry](WILD-ECOLOGY-REGISTRY.json) | **BIO02C selected: continuous situated wildlife.** BIO01A–D, BIO02A herbivores, BIO02B native carcasses and trophic custody qualified. |
+| [Deep geological time](DEEP-TIME.md) | **DT001–DT005C qualified and parked**; immutable geological present admission and native regions. |
+| [Wild ecology](BIOLOGY.md) · [BIO cursor](BIOLOGY-FRONTIER.json) · [wild registry](WILD-ECOLOGY-REGISTRY.json) | **BIO01–05B land ecology qualified and parked**; BIO04C2 aquatic conditional. CIV01A selected in civic frontier. |
 | [Hydrology and water presentation](HYDROLOGY.md) · [Hydrology lane frontier](HYDROLOGY-FRONTIER.json) | **HYD03 independently ready.** Actual water continuity, runoff, connected bodies, volume-constrained free surface, then local flows and visual hydrology. |
 | [Physical accounting](PHYSICAL-ACCOUNTING.md) · [PA lane frontier](PHYSICAL-ACCOUNTING-FRONTIER.json) | Finite material/phase/energy and conservative atmospheric exchange across micro, meso, macro, synoptic, global scales. PA01 ready independently. |
 | [Visual meteorology](METEOROLOGY.md) · [VM lane frontier](METEOROLOGY-FRONTIER.json) | Same atmospheric state made legible at all five scales; world-anchored fog, clouds, rain, snow, material response and integrated optical depth. VM01 ready independently. |

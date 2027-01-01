@@ -1,5 +1,7 @@
 # IV001–IV006 — From separate qualified systems to an inhabited Arbitraria
 
+> [Current native civic emergence](CIVIC-EMERGENCE.md) uses this warm-world program as qualified donor machinery; do not transplant its population or create a second authority.
+>
 > [Master world roadmap](ROADMAP.md) · [Active deep-time program](DEEP-TIME.md) · [Current frontier](FRONTIER.json). This settlement program remains a retained functional track after AGR01–06; geographic world advancement is currently selected. Do not restart IV001 or silently change active scope.
 
 Selected by the human, 2026-12-30 (Eastern). **The laboratory is not yet the vertical slice. The system must determine a need, choose and if necessary prepare a site, and construct any supported building through one shared pipeline.** A press is one consumer, not the organizing principle. Independent pack qualification remains evidence, not the ultimate outcome. LND08 packaging is deferred until this integration has proven the proper interfaces. The public execution branch is execution/arbitraria-integration, docs/source under jit/arbitraria-integration/; release only a deliberately scoped witness and its authorized already-public source closure. No private Actions/writes or canonical adoption. Read [donors](DONORS.json) and actual prior code.

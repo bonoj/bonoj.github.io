@@ -2,7 +2,7 @@
 
 Presentation requirement: reuse [World-first UI contract](WORLD-FIRST-HUD.md). The world canvas always owns the viewport; future controls live in overlays, never in accumulating footer rows.
 
-Current selected biological frontier: BIO05B, read [ECOLOGICAL-HANDOFF.md](ECOLOGICAL-HANDOFF.md), [REGIONAL-ECOLOGICAL-CENSUS-CONTRACT.md](REGIONAL-ECOLOGICAL-CENSUS-CONTRACT.md), [CIVIC-PRESSURE-CONTRACT.md](CIVIC-PRESSURE-CONTRACT.md), [HERDING.md](HERDING.md), [MANAGED-CARE-CONTRACT.md](MANAGED-CARE-CONTRACT.md), and [OBS01](OBSERVATION-CHECKPOINT.md). Preserve the accepted prefix and actual prior witness; do not regenerate deep history for unaffected tests.
+Current selected civic frontier: CIV01A, read [CIVIC-EMERGENCE.md](CIVIC-EMERGENCE.md), [CIVIC-FRONTIER.json](CIVIC-FRONTIER.json), [SITE-RESUPPLY-CONTRACT.md](SITE-RESUPPLY-CONTRACT.md), [CIVIC-PRESSURE-CONTRACT.md](CIVIC-PRESSURE-CONTRACT.md) and [OBS01](OBSERVATION-CHECKPOINT.md). Actual native need and place intent next; land ecology qualified, no fake settlement. Preserve the accepted prefix, warm donors and independent tracks.
 
 For the active wild-ecology lane, [OBS01](OBSERVATION-CHECKPOINT.md) is qualified: restore the exact accepted day-145 source via its native helper if compatible; read the actual preflight evidence before developing. Keep the full history receipt for changed prefixes. 
 
