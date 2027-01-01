@@ -157,7 +157,7 @@ These programs cross all prior layers; do not wait until the whole world is "fin
 
 ## Current selection and future pivots
 
-**Selected next:** [DT002B](DEEP-TIME.md) — [DT002A](evidence/DT002A-geological-provenance.json) qualified dated plate provenance, exact replays and stationary controls without changing legacy geometry; now distinguish convergence, divergence and transform as actual geographic operators. Continue DT002–05 as detailed in that plan, not a wholesale restart of the old track. First goal is richer causal geography in regions that the world engine can inhabit, not calibrated planetary physics.
+**Selected next:** [DT003A](DEEP-TIME.md) — [DT002A](evidence/DT002A-geological-provenance.json) qualified dated provenance, [DT002B](evidence/DT002B-distinct-tectonics.json) qualifies actual distinct uplift, rift and lateral slip through the [integrated region view](https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?v=26e3ab2e1d3cf2071e505b309f0d34d37898bb20); now extend the same geological history with bounded natural crater formation and explicit modeled excavation/deposition accounting. Continue DT002–05 as detailed in that plan, not a wholesale restart of the old track. First goal is richer causal geography in regions that the world engine can inhabit, not calibrated planetary physics.
 
 Retained: IV006 generalization / recurrent metabolism and MET006 specialization, completed agriculture and physical soil work, original A007/K010/woodland witnesses, wild ecology roadmap, Mythogenesis integration, visual revisit and private adoption decision. When geological handoff proves useful, reassess next best frontier with the human. No automatic project explosion, no new unrelated shadow program.
 

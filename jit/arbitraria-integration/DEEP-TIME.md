@@ -1,6 +1,6 @@
 # Deep geological time — autonomous advancement program
 
-**Selected:** 2026-12-31 Eastern, following mechanical completion of AGR01–06. This is the detailed active plan referenced by [ROADMAP.md](ROADMAP.md) and [FRONTIER.json](FRONTIER.json). The human asked for mountains, craters, forests with game and a wider world whose geography gives settlements reasons to specialize, build, expand, ally and conflict. Geological history comes first. DT002A is qualified natively; DT002B is ready.
+**Selected:** 2026-12-31 Eastern, following mechanical completion of AGR01–06. This is the detailed active plan referenced by [ROADMAP.md](ROADMAP.md) and [FRONTIER.json](FRONTIER.json). The human asked for mountains, craters, forests with game and a wider world whose geography gives settlements reasons to specialize, build, expand, ally and conflict. Geological history comes first. DT002A and DT002B are qualified; DT003A is ready.
 
 ## 1. Recover the actual starting frontier
 
@@ -73,7 +73,7 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Actual DT002A receipt (2027-01-01T03:08:00.095Z):** [evidence](evidence/DT002A-geological-provenance.json) · [native run](https://github.com/bonoj/bonoj.github.io/actions/runs/53079998183) · source `be85db74282c6f79fde42db1083e8b227e5ebb5f`. Added optional versioned stable body/region genesis facts and native owner plate-boundary admission, chronological feature and region linkage, actual velocity/normal/tangent, durations, bounded displacement, explicit previous-feature lineage and stationary observation. Matched existing analytic 127², 4 m regional prior: two 10,000-year convergence intervals changed 1,892 nodes each, peak incremental displacement 17.7273 m and 26.5910 m; stationary interval changed zero, full stationary control identical to source. Independent replay exact; old fold heights exact and default legacy canonical genesis/fault exact against pinned public owner. Ten admission negative controls rejected atomically plus three invalid genesis controls. Hydrology consumes resulting actual heights, residual 1.18e-10 m³. Divergence/transform distinct provenance but identical fault height hash, intentionally pending DT002B. No new art, browser build, private write or canonical adoption. This is provenance qualification of already-existing operators; actual world integration remains DT005 with visible new geography through existing regional seam.
 
-### DT002B — Distinguish plate interactions; mountains, rifts and shear (next)
+### DT002B — Distinguish plate interactions; mountains, rifts and shear (complete)
 
 **Question:** Can one evolving geological owner distinguish convergence, divergence and transform rather than classify them but use the same visual fault operation?
 
@@ -85,7 +85,9 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Gate:** distinguishable accepted causal geographic/field responses through one authoritative geological state, stable topology/provenance, stationary no inappropriate surface change, honest approximation. No claim global plate topology or mantle convection.
 
-### DT003A — Natural impact events and crater/basin history
+**Actual DT002B receipt:** [native/browser/live evidence](evidence/DT002B-distinct-tectonics.json) · [integrated geological region](https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?v=26e3ab2e1d3cf2071e505b309f0d34d37898bb20) · [native](https://github.com/bonoj/bonoj.github.io/actions/runs/53080930161) · [browser](https://github.com/bonoj/bonoj.github.io/actions/runs/53080930163). Same actual 504m region's analytic initial prior: compressive fold/upward ridge +45.854 m max, divergent trench −48.999 m min, horizontal transform displacement 21.053 m max with actual remap of inherited relief, flat terrain under pure shear exactly unchanged. Later cross-cutting transform of earlier ridge changes 3,769 nodes, then stationary observation changes none; actual feature causes retained. Fixed one-micrometre height lattice resolves native-browser transcendental roundoff without changing legacy DT002A canonical result. Six histories, exact native repeats; identical browser height SHA, full native 16,129 vertices, max GPU-buffer height error under 2µm, in-place Strand updates (up to 72 of 169 chunks, no ground rebuild), reclip actual water on shoreline changes, same renderer/camera/ground materials. No plants, actors or buildings fabricated before ecological/civic admission. Existing warm entry separately smoke-qualified at day87. New world input is a native regional geological comparator, not yet the full DT005 coupled living region. Shadows remain off. Distinct response is an explicit bounded regional approximation, not conservation of crust, mantle physics, or volumetric rock. Cache-keyed owner module qualifies after prior live rollout.
+
+### DT003A — Natural impact events and crater/basin history (next)
 
 **Question:** Can a dated bounded natural impact create an actual crater/basin and material history in existing land, rather than a decorative crater stamp?
 
@@ -179,4 +181,4 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Cold entry:** read [ROADMAP.md](ROADMAP.md), [FRONTIER.json](FRONTIER.json), this active plan, [DONORS.json](DONORS.json) and current [CHRONICLE.md](CHRONICLE.md) entry; inspect relevant code and exact prior evidence. Original private deep-time frontier/chronicle are evidence to reconcile, not a competing active frontier. Public continuation machinery remains the normal engineering workflow.
 
-**Ready:** DT002B is the next arrow-authorized increment. DT002A is natively qualified; live woodland remains unchanged. Proceed after human direction.
+**Ready:** DT003A is the next arrow-authorized increment. DT002B now has a native geological region input and actual world renderer; living woodland remains independently available. Proceed after human direction.

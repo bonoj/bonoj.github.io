@@ -1,0 +1,900 @@
+{
+  "schema": 1,
+  "id": "DT002B-distinct-kinematic-deformation",
+  "status": "complete",
+  "at": "2027-01-01T03:18:49.466Z",
+  "source": "29d984cbd39a450f0fadadcaa97d1464f805274a",
+  "nativeRun": 53080930161,
+  "browserRun": 53080930163,
+  "published": "26e3ab2e1d3cf2071e505b309f0d34d37898bb20",
+  "publisher": 53081258726,
+  "observer": 53081268340,
+  "evidence": "evidence/DT002B-distinct-tectonics.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?v=26e3ab2e1d3cf2071e505b309f0d34d37898bb20",
+  "priorWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-soilwork.html?v=a10067142eb9e378a936e803d970353a23e122aa",
+  "proof": {
+    "convergence": {
+      "epoch": 10000,
+      "heightSHA": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+      "canonicalSHA": "7138c6ba98f5a83b45589e7927d25eacb46e1f920d3802fd4f557293b7fd1bd3",
+      "min": -3.2831159999999997,
+      "max": 45.854045000000006,
+      "mean": 1.7131688263996563,
+      "changed": 3839,
+      "features": [
+        {
+          "id": "plate:contact:one:10000",
+          "kind": "uplift-fold",
+          "previous": null,
+          "changed": 3839,
+          "min": -3.2831159999999997,
+          "max": 45.854045000000006,
+          "horizontal": 0,
+          "maxSlip": 0
+        }
+      ],
+      "waterResidual": 5.811671144329011e-10
+    },
+    "divergence": {
+      "epoch": 10000,
+      "heightSHA": "675fe15c30cee163b633524682cfa5dc08370edd44bb67d4b6f8d4fb30d5f449",
+      "canonicalSHA": "bdc82232fb05b0617e788d3da4df8922c6043255909ecc27c25aa4d7c72dbf89",
+      "min": -48.999274,
+      "max": 3.1729369999999997,
+      "mean": -1.198340641949286,
+      "changed": 3375,
+      "features": [
+        {
+          "id": "plate:contact:one:10000",
+          "kind": "rift",
+          "previous": null,
+          "changed": 3375,
+          "min": -48.999274,
+          "max": 3.1729369999999997,
+          "horizontal": 0,
+          "maxSlip": 0
+        }
+      ],
+      "waterResidual": 5.820766091346741e-10
+    },
+    "transform": {
+      "epoch": 10000,
+      "heightSHA": "a13b1464d27cec031540a9da85aca4f3a475a17c08ab0f6f554f8499a370900f",
+      "canonicalSHA": "9037d39ff51b453c4abd84b7ee534f717253209f6d4f35949b73dd7906354a72",
+      "min": -3.15242,
+      "max": 5.343492000000001,
+      "mean": 0.10310856314712631,
+      "changed": 3771,
+      "features": [
+        {
+          "id": "plate:contact:one:10000",
+          "kind": "shear",
+          "previous": null,
+          "changed": 3771,
+          "min": -3.15242,
+          "max": 5.343492000000001,
+          "horizontal": 3772,
+          "maxSlip": 21.052727474784735
+        }
+      ],
+      "waterResidual": 5.884430720470846e-10
+    },
+    "crosscut": {
+      "epoch": 30000,
+      "heightSHA": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+      "canonicalSHA": "1d89de8979ecaf6bcf18d3dfab6d8a143016cb9567365c46c0ba7c8ea68ed290",
+      "min": -4.5374919999999985,
+      "max": 43.987981000000005,
+      "mean": 1.7328083464566921,
+      "changed": 4183,
+      "features": [
+        {
+          "id": "plate:contact:one:10000",
+          "kind": "uplift-fold",
+          "previous": null,
+          "changed": 3839,
+          "min": -3.2831159999999997,
+          "max": 45.854045000000006,
+          "horizontal": 0,
+          "maxSlip": 0
+        },
+        {
+          "id": "plate:contact:cross:20000",
+          "kind": "shear",
+          "previous": null,
+          "changed": 3769,
+          "min": -23.439449000000003,
+          "max": 19.348467,
+          "horizontal": 3772,
+          "maxSlip": 21.052727474784735
+        },
+        {
+          "id": "plate:contact:one:30000",
+          "kind": "observation",
+          "previous": "plate:contact:one:10000",
+          "changed": 0,
+          "min": 0,
+          "max": 0,
+          "horizontal": 0,
+          "maxSlip": 0
+        }
+      ],
+      "waterResidual": 5.775291356258094e-10
+    },
+    "stationary": {
+      "epoch": 10000,
+      "heightSHA": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+      "canonicalSHA": "76d81ba1163091d07b014987ed74a7af11ce0b90ab63126bc2f05bfd6cea3b39",
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "changed": 0,
+      "features": [
+        {
+          "id": "plate:contact:one:10000",
+          "kind": "observation",
+          "previous": null,
+          "changed": 0,
+          "min": 0,
+          "max": 0,
+          "horizontal": 0,
+          "maxSlip": 0
+        }
+      ],
+      "waterResidual": 5.793481250293553e-10
+    },
+    "projection": [
+      {
+        "mode": "crosscut",
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50278,
+        "shadow": "off"
+      },
+      {
+        "mode": "convergence",
+        "sha": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+        "maxError": 0.0000019013671845868885,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3769,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50310,
+        "shadow": "off"
+      },
+      {
+        "mode": "divergence",
+        "sha": "675fe15c30cee163b633524682cfa5dc08370edd44bb67d4b6f8d4fb30d5f449",
+        "maxError": 0.0000019072265615704964,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3841,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50094,
+        "shadow": "off"
+      },
+      {
+        "mode": "transform",
+        "sha": "a13b1464d27cec031540a9da85aca4f3a475a17c08ab0f6f554f8499a370900f",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3840,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50158,
+        "shadow": "off"
+      },
+      {
+        "mode": "stationary",
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3771,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50286,
+        "shadow": "off"
+      },
+      {
+        "mode": "prior",
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50286,
+        "shadow": "off"
+      },
+      {
+        "mode": "crosscut",
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 72,
+          "totalChunks": 169,
+          "positionVertices": 4183,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50278,
+        "shadow": "off"
+      }
+    ],
+    "flatShearMaxError": 0
+  },
+  "knownIssue": "Pure regional heightfield response proxy, no mantle/material conservation, no living ecology or civic admission in the geological region. Source prior and v2 changed elevations on micrometre lattice, native legacy DT002A exact. Warm woodland retained.",
+  "cacheSource": "5f4743c180311b9a1f13b5f0794101ba213e34dd",
+  "cacheBrowser": 53081165653,
+  "initialRelease": {
+    "commit": "6e5e06124a446c9f9ccd2422c1cffd0255509808",
+    "publisher": 53081022532,
+    "observer": 53081038129,
+    "warmSmoke": 53081114353
+  },
+  "actualNative": {
+    "proof": {
+      "prior": {
+        "epoch": 0,
+        "heightSHA": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "canonicalSHA": "caf379b194fc986e9abde4d2cabe737e1cde35d300c9d06077641a0064da0fc2",
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "changed": 0,
+        "features": [],
+        "waterResidual": 5.793481250293553e-10
+      },
+      "convergence": {
+        "epoch": 10000,
+        "heightSHA": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+        "canonicalSHA": "7138c6ba98f5a83b45589e7927d25eacb46e1f920d3802fd4f557293b7fd1bd3",
+        "min": -3.2831159999999997,
+        "max": 45.854045000000006,
+        "mean": 1.7131688263996563,
+        "changed": 3839,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "previous": null,
+            "changed": 3839,
+            "min": -3.2831159999999997,
+            "max": 45.854045000000006,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.811671144329011e-10
+      },
+      "divergence": {
+        "epoch": 10000,
+        "heightSHA": "675fe15c30cee163b633524682cfa5dc08370edd44bb67d4b6f8d4fb30d5f449",
+        "canonicalSHA": "bdc82232fb05b0617e788d3da4df8922c6043255909ecc27c25aa4d7c72dbf89",
+        "min": -48.999274,
+        "max": 3.1729369999999997,
+        "mean": -1.198340641949286,
+        "changed": 3375,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "rift",
+            "previous": null,
+            "changed": 3375,
+            "min": -48.999274,
+            "max": 3.1729369999999997,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.820766091346741e-10
+      },
+      "transform": {
+        "epoch": 10000,
+        "heightSHA": "a13b1464d27cec031540a9da85aca4f3a475a17c08ab0f6f554f8499a370900f",
+        "canonicalSHA": "9037d39ff51b453c4abd84b7ee534f717253209f6d4f35949b73dd7906354a72",
+        "min": -3.15242,
+        "max": 5.343492000000001,
+        "mean": 0.10310856314712631,
+        "changed": 3771,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "shear",
+            "previous": null,
+            "changed": 3771,
+            "min": -3.15242,
+            "max": 5.343492000000001,
+            "horizontal": 3772,
+            "maxSlip": 21.052727474784735
+          }
+        ],
+        "waterResidual": 5.884430720470846e-10
+      },
+      "crosscut": {
+        "epoch": 30000,
+        "heightSHA": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "canonicalSHA": "1d89de8979ecaf6bcf18d3dfab6d8a143016cb9567365c46c0ba7c8ea68ed290",
+        "min": -4.5374919999999985,
+        "max": 43.987981000000005,
+        "mean": 1.7328083464566921,
+        "changed": 4183,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "previous": null,
+            "changed": 3839,
+            "min": -3.2831159999999997,
+            "max": 45.854045000000006,
+            "horizontal": 0,
+            "maxSlip": 0
+          },
+          {
+            "id": "plate:contact:cross:20000",
+            "kind": "shear",
+            "previous": null,
+            "changed": 3769,
+            "min": -23.439449000000003,
+            "max": 19.348467,
+            "horizontal": 3772,
+            "maxSlip": 21.052727474784735
+          },
+          {
+            "id": "plate:contact:one:30000",
+            "kind": "observation",
+            "previous": "plate:contact:one:10000",
+            "changed": 0,
+            "min": 0,
+            "max": 0,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.775291356258094e-10
+      },
+      "stationary": {
+        "epoch": 10000,
+        "heightSHA": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "canonicalSHA": "76d81ba1163091d07b014987ed74a7af11ce0b90ab63126bc2f05bfd6cea3b39",
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "changed": 0,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "observation",
+            "previous": null,
+            "changed": 0,
+            "min": 0,
+            "max": 0,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.793481250293553e-10
+      }
+    },
+    "flatShearMaxError": 0,
+    "negativeControls": 3
+  },
+  "priorDT002ARegression": {
+    "schema": 1,
+    "sourcePriorSHA": "db5c2109af960fafc3cdee3e86a8e43061aa0e4f1b4cbf42e04a35290439bebb",
+    "region": "world:basin",
+    "body": "body:one",
+    "size": 127,
+    "spacing": 4,
+    "changes": [
+      {
+        "tick": 10000,
+        "classification": "convergence",
+        "changed": 1892,
+        "maxDeltaM": 17.7273052494369,
+        "amplitudeM": 20,
+        "previousFeature": null
+      },
+      {
+        "tick": 20000,
+        "classification": "convergence",
+        "changed": 1892,
+        "maxDeltaM": 26.590957874155343,
+        "amplitudeM": 30,
+        "previousFeature": "plate:contact:one:10000"
+      },
+      {
+        "tick": 30000,
+        "classification": "stationary",
+        "changed": 0,
+        "maxDeltaM": 0,
+        "amplitudeM": 0,
+        "previousFeature": "plate:contact:one:20000"
+      }
+    ],
+    "replaySHA": "9244d4a9c28ea0721ba2e086a419acea4aa15a37a55e93d4c6d8ac12a44e3ad3",
+    "stationarySHA": "a83d27bb63bb85b80d933454b8967ef6feb9e86645fd179c7d2d5d5077ec2175",
+    "stationaryHeightsSHA": "db5c2109af960fafc3cdee3e86a8e43061aa0e4f1b4cbf42e04a35290439bebb",
+    "legacyExact": true,
+    "legacyDefaultExact": true,
+    "authoredAncestry": "unknown",
+    "negativeControls": [
+      "duplicate",
+      "stale",
+      "nonmonotonic",
+      "duration overlap",
+      "wrong body",
+      "wrong region",
+      "invalid orientation",
+      "bounds",
+      "identity drift",
+      "raw observation"
+    ],
+    "modes": {
+      "divergence": {
+        "heightSHA": "99c7904c750328affe18721914911fab52342a723a56878939f7fe9ab45163e4",
+        "classification": "divergence",
+        "operator": "fault"
+      },
+      "transform": {
+        "heightSHA": "99c7904c750328affe18721914911fab52342a723a56878939f7fe9ab45163e4",
+        "classification": "transform",
+        "operator": "fault"
+      }
+    },
+    "hydrologyResidual": 1.1823431123048067e-10,
+    "featureCount": 3
+  },
+  "nativeBrowser": {
+    "live": false,
+    "results": [
+      {
+        "mode": "crosscut",
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50278,
+        "shadow": "off"
+      },
+      {
+        "mode": "convergence",
+        "sha": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+        "maxError": 0.0000019013671845868885,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3769,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50310,
+        "shadow": "off"
+      },
+      {
+        "mode": "divergence",
+        "sha": "675fe15c30cee163b633524682cfa5dc08370edd44bb67d4b6f8d4fb30d5f449",
+        "maxError": 0.0000019072265615704964,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3841,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50094,
+        "shadow": "off"
+      },
+      {
+        "mode": "transform",
+        "sha": "a13b1464d27cec031540a9da85aca4f3a475a17c08ab0f6f554f8499a370900f",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3840,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50158,
+        "shadow": "off"
+      },
+      {
+        "mode": "stationary",
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3771,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50286,
+        "shadow": "off"
+      },
+      {
+        "mode": "prior",
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50286,
+        "shadow": "off"
+      },
+      {
+        "mode": "crosscut",
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 72,
+          "totalChunks": 169,
+          "positionVertices": 4183,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50278,
+        "shadow": "off"
+      }
+    ],
+    "viewport": [
+      430,
+      740
+    ],
+    "errors": []
+  },
+  "cacheBrowserProof": {
+    "live": false,
+    "results": [
+      {
+        "mode": "crosscut",
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50278,
+        "shadow": "off"
+      },
+      {
+        "mode": "convergence",
+        "sha": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+        "maxError": 0.0000019013671845868885,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3769,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50310,
+        "shadow": "off"
+      },
+      {
+        "mode": "divergence",
+        "sha": "675fe15c30cee163b633524682cfa5dc08370edd44bb67d4b6f8d4fb30d5f449",
+        "maxError": 0.0000019072265615704964,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3841,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50094,
+        "shadow": "off"
+      },
+      {
+        "mode": "transform",
+        "sha": "a13b1464d27cec031540a9da85aca4f3a475a17c08ab0f6f554f8499a370900f",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3840,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50158,
+        "shadow": "off"
+      },
+      {
+        "mode": "stationary",
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3771,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50286,
+        "shadow": "off"
+      },
+      {
+        "mode": "prior",
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50286,
+        "shadow": "off"
+      },
+      {
+        "mode": "crosscut",
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 72,
+          "totalChunks": 169,
+          "positionVertices": 4183,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50278,
+        "shadow": "off"
+      }
+    ],
+    "viewport": [
+      430,
+      740
+    ],
+    "errors": []
+  },
+  "live": {
+    "bytes": {
+      "commit": "26e3ab2e1d3cf2071e505b309f0d34d37898bb20",
+      "files": 10,
+      "attempt": 1
+    },
+    "projection": {
+      "live": true,
+      "results": [
+        {
+          "mode": "crosscut",
+          "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+          "maxError": 0.0000019030761748695113,
+          "local": {
+            "dirtyChunks": 0,
+            "totalChunks": 169,
+            "positionVertices": 0,
+            "waterTopologyChanged": false
+          },
+          "triangles": 50278,
+          "shadow": "off"
+        },
+        {
+          "mode": "convergence",
+          "sha": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+          "maxError": 0.0000019013671845868885,
+          "local": {
+            "dirtyChunks": 71,
+            "totalChunks": 169,
+            "positionVertices": 3769,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50310,
+          "shadow": "off"
+        },
+        {
+          "mode": "divergence",
+          "sha": "675fe15c30cee163b633524682cfa5dc08370edd44bb67d4b6f8d4fb30d5f449",
+          "maxError": 0.0000019072265615704964,
+          "local": {
+            "dirtyChunks": 71,
+            "totalChunks": 169,
+            "positionVertices": 3841,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50094,
+          "shadow": "off"
+        },
+        {
+          "mode": "transform",
+          "sha": "a13b1464d27cec031540a9da85aca4f3a475a17c08ab0f6f554f8499a370900f",
+          "maxError": 0.0000018981933607165047,
+          "local": {
+            "dirtyChunks": 71,
+            "totalChunks": 169,
+            "positionVertices": 3840,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50158,
+          "shadow": "off"
+        },
+        {
+          "mode": "stationary",
+          "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+          "maxError": 0.0000018981933607165047,
+          "local": {
+            "dirtyChunks": 71,
+            "totalChunks": 169,
+            "positionVertices": 3771,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50286,
+          "shadow": "off"
+        },
+        {
+          "mode": "prior",
+          "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+          "maxError": 0.0000018981933607165047,
+          "local": {
+            "dirtyChunks": 0,
+            "totalChunks": 169,
+            "positionVertices": 0,
+            "waterTopologyChanged": false
+          },
+          "triangles": 50286,
+          "shadow": "off"
+        },
+        {
+          "mode": "crosscut",
+          "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+          "maxError": 0.0000019030761748695113,
+          "local": {
+            "dirtyChunks": 72,
+            "totalChunks": 169,
+            "positionVertices": 4183,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50278,
+          "shadow": "off"
+        }
+      ],
+      "viewport": [
+        430,
+        740
+      ],
+      "errors": []
+    },
+    "qualifiedRuns": [
+      {
+        "id": 53081268340,
+        "job": 164371328742,
+        "conclusion": "success"
+      },
+      {
+        "id": 53081258726,
+        "job": 164371296708,
+        "conclusion": "success"
+      },
+      {
+        "id": 53081165653,
+        "job": 164370991131,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "warm": {
+    "day": 87,
+    "time": 24145,
+    "errors": [],
+    "unchangedEntry": true
+  },
+  "publicRelay": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+      "sha": "a8812085e195636a6b768a03a27b37e76311585c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+      "sha": "d6befc39b21b2fbacd1f6ca8e902b4eb7e22e6c9",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+      "sha": "3e33fdc3ca22e2450f3f109eb2ac4779434ae4d3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/region-genesis-site.mjs",
+      "sha": "d1a3daeaeab02abe5ba084ff4ac1b671a27fe658",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-main.mjs",
+      "sha": "817331321e3b55629601e7179daeab8adbcf036b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-region.html",
+      "sha": "9c62b363d5d2738188561dce6be6e8b8d9633169",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v19.mjs",
+      "sha": "49f56bdfd9017da587028b6dbc49972bdc1dbd7e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+      "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-region-input.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "020eec10f51a5a487971a74b46ffa06388d577cc"
+    },
+    {
+      "path": "jit/arbitraria-integration/dt002b-release.json",
+      "sha": "0b04f731d1286ae0cc89b9e9cd321e36d8b94681",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "attempts": [
+    {
+      "run": 53080632387,
+      "result": "native distinct operators passed before portability refinement"
+    },
+    {
+      "run": 53080676703,
+      "result": "browser rejected changed ocean/reference identity; opt-in Strand v2 exact surface update required"
+    },
+    {
+      "run": 53080799034,
+      "result": "unquantized cross-runtime transcendental roundoff broke exact height digest"
+    },
+    {
+      "run": 53080930161,
+      "result": "quantized native and legacy regression passed"
+    },
+    {
+      "run": 53080930163,
+      "result": "exact native-browser height digest all modes"
+    },
+    {
+      "run": 53081038129,
+      "result": "first live all modes exact"
+    },
+    {
+      "run": 53081165653,
+      "result": "cache-keyed native module import passed same projection"
+    },
+    {
+      "run": 53081268340,
+      "result": "final public exact bytes and all mode projection passed"
+    }
+  ],
+  "constraints": {
+    "publicOnly": true,
+    "privateWrites": false,
+    "canonicalAdoption": false,
+    "soilAndCivicAdmission": false,
+    "shadows": "off",
+    "materialConservation": "not claimed; kinematic heightfield proxy"
+  }
+}
