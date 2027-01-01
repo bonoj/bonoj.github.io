@@ -7,7 +7,8 @@
 | Read this | When |
 |---|---|
 | [Active frontier](FRONTIER.json) | Exact next authorized increment, source, status and latest receipt. One arrow advances one substantial increment. |
-| [Deep geological time](DEEP-TIME.md) | **Selected next: DT005C consolidation and handoff**; DT005A fresh admission and DT005B matched geographic affordances qualified. |
+| [Deep geological time](DEEP-TIME.md) | **DT001–DT005C qualified and parked**; immutable geological present admission and native regions. BIO02A is now selected. |
+| [Wild ecology](BIOLOGY.md) · [BIO cursor](BIOLOGY-FRONTIER.json) · [wild registry](WILD-ECOLOGY-REGISTRY.json) | **BIO02A selected: persistent wild cohorts.** BIO01 habitat, propagation, communities, local custody/return qualified. |
 | [Hydrology and water presentation](HYDROLOGY.md) · [Hydrology lane frontier](HYDROLOGY-FRONTIER.json) | **HYD03 independently ready.** Actual water continuity, runoff, connected bodies, volume-constrained free surface, then local flows and visual hydrology. |
 | [Physical accounting](PHYSICAL-ACCOUNTING.md) · [PA lane frontier](PHYSICAL-ACCOUNTING-FRONTIER.json) | Finite material/phase/energy and conservative atmospheric exchange across micro, meso, macro, synoptic, global scales. PA01 ready independently. |
 | [Visual meteorology](METEOROLOGY.md) · [VM lane frontier](METEOROLOGY-FRONTIER.json) | Same atmospheric state made legible at all five scales; world-anchored fog, clouds, rain, snow, material response and integrated optical depth. VM01 ready independently. |
@@ -200,3 +201,6 @@ HYD02 long-horizon control establishes that substantial stock and internal steps
 
 
 [Geographic affordance contract](GEOGRAPHIC-AFFORDANCE-CONTRACT.md) · [actual four region witness](https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c). [PEDO01–05 provisional pedogenesis program](PEDOGENESIS.md) preserves the human's distinction between volcanic soil fertility and arid landscapes; current equal-weather uniform-input experiment isolates geography, not fertility chemistry.
+
+
+[BIO01D ecological custody contract](ECOLOGICAL-CUSTODY-CONTRACT.md) · [wild ecology capability registry](WILD-ECOLOGY-REGISTRY.json) · [integrated custody viewer](https://bonoj.github.io/jit/arbitraria-integration/living-consumers.html?origin=historical&experiment=return&v=34fee962ab4528baaee3fe73eae2406ea02a13e6) qualifies actual same-origin finite local transfers and detritus return from native plant material; Native held stock never duplicated, no animal physiology yet. BIO02A persistent wild cohorts selected; BIO02B predator/scavenger after herbivores, BIO02C continuous situated embodiment, BIO03–05 food webs, subsistence and regional civic handoff. Independent HYD03/PA01/VM01 ready; GEO-LIGHT-01 and RV01–05 parked. See [BIOLOGY.md](BIOLOGY.md) for detailed causal advancement.
