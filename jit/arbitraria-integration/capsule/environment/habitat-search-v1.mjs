@@ -28,7 +28,7 @@ export function selectHabitatLeg(co,c,available,need){
  const remembered=reachable.filter(r=>r.cell!==start&&s.memory[r.cell]?.units>=need&&s.memory[r.cell].day>=day-P.memoryDays).map(r=>({...r,score:s.memory[r.cell].units-(r.path.length-1)*P.edgePenalty-(day-s.memory[r.cell].day)*4000})).sort((a,b)=>b.score-a.score||a.cell-b.cell)[0];
  const frontier=reachable.filter(r=>r.path.length>=4).map(r=>({...r,score:(r.path.length-1)*3000-(s.visits[r.cell]??0)*P.visitPenalty-5000*r.path.slice(1).filter(k=>s.visits[k]).length+(s.memory[r.cell]?0:9000)})).sort((a,b)=>b.score-a.score||a.cell-b.cell)[0];
  const r=remembered??frontier;if(!r){record('disconnected',{reachable:reachable.length});return local?.path??[start];}
- const kind=remembered?'seek':'explore';s.intent={id:co.id+':journey:'+s.nextID++,kind,day,destination:r.cell,path:r.path,costM:r.cost,knownUnits:remembered?s.memory[r.cell].units:null,observedDay:remembered?s.memory[r.cell].day:null};record('depart-intent',{...cp(s.intent)});return r.path.slice(0,P.legEdges+1);
+ const kind=remembered?'seek':'explore';s.intent={id:co.id+':journey:'+s.nextID++,kind,day,destination:r.cell,path:r.path,costM:r.cost,knownUnits:remembered?s.memory[r.cell].units:null,observedDay:remembered?s.memory[r.cell].day:null};record('depart-intent',{...cp(s.intent),intentKind:s.intent.kind,kind:'depart-intent'});return r.path.slice(0,P.legEdges+1);
 }
 // Full-region analytical survey, not passed to animal decisions.
 export function surveyHabitat(c,layout,query,workfaces=[]){
