@@ -1,0 +1,32 @@
+# BIO04C — managed animal association, husbandry and fisheries
+
+[Biology roadmap](BIOLOGY.md) · [Subsistence](SUBSISTENCE.md) · [Actual prior encounter contract](CIVIC-ENCOUNTER-CONTRACT.md) · [Observation checkpoints](OBSERVATION-CHECKPOINT.md)
+
+## Why this sequence
+
+Our integrated four-region atlas contains real paid native herbivore cohorts, persistent predators/carcasses, and an admitted civic worker on the same physical and causal owner. CIV actors already compete with trophic consumers through finite same-origin shares. BIO04B2 demonstrated an abstract game-world ecological encounter, distinct mortality attribution, and separate later consumer action; it does not yet represent managed living animals, ownership, husbandry, domestication, or species physiology. A management association must not be implemented by creating a new animal at an actor, moving a body by fiat, or copying ecological inventory. The two existing actual positive histories and sealed/off/no-civic controls remain immutable.
+
+## BIO04C1A — native managed-animal association (selected next)
+
+- Read actual qualified co-presence and workface evidence, OBS01 index, W/T/C owners, motion scheduler and custody. Prefer the accepted day-145 prefix and a declared **new opt-in** post-prefix control; an older prefix is reusable only if changed behavior starts later and participants/ledger identity remain exact. Do not rebuild deep time for an unchanged prefix. Follow existing native clock at actual workface with a paid civic actor and stable living cohort. Co-presence is opportunity, not authority.
+- Define the relation as a small independent versioned registry, keyed by persistent cohort ID, steward identity, actual site scope, admission tick and explicit modeled eligibility. Scope this initially as **management association**, not a claim of real domestication, ownership of all wild animals, automatic transfer of body inventory, individualized genetics, or calibrated species behavior. Admit only within actual eligible local abstract work; conserve all existing bodies and reserve shares. A cohort can have at most one active incompatible stewardship relation; a person may not simultaneously consume two native work slots. A relation may fail or end, with actual animal identity and ownership intact. No free admission, fabricated lineage, relocation, capture tactics, or visual stand-in.
+- At admission, current revision, day, alive cohort, existing actor, actual workface access and no conflicting commitments must match; enforce once-only event identity and negative stale/wrong scope/wrong actor/dead/source controls. If no suitable native pair survives the existing controls, report the negative; do not arrange artificial animals. For an explicitly modeled control cohort, require a legitimately paid native population and existing valid source, declared origin and no change to the natural history.
+- Verify two matched real histories (association eligible vs sealed/none), with exact same prefix; count and custody before/after are identical except legitimate subsequent native consequences. Include relation membership, daily labor commitment, retention/withdrawal, actual route/body/region and cohort identity, native starts and failure. Show in integrated current world using existing actor/animal projection and actual state, no new authored geometry or separate demo. Target affected tests only.
+
+## BIO04C1B — recurring native husbandry
+
+- Association may influence modeled work assignment and conditional access to bounded native feed/forage or care. Neither feed nor body stock can be created by relation. Link explicitly paid existing resource slots to actor/store/carry and actual cohort reserve credit with same-origin receipts and capacity, and reserve/feed consumption/organic return exactly once. Ordinary wild forage competes with managed demand; actual environmental conditions can deny work or food. No real-world operational advice or calibrated welfare/nutritional claims.
+- One causal clock: meso daily or seasonal feeding and upkeep, native actor and cohort movement on actual reachable routes, continuous micro rendering. Actual co-presence or qualified local workface and availability are required. Management does not teleport animals, make them instantly tame, grant inaccessible land, or pause native birth/mortality. The control is explicitly modeled, not a new population owner.
+- Compare open and inaccessible/short-stock/nonmanaged controls, competing labor and ration needs, cohort survival and actual reproduction with existing body reserve payment. Record withdrawals, unsuccessful care, depletion and any successful retention. No mandated prosperity.
+- If physical production pathways become useful, separate retained living body, recoverable finite shares and typed material origin; do not call generic nutrient equivalents kilogram, milk output, calorie or real fiber. Defer unqualified transformations.
+
+## BIO04C1C — civic ecological handoff
+
+- Demonstrate actual limited management relationships and consequences alongside ordinary wild life, civic work and temporal dynamics in existing integrated geography. Produce read-only availability/constraint interfaces to settlement labor, site and resupply. Compare genuine ecological histories instead of authored success; stewardship may be relinquished and animals may move or disappear.
+- Explicitly record what this is and is not, link to future Mythogenesis agents/institutions, and preserve native accounting as sole owner. No new private compute/writes, canonical adoption, shadow or visual polish.
+
+## BIO04C2 — aquatic food (conditional, not a prerequisite for BIO05)
+
+Depth/moisture from current independent regional hydrology can constrain terrestrial access but is not coherent aquatic habitat. Before aquatic subsistence, require HYD03+ wet-body connectivity, actual native water support/continuity, and an aquatic population/producer contract with finite paid biomass/food and meaningful habitat; distinguish aquatic stock from a surface tint and household water. Then qualify abstract situated extraction/accounting under real access and recurrence, actual replenishment and scarcity, no fabricated fish or edible mass. If pending, park this lane rather than block land ecology or author aquatic prosperity.
+
+BIO05 then exposes actual resource abundance, replenishment, seasonality, travel and risk to CIV01 site selection/needs/resupply. The world, not a predetermined town layout, supplies reasons to build, expand, exchange or fail.
