@@ -66,3 +66,7 @@ Shadows default off. Retain optional direct ray visibility (VIS01) and native ma
 ## Provisional later visual research (2026-12-31T17:01:04.256Z)
 
 Human requests [RV01–RV05 tone mapping, color grading, higher-poly PBR, volumetric light and planar reflection with Crucible shallow water](VISUAL-REVISIT.md) for a future visual return. Preserve accepted ink and current integrated-world methodology, no isolated project; cultivation remains the active program. Optional shadows remain off until expressly reopened. No runtime advancement authorized by this note.
+
+
+## Cultivation milestone closed (2027-01-01T02:16:15.937Z)
+[AGR01–06](CULTIVATION.md) mechanically complete in the actual integrated world, including continuous crop cycles, individual work/seed custody, real reallocation of released labor, native soil fertility/fallow/return, and local conserved soil disturbance. User previously directed no isolated development projects or automatic private adoption. Recommended next: revisit IV006 generalization and ongoing settlement needs; choose a real recurrent production or distinct building role based on actual unmet need and paid capacity. Do not infer broader integrated acceptance from one agriculture release. The visual RV01–05 program remains available but parked until selected.
