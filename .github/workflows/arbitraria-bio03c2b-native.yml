@@ -1,0 +1,23 @@
+name: Arbitraria BIO03C2B actual portal native survey and controlled arrival
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/bio03c2b-native-request.json']
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [survey, portal-open, portal-sealed]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/bio03c2b-native.mjs ${{ matrix.case }}
