@@ -1,0 +1,8 @@
+// Persistent worker and bounded cache. Atlas is compiled once in worker; camera
+// or window switches request sparse geographic views, never simulating new worlds.
+const cache=new Map(),pending=new Map();let worker=null,serial=0,neighbours=null;
+function getWorker(){if(worker)return worker;worker=new Worker(new URL('./cross-scale-terrain-worker-v1.mjs',import.meta.url),{type:'module'});worker.onmessage=e=>{const p=pending.get(e.data?.request);if(!p)return;pending.delete(e.data.request);if(e.data.ok){if(e.data.packet.neighbours)neighbours=e.data.packet.neighbours;delete e.data.packet.neighbours;p.resolve(e.data.packet);}else p.reject(Error(e.data?.error??'situated solid worker failed'));};worker.onerror=e=>{for(const p of pending.values())p.reject(Error(e.message??'situated solid worker error'));pending.clear();cache.clear();neighbours=null;worker?.terminate();worker=null;};return worker;}
+export async function loadGeologicalRegion(mode){if(cache.has(mode)){const p=cache.get(mode);cache.delete(mode);cache.set(mode,p);return p;}const promise=new Promise((resolve,reject)=>{const request=++serial;pending.set(request,{resolve,reject});getWorker().postMessage({request,mode,includeTiles:!neighbours});});cache.set(mode,promise);while(cache.size>4)cache.delete(cache.keys().next().value);try{return await promise;}catch(e){cache.delete(mode);throw e;}}
+
+export function getAtlasNeighbours(){if(!neighbours)throw Error('atlas neighbours unavailable');return neighbours;}
+export function nativeCrossScaleQuery(x,z,mode,spacing=4){return new Promise((resolve,reject)=>{const request=++serial;pending.set(request,{resolve,reject});getWorker().postMessage({request,kind:'query',mode,x,z,spacing});});}
