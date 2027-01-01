@@ -1,0 +1,22 @@
+name: Arbitraria checkpoint browser
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/native-checkpoint-browser-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [carcass-funded-open, carcass-funded-sealed, carcass-shared-open]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/recover-native-checkpoint-v1.mjs ${{ matrix.experiment }}
+      - run: npm install --no-save --no-package-lock three@0.160.0 three-mesh-bvh@0.8.3 playwright@1.51.1
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/native-checkpoint-browser-v1.mjs --case=${{ matrix.experiment }}

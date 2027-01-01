@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {gunzipSync} from 'node:zlib';
+import {openCanonicalMobileWorld} from '../present-canonical-civic-checkpoint-owner-v1.mjs';
+// Exact accepted prefix, not a generic migration of changed simulation law.
+export async function recoverQualifiedCheckpoint({experiment,pair='basin-north',target=Infinity,openOwner=openCanonicalMobileWorld,onProgress=()=>{}}){
+ const root=new URL('../',import.meta.url),read=async u=>JSON.parse(await readFile(u,'utf8')),index=await read(new URL('native-checkpoint-index-v1.json',root)),row=index.rows.filter(r=>r.pair===pair&&r.experiment===experiment&&r.at<=target).sort((a,b)=>b.at-a.at)[0];assert.ok(row,'no exactly scoped accepted prefix');const bytes=await readFile(new URL(row.path,root));assert.equal(bytes.length,row.bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),row.sha256);const checkpoint=JSON.parse(gunzipSync(bytes));assert.equal(checkpoint.globalSHA,row.globalSHA);assert.equal(checkpoint.stateSHA,row.stateSHA);assert.equal(checkpoint.state.scheduler.now,row.at);const world=await openOwner({pair,experiment,entry:'restore-materialized',checkpoint,readSource:read,onProgress});assert.equal(world.atlasSummary().globalSHA,row.globalSHA);assert.equal(world.inspect().now,row.at);return {world,row,checkpoint};
+}
+if(process.argv[1]?.endsWith('recover-native-checkpoint-v1.mjs')){const experiment=process.argv[2]??'carcass-funded-open',before=performance.now();let days=0;const {world,row}=await recoverQualifiedCheckpoint({experiment,onProgress:q=>{if(q.day!==undefined)days++;}});assert.equal(days,0);const restoreMs=performance.now()-before,prior=JSON.parse(await readFile(new URL('../evidence/BIO04B-native-'+experiment+'.json',import.meta.url),'utf8')),next=prior.proof.find(x=>x.day===150);await world.advanceTo(next.at);assert.equal(world.atlasSummary().globalSHA,next.globalSHA);console.log('CHECKPOINT_REUSE '+JSON.stringify({experiment,restoreMs,at:row.at,daysReplayed:days-(next.day-145),next:next.at,nextExact:true}));}
