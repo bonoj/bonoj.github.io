@@ -1,0 +1,3977 @@
+{
+  "id": "BIO01C-community-structure-and-resource-affordances",
+  "source": "f18d8f5832356543eaee5e9a289ce7b2ef8ddad9",
+  "priorMaster": "a5266211706e62762a1629e0ad9e788d51ecabd3",
+  "nativeSource": "8ae596c3fe5b63941f0db77d073e9c1ac5e352a2",
+  "nativeRun": 53116469754,
+  "browserRun": 53116857372,
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+      "sha": "cacbf28b677afe9837c24a6c2d0bd9da003c923b"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+      "sha": "271453dd8b835d52cdf00926d9e3770d65509f21"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v6.mjs",
+      "sha": "c4573a8c39dc33d20530607ce1a0969fe77a348f"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-owner-v1.mjs",
+      "sha": "a231e66e36ed583b3556171d2202d085f21e8599"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-sampling-v1.mjs",
+      "sha": "e4e39670638e7a840cf9ef488a97d1d61f48aa38"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-projection-v1.mjs",
+      "sha": "27dc6f6e23b0ca043df0ffdd4d14f671c4714fd8"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-worker-v1.mjs",
+      "sha": "b558201886e49ce1be4d3b064de8f42f1cc30e8c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-loader-v1.mjs",
+      "sha": "c38ea140c863821d26686a4d4646aa7b60ddd7a7"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v34-community.mjs",
+      "sha": "2ff13bb2d7d361072cad34a5d1efa00d8383c37a"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-main-v1.mjs",
+      "sha": "23fcda8dce68a6588b00bc8aeb6db79346ebeaf5"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-entry-v1.mjs",
+      "sha": "d0b27cdcb012b0b389f6df4bc7aeeb6d564397d2"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-communities.html",
+      "sha": "4f230524cd30a34ce2c5c5b21ea171b7e6fb2e11"
+    },
+    {
+      "path": "jit/arbitraria-integration/bio01c-comparison-v1.json",
+      "sha": "72ad7d614fe51584168ca9cbb010cd7a355d45bb"
+    }
+  ],
+  "existingDependencies": [
+    {
+      "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+      "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+      "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+      "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+      "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+      "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v4.mjs",
+      "sha": "b971b9a93f1adb6ce1b3b6a9acb993274f32f2aa"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v5.mjs",
+      "sha": "31cb9d876dac4385533cf4d5a2ccf1a04b23b551"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+      "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+      "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+      "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+      "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+      "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+      "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+      "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+      "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+      "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+      "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+      "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+    },
+    {
+      "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+      "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+      "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+      "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+      "sha": "fb036b91b1a92c562528bb89d4f0c952b8f5cd0e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+      "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-projection-v1.mjs",
+      "sha": "aaccc62e4e2468a887b5bcd0e084fc1e851cf944"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+      "sha": "eb6f66c95bfb92e8d747f0ff770a12dc246d2366"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+      "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+      "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-entry-v1.mjs",
+      "sha": "e4f204749123236b47894ad2da0954f434d9f236"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-loader-v1.mjs",
+      "sha": "fa688b3ece32f6d4c9427928297909a2d61801bc"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-main-v1.mjs",
+      "sha": "52293fa793861ec2c7ec409b8f124ff594c6987e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-owner-v1.mjs",
+      "sha": "086e4a74638b6cc7029a5e45439ff9d6ce228a7d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-worker-v1.mjs",
+      "sha": "47897945faec0534bd47d625c761fa60279df842"
+    },
+    {
+      "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+      "sha": "611104197dbc7eaf024067689540af5763138f7a"
+    },
+    {
+      "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+      "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+    },
+    {
+      "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+      "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+    }
+  ],
+  "comparison": {
+    "schema": 1,
+    "day": 120,
+    "source": "8ae596c3fe5b63941f0db77d073e9c1ac5e352a2",
+    "nativeRun": 53116469754,
+    "rows": [
+      {
+        "mode": "historical",
+        "experiment": "community",
+        "cover": 294.9949584442532,
+        "matureWood": 108.31393842049232,
+        "stageTotals": [
+          13.495068340715266,
+          42.617240096846245,
+          238.8826500066924
+        ],
+        "resources": {
+          "timber": 89419367,
+          "browse": 117446872,
+          "forage": 76755505,
+          "seed-forage": 1887938
+        },
+        "patchResources": {
+          "timber": 5919666,
+          "browse": 7790427,
+          "forage": 5174300,
+          "seed-forage": 129096
+        },
+        "heldUnits": 0,
+        "heldByKind": {
+          "timber": 0,
+          "browse": 0,
+          "forage": 0,
+          "seed-forage": 0
+        },
+        "lotCount": 0,
+        "patchCover": 16.712933527,
+        "plants": {
+          "sha": "c5f9c605c5b18b938ff5a917ec9f8c854285a6177e031f67f1135ad92bf35db2",
+          "count": 798,
+          "chunks": 54,
+          "stages": [
+            38,
+            121,
+            639
+          ]
+        },
+        "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+        "structureSHA": "f8ce905f96c5064a7d8b09505dfea386a9ee68d23f7256f8a79e7328a93a1d95",
+        "checkpointSHA": "d608c4ba1d8a5969490bc31e9db5d12e8fc6c357cc4bbb1200cedd936562c392"
+      },
+      {
+        "mode": "historical",
+        "experiment": "withdrawal",
+        "cover": 288.43922126724885,
+        "matureWood": 104.4925204002078,
+        "stageTotals": [
+          13.131987244786224,
+          41.44796005418027,
+          233.85927396828336
+        ],
+        "resources": {
+          "timber": 85577718,
+          "browse": 112185245,
+          "forage": 75452173,
+          "seed-forage": 1828426
+        },
+        "patchResources": {
+          "timber": 2081462,
+          "browse": 2532754,
+          "forage": 3871362,
+          "seed-forage": 69584
+        },
+        "heldUnits": 6746137,
+        "heldByKind": {
+          "timber": 3022192,
+          "browse": 1867645,
+          "forage": 1813794,
+          "seed-forage": 42506
+        },
+        "lotCount": 288,
+        "patchCover": 10.180580761,
+        "plants": {
+          "sha": "06bfcc104d4999ab106baee4c72754f35d11b91c3a97b626dceb9ea678ef108a",
+          "count": 779,
+          "chunks": 54,
+          "stages": [
+            38,
+            120,
+            621
+          ]
+        },
+        "frameSHA": "10a82e9e3d99e1ca566b4d9112170989cd5e14495d762723e4ed7e35c580190b",
+        "structureSHA": "3c0849f778c3cf86e70e28afa13f2436a9376896de5c4359a77417c3d6e4839a",
+        "checkpointSHA": "104c6c29a71b5e0292481c50d597fcc7a39b3c400db3905061183ea2a6615cbe"
+      },
+      {
+        "mode": "historical",
+        "experiment": "disturbance",
+        "cover": 281.10800883403516,
+        "matureWood": 103.14429253341461,
+        "stageTotals": [
+          12.8315153151146,
+          40.59286550531815,
+          227.68362801360342
+        ],
+        "resources": {
+          "timber": 84342074,
+          "browse": 110652664,
+          "forage": 72212649,
+          "seed-forage": 1758842
+        },
+        "patchResources": {
+          "timber": 847695,
+          "browse": 1002052,
+          "forage": 662178,
+          "seed-forage": 0
+        },
+        "heldUnits": 0,
+        "heldByKind": {
+          "timber": 0,
+          "browse": 0,
+          "forage": 0,
+          "seed-forage": 0
+        },
+        "lotCount": 0,
+        "patchCover": 3.060886391,
+        "plants": {
+          "sha": "1bf3cb9b8d99824bdf4ba2b6ac7fc77f785364167f890478dd373451f3a60928",
+          "count": 760,
+          "chunks": 53,
+          "stages": [
+            38,
+            118,
+            604
+          ]
+        },
+        "frameSHA": "2b688797b86eba6a277ed4fddceba47f924209705ce26abc9d5d60387e79f0e2",
+        "structureSHA": "d66818c2732fe5553726eeb8dd2667f625ebebab14c662319416d6cad3f725bb",
+        "checkpointSHA": "2c41ac2c019c4b9743c7bc6161646549d61d575e1fe1a53e5f0d34be0cd32c9c"
+      },
+      {
+        "mode": "historical-east",
+        "experiment": "community",
+        "cover": 328.6556457179171,
+        "matureWood": 120.42792106684475,
+        "stageTotals": [
+          15.465888585776025,
+          47.88429712908202,
+          265.30546000305844
+        ],
+        "resources": {
+          "timber": 105175908,
+          "browse": 138247361,
+          "forage": 91546717,
+          "seed-forage": 2238185
+        },
+        "patchResources": {
+          "timber": 3625602,
+          "browse": 4642725,
+          "forage": 2823657,
+          "seed-forage": 43235
+        },
+        "heldUnits": 0,
+        "heldByKind": {
+          "timber": 0,
+          "browse": 0,
+          "forage": 0,
+          "seed-forage": 0
+        },
+        "lotCount": 0,
+        "patchCover": 10.452907311,
+        "plants": {
+          "sha": "eeb0c8cdc4349d03a25d5800f56b1aeb94ae3be9a9fd1dcc9c1eeeca63ca06eb",
+          "count": 909,
+          "chunks": 64,
+          "stages": [
+            51,
+            141,
+            717
+          ]
+        },
+        "frameSHA": "0177d4eda1810124aae06d5c3b56a6f2e8ef709bdd93cab2c9521b6ca2c2945e",
+        "structureSHA": "75f3b789cead09fa9f4c970de138085bd2d4c669b6fa6e14dd1c8de286187d12",
+        "checkpointSHA": "5abbb5cd505faeed2ff6813a548fc14237e350fee947030e30b6fbfb6bdd6a75"
+      },
+      {
+        "mode": "historical-north",
+        "experiment": "community",
+        "cover": 342.3393491909259,
+        "matureWood": 125.84941179734079,
+        "stageTotals": [
+          16.30105018581203,
+          50.068435639965045,
+          275.96986336514954
+        ],
+        "resources": {
+          "timber": 108445275,
+          "browse": 142611403,
+          "forage": 94483505,
+          "seed-forage": 2330081
+        },
+        "patchResources": {
+          "timber": 5928792,
+          "browse": 7796361,
+          "forage": 5148065,
+          "seed-forage": 128874
+        },
+        "heldUnits": 0,
+        "heldByKind": {
+          "timber": 0,
+          "browse": 0,
+          "forage": 0,
+          "seed-forage": 0
+        },
+        "lotCount": 0,
+        "patchCover": 16.690791794,
+        "plants": {
+          "sha": "05990600706000f6a1f5c0698c064279db69134d55538f385d8004264bd44293",
+          "count": 953,
+          "chunks": 64,
+          "stages": [
+            50,
+            151,
+            752
+          ]
+        },
+        "frameSHA": "31a8f1fa2be4be95b72b7e2c804f05a8324b32dcda6fe674169dd371f009813a",
+        "structureSHA": "519cf7ec132b8ff11f4c4c45ded1a29937de9716e36140e04319bee2d1268162",
+        "checkpointSHA": "661c50bc107ffb9f2e73ccd3de9f3754b744ba4d5df4d72d5c62580ed971f287"
+      },
+      {
+        "mode": "historical-northeast",
+        "experiment": "community",
+        "cover": 344.1101827240436,
+        "matureWood": 126.29957887715878,
+        "stageTotals": [
+          16.477814974855104,
+          50.39059716939761,
+          277.2417705797904
+        ],
+        "resources": {
+          "timber": 105622280,
+          "browse": 138967541,
+          "forage": 92588067,
+          "seed-forage": 2289612
+        },
+        "patchResources": {
+          "timber": 5167491,
+          "browse": 6791845,
+          "forage": 4458906,
+          "seed-forage": 114689
+        },
+        "heldUnits": 0,
+        "heldByKind": {
+          "timber": 0,
+          "browse": 0,
+          "forage": 0,
+          "seed-forage": 0
+        },
+        "lotCount": 0,
+        "patchCover": 16.421095141,
+        "plants": {
+          "sha": "1b9434d17e2ba279dbec717a0a779b079abd1553ac3ba0e04744ee7163b55b6b",
+          "count": 961,
+          "chunks": 64,
+          "stages": [
+            48,
+            149,
+            764
+          ]
+        },
+        "frameSHA": "3d620e02cfa68f2632bfe90a4c00e47adca972ff604d64a1bacd0299f080117a",
+        "structureSHA": "8c719263ea3f3a87d8f9a1b8817c4a9846975ad102973676ddbb607c29f202c3",
+        "checkpointSHA": "e5d9fcb1f98cfe9a492c4f5e6f6fb3057f753d5068913af97a8e80ec517aa177"
+      },
+      {
+        "mode": "authored-control",
+        "experiment": "community",
+        "cover": 294.9949584442532,
+        "matureWood": 108.31393842049232,
+        "stageTotals": [
+          13.495068340715266,
+          42.617240096846245,
+          238.8826500066924
+        ],
+        "resources": {
+          "timber": 89419367,
+          "browse": 117446872,
+          "forage": 76755505,
+          "seed-forage": 1887938
+        },
+        "patchResources": {
+          "timber": 5919666,
+          "browse": 7790427,
+          "forage": 5174300,
+          "seed-forage": 129096
+        },
+        "heldUnits": 0,
+        "heldByKind": {
+          "timber": 0,
+          "browse": 0,
+          "forage": 0,
+          "seed-forage": 0
+        },
+        "lotCount": 0,
+        "patchCover": 16.712933527,
+        "plants": {
+          "sha": "c5f9c605c5b18b938ff5a917ec9f8c854285a6177e031f67f1135ad92bf35db2",
+          "count": 798,
+          "chunks": 54,
+          "stages": [
+            38,
+            121,
+            639
+          ]
+        },
+        "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+        "structureSHA": "f8ce905f96c5064a7d8b09505dfea386a9ee68d23f7256f8a79e7328a93a1d95",
+        "checkpointSHA": "fce63a673c37d130f5a7a2ab832b9809191ebc2e1fb24a902812bf9199aefb08"
+      }
+    ],
+    "qualification": "Actual native 120 modeled days, resource claim alternatives, no physical material mass/food. Day90 withdrawal holds actual donor-debited equivalent lots only; matched control and disturbance physical source/forcing."
+  },
+  "native": [
+    {
+      "mode": "historical",
+      "experiment": "community",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-community",
+        "worldId": "living:body-one:basin:dt005a:bio01c:community",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01C",
+          "parentDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "response": "community",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "communityPolicy": "community-resources-v1",
+          "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              2307,
+              1611,
+              5478,
+              5303,
+              3243,
+              4180,
+              7609,
+              11946,
+              12899,
+              15103,
+              13510,
+              1259,
+              10114,
+              10818,
+              4993,
+              13111,
+              3688,
+              13062,
+              7024
+            ],
+            "initialCells": 964,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance in disturbance case; controlled withdrawal at day90 only in withdrawal case"
+        }
+      },
+      "descriptorSHA": "ca9ed985992dc30af8bcd47dcbb9cdcaaad57d84c37e6e212b97b24c20b725c8",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "d608c4ba1d8a5969490bc31e9db5d12e8fc6c357cc4bbb1200cedd936562c392",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+          "environmentDigest": "b4129e28ac9b1891017f1d4ffa9b43a7f0fcd263d33be07f85fb36006651edd7",
+          "affordanceSHA": "920e0fd2c6c534db4ea388cd7c6ea886015a220204d3b0ad5d0bdc8f812aece3",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+            "count": 806,
+            "chunks": 53,
+            "stages": [
+              806,
+              0,
+              0
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "structureSHA": "b0ab5a424f5a97e12e678da252d66d61ac86651dfb1ec64e07f6bb3f16a33e17",
+          "environmentDigest": "154dec762121947092bdeaaaaae55a6c0e125a9bf8d441232f0ea9c0650c98b8",
+          "affordanceSHA": "de70aa129aa54a5113bd517686d1ecbfb606e744492a01e75cd1b6ca86e74a4b",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "0076e006a8cc4ea060ed0666e8f23264ba431f4fafb1a775e8bf5d48dcdac50a",
+            "count": 852,
+            "chunks": 56,
+            "stages": [
+              188,
+              402,
+              262
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 41,
+          "frameSHA": "55631c5fa55c24f044f926425948704c43f0567e0789a9a857fe083a3ad1c5b9",
+          "structureSHA": "3b7d360c52065f41634b604881f32a8fcc498aeb2e710c812103e40dcec68436",
+          "environmentDigest": "b61f5a707eaf82d5867dce5d0b55d8bd11dfaa804c3d33eb77a1ee68e8ed99cf",
+          "affordanceSHA": "02a15856bcc01632027538fec48b8423f4cef634329d2533b437c4dfedd9d6a1",
+          "coverSHA": "98237c6ec775bd81dd5dd3759f5be1b088992b6ab98d7a1a40b33775c167c527",
+          "depthSHA": "c5666ea9e19982f7f55737ea43b0968a49c2908cb795371dc3cbb1bd095f92ee",
+          "plants": {
+            "sha": "fe9c4931a2bc8480a3da0d974d430288ff3705faf2594d95e0af7b2780f888b5",
+            "count": 821,
+            "chunks": 57,
+            "stages": [
+              129,
+              334,
+              358
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 42,
+          "frameSHA": "320d9bfdd6d9d266009cc7b3f15e8e38e141155a8bb3edbd8934d2d21537ddcf",
+          "structureSHA": "3c8113de24f1fd18bb661c0ad8fc83302fb6f172b166a5394bf4b9c3d213b382",
+          "environmentDigest": "1d89cdc7a514b2bae812be1abfce7239a2c21ddadd2e6c83c7a44db16fe7f6c2",
+          "affordanceSHA": "c1ae0a5dd14bfd46516a69f762caab181b697e66f3077952f5a6d6379b12162b",
+          "coverSHA": "3c0603bd4aa1c9d25e437fc9ed4b578100600ecc47384c98671336863ae09d45",
+          "depthSHA": "9e9b99fb3b178176f9cac6f44d77b2fff34d7473c0d94360683e094312669a97",
+          "plants": {
+            "sha": "d4f0a8d5e507c22f1b2f99c5d566228fa79fc72350f6581c73f5cc1557b09519",
+            "count": 821,
+            "chunks": 57,
+            "stages": [
+              122,
+              332,
+              367
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "e257b0e8debd4d61bf29c88c51306c1db19749273355eb8ffe77e099f9f88f1b",
+          "structureSHA": "1a2ee09066beecde5f6b539fe5c6100c45c88fccd2ddfcdee28398941094c10c",
+          "environmentDigest": "3512ff4bfe3e1e95f1e7f6330a915e25e41e98de9edd961865a3d5b21f991019",
+          "affordanceSHA": "44509b882cf766a40ca470d1d765c7d5403a4b68ccfb557c5599573d3ec2dbd7",
+          "coverSHA": "bb39d1b9699d5d0e977d22cc26659292daaddc92ce2ec90cba7725a91d0e8b21",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "0d25175ef0e00e89417ff025d05e466be7e479f17c4ca2bab0edf6cea1728297",
+            "count": 824,
+            "chunks": 56,
+            "stages": [
+              70,
+              258,
+              496
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+          "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+          "environmentDigest": "f1a98979b13f95d77844540b23164592575000863e5d36cab65f18df12c1828b",
+          "affordanceSHA": "faf96989c09ef5a76b74b138791ed1a9477fb0cc09f805204350894e38587dfd",
+          "coverSHA": "fc6eeb24cfb5599c8bb76eb98ab0738d58dc71ec2f1dc8ff94cae031db1719f4",
+          "depthSHA": "48e3a2cc8468a9f9a8d52c9379dd7ae7fd824e54769e1eeb0fe6da23d55b5b63",
+          "plants": {
+            "sha": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              166,
+              586
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "e889413413679c13c2b71669191d807fab77e86b2e3502167af82bc022cef712",
+          "structureSHA": "81c04177503328cddc6e9256b112a93a91c4bbbda26e7fb9afb2d5fd854db2a8",
+          "environmentDigest": "ba8c21f7da53a793042e43f58475a8f30d4fd772b69eb7a8ed8fe1f8faf477aa",
+          "affordanceSHA": "d18671000277124b2d4fddde198264ba104729e43db2be8353ce2c602431b5c8",
+          "coverSHA": "1b3364806e6cd4cf065f202cce189c3a965bc62c4d5b485f9b938c89301eb990",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "plants": {
+            "sha": "20c5eb52d4c6e2b997e014a23766e4bb4a395283f67c1c1d6b31340fe396c39d",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              165,
+              587
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+          "structureSHA": "f8ce905f96c5064a7d8b09505dfea386a9ee68d23f7256f8a79e7328a93a1d95",
+          "environmentDigest": "bc4b1e78dfbc06368b9a03505e657751ae4945e2b7eacbe1cdc9a398c2c4d35a",
+          "affordanceSHA": "047ece9ae46c41428231952e29ed209125362a9f7712d336faa4b9de3b5c8259",
+          "coverSHA": "e3e5389af2545e13120c71074ea1a6db53eb999617a155d24530ecfb3682266e",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "plants": {
+            "sha": "c5f9c605c5b18b938ff5a917ec9f8c854285a6177e031f67f1135ad92bf35db2",
+            "count": 798,
+            "chunks": 54,
+            "stages": [
+              38,
+              121,
+              639
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical-northeast",
+      "experiment": "community",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-community",
+        "worldId": "living:body-one:northeast:dt005b:bio01c:community",
+        "region": "world:northeast",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-northeast",
+          "revision": "final",
+          "heightSHA": "dd517c0423a8fb35fa48f53158f26678060e300cfa4c5f26a94f86d46c0a06c5",
+          "collarSHA": "a5be0937a4cc0bc9f91868b17739123359eac4960a7e0a1ca544477a3b41aa6c",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            504
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": 13.861552,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01C",
+          "parentDescriptorSHA": "10a4344affa118e7770d1442c691a58a0e33d8a6aa2658fd32b7aa980254a800",
+          "response": "community",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "communityPolicy": "community-resources-v1",
+          "layoutSHA": "c007309f67b6aabd199dd7d3583ccfa945e072cbaa992fe0437f53af5198e2ed",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              5566,
+              10470,
+              7827,
+              2307,
+              1611,
+              5478,
+              2719,
+              14183,
+              7915,
+              12268,
+              3243,
+              9244,
+              12037,
+              10956,
+              7609,
+              11946,
+              15103,
+              10111,
+              13510
+            ],
+            "initialCells": 980,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance in disturbance case; controlled withdrawal at day90 only in withdrawal case"
+        }
+      },
+      "descriptorSHA": "8739f9d2e430334912ba6549cf17a3a13a9bd5551abb184efbed74b29670b9c7",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "5c42af472ea02082498e87146e65a3f603ecb8a8713079a4ff8c335e9622df11"
+      },
+      "checkpointSHA": "e5d9fcb1f98cfe9a492c4f5e6f6fb3057f753d5068913af97a8e80ec517aa177",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "963a70b0281b1a595d97d6171914fb21112fb2b87245f4c339b1f01f2dae4e21",
+          "structureSHA": "8eb93e573a60a92298207a847bb1b418738f6a0197bd47ab82a3706bde14ddee",
+          "environmentDigest": "25799e6d32e9e955141142abc567c8204c806fa271823fd3524bae6fd4933873",
+          "affordanceSHA": "4fc42a7fe2f654fc2d840ab9fa660d936c9215b4045b7e01de103993c3750579",
+          "coverSHA": "4aec5b48bcda06be3ea07a9cfed979aec352c78db5d9e93fb84408bece7eb5cd",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "0e340537f604e71611a78f5b50b2d2cadc5d9ca297354539f10eb42e750b340e",
+            "count": 826,
+            "chunks": 56,
+            "stages": [
+              826,
+              0,
+              0
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:northeast:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "60e2a7548ef01e0c75f55a7f2ed4f0f480db0cd296aa98df9ffdd946ca000133",
+          "structureSHA": "99e9fc941166e751ae50f9f8241d4250a2d6d0c85ee1028b64db649f254abc1c",
+          "environmentDigest": "545302e299cc49eea4ea40071d148bf9eb647458266d14c7a2f67b3682943b8d",
+          "affordanceSHA": "5ce5fbd6de2c40497e17e019327c23b706f8bee81780b177b19515b2081b39a9",
+          "coverSHA": "f39d79ca03a3c75e3bcef4ef04c0eafb41a6e5a7c9d9b3454e64a3b41a846087",
+          "depthSHA": "cf392d649f37373b3ed7fe64ed4078a1f09de6c43190ac38c5707fd64172278b",
+          "plants": {
+            "sha": "ab8f26f9027397f5333e6e839d2802b6d2fb31c9e3473ef4b3358e616cc5a596",
+            "count": 892,
+            "chunks": 62,
+            "stages": [
+              199,
+              423,
+              270
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:northeast:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 41,
+          "frameSHA": "8b9db228098801145642e940b574b1f4587c6a5e8449ec6e545443780cf1a739",
+          "structureSHA": "5b6a27eec542cd5e43df941fbb2b9aa2c44795308718cbc9e62a59b202f7d64b",
+          "environmentDigest": "35d66b82ad1a0b879fde839ef084048423e4e341546ca55c269b67cbc0d0d25c",
+          "affordanceSHA": "3bdd244f8850745b29f14592b8dc8a932c947de3e1f0d0e9b4875148a4140f28",
+          "coverSHA": "35396de0d2438df7668ad99c74f2d718424b68815a4faaec4c6af802ac484bba",
+          "depthSHA": "cc2d2cbd857774860f4139be4125c18459c0604eeb57d0fb1c654560265c21d1",
+          "plants": {
+            "sha": "74b3ac31aefff16248b4675f0595aa1cf8eaf78edc30da12fa8266cf02ef5349",
+            "count": 900,
+            "chunks": 63,
+            "stages": [
+              144,
+              369,
+              387
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:northeast:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 42,
+          "frameSHA": "820d1a81399317ce5ee99f50f201a1932503eb95e9180eb48e79bd86abe1b379",
+          "structureSHA": "98a131deee6f953ec9d0ddcea9c6e4acac798053dd83fb2f8724e7a6c772c7e9",
+          "environmentDigest": "df4250365d104fec4cfe81f837d6f84fb4c229ba70a12e52c60ad776dfeaf978",
+          "affordanceSHA": "4142a2b2b34121bdc38aab52a30e8b46c446f52a5616044b19e331ddc31162cb",
+          "coverSHA": "827c16ddfa47c2037c15d59d36f7956dda6ff01cf32c864dacf2eae46e5b10cc",
+          "depthSHA": "b4cafa8e51013c712fa58089291186f39bfbd3563c81d12f07391490851ee010",
+          "plants": {
+            "sha": "45709f6f4917af0c14fc91f09b033fcc61b03ba67f2e472f88b5e9ba0f7e7da3",
+            "count": 901,
+            "chunks": 63,
+            "stages": [
+              141,
+              361,
+              399
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:northeast:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "99e629d98c1f80999672d937df07639f0c32da0664bd4384ab51a682b80162e7",
+          "structureSHA": "02bb2f7635fab2dbb929877e4aa137a2b9ee14eac5deb45b889cb81ae1b04aee",
+          "environmentDigest": "d5b9fa3d5d6147eaf43f899ea0a64664471108dfc9de2769228595fb78d5799f",
+          "affordanceSHA": "f53372b45d094abc04a2942b4129d575a1e06af4bb4e506d1169cb046a4bc285",
+          "coverSHA": "4ec6042d7f212ca3f53d06fdd5420874106f1515b4baefbad9b5222673ed160b",
+          "depthSHA": "41140f7d8acb5e467d576e698655eb4cedf87a6c200882ae00878aef8baa74ff",
+          "plants": {
+            "sha": "d7aba219c895b46e8b73f538024fa5d7ac9ffb63175fa777a18006ada0a3b141",
+            "count": 911,
+            "chunks": 63,
+            "stages": [
+              81,
+              264,
+              566
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:northeast:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "f7d6fa2fa3c260924392bee30085911e5d13ab23ce5fa5c7e1309d4037b47892",
+          "structureSHA": "2bb574cbf91e5b83b872d52d1f57acbd4200957966c87c520187fced869e09b3",
+          "environmentDigest": "af59ec0f3c6f640fe4ebb04f0a069661c768f51c864582f50764056152f8344c",
+          "affordanceSHA": "3b9cdf81aa03f7327601e2830a67a25064bf109526cffcc302a5fe98a6b1bc7d",
+          "coverSHA": "2da78f36864391a51e8cdc9d73deaa1b50ec690f4b3157d60820f670d7449c30",
+          "depthSHA": "46e9d11e4db1bc2fd67f52ebe9e477362dbb26d4d676380a95392f5eb802db1f",
+          "plants": {
+            "sha": "7017336aaf849491dace771a96bbaab309a52c9c2ddd175736ae41e89715e11d",
+            "count": 931,
+            "chunks": 63,
+            "stages": [
+              54,
+              191,
+              686
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:northeast:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "589da84a916d01bf420c9d8058cefb8b5651ac91aa9ea2529424493ab8d88654",
+          "structureSHA": "bdd6a7ac3e6109f5a1cb26d207993787c171574a3eacb0aa6031424c8cf2f490",
+          "environmentDigest": "11032af928a3bfca89c7ec8d49f0e24a6805d4926b18b1f7ccf93522a2d14f56",
+          "affordanceSHA": "7af55aeec01597d05c80f96e515d70dba782b5b704d3c4f076e2d15dfe084171",
+          "coverSHA": "ce233c31db847430fcb06bd93168dd777981d1861d8964e368681781027b742a",
+          "depthSHA": "d8d915e11733df8a1e479b412158113f91e83d5d6fe917a782afbd4970a8d7f9",
+          "plants": {
+            "sha": "e15c78d200c1d72425caece82bc63ea56f19037f6b9828ccefbe3144b73b1922",
+            "count": 933,
+            "chunks": 63,
+            "stages": [
+              53,
+              191,
+              689
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:northeast:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "3d620e02cfa68f2632bfe90a4c00e47adca972ff604d64a1bacd0299f080117a",
+          "structureSHA": "8c719263ea3f3a87d8f9a1b8817c4a9846975ad102973676ddbb607c29f202c3",
+          "environmentDigest": "b7c428b29d9c4fcbff80e2249e872cbae2c82295a43ba8834c3a52b6868b9bb3",
+          "affordanceSHA": "34f200d663c2534013abd733d0a2bb94a27002c8d90d1df953a57091f28a103f",
+          "coverSHA": "6d7e03b8781780a6172bad20586de0384b9ec807799c34331f3e71bd6d89ada2",
+          "depthSHA": "b8fe0ec116494273408e4be20171e461112cfe0e8bd4d4d35ffce3c0ddb9e61f",
+          "plants": {
+            "sha": "1b9434d17e2ba279dbec717a0a779b079abd1553ac3ba0e04744ee7163b55b6b",
+            "count": 961,
+            "chunks": 64,
+            "stages": [
+              48,
+              149,
+              764
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:northeast:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical-east",
+      "experiment": "community",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-community",
+        "worldId": "living:body-one:east:dt005b:bio01c:community",
+        "region": "world:east",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-east",
+          "revision": "final",
+          "heightSHA": "ab5f57ba9356aea2999f1e8d34f5aea8fb501bb1034d9c2453a19798a15bffc1",
+          "collarSHA": "e1527b2d42390abb19984f5ede12e89aa6b5e2fff6269af148cffd2429cad5e4",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            0
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": 15.282679000000002,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01C",
+          "parentDescriptorSHA": "78f593976dd941c7ede8462cdd66ba612afb99e1694e3101e87098c6af8a4f3d",
+          "response": "community",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "communityPolicy": "community-resources-v1",
+          "layoutSHA": "630f5b92b9bbd7dfe83dfaefe11b3becf2de2b9dba8c54ecef1ea09e2b66cc89",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              5566,
+              10470,
+              7827,
+              2307,
+              1611,
+              5478,
+              2719,
+              14183,
+              7915,
+              12268,
+              3243,
+              9244,
+              12037,
+              10956,
+              7609,
+              12965,
+              15103,
+              10111,
+              13510
+            ],
+            "initialCells": 980,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance in disturbance case; controlled withdrawal at day90 only in withdrawal case"
+        }
+      },
+      "descriptorSHA": "f566f68df7a27c5fdd31346f12e59dcd658277aadb0848daaf4463f084d2f687",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "d953c2720c67a78ba62660be7aaa67f6b39166be1c771f4de253e6b480bf25e6"
+      },
+      "checkpointSHA": "5abbb5cd505faeed2ff6813a548fc14237e350fee947030e30b6fbfb6bdd6a75",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "3793abfdde3454f5b93731664b36ee5afc6eb3328237bef273815894adc09c94",
+          "structureSHA": "c99668d0d5297fa64f6704b64b1e2659aedc56180985c5bf48832c45419167ab",
+          "environmentDigest": "82d7bb17c49287a2a5423f19115c855f33c7245ba9af2f429b2f5858259894df",
+          "affordanceSHA": "8d703920e6f88e81c31e5bd4a6ec1ca40fdd83e88b4a477e0721edaca8c96b02",
+          "coverSHA": "97f24ba8bb80b308e90c042c7cddb2476abba224e5c55ca47ce82c7a01b4d41f",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "d318269107f353fe4be45d3f8b793229ee2d17e2f7f222c10e6923b4a65fe266",
+            "count": 832,
+            "chunks": 58,
+            "stages": [
+              832,
+              0,
+              0
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:east:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "f186634b0824c35672989431d37c37a39df24b4dd03aa7ec8aec14a0f7d8c551",
+          "structureSHA": "d0e15ebb34885badd8699b9d771fa038f05a4e10469b9390b73369a12a8648ae",
+          "environmentDigest": "39fc25777ab9485a3524c9b8aaa55a4b80f2c607438378efb12113a0d6255f43",
+          "affordanceSHA": "23fab2e4010a9659d3d47b5850f93361e3510b1ab32c471c0842ada0160c2184",
+          "coverSHA": "5503e96eccd9d4066223ac82b23823ae721491b4a4caed7efb07106176f239ee",
+          "depthSHA": "8887adc6424473181f022ba78cbbda39d4042f7739f74222302a67cdb5f24cac",
+          "plants": {
+            "sha": "35aea19fd0e9d0e47e3ae0c2d41bcd933f3cc56f4c29adadbb73de5f6db5c44c",
+            "count": 886,
+            "chunks": 64,
+            "stages": [
+              198,
+              415,
+              273
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:east:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 41,
+          "frameSHA": "f8a14b6bbeedad0ece66115a88d6b8ac5e8085fa6ac69c206c3d7d5db724fb60",
+          "structureSHA": "ca7321a9dc39e8020b4bf52f2efcfa05bcb5273fc7f4bf9e270595544a7b33a1",
+          "environmentDigest": "4226833b62d77401975cc3868f0894c8edb628519b94729632a04716a83a652d",
+          "affordanceSHA": "afbbc305ed67f55c887fc97d54d2f24d8f06f420e8fb53d04960d155ce21411e",
+          "coverSHA": "40244368897c835b5eb66ddc7f31080b5527ed48bcb5bd8b3ca9213815e3bd75",
+          "depthSHA": "15e767d19dcf0f9bff3e9a5eb0d3feb34e383a24f16e90eea7ee862c06346988",
+          "plants": {
+            "sha": "76b342082790333a42bdf2a671509113f8bb1cb7787959adeb2b43022ff99898",
+            "count": 879,
+            "chunks": 65,
+            "stages": [
+              140,
+              352,
+              387
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:east:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 42,
+          "frameSHA": "631e13aebcb559bfc9cf84a0093f3e9b0a864148455d1163f1a260182bb59ead",
+          "structureSHA": "390d126429c29227f317123df299c434c8c3f7855e52aaaf7237de2b72ca28b3",
+          "environmentDigest": "b9cd852628558fdc12f0fb35a1ad3a89b1fff32360e76a195c3f40c745192fa5",
+          "affordanceSHA": "9c3073d1e3ff14ae4597bff2b24733a767b6175b95c3bcb9b9319cc4b8d48f03",
+          "coverSHA": "c73801bb89e257f490004ae552f204e28ea3c8a5a45e21ac58a8760b8bffac21",
+          "depthSHA": "3f9d863a46e8c58e63c8151a337156ec3da3a2c7a0a57550150d602a4b721249",
+          "plants": {
+            "sha": "dd5578f4a82c286cf6d37b021a41200c9954f9f6fa8b5f2945d76d87d963bb32",
+            "count": 879,
+            "chunks": 65,
+            "stages": [
+              135,
+              348,
+              396
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:east:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "3a03f8f0fc3c13958fe36e05e152659a82c44fb9c740fb6d0e0e3ae4977b2427",
+          "structureSHA": "36afdc83c9b41ea20c3fa7e2acee1903ec8e98a7b3b9a737935840eefcfbad44",
+          "environmentDigest": "e09de8f5678f68a2c32fdd381958fd5ed424257da905dee4b107b8d2a1047cb4",
+          "affordanceSHA": "ebfa883a1eb62ac0dc196f7c12633a75950d7fa45a5c5af951389f2ad0cb6c81",
+          "coverSHA": "acd3e1860bba48ee09e207a3076a61cf61aa33c228b60124043fc9ec8841f56c",
+          "depthSHA": "57775fc29f0583b29f469f3bab3e3f686decbb516b89517bae8074c6b16c68ca",
+          "plants": {
+            "sha": "118fbdd50abef0cb7b4a2efa18cb4c9310d10f8ff17df23c9c557f0e6c66f160",
+            "count": 895,
+            "chunks": 65,
+            "stages": [
+              81,
+              257,
+              557
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:east:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "a5e379207b97f7fbea198a33491bb467f5c9b3b8a477efcc3df3d3fb3c25180b",
+          "structureSHA": "7e3bbc77a0c68ef0a4e50d006be7bf77bae914695d61a1dcb42241ae881a3cde",
+          "environmentDigest": "03a0ed65ba174ca67e299ff51723c7310415402908f36e70578b9a9b59211188",
+          "affordanceSHA": "ebecb94ab8bf8fb6c88c2b957167e6471e7a4c152eb091738a93acd235bb6708",
+          "coverSHA": "917dcb9edea2c5ac44b37cbb34aaabf9f3af5698ab68a8970756a70b94c1944f",
+          "depthSHA": "62d928bcd8e82ecbf549b34baee7ce6dd0f9b6c554c64c508ce1fa7327053f47",
+          "plants": {
+            "sha": "6a06d249b3ecd6a543da78d51c0680d985cbf77c16e2adbe14377db5b4028a15",
+            "count": 900,
+            "chunks": 66,
+            "stages": [
+              53,
+              184,
+              663
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:east:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "5c86ed0d49a11b9041cfac54a5607bb8c17da9b389ccc94e91619a8545019132",
+          "structureSHA": "0936bd631d56571c470d1fb0f45488f416430c395c251601930a2588ed9fd8e4",
+          "environmentDigest": "9c21cbea6a6056bb9a4bd7b0d17f0d7b332044964f5566b99f249938a42035f6",
+          "affordanceSHA": "f0e46a12b35cff456f2d86b5f0291239cbfd7615050dad81d5cbeae6a1e64e5c",
+          "coverSHA": "05cecfeb7928a47a3189f0cc897a34ee491211d7e0ea063d3baab6bda72529a3",
+          "depthSHA": "694e3fac246d61b7122430516407e2d98f938b7d7905fa4e6fbdb26509bf92b7",
+          "plants": {
+            "sha": "1fb21a68f1134620d97021edcfe857c21d708c4675a5aa611ff0678f420fea30",
+            "count": 898,
+            "chunks": 66,
+            "stages": [
+              53,
+              182,
+              663
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:east:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "0177d4eda1810124aae06d5c3b56a6f2e8ef709bdd93cab2c9521b6ca2c2945e",
+          "structureSHA": "75f3b789cead09fa9f4c970de138085bd2d4c669b6fa6e14dd1c8de286187d12",
+          "environmentDigest": "88eaac7e304e816ef960842ee0fd683106ee4706e61f6bf1046b8cbf928a5bcd",
+          "affordanceSHA": "63aff6bc4bd9933e15851e39450ace4f1e918bbf38dece8a9912a64ff9332ace",
+          "coverSHA": "16f5b80b1ddd67231b2387194f5fdb19890aeccbe7f0014d2f8040d4600f67b0",
+          "depthSHA": "48d2f4e6de9f78395ff4fb7be77922d852c1859b46f3526fbf2c1f855717f792",
+          "plants": {
+            "sha": "eeb0c8cdc4349d03a25d5800f56b1aeb94ae3be9a9fd1dcc9c1eeeca63ca06eb",
+            "count": 909,
+            "chunks": 64,
+            "stages": [
+              51,
+              141,
+              717
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:east:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical",
+      "experiment": "disturbance",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-community",
+        "worldId": "living:body-one:basin:dt005a:bio01c:disturbance",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01C",
+          "parentDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "response": "disturbance",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "communityPolicy": "community-resources-v1",
+          "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              2307,
+              1611,
+              5478,
+              5303,
+              3243,
+              4180,
+              7609,
+              11946,
+              12899,
+              15103,
+              13510,
+              1259,
+              10114,
+              10818,
+              4993,
+              13111,
+              3688,
+              13062,
+              7024
+            ],
+            "initialCells": 964,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance in disturbance case; controlled withdrawal at day90 only in withdrawal case"
+        }
+      },
+      "descriptorSHA": "79379cd05adae8c5f8f42414a59d0217dd19014d899b3e6c4c2c195e43471c17",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "2c41ac2c019c4b9743c7bc6161646549d61d575e1fe1a53e5f0d34be0cd32c9c",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+          "environmentDigest": "c85f3d0f56645887f04990963db99f6937e0a4ea5fda9a404a703bfed15d805e",
+          "affordanceSHA": "29d5b0d171ca397245d8d67b27a62d86612200dd297cc2ac8754a73089dbbd63",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+            "count": 806,
+            "chunks": 53,
+            "stages": [
+              806,
+              0,
+              0
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:disturbance:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "structureSHA": "b0ab5a424f5a97e12e678da252d66d61ac86651dfb1ec64e07f6bb3f16a33e17",
+          "environmentDigest": "bcbfdcb33abca78b384b5044a4fd5aa0226433fa47f5d72698ab035ff6702e05",
+          "affordanceSHA": "908cd131aa6bb25b0c464c1bddcd57b044b56fde61c9465a4e0479763e7e30f0",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "0076e006a8cc4ea060ed0666e8f23264ba431f4fafb1a775e8bf5d48dcdac50a",
+            "count": 852,
+            "chunks": 56,
+            "stages": [
+              188,
+              402,
+              262
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:disturbance:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 41,
+          "frameSHA": "55631c5fa55c24f044f926425948704c43f0567e0789a9a857fe083a3ad1c5b9",
+          "structureSHA": "3b7d360c52065f41634b604881f32a8fcc498aeb2e710c812103e40dcec68436",
+          "environmentDigest": "26285dc3d9b06e0bb49859b4b2ade336e77d304e6d58528f61f2896c8da2ee6b",
+          "affordanceSHA": "007a0bd3acbe0559ec7db87342536d47497b948b86a19fd59b4ec500a9458a97",
+          "coverSHA": "98237c6ec775bd81dd5dd3759f5be1b088992b6ab98d7a1a40b33775c167c527",
+          "depthSHA": "c5666ea9e19982f7f55737ea43b0968a49c2908cb795371dc3cbb1bd095f92ee",
+          "plants": {
+            "sha": "fe9c4931a2bc8480a3da0d974d430288ff3705faf2594d95e0af7b2780f888b5",
+            "count": 821,
+            "chunks": 57,
+            "stages": [
+              129,
+              334,
+              358
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:disturbance:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 42,
+          "frameSHA": "16b4d1c64caa13a04515f3c6f32f5d6e922423e3b0d15bdf6bcb020e97cc2edb",
+          "structureSHA": "b0c5a6cf6209750972e62744c2ba5c58eb21259fb28f58510c2be1a307e410c2",
+          "environmentDigest": "041e1f06b4893a489f97b088ff804bafddf4ded7a97a9fe3a7606c446a895a61",
+          "affordanceSHA": "09b3a0d2484d7d5dae1299e9780ae475bfc5f727d495ad19f71174d60c9ec317",
+          "coverSHA": "addc4709294e4eb9ee392585d81497695cb0e0a530d64f0f105c26e7b4b7bef5",
+          "depthSHA": "9e9b99fb3b178176f9cac6f44d77b2fff34d7473c0d94360683e094312669a97",
+          "plants": {
+            "sha": "064d04f4c4a51882deebff505fe017a6e720dd99dbf394f3e10f2dc994eafa87",
+            "count": 784,
+            "chunks": 56,
+            "stages": [
+              120,
+              319,
+              345
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:disturbance:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "8e51bc0caf6dd5923bb4c00fcc93f0518768d739b0d5ad369ef175cde9054ad8",
+          "structureSHA": "276d13068f926a56b091089944c45b1cd73c97a7170d1dfd22efca4143415b64",
+          "environmentDigest": "f2896155345c7795fd3c46b4d3ad37c8cd5f6b1601e99a9328dc7b4f273a184d",
+          "affordanceSHA": "fb84df77f37ddd822905f9f805d6f689807ed6c9d5a8c856751049defdf84e3a",
+          "coverSHA": "17d3c5da05f99749dcc38fd81bb9108f8a02a563fa4bedf36be0e5f25e899bde",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "c448a1e13d1563aa87ca019f54cb80a8ee0f096c94b715dd38624a36156625ee",
+            "count": 787,
+            "chunks": 55,
+            "stages": [
+              70,
+              250,
+              467
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:disturbance:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "1cde8198cca0145a7eda5c66bee892d287d4ea5c29018862296ffa6d2c4ab46c",
+          "structureSHA": "306b434ac109e324d7008132d7b09170e4d23cda7ddb7767f594f4f80d62031a",
+          "environmentDigest": "dc02386f50f938352d8593eddb0ee20e2ef40b82cec066722ec0bd208f1e1f77",
+          "affordanceSHA": "17f600c8a5d7590315be7635612e57c8d35c5d62d649c3d06f831d68291a52df",
+          "coverSHA": "2001351fd66f83732653e795e8c4e18c38467ff9d396d73d19cd6001c45ec8c6",
+          "depthSHA": "48e3a2cc8468a9f9a8d52c9379dd7ae7fd824e54769e1eeb0fe6da23d55b5b63",
+          "plants": {
+            "sha": "09408f676b5c005eac085b8e038bd55a1c8573edb1dd30de1286a023e0651c80",
+            "count": 756,
+            "chunks": 53,
+            "stages": [
+              42,
+              161,
+              553
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:disturbance:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "01ecd206062d1b4d22106062350bd44e10841222facdc97ddf9b944e4966ec4c",
+          "structureSHA": "69d62bec7ec7f528a25d38aac4eded787efe4971598a681f99c051a76668af7f",
+          "environmentDigest": "04801b3c02a48b99982d56ce54d198db909bc223841eb11c6d85bd154b5667f9",
+          "affordanceSHA": "376212720dae580efba83be39baae1715bd171b3aa8e0336240662660956e2fb",
+          "coverSHA": "9054fb0d3b0eb6d1db3e0bed445102d8ade745719d0aa21728c41e24cba08981",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "plants": {
+            "sha": "de99cbf7fd4d61f1a6e43a7e46bb3ca8750e709c2026c03122a950f59ec303e0",
+            "count": 756,
+            "chunks": 53,
+            "stages": [
+              42,
+              160,
+              554
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:disturbance:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "2b688797b86eba6a277ed4fddceba47f924209705ce26abc9d5d60387e79f0e2",
+          "structureSHA": "d66818c2732fe5553726eeb8dd2667f625ebebab14c662319416d6cad3f725bb",
+          "environmentDigest": "d0bb6be844c29c4dde6c46e9b582bee091953630c734a6301a437d19e3d5d40f",
+          "affordanceSHA": "cd8c0ef74eafcad66faba09389945691a76245d98256494362c88e16efe0e7e8",
+          "coverSHA": "aea32de3f11fbea44418c3bf95d130c13abf326b5131097835a1862bdaa2c5cc",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "plants": {
+            "sha": "1bf3cb9b8d99824bdf4ba2b6ac7fc77f785364167f890478dd373451f3a60928",
+            "count": 760,
+            "chunks": 53,
+            "stages": [
+              38,
+              118,
+              604
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:disturbance:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "authored-control",
+      "experiment": "community",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-community",
+        "worldId": "control:supplied:basin:dt005a:bio01c:community",
+        "region": "control:authored-basin",
+        "localRegionAlias": "region",
+        "body": null,
+        "epoch": 0,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "authored-control",
+          "revision": "supplied",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "unknown",
+          "atlasSHA": null,
+          "anchorSHA": null,
+          "featureIds": [],
+          "historyAuthority": "matched supplied heightfield control; no geological ancestry claim"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01C",
+          "parentDescriptorSHA": "797ef49b75f7c345ce1a29d70328849608e8c4e56d05ca72cf3b095a7c1e5550",
+          "response": "community",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "communityPolicy": "community-resources-v1",
+          "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              2307,
+              1611,
+              5478,
+              5303,
+              3243,
+              4180,
+              7609,
+              11946,
+              12899,
+              15103,
+              13510,
+              1259,
+              10114,
+              10818,
+              4993,
+              13111,
+              3688,
+              13062,
+              7024
+            ],
+            "initialCells": 964,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance in disturbance case; controlled withdrawal at day90 only in withdrawal case"
+        }
+      },
+      "descriptorSHA": "efe257e30417582de445a16288d79308fdae3772b5d91b35ae630f61c4482228",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "fce63a673c37d130f5a7a2ab832b9809191ebc2e1fb24a902812bf9199aefb08",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+          "environmentDigest": "5b534b74728c426314bdf2ff495506a093debb6e73ab1dc7b697e39a4f7fcb5a",
+          "affordanceSHA": "541d5dc966d093aa61d61ac81f997a06d9617beb9fc3af813356f8ad767083fc",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+            "count": 806,
+            "chunks": 53,
+            "stages": [
+              806,
+              0,
+              0
+            ]
+          },
+          "held": {
+            "receiver": "control:supplied:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "structureSHA": "b0ab5a424f5a97e12e678da252d66d61ac86651dfb1ec64e07f6bb3f16a33e17",
+          "environmentDigest": "d33f5d83aa8a737bad6640e7fe1b9135fb3e83022e742060bb8268827e194360",
+          "affordanceSHA": "19fa4c3e6b865c87ce26fe8c74512db269f165c6eee23e64f657ee544aa0437f",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "0076e006a8cc4ea060ed0666e8f23264ba431f4fafb1a775e8bf5d48dcdac50a",
+            "count": 852,
+            "chunks": 56,
+            "stages": [
+              188,
+              402,
+              262
+            ]
+          },
+          "held": {
+            "receiver": "control:supplied:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 41,
+          "frameSHA": "55631c5fa55c24f044f926425948704c43f0567e0789a9a857fe083a3ad1c5b9",
+          "structureSHA": "3b7d360c52065f41634b604881f32a8fcc498aeb2e710c812103e40dcec68436",
+          "environmentDigest": "ab0c08e3f12e36278b825662de41a0113547548833e0c6b2fb7efb86cf534d39",
+          "affordanceSHA": "afe82e0b29156bb98fd76cac9e048cb60f387dbd9ec63581336f893ffe85e15c",
+          "coverSHA": "98237c6ec775bd81dd5dd3759f5be1b088992b6ab98d7a1a40b33775c167c527",
+          "depthSHA": "c5666ea9e19982f7f55737ea43b0968a49c2908cb795371dc3cbb1bd095f92ee",
+          "plants": {
+            "sha": "fe9c4931a2bc8480a3da0d974d430288ff3705faf2594d95e0af7b2780f888b5",
+            "count": 821,
+            "chunks": 57,
+            "stages": [
+              129,
+              334,
+              358
+            ]
+          },
+          "held": {
+            "receiver": "control:supplied:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 42,
+          "frameSHA": "320d9bfdd6d9d266009cc7b3f15e8e38e141155a8bb3edbd8934d2d21537ddcf",
+          "structureSHA": "3c8113de24f1fd18bb661c0ad8fc83302fb6f172b166a5394bf4b9c3d213b382",
+          "environmentDigest": "2268761ed3985223e7ff7239876279ef977813a49390f53302e9289951a5c337",
+          "affordanceSHA": "e820fbb446f851ecb9217ff922da3436f7a08315e561638676bad4615fe1eb05",
+          "coverSHA": "3c0603bd4aa1c9d25e437fc9ed4b578100600ecc47384c98671336863ae09d45",
+          "depthSHA": "9e9b99fb3b178176f9cac6f44d77b2fff34d7473c0d94360683e094312669a97",
+          "plants": {
+            "sha": "d4f0a8d5e507c22f1b2f99c5d566228fa79fc72350f6581c73f5cc1557b09519",
+            "count": 821,
+            "chunks": 57,
+            "stages": [
+              122,
+              332,
+              367
+            ]
+          },
+          "held": {
+            "receiver": "control:supplied:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "e257b0e8debd4d61bf29c88c51306c1db19749273355eb8ffe77e099f9f88f1b",
+          "structureSHA": "1a2ee09066beecde5f6b539fe5c6100c45c88fccd2ddfcdee28398941094c10c",
+          "environmentDigest": "b1521f77c17bea4a86f638ac34d73f24427c1cb35fbeca0f26a6119c65457316",
+          "affordanceSHA": "e8a1dff0504419a590e2944aa62922de7d07486258a58a386743d2f652827836",
+          "coverSHA": "bb39d1b9699d5d0e977d22cc26659292daaddc92ce2ec90cba7725a91d0e8b21",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "0d25175ef0e00e89417ff025d05e466be7e479f17c4ca2bab0edf6cea1728297",
+            "count": 824,
+            "chunks": 56,
+            "stages": [
+              70,
+              258,
+              496
+            ]
+          },
+          "held": {
+            "receiver": "control:supplied:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+          "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+          "environmentDigest": "ec3b69057561f4623a575b96573773a7057dea36adfab2d6f0d3d7e0a5242b16",
+          "affordanceSHA": "c7c908422f92bc4b045bfcd3ecca562ef77a1727416447d4fd01bff82d2197e4",
+          "coverSHA": "fc6eeb24cfb5599c8bb76eb98ab0738d58dc71ec2f1dc8ff94cae031db1719f4",
+          "depthSHA": "48e3a2cc8468a9f9a8d52c9379dd7ae7fd824e54769e1eeb0fe6da23d55b5b63",
+          "plants": {
+            "sha": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              166,
+              586
+            ]
+          },
+          "held": {
+            "receiver": "control:supplied:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "e889413413679c13c2b71669191d807fab77e86b2e3502167af82bc022cef712",
+          "structureSHA": "81c04177503328cddc6e9256b112a93a91c4bbbda26e7fb9afb2d5fd854db2a8",
+          "environmentDigest": "c130608b5b64dbafb85b78932467a4efc6522029f546beb0b0f709838de2f031",
+          "affordanceSHA": "71429636e9f7d73f519a59fa32a0a6798b1a53b4f77efdf313d9f0b875321e45",
+          "coverSHA": "1b3364806e6cd4cf065f202cce189c3a965bc62c4d5b485f9b938c89301eb990",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "plants": {
+            "sha": "20c5eb52d4c6e2b997e014a23766e4bb4a395283f67c1c1d6b31340fe396c39d",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              165,
+              587
+            ]
+          },
+          "held": {
+            "receiver": "control:supplied:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+          "structureSHA": "f8ce905f96c5064a7d8b09505dfea386a9ee68d23f7256f8a79e7328a93a1d95",
+          "environmentDigest": "c7db9cedb95a470d37ac90ba5f2ff2687ec6d821db8578d4714d527fd20c2650",
+          "affordanceSHA": "a48e491b8ab7d90c2ff71c6be623e9b954d2dd729bec693827e7235d0a9d9b90",
+          "coverSHA": "e3e5389af2545e13120c71074ea1a6db53eb999617a155d24530ecfb3682266e",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "plants": {
+            "sha": "c5f9c605c5b18b938ff5a917ec9f8c854285a6177e031f67f1135ad92bf35db2",
+            "count": 798,
+            "chunks": 54,
+            "stages": [
+              38,
+              121,
+              639
+            ]
+          },
+          "held": {
+            "receiver": "control:supplied:basin:dt005a:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical-north",
+      "experiment": "community",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-community",
+        "worldId": "living:body-one:north:dt005b:bio01c:community",
+        "region": "world:north",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-north",
+          "revision": "final",
+          "heightSHA": "69dcd36a2cfdbd3a54873be40666d00a556f03330837eb591377df59a11d131c",
+          "collarSHA": "ee610dfb615649864e0b42e91c4388f213436b0db6e55d54f6ac641a546f9668",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:north-rift:80013"
+          ],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            504
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -42.016658,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01C",
+          "parentDescriptorSHA": "1126fe4f54a97aefe4ba2913acb9bb9c6656eb587c25bb773416b8ef281d6aa0",
+          "response": "community",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "communityPolicy": "community-resources-v1",
+          "layoutSHA": "d8566496cfa2b8049861f1cd6da1da31a402df03fc717b107d10810b14714aeb",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              5566,
+              10470,
+              7827,
+              2307,
+              1611,
+              5478,
+              2719,
+              14183,
+              12268,
+              9244,
+              12037,
+              10956,
+              7609,
+              11946,
+              15103,
+              10111,
+              13510,
+              1259,
+              4767
+            ],
+            "initialCells": 980,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance in disturbance case; controlled withdrawal at day90 only in withdrawal case"
+        }
+      },
+      "descriptorSHA": "2000a7e2bf5faad9c6252acc5bf438bb30b3d56fc7649b7ba34544e150714000",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "2a6f43601d0112046fa9892daa3b1dd3971dc36d3177807a61ee26f3f44818ba"
+      },
+      "checkpointSHA": "661c50bc107ffb9f2e73ccd3de9f3754b744ba4d5df4d72d5c62580ed971f287",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+          "structureSHA": "be724f01ac6d3a114a3937729fecb1760108d44afde14aeef3bf361638e1da52",
+          "environmentDigest": "7b3fa8d7ac60acb4b71a7f7320fdd0668d646e1d4d750368780d41835ade71d9",
+          "affordanceSHA": "b91de1b18ac3a326fec1457241993b8797369ba3d776829b4d7b8a01a8ae3474",
+          "coverSHA": "bd546277f6632fe2989ddb5484ad9803e6a4bbe2cbde2d50f0d0c9702f295f0c",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "cb49c287b0536d746dba4f69fbfea262e1a98cf1263a10a881304dd40264c208",
+            "count": 833,
+            "chunks": 56,
+            "stages": [
+              833,
+              0,
+              0
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:north:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "46526f5812f75031a03e5125ac69c4946d59b98f294ed3d58a341ecb560a46c5",
+          "structureSHA": "50959864ef7ddd9713866743894419b143cfb2496597d81239288eeb0ff58c61",
+          "environmentDigest": "02279d7c3652a7bdd487a8b15cf19f10707c199667f4c852853aee2dfc519697",
+          "affordanceSHA": "4a4ed136424abc553612b8f6a9536fe0062c436ef2cb5fff5c9fff4ea6f78370",
+          "coverSHA": "8985f1617a0b520e5bf7af4adfea4d2709f92bdf6cbb9ebc2bb61ca9586275dd",
+          "depthSHA": "5775b23afcb2fd9d42c995dd2c7559e44af1ae857a30dceaf42fe04225b649ec",
+          "plants": {
+            "sha": "2a7b36f83994fa0fc551b488e9970448239812bdfabeb835372cce219c166464",
+            "count": 894,
+            "chunks": 62,
+            "stages": [
+              202,
+              421,
+              271
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:north:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 41,
+          "frameSHA": "49acd9c63433971dd5d70b8bdc7b0038da2a0d7898da95398e2cbfdae15cc1fc",
+          "structureSHA": "e343de85c44df860f6e5adde190d9b08d8a24f696e157ad8833530fa6cc87fd0",
+          "environmentDigest": "42aac7379ad6e2511ec8211581da4c0a6102e9f17ffe148011dcea13dfadca7d",
+          "affordanceSHA": "4b8e1235cf55a1e24f18db45ad03b6be61951cc6a359d855d699f0f088413209",
+          "coverSHA": "ec8aec625e91419d98d89f34a0c1bbf11038ad2356fbcd735ccfbf3b613261c6",
+          "depthSHA": "fba56aaf3e7331c845f68d97cf2c78c1b7f997ded4e77415d02b0245e1413e48",
+          "plants": {
+            "sha": "d6f50e5bd0f466943f4ff6b1db6bc4095f4a0d095ca8ada5e508a07ab418247f",
+            "count": 904,
+            "chunks": 64,
+            "stages": [
+              149,
+              368,
+              387
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:north:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 42,
+          "frameSHA": "ccb235322aef9b8fa1881e927eb5882c1b2c4a1908ec859b246186145075dc7c",
+          "structureSHA": "0fc28f87e90d25f19124ebc273dddce2f0165ef8770a5bb4fe301fa7ff87d7b1",
+          "environmentDigest": "e0d61bd985ca0b469b113404e73d7c6952efa94e49eda749bda0781415b26583",
+          "affordanceSHA": "ddefe6c6e53fdae34351ad3cfd2df82c71dd54247dc50fbbccc769a1a73e8f43",
+          "coverSHA": "c37e7a2c6cd1e5e1fcecca563504022b0e2e7fab95bde9f56928179b1d22225d",
+          "depthSHA": "2470a5bc46f8b256032aa8af100f98a35ee5fa98ff9ce97cb516a1afe737943b",
+          "plants": {
+            "sha": "53f8fccffc9924bf70322984292a73381b307cce82b6cdc97bd8cdb0bfff34e9",
+            "count": 902,
+            "chunks": 64,
+            "stages": [
+              145,
+              361,
+              396
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:north:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "b65a0ecb217a285100a684798d60642ea2a63df04a263effae603b3280cd367a",
+          "structureSHA": "a63c04a5b06c22879bf7f8898f87ab0efc792e7389eea2db701382361e10f914",
+          "environmentDigest": "8ef819f54164c8b4e61d449bbe7dbeb7d741ce455a48a65a0b5a3ebce17970c5",
+          "affordanceSHA": "6e8c063aae3e2caf90324d5f7a0af7b28918d88cb22568acfc3860a4497e0952",
+          "coverSHA": "2e7dcca89fdf4277bae4420530c1cbce7746cb260cf8442d593620649203165b",
+          "depthSHA": "6fbe861382dbde12c2e8d6d0e1bab52deef0c6052f3b3f657f0f1834c6beae17",
+          "plants": {
+            "sha": "f6306e47603b23d752363e4ac95ed7d8ab07efcb405508fac97b4c1f813b283b",
+            "count": 906,
+            "chunks": 64,
+            "stages": [
+              81,
+              264,
+              561
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:north:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "cb8d7eae9cbe24fecb924e2eeb3508899aa1879e5a9f530a7fc4f972139bc0fe",
+          "structureSHA": "bd63eb3a19e1151d24e95a7a29ac6c87d9c37c449da6f7864daa1651ab7930ed",
+          "environmentDigest": "450b529e35517362c9cbd6e7954fbc8e894f20db7ada9f2ff5ddfd3fb2463777",
+          "affordanceSHA": "31ee6dff4d8648b1d7eb869dc4f0e103fcde68192a060fb74251f51e8c168b44",
+          "coverSHA": "79d31bb600afeead42d257b910ceb6369a36606dcaa85567b18c91b42f879c4d",
+          "depthSHA": "aee37dedf43dab89077e92bc4e27f52bb4181794095901c11c9b0d7e8a848156",
+          "plants": {
+            "sha": "6218f2577059dab744b3d31aedba370f518287022532badb74694d84996bf507",
+            "count": 926,
+            "chunks": 64,
+            "stages": [
+              58,
+              195,
+              673
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:north:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "72f4b25d6257877225ff8635ccdca36d30a3a4016ac61b53c13cac99bb504b1d",
+          "structureSHA": "acf388978fcf02b45201567f7a840c2e10d293f01519671b918e7d7c4060ecea",
+          "environmentDigest": "094f2ece63ad1328b4a8f6ffb119716cc07ff5e2c23833d4ceb84e591baef663",
+          "affordanceSHA": "76804569e47864a665f50f6b62f188f41f2046148fb3031f5453432606eeeace",
+          "coverSHA": "4e175c6bf2b84a3733959b5ad3689d2f07e04f2faaa9cd79b3978cde1081eeb9",
+          "depthSHA": "23c50fbecad1373486894aa6c2449d0a01e630a91846d81501b4672c296ccc94",
+          "plants": {
+            "sha": "2004df842028d17d8ec0b51f5b523db98eaf4d61e05ac640710c9083ff129496",
+            "count": 926,
+            "chunks": 64,
+            "stages": [
+              57,
+              194,
+              675
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:north:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "31a8f1fa2be4be95b72b7e2c804f05a8324b32dcda6fe674169dd371f009813a",
+          "structureSHA": "519cf7ec132b8ff11f4c4c45ded1a29937de9716e36140e04319bee2d1268162",
+          "environmentDigest": "2db126843629fe051488b2b8383794db656466c199764a1f36e6fee02f4ffe7f",
+          "affordanceSHA": "1e3cefe856a867b1cce8ae978f30efac694d3c41349dc1f921964ad0ca955d55",
+          "coverSHA": "c91bec18101e091120d90ec950410be5bba1f149cc2566333a3e978c77c0a9cd",
+          "depthSHA": "71d09dfa2c15c72e1f7214c57b3fdc88f24a5336b6a1edf2e9f526306788a127",
+          "plants": {
+            "sha": "05990600706000f6a1f5c0698c064279db69134d55538f385d8004264bd44293",
+            "count": 953,
+            "chunks": 64,
+            "stages": [
+              50,
+              151,
+              752
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:north:dt005b:bio01c:community:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical",
+      "experiment": "withdrawal",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-community",
+        "worldId": "living:body-one:basin:dt005a:bio01c:withdrawal",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01C",
+          "parentDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "response": "withdrawal",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "communityPolicy": "community-resources-v1",
+          "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              2307,
+              1611,
+              5478,
+              5303,
+              3243,
+              4180,
+              7609,
+              11946,
+              12899,
+              15103,
+              13510,
+              1259,
+              10114,
+              10818,
+              4993,
+              13111,
+              3688,
+              13062,
+              7024
+            ],
+            "initialCells": 964,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance in disturbance case; controlled withdrawal at day90 only in withdrawal case"
+        }
+      },
+      "descriptorSHA": "31f39e163ef28e634199b65ae384bad22bd311fc84f67bb7b055703968dc21ce",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "104c6c29a71b5e0292481c50d597fcc7a39b3c400db3905061183ea2a6615cbe",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+          "environmentDigest": "d9ba1c9c61b27314c35ca0f58c8304065868954833e727a80a566aa791b8265a",
+          "affordanceSHA": "c337dce287c3a0caa491b3dc01a217b77c288bd3628110d5fdc986636da4890b",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+            "count": 806,
+            "chunks": 53,
+            "stages": [
+              806,
+              0,
+              0
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:withdrawal:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "structureSHA": "b0ab5a424f5a97e12e678da252d66d61ac86651dfb1ec64e07f6bb3f16a33e17",
+          "environmentDigest": "b7efc731886719714f893fcefe6f28d3127a3b93100b926c3882d3663fd9478d",
+          "affordanceSHA": "0d7618bb70e20896c0fd554ad091558a76d07edef12dc5a5af6dd1443c788e4a",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "0076e006a8cc4ea060ed0666e8f23264ba431f4fafb1a775e8bf5d48dcdac50a",
+            "count": 852,
+            "chunks": 56,
+            "stages": [
+              188,
+              402,
+              262
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:withdrawal:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 41,
+          "frameSHA": "55631c5fa55c24f044f926425948704c43f0567e0789a9a857fe083a3ad1c5b9",
+          "structureSHA": "3b7d360c52065f41634b604881f32a8fcc498aeb2e710c812103e40dcec68436",
+          "environmentDigest": "d613e7b9dd535b3b1c374c7df9dbdea0129deb86afd213cddb050ac617dfa5fa",
+          "affordanceSHA": "eb282aea83ec8be7657eb07bf1f4fd9442842b771270355461628531254a8a78",
+          "coverSHA": "98237c6ec775bd81dd5dd3759f5be1b088992b6ab98d7a1a40b33775c167c527",
+          "depthSHA": "c5666ea9e19982f7f55737ea43b0968a49c2908cb795371dc3cbb1bd095f92ee",
+          "plants": {
+            "sha": "fe9c4931a2bc8480a3da0d974d430288ff3705faf2594d95e0af7b2780f888b5",
+            "count": 821,
+            "chunks": 57,
+            "stages": [
+              129,
+              334,
+              358
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:withdrawal:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 42,
+          "frameSHA": "320d9bfdd6d9d266009cc7b3f15e8e38e141155a8bb3edbd8934d2d21537ddcf",
+          "structureSHA": "3c8113de24f1fd18bb661c0ad8fc83302fb6f172b166a5394bf4b9c3d213b382",
+          "environmentDigest": "789a2e038254fcf0fceecc2164983daaaee54dc99052c7d2005e54d4ebfa6a7b",
+          "affordanceSHA": "ecc48f261ed800389e42d80324338efd0d0e4e8400216940f2107cde16adfdf1",
+          "coverSHA": "3c0603bd4aa1c9d25e437fc9ed4b578100600ecc47384c98671336863ae09d45",
+          "depthSHA": "9e9b99fb3b178176f9cac6f44d77b2fff34d7473c0d94360683e094312669a97",
+          "plants": {
+            "sha": "d4f0a8d5e507c22f1b2f99c5d566228fa79fc72350f6581c73f5cc1557b09519",
+            "count": 821,
+            "chunks": 57,
+            "stages": [
+              122,
+              332,
+              367
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:withdrawal:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "e257b0e8debd4d61bf29c88c51306c1db19749273355eb8ffe77e099f9f88f1b",
+          "structureSHA": "1a2ee09066beecde5f6b539fe5c6100c45c88fccd2ddfcdee28398941094c10c",
+          "environmentDigest": "f1339ceb0aa907dea2f9b7c080879b385a71a3129493f643f70e22f6ca3c9794",
+          "affordanceSHA": "db304f82f5bdede25a95d404538290409c8ecc79e4f46503fff64648473b3da3",
+          "coverSHA": "bb39d1b9699d5d0e977d22cc26659292daaddc92ce2ec90cba7725a91d0e8b21",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "0d25175ef0e00e89417ff025d05e466be7e479f17c4ca2bab0edf6cea1728297",
+            "count": 824,
+            "chunks": 56,
+            "stages": [
+              70,
+              258,
+              496
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:withdrawal:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+          "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+          "environmentDigest": "226058ca37857063be899e7d9a7b9acaa0b6ff270fde3811222bf34f56902045",
+          "affordanceSHA": "7d6fb7d43b97674cb01006cd52ccc0060999e0506931f816822fa94972554ab0",
+          "coverSHA": "fc6eeb24cfb5599c8bb76eb98ab0738d58dc71ec2f1dc8ff94cae031db1719f4",
+          "depthSHA": "48e3a2cc8468a9f9a8d52c9379dd7ae7fd824e54769e1eeb0fe6da23d55b5b63",
+          "plants": {
+            "sha": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              166,
+              586
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:withdrawal:control-custody",
+            "units": 0,
+            "byKind": {
+              "timber": 0,
+              "browse": 0,
+              "forage": 0,
+              "seed-forage": 0
+            },
+            "seedWithdrawnByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "lotCount": 0
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "c2f6db903e43d0fd4ae89f23ee309855c7806e73fed1bc2a82bfb9ea8fc4e52f",
+          "structureSHA": "9830171e52f08dbc96ebbdd2e944a0271ec398621af68b0e282defb54dcd0e1c",
+          "environmentDigest": "7100a7dfba641ae5516e4e4a5326e6a5e67e87f106fe2408bd277bf03a500c6d",
+          "affordanceSHA": "019f5ea11c19568bd36556bf5469d2d35aa4de1daeb8eafea6eb4addc30d93d5",
+          "coverSHA": "a59abd85c694715cf90cabef63d4b93f0c681854ae8d51ca4e0941d960f79f26",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "plants": {
+            "sha": "0ed65f34e0da302a7bdef18ab495e46d5076d778f6b89f0e5a0c02a3bd46e0cf",
+            "count": 775,
+            "chunks": 53,
+            "stages": [
+              42,
+              164,
+              569
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:withdrawal:control-custody",
+            "units": 6746137,
+            "byKind": {
+              "timber": 3022192,
+              "browse": 1867645,
+              "forage": 1813794,
+              "seed-forage": 42506
+            },
+            "seedWithdrawnByGuild": [
+              34693,
+              7429,
+              0,
+              384,
+              0
+            ],
+            "lotCount": 288
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "10a82e9e3d99e1ca566b4d9112170989cd5e14495d762723e4ed7e35c580190b",
+          "structureSHA": "3c0849f778c3cf86e70e28afa13f2436a9376896de5c4359a77417c3d6e4839a",
+          "environmentDigest": "de393fefae18472614e0f98ad62c9de32b07b8b25459c6c1ea092b564bf9cabe",
+          "affordanceSHA": "7d2313f508276acf3595205def85b13b0694acc69af810a44600726b6690ae0c",
+          "coverSHA": "fe2a00bf0242b665e263065bfab85f1757000347a8c5e9e42accf0f783755ded",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "plants": {
+            "sha": "06bfcc104d4999ab106baee4c72754f35d11b91c3a97b626dceb9ea678ef108a",
+            "count": 779,
+            "chunks": 54,
+            "stages": [
+              38,
+              120,
+              621
+            ]
+          },
+          "held": {
+            "receiver": "living:body-one:basin:dt005a:bio01c:withdrawal:control-custody",
+            "units": 6746137,
+            "byKind": {
+              "timber": 3022192,
+              "browse": 1867645,
+              "forage": 1813794,
+              "seed-forage": 42506
+            },
+            "seedWithdrawnByGuild": [
+              34693,
+              7429,
+              0,
+              384,
+              0
+            ],
+            "lotCount": 288
+          }
+        }
+      ],
+      "controls": {
+        "restoredDay89Exact": true,
+        "wrongVariantCheckpointDenied": true,
+        "wrongSourceDenied": true,
+        "wrongReceiverDenied": true,
+        "inaccessibleDenied": true,
+        "wetDenied": true,
+        "reserveOverrunDenied": true,
+        "actualStaleAndOverlap": {
+          "stale": 73,
+          "overlapInsufficient": 73,
+          "duplicate": 1
+        },
+        "heldUnits": 6746137
+      }
+    }
+  ],
+  "browser": {
+    "boots": [
+      {
+        "mode": "historical",
+        "experiment": "community",
+        "ms": 5837,
+        "throttle": 4
+      },
+      {
+        "mode": "historical",
+        "experiment": "withdrawal",
+        "ms": 1903,
+        "throttle": 1
+      },
+      {
+        "mode": "historical-northeast",
+        "experiment": "community",
+        "ms": 1590,
+        "throttle": 1
+      }
+    ],
+    "results": [
+      {
+        "mode": "historical",
+        "experiment": "community",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "affordanceSHA": "920e0fd2c6c534db4ea388cd7c6ea886015a220204d3b0ad5d0bdc8f812aece3",
+        "environmentDigest": "b4129e28ac9b1891017f1d4ffa9b43a7f0fcd263d33be07f85fb36006651edd7",
+        "plants": 806,
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "maxStageHeightErrorM": 0.004988985342669533,
+        "rebuilt": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "community",
+        "day": 30,
+        "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+        "structureSHA": "b0ab5a424f5a97e12e678da252d66d61ac86651dfb1ec64e07f6bb3f16a33e17",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "affordanceSHA": "de70aa129aa54a5113bd517686d1ecbfb606e744492a01e75cd1b6ca86e74a4b",
+        "environmentDigest": "154dec762121947092bdeaaaaae55a6c0e125a9bf8d441232f0ea9c0650c98b8",
+        "plants": 852,
+        "plantSHA": "0076e006a8cc4ea060ed0666e8f23264ba431f4fafb1a775e8bf5d48dcdac50a",
+        "stages": [
+          188,
+          402,
+          262
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 103,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 364.381611759349,
+            "meanTopM": 3.537685551061641
+          },
+          {
+            "trees": 195,
+            "minTopM": 3.81813839096953,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 1107.6199398131923,
+            "meanTopM": 5.680102255452268
+          },
+          {
+            "trees": 64,
+            "minTopM": 5.083641736479585,
+            "maxTopM": 10.535821575497028,
+            "totalTopM": 480.681843214016,
+            "meanTopM": 7.510653800219
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993795872431317,
+        "rebuilt": 55,
+        "retained": 1,
+        "geometry": 101958,
+        "held": 0,
+        "timber": 19166051,
+        "patchCover": 15.641787193
+      },
+      {
+        "mode": "historical",
+        "experiment": "community",
+        "day": 60,
+        "frameSHA": "e257b0e8debd4d61bf29c88c51306c1db19749273355eb8ffe77e099f9f88f1b",
+        "structureSHA": "1a2ee09066beecde5f6b539fe5c6100c45c88fccd2ddfcdee28398941094c10c",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "affordanceSHA": "44509b882cf766a40ca470d1d765c7d5403a4b68ccfb557c5599573d3ec2dbd7",
+        "environmentDigest": "3512ff4bfe3e1e95f1e7f6330a915e25e41e98de9edd961865a3d5b21f991019",
+        "plants": 824,
+        "plantSHA": "0d25175ef0e00e89417ff025d05e466be7e479f17c4ca2bab0edf6cea1728297",
+        "stages": [
+          70,
+          258,
+          496
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 38,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 134.38266873746264,
+            "meanTopM": 3.5363860194069114
+          },
+          {
+            "trees": 159,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 933.1247343553135,
+            "meanTopM": 5.8687090211026005
+          },
+          {
+            "trees": 172,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.535821575497028,
+            "totalTopM": 1300.9758909316556,
+            "meanTopM": 7.563813319370091
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 52,
+        "retained": 4,
+        "geometry": 101958,
+        "held": 0,
+        "timber": 50271332,
+        "patchCover": 15.90111351
+      },
+      {
+        "mode": "historical",
+        "experiment": "community",
+        "day": 120,
+        "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+        "structureSHA": "f8ce905f96c5064a7d8b09505dfea386a9ee68d23f7256f8a79e7328a93a1d95",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "affordanceSHA": "047ece9ae46c41428231952e29ed209125362a9f7712d336faa4b9de3b5c8259",
+        "environmentDigest": "bc4b1e78dfbc06368b9a03505e657751ae4945e2b7eacbe1cdc9a398c2c4d35a",
+        "plants": 798,
+        "plantSHA": "c5f9c605c5b18b938ff5a917ec9f8c854285a6177e031f67f1135ad92bf35db2",
+        "stages": [
+          38,
+          121,
+          639
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 82,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 471.5817795560448,
+            "meanTopM": 5.750997311659083
+          },
+          {
+            "trees": 301,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2309.4676507240742,
+            "meanTopM": 7.672650002405562
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 50,
+        "retained": 4,
+        "geometry": 101958,
+        "held": 0,
+        "timber": 89419367,
+        "patchCover": 16.712933527
+      },
+      {
+        "mode": "historical",
+        "experiment": "withdrawal",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "affordanceSHA": "c337dce287c3a0caa491b3dc01a217b77c288bd3628110d5fdc986636da4890b",
+        "environmentDigest": "d9ba1c9c61b27314c35ca0f58c8304065868954833e727a80a566aa791b8265a",
+        "plants": 806,
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "maxStageHeightErrorM": 0.004988985342669533,
+        "rebuilt": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "withdrawal",
+        "day": 89,
+        "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+        "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "affordanceSHA": "7d6fb7d43b97674cb01006cd52ccc0060999e0506931f816822fa94972554ab0",
+        "environmentDigest": "226058ca37857063be899e7d9a7b9acaa0b6ff270fde3811222bf34f56902045",
+        "plants": 794,
+        "plantSHA": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+        "stages": [
+          42,
+          166,
+          586
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 112,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 652.1116145715855,
+            "meanTopM": 5.822425130103442
+          },
+          {
+            "trees": 250,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1909.992854425685,
+            "meanTopM": 7.63997141770274
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 54,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "timber": 72784544,
+        "patchCover": 16.230157835
+      },
+      {
+        "mode": "historical",
+        "experiment": "withdrawal",
+        "day": 90,
+        "frameSHA": "c2f6db903e43d0fd4ae89f23ee309855c7806e73fed1bc2a82bfb9ea8fc4e52f",
+        "structureSHA": "9830171e52f08dbc96ebbdd2e944a0271ec398621af68b0e282defb54dcd0e1c",
+        "lotsSHA": "43181f11ce45146275ba3b868b9ab84dddbe2316f668a9b0476ff81e39c9fce7",
+        "affordanceSHA": "019f5ea11c19568bd36556bf5469d2d35aa4de1daeb8eafea6eb4addc30d93d5",
+        "environmentDigest": "7100a7dfba641ae5516e4e4a5326e6a5e67e87f106fe2408bd277bf03a500c6d",
+        "plants": 775,
+        "plantSHA": "0ed65f34e0da302a7bdef18ab495e46d5076d778f6b89f0e5a0c02a3bd46e0cf",
+        "stages": [
+          42,
+          164,
+          569
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 112,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 652.1116145715855,
+            "meanTopM": 5.822425130103442
+          },
+          {
+            "trees": 239,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1823.9641728126987,
+            "meanTopM": 7.631649258630539
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 5,
+        "retained": 48,
+        "geometry": 101958,
+        "held": 6746137,
+        "timber": 70329864,
+        "patchCover": 9.545057326
+      },
+      {
+        "mode": "historical",
+        "experiment": "withdrawal",
+        "day": 120,
+        "frameSHA": "10a82e9e3d99e1ca566b4d9112170989cd5e14495d762723e4ed7e35c580190b",
+        "structureSHA": "3c0849f778c3cf86e70e28afa13f2436a9376896de5c4359a77417c3d6e4839a",
+        "lotsSHA": "43181f11ce45146275ba3b868b9ab84dddbe2316f668a9b0476ff81e39c9fce7",
+        "affordanceSHA": "7d2313f508276acf3595205def85b13b0694acc69af810a44600726b6690ae0c",
+        "environmentDigest": "de393fefae18472614e0f98ad62c9de32b07b8b25459c6c1ea092b564bf9cabe",
+        "plants": 779,
+        "plantSHA": "06bfcc104d4999ab106baee4c72754f35d11b91c3a97b626dceb9ea678ef108a",
+        "stages": [
+          38,
+          120,
+          621
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 81,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 465.0939242265659,
+            "meanTopM": 5.741900299093406
+          },
+          {
+            "trees": 287,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2200.606098263546,
+            "meanTopM": 7.667617067120369
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 45,
+        "retained": 9,
+        "geometry": 101958,
+        "held": 6746137,
+        "timber": 85577718,
+        "patchCover": 10.180580761
+      },
+      {
+        "mode": "historical-northeast",
+        "experiment": "community",
+        "day": 0,
+        "frameSHA": "963a70b0281b1a595d97d6171914fb21112fb2b87245f4c339b1f01f2dae4e21",
+        "structureSHA": "8eb93e573a60a92298207a847bb1b418738f6a0197bd47ab82a3706bde14ddee",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "affordanceSHA": "4fc42a7fe2f654fc2d840ab9fa660d936c9215b4045b7e01de103993c3750579",
+        "environmentDigest": "25799e6d32e9e955141142abc567c8204c806fa271823fd3524bae6fd4933873",
+        "plants": 826,
+        "plantSHA": "0e340537f604e71611a78f5b50b2d2cadc5d9ca297354539f10eb42e750b340e",
+        "stages": [
+          826,
+          0,
+          0
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 351,
+            "minTopM": 2.497845953525122,
+            "maxTopM": 4.587885373617425,
+            "totalTopM": 1234.6503515082402,
+            "meanTopM": 3.5175223689693453
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "maxStageHeightErrorM": 0.004998221776680578,
+        "rebuilt": 56,
+        "retained": 0,
+        "geometry": 31752,
+        "held": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical-northeast",
+        "experiment": "community",
+        "day": 120,
+        "frameSHA": "3d620e02cfa68f2632bfe90a4c00e47adca972ff604d64a1bacd0299f080117a",
+        "structureSHA": "8c719263ea3f3a87d8f9a1b8817c4a9846975ad102973676ddbb607c29f202c3",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "affordanceSHA": "34f200d663c2534013abd733d0a2bb94a27002c8d90d1df953a57091f28a103f",
+        "environmentDigest": "b7c428b29d9c4fcbff80e2249e872cbae2c82295a43ba8834c3a52b6868b9bb3",
+        "plants": 961,
+        "plantSHA": "1b9434d17e2ba279dbec717a0a779b079abd1553ac3ba0e04744ee7163b55b6b",
+        "stages": [
+          48,
+          149,
+          764
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 30,
+            "minTopM": 2.541640700776945,
+            "maxTopM": 4.4426807891349185,
+            "totalTopM": 105.02879882905927,
+            "meanTopM": 3.5009599609686424
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7756181162368705,
+            "maxTopM": 7.668211453939691,
+            "totalTopM": 632.6498947056457,
+            "meanTopM": 5.804127474363722
+          },
+          {
+            "trees": 370,
+            "minTopM": 5.055911367953833,
+            "maxTopM": 10.678313705053874,
+            "totalTopM": 2843.8117261456323,
+            "meanTopM": 7.685977638231439
+          }
+        ],
+        "maxStageHeightErrorM": 0.004995145277351898,
+        "rebuilt": 64,
+        "retained": 0,
+        "geometry": 31752,
+        "held": 0,
+        "timber": 105622280,
+        "patchCover": 16.421095141
+      }
+    ],
+    "geometryRetained": true,
+    "exact": true
+  },
+  "qualification": "Actual native non-owning cover development partition, actual resource claims and controlled typed custody, preserved physical BIO01B no-consumption, actual stage-sampled native Stratum projection; exact finite ledger and lasting withdrawal contrast. No resource mass, calories, occupant, plot fabrication, canopy/seed double counting, private compute or old source changes."
+}
