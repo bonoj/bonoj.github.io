@@ -100,3 +100,6 @@ PA01/02 can proceed while hydrology/strata qualification waits if writes limited
 
 
 DT004B qualified finite source-owned node strata and actual reworked material provenance ([contract](STRATIGRAPHY-CONTRACT.md), [evidence](evidence/DT004B-material-stratigraphic-exposure.json)). PA08 may consume that qualified owner, lot balances and declared material erosion-response classes, never infer physical density/strength or general geological aerosol/phase properties. Explicit volume-to-mass calibration needed before kg accounting; existing source lots remain conserved volume. PA01 cursor unchanged.
+
+
+DT004C provides actual bounded 4-region planar atlas with canonical addresses/adjacency, shared source and explicit owner/overlap boundaries ([atlas contract](ATLAS-CONTRACT.md), [evidence](evidence/DT004C-connected-atlas-and-scale-interface.json)). PA06 can use these verified adjacency edges and transforms as future nested exchange boundary basis, not assert physical weather yet; no cross-region water/air/route transfer implemented, exact inherited material lots owned once. PA07 global atmosphere still needs global body/frame. PA01 cursor unchanged.
