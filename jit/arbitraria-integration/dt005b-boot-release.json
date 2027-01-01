@@ -1,0 +1,245 @@
+{
+  "id": "DT005B-boot-repair",
+  "priorMaster": "0e04064705bf9fb4e962a2d207405ac64a8a6f59",
+  "source": "e524c16536f5e5b5696f8be214b5cb2c892aa392",
+  "packetSource": "b262870d1c0c7b47e7825459ff8e303895fbd6c4",
+  "nativeRun": 53108640701,
+  "browserRun": 53108816284,
+  "packets": [
+    {
+      "mode": "historical",
+      "sha": "588de09cc018d2954192aa3e4bcacff778bf5ee729e92f400e039746c51e0079",
+      "buildMs": 21062.897225999997,
+      "transportMs": 14.431803999999829,
+      "bytes": 359989,
+      "checkpoint": "5b39a21c0fced44276c49f8de78b523e4c11347b287d3bb682c2e083b3c2a0f7"
+    },
+    {
+      "mode": "historical-east",
+      "sha": "f26d58a4abd21b24dbf0621ca1c1c570e98e2c60b9be189e5c4a12116adacceb",
+      "buildMs": 18538.971605,
+      "transportMs": 11.056030000007013,
+      "bytes": 366895,
+      "checkpoint": "0068379807f91f2fe4bcbd587b41135a01b31179ad99ae9d051a370db55093ce"
+    },
+    {
+      "mode": "historical-north",
+      "sha": "c1d0a13b32073616d444b81a2b34913e9c745fe9451fc0785fb8b8a068f29e97",
+      "buildMs": 98.7432570000019,
+      "transportMs": 11.261703999996826,
+      "bytes": 358612,
+      "checkpoint": "ba9272f098da954aae41c3ba9a06a631e225949ef814f765f1c6b7f033e13783"
+    },
+    {
+      "mode": "historical-northeast",
+      "sha": "ce08a9dc6ff71ba0808e03d7cba7061762c0617de2ec6fd80794e389e67d2f56",
+      "buildMs": 192.289721000001,
+      "transportMs": 11.25762499999837,
+      "bytes": 366130,
+      "checkpoint": "cd291a700be14e40cc68a50049e9fe3abd99e8ff450f4b6cbb7d555fb861522c"
+    },
+    {
+      "mode": "authored-control",
+      "sha": "e8e44f1c8de4ad05d694dbaacc45e48f467d8f9f450199883f6a876529db2336",
+      "buildMs": 14.699744999998074,
+      "transportMs": 11.396066999994218,
+      "bytes": 357222,
+      "checkpoint": "dc730ba98997e5341f49889abc65a68392d37e8d1268158c99307a3b2cbe3744"
+    }
+  ],
+  "browser": {
+    "reports": [
+      {
+        "mode": "historical",
+        "throttle": 4,
+        "ms": 13834,
+        "frameSHA": "49e6d5051689f79b0f58fd778c92383a96733645f2a34dcd46cbcf406964243e",
+        "affordanceSHA": "d2568655f172a136e6686daff3826df6131696eb26b64734b8f70ce68a0099d1"
+      },
+      {
+        "mode": "historical-east",
+        "throttle": 1,
+        "ms": 3207,
+        "frameSHA": "e2242394ba2c39348f650e2bb64a87c115fcc11969e8cc819ba993f895aab8b9",
+        "affordanceSHA": "de3463fbb162359f29d3bd9adafaf9f36ce2e73a05c47f60ca0b33538e4b06c3"
+      },
+      {
+        "mode": "historical-north",
+        "throttle": 1,
+        "ms": 3332,
+        "frameSHA": "ca2b76f1cf555da0708107fc46c5da8c8f776e42c0773d13a6310a2bb2024246",
+        "affordanceSHA": "88b0ebdf9a2d6f95654ca1061d66536788212b38357303c03a43941c59f963ca"
+      },
+      {
+        "mode": "historical-northeast",
+        "throttle": 1,
+        "ms": 3390,
+        "frameSHA": "27d2548613ad6ac0b7c8d579fd031fb5df1a3a3c2801032054a77ab61017985f",
+        "affordanceSHA": "e1f56ca3a6d987b05e825591c84abc2e29d1f0a7c6bdd8f1b83fb9c5f0952757"
+      },
+      {
+        "mode": "authored-control",
+        "throttle": 1,
+        "ms": 3661,
+        "frameSHA": "49e6d5051689f79b0f58fd778c92383a96733645f2a34dcd46cbcf406964243e",
+        "affordanceSHA": "6a0a36871ba34cedd439a8dd1c4a646998e5b83a230a56a93d8857e091aae94b"
+      }
+    ],
+    "advanceExact": true,
+    "failedTransportVisible": true,
+    "sourceReconstructionAbsent": true
+  },
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+      "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-owner-v3.mjs",
+      "sha": "57fe8891f4f4e4e60c0199c4bc4dd5c07c23b5ae"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-worker-v3.mjs",
+      "sha": "abe933eb4fd64f07f58a45bad7dfc2bbd770cb03"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-loader-v3.mjs",
+      "sha": "e72bcdf5bac18f46ffed73506689be17bc67adf8"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v30-affordances.mjs",
+      "sha": "c38f382c01853dc572215ba054e4bcdb66647bec"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-main-v3.mjs",
+      "sha": "c555f8ecedacf67cc1550bea1164c7ff069c659a"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-entry-v1.mjs",
+      "sha": "63090a293c9dc13cd9b776ef86f5f28799b8a2ab"
+    },
+    {
+      "path": "jit/arbitraria-integration/geographic-affordances.html",
+      "sha": "faa0d55af8058dfd6066f5637ec41373c1ae3318"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+      "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+      "sha": "489ffb5365daf498ce93dfcf0d3360c374e2cc68"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+      "sha": "20ecc588df458fd3558b113edba58d5b226d54c8"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+      "sha": "b368b47eab97d18da739a5dcf31f48af8b1d5535"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-authored-control-v1.json",
+      "sha": "d465a464686cfb954b7d71f2a8cff84004587f2b"
+    }
+  ],
+  "existingDependencies": [
+    {
+      "path": "jit/arbitraria-integration/present-region-source-v2.mjs",
+      "sha": "c00da6fe4e911a99a0d5ba4fb48741b1cb8d66c6"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+      "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-owner-v2.mjs",
+      "sha": "a834c93ecb594eda166d94b224263aee097de5a3"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-worker-v2.mjs",
+      "sha": "9be703eabd81ec33b9c80a4ca5647da24b93a51c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-loader-v2.mjs",
+      "sha": "9215f03a2655c35a01e189488a99aae14b0be14c"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+      "sha": "fb036b91b1a92c562528bb89d4f0c952b8f5cd0e"
+    },
+    {
+      "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+      "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v29-affordances.mjs",
+      "sha": "085be3ef6f03259fc106d4373f5670a4f4aa9c60"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-main-v2.mjs",
+      "sha": "3437c1341716fc952c635d6730e2c42d57274ba4"
+    },
+    {
+      "path": "jit/arbitraria-integration/dt005b-comparison-v1.json",
+      "sha": "c993fe196028d93c9057d7cce253830d9b31e7b2"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+      "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+      "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+      "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+      "sha": "022c0a68ddb43360c969c56908c2549d72849fc2"
+    },
+    {
+      "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+      "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-region-source-v1.mjs",
+      "sha": "2fec05827a192446ab8739b5a0316461842161ee"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+      "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+      "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+    },
+    {
+      "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+      "sha": "611104197dbc7eaf024067689540af5763138f7a"
+    },
+    {
+      "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+      "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+      "sha": "eb6f66c95bfb92e8d747f0ff770a12dc246d2366"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-projection-v1.mjs",
+      "sha": "aaccc62e4e2468a887b5bcd0e084fc1e851cf944"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-present-v1.mjs",
+      "sha": "dc3f0c8b71d64b53a94e106a53d7a918231b1e2e"
+    },
+    {
+      "path": "jit/arbitraria-integration/visual-terrain-world-v1.mjs",
+      "sha": "dd20b50487b07cfe01ba3a94ac036ad99e7bcd09"
+    }
+  ],
+  "qualification": "exact immutable present source packets eliminate historical reconstruction on client; live native ecological evolution and source/descriptor/material/geometry/affordance/checkpoint identities preserved; no prior runtime changed; actual mobile hardware not available"
+}
