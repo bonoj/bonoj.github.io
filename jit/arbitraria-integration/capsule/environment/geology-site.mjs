@@ -3,7 +3,7 @@ import {faultDisplacement,compressiveFold} from '../qualification/beyond/geologi
 import {createFeatureSurvey} from './geological-feature-query.mjs';
 import {sourceAdmission,eruptionProposal,depositedMaterialAt} from './volcanic-source-v1.mjs';
 import {proposeNaturalCrater} from './natural-crater-v1.mjs';
-import {distinctResponse} from './tectonic-response-v2.mjs';
+import {distinctResponse} from './tectonic-response-v2.mjs?v=ts03';
 import {genesisIdentity,plateProposal} from './geological-provenance.mjs';
 const cfg={domains:['geology'],frames:{regional:{unit:'m',metresPerUnit:1}},relations:{feature:{owner:'geology',from:'feature',to:'region'},'volcanic-source':{owner:'geology',from:'volcanic-source',to:'region'},'volcanic-origin':{owner:'geology',from:'feature',to:'volcanic-source'}},phases:['epoch'],secondsPerTick:31557600};
 const finite=(x)=>typeof x==='number'&&Number.isFinite(x);

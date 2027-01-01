@@ -1,7 +1,7 @@
 // TS01: read-only view of the geological owner; does not refine, alter or replace it.
 // Distinguish source capability, historical feature contribution and current sampled surface.
 import {regionalAnalyticPrior} from './regional-analytic-prior.mjs';
-import {analyticTectonicDelta} from './tectonic-response-v2.mjs';
+import {analyticTectonicDelta} from './tectonic-response-v2.mjs?v=ts03';
 import {fingerprint} from '../../kernel/identity.mjs';
 const check=(v,m)=>{if(!v)throw Error(m)},finite=Number.isFinite,M=1e6;
 export function sampledTerrain(d,x,z){
