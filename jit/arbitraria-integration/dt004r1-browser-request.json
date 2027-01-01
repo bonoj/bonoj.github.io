@@ -1,6 +1,4 @@
 {
-  "source": "0d8b8779829ca1250e0f507f20276ea617321cb6",
-  "nativeRun": 53100098312,
   "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
   "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
   "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
@@ -424,5 +422,8 @@
       }
     }
   },
-  "qualification": "same actual DT004C center source; real native patch packets, exact parent replacements and tetra positions, no duplicate surface, actual worker and integrated renderer, occupancy-only control. Presentation normals at outer collar match original parent, interiors preserve flat signed mesh faces."
+  "retry": {
+    "run": 53100479448,
+    "reason": "GPU invalidation is measured by mesh digest differences, not dirty field chunks"
+  }
 }
