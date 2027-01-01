@@ -1,6 +1,6 @@
 // Another native region input to the existing integrated renderer. No duplicate terrain owner.
 import {generateRegion} from './capsule/environment/region-genesis-site.mjs';
-import {createGeology} from './capsule/environment/geology-site.mjs';
+import {createGeology} from './capsule/environment/geology-site.mjs?v=dt002b';
 import {waterModel} from './capsule/environment/hydrology.mjs';
 const region='world:basin',body='body:one',seed=73;
 let cached;
