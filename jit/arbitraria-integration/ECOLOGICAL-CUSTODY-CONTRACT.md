@@ -32,3 +32,10 @@ The next BIO02A step may reuse these operators via a new actual native scheduler
 ## BIO02A successor (qualified)
 
 [Wild cohort contract](WILD-COHORT-CONTRACT.md) · [cohort registry](WILD-COHORT-REGISTRY.json) · [live wild world](https://bonoj.github.io/jit/arbitraria-integration/living-wildlife.html?origin=historical&experiment=rich&v=aebee6c7f6166a8497684dc0201e42eb04b6cbd1). Opt-in custody-v2 adds actual atomic two-account local bundle relocation, actual body/reserve shares for paid cohort admission, births and mortality. Fixed BIO01D owner and exact old publication are preserved. Current mortality returns actual paid body shares to detritus or keeps them pending if inaccessible; BIO02B must introduce explicit carcass custody before scavenging, not use returned soil as unclaimed bodies.
+
+
+## BIO03C1 global canonical resource address
+
+[Canonical ecology contract](CANONICAL-ECOLOGY-CONTRACT.md) · [Registry](CANONICAL-ECOLOGY-REGISTRY.json) · [Evidence](evidence/BIO03C1-canonical-atlas-ecology-ownership.json) · [Living atlas](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=coupled&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349) · [Sealed edge control](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=sealed&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349) · [Custody control](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=custody&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349)
+
+Actual 563-unit browse lot issued from unique canonical address (212,236), owner world:basin, 281 organic-return units and 282 held; no duplicate ghost authority. C2 must extend to stable global mobile account bundles and actual receiving owner membership, no source lot renumbering or double stock.

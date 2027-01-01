@@ -83,3 +83,10 @@ Resource-search intent persists across macro barriers, each meso leg remains a p
 [Regional habitat contract](REGIONAL-HABITAT-CONTRACT.md) · [Registry](REGIONAL-HABITAT-REGISTRY.json) · [Evidence](evidence/BIO03B-seasonal-habitat-and-regional-portal-admission.json) · [Basin/North](https://bonoj.github.io/jit/arbitraria-integration/living-regional-habitats.html?pair=basin-north&experiment=rich-trophic&v=708c8bc0abab23b54f631185e52099646e8cbf3e) · [Basin/East](https://bonoj.github.io/jit/arbitraria-integration/living-regional-habitats.html?pair=basin-east&experiment=rich-trophic&v=708c8bc0abab23b54f631185e52099646e8cbf3e)
 
 Native source and unoccupied neighbor advance to same accepted tick; actual paired snapshot and native midjourney checkpoint exact. A regional observer does not introduce a separate render clock or global inventory.
+
+
+## BIO03C1 canonical ecological barrier
+
+[Canonical ecology contract](CANONICAL-ECOLOGY-CONTRACT.md) · [Registry](CANONICAL-ECOLOGY-REGISTRY.json) · [Evidence](evidence/BIO03C1-canonical-atlas-ecology-ownership.json) · [Living atlas](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=coupled&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349) · [Sealed edge control](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=sealed&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349) · [Custody control](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=custody&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349)
+
+One L01 daily ecological barrier across all four registered source tiles; beginning-bank plan applied once to canonical unique addresses, then growth/decay/reproduction. Local water input snapshots distinct, rendering view-only. Same-instant pair replay and native checkpoint exact.

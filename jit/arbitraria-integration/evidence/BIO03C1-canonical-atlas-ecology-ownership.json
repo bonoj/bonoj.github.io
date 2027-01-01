@@ -1,0 +1,1718 @@
+{
+  "id": "BIO03C1-canonical-atlas-ecology-ownership",
+  "status": "complete",
+  "at": "2027-01-01T11:57:06.330Z",
+  "source": "d33e2629e36590c5b9bc93698dc242e39080f199",
+  "nativeSource": "f8b821ff1e8e71972ac7640eba470b543430e6be",
+  "nativeRun": 53133235163,
+  "browserSource": "f7760ef716e8365d1f496135884ae33d1d6634ae",
+  "browserRun": 53133712287,
+  "pairSource": "d33e2629e36590c5b9bc93698dc242e39080f199",
+  "pairRun": 53134212058,
+  "liveSource": "a12133927e08da0f3509fe17eecd50d4deba962e",
+  "observer": 53134571047,
+  "published": "ae9d2bb7d9b6615cd98c0bbfe6484e8353047349",
+  "priorPublished": "708c8bc0abab23b54f631185e52099646e8cbf3e",
+  "verifiedFiles": 11,
+  "liveScopeFiles": 114,
+  "previousMasterBlobsUnchanged": 2530,
+  "changedExistingMasterBlobs": 0,
+  "evidence": "evidence/BIO03C1-canonical-atlas-ecology-ownership.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=coupled&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349",
+  "custodyWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=custody&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349",
+  "sealedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=sealed&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349",
+  "summary": {
+    "cases": 3,
+    "nativeObservations": 24,
+    "terminalDay": 120,
+    "nativeNodes": 64009,
+    "localViewSlots": 64516,
+    "ghostSlots": 507,
+    "initialEquivalent": 80011.25,
+    "globalEquivalent": 80011.25000000001,
+    "globalResidual": 1.4551915228366852e-11,
+    "donorCenters": 80,
+    "initialDonorNodes": 3904,
+    "crossOwnerEdges": 506,
+    "terminalEdges": {
+      "open": 20,
+      "wet": 459,
+      "steep": 27,
+      "control-closed": 0
+    },
+    "crossReceipts": 5751,
+    "crossSeedUnits": 9946,
+    "crossByPair": {
+      "world:northeast → world:north": 3484,
+      "world:east → world:northeast": 2486,
+      "world:north → world:basin": 55,
+      "world:north → world:northeast": 2069,
+      "world:northeast → world:east": 1136,
+      "world:basin → world:east": 436,
+      "world:east → world:basin": 192,
+      "world:basin → world:north": 88
+    },
+    "firstCross": {
+      "id": "body:one:canonical-ecology:80013:bio03c1:coupled:seed-edge:4:body:one:ecology:256:628:body:one:ecology:252:628:guild:0",
+      "day": 4,
+      "guild": 0,
+      "units": 1,
+      "source": {
+        "address": "body:one:ecology:256:628",
+        "index": 55787,
+        "owner": "world:northeast",
+        "beginningBank": 8,
+        "afterTransportBank": 19
+      },
+      "recipient": {
+        "address": "body:one:ecology:252:628",
+        "index": 55786,
+        "owner": "world:north",
+        "beginningBank": 0,
+        "afterTransportBank": 1
+      },
+      "maxNativeDepthM": [
+        0.015342086018815638,
+        0.034029963229477385
+      ],
+      "grade": 0.054999999999999716,
+      "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage"
+    },
+    "lastCross": {
+      "id": "body:one:canonical-ecology:80013:bio03c1:coupled:seed-edge:120:body:one:ecology:256:268:body:one:ecology:252:268:guild:0",
+      "day": 120,
+      "guild": 0,
+      "units": 1,
+      "source": {
+        "address": "body:one:ecology:256:268",
+        "index": 33017,
+        "owner": "world:northeast",
+        "beginningBank": 3,
+        "afterTransportBank": 2
+      },
+      "recipient": {
+        "address": "body:one:ecology:252:268",
+        "index": 33016,
+        "owner": "world:north",
+        "beginningBank": 3,
+        "afterTransportBank": 3
+      },
+      "maxNativeDepthM": [
+        0.03332939556863986,
+        0.09044692608349802
+      ],
+      "grade": 0.05117349999999998,
+      "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage"
+    },
+    "sealedCrossReceipts": 0,
+    "actualCustody": {
+      "day": 30,
+      "cell": 30982,
+      "address": "body:one:ecology:212:236",
+      "owner": "world:basin",
+      "shared": false,
+      "aliases": [
+        {
+          "region": "world:basin",
+          "mode": "historical",
+          "tile": 0,
+          "local": 15610
+        }
+      ],
+      "workface": 30729,
+      "kind": "browse",
+      "quantity": 563,
+      "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+      "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+      "before": {
+        "global": 80011.25000000001,
+        "regions": [
+          20161.249797,
+          20002.499291000004,
+          20002.501544000002,
+          19844.999368
+        ],
+        "heldUnits": 0,
+        "globalResidual": 1.4551915228366852e-11
+      },
+      "after": {
+        "global": 80011.25000000001,
+        "regions": [
+          20161.249797,
+          20002.499291000004,
+          20002.501544000002,
+          19844.999368
+        ],
+        "heldUnits": 563,
+        "globalResidual": 1.4551915228366852e-11
+      },
+      "ghost": {
+        "address": "body:one:ecology:252:-252",
+        "owner": "world:basin",
+        "deniedAlias": "world:east"
+      },
+      "return": {
+        "day": 31,
+        "quantity": 281,
+        "detritusBefore": 0.12178981714409637,
+        "detritusAfter": 0.12207081714409637,
+        "held": 282,
+        "receipt": "body:one:canonical-ecology:80013:bio03c1:custody:return:31:30982:33"
+      }
+    },
+    "heldLots": {
+      "schema": 2,
+      "policy": "ecology-consumer-custody-v3",
+      "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+      "accounts": [
+        {
+          "id": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+          "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+          "cell": 30729,
+          "capacity": 1000000,
+          "role": "control",
+          "admittedDay": 30,
+          "held": 282,
+          "shares": [
+            {
+              "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+              "units": 282
+            }
+          ]
+        }
+      ],
+      "lots": [
+        {
+          "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+          "issued": 563,
+          "held": 282,
+          "returned": 281,
+          "kind": "browse",
+          "source": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "region": "world:basin",
+            "cell": 30982,
+            "address": "body:one:ecology:212:236",
+            "world": [
+              212,
+              236
+            ],
+            "ownerLocal": 15610
+          }
+        }
+      ],
+      "issuedUnits": 563,
+      "heldUnits": 282,
+      "returnedUnits": 281,
+      "transferredUnits": 0,
+      "receipts": [
+        {
+          "id": "body:one:canonical-ecology:80013:bio03c1:custody:account:30:30729:30",
+          "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+          "day": 30,
+          "revision": 30,
+          "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+          "cell": 30729,
+          "role": "control",
+          "capacity": 1000000,
+          "ownerRegion": "world:basin",
+          "operation": "admit"
+        },
+        {
+          "id": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31",
+          "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+          "day": 30,
+          "revision": 31,
+          "operation": "issue",
+          "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+          "to": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+          "units": 563
+        },
+        {
+          "id": "body:one:canonical-ecology:80013:bio03c1:custody:return:31:30982:33",
+          "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+          "day": 31,
+          "revision": 33,
+          "operation": "return",
+          "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+          "from": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+          "cell": 30982,
+          "units": 281,
+          "path": [
+            30729,
+            30982
+          ],
+          "distanceM": 4.010876763642084,
+          "unit": "millionth nutrient-equivalent"
+        }
+      ],
+      "qualification": "scoped ecological lot shares, bounded mobile cohort bundles and fixed finite carcass accounts; no physical mass or calories"
+    },
+    "regionalOwned": [
+      {
+        "experiment": "coupled",
+        "owned": [
+          {
+            "region": "world:basin",
+            "ownedNodes": 16129,
+            "viewNodes": 16129,
+            "ghostNodes": 0,
+            "equivalent": 20161.249723000004
+          },
+          {
+            "region": "world:east",
+            "ownedNodes": 16002,
+            "viewNodes": 16129,
+            "ghostNodes": 127,
+            "equivalent": 20002.498894000004
+          },
+          {
+            "region": "world:north",
+            "ownedNodes": 16002,
+            "viewNodes": 16129,
+            "ghostNodes": 127,
+            "equivalent": 20002.501448000006
+          },
+          {
+            "region": "world:northeast",
+            "ownedNodes": 15876,
+            "viewNodes": 16129,
+            "ghostNodes": 253,
+            "equivalent": 19844.999935000007
+          }
+        ]
+      },
+      {
+        "experiment": "sealed",
+        "owned": [
+          {
+            "region": "world:basin",
+            "ownedNodes": 16129,
+            "viewNodes": 16129,
+            "ghostNodes": 0,
+            "equivalent": 20161.250000000004
+          },
+          {
+            "region": "world:east",
+            "ownedNodes": 16002,
+            "viewNodes": 16129,
+            "ghostNodes": 127,
+            "equivalent": 20002.500000000004
+          },
+          {
+            "region": "world:north",
+            "ownedNodes": 16002,
+            "viewNodes": 16129,
+            "ghostNodes": 127,
+            "equivalent": 20002.500000000007
+          },
+          {
+            "region": "world:northeast",
+            "ownedNodes": 15876,
+            "viewNodes": 16129,
+            "ghostNodes": 253,
+            "equivalent": 19845.000000000007
+          }
+        ]
+      },
+      {
+        "experiment": "custody",
+        "owned": [
+          {
+            "region": "world:basin",
+            "ownedNodes": 16129,
+            "viewNodes": 16129,
+            "ghostNodes": 0,
+            "equivalent": 20161.249723000004
+          },
+          {
+            "region": "world:east",
+            "ownedNodes": 16002,
+            "viewNodes": 16129,
+            "ghostNodes": 127,
+            "equivalent": 20002.498894000004
+          },
+          {
+            "region": "world:north",
+            "ownedNodes": 16002,
+            "viewNodes": 16129,
+            "ghostNodes": 127,
+            "equivalent": 20002.501448000006
+          },
+          {
+            "region": "world:northeast",
+            "ownedNodes": 15876,
+            "viewNodes": 16129,
+            "ghostNodes": 253,
+            "equivalent": 19844.999935000007
+          }
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "day": 1,
+        "actualMoves": 94408,
+        "actualCross": null,
+        "rejections": {
+          "duplicateSeedEdge": 1,
+          "wrongSeedScope": 1,
+          "staleSeedBank": 1
+        },
+        "before": {
+          "global": 80011.25,
+          "regions": [
+            20161.25,
+            20002.5,
+            20002.5,
+            19845
+          ],
+          "heldUnits": 0,
+          "globalResidual": 0
+        },
+        "after": {
+          "global": 80011.25,
+          "regions": [
+            20161.25,
+            20002.5,
+            20002.5,
+            19845
+          ],
+          "heldUnits": 0,
+          "globalResidual": 0
+        }
+      },
+      {
+        "day": 15,
+        "actualMoves": 393925,
+        "actualCross": [
+          8222,
+          8223,
+          2,
+          1
+        ],
+        "rejections": {
+          "duplicateSeedEdge": 1,
+          "wrongSeedScope": 1,
+          "staleSeedBank": 1,
+          "wetCrossEdge": 1
+        },
+        "before": {
+          "global": 80011.25,
+          "regions": [
+            20161.249985000002,
+            20002.49996,
+            20002.500379,
+            19844.999676000003
+          ],
+          "heldUnits": 0,
+          "globalResidual": 0
+        },
+        "after": {
+          "global": 80011.25,
+          "regions": [
+            20161.249985000002,
+            20002.49996,
+            20002.500379,
+            19844.999676000003
+          ],
+          "heldUnits": 0,
+          "globalResidual": 0
+        }
+      }
+    ],
+    "replay": {
+      "checkpointSHA": "915d0d0501e8b1a80b5d42802a1b84d2db1f6bb01daa625ac3d2066aab990b14",
+      "terminalExact": true
+    },
+    "pairedViewSwitch": {
+      "at": 2196000,
+      "globalSHA": "5f744bbaee6bfc9304be437ef8c5e7630daa256dbc29702d6944bc4bfde4c1e2",
+      "preserved": true
+    },
+    "browserCases": [
+      {
+        "experiment": "sealed",
+        "states": 7,
+        "boot": 8964
+      },
+      {
+        "experiment": "custody",
+        "states": 7,
+        "boot": 15645
+      },
+      {
+        "experiment": "coupled",
+        "states": 7,
+        "boot": 9492
+      }
+    ],
+    "liveCases": [
+      {
+        "experiment": "coupled",
+        "states": 7,
+        "boot": 16424,
+        "closure": 114,
+        "pairSwitch": {
+          "at": 2196000,
+          "globalSHA": "5f744bbaee6bfc9304be437ef8c5e7630daa256dbc29702d6944bc4bfde4c1e2",
+          "preserved": true
+        },
+        "attempt": 1
+      },
+      {
+        "experiment": "custody",
+        "states": 7,
+        "boot": 13419,
+        "closure": 114,
+        "pairSwitch": null,
+        "attempt": 1
+      }
+    ],
+    "crossRegionHydrology": false,
+    "migrationAdmitted": false
+  },
+  "qualification": "Actual unique native atlas ecology with read-only boundary/corner views and one finite modeled ledger. Existing donor policy and daily biological operators; conservative actual native cross-owner seed transfers, local fixed canonical source lot custody and exact checkpoint. Four local water proxies not a global stock; no animal migration admitted. Exact prior public files preserved; no private writes/compute or canonical adoption.",
+  "next": "BIO03C2-global-native-cohort-and-finite-regional-portal",
+  "rawEvidence": [
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-seed-receipts-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9c5a61c3b71a697f5ded28a8cc86108c3f96c89"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-seed-receipts-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b6a0a3611f59630e686c639751c58d7be8971c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-seed-receipts-03.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d730362f6c3574d349f77209a4df2af11f6fe43"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-seed-receipts-04.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ebba613194da0a4e2de326b421c3a6e157df107"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-seed-receipts-05.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92d7c30f4e11e561ba3939ff7df349abcf527c94"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-seed-receipts-06.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "258938be05f2864c3bdcaf3ba93911ba0950bad5"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-seed-receipts-index.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab1f70fe29a89c700eccaf5cd114d6ff771e0387"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-native-coupled.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cb58f5cdc929ed16c1ca30aee831959ac2ee668"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-native-sealed.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4978b00cf04da5a7cbedd4c03be117b51efc937"
+    },
+    {
+      "path": "jit/arbitraria-integration/evidence/BIO03C1-native-custody.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0055debe901d105c028aeec9005347fa7f19a02"
+    }
+  ],
+  "scope": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dc546051c5310cb0d5b740dc316c720934bce8b"
+    },
+    {
+      "path": "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78bbc0842594164b00de30dde4a872a6eb6310cc"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3d2f52abf48486e7cd190d2a5f15e6dfbd31657"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-owner-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7f913d60816b9d62122e37cca84cb46679b9067"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-worker-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "892925cad83223b40088fe6003c2844786c2b02e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-loader-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "355474378ce210bb05c051820c3b4ebcab689245"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v41-canonical-ecology.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97bbecdea2f9552cf1142d233ee695cb21c37167"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-main-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "784cd1a7acc1239e3a16171272bda760651e8145"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-entry-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c8f9e6f92b1055ca063cbf126112e7e11c8b637"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-canonical-ecology.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a04d62245bceb345e4ab19fb443a21064269b3b6"
+    },
+    {
+      "path": "jit/arbitraria-integration/bio03c1-release.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9fc725c59b6a8290293d37ca0a2206ceb0c38f6"
+    }
+  ],
+  "registry": "canonical-atlas-ecology-v1",
+  "allPreviousMasterBlobsUnchanged": true,
+  "liveObservers": [
+    {
+      "job": 164538426142,
+      "results": [
+        {
+          "experiment": "coupled",
+          "states": [
+            {
+              "day": 0,
+              "globalSHA": "214b8029647112a85199226b105ce8e3387249afbcc5e335713b915e64166fd5",
+              "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+              "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "4c8f08c83ccdbef9b15a0220df6e6d6ca41e340790cfc6882744f872f216f706"
+            },
+            {
+              "day": 15,
+              "globalSHA": "f03d56bd2f03463f62c61dd6997dd15b357fec67646ceb498056a09270bea19e",
+              "frameSHA": "564a9a08bcbd5a434b7c9c14f24b51e28f8d9448ce18e01f0e9448a0dad72d8d",
+              "companionFrameSHA": "70b1a77695b3cc81b74fa39907629b1960a28661a4fafe239e3bfc8b1cba7875",
+              "crossReceiptCount": 269,
+              "crossSeedUnits": 609,
+              "portalSHA": "b59c7887620b8b8ee09fec455f841021ba9b4ccdb792b70bda269cb9939c561e"
+            },
+            {
+              "day": 30,
+              "globalSHA": "5f744bbaee6bfc9304be437ef8c5e7630daa256dbc29702d6944bc4bfde4c1e2",
+              "frameSHA": "25819fa44efeb54301d0280c76843c44ed383b676f5f37d6a6ffb7464365726a",
+              "companionFrameSHA": "031882b94559215de6ce43f681d3e74067a48311c81b7bec9f7c4ff407b4f59b",
+              "crossReceiptCount": 3252,
+              "crossSeedUnits": 7093,
+              "portalSHA": "f2c6b5763d0ee932171caac917505adc61cf8ba5b19799628e12c23629494944"
+            },
+            {
+              "day": 31,
+              "globalSHA": "5dc96c0bd4c8076359e4f74afb9b109fded1fc4b031abeb689e318a1cedfd7fd",
+              "frameSHA": "51bf63c84d9dda0bf62140e19964e027109fdeb96e8bdee6171d23d9d5c2f17e",
+              "companionFrameSHA": "4e7ca451785b4cd07e7bb82d07d32cb8efadef9da72d6fb42a5e33511265e21a",
+              "crossReceiptCount": 3435,
+              "crossSeedUnits": 7453,
+              "portalSHA": "ffd312873b9e06d553f492fb86df7fc9565ad8be96b59a207d9d9dda504c7828"
+            },
+            {
+              "day": 60,
+              "globalSHA": "ed9562fa669516706821f6023be201d07a14cfba3591ed369477bce12dda5db8",
+              "frameSHA": "a39960e2fe3a04dacdb43fff581325e5e2c4b03ade8fd44b63ecdcf7081e5e21",
+              "companionFrameSHA": "403b798e3199d3f7d60c8b22df07d9087b28eb5c306dae43df1243e9f5ee161a",
+              "crossReceiptCount": 4271,
+              "crossSeedUnits": 8437,
+              "portalSHA": "9bb9f4f85bc2e22b9c20c123c777d0bc5d69927c02d99a53595ac30c6ebf950f"
+            },
+            {
+              "day": 90,
+              "globalSHA": "f617630baf513ccfd33ddad52211b427a4ea5f8426be8ea5ec92768bef29fdd2",
+              "frameSHA": "e10de48abe6a8a97e41e7764de2e95166ef5b7e03694aae29ff0f14183e36696",
+              "companionFrameSHA": "eb64787c5e234955d00996b3ce0648243d86b90f90a7fc89c5b248d27434aabe",
+              "crossReceiptCount": 4986,
+              "crossSeedUnits": 9171,
+              "portalSHA": "c8d060c8a722ad0066346557a2e7bcc24a9c565dc64aaea1313dcea03c195a22"
+            },
+            {
+              "day": 120,
+              "globalSHA": "97fd374b45a73da089d94e6e95bf7e9b820562f9241c486b244fc86f4a1b8e4b",
+              "frameSHA": "1ee6e4f20986e7b0e2c7cc1fb7f2357e640076270fbe1151ef3e81dd3118d9c4",
+              "companionFrameSHA": "615dab0808d2f7083929bda36e79ed6d84323e575c82596df2911c42a2fbd496",
+              "crossReceiptCount": 5751,
+              "crossSeedUnits": 9946,
+              "portalSHA": "27b21ced22dcbf114bff4e9a6a1668a8d8faee9f0e054dfa997049320958cecc"
+            }
+          ],
+          "geometryPreserved": true,
+          "pairSwitch": {
+            "at": 2196000,
+            "globalSHA": "5f744bbaee6bfc9304be437ef8c5e7630daa256dbc29702d6944bc4bfde4c1e2",
+            "preserved": true
+          },
+          "atlasLedger": true,
+          "sharedSeamLedger": true,
+          "finalGlobalSHA": "97fd374b45a73da089d94e6e95bf7e9b820562f9241c486b244fc86f4a1b8e4b"
+        }
+      ],
+      "boots": [
+        {
+          "experiment": "coupled",
+          "ms": 16424
+        }
+      ],
+      "closure": [
+        {
+          "path": "jit/arbitraria-integration/living-canonical-ecology.html",
+          "sha": "a04d62245bceb345e4ab19fb443a21064269b3b6"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-entry-v1.mjs",
+          "sha": "6c8f9e6f92b1055ca063cbf126112e7e11c8b637"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-main-v1.mjs",
+          "sha": "784cd1a7acc1239e3a16171272bda760651e8145"
+        },
+        {
+          "path": "jit/arbitraria-integration/temporal-host-v41-canonical-ecology.mjs",
+          "sha": "97bbecdea2f9552cf1142d233ee695cb21c37167"
+        },
+        {
+          "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+          "sha": "611104197dbc7eaf024067689540af5763138f7a"
+        },
+        {
+          "path": "jit/arbitraria-integration/crop-projection-v5.mjs",
+          "sha": "9c821ee07d822eb7201eeade36fca8d2c0a7b45d"
+        },
+        {
+          "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+          "sha": "dd179f1bfdd298e30906690f0490ddddd16461be"
+        },
+        {
+          "path": "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+          "sha": "d52ea124c03f6d188a36d98ecb9c3f9e3692e03d"
+        },
+        {
+          "path": "jit/arbitraria-integration/cultivation-field-v1.mjs",
+          "sha": "569ee1b6f4d16f2c31e6e090d8959e8815ad9e0d"
+        },
+        {
+          "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+          "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+        },
+        {
+          "path": "jit/arbitraria-integration/temporal-data.mjs",
+          "sha": "9079650df664acdb8d7f3c94663d6b324ef2afb3"
+        },
+        {
+          "path": "jit/arbitraria-integration/settlement-camera.mjs",
+          "sha": "e802246d0ddefd77ddc1a45dd795ded579f8a20e"
+        },
+        {
+          "path": "jit/arbitraria-visual/stratum-pack.mjs",
+          "sha": "dfddb76da34ef9e684487804cfeee99d2b3b5871"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-materials.mjs",
+          "sha": "cc6e432738146b359d405e4536b07a7de02b5ecf"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-shadow-topology.mjs",
+          "sha": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-spatial.mjs",
+          "sha": "3bd8722e13ed7e105636f12453dacb39149015af"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-profile.mjs",
+          "sha": "11bf620bfc88c0896b6393244c67f7f313517853"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-ink.mjs",
+          "sha": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a"
+        },
+        {
+          "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+          "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+        },
+        {
+          "path": "jit/arbitraria-integration/solar-volume-viewport-v1.mjs",
+          "sha": "85cd508d69b2cfe418f865bf732e5d5c662a02ce"
+        },
+        {
+          "path": "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+          "sha": "8cd96b0e04ac293448a247b9397d37d079a9d223"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-ambient.mjs",
+          "sha": "00fc89721fe7145ac7a145543f23ea0b12c603c2"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-emitters.mjs",
+          "sha": "12f06616fc8599d3136cbf065a0e313087a88b34"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-cohort.mjs",
+          "sha": "c29690903aa1239079d72d46fe4da21ff4d2e5c8"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-roles.mjs",
+          "sha": "37da71120548d2e43f70037054bc752633735d1f"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-lighting.mjs",
+          "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-atmosphere.mjs",
+          "sha": "0606806e76d3455fec982897a2079a7eaa72f36c"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-vegetation.mjs",
+          "sha": "c1b72c4767f3db245803445053784bba1cee87ef"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-contact.mjs",
+          "sha": "770d50ba247334b229f2aa5f12b0b8739a500a14"
+        },
+        {
+          "path": "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+          "sha": "fb036b91b1a92c562528bb89d4f0c952b8f5cd0e"
+        },
+        {
+          "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+          "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+        },
+        {
+          "path": "jit/arbitraria-integration/situated-animal-projection-v1.mjs",
+          "sha": "1e2ad7dc7354dbe1956b9ab06a0fe2ef85d973b6"
+        },
+        {
+          "path": "jit/arbitraria-integration/carcass-projection-v1.mjs",
+          "sha": "462fa30265b71451b88fd3db2cc4532bbfd51c10"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-community-projection-v1.mjs",
+          "sha": "27dc6f6e23b0ca043df0ffdd4d14f671c4714fd8"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-loader-v1.mjs",
+          "sha": "355474378ce210bb05c051820c3b4ebcab689245"
+        },
+        {
+          "path": "jit/arbitraria-integration/soil-work-v1.mjs",
+          "sha": "01e8cf994b379fa1b0ad22e800aa0741a23f8ab7"
+        },
+        {
+          "path": "jit/arbitraria-land/strand-dirty.mjs",
+          "sha": "737128af6e0a6d0b7fa03587d52f3d588dacfb57"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-emitters.mjs",
+          "sha": "39ada4f33729560b61fb4277f941b354b3e6fe9f"
+        },
+        {
+          "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+          "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+        },
+        {
+          "path": "jit/arbitraria-integration/terrain-lod-v1.mjs",
+          "sha": "51e565d2447614a5563c8f19cc4b3e20298064f0"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-cohort.mjs",
+          "sha": "cc3c056ec5beef340d97202ec6b5c888ac94ba61"
+        },
+        {
+          "path": "jit/arbitraria-integration/cultivation-work-v1.mjs",
+          "sha": "6b5d825d9bc198b39393d1c249c3cdffd3d451e8"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+          "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+        },
+        {
+          "path": "jit/arbitraria-integration/situated-wild-motion-v1.mjs",
+          "sha": "7150c8d851f3f879afb4836e8b873e68bae1476b"
+        },
+        {
+          "path": "jit/arbitraria-integration/trophic-placement-v1.mjs",
+          "sha": "3d87233cf34db37dac07c9eb058a49fe24b1ea36"
+        },
+        {
+          "path": "jit/arbitraria-integration/situated-animal-pose-v1.mjs",
+          "sha": "9a08f6d21cab3ab5dd98206ea6b516b535f7ec5e"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-ambient.mjs",
+          "sha": "04d0b7a6102cf0c7f176099f0e8d1a11f55eb3e2"
+        },
+        {
+          "path": "jit/arbitraria-integration/local-sun-refinement-v1.mjs",
+          "sha": "a249d759f5318f0064a1e911f1fc489101e65af8"
+        },
+        {
+          "path": "jit/arbitraria-integration/viewport-receiver-v1.mjs",
+          "sha": "ec682a3fdd2d24aca3896e605f8480702dc82e50"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+          "sha": "d7449708affe73c45a0610d0c8053a7b317b1eef"
+        },
+        {
+          "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+          "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-community-sampling-v1.mjs",
+          "sha": "e4e39670638e7a840cf9ef488a97d1d61f48aa38"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+          "sha": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+          "sha": "9458f2d5ec167463069e93ec9b17dc29bdf5c927"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+          "sha": "ae75b2e97d22005c32c3470dfe356069c9074e8d"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+          "sha": "eb6f66c95bfb92e8d747f0ff770a12dc246d2366"
+        },
+        {
+          "path": "jit/arbitraria-integration/l01-anchor.json",
+          "sha": "f09f37c06c1295befe19464d6a663805f5c59a5a"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-worker-v1.mjs",
+          "sha": "892925cad83223b40088fe6003c2844786c2b02e"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-owner-v1.mjs",
+          "sha": "d7f913d60816b9d62122e37cca84cb46679b9067"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-geography-registry-v1.mjs",
+          "sha": "2718385b053a0b5c5fb51b80162dedd6b21a743a"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+          "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+        },
+        {
+          "path": "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+          "sha": "78bbc0842594164b00de30dde4a872a6eb6310cc"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-v1.mjs",
+          "sha": "c3d2f52abf48486e7cd190d2a5f15e6dfbd31657"
+        },
+        {
+          "path": "jit/arbitraria-integration/regional-habitat-seam-v1.mjs",
+          "sha": "df5b3497ba71d83d4e810cbe22372ef3af57a280"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+          "sha": "cacbf28b677afe9837c24a6c2d0bd9da003c923b"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+          "sha": "271453dd8b835d52cdf00926d9e3770d65509f21"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+          "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+          "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+          "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+          "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/wildlife-v4.mjs",
+          "sha": "783bb823e0195706d307fbc3070605b32bc50edb"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/trophic-v2.mjs",
+          "sha": "a6e93de755d3c3dcf07d750fdcaf9a2373840722"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+          "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/landscape-site.mjs",
+          "sha": "809654db83b4ef5d9e0a4e9a4de9d8e4a928b075"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+          "sha": "8dc546051c5310cb0d5b740dc316c720934bce8b"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/community-custody-v3.mjs",
+          "sha": "dfe32f7df4a91eb641ea610083a69ac0c1ef82e2"
+        },
+        {
+          "path": "jit/arbitraria-integration/regional-address-audit-v1.mjs",
+          "sha": "f0c82fda86d09e478f8599393d86d5862bbbddff"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+          "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+          "sha": "68db0b3b3c4fa3f55731357e5610e3d48449b293"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+          "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+          "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+          "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+        },
+        {
+          "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+          "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/habitat-search-v1.mjs",
+          "sha": "e79a5ca60a43f209c96d27240bc64b436e152a2f"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/wildlife-v3.mjs",
+          "sha": "008f50d68a96108c45c7c34ab06f05816318a105"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/metabolism/mill.mjs",
+          "sha": "310840809625b3c7d3596fc42472e248583c6505"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-world-owner-v3.mjs",
+          "sha": "57fe8891f4f4e4e60c0199c4bc4dd5c07c23b5ae"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+          "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+          "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+          "sha": "022c0a68ddb43360c969c56908c2549d72849fc2"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/substrate/world.mjs",
+          "sha": "30ade8ebc40b51eaa43a9d376879f290eb7b8676"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+          "sha": "d771f173bf5f119a379c5688189b0c2ff1773103"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+          "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+          "sha": "ed390ab1a72ddd52f30eb0ee311efb9204a535fd"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+          "sha": "9eb658bf6e0fa513d4d83efbf5197313b593adbc"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+          "sha": "9771f1a2828a189e8d962e0953fb9cd9ce536905"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+          "sha": "db21435439e9a89183a1439f498400bfefb5c8af"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+          "sha": "d6befc39b21b2fbacd1f6ca8e902b4eb7e22e6c9"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+          "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+          "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+          "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/metabolism/custody.mjs",
+          "sha": "60508726cf3ceee07c9799d3e3da9a0002a30565"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/architecture/route-blocker.mjs",
+          "sha": "4cf447943d46932ca5e99cb8cdd013401895e682"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/architecture/occupation.mjs",
+          "sha": "7226eeec314664321f7f1e0358438795cbd7e682"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+          "sha": "4d7d1c1f80fff79abe7490f0a488217068b3e2f7"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+          "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+        },
+        {
+          "path": "jit/arbitraria-integration/kernel/identity.mjs",
+          "sha": "430dce5ae1e7bf6ce213064ab1b8ba1a4b57e99e"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/landscape.mjs",
+          "sha": "d71ca1067122394b7d430f21ecee41ee8b2b368e"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/geology.mjs",
+          "sha": "b920d8b1875712d6212bc3321e1a9d11a91bc5b4"
+        },
+        {
+          "path": "jit/arbitraria-integration/PRESENT-GEOGRAPHY.json",
+          "sha": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+          "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+          "sha": "489ffb5365daf498ce93dfcf0d3360c374e2cc68"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+          "sha": "20ecc588df458fd3558b113edba58d5b226d54c8"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+          "sha": "b368b47eab97d18da739a5dcf31f48af8b1d5535"
+        }
+      ],
+      "attempt": 1
+    },
+    {
+      "job": 164538426382,
+      "results": [
+        {
+          "experiment": "custody",
+          "states": [
+            {
+              "day": 0,
+              "globalSHA": "0fd69b0ba37cf9e998779f5750f71498b7906734221a3068cf0a66b8aa0b1f0a",
+              "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+              "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "eba086a460e5e0ebd84fc3d8685e7fae13c1d632a4084e7909ce6a633f26274d"
+            },
+            {
+              "day": 15,
+              "globalSHA": "38c48c2dc34b27d82015834cdae4b4566ce801dfb45a2e5637e3b14b03a6a5e6",
+              "frameSHA": "564a9a08bcbd5a434b7c9c14f24b51e28f8d9448ce18e01f0e9448a0dad72d8d",
+              "companionFrameSHA": "70b1a77695b3cc81b74fa39907629b1960a28661a4fafe239e3bfc8b1cba7875",
+              "crossReceiptCount": 269,
+              "crossSeedUnits": 609,
+              "portalSHA": "246141e4e12b358590cce75374a83714ccb7f2a57997cd2567639b9a2e013394"
+            },
+            {
+              "day": 30,
+              "globalSHA": "58b62088d812413132a94a67af29b1748066f429f79317d943270a7a0fe4ebfd",
+              "frameSHA": "58c3d89952f7aa0f29541f312390bfc09cd5fde03bacaec0c51dfe64082110ca",
+              "companionFrameSHA": "031882b94559215de6ce43f681d3e74067a48311c81b7bec9f7c4ff407b4f59b",
+              "crossReceiptCount": 3252,
+              "crossSeedUnits": 7093,
+              "portalSHA": "716fdb7cbebed1f3501227ecc7170010bdd43528744bd260d3382d2c855b223e"
+            },
+            {
+              "day": 31,
+              "globalSHA": "2d97b132dbbaf62b0074bd1c684dccff140f73e444c79f2e0df421c87c143bf8",
+              "frameSHA": "d66e088ab992230859a96350bc54bfbe9056133c87c06255cdaa05a8d4d62634",
+              "companionFrameSHA": "4e7ca451785b4cd07e7bb82d07d32cb8efadef9da72d6fb42a5e33511265e21a",
+              "crossReceiptCount": 3435,
+              "crossSeedUnits": 7453,
+              "portalSHA": "b67996904c43210d4a12dae8bc7fbf0f390b439c38b8683c8c5dd84a264f57ff"
+            },
+            {
+              "day": 60,
+              "globalSHA": "4f6aebda6badcbf522cadeb63b64f41f86ee1d28f7d0413c520bfa7bd9a9dcf8",
+              "frameSHA": "9436b4d9bcfe5a29e2ec04f32f70b74e58364c578f055b69fe26c048c43c3d0d",
+              "companionFrameSHA": "403b798e3199d3f7d60c8b22df07d9087b28eb5c306dae43df1243e9f5ee161a",
+              "crossReceiptCount": 4271,
+              "crossSeedUnits": 8437,
+              "portalSHA": "72cb329acdbd10482e3178071635dbea21ccbc1520e9d9db2c98da0f16cca63d"
+            },
+            {
+              "day": 90,
+              "globalSHA": "bd8d160ada6f4ac643fd2ed406bb8c991f8827829b50b430e0c7eddcbcf0f539",
+              "frameSHA": "b8ec43ff4f37fe32a6fb08c2fb46dfce0841cea4835f8da91fd4973aa58a1dc4",
+              "companionFrameSHA": "eb64787c5e234955d00996b3ce0648243d86b90f90a7fc89c5b248d27434aabe",
+              "crossReceiptCount": 4986,
+              "crossSeedUnits": 9171,
+              "portalSHA": "557c6ac2fbcad6ca22997ab36c63958f56131130dce97c58890a9eb7a92ac6c7"
+            },
+            {
+              "day": 120,
+              "globalSHA": "e8843b9c291171c9a6e0d5964c5315dca2d0e09115313d5066bfc404d2449b3f",
+              "frameSHA": "57c662c30aaef2f9f1417510840c66b86e9999dd48a5c07a35d45c12e32182ac",
+              "companionFrameSHA": "615dab0808d2f7083929bda36e79ed6d84323e575c82596df2911c42a2fbd496",
+              "crossReceiptCount": 5751,
+              "crossSeedUnits": 9946,
+              "portalSHA": "8915eafbcf0c358bb5a9b101a80d9896e0f2dcccedb89d11a4f502229232b9ed"
+            }
+          ],
+          "geometryPreserved": true,
+          "pairSwitch": null,
+          "atlasLedger": true,
+          "sharedSeamLedger": true,
+          "finalGlobalSHA": "e8843b9c291171c9a6e0d5964c5315dca2d0e09115313d5066bfc404d2449b3f"
+        }
+      ],
+      "boots": [
+        {
+          "experiment": "custody",
+          "ms": 13419
+        }
+      ],
+      "closure": [
+        {
+          "path": "jit/arbitraria-integration/living-canonical-ecology.html",
+          "sha": "a04d62245bceb345e4ab19fb443a21064269b3b6"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-entry-v1.mjs",
+          "sha": "6c8f9e6f92b1055ca063cbf126112e7e11c8b637"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-main-v1.mjs",
+          "sha": "784cd1a7acc1239e3a16171272bda760651e8145"
+        },
+        {
+          "path": "jit/arbitraria-integration/temporal-host-v41-canonical-ecology.mjs",
+          "sha": "97bbecdea2f9552cf1142d233ee695cb21c37167"
+        },
+        {
+          "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+          "sha": "611104197dbc7eaf024067689540af5763138f7a"
+        },
+        {
+          "path": "jit/arbitraria-integration/crop-projection-v5.mjs",
+          "sha": "9c821ee07d822eb7201eeade36fca8d2c0a7b45d"
+        },
+        {
+          "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+          "sha": "dd179f1bfdd298e30906690f0490ddddd16461be"
+        },
+        {
+          "path": "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+          "sha": "d52ea124c03f6d188a36d98ecb9c3f9e3692e03d"
+        },
+        {
+          "path": "jit/arbitraria-integration/cultivation-field-v1.mjs",
+          "sha": "569ee1b6f4d16f2c31e6e090d8959e8815ad9e0d"
+        },
+        {
+          "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+          "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+        },
+        {
+          "path": "jit/arbitraria-integration/temporal-data.mjs",
+          "sha": "9079650df664acdb8d7f3c94663d6b324ef2afb3"
+        },
+        {
+          "path": "jit/arbitraria-integration/settlement-camera.mjs",
+          "sha": "e802246d0ddefd77ddc1a45dd795ded579f8a20e"
+        },
+        {
+          "path": "jit/arbitraria-visual/stratum-pack.mjs",
+          "sha": "dfddb76da34ef9e684487804cfeee99d2b3b5871"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-materials.mjs",
+          "sha": "cc6e432738146b359d405e4536b07a7de02b5ecf"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-shadow-topology.mjs",
+          "sha": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-spatial.mjs",
+          "sha": "3bd8722e13ed7e105636f12453dacb39149015af"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-profile.mjs",
+          "sha": "11bf620bfc88c0896b6393244c67f7f313517853"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-ink.mjs",
+          "sha": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a"
+        },
+        {
+          "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+          "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+        },
+        {
+          "path": "jit/arbitraria-integration/solar-volume-viewport-v1.mjs",
+          "sha": "85cd508d69b2cfe418f865bf732e5d5c662a02ce"
+        },
+        {
+          "path": "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+          "sha": "8cd96b0e04ac293448a247b9397d37d079a9d223"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-ambient.mjs",
+          "sha": "00fc89721fe7145ac7a145543f23ea0b12c603c2"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-emitters.mjs",
+          "sha": "12f06616fc8599d3136cbf065a0e313087a88b34"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-cohort.mjs",
+          "sha": "c29690903aa1239079d72d46fe4da21ff4d2e5c8"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-roles.mjs",
+          "sha": "37da71120548d2e43f70037054bc752633735d1f"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-lighting.mjs",
+          "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-atmosphere.mjs",
+          "sha": "0606806e76d3455fec982897a2079a7eaa72f36c"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-vegetation.mjs",
+          "sha": "c1b72c4767f3db245803445053784bba1cee87ef"
+        },
+        {
+          "path": "jit/arbitraria-visual/visual-contact.mjs",
+          "sha": "770d50ba247334b229f2aa5f12b0b8739a500a14"
+        },
+        {
+          "path": "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+          "sha": "fb036b91b1a92c562528bb89d4f0c952b8f5cd0e"
+        },
+        {
+          "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+          "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+        },
+        {
+          "path": "jit/arbitraria-integration/situated-animal-projection-v1.mjs",
+          "sha": "1e2ad7dc7354dbe1956b9ab06a0fe2ef85d973b6"
+        },
+        {
+          "path": "jit/arbitraria-integration/carcass-projection-v1.mjs",
+          "sha": "462fa30265b71451b88fd3db2cc4532bbfd51c10"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-community-projection-v1.mjs",
+          "sha": "27dc6f6e23b0ca043df0ffdd4d14f671c4714fd8"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-loader-v1.mjs",
+          "sha": "355474378ce210bb05c051820c3b4ebcab689245"
+        },
+        {
+          "path": "jit/arbitraria-integration/local-sun-refinement-v1.mjs",
+          "sha": "a249d759f5318f0064a1e911f1fc489101e65af8"
+        },
+        {
+          "path": "jit/arbitraria-integration/viewport-receiver-v1.mjs",
+          "sha": "ec682a3fdd2d24aca3896e605f8480702dc82e50"
+        },
+        {
+          "path": "jit/arbitraria-integration/cultivation-work-v1.mjs",
+          "sha": "6b5d825d9bc198b39393d1c249c3cdffd3d451e8"
+        },
+        {
+          "path": "jit/arbitraria-land/strand-dirty.mjs",
+          "sha": "737128af6e0a6d0b7fa03587d52f3d588dacfb57"
+        },
+        {
+          "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+          "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+        },
+        {
+          "path": "jit/arbitraria-integration/terrain-lod-v1.mjs",
+          "sha": "51e565d2447614a5563c8f19cc4b3e20298064f0"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-community-sampling-v1.mjs",
+          "sha": "e4e39670638e7a840cf9ef488a97d1d61f48aa38"
+        },
+        {
+          "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+          "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+        },
+        {
+          "path": "jit/arbitraria-integration/soil-work-v1.mjs",
+          "sha": "01e8cf994b379fa1b0ad22e800aa0741a23f8ab7"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+          "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-ambient.mjs",
+          "sha": "04d0b7a6102cf0c7f176099f0e8d1a11f55eb3e2"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-cohort.mjs",
+          "sha": "cc3c056ec5beef340d97202ec6b5c888ac94ba61"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-emitters.mjs",
+          "sha": "39ada4f33729560b61fb4277f941b354b3e6fe9f"
+        },
+        {
+          "path": "jit/arbitraria-integration/situated-wild-motion-v1.mjs",
+          "sha": "7150c8d851f3f879afb4836e8b873e68bae1476b"
+        },
+        {
+          "path": "jit/arbitraria-integration/trophic-placement-v1.mjs",
+          "sha": "3d87233cf34db37dac07c9eb058a49fe24b1ea36"
+        },
+        {
+          "path": "jit/arbitraria-integration/situated-animal-pose-v1.mjs",
+          "sha": "9a08f6d21cab3ab5dd98206ea6b516b535f7ec5e"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+          "sha": "d7449708affe73c45a0610d0c8053a7b317b1eef"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+          "sha": "eb6f66c95bfb92e8d747f0ff770a12dc246d2366"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+          "sha": "ae75b2e97d22005c32c3470dfe356069c9074e8d"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+          "sha": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf"
+        },
+        {
+          "path": "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+          "sha": "9458f2d5ec167463069e93ec9b17dc29bdf5c927"
+        },
+        {
+          "path": "jit/arbitraria-integration/l01-anchor.json",
+          "sha": "f09f37c06c1295befe19464d6a663805f5c59a5a"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-worker-v1.mjs",
+          "sha": "892925cad83223b40088fe6003c2844786c2b02e"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-canonical-ecology-owner-v1.mjs",
+          "sha": "d7f913d60816b9d62122e37cca84cb46679b9067"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-geography-registry-v1.mjs",
+          "sha": "2718385b053a0b5c5fb51b80162dedd6b21a743a"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+          "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+        },
+        {
+          "path": "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+          "sha": "78bbc0842594164b00de30dde4a872a6eb6310cc"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-v1.mjs",
+          "sha": "c3d2f52abf48486e7cd190d2a5f15e6dfbd31657"
+        },
+        {
+          "path": "jit/arbitraria-integration/regional-habitat-seam-v1.mjs",
+          "sha": "df5b3497ba71d83d4e810cbe22372ef3af57a280"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+          "sha": "cacbf28b677afe9837c24a6c2d0bd9da003c923b"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+          "sha": "271453dd8b835d52cdf00926d9e3770d65509f21"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+          "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+          "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+          "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+          "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/wildlife-v4.mjs",
+          "sha": "783bb823e0195706d307fbc3070605b32bc50edb"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/trophic-v2.mjs",
+          "sha": "a6e93de755d3c3dcf07d750fdcaf9a2373840722"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+          "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+        },
+        {
+          "path": "jit/arbitraria-integration/regional-address-audit-v1.mjs",
+          "sha": "f0c82fda86d09e478f8599393d86d5862bbbddff"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/landscape-site.mjs",
+          "sha": "809654db83b4ef5d9e0a4e9a4de9d8e4a928b075"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+          "sha": "8dc546051c5310cb0d5b740dc316c720934bce8b"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/community-custody-v3.mjs",
+          "sha": "dfe32f7df4a91eb641ea610083a69ac0c1ef82e2"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/habitat-search-v1.mjs",
+          "sha": "e79a5ca60a43f209c96d27240bc64b436e152a2f"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+          "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+          "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+          "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+          "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+        },
+        {
+          "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+          "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-world-owner-v3.mjs",
+          "sha": "57fe8891f4f4e4e60c0199c4bc4dd5c07c23b5ae"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/metabolism/mill.mjs",
+          "sha": "310840809625b3c7d3596fc42472e248583c6505"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+          "sha": "68db0b3b3c4fa3f55731357e5610e3d48449b293"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+          "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/wildlife-v3.mjs",
+          "sha": "008f50d68a96108c45c7c34ab06f05816318a105"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+          "sha": "022c0a68ddb43360c969c56908c2549d72849fc2"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+          "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+          "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+          "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/substrate/world.mjs",
+          "sha": "30ade8ebc40b51eaa43a9d376879f290eb7b8676"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+          "sha": "d771f173bf5f119a379c5688189b0c2ff1773103"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+          "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+          "sha": "ed390ab1a72ddd52f30eb0ee311efb9204a535fd"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+          "sha": "9eb658bf6e0fa513d4d83efbf5197313b593adbc"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+          "sha": "9771f1a2828a189e8d962e0953fb9cd9ce536905"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+          "sha": "db21435439e9a89183a1439f498400bfefb5c8af"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+          "sha": "d6befc39b21b2fbacd1f6ca8e902b4eb7e22e6c9"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+          "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+        },
+        {
+          "path": "jit/arbitraria-integration/kernel/identity.mjs",
+          "sha": "430dce5ae1e7bf6ce213064ab1b8ba1a4b57e99e"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+          "sha": "4d7d1c1f80fff79abe7490f0a488217068b3e2f7"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+          "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/metabolism/custody.mjs",
+          "sha": "60508726cf3ceee07c9799d3e3da9a0002a30565"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/architecture/route-blocker.mjs",
+          "sha": "4cf447943d46932ca5e99cb8cdd013401895e682"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/architecture/occupation.mjs",
+          "sha": "7226eeec314664321f7f1e0358438795cbd7e682"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/landscape.mjs",
+          "sha": "d71ca1067122394b7d430f21ecee41ee8b2b368e"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/environment/geology.mjs",
+          "sha": "b920d8b1875712d6212bc3321e1a9d11a91bc5b4"
+        },
+        {
+          "path": "jit/arbitraria-integration/PRESENT-GEOGRAPHY.json",
+          "sha": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+          "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+          "sha": "489ffb5365daf498ce93dfcf0d3360c374e2cc68"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+          "sha": "20ecc588df458fd3558b113edba58d5b226d54c8"
+        },
+        {
+          "path": "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+          "sha": "b368b47eab97d18da739a5dcf31f48af8b1d5535"
+        }
+      ],
+      "attempt": 1
+    }
+  ],
+  "independentLanes": {
+    "HYDROLOGY-FRONTIER.json": {
+      "blob": "9183b191c1f74a636f640f328f2a428ce1003e6d",
+      "milestone": "HYD03-wet-support-body-connectivity",
+      "status": "ready-independent"
+    },
+    "PHYSICAL-ACCOUNTING-FRONTIER.json": {
+      "blob": "81490b53931ddd822af96e0b08d2b41613a1bf15",
+      "milestone": "PA01-authority-units-donor-audit",
+      "status": "ready-independent"
+    },
+    "METEOROLOGY-FRONTIER.json": {
+      "blob": "fe417dc615de13fb11e254b1aa8cac55e253af74",
+      "milestone": "VM01-source-baseline-weather-contract",
+      "status": "ready-independent"
+    }
+  }
+}

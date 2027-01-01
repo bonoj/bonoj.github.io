@@ -46,3 +46,10 @@ Same actual integrated terrain, stage-sampled plants, clock and shadows-off base
 [Habitat search contract](HABITAT-SEARCH-CONTRACT.md) · [Registry](HABITAT-SEARCH-REGISTRY.json) · [Evidence](evidence/BIO03A-native-habitat-connectivity-and-resource-seeking.json) · [Running world](https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=rich-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83) · [Depleted](https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=depleted-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83)
 
 The same body/reserve/carcass transactions support actual movement to new donor patches. Both terminal trophic populations extinct; no new stock. No regional transfer without separate finite portal ownership.
+
+
+## BIO03C1 canonical ecological substrate
+
+[Canonical ecology contract](CANONICAL-ECOLOGY-CONTRACT.md) · [Registry](CANONICAL-ECOLOGY-REGISTRY.json) · [Evidence](evidence/BIO03C1-canonical-atlas-ecology-ownership.json) · [Living atlas](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=coupled&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349) · [Sealed edge control](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=sealed&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349) · [Custody control](https://bonoj.github.io/jit/arbitraria-integration/living-canonical-ecology.html?pair=basin-north&experiment=custody&v=ae9d2bb7d9b6615cd98c0bbfe6484e8353047349)
+
+No animal admission in C1. C2 must use actual canonical stocked origin lots for body/reserve/carcass shares and preserve native paid ecological accounting across actual qualified movement.
