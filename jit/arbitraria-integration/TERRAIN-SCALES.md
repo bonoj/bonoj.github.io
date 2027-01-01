@@ -2,17 +2,18 @@
 
 **Decision:** 2026-12-31 Eastern / 2027-01-01T03:43:44.627Z UTC. The human reviewed the DT003A natural-crater region on a phone and wondered how we would reconcile geological landscape evolution with genuine sharp peaks. Both views show a meaningful high ridge and basin, but also a regular serrated silhouette along a narrow rim and broadly softened slopes. The visible regularity is consistent with coarse sampling, not proof of a particular mesh bug. Some small blue fragments are also visible; their relationship to actual water depth or clipping has not been measured. Do not smooth away legitimate relief to conceal sampling artifacts.
 
-This is a detailed subprogram of [DEEP-TIME.md](DEEP-TIME.md), indexed from [ROADMAP.md](ROADMAP.md). It governs the three terrain scales, especially the DT004 representation gates before DT005 living-world handoff. It does **not** supersede the active DT003B sourced-volcanism frontier, authorize a visual-polish detour, or replace the existing integrated runtime. No code or deployment is changed by selecting this plan.
+This is a detailed subprogram of [DEEP-TIME.md](DEEP-TIME.md), indexed from [ROADMAP.md](ROADMAP.md). It governs the three terrain scales, especially the DT004 representation gates before DT005 living-world handoff. It now governs the selected DT004R0 source-qualified preflight following sourced volcanism; it does not authorize a visual-polish detour, or replace the existing integrated runtime. No code or deployment is changed by selecting this plan.
 
 ## 1. Starting evidence and non-negotiable distinctions
 
 - [DT002A](evidence/DT002A-geological-provenance.json) made stable body, region, boundary, plate and dated geological feature identity real. Authored unknown ancestry and historical generated priors share the owner.
 - [DT002B](evidence/DT002B-distinct-tectonics.json) distinguishes uplift/fold, rift/subsidence and tangential remapping. Same 127×127 source grid, 4 m spacing, 504 m square. Qualified 16,129 render vertices, native/browser height hashes exact. Its regional kinematic heightfield is not a predictive mantle or rock-volume simulation.
 - [DT003A](evidence/DT003A-natural-crater-history.json) adds dated conservation-qualified crater geometry: 26 m and 52 m radius proxy features, exact signed interior-node volume: 6,369.301184 and 53,801.741056 m³ moved respectively; later geological reshaping preserves prior event provenance. The narrow rim is resolved on the same 4 m lattice. A micrometre quantization of sampled elevation is numerical reproducibility, **not** micrometre spatial resolution.
+- [DT003B](evidence/DT003B-finite-volcanic-source.json) qualifies finite declared geological source and actual deposited material provenance (56,000 m³ in two committed deposits; source/thermal depletion exact), same prior crater preserved. Deposits are discrete signed-volume layers with explicit known material class, unknown real chemistry and no extraction entitlement; this is another source type TS01 must distinguish from an analytic field.
 - [AGR06B](evidence/AGR06B-conserved-local-soil-work.json) already demonstrated conserved sparse local soil work on a refined lattice with Strand dirty chunks and in-place updates. Its crop-specific 124-cell/16-subdivision lattice and warm-region assumptions are a qualified precedent, not a universal grid specification.
 - Exact current public implementation leads:
   - [geological owner](capsule/environment/geology-site.mjs), [provenance](capsule/environment/geological-provenance.mjs), [tectonic responses](capsule/environment/tectonic-response-v2.mjs), [conserved crater](capsule/environment/natural-crater-v1.mjs), [Beyond geological primitives](capsule/qualification/beyond/geological-history.mjs).
-  - [regional input](geological-region-input.mjs), [native landscape](capsule/environment/landscape-site.mjs), [water](capsule/environment/hydrology.mjs), [current integrated visual host](temporal-host-v20.mjs).
+  - [regional input](geological-region-input.mjs), [native landscape](capsule/environment/landscape-site.mjs), [water](capsule/environment/hydrology.mjs), [current integrated visual host](temporal-host-v21.mjs), [volcanic source/ledger](capsule/environment/volcanic-source-v1.mjs).
   - [Strand local surface v2](../arbitraria-land/strand-local-surface-v2.mjs), [dirty-chunk selection](../arbitraria-land/strand-dirty.mjs), [physical tilth](physical-tilth-v2.mjs), [local soil work](soil-work-v1.mjs).
 - Recover the exact existing Abyss/Strand signed-field/volume implementation and its native tests before adapting it. The public local surface transport is a heightfield projection of a locality contract, not evidence by itself of a qualified volumetric geological owner. Use authorized public source only; do not republish accessible private source by assumption.
 
@@ -170,7 +171,7 @@ This is a **dependency order**, not eight parallel lab projects. Keep visible wo
 
 | Placement in deep-time | Planned increment(s) | Exit |
 |---|---|---|
-| DT003B (current, unchanged) | Finite sourced volcanism, geological event history; reuse current representation. | Native material/source and geometry proof; no global smoothing. |
+| DT003B (complete) | Finite sourced volcanism, geological event history; reuse current representation. | Native material/source and geometry proof; no global smoothing. |
 | DT004A preflight / DT004R0 | TS01: actual source model, feature query and sharpness/uncertainty contract; select a native known sharp and smooth reference, actual crater/ridge comparison. | Source semantics and benchmark locked; old evidence exact. |
 | DT004A implementation | TS03 minimal meso refinement as needed for actual surface and narrow-feature proof, TS04 matched water/erosion on actual terrain (stage as independent qualified increments). | Shape and meaningful drainage/erosion, conservative refinement ledger. |
 | DT004B | Material/strata/exposure and support; TS04 consumers; no inference of physical strength or composition. | Actual resource/support distinction and declared queries. |
@@ -186,4 +187,4 @@ Execution notes:
 - Keep public computation scoped, no private writes/Actions or unauthorized source relay. No detached JIT; no broad regressions unless actual shared contract/release is affected. Preserve actual old warm witness and prior qualified geological histories.
 - The only human visual requirement at this stage is that the physical terrain's intended forms are legible and not arbitrarily smoothed or tessellated. Materials, shading, terrain self-shadow and full volumetric rendering remain later explicit research with reasoned gates.
 
-**Current status:** research plan persisted, DT003B remains the next arrow-authorized increment. No macro/meso/micro terrain representation work is newly claimed complete by this document.
+**Current status:** DT003B is natively and visibly qualified. DT004R0/TS01 is now the next arrow-authorized increment; this document specifies the work and does not itself claim the new representation gates are complete.

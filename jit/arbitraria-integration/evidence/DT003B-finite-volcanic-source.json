@@ -1,0 +1,1258 @@
+{
+  "schema": 1,
+  "id": "DT003B-sourced-volcanism",
+  "status": "complete",
+  "at": "2027-01-01T03:54:01.444Z",
+  "source": "a35315cea24109fb71f93f3e5d46e71db75ff4b8",
+  "nativeRun": 53084784116,
+  "browserRun": 53084784117,
+  "published": "f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+  "publisher": 53084873981,
+  "observer": 53084887996,
+  "evidence": "evidence/DT003B-finite-volcanic-source.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+  "priorWitness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=2a6a054653a2f70380adb8844cdbcbda60ea9773",
+  "proof": {
+    "priorSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+    "proof": {
+      "volcano-source": {
+        "epoch": 45000,
+        "canonicalSHA": "c361671d036bc041404fab4bda9b307b0282cc1f9381e9b5acf632917f404a04",
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "source": "volcanic-source:magma:west",
+        "vent": "vent:west",
+        "initialQuanta": 3500000000,
+        "remainingQuanta": 3500000000,
+        "depositedQuanta": 0,
+        "initialHeat": 3500,
+        "remainingHeat": 3500,
+        "spentHeat": 0,
+        "depositM3": 0,
+        "remainingM3": 56000,
+        "changed": 0,
+        "peakDelta": 0,
+        "centreHeight": 9.925425,
+        "centrePrior": 9.925425,
+        "material": {
+          "supported": true,
+          "index": 10075,
+          "region": "world:basin",
+          "epoch": 45000,
+          "layers": [],
+          "underlyingMaterial": "unknown unless separately qualified",
+          "extractionAuthorized": false
+        },
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater"
+        ],
+        "events": [],
+        "waterResidual": 5.939000402577221e-10
+      },
+      "volcano-first": {
+        "epoch": 50000,
+        "canonicalSHA": "dd0db769479993468a632b2b27c918fa3ecfddecc763d8d95ad17d135b42ab6f",
+        "heightSHA": "97df01556d61c507c82ab2647c2eb4b8a3be6ff6c420c849d66bc7f119a0c5da",
+        "source": "volcanic-source:magma:west",
+        "vent": "vent:west",
+        "initialQuanta": 3500000000,
+        "remainingQuanta": 1500000000,
+        "depositedQuanta": 2000000000,
+        "initialHeat": 3500,
+        "remainingHeat": 1500,
+        "spentHeat": 2000,
+        "depositM3": 32000,
+        "remainingM3": 24000,
+        "changed": 609,
+        "peakDelta": 11.308267,
+        "centreHeight": 15.996186,
+        "centrePrior": 9.925425,
+        "material": {
+          "supported": true,
+          "index": 10075,
+          "region": "world:basin",
+          "epoch": 50000,
+          "layers": [
+            {
+              "feature": "volcanic:vent:west:first",
+              "source": "magma:west",
+              "material": "modeled-igneous",
+              "epoch": 50000,
+              "modeledThicknessM": 6.070761,
+              "volumeM3": 97.132176,
+              "currentSurfaceQualification": "deposited layer recorded at this node; not extractable stock authorization"
+            }
+          ],
+          "underlyingMaterial": "unknown unless separately qualified",
+          "extractionAuthorized": false
+        },
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater",
+          "volcanic-deposit"
+        ],
+        "events": [
+          {
+            "id": "volcanic:vent:west:first",
+            "previous": null,
+            "depositM3": 32000,
+            "sourceBefore": 3500000000,
+            "sourceAfter": 1500000000,
+            "thermalDebit": 2000,
+            "maximumDeltaM": 11.308267,
+            "nodes": 609
+          }
+        ],
+        "waterResidual": 5.884430720470846e-10
+      },
+      "volcano-repeat": {
+        "epoch": 60000,
+        "canonicalSHA": "8920b0870a01580ac21c641aaf6e3d79d886ea642bb75fa5e8615ebeb793e9c2",
+        "heightSHA": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+        "source": "volcanic-source:magma:west",
+        "vent": "vent:west",
+        "initialQuanta": 3500000000,
+        "remainingQuanta": 0,
+        "depositedQuanta": 3500000000,
+        "initialHeat": 3500,
+        "remainingHeat": 0,
+        "spentHeat": 3500,
+        "depositM3": 56000,
+        "remainingM3": 0,
+        "changed": 609,
+        "peakDelta": 24.518428,
+        "centreHeight": 23.383693,
+        "centrePrior": 9.925425,
+        "material": {
+          "supported": true,
+          "index": 10075,
+          "region": "world:basin",
+          "epoch": 60000,
+          "layers": [
+            {
+              "feature": "volcanic:vent:west:first",
+              "source": "magma:west",
+              "material": "modeled-igneous",
+              "epoch": 50000,
+              "modeledThicknessM": 6.070761,
+              "volumeM3": 97.132176,
+              "currentSurfaceQualification": "deposited layer recorded at this node; not extractable stock authorization"
+            },
+            {
+              "feature": "volcanic:vent:west:second",
+              "source": "magma:west",
+              "material": "modeled-igneous",
+              "epoch": 60000,
+              "modeledThicknessM": 7.387507,
+              "volumeM3": 118.200112,
+              "currentSurfaceQualification": "deposited layer recorded at this node; not extractable stock authorization"
+            }
+          ],
+          "underlyingMaterial": "unknown unless separately qualified",
+          "extractionAuthorized": false
+        },
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater",
+          "volcanic-deposit",
+          "volcanic-deposit"
+        ],
+        "events": [
+          {
+            "id": "volcanic:vent:west:first",
+            "previous": null,
+            "depositM3": 32000,
+            "sourceBefore": 3500000000,
+            "sourceAfter": 1500000000,
+            "thermalDebit": 2000,
+            "maximumDeltaM": 11.308267,
+            "nodes": 609
+          },
+          {
+            "id": "volcanic:vent:west:second",
+            "previous": "volcanic:vent:west:first",
+            "depositM3": 24000,
+            "sourceBefore": 1500000000,
+            "sourceAfter": 0,
+            "thermalDebit": 1500,
+            "maximumDeltaM": 13.345408,
+            "nodes": 373
+          }
+        ],
+        "waterResidual": 5.902620614506304e-10
+      }
+    },
+    "negative": [
+      "no source",
+      "stale epoch",
+      "stale source revision",
+      "unknown source",
+      "overdraw",
+      "outside vent",
+      "negative material",
+      "foreign body",
+      "foreign region",
+      "exhausted repeat",
+      "duplicate event",
+      "adequate material but inadequate heat",
+      "heat exhausted with material remaining",
+      "zero body heat",
+      "cryovolcanism unsupported even with volatile-rich body",
+      "cryovolcanism unsupported dry body"
+    ],
+    "thermalControl": {
+      "remaining": 999000000,
+      "remainingHeat": 0
+    },
+    "triangleLedger": "exact signed interior-node basis integral; source debit equals positive deposit"
+  },
+  "knownIssue": "Finite declared subsurface model volume and dimensionless thermal proxy; no physical magma dynamics, thermal recharge, pressure, phase chemistry, caldera excavation, cryovolcanic phase, or extractable stock authorization. Explicitly unavailable cryovolcanism even on volatile-rich body; source and layered material provenance persist.",
+  "actualNative": {
+    "priorSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+    "proof": {
+      "volcano-source": {
+        "epoch": 45000,
+        "canonicalSHA": "c361671d036bc041404fab4bda9b307b0282cc1f9381e9b5acf632917f404a04",
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "source": "volcanic-source:magma:west",
+        "vent": "vent:west",
+        "initialQuanta": 3500000000,
+        "remainingQuanta": 3500000000,
+        "depositedQuanta": 0,
+        "initialHeat": 3500,
+        "remainingHeat": 3500,
+        "spentHeat": 0,
+        "depositM3": 0,
+        "remainingM3": 56000,
+        "changed": 0,
+        "peakDelta": 0,
+        "centreHeight": 9.925425,
+        "centrePrior": 9.925425,
+        "material": {
+          "supported": true,
+          "index": 10075,
+          "region": "world:basin",
+          "epoch": 45000,
+          "layers": [],
+          "underlyingMaterial": "unknown unless separately qualified",
+          "extractionAuthorized": false
+        },
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater"
+        ],
+        "events": [],
+        "waterResidual": 5.939000402577221e-10
+      },
+      "volcano-first": {
+        "epoch": 50000,
+        "canonicalSHA": "dd0db769479993468a632b2b27c918fa3ecfddecc763d8d95ad17d135b42ab6f",
+        "heightSHA": "97df01556d61c507c82ab2647c2eb4b8a3be6ff6c420c849d66bc7f119a0c5da",
+        "source": "volcanic-source:magma:west",
+        "vent": "vent:west",
+        "initialQuanta": 3500000000,
+        "remainingQuanta": 1500000000,
+        "depositedQuanta": 2000000000,
+        "initialHeat": 3500,
+        "remainingHeat": 1500,
+        "spentHeat": 2000,
+        "depositM3": 32000,
+        "remainingM3": 24000,
+        "changed": 609,
+        "peakDelta": 11.308267,
+        "centreHeight": 15.996186,
+        "centrePrior": 9.925425,
+        "material": {
+          "supported": true,
+          "index": 10075,
+          "region": "world:basin",
+          "epoch": 50000,
+          "layers": [
+            {
+              "feature": "volcanic:vent:west:first",
+              "source": "magma:west",
+              "material": "modeled-igneous",
+              "epoch": 50000,
+              "modeledThicknessM": 6.070761,
+              "volumeM3": 97.132176,
+              "currentSurfaceQualification": "deposited layer recorded at this node; not extractable stock authorization"
+            }
+          ],
+          "underlyingMaterial": "unknown unless separately qualified",
+          "extractionAuthorized": false
+        },
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater",
+          "volcanic-deposit"
+        ],
+        "events": [
+          {
+            "id": "volcanic:vent:west:first",
+            "previous": null,
+            "depositM3": 32000,
+            "sourceBefore": 3500000000,
+            "sourceAfter": 1500000000,
+            "thermalDebit": 2000,
+            "maximumDeltaM": 11.308267,
+            "nodes": 609
+          }
+        ],
+        "waterResidual": 5.884430720470846e-10
+      },
+      "volcano-repeat": {
+        "epoch": 60000,
+        "canonicalSHA": "8920b0870a01580ac21c641aaf6e3d79d886ea642bb75fa5e8615ebeb793e9c2",
+        "heightSHA": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+        "source": "volcanic-source:magma:west",
+        "vent": "vent:west",
+        "initialQuanta": 3500000000,
+        "remainingQuanta": 0,
+        "depositedQuanta": 3500000000,
+        "initialHeat": 3500,
+        "remainingHeat": 0,
+        "spentHeat": 3500,
+        "depositM3": 56000,
+        "remainingM3": 0,
+        "changed": 609,
+        "peakDelta": 24.518428,
+        "centreHeight": 23.383693,
+        "centrePrior": 9.925425,
+        "material": {
+          "supported": true,
+          "index": 10075,
+          "region": "world:basin",
+          "epoch": 60000,
+          "layers": [
+            {
+              "feature": "volcanic:vent:west:first",
+              "source": "magma:west",
+              "material": "modeled-igneous",
+              "epoch": 50000,
+              "modeledThicknessM": 6.070761,
+              "volumeM3": 97.132176,
+              "currentSurfaceQualification": "deposited layer recorded at this node; not extractable stock authorization"
+            },
+            {
+              "feature": "volcanic:vent:west:second",
+              "source": "magma:west",
+              "material": "modeled-igneous",
+              "epoch": 60000,
+              "modeledThicknessM": 7.387507,
+              "volumeM3": 118.200112,
+              "currentSurfaceQualification": "deposited layer recorded at this node; not extractable stock authorization"
+            }
+          ],
+          "underlyingMaterial": "unknown unless separately qualified",
+          "extractionAuthorized": false
+        },
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater",
+          "volcanic-deposit",
+          "volcanic-deposit"
+        ],
+        "events": [
+          {
+            "id": "volcanic:vent:west:first",
+            "previous": null,
+            "depositM3": 32000,
+            "sourceBefore": 3500000000,
+            "sourceAfter": 1500000000,
+            "thermalDebit": 2000,
+            "maximumDeltaM": 11.308267,
+            "nodes": 609
+          },
+          {
+            "id": "volcanic:vent:west:second",
+            "previous": "volcanic:vent:west:first",
+            "depositM3": 24000,
+            "sourceBefore": 1500000000,
+            "sourceAfter": 0,
+            "thermalDebit": 1500,
+            "maximumDeltaM": 13.345408,
+            "nodes": 373
+          }
+        ],
+        "waterResidual": 5.902620614506304e-10
+      }
+    },
+    "negative": [
+      "no source",
+      "stale epoch",
+      "stale source revision",
+      "unknown source",
+      "overdraw",
+      "outside vent",
+      "negative material",
+      "foreign body",
+      "foreign region",
+      "exhausted repeat",
+      "duplicate event",
+      "adequate material but inadequate heat",
+      "heat exhausted with material remaining",
+      "zero body heat",
+      "cryovolcanism unsupported even with volatile-rich body",
+      "cryovolcanism unsupported dry body"
+    ],
+    "thermalControl": {
+      "remaining": 999000000,
+      "remainingHeat": 0
+    },
+    "triangleLedger": "exact signed interior-node basis integral; source debit equals positive deposit"
+  },
+  "priorDT002A": {
+    "schema": 1,
+    "sourcePriorSHA": "db5c2109af960fafc3cdee3e86a8e43061aa0e4f1b4cbf42e04a35290439bebb",
+    "region": "world:basin",
+    "body": "body:one",
+    "size": 127,
+    "spacing": 4,
+    "changes": [
+      {
+        "tick": 10000,
+        "classification": "convergence",
+        "changed": 1892,
+        "maxDeltaM": 17.7273052494369,
+        "amplitudeM": 20,
+        "previousFeature": null
+      },
+      {
+        "tick": 20000,
+        "classification": "convergence",
+        "changed": 1892,
+        "maxDeltaM": 26.590957874155343,
+        "amplitudeM": 30,
+        "previousFeature": "plate:contact:one:10000"
+      },
+      {
+        "tick": 30000,
+        "classification": "stationary",
+        "changed": 0,
+        "maxDeltaM": 0,
+        "amplitudeM": 0,
+        "previousFeature": "plate:contact:one:20000"
+      }
+    ],
+    "replaySHA": "9244d4a9c28ea0721ba2e086a419acea4aa15a37a55e93d4c6d8ac12a44e3ad3",
+    "stationarySHA": "a83d27bb63bb85b80d933454b8967ef6feb9e86645fd179c7d2d5d5077ec2175",
+    "stationaryHeightsSHA": "db5c2109af960fafc3cdee3e86a8e43061aa0e4f1b4cbf42e04a35290439bebb",
+    "legacyExact": true,
+    "legacyDefaultExact": true,
+    "authoredAncestry": "unknown",
+    "negativeControls": [
+      "duplicate",
+      "stale",
+      "nonmonotonic",
+      "duration overlap",
+      "wrong body",
+      "wrong region",
+      "invalid orientation",
+      "bounds",
+      "identity drift",
+      "raw observation"
+    ],
+    "modes": {
+      "divergence": {
+        "heightSHA": "99c7904c750328affe18721914911fab52342a723a56878939f7fe9ab45163e4",
+        "classification": "divergence",
+        "operator": "fault"
+      },
+      "transform": {
+        "heightSHA": "99c7904c750328affe18721914911fab52342a723a56878939f7fe9ab45163e4",
+        "classification": "transform",
+        "operator": "fault"
+      }
+    },
+    "hydrologyResidual": 1.1823431123048067e-10,
+    "featureCount": 3
+  },
+  "priorDT002B": {
+    "proof": {
+      "prior": {
+        "epoch": 0,
+        "heightSHA": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "canonicalSHA": "caf379b194fc986e9abde4d2cabe737e1cde35d300c9d06077641a0064da0fc2",
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "changed": 0,
+        "features": [],
+        "waterResidual": 5.793481250293553e-10
+      },
+      "convergence": {
+        "epoch": 10000,
+        "heightSHA": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+        "canonicalSHA": "7138c6ba98f5a83b45589e7927d25eacb46e1f920d3802fd4f557293b7fd1bd3",
+        "min": -3.2831159999999997,
+        "max": 45.854045000000006,
+        "mean": 1.7131688263996563,
+        "changed": 3839,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "previous": null,
+            "changed": 3839,
+            "min": -3.2831159999999997,
+            "max": 45.854045000000006,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.811671144329011e-10
+      },
+      "divergence": {
+        "epoch": 10000,
+        "heightSHA": "675fe15c30cee163b633524682cfa5dc08370edd44bb67d4b6f8d4fb30d5f449",
+        "canonicalSHA": "bdc82232fb05b0617e788d3da4df8922c6043255909ecc27c25aa4d7c72dbf89",
+        "min": -48.999274,
+        "max": 3.1729369999999997,
+        "mean": -1.198340641949286,
+        "changed": 3375,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "rift",
+            "previous": null,
+            "changed": 3375,
+            "min": -48.999274,
+            "max": 3.1729369999999997,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.820766091346741e-10
+      },
+      "transform": {
+        "epoch": 10000,
+        "heightSHA": "a13b1464d27cec031540a9da85aca4f3a475a17c08ab0f6f554f8499a370900f",
+        "canonicalSHA": "9037d39ff51b453c4abd84b7ee534f717253209f6d4f35949b73dd7906354a72",
+        "min": -3.15242,
+        "max": 5.343492000000001,
+        "mean": 0.10310856314712631,
+        "changed": 3771,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "shear",
+            "previous": null,
+            "changed": 3771,
+            "min": -3.15242,
+            "max": 5.343492000000001,
+            "horizontal": 3772,
+            "maxSlip": 21.052727474784735
+          }
+        ],
+        "waterResidual": 5.884430720470846e-10
+      },
+      "crosscut": {
+        "epoch": 30000,
+        "heightSHA": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "canonicalSHA": "1d89de8979ecaf6bcf18d3dfab6d8a143016cb9567365c46c0ba7c8ea68ed290",
+        "min": -4.5374919999999985,
+        "max": 43.987981000000005,
+        "mean": 1.7328083464566921,
+        "changed": 4183,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "previous": null,
+            "changed": 3839,
+            "min": -3.2831159999999997,
+            "max": 45.854045000000006,
+            "horizontal": 0,
+            "maxSlip": 0
+          },
+          {
+            "id": "plate:contact:cross:20000",
+            "kind": "shear",
+            "previous": null,
+            "changed": 3769,
+            "min": -23.439449000000003,
+            "max": 19.348467,
+            "horizontal": 3772,
+            "maxSlip": 21.052727474784735
+          },
+          {
+            "id": "plate:contact:one:30000",
+            "kind": "observation",
+            "previous": "plate:contact:one:10000",
+            "changed": 0,
+            "min": 0,
+            "max": 0,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.775291356258094e-10
+      },
+      "stationary": {
+        "epoch": 10000,
+        "heightSHA": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "canonicalSHA": "76d81ba1163091d07b014987ed74a7af11ce0b90ab63126bc2f05bfd6cea3b39",
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "changed": 0,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "observation",
+            "previous": null,
+            "changed": 0,
+            "min": 0,
+            "max": 0,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.793481250293553e-10
+      }
+    },
+    "flatShearMaxError": 0,
+    "negativeControls": 3
+  },
+  "priorDT003A": {
+    "priorSHA": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+    "proof": {
+      "impact-small": {
+        "epoch": 40000,
+        "canonicalSHA": "c9ea0f13bb90ce7e79593cc07d7f980ac73353abac58771556a32abd08327389",
+        "heightSHA": "308641c092fdaafe72a688155e47ad133ff86a4ea755ae330c5331b6526716c4",
+        "feature": "crater:natural:basin-small",
+        "prior": "plate:contact:one:30000",
+        "radius": 26,
+        "depth": 9,
+        "cutQuanta": 398081324,
+        "fillQuanta": 398081324,
+        "cutM3": 6369.301184,
+        "fillM3": 6369.301184,
+        "netQuanta": 0,
+        "cutNodes": 137,
+        "rimNodes": 84,
+        "apronNodes": 136,
+        "minDelta": -9,
+        "maxDelta": 6.55317,
+        "centreHeight": 0.499876,
+        "centrePrior": 9.499876,
+        "centreWater": 0.14864701699565755,
+        "centreOcean": false,
+        "centreCatchment": "basin:10114",
+        "waterResidual": 5.784386303275824e-10,
+        "changed": 357,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater"
+        ]
+      },
+      "impact-large": {
+        "epoch": 40000,
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "feature": "crater:natural:basin-large",
+        "prior": "plate:contact:one:30000",
+        "radius": 52,
+        "depth": 19,
+        "cutQuanta": 3362608816,
+        "fillQuanta": 3362608816,
+        "cutM3": 53801.741056,
+        "fillM3": 53801.741056,
+        "netQuanta": 0,
+        "cutNodes": 517,
+        "rimNodes": 356,
+        "apronNodes": 564,
+        "minDelta": -19,
+        "maxDelta": 14.002953,
+        "centreHeight": -9.500124,
+        "centrePrior": 9.499876,
+        "centreWater": 0.06905833926742187,
+        "centreOcean": false,
+        "centreCatchment": "basin:10114",
+        "waterResidual": 5.939000402577221e-10,
+        "changed": 1437,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater"
+        ]
+      },
+      "impact-later": {
+        "epoch": 50000,
+        "canonicalSHA": "f257d69013e1b94db6a631939bfbd862f89697af60a2a9921d91c029642779b6",
+        "heightSHA": "ecc9188bc797450340dbd628eb2610a31509667c2dcf9ba75cd67a611fe8f931",
+        "feature": "crater:natural:basin-large",
+        "prior": "plate:contact:one:30000",
+        "radius": 52,
+        "depth": 19,
+        "cutQuanta": 3362608816,
+        "fillQuanta": 3362608816,
+        "cutM3": 53801.741056,
+        "fillM3": 53801.741056,
+        "netQuanta": 0,
+        "cutNodes": 517,
+        "rimNodes": 356,
+        "apronNodes": 564,
+        "minDelta": -19,
+        "maxDelta": 14.002953,
+        "centreHeight": 6.899876,
+        "centrePrior": 9.499876,
+        "centreWater": 0.03856002112749886,
+        "centreOcean": false,
+        "centreCatchment": "basin:10113",
+        "waterResidual": 5.666151992045343e-10,
+        "changed": 3839,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater",
+          "uplift-fold"
+        ]
+      },
+      "later-control": {
+        "epoch": 50000,
+        "canonicalSHA": "760f46aceb6d84c06ef2f244e8752d23b7c790c55c9e3a39b591cf8ed2156fb4",
+        "heightSHA": "d7ca31dc1a8a8c7dc263fbce70f332b80a4e25201c6bbfc8ca7f223ca8038969",
+        "waterResidual": 5.70253178011626e-10,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "observation",
+          "uplift-fold"
+        ]
+      }
+    },
+    "negative": [
+      "stale",
+      "nonmonotonic",
+      "unsupported edge support",
+      "underresolved",
+      "invalid depth",
+      "foreign region",
+      "foreign body",
+      "unmodeled external material",
+      "wrong declared origin",
+      "invalid source seed",
+      "duplicate source at later epoch"
+    ],
+    "authoredFlatCentre": 6,
+    "triangleLedger": "exact signed interior-node integral"
+  },
+  "browser": {
+    "live": false,
+    "results": [
+      {
+        "mode": "volcano-repeat",
+        "sha": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+        "maxError": 0.0000019042968730786924,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50510,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-large",
+            "cutM3": 53801.741056,
+            "fillM3": 53801.741056,
+            "netQuanta": 0,
+            "radiusM": 52,
+            "cutNodes": 517,
+            "rimNodes": 356,
+            "apronNodes": 564
+          }
+        ],
+        "volcanism": [
+          {
+            "id": "volcanic-source:magma:west",
+            "ventId": "vent:west",
+            "depositedM3": 56000,
+            "remainingM3": 0,
+            "heatRemaining": 0,
+            "revision": 2
+          }
+        ]
+      },
+      {
+        "mode": "volcano-first",
+        "sha": "97df01556d61c507c82ab2647c2eb4b8a3be6ff6c420c849d66bc7f119a0c5da",
+        "maxError": 0.0000019042968730786924,
+        "local": {
+          "dirtyChunks": 15,
+          "totalChunks": 169,
+          "positionVertices": 373,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50510,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-large",
+            "cutM3": 53801.741056,
+            "fillM3": 53801.741056,
+            "netQuanta": 0,
+            "radiusM": 52,
+            "cutNodes": 517,
+            "rimNodes": 356,
+            "apronNodes": 564
+          }
+        ],
+        "volcanism": [
+          {
+            "id": "volcanic-source:magma:west",
+            "ventId": "vent:west",
+            "depositedM3": 32000,
+            "remainingM3": 24000,
+            "heatRemaining": 1500,
+            "revision": 1
+          }
+        ]
+      },
+      {
+        "mode": "volcano-source",
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "maxError": 0.0000019042968730786924,
+        "local": {
+          "dirtyChunks": 22,
+          "totalChunks": 169,
+          "positionVertices": 609,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50590,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-large",
+            "cutM3": 53801.741056,
+            "fillM3": 53801.741056,
+            "netQuanta": 0,
+            "radiusM": 52,
+            "cutNodes": 517,
+            "rimNodes": 356,
+            "apronNodes": 564
+          }
+        ],
+        "volcanism": [
+          {
+            "id": "volcanic-source:magma:west",
+            "ventId": "vent:west",
+            "depositedM3": 0,
+            "remainingM3": 56000,
+            "heatRemaining": 3500,
+            "revision": 0
+          }
+        ]
+      },
+      {
+        "mode": "impact-large",
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "maxError": 0.0000019042968730786924,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50590,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-large",
+            "cutM3": 53801.741056,
+            "fillM3": 53801.741056,
+            "netQuanta": 0,
+            "radiusM": 52,
+            "cutNodes": 517,
+            "rimNodes": 356,
+            "apronNodes": 564
+          }
+        ],
+        "volcanism": []
+      },
+      {
+        "mode": "crosscut",
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 34,
+          "totalChunks": 169,
+          "positionVertices": 1437,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50278,
+        "shadow": "off",
+        "craters": [],
+        "volcanism": []
+      },
+      {
+        "mode": "prior",
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 72,
+          "totalChunks": 169,
+          "positionVertices": 4183,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50286,
+        "shadow": "off",
+        "craters": [],
+        "volcanism": []
+      },
+      {
+        "mode": "volcano-repeat",
+        "sha": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+        "maxError": 0.0000019042968730786924,
+        "local": {
+          "dirtyChunks": 74,
+          "totalChunks": 169,
+          "positionVertices": 4490,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50510,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-large",
+            "cutM3": 53801.741056,
+            "fillM3": 53801.741056,
+            "netQuanta": 0,
+            "radiusM": 52,
+            "cutNodes": 517,
+            "rimNodes": 356,
+            "apronNodes": 564
+          }
+        ],
+        "volcanism": [
+          {
+            "id": "volcanic-source:magma:west",
+            "ventId": "vent:west",
+            "depositedM3": 56000,
+            "remainingM3": 0,
+            "heatRemaining": 0,
+            "revision": 2
+          }
+        ]
+      }
+    ],
+    "viewport": [
+      430,
+      740
+    ],
+    "errors": []
+  },
+  "live": {
+    "bytes": {
+      "commit": "f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+      "files": 9,
+      "attempt": 1
+    },
+    "projection": {
+      "live": true,
+      "results": [
+        {
+          "mode": "volcano-repeat",
+          "sha": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+          "maxError": 0.0000019042968730786924,
+          "local": {
+            "dirtyChunks": 0,
+            "totalChunks": 169,
+            "positionVertices": 0,
+            "waterTopologyChanged": false
+          },
+          "triangles": 50510,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-large",
+              "cutM3": 53801.741056,
+              "fillM3": 53801.741056,
+              "netQuanta": 0,
+              "radiusM": 52,
+              "cutNodes": 517,
+              "rimNodes": 356,
+              "apronNodes": 564
+            }
+          ],
+          "volcanism": [
+            {
+              "id": "volcanic-source:magma:west",
+              "ventId": "vent:west",
+              "depositedM3": 56000,
+              "remainingM3": 0,
+              "heatRemaining": 0,
+              "revision": 2
+            }
+          ]
+        },
+        {
+          "mode": "volcano-first",
+          "sha": "97df01556d61c507c82ab2647c2eb4b8a3be6ff6c420c849d66bc7f119a0c5da",
+          "maxError": 0.0000019042968730786924,
+          "local": {
+            "dirtyChunks": 15,
+            "totalChunks": 169,
+            "positionVertices": 373,
+            "waterTopologyChanged": false
+          },
+          "triangles": 50510,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-large",
+              "cutM3": 53801.741056,
+              "fillM3": 53801.741056,
+              "netQuanta": 0,
+              "radiusM": 52,
+              "cutNodes": 517,
+              "rimNodes": 356,
+              "apronNodes": 564
+            }
+          ],
+          "volcanism": [
+            {
+              "id": "volcanic-source:magma:west",
+              "ventId": "vent:west",
+              "depositedM3": 32000,
+              "remainingM3": 24000,
+              "heatRemaining": 1500,
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "mode": "volcano-source",
+          "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "maxError": 0.0000019042968730786924,
+          "local": {
+            "dirtyChunks": 22,
+            "totalChunks": 169,
+            "positionVertices": 609,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50590,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-large",
+              "cutM3": 53801.741056,
+              "fillM3": 53801.741056,
+              "netQuanta": 0,
+              "radiusM": 52,
+              "cutNodes": 517,
+              "rimNodes": 356,
+              "apronNodes": 564
+            }
+          ],
+          "volcanism": [
+            {
+              "id": "volcanic-source:magma:west",
+              "ventId": "vent:west",
+              "depositedM3": 0,
+              "remainingM3": 56000,
+              "heatRemaining": 3500,
+              "revision": 0
+            }
+          ]
+        },
+        {
+          "mode": "impact-large",
+          "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "maxError": 0.0000019042968730786924,
+          "local": {
+            "dirtyChunks": 0,
+            "totalChunks": 169,
+            "positionVertices": 0,
+            "waterTopologyChanged": false
+          },
+          "triangles": 50590,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-large",
+              "cutM3": 53801.741056,
+              "fillM3": 53801.741056,
+              "netQuanta": 0,
+              "radiusM": 52,
+              "cutNodes": 517,
+              "rimNodes": 356,
+              "apronNodes": 564
+            }
+          ],
+          "volcanism": []
+        },
+        {
+          "mode": "crosscut",
+          "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+          "maxError": 0.0000019030761748695113,
+          "local": {
+            "dirtyChunks": 34,
+            "totalChunks": 169,
+            "positionVertices": 1437,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50278,
+          "shadow": "off",
+          "craters": [],
+          "volcanism": []
+        },
+        {
+          "mode": "prior",
+          "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+          "maxError": 0.0000018981933607165047,
+          "local": {
+            "dirtyChunks": 72,
+            "totalChunks": 169,
+            "positionVertices": 4183,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50286,
+          "shadow": "off",
+          "craters": [],
+          "volcanism": []
+        },
+        {
+          "mode": "volcano-repeat",
+          "sha": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+          "maxError": 0.0000019042968730786924,
+          "local": {
+            "dirtyChunks": 74,
+            "totalChunks": 169,
+            "positionVertices": 4490,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50510,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-large",
+              "cutM3": 53801.741056,
+              "fillM3": 53801.741056,
+              "netQuanta": 0,
+              "radiusM": 52,
+              "cutNodes": 517,
+              "rimNodes": 356,
+              "apronNodes": 564
+            }
+          ],
+          "volcanism": [
+            {
+              "id": "volcanic-source:magma:west",
+              "ventId": "vent:west",
+              "depositedM3": 56000,
+              "remainingM3": 0,
+              "heatRemaining": 0,
+              "revision": 2
+            }
+          ]
+        }
+      ],
+      "viewport": [
+        430,
+        740
+      ],
+      "errors": []
+    },
+    "warm": {
+      "day": 87,
+      "time": 24196,
+      "errors": []
+    },
+    "job": 164382869594
+  },
+  "publicRelay": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+      "sha": "4d7d1c1f80fff79abe7490f0a488217068b3e2f7",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+      "sha": "9771f1a2828a189e8d962e0953fb9cd9ce536905",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+      "sha": "9eb658bf6e0fa513d4d83efbf5197313b593adbc",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+      "sha": "9bee424256064bb5267124eb66140656dea42ae6",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-region-input.mjs",
+      "sha": "25b837ae112f08f4498604075c7e60d6c81de81a",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v21.mjs",
+      "sha": "0cf1ff7f2ef2691ede0c618c869ce2c152c0a56e",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-main-v3.mjs",
+      "sha": "2bf7717afc54241796cd9e2d211d9adc7728aa68",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-region.html",
+      "sha": "048e509d1eb7fb8ea22168148cc4b091f9e271f3",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/dt003b-release.json",
+      "sha": "9f068bce60c5add35aa7a8810179fcd8fa87c0a7",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "qualification": {
+    "native": 53084784116,
+    "browser": 53084784117,
+    "publisher": 53084873981,
+    "observer": 53084887996,
+    "source": "a35315cea24109fb71f93f3e5d46e71db75ff4b8",
+    "scope": "shared geological owner/volume allocator, new finite source, prior native geometric histories and actual integrated browser/live"
+  },
+  "constraints": {
+    "publicOnly": true,
+    "privateWrites": false,
+    "canonicalAdoption": false,
+    "shadows": "off",
+    "source": "finite declared model subsurface stock, no physical reservoir or temperature claim",
+    "thermal": "dimensionless debit policy; no automatic recharge",
+    "material": "modeled igneous layer with source identity; no geology-derived extraction permission, composition, density, chemistry or real-world hazard model",
+    "deferred": "physical lava flow, caldera collapse, intrusive/exposure and cryovolcanic phase dynamics"
+  }
+}
