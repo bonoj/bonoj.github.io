@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22.23.5'
-      - run: git fetch --depth=1 origin c4bbda88ac51a321c3578e8233d377eec50fec6b
+      - run: git fetch --depth=1 origin 708c8bc0abab23b54f631185e52099646e8cbf3e
       - run: npm install --no-save --no-package-lock three@0.160.0 three-mesh-bvh@0.8.3 playwright@1.51.1
       - run: npx playwright install chromium
       - run: node jit/arbitraria-integration/tests/bio03b-browser.mjs --live --case=${{ matrix.case }}
