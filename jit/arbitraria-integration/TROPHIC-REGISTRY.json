@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "id": "BIO02B-trophic-capabilities-v1",
+  "authority": "Read-only qualified source/capability index. Ecology-site-v9 and custody-v3 own all finite material; wildlife-v2 native herbivore count/location and trophic-v1 native carcass/trophic histories. Projection observes, not owns.",
+  "priorRegistry": {
+    "path": "WILD-COHORT-REGISTRY.json",
+    "id": "BIO02A-wild-cohort-capabilities-v1",
+    "blob": "9cb40faeeb64701a7275424193ac1e303d9e8479"
+  },
+  "geographyRegistry": {
+    "path": "PRESENT-GEOGRAPHY.json",
+    "blob": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db",
+    "sha256": "834f69ae8f5843f7d5b0ee941d0f37ac7f7cf7ca7045ec4aacc5c39816ec19c5"
+  },
+  "release": {
+    "manifest": "bio02b-release.json",
+    "master": "1e281c820bcf411cda2bb387e8c80aac034130b3",
+    "nativeSource": "655e57d675ffedcdba926188b544eec7661c62de",
+    "browserSource": "f5349327dc9d1929a5d9ba739c990865fd0d0cbd",
+    "liveSource": "2ac4fe4ed24ad34729dc81866394c1ba45dec151",
+    "nativeRun": 53122669863,
+    "controlsRun": 53123121090,
+    "browserRun": 53123779933,
+    "observer": 53124374219,
+    "evidence": "evidence/BIO02B-predator-scavenger-and-carcass-custody.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-trophic.html?origin=historical&experiment=rich-trophic&v=1e281c820bcf411cda2bb387e8c80aac034130b3"
+  },
+  "entries": [
+    {
+      "mode": "historical",
+      "experiment": "depleted-trophic",
+      "worldId": "living:body-one:basin:dt005a:bio02b:depleted-trophic",
+      "region": "world:basin",
+      "sourceDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+      "descriptorSHA": "4ca925eb491841fd9108a02b7d9a0f48c6242f5bf0c3c71cab51ae139a2eeae8",
+      "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+      "epoch": 80013,
+      "frame": {
+        "size": 127,
+        "spacing": 4,
+        "origin": [
+          0,
+          0
+        ],
+        "bounds": {
+          "minX": -252,
+          "maxX": 252,
+          "minZ": -252,
+          "maxZ": 252
+        },
+        "datum": "native regional metre datum",
+        "physicalSurface": "TS03A/DT004C collared PL heightfield"
+      },
+      "source": {
+        "mode": "historical",
+        "revision": "final",
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "ancestry": "generated",
+        "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "featureIds": [
+          "plate:atlas:seam-ridge:70013"
+        ],
+        "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+      },
+      "checkpointKind": "fresh-trophic-checkpoint",
+      "day180CheckpointSHA": "a2162487b832530e8d559157e203b51d0e89171b2a2a79b54ff2763c138b149d",
+      "day180CustodySHA": "99c012f3bdae7f5a19ad92c220d308c590f438f442bed12952ba89e20c0807bd",
+      "day180WildlifeSHA": "80bcc9abc4c4439190a11453ecf3aad65584153804b534b73ddc8c2131096baf",
+      "day180TrophicSHA": "d86d82195da0292f6b9a1c2f94c2ce38202402ca7d827837bd34543fcfc6ae5e",
+      "firstCarcassDay": 117,
+      "firstTrophicDay": 117,
+      "qualified": "native 180-day trajectory; actual browser rich/depleted trophic and rich carcass-only; deployed rich/depleted trophic"
+    },
+    {
+      "mode": "historical",
+      "experiment": "rich-carcass",
+      "worldId": "living:body-one:basin:dt005a:bio02b:rich-carcass",
+      "region": "world:basin",
+      "sourceDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+      "descriptorSHA": "1b6974f1f9533d056b807f62b4ae2bd05a47f2836b9950ee4a453ac34de54e93",
+      "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+      "epoch": 80013,
+      "frame": {
+        "size": 127,
+        "spacing": 4,
+        "origin": [
+          0,
+          0
+        ],
+        "bounds": {
+          "minX": -252,
+          "maxX": 252,
+          "minZ": -252,
+          "maxZ": 252
+        },
+        "datum": "native regional metre datum",
+        "physicalSurface": "TS03A/DT004C collared PL heightfield"
+      },
+      "source": {
+        "mode": "historical",
+        "revision": "final",
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "ancestry": "generated",
+        "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "featureIds": [
+          "plate:atlas:seam-ridge:70013"
+        ],
+        "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+      },
+      "checkpointKind": "fresh-trophic-checkpoint",
+      "day180CheckpointSHA": "e456b776a62bc21140c279396ccb03edda2c6b68d889a84467b6d41212be50dc",
+      "day180CustodySHA": "b6d64b053f1a3b1915d41615826f1fc24da30686533cfb12c3cadd69fe29f82d",
+      "day180WildlifeSHA": "944b417f1edf2ec0b0727e8e0f947b073936b27547ea69e0693e4f50c9a7b65c",
+      "day180TrophicSHA": "30d5eb39f9e9ae9330e82caf8707172fdca8bc094bd69f2b24a65552c7fb3306",
+      "firstCarcassDay": 134,
+      "firstTrophicDay": null,
+      "qualified": "native 180-day trajectory; actual browser rich/depleted trophic and rich carcass-only; deployed rich/depleted trophic"
+    },
+    {
+      "mode": "historical",
+      "experiment": "depleted-carcass",
+      "worldId": "living:body-one:basin:dt005a:bio02b:depleted-carcass",
+      "region": "world:basin",
+      "sourceDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+      "descriptorSHA": "597e03fdb9a446475f50c2367b3f1c227260b85992ae1af0f2b375cbbe402fab",
+      "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+      "epoch": 80013,
+      "frame": {
+        "size": 127,
+        "spacing": 4,
+        "origin": [
+          0,
+          0
+        ],
+        "bounds": {
+          "minX": -252,
+          "maxX": 252,
+          "minZ": -252,
+          "maxZ": 252
+        },
+        "datum": "native regional metre datum",
+        "physicalSurface": "TS03A/DT004C collared PL heightfield"
+      },
+      "source": {
+        "mode": "historical",
+        "revision": "final",
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "ancestry": "generated",
+        "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "featureIds": [
+          "plate:atlas:seam-ridge:70013"
+        ],
+        "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+      },
+      "checkpointKind": "fresh-trophic-checkpoint",
+      "day180CheckpointSHA": "42d08b87594d252a63d2e49a350bb94a9dba1f6a4347681ca450b1dcb719bf4e",
+      "day180CustodySHA": "ad672ed368a68aa96a8cc8d57bcb15a3772f826d6c3e961f3853b23142f1f33b",
+      "day180WildlifeSHA": "6628f03912dab9fb7ae60b5f8f1b63d3cb1404aae49b61c7a51a606c62e76ec2",
+      "day180TrophicSHA": "e667f73d0d828c7307cdbd1cb669cb6eef4f33ca9ad85d1c0479a7b57334df36",
+      "firstCarcassDay": 117,
+      "firstTrophicDay": null,
+      "qualified": "native 180-day trajectory; actual browser rich/depleted trophic and rich carcass-only; deployed rich/depleted trophic"
+    },
+    {
+      "mode": "historical",
+      "experiment": "rich-trophic",
+      "worldId": "living:body-one:basin:dt005a:bio02b:rich-trophic",
+      "region": "world:basin",
+      "sourceDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+      "descriptorSHA": "b2e7906058dae44fdb7c204513a15bfa114d7962048663c342a5408086033873",
+      "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+      "epoch": 80013,
+      "frame": {
+        "size": 127,
+        "spacing": 4,
+        "origin": [
+          0,
+          0
+        ],
+        "bounds": {
+          "minX": -252,
+          "maxX": 252,
+          "minZ": -252,
+          "maxZ": 252
+        },
+        "datum": "native regional metre datum",
+        "physicalSurface": "TS03A/DT004C collared PL heightfield"
+      },
+      "source": {
+        "mode": "historical",
+        "revision": "final",
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "ancestry": "generated",
+        "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "featureIds": [
+          "plate:atlas:seam-ridge:70013"
+        ],
+        "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+      },
+      "checkpointKind": "fresh-trophic-checkpoint",
+      "day180CheckpointSHA": "d048cee84ee38be571779d4274213fe027ec3dd28c127f74985a469d37d0816c",
+      "day180CustodySHA": "4b7c87e8297dc8f619f1bf7b541f4fcf9d2a195f41d4ba213870c9a156cc6bda",
+      "day180WildlifeSHA": "27b91c4180bcff7e6d6dfb356ffac199f8de9a752c587ba65c3c12490ec3d16f",
+      "day180TrophicSHA": "aeccfbbc27b92a04629a589ca6a2891bfcc4665233ae458c5b1453814fd0684a",
+      "firstCarcassDay": 134,
+      "firstTrophicDay": 134,
+      "qualified": "native 180-day trajectory; actual browser rich/depleted trophic and rich carcass-only; deployed rich/depleted trophic"
+    }
+  ],
+  "capabilities": {
+    "entry": {
+      "module": "present-trophic-owner-v1.mjs",
+      "export": "openTrophicWorld",
+      "qualifiedMode": "historical",
+      "qualifiedExperiments": [
+        "rich-carcass",
+        "rich-trophic",
+        "depleted-carcass",
+        "depleted-trophic"
+      ],
+      "fresh": true,
+      "restoreFresh": true,
+      "warm": false,
+      "observer": [
+        "advanceTo",
+        "observation",
+        "query",
+        "queryWorld",
+        "checkpoint"
+      ]
+    },
+    "native": {
+      "owner": "capsule/environment/ecology-site-v9.mjs",
+      "optIn": "trophicProgram:true",
+      "custody": "capsule/environment/community-custody-v3.mjs",
+      "herbivores": "capsule/environment/wildlife-v2.mjs",
+      "trophic": "capsule/environment/trophic-v1.mjs",
+      "unit": "millionth nutrient-equivalent",
+      "headcountSeparate": true,
+      "roles": [
+        "wild-body",
+        "wild-reserve",
+        "carcass"
+      ],
+      "carcassFixedWorkface": true,
+      "movement": {
+        "maxEdgesPerDay": 2,
+        "maxDepthM": 0.1,
+        "maxGrade": 0.2,
+        "maxResourceReachM": 36
+      },
+      "sourceIntake": "forage/browse actual plant debit; founding and trophic intake ONLY paid native carcass lot shares; actual single local prey head encounter and body archive; no new origin lots",
+      "commands": "scheduler-owned native daily operations: actual source plan/commit, share plan/commit, bundle relocation, death archive, claim/encounter plan/commit, local decay; no unlogged manual mutations",
+      "wetRetention": "paid pending body remains at source; carcass wet retains held shares",
+      "policy": "native-carcass-trophic-v1"
+    },
+    "projection": {
+      "module": "temporal-host-v37-trophic.mjs",
+      "actualNativeHeadcounts": true,
+      "actualCellAnchor": true,
+      "uniqueSharedDisplaySlots": "trophic-placement-v1.mjs",
+      "slotsNotIndividualIdentity": true,
+      "herbGeometry": "wildlife-projection-v2.mjs",
+      "trophic": "trophic-projection-v1.mjs",
+      "carcass": "carcass-projection-v1.mjs",
+      "acceptedPathSmoothing": true,
+      "continuousMicroSimulation": false,
+      "shadowsDefault": "off"
+    },
+    "unsupported": [
+      "calibrated diet/mass/calories/species physiology",
+      "individual identity/collision/continuous causal locomotion or pursuit",
+      "real-world attack methods",
+      "human hunting or occupation",
+      "cross-region migration",
+      "soil mineral chemistry/calibrated climate",
+      "material extraction/strength",
+      "unlogged external commands",
+      "warm rebasing",
+      "canonical private adoption"
+    ]
+  },
+  "contract": "TROPHIC-CUSTODY-CONTRACT.md",
+  "evidence": "evidence/BIO02B-predator-scavenger-and-carcass-custody.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-trophic.html?origin=historical&experiment=rich-trophic&v=1e281c820bcf411cda2bb387e8c80aac034130b3",
+  "depletedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-trophic.html?origin=historical&experiment=depleted-trophic&v=1e281c820bcf411cda2bb387e8c80aac034130b3",
+  "carcassWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-trophic.html?origin=historical&experiment=rich-carcass&v=1e281c820bcf411cda2bb387e8c80aac034130b3",
+  "next": "BIO02C-continuous-situated-wildlife"
+}

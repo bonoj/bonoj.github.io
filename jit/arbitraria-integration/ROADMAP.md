@@ -7,8 +7,8 @@
 | Read this | When |
 |---|---|
 | [Active frontier](FRONTIER.json) | Exact next authorized increment, source, status and latest receipt. One arrow advances one substantial increment. |
-| [Deep geological time](DEEP-TIME.md) | **DT001–DT005C qualified and parked**; immutable geological present admission and native regions. BIO02B is now selected. |
-| [Wild ecology](BIOLOGY.md) · [BIO cursor](BIOLOGY-FRONTIER.json) · [wild registry](WILD-ECOLOGY-REGISTRY.json) | **BIO02B selected: carcass and trophic consumer custody.** BIO01A–D and BIO02A actual persistent native herbivores qualified. |
+| [Deep geological time](DEEP-TIME.md) | **DT001–DT005C qualified and parked**; immutable geological present admission and native regions. BIO02C is now selected. |
+| [Wild ecology](BIOLOGY.md) · [BIO cursor](BIOLOGY-FRONTIER.json) · [wild registry](WILD-ECOLOGY-REGISTRY.json) | **BIO02C selected: continuous situated wildlife.** BIO01A–D, BIO02A herbivores, BIO02B native carcasses and trophic custody qualified. |
 | [Hydrology and water presentation](HYDROLOGY.md) · [Hydrology lane frontier](HYDROLOGY-FRONTIER.json) | **HYD03 independently ready.** Actual water continuity, runoff, connected bodies, volume-constrained free surface, then local flows and visual hydrology. |
 | [Physical accounting](PHYSICAL-ACCOUNTING.md) · [PA lane frontier](PHYSICAL-ACCOUNTING-FRONTIER.json) | Finite material/phase/energy and conservative atmospheric exchange across micro, meso, macro, synoptic, global scales. PA01 ready independently. |
 | [Visual meteorology](METEOROLOGY.md) · [VM lane frontier](METEOROLOGY-FRONTIER.json) | Same atmospheric state made legible at all five scales; world-anchored fog, clouds, rain, snow, material response and integrated optical depth. VM01 ready independently. |
@@ -207,3 +207,6 @@ HYD02 long-horizon control establishes that substantial stock and internal steps
 
 
 [BIO02A wild cohort contract](WILD-COHORT-CONTRACT.md) · [cohort capability registry](WILD-COHORT-REGISTRY.json) · [actual inhabited wild world](https://bonoj.github.io/jit/arbitraria-integration/living-wildlife.html?origin=historical&experiment=rich&v=aebee6c7f6166a8497684dc0201e42eb04b6cbd1) proves actual 18 paid heads per matched native source, rich 25 surviving after growth/decline vs depleted extinction, native soil/plant/stock/locomotion coupling. BIO02B carcass and trophic ownership next, then BIO02C continuous situated embodiment. Existing four geography regions, actual agriculture and occupied warm history preserved. Independent HYD03/PA01/VM01 remain ready, visual/shadow revisit parked.
+
+
+[BIO02B trophic custody contract](TROPHIC-CUSTODY-CONTRACT.md) · [Trophic capability registry](TROPHIC-REGISTRY.json) · [actual trophic world](https://bonoj.github.io/jit/arbitraria-integration/living-trophic.html?origin=historical&experiment=rich-trophic&v=1e281c820bcf411cda2bb387e8c80aac034130b3) qualifies persistent local carcass authority, material-dependent founding, actual finite claims/abstract prey encounter and decay. Both local trophic populations ultimately extinct; no-trophic controls also decline, preserving genuine scarcity. Next BIO02C causal route timing and continuous body/motion legibility using actual existing time and locomotion machinery; BIO03 addresses connected habitat and sustainable food-web dynamics without inventing abundance. HYD03/PA01/VM01 independent unchanged, visual/shadow work parked.
