@@ -32,6 +32,8 @@ Both may undergo later geological changes. Preserve authored constraints except 
 
 ## 3. Shared architecture
 
+The [feature-preserving multiscale geological terrain program](TERRAIN-SCALES.md) is the detailed companion for macro/meso/micro source, representation and projection. The DT003A handset review showed the need to keep geological high relief while eliminating resolution-induced rim serration. The 4m sampling grid and 1µm height quantization are distinct. No arbitrary smoothing or blanket tessellation. TS01–08 define the detailed gates; the DT004R milestones below integrate them without replacing the main geological advancement frontier.
+
 ### Geological owner and public query contract
 
 Start with serializable state, explicit scale/unit/ancestry, immutable event identities and a versioned interface. Design to grow without a monolith.
@@ -111,21 +113,29 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Gate:** finite source event changes actual geological state and material query, absence denies, no invented endless deposit. Deferred capability explicitly recorded.
 
+### DT004R0 — Source-qualified feature resolution preflight (TS01)
+
+After DT003B, recover exact event/feature support, known versus discrete-only geometry, body/atlas frame, material/volume provenance, and actual Beyond/Strand source. [TERRAIN-SCALES.md](TERRAIN-SCALES.md) specifies TS01–08 in detail. Lock a known smooth control, narrow sharp crest/scarp control and actual DT002B/DT003A ridge/crater comparisons, with declared numerical/feature/volume error tolerances before experimentation. Preserve native prior samples and history; unknown authored fine shape remains unknown. Distinguish legitimate geological discontinuity, spatial sampling, topology, and shading.
+
+**Gate:** source-query and feature constraints, resolution/error semantics and matched benchmarks recovered. No new visual polish project or arbitrary replacement mesh.
+
 ### DT004A — Landscape maturation, erosion and connected water
 
 **Question:** Do geological mountains, valleys and basins mature through weather/water/erosion into consequential geography?
 
+- Execute TS03 conservative feature-preserving meso refinement and TS04 common physical terrain consumers as affected by the actual source and erosion/water proof; advance in bounded increments, not prerequisite perfection. Exact coarse anchor/volume constraints, actual crest/rim recovery and no camera-dependent native ground. Refine the actual source where supported, never infer missing fine geology from a decorative mesh. See [multiscale plan](TERRAIN-SCALES.md).
 - Recover existing native geology, waterModel, livingLandscape/soil moisture diagnostic, coupled erosion/redistribution, Strand local updates, Crucible shallow-water and true-flat hydraulic research. Regional water uses actual geological surface, ocean boundary, connected catchments, retention, flux, sources/export/evaporation. Separate explicitly authored hydraulic offsets from physical erodible height; no randomized fake slope.
 - Advance bounded landscape epochs under declared forcing/resolution. Finite transported/deposited sediment or explicit external terms; weathering, material exposure and slope/depression history respond to real event sequence. Coarse watershed maturation acceptable; glacial processes and long climate feedback are future refinements where justified.
 - Same geological histories and forcing with erosion off/on, rain/no rain, closed/obstructed basin, same flat and declared-offset controls; compare exact terrain and water budgets, drainage topology/plateaus, erosion/deposition lineage, accessible pass/valley, actual retention. A crater can fill into a lake or remain dry according to actual source/budget; no authored blue tape.
 - Native control and exact state replay, conserved modeled sediment/volume and water, affected dirty field/chunk proof. Actual integrated terrain/water projection using same source, not arbitrary visual river geometry. No terrain-shadow work.
 
-**Gate:** geological events produce differentiated surface/drainage and progressively mature terrain with explicit water/sediment budgets; actual dry/wet alternatives and watershed access meaningful. Record unresolved plateau/subcell flow cases.
+**Gate:** geological events produce differentiated surface/drainage and progressively mature terrain with explicit water/sediment budgets; actual dry/wet alternatives and watershed access meaningful. TS03/04 qualification preserves genuine crest/rim relief and reduces discretization artifacts, does not invent peaks, exposes remaining resolution/volume errors, and establishes same native geometry for water/access. Record unresolved plateau/subcell flow cases.
 
 ### DT004B — Material/stratigraphic exposure and resource affordance
 
 **Question:** Does geological ancestry constrain what can be found, extracted from or built upon a place?
 
+- Follow TS04: material exposure and actual support/access query respect authoritative resolved terrain, physical changes and scale/capability, not presentation LOD.
 - Minimal stable material/stratum/feature query from actual ancestry: e.g. lithology classes, bounded modeled deposits/exposures and soil/weathered layers, finite units and unknowns. Heightfield cannot claim caves, overhangs or real strata thickness when unsupported; later volumetric capabilities must actually be qualified.
 - Composition/event/deposition/erosion provenance influences actual resource zones. Impact may mix/expose layers; volcanic/sedimentary deposits source lineage. No arbitrary rare ore from color; no guaranteed abundance, mining yield, true strength or geochemical accuracy.
 - Consume geographic resource/access/support eligibility and finite stock through existing land/custody/construction contracts. Actual extraction must debit authorized stock, leave real depletion and not create a second inventory. A land offer may reject uncertain substrate, impossible slope or unavailable material. No renderer grant.
@@ -137,6 +147,7 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Question:** Can same portable geological state inhabit >1 connected region without seams/duplicate world authority or an impossible dense grid?
 
+- Execute TS02 macro/connected atlas and TS03 shared resolution seams from [multiscale plan](TERRAIN-SCALES.md); same macro feature crosses bounds without independently generated rim/ridge or duplicated material.
 - Recover reference frame and 504m local scene assumptions. Define body/atlas descriptors, stable region IDs, world coordinates/transforms, adjacency and shared boundary convention. Initial small connected set of actual differentiated regions; sample the same larger geological fields across shared boundaries. No anonymous independent per-region seed stitching.
 - Epoch touches explicit spatial envelope and respective query revisions; region edge/material/height identity cross-query stable. Coarse macro geological relief/material can inform meso/local source resolution with declared interpolation/provenance/error. At first a minimal connected descriptor set suffices; no global terrain allocation.
 - Query distant region without allocating all local detail, compile one local region at bounded resolution with same Strand contract. Cross-boundary water/routes only if actual connected owner is qualified; otherwise declared boundary and unsupported cross-flow, no silent loss/duplication.
@@ -144,10 +155,23 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Gate:** connected bounded atlas with persistent differentiated regions, consistent query boundaries and clear multiscale projection. No assertion every region simultaneously inhabited or planetary hydrology solved.
 
+### DT004R1 — Situated signed-solid / local terrain representation (TS05–06)
+
+Recover actual Abyss/Strand signed-field capabilities, not merely the existing heightfield update wrapper. Qualify bounded native signed local solids/voids and a collar shared with the meso surface. Test legitimate sharp edges and smooth curves, actual undercut or other multi-valued surface where supported, local chunk invalidation, occupancy/material transfer and conservative or explicitly bounded volume accounting. Compare actual extraction algorithms using measured feature preservation and topology, not arbitrary visual smoothing. Reuse the current integrated host. Do not reauthor a separate volume engine or relay unapproved private source. If a needed micro capability cannot be qualified, persist a specific negative and deny only dependent actions. Ordinary heightfield living regions need not wait for globally general caves.
+
+**Gate:** bounded micro contract and actual tested signed-solid/occupancy/geometry where available; explicit unsupported capabilities; one authoritative patch, shared collar/debit semantics. No competing volume owner, fake cave or full-world volumetric allocation.
+
+### DT004R2 — Cross-scale feature, continuity and LOD gate (TS07–08)
+
+Use native/browser matched checks across actual macro region seams, conservative meso refinement and a qualified local patch if admitted. Retain true peaks/scarps and rim shape while removing sampling-induced serration. Compare actual geometry at matched camera/LOD and fixed native queries: crest height/location, cross-section, error, signed ledger, seam identity, water clipping, occupancy/contact, spatial update size. Validate recognizable sharp and smooth controls. Camera may change submitted tessellation, never native history, ground contact, water or material. Keep existing warm region and prior qualified craters intact. No global smoothing, isolated project, universal dense grid, or shadow iteration.
+
+**Gate:** [TS08 checklist](TERRAIN-SCALES.md#ts08--cross-scale-qualification-and-living-world-handoff) satisfied for the capabilities actually handed to DT005; unknown volume/material or unsupported microscopic action explicitly unavailable. Human visual acceptance separate from actual native/browser/live proof.
+
 ### DT005A — Geological present-state adapter into the integrated world
 
 **Question:** Can historical geography enter the actual environmental/settlement runtime as an authorized present regional state, without modifying built woodland history?
 
+- Recover DT004R source-qualified scale/feature/occupancy and geometry ledger receipts; consume the same authoritative fields, not independent camera or render LOD. Unqualified volumetric capabilities remain unavailable.
 - Generalize minimal versioned region/environment descriptor and strict warm recovery vs fresh genesis input. Preserve exact existing warm bridges and source hashes. New world ID/epoch/frame/region size/spacing/finite fields, query capability and source/version proof. Same native domain contracts/scheduler/renderer; no duplicate clocks, inventories, identities or scene-state authority.
 - Explicitly identify hardcoded frame/anchor assumptions and reconcile them only as necessary. Warm old woodland remains playable unchanged. New geological region starts uninhabited or from explicitly authorized initial conditions; no legacy population/buildings automatically transferred. Bodies/regions share entry contract, not histories.
 - Feed actual present geology/material/height into hydrology/ecology and land/access/resource queries. Matched authored vs historical input through same interpreter; authored terrain retains unknown ancestry. Actual water/contact/soil queries respect scale and capability.
