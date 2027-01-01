@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "ANIM01-contact-pipeline-v1",
+  "status": "qualifying",
+  "authority": "Shared engine contact contract for new integrated actors; prior published witnesses are immutable historical evidence.",
+  "core": "animation-contact-v1.mjs",
+  "nativeMotion": "situated-contact-motion-v1.mjs",
+  "adapters": {
+    "temporal-actor-contact-v1.mjs": [
+      "animation-contact-v1.mjs",
+      "visual-actor.mjs",
+      "visual-route-motion.mjs"
+    ],
+    "situated-civic-projection-contact-v1.mjs": [
+      "temporal-actor-contact-v1.mjs",
+      "situated-contact-motion-v1.mjs"
+    ],
+    "situated-animal-pose-contact-v1.mjs": [
+      "animation-contact-v1.mjs",
+      "visual-actor.mjs"
+    ],
+    "situated-animal-projection-contact-v1.mjs": [
+      "animation-contact-v1.mjs",
+      "situated-animal-pose-contact-v1.mjs"
+    ]
+  },
+  "consumer": "temporal-host-v62-camp-contact.mjs",
+  "requiredProjectionImports": [
+    "situated-animal-projection-contact-v1.mjs",
+    "situated-civic-projection-contact-v1.mjs"
+  ],
+  "witness": "living-camp-contact.html",
+  "gates": {
+    "unit": "tests/animation-contact-v1.mjs",
+    "native": "tests/anim01-native.mjs",
+    "browser": "tests/anim01-browser.mjs",
+    "static": "tests/animation-admission-v1.mjs",
+    "contactSlipM": 0.012,
+    "actualJointToleranceM": 0.035,
+    "stepDiscontinuityM": 0.22,
+    "rootDiscontinuityM": 0.13,
+    "feedingDriftM": 0.006,
+    "actualSceneMatrixRequired": true,
+    "positiveMovingAndNegativeControlRequired": true
+  },
+  "legacy": [
+    {
+      "path": "situated-animal-pose-camp-v1.mjs",
+      "sha": "91fe086e637750adb1dd9994cfb411b8b7343172"
+    },
+    {
+      "path": "situated-animal-pose-rhythm-v1.mjs",
+      "sha": "2bddd6c786506a686ae78850376ff76152846390"
+    },
+    {
+      "path": "situated-animal-pose-v1.mjs",
+      "sha": "9a08f6d21cab3ab5dd98206ea6b516b535f7ec5e"
+    },
+    {
+      "path": "situated-animal-projection-camp-v1.mjs",
+      "sha": "67a1669f3945126b667c0425aeb98259c73979fe"
+    },
+    {
+      "path": "situated-animal-projection-rhythm-v1.mjs",
+      "sha": "586444b54322b9ff4bfa2e84a8e33358343a0499"
+    },
+    {
+      "path": "situated-animal-projection-v1.mjs",
+      "sha": "1e2ad7dc7354dbe1956b9ab06a0fe2ef85d973b6"
+    },
+    {
+      "path": "situated-civic-projection-camp-v1.mjs",
+      "sha": "e07a8d1c753e4325b9e2b3bb6afcd070b868099a"
+    },
+    {
+      "path": "situated-civic-projection-local-search-v1.mjs",
+      "sha": "03a651fc4833b462f571037bae4c9499741b1ab6"
+    },
+    {
+      "path": "situated-civic-projection-plural-v1.mjs",
+      "sha": "b30605f0af39af9c623eb110e0f57bb7c3201db5"
+    },
+    {
+      "path": "situated-civic-projection-rhythm-v1.mjs",
+      "sha": "48f7bb44eb2b645d9f874d5295a6aba99422c008"
+    },
+    {
+      "path": "situated-civic-projection-v1.mjs",
+      "sha": "a6fa3f875e1d0a88887da1033ac057659ecd98e9"
+    },
+    {
+      "path": "temporal-actor-camp-v1.mjs",
+      "sha": "ccfbfd73eede0b8e950931c16a2e45743d9dd633"
+    },
+    {
+      "path": "temporal-actor-v5.mjs",
+      "sha": "fee94d1448d201065c35f66bf25668d4ec1695a1"
+    },
+    {
+      "path": "temporal-actor-v6.mjs",
+      "sha": "e924f482194e75ecff7fbb483c4c9f22b4641b20"
+    }
+  ],
+  "extensionRules": [
+    "No new unregistered projection/pose adapter; extend profile, contacts, action semantics or rig explicitly.",
+    "A changed consumer that creates situated people/animals must import registered projections.",
+    "Do not change historical witnesses just to promote a new runtime; new live promotion requires exact native and affected-scene evidence.",
+    "No all-system requalification for non-animation changes; minimal gate for relevant source edits."
+  ]
+}

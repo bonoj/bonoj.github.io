@@ -1,0 +1,37 @@
+name: Arbitraria animation admission
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths:
+      - 'jit/arbitraria-integration/animation-*.mjs'
+      - 'jit/arbitraria-integration/situated-*.mjs'
+      - 'jit/arbitraria-integration/temporal-actor-*.mjs'
+      - 'jit/arbitraria-integration/temporal-host-*.mjs'
+      - 'jit/arbitraria-integration/ANIMATION-REGISTRY.json'
+      - 'jit/arbitraria-integration/tests/animation-*.mjs'
+      - '.github/workflows/arbitraria-animation-admission.yml'
+  pull_request:
+    paths:
+      - 'jit/arbitraria-integration/animation-*.mjs'
+      - 'jit/arbitraria-integration/situated-*.mjs'
+      - 'jit/arbitraria-integration/temporal-actor-*.mjs'
+      - 'jit/arbitraria-integration/temporal-host-*.mjs'
+      - 'jit/arbitraria-integration/ANIMATION-REGISTRY.json'
+      - 'jit/arbitraria-integration/tests/animation-*.mjs'
+jobs:
+  guard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          if [ -n "$ANIM_BEFORE" ] && ! git cat-file -e "$ANIM_BEFORE^{commit}" 2>/dev/null; then git fetch --depth=1 origin "$ANIM_BEFORE"; fi
+          node jit/arbitraria-integration/tests/animation-admission-v1.mjs
+          node jit/arbitraria-integration/tests/animation-contact-v1.mjs
+        env:
+          ANIM_BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}
