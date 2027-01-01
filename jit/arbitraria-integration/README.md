@@ -1,11 +1,13 @@
 # Arbitraria · integrated world development
 
-One persistent world engine, with the public execution branch as the active development workspace. Our inhabited woodland settlement and original cultivation program are mechanically delivered; next we return to causal geology and the wider world.
+One persistent world engine, with the public execution branch as the active development workspace. Our inhabited woodland settlement and original cultivation program are mechanically delivered; the bounded causal geology handoff is now complete; wild ecology is the selected next program.
 
 ## Start here
 
 - **[Master world roadmap](ROADMAP.md)** — all 67 systems, ownership, scale, five cooperating world-development layers, and priorities.
-- **[Detailed deep-time program](DEEP-TIME.md)** — selected geology track; DT004, DT005A/B qualified; DT005C consolidation and wild-world handoff ready.
+- **[Wild ecology](BIOLOGY.md)** · [BIO frontier](BIOLOGY-FRONTIER.json) — BIO01A selected: native habitat input/response, then succession, wild populations and ecological subsistence.
+- **[Present geography registry](PRESENT-GEOGRAPHY.md)** · [exact manifest](PRESENT-GEOGRAPHY.json) — DT005C qualified; four reusable historical regions, one matched supplied control and separate warm entry.
+- **[Detailed deep-time program](DEEP-TIME.md)** — bounded geology DT001–DT005C qualified and parked; further work only when a specific physical interface is needed.
 - **[Geographic affordance contract](GEOGRAPHIC-AFFORDANCE-CONTRACT.md)** — four independent native regions, matched ecology/forcing, unoccupied candidate and route/parcel/soil queries.
 - **[Provisional pedogenesis program](PEDOGENESIS.md)** — source-derived soil/volcanic fertility and hydroclimate; not yet qualified or selected.
 - **[Present-state admission contract](PRESENT-STATE-CONTRACT.md)** — exact native history enters unchanged living ecology/water and causal scheduler, uninhabited, distinct fresh and warm entry.

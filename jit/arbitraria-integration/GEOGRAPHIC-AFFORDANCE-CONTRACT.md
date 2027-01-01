@@ -28,3 +28,5 @@ Consolidate DT005C, then BIO01 wild ecology and meaningful later civilization. M
 
 ## Mobile boot contract
 The current viewer loads immutable prequalified per-region present source packets (DT005B native generator), not historical reconstruction on the handset. Pin all source packet and physical hashes before admission; same actual native owner and simulation advance, no cached day outcomes. New entry reports startup phases, explicit error and Retry. See [boot repair evidence](evidence/DT005B-boot-repair.json) and [current witness](https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c). Keep exact source/build provenance and targeted constrained-mobile cold startup in future releases. Historical DT005A page intentionally unchanged.
+
+**DT005C consolidated.** [Registry and cold recovery](PRESENT-GEOGRAPHY.md) binds exact source, descriptor, owner and baseline checks for each present geography. Current viewer unchanged. [BIO01A](BIOLOGY.md) selected for actual habitat response; candidate surveys remain read-only.
