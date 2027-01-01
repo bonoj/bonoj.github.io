@@ -1,0 +1,2382 @@
+{
+  "id": "BIO01D-integrated-ecological-consumer-handoff",
+  "source": "8f29cd245b4a22132b2c61d8011e936a255e190f",
+  "priorMaster": "437b9ab708c3c562eb1cf89638fbf8f049dc244d",
+  "nativeSource": "903b9f2cde68c6110b57c01675574a62c8b3938b",
+  "nativeRun": 53118546718,
+  "initialBrowserRun": 53118830962,
+  "browserRun": 53118969165,
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/community-custody-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fe9bb5cdf84ab23214c9e187f51a804ac87b8b6"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v7.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a57bf1bec1e9ca79bfde98c08821c964c9f431b"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-consumer-owner-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d44ddf191759fadad9f682110dcea60af64e31b"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-consumer-worker-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac192db8e09f3f35cb089c394fd5c9a018f6bc2d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-consumer-loader-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abc6ba2469e94b1813857eaf6c3f21ebf15e030b"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v35-consumer.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2f3f460a4ddb492df8c42620959fba887b83a5c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-consumer-main-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "879e69aa6644488f163bd19024755b588c54afc8"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-consumer-entry-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4f3af3a698a3fd22e9defbef86cf753a30b9076"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-consumers.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c423a2d14a46eb7094c6bad9b3046aca82706834"
+    },
+    {
+      "path": "jit/arbitraria-integration/bio01d-comparison-v1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daebb8296e243eb48a8589d26009e60fde19fdfd"
+    }
+  ],
+  "existingDependencies": [
+    {
+      "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+      "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+      "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+      "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+      "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+      "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v4.mjs",
+      "sha": "b971b9a93f1adb6ce1b3b6a9acb993274f32f2aa"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v5.mjs",
+      "sha": "31cb9d876dac4385533cf4d5a2ccf1a04b23b551"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+      "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+      "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+      "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+      "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+      "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+      "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+      "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+      "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+      "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+      "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+      "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+    },
+    {
+      "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+      "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+      "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+      "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+      "sha": "fb036b91b1a92c562528bb89d4f0c952b8f5cd0e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+      "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-projection-v1.mjs",
+      "sha": "aaccc62e4e2468a887b5bcd0e084fc1e851cf944"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+      "sha": "eb6f66c95bfb92e8d747f0ff770a12dc246d2366"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+      "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+      "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-entry-v1.mjs",
+      "sha": "e4f204749123236b47894ad2da0954f434d9f236"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-loader-v1.mjs",
+      "sha": "fa688b3ece32f6d4c9427928297909a2d61801bc"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-main-v1.mjs",
+      "sha": "52293fa793861ec2c7ec409b8f124ff594c6987e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-owner-v1.mjs",
+      "sha": "086e4a74638b6cc7029a5e45439ff9d6ce228a7d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-worker-v1.mjs",
+      "sha": "47897945faec0534bd47d625c761fa60279df842"
+    },
+    {
+      "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+      "sha": "611104197dbc7eaf024067689540af5763138f7a"
+    },
+    {
+      "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+      "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+    },
+    {
+      "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+      "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+      "sha": "cacbf28b677afe9837c24a6c2d0bd9da003c923b"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+      "sha": "271453dd8b835d52cdf00926d9e3770d65509f21"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v6.mjs",
+      "sha": "c4573a8c39dc33d20530607ce1a0969fe77a348f"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-sampling-v1.mjs",
+      "sha": "e4e39670638e7a840cf9ef488a97d1d61f48aa38"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-projection-v1.mjs",
+      "sha": "27dc6f6e23b0ca043df0ffdd4d14f671c4714fd8"
+    }
+  ],
+  "comparison": [
+    {
+      "mode": "historical",
+      "experiment": "return",
+      "patchCover": 10.180580761,
+      "patchDetritus": 9.196062677948108,
+      "patchNutrient": 76.01993856110869,
+      "returnedUnits": 1675628,
+      "resources": {
+        "timber": 2081462,
+        "browse": 2532754,
+        "forage": 3871362,
+        "seed-forage": 69584
+      },
+      "regional": {
+        "timber": 85577718,
+        "browse": 112185245,
+        "forage": 75452173,
+        "seed-forage": 1828426
+      },
+      "held": 5070509
+    },
+    {
+      "mode": "historical",
+      "experiment": "retained",
+      "patchCover": 10.180580761,
+      "patchDetritus": 7.886767839400421,
+      "patchNutrient": 75.65360539965639,
+      "returnedUnits": 0,
+      "resources": {
+        "timber": 2081462,
+        "browse": 2532754,
+        "forage": 3871362,
+        "seed-forage": 69584
+      },
+      "regional": {
+        "timber": 85577718,
+        "browse": 112185245,
+        "forage": 75452173,
+        "seed-forage": 1828426
+      },
+      "held": 6746137
+    },
+    {
+      "mode": "historical",
+      "experiment": "community",
+      "patchCover": 16.712933527,
+      "patchDetritus": 8.563095171138698,
+      "patchNutrient": 75.04693930218933,
+      "returnedUnits": 0,
+      "resources": {
+        "timber": 5919666,
+        "browse": 7790427,
+        "forage": 5174300,
+        "seed-forage": 129096
+      },
+      "regional": {
+        "timber": 89419367,
+        "browse": 117446872,
+        "forage": 76755505,
+        "seed-forage": 1887938
+      },
+      "held": 0
+    },
+    {
+      "mode": "historical-northeast",
+      "experiment": "community",
+      "patchCover": 16.421095141,
+      "patchDetritus": 8.367042672828362,
+      "patchNutrient": 75.5445261860457,
+      "returnedUnits": 0,
+      "resources": {
+        "timber": 5167491,
+        "browse": 6791845,
+        "forage": 4458906,
+        "seed-forage": 114689
+      },
+      "regional": {
+        "timber": 105622280,
+        "browse": 138967541,
+        "forage": 92588067,
+        "seed-forage": 2289612
+      },
+      "held": 0
+    }
+  ],
+  "native": [
+    {
+      "mode": "historical",
+      "experiment": "return",
+      "descriptorSHA": "9871028287086ebb83941e9056654733b15a1bb4acbf2a6f9b5f58317a66edad",
+      "checkpointSHA": "cd84814a74f9cc0c41bf1c68170771a88a6a2dcdf892baf1f5952cb9aed15441",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+          "environmentDigest": "9035a35d7b1efa07d056552a136de16b723afb0344eb2da8f82e21ffc6240a1f",
+          "affordanceSHA": "218705ad80361ba9aff582c265af8afe3609cc4b1f4d2ce86873b2f66ffca4aa",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "6e2734639318f608c77cbf2c372a80cc6f902960e3ac280e3547e8bd4514f63a",
+          "plants": {
+            "sha": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+            "count": 806,
+            "chunks": 53,
+            "stages": [
+              806,
+              0,
+              0
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 12.150000000000018,
+            "patchNutrient": 71.94999999999997
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "structureSHA": "b0ab5a424f5a97e12e678da252d66d61ac86651dfb1ec64e07f6bb3f16a33e17",
+          "environmentDigest": "cf856288e40e55742b4542443ca35a4752a64ae7d8d56a4f938f30da9aecff43",
+          "affordanceSHA": "82dd6adf14f6f8bb6ea597927fa528e54ab259f3931f933c1131c2f23c29ac07",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "6e2734639318f608c77cbf2c372a80cc6f902960e3ac280e3547e8bd4514f63a",
+          "plants": {
+            "sha": "0076e006a8cc4ea060ed0666e8f23264ba431f4fafb1a775e8bf5d48dcdac50a",
+            "count": 852,
+            "chunks": 56,
+            "stages": [
+              188,
+              402,
+              262
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 11.980565941008862,
+            "patchNutrient": 72.97822086624856
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+          "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+          "environmentDigest": "19b5e3d6d7f340b26ef2160b7675fc097ed25dedc932c17e69ad29da3bff84b6",
+          "affordanceSHA": "039bbc8f1caadc4799af55557ed2e417e057d109b9baf8cb4bb86218e07b6b29",
+          "coverSHA": "fc6eeb24cfb5599c8bb76eb98ab0738d58dc71ec2f1dc8ff94cae031db1719f4",
+          "depthSHA": "48e3a2cc8468a9f9a8d52c9379dd7ae7fd824e54769e1eeb0fe6da23d55b5b63",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "6e2734639318f608c77cbf2c372a80cc6f902960e3ac280e3547e8bd4514f63a",
+          "plants": {
+            "sha": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              166,
+              586
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.46557214676588,
+            "patchNutrient": 74.74399601824773
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "c2f6db903e43d0fd4ae89f23ee309855c7806e73fed1bc2a82bfb9ea8fc4e52f",
+          "structureSHA": "9830171e52f08dbc96ebbdd2e944a0271ec398621af68b0e282defb54dcd0e1c",
+          "environmentDigest": "d856ea385291c504e1a1af1c580db956c7ee532cd4667c22881617c7e228ab94",
+          "affordanceSHA": "c38863c2d52907d2a004170380d022893cf5cea9d2b118dca2923818ff000637",
+          "coverSHA": "a59abd85c694715cf90cabef63d4b93f0c681854ae8d51ca4e0941d960f79f26",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+          "custodySHA": "8f2b1cd0f626391841a709ec2c9f254231d8e9cb2ca7f9435a36f9b97d08539c",
+          "plants": {
+            "sha": "0ed65f34e0da302a7bdef18ab495e46d5076d778f6b89f0e5a0c02a3bd46e0cf",
+            "count": 775,
+            "chunks": 53,
+            "stages": [
+              42,
+              164,
+              569
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 81,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.42958726042299,
+            "patchNutrient": 74.75745541381525
+          }
+        },
+        {
+          "day": 91,
+          "frameSHA": "57973f714520d714fdb2ccd94df1ca890861dc53b591d45e46c5beddd503f684",
+          "structureSHA": "d5cf0155528d8c08783f6a604eb7546175f9ba14d36e876dff087bde32843c30",
+          "environmentDigest": "fa499593bca2f68608c057b78defad2a0f0da3b661fb0a2c263048346cfcebc9",
+          "affordanceSHA": "8ddc3e9cce9d959d8d5f17a0f31c573c7012639d674280e1e9a09c9615f8eee4",
+          "coverSHA": "df4299ae6f3c307de61929cb206c1c06663693d392cde1d1d06366b505b1f81c",
+          "depthSHA": "0f52e80fa76bc2480901449585b4fef5a5c50ecd38cb5319432a63d0f04d1855",
+          "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+          "custodySHA": "fd9167f38fe7c8cdc9678226bec08b906f6c1c494d39638fa8e3845c5bc8810e",
+          "plants": {
+            "sha": "243fd6a2e75e731f8aa3ce95b617ef5c46ab0a381ff846cb63272bcb262f6c43",
+            "count": 775,
+            "chunks": 52,
+            "stages": [
+              42,
+              161,
+              572
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 0,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1
+            },
+            "patchDetritus": 9.36867340880376,
+            "patchNutrient": 74.79806747331251
+          }
+        },
+        {
+          "day": 94,
+          "frameSHA": "8517340123873ed12cb0d98d2983ab46a3bc6374b04c3c8aed21b22599b288d4",
+          "structureSHA": "c9d225d069d932c4fbb0109d6267e7424e8dba86e4caf957eded35675d17c25e",
+          "environmentDigest": "e1ec4fb065d8d13ce628086d2f959074e6cd152e4b324e31d0d7d8d640c332e1",
+          "affordanceSHA": "b177cc1449bb0f5135ffd1cf8893681c9b1d0bc2953e6816a1b0e612dc9eab3c",
+          "coverSHA": "3c61a74649e70fa7f914a072eb4519b4cd76f2611d38ab060d5239a3de1f19ea",
+          "depthSHA": "8ee596ec8b93146e9887c5b2d4502a9db9555c4ab9580f5fccec1bb3df8b2611",
+          "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+          "custodySHA": "fd9167f38fe7c8cdc9678226bec08b906f6c1c494d39638fa8e3845c5bc8810e",
+          "plants": {
+            "sha": "6ae9a2ba9e9121c06ba8032f7c6704cee7ff821c5b3d511ec841d0ee83f4ca43",
+            "count": 778,
+            "chunks": 52,
+            "stages": [
+              42,
+              151,
+              585
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 0,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1
+            },
+            "patchDetritus": 9.189719350830119,
+            "patchNutrient": 74.91546989257328
+          }
+        },
+        {
+          "day": 95,
+          "frameSHA": "4cf0df817d8e03984d208a2fac8fa7d4838fbf1b304bfc66a1bac572d64d8096",
+          "structureSHA": "41e406b62f1b201d0c5ba835b0ab3ea8763688733ac7c2df208d34eb4ab1baa1",
+          "environmentDigest": "778f82adc28cce3ff8cfb4252d9b422a93417f46bc23d204de8be1bc2b8366c7",
+          "affordanceSHA": "96897f2137cdd11cbf807691edd33f3323ce984e1699c632913207bf59721d1e",
+          "coverSHA": "a1fc8bfd5846b4aeaf11ee930c3465696f3c5e554a5f6dd65ec9498ea1da5620",
+          "depthSHA": "d3e5b7225ffa2f540cf2cfab84eb4e9d080fbdea18b7111102efec843328d14d",
+          "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+          "custodySHA": "3dd95b889d4ecfd1987df34c08f82c26ef853672602af378de2994f8cab7a89b",
+          "plants": {
+            "sha": "618ef6ed356be8ca3b9da9c3433a80b0acbc6e9f8f0ca90913733a5f6dee74f9",
+            "count": 775,
+            "chunks": 52,
+            "stages": [
+              42,
+              147,
+              586
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 5070509,
+            "returnedUnits": 1675628,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 215,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1,
+              "returnOverdraw": 1,
+              "returnWrongCell": 1
+            },
+            "patchDetritus": 10.807077707105043,
+            "patchNutrient": 74.95325099300086
+          }
+        },
+        {
+          "day": 96,
+          "frameSHA": "7379e1e987a33714748293de84daa43b87c57c3d938307c66236b160c8351134",
+          "structureSHA": "2ed250bc958354e7d0ebe11461d7e724c61661d48a4170e57cc0b01531a3241a",
+          "environmentDigest": "61854f6e4a506f2fe1a5aa2fbad2eb11f608bf7395ac4f543581738e46b1c77f",
+          "affordanceSHA": "114b8a9b206757385eb43792e3446aef5a8dd13246aae3c62ef9732cca8ae005",
+          "coverSHA": "9bd732bb8e03ddda0d1ef643493fab48f5db164da40a396926b00fffe2fbe522",
+          "depthSHA": "5994356fa76f34b019614ca1682c10ca7d8a49a9675211392b005a0edc895027",
+          "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+          "custodySHA": "3dd95b889d4ecfd1987df34c08f82c26ef853672602af378de2994f8cab7a89b",
+          "plants": {
+            "sha": "24e153108f4b6fb06a4930413e489f22ab22db1327d1a21e526cfd5481df7439",
+            "count": 772,
+            "chunks": 52,
+            "stages": [
+              40,
+              148,
+              584
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 5070509,
+            "returnedUnits": 1675628,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 215,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1,
+              "returnOverdraw": 1,
+              "returnWrongCell": 1
+            },
+            "patchDetritus": 10.73303606977476,
+            "patchNutrient": 75.00693104738887
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "10a82e9e3d99e1ca566b4d9112170989cd5e14495d762723e4ed7e35c580190b",
+          "structureSHA": "3c0849f778c3cf86e70e28afa13f2436a9376896de5c4359a77417c3d6e4839a",
+          "environmentDigest": "8136e2446dbb901ff7fd4cea3ba4422ceb3ce0b82eedacd6a1382c6baa97d482",
+          "affordanceSHA": "14a6e9b031a1c5307887be1e6f04a248b3e36e536067d37b41c89e37918a6608",
+          "coverSHA": "fe2a00bf0242b665e263065bfab85f1757000347a8c5e9e42accf0f783755ded",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+          "custodySHA": "3dd95b889d4ecfd1987df34c08f82c26ef853672602af378de2994f8cab7a89b",
+          "plants": {
+            "sha": "06bfcc104d4999ab106baee4c72754f35d11b91c3a97b626dceb9ea678ef108a",
+            "count": 779,
+            "chunks": 54,
+            "stages": [
+              38,
+              120,
+              621
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 5070509,
+            "returnedUnits": 1675628,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 215,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1,
+              "returnOverdraw": 1,
+              "returnWrongCell": 1
+            },
+            "patchDetritus": 9.196062677948108,
+            "patchNutrient": 76.01993856110869
+          }
+        }
+      ],
+      "controls": {
+        "restoredDay94Exact": true,
+        "wrongVariantDenied": true,
+        "wetDenied": true,
+        "capacityDenied": true,
+        "duplicateDenied": true,
+        "actual": {
+          "wrongScope": 1,
+          "wrongDay": 1,
+          "wrongReceiver": 1,
+          "wrongLot": 1,
+          "overdraw": 1,
+          "inaccessible": 1,
+          "capacity": 1,
+          "duplicateOrStale": 1,
+          "competing": 1,
+          "returnOverdraw": 1,
+          "returnWrongCell": 1
+        }
+      },
+      "events": {
+        "transfers": 215,
+        "returns": 215,
+        "returnedExamples": [
+          {
+            "id": "living:body-one:basin:dt005a:bio01d:return:return:95:living:body-one:basin:dt005a:bio01d:return:resource:90:8150:browse:lot",
+            "scope": "living:body-one:basin:dt005a:bio01d:return",
+            "day": 95,
+            "revision": 761,
+            "operation": "return",
+            "lot": "living:body-one:basin:dt005a:bio01d:return:resource:90:8150:browse:lot",
+            "from": "living:body-one:basin:dt005a:bio01d:return:account:consumer:8023",
+            "cell": 8150,
+            "units": 96,
+            "path": [
+              8023,
+              8150
+            ],
+            "distanceM": 4.000104935208076,
+            "unit": "millionth nutrient-equivalent",
+            "detritusBefore": 0.0704862643937896,
+            "detritusAfter": 0.0705822643937896
+          },
+          {
+            "id": "living:body-one:basin:dt005a:bio01d:return:return:95:living:body-one:basin:dt005a:bio01d:return:resource:90:8150:forage:lot",
+            "scope": "living:body-one:basin:dt005a:bio01d:return",
+            "day": 95,
+            "revision": 762,
+            "operation": "return",
+            "lot": "living:body-one:basin:dt005a:bio01d:return:resource:90:8150:forage:lot",
+            "from": "living:body-one:basin:dt005a:bio01d:return:account:consumer:8023",
+            "cell": 8150,
+            "units": 402,
+            "path": [
+              8023,
+              8150
+            ],
+            "distanceM": 4.000104935208076,
+            "unit": "millionth nutrient-equivalent",
+            "detritusBefore": 0.0705822643937896,
+            "detritusAfter": 0.0709842643937896
+          },
+          {
+            "id": "living:body-one:basin:dt005a:bio01d:return:return:95:living:body-one:basin:dt005a:bio01d:return:resource:90:8274:forage:lot",
+            "scope": "living:body-one:basin:dt005a:bio01d:return",
+            "day": 95,
+            "revision": 763,
+            "operation": "return",
+            "lot": "living:body-one:basin:dt005a:bio01d:return:resource:90:8274:forage:lot",
+            "from": "living:body-one:basin:dt005a:bio01d:return:account:consumer:8147",
+            "cell": 8274,
+            "units": 155,
+            "path": [
+              8147,
+              8274
+            ],
+            "distanceM": 4.000403998336168,
+            "unit": "millionth nutrient-equivalent",
+            "detritusBefore": 0.06930419273305344,
+            "detritusAfter": 0.06945919273305344
+          }
+        ]
+      }
+    },
+    {
+      "mode": "historical",
+      "experiment": "retained",
+      "descriptorSHA": "a93330c460afebf349170e581261417f676b9f911f8c56f808dfc2480df5bec6",
+      "checkpointSHA": "86931d636d1a852038fe87c0710bba3abd95aad83dc9d67076422c9632263d3b",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+          "environmentDigest": "ea3c912b06ec61f763ed00b5d9d42287cf08b66b515cc805677ff9a15dc9f756",
+          "affordanceSHA": "de247da8e19696dd57d0bab91f7b4cf47b6325838f06348af88157d5fed2d759",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a6149263a810b0d31cd9b24b70cee4f64e4a1f4da621363be9937151efa725ce",
+          "plants": {
+            "sha": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+            "count": 806,
+            "chunks": 53,
+            "stages": [
+              806,
+              0,
+              0
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 12.150000000000018,
+            "patchNutrient": 71.94999999999997
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "structureSHA": "b0ab5a424f5a97e12e678da252d66d61ac86651dfb1ec64e07f6bb3f16a33e17",
+          "environmentDigest": "eaeaa613a51ff59d3888e4cb1e813a0391410fa9b360215af834a9e1b8ce72c9",
+          "affordanceSHA": "5ebba00daffe6a9b27467bf451eba4a373c1d030f11de918a13fa078eec4e0c6",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a6149263a810b0d31cd9b24b70cee4f64e4a1f4da621363be9937151efa725ce",
+          "plants": {
+            "sha": "0076e006a8cc4ea060ed0666e8f23264ba431f4fafb1a775e8bf5d48dcdac50a",
+            "count": 852,
+            "chunks": 56,
+            "stages": [
+              188,
+              402,
+              262
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 11.980565941008862,
+            "patchNutrient": 72.97822086624856
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+          "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+          "environmentDigest": "ef8497806dae7f1d4f176f0c29d88e8c7379c5097e47ac82b13208318532c676",
+          "affordanceSHA": "b05c63e6d633b72975d64cd6b89c2a089a6ca6f6c0608fcff3198fd50287863f",
+          "coverSHA": "fc6eeb24cfb5599c8bb76eb98ab0738d58dc71ec2f1dc8ff94cae031db1719f4",
+          "depthSHA": "48e3a2cc8468a9f9a8d52c9379dd7ae7fd824e54769e1eeb0fe6da23d55b5b63",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a6149263a810b0d31cd9b24b70cee4f64e4a1f4da621363be9937151efa725ce",
+          "plants": {
+            "sha": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              166,
+              586
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.46557214676588,
+            "patchNutrient": 74.74399601824773
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "c2f6db903e43d0fd4ae89f23ee309855c7806e73fed1bc2a82bfb9ea8fc4e52f",
+          "structureSHA": "9830171e52f08dbc96ebbdd2e944a0271ec398621af68b0e282defb54dcd0e1c",
+          "environmentDigest": "46a0fd76b8fa781d0bb58831aeeb5ba49a7252c8fa37ff590156c0897ea85640",
+          "affordanceSHA": "c120fa8d2d5734e95a6c45e2c14a801002c7882ab4c5d8a562d692462b6a6723",
+          "coverSHA": "a59abd85c694715cf90cabef63d4b93f0c681854ae8d51ca4e0941d960f79f26",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+          "custodySHA": "3e11338c00cf3ff5a8b0933e40ddca33bd77c8028a089ac9b53bbbade85c5afd",
+          "plants": {
+            "sha": "0ed65f34e0da302a7bdef18ab495e46d5076d778f6b89f0e5a0c02a3bd46e0cf",
+            "count": 775,
+            "chunks": 53,
+            "stages": [
+              42,
+              164,
+              569
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 81,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.42958726042299,
+            "patchNutrient": 74.75745541381525
+          }
+        },
+        {
+          "day": 91,
+          "frameSHA": "57973f714520d714fdb2ccd94df1ca890861dc53b591d45e46c5beddd503f684",
+          "structureSHA": "d5cf0155528d8c08783f6a604eb7546175f9ba14d36e876dff087bde32843c30",
+          "environmentDigest": "7e1502876de6f5f09f0eb0da57f58ae917049b73f4504f4a2c46952069a0d925",
+          "affordanceSHA": "8a9802559821821bca903d65f34fa6eabb9edccd2e4662ff42a23261d8325610",
+          "coverSHA": "df4299ae6f3c307de61929cb206c1c06663693d392cde1d1d06366b505b1f81c",
+          "depthSHA": "0f52e80fa76bc2480901449585b4fef5a5c50ecd38cb5319432a63d0f04d1855",
+          "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+          "custodySHA": "371343633034762dd66dc4f7dcb33936b9ff6c9d4f7ff78f6e50e53b8ff7d88a",
+          "plants": {
+            "sha": "243fd6a2e75e731f8aa3ce95b617ef5c46ab0a381ff846cb63272bcb262f6c43",
+            "count": 775,
+            "chunks": 52,
+            "stages": [
+              42,
+              161,
+              572
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 0,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1
+            },
+            "patchDetritus": 9.36867340880376,
+            "patchNutrient": 74.79806747331251
+          }
+        },
+        {
+          "day": 94,
+          "frameSHA": "8517340123873ed12cb0d98d2983ab46a3bc6374b04c3c8aed21b22599b288d4",
+          "structureSHA": "c9d225d069d932c4fbb0109d6267e7424e8dba86e4caf957eded35675d17c25e",
+          "environmentDigest": "7d8b5d19ead0f79ba33786523e9b143e6048a85891c130125c815a3d2f132530",
+          "affordanceSHA": "91a9f4e503750344d4eca7d001240a79b6e8fa572e7b019edd12d803b224068f",
+          "coverSHA": "3c61a74649e70fa7f914a072eb4519b4cd76f2611d38ab060d5239a3de1f19ea",
+          "depthSHA": "8ee596ec8b93146e9887c5b2d4502a9db9555c4ab9580f5fccec1bb3df8b2611",
+          "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+          "custodySHA": "371343633034762dd66dc4f7dcb33936b9ff6c9d4f7ff78f6e50e53b8ff7d88a",
+          "plants": {
+            "sha": "6ae9a2ba9e9121c06ba8032f7c6704cee7ff821c5b3d511ec841d0ee83f4ca43",
+            "count": 778,
+            "chunks": 52,
+            "stages": [
+              42,
+              151,
+              585
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 0,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1
+            },
+            "patchDetritus": 9.189719350830119,
+            "patchNutrient": 74.91546989257328
+          }
+        },
+        {
+          "day": 95,
+          "frameSHA": "4cf0df817d8e03984d208a2fac8fa7d4838fbf1b304bfc66a1bac572d64d8096",
+          "structureSHA": "41e406b62f1b201d0c5ba835b0ab3ea8763688733ac7c2df208d34eb4ab1baa1",
+          "environmentDigest": "f423932ca435ed60c69a9b61b13f34580118a2162a558f9bba48fa9a869a3523",
+          "affordanceSHA": "46444eb984104f305d55c9fc7750115dabe98578a8e49cc55778db53e8dd88dc",
+          "coverSHA": "a1fc8bfd5846b4aeaf11ee930c3465696f3c5e554a5f6dd65ec9498ea1da5620",
+          "depthSHA": "d3e5b7225ffa2f540cf2cfab84eb4e9d080fbdea18b7111102efec843328d14d",
+          "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+          "custodySHA": "371343633034762dd66dc4f7dcb33936b9ff6c9d4f7ff78f6e50e53b8ff7d88a",
+          "plants": {
+            "sha": "618ef6ed356be8ca3b9da9c3433a80b0acbc6e9f8f0ca90913733a5f6dee74f9",
+            "count": 775,
+            "chunks": 52,
+            "stages": [
+              42,
+              147,
+              586
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 0,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1
+            },
+            "patchDetritus": 9.131449707105045,
+            "patchNutrient": 74.95325099300086
+          }
+        },
+        {
+          "day": 96,
+          "frameSHA": "7379e1e987a33714748293de84daa43b87c57c3d938307c66236b160c8351134",
+          "structureSHA": "2ed250bc958354e7d0ebe11461d7e724c61661d48a4170e57cc0b01531a3241a",
+          "environmentDigest": "528834ce1d070f0437c2cc77f7d173ce5c9c4e359a9522dfbb1ba134c27c3056",
+          "affordanceSHA": "be0496921bd8fd8208851fbc7ec9830e008204790935731e96aa784a42c6c3d5",
+          "coverSHA": "9bd732bb8e03ddda0d1ef643493fab48f5db164da40a396926b00fffe2fbe522",
+          "depthSHA": "5994356fa76f34b019614ca1682c10ca7d8a49a9675211392b005a0edc895027",
+          "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+          "custodySHA": "371343633034762dd66dc4f7dcb33936b9ff6c9d4f7ff78f6e50e53b8ff7d88a",
+          "plants": {
+            "sha": "24e153108f4b6fb06a4930413e489f22ab22db1327d1a21e526cfd5481df7439",
+            "count": 772,
+            "chunks": 52,
+            "stages": [
+              40,
+              148,
+              584
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 0,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1
+            },
+            "patchDetritus": 9.07392497434619,
+            "patchNutrient": 74.99041414281744
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "10a82e9e3d99e1ca566b4d9112170989cd5e14495d762723e4ed7e35c580190b",
+          "structureSHA": "3c0849f778c3cf86e70e28afa13f2436a9376896de5c4359a77417c3d6e4839a",
+          "environmentDigest": "d253bb3dbefc2fa601b12db02acf05099c4b90563d413af98319d86e30a534d0",
+          "affordanceSHA": "7b49988713fe5017783f9fece4328a1c5bce29117d4de7de6bb3a24303b6e8f8",
+          "coverSHA": "fe2a00bf0242b665e263065bfab85f1757000347a8c5e9e42accf0f783755ded",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+          "custodySHA": "371343633034762dd66dc4f7dcb33936b9ff6c9d4f7ff78f6e50e53b8ff7d88a",
+          "plants": {
+            "sha": "06bfcc104d4999ab106baee4c72754f35d11b91c3a97b626dceb9ea678ef108a",
+            "count": 779,
+            "chunks": 54,
+            "stages": [
+              38,
+              120,
+              621
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 163,
+            "issuedUnits": 6746137,
+            "heldUnits": 6746137,
+            "returnedUnits": 0,
+            "transferredUnits": 2234284,
+            "transferCount": 215,
+            "returnCount": 0,
+            "rejections": {
+              "wrongScope": 1,
+              "wrongDay": 1,
+              "wrongReceiver": 1,
+              "wrongLot": 1,
+              "overdraw": 1,
+              "inaccessible": 1,
+              "capacity": 1,
+              "duplicateOrStale": 1,
+              "competing": 1
+            },
+            "patchDetritus": 7.886767839400421,
+            "patchNutrient": 75.65360539965639
+          }
+        }
+      ],
+      "controls": null,
+      "events": null
+    },
+    {
+      "mode": "historical",
+      "experiment": "community",
+      "descriptorSHA": "26b375a5dd4f067f5c092fb9e45da9b5a46c31389c72e5f77c768740bb30ba54",
+      "checkpointSHA": "97bdc8eb0cc4e1b870b65776f2dab7f1fc01482baddbfc5dfc975ac83475321e",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+          "environmentDigest": "0f73ae77e9553d91a3ac91de6ed304e8e6ece95cd4a3b2eb49d1ffdc5e85ec07",
+          "affordanceSHA": "0bae273bd500215882104904e3b945f4b473236bc7ce099f35aa7b29f5e54aee",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+            "count": 806,
+            "chunks": 53,
+            "stages": [
+              806,
+              0,
+              0
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 12.150000000000018,
+            "patchNutrient": 71.94999999999997
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "structureSHA": "b0ab5a424f5a97e12e678da252d66d61ac86651dfb1ec64e07f6bb3f16a33e17",
+          "environmentDigest": "2363158809b404ebba28e435c6118b64f44531c862fb4849df29ac69911792e4",
+          "affordanceSHA": "dfb9cd35294809d14ba7c018528d18384a07e655b0276f0bd5b5fcd1161185d0",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "0076e006a8cc4ea060ed0666e8f23264ba431f4fafb1a775e8bf5d48dcdac50a",
+            "count": 852,
+            "chunks": 56,
+            "stages": [
+              188,
+              402,
+              262
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 11.980565941008862,
+            "patchNutrient": 72.97822086624856
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+          "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+          "environmentDigest": "ab7c14e1f2fb34a4db2a2e56f62954af7efcd4ff24ebb728fe852d6455fa8d90",
+          "affordanceSHA": "cb65b92606b64be49ce68736b4c48e12fa2d96e03e17cdb36760105bd3991a3d",
+          "coverSHA": "fc6eeb24cfb5599c8bb76eb98ab0738d58dc71ec2f1dc8ff94cae031db1719f4",
+          "depthSHA": "48e3a2cc8468a9f9a8d52c9379dd7ae7fd824e54769e1eeb0fe6da23d55b5b63",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              166,
+              586
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.46557214676588,
+            "patchNutrient": 74.74399601824773
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "e889413413679c13c2b71669191d807fab77e86b2e3502167af82bc022cef712",
+          "structureSHA": "81c04177503328cddc6e9256b112a93a91c4bbbda26e7fb9afb2d5fd854db2a8",
+          "environmentDigest": "0cd2b27ee52823122df81a6a8d5fd88eadb766541d3b39e3ec2ca8283ea9732c",
+          "affordanceSHA": "4db83fc1a815cf992667edbb4985e0829530077b854addef7ac6382794ab1106",
+          "coverSHA": "1b3364806e6cd4cf065f202cce189c3a965bc62c4d5b485f9b938c89301eb990",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "20c5eb52d4c6e2b997e014a23766e4bb4a395283f67c1c1d6b31340fe396c39d",
+            "count": 794,
+            "chunks": 54,
+            "stages": [
+              42,
+              165,
+              587
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.42958726042299,
+            "patchNutrient": 74.75745541381525
+          }
+        },
+        {
+          "day": 91,
+          "frameSHA": "cf12ebff0a16778b5290a73e8a4c80be81684d3f85a29f65002611c47de7bf11",
+          "structureSHA": "5d41825fe0c24e064c52350bceaa260e304b68d202b8b99593dda0a66398650d",
+          "environmentDigest": "62c17e946927fa3694e6d8defa1019c537d911df1280cfa43d515a6be847fbb9",
+          "affordanceSHA": "7a68acd3365ac3815e041b9f46ec3486723467f6d48f9226b637eb9d39c8512b",
+          "coverSHA": "80960029ae7a996cc170e24c2fcdc389c4c33ec5d2dec8c9547c67eb89118f11",
+          "depthSHA": "0f52e80fa76bc2480901449585b4fef5a5c50ecd38cb5319432a63d0f04d1855",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "2c3ffc78aa36b3b6ed250cd6824124624cea258ca5f5aecb5d4426f688f43311",
+            "count": 794,
+            "chunks": 53,
+            "stages": [
+              42,
+              162,
+              590
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.394023401044489,
+            "patchNutrient": 74.77051731768584
+          }
+        },
+        {
+          "day": 94,
+          "frameSHA": "7467041e8f40981caba4d12cf45bece7037b2e2bc93c19278cdde618fe8a86ac",
+          "structureSHA": "57f52f92aa39897db992f978b1844c0d9d5a71aaa7c45e46d63d091e4aade451",
+          "environmentDigest": "e8086ca716b1d28ede8e34d7b8b262eef66589dd1a665e01bf4a08f6503e80b2",
+          "affordanceSHA": "ad2c2df417d1ed2c25c2957e9d4282ca4f5e7a85d4364508b88399811f06f74f",
+          "coverSHA": "8c0d5697b5c31908dce1791f128efbf918ba56ff458a9d75a381f2c32b446b59",
+          "depthSHA": "8ee596ec8b93146e9887c5b2d4502a9db9555c4ab9580f5fccec1bb3df8b2611",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "436227b5c0f9751221b673df48700667e0174f6c7a0ccc023f8b44bbe087cb31",
+            "count": 797,
+            "chunks": 53,
+            "stages": [
+              42,
+              152,
+              603
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.290327045420309,
+            "patchNutrient": 74.80775227282184
+          }
+        },
+        {
+          "day": 95,
+          "frameSHA": "df489f57fafd120c6eb0c51bc566e63cd08199ca8637090e244ec7c2729d5289",
+          "structureSHA": "9ff03a460ba09923efe04d0484168cb750af57e0f6eddcba53b411d2aba8f70b",
+          "environmentDigest": "2ec4a15945fe922b2a4557f39b360bfa43e1c13a84609df68d801c6f86ab955d",
+          "affordanceSHA": "fd3538541787628d2365db0cb52b011855e2db276e3be24015de71aa685754d3",
+          "coverSHA": "61c03c6658432ce277000db07196b5231b6bca0bb150e2c88933073aab2f2672",
+          "depthSHA": "d3e5b7225ffa2f540cf2cfab84eb4e9d080fbdea18b7111102efec843328d14d",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "07b71bc4592ef8594f1af252320959bca9f04d559daafcb125111dc165e721f4",
+            "count": 794,
+            "chunks": 53,
+            "stages": [
+              42,
+              148,
+              604
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.256957500317023,
+            "patchNutrient": 74.81966762838483
+          }
+        },
+        {
+          "day": 96,
+          "frameSHA": "848eb35c2ce2a95c9c331d13822042baefd619f6cca61dab815444cde827a3c5",
+          "structureSHA": "593ea334537aa076f2de5fe049824961bdc09de6d067e99700a898211aabbcf4",
+          "environmentDigest": "45429648466aac5d14fc6ad7c54f0ba0bda9aee45f928f06042359322009ace1",
+          "affordanceSHA": "d9540c069e87a4eaf5ab68c6e52235a9558013b82a4acb14977766b8af8ee899",
+          "coverSHA": "ad00b0f51e8886526bb29288440428937a492bf93913d6e37f3463804a35e555",
+          "depthSHA": "5994356fa76f34b019614ca1682c10ca7d8a49a9675211392b005a0edc895027",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "72a12b8a8abb33063ca98443f6bb8eb02ac6c55bd7aabd05901735adcc196a97",
+            "count": 791,
+            "chunks": 53,
+            "stages": [
+              40,
+              149,
+              602
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.224284507194824,
+            "patchNutrient": 74.83141025024459
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+          "structureSHA": "f8ce905f96c5064a7d8b09505dfea386a9ee68d23f7256f8a79e7328a93a1d95",
+          "environmentDigest": "ba8a22d214bdf37deba3ea54e7293670a8fc6d5f71008ad6ffbb2a99a3a0f25a",
+          "affordanceSHA": "5cac4e3402282130ef3e51b1312f0d116e616a0e32eb7326ef8c18dd611ecb81",
+          "coverSHA": "e3e5389af2545e13120c71074ea1a6db53eb999617a155d24530ecfb3682266e",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "a87a1445000651e82355aa7af8be4e5cfb64bf4f31138eb78b318e2855370205",
+          "plants": {
+            "sha": "c5f9c605c5b18b938ff5a917ec9f8c854285a6177e031f67f1135ad92bf35db2",
+            "count": 798,
+            "chunks": 54,
+            "stages": [
+              38,
+              121,
+              639
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 8.563095171138698,
+            "patchNutrient": 75.04693930218933
+          }
+        }
+      ],
+      "controls": null,
+      "events": null
+    },
+    {
+      "mode": "historical-northeast",
+      "experiment": "community",
+      "descriptorSHA": "e2637e7c1401346607070b297804cd0a8d32debf00c71127deb6b6d8ebda7a0e",
+      "checkpointSHA": "b708b7c5da5a3238424fc9ee4d1906e268be4d065af8c9e461a6a00dfda0a7e3",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "963a70b0281b1a595d97d6171914fb21112fb2b87245f4c339b1f01f2dae4e21",
+          "structureSHA": "8eb93e573a60a92298207a847bb1b418738f6a0197bd47ab82a3706bde14ddee",
+          "environmentDigest": "7720e81e655ade4247fa40fa9255c401d0500c935ef37dd17890cba13939d63d",
+          "affordanceSHA": "a3e6f2bd9441a0e9296e5cdf649626dd37294dacdf532e5d4b3e3d6b7775e71c",
+          "coverSHA": "4aec5b48bcda06be3ea07a9cfed979aec352c78db5d9e93fb84408bece7eb5cd",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "0e340537f604e71611a78f5b50b2d2cadc5d9ca297354539f10eb42e750b340e",
+            "count": 826,
+            "chunks": 56,
+            "stages": [
+              826,
+              0,
+              0
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 12.150000000000018,
+            "patchNutrient": 71.94999999999997
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "60e2a7548ef01e0c75f55a7f2ed4f0f480db0cd296aa98df9ffdd946ca000133",
+          "structureSHA": "99e9fc941166e751ae50f9f8241d4250a2d6d0c85ee1028b64db649f254abc1c",
+          "environmentDigest": "b66cd0bfea93994c5a708ccaa5216ab75df332d406c5a7eae338ae268d34aadf",
+          "affordanceSHA": "5de43bcf66dc73db5f4717d6bdd0a5270c9805a7861a6876349571a622cab2f2",
+          "coverSHA": "f39d79ca03a3c75e3bcef4ef04c0eafb41a6e5a7c9d9b3454e64a3b41a846087",
+          "depthSHA": "cf392d649f37373b3ed7fe64ed4078a1f09de6c43190ac38c5707fd64172278b",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "ab8f26f9027397f5333e6e839d2802b6d2fb31c9e3473ef4b3358e616cc5a596",
+            "count": 892,
+            "chunks": 62,
+            "stages": [
+              199,
+              423,
+              270
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 11.796598004906967,
+            "patchNutrient": 73.06891040641419
+          }
+        },
+        {
+          "day": 89,
+          "frameSHA": "f7d6fa2fa3c260924392bee30085911e5d13ab23ce5fa5c7e1309d4037b47892",
+          "structureSHA": "2bb574cbf91e5b83b872d52d1f57acbd4200957966c87c520187fced869e09b3",
+          "environmentDigest": "c8841c21825d2c3017a1758833a5a163801b0f40cf1dbcfc0c283e166f7f7e1a",
+          "affordanceSHA": "e00393651867968e54ee35f680dcd1274b4e2354ad4bd9b553d86ed828cea269",
+          "coverSHA": "2da78f36864391a51e8cdc9d73deaa1b50ec690f4b3157d60820f670d7449c30",
+          "depthSHA": "46e9d11e4db1bc2fd67f52ebe9e477362dbb26d4d676380a95392f5eb802db1f",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "7017336aaf849491dace771a96bbaab309a52c9c2ddd175736ae41e89715e11d",
+            "count": 931,
+            "chunks": 63,
+            "stages": [
+              54,
+              191,
+              686
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.220092800494639,
+            "patchNutrient": 75.08598665126374
+          }
+        },
+        {
+          "day": 90,
+          "frameSHA": "589da84a916d01bf420c9d8058cefb8b5651ac91aa9ea2529424493ab8d88654",
+          "structureSHA": "bdd6a7ac3e6109f5a1cb26d207993787c171574a3eacb0aa6031424c8cf2f490",
+          "environmentDigest": "1239fa570d8ae95b471947bfca4bf2fa3ef155086d612c6f4154bae92db15927",
+          "affordanceSHA": "ec3242eec3f5e9d87df837c4ed7ceb147b35092b27e163d8e5d175934868ddaf",
+          "coverSHA": "ce233c31db847430fcb06bd93168dd777981d1861d8964e368681781027b742a",
+          "depthSHA": "d8d915e11733df8a1e479b412158113f91e83d5d6fe917a782afbd4970a8d7f9",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "e15c78d200c1d72425caece82bc63ea56f19037f6b9828ccefbe3144b73b1922",
+            "count": 933,
+            "chunks": 63,
+            "stages": [
+              53,
+              191,
+              689
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.1878729001912,
+            "patchNutrient": 75.09831537958846
+          }
+        },
+        {
+          "day": 91,
+          "frameSHA": "818713b55c3c07e02fa4658cf230096d14b2dc344c1924ff6af04dd48b1fdde5",
+          "structureSHA": "10e8939ef2875a1e83f9c53cf52f4078abc02821ff384cbad66560a94854a4b2",
+          "environmentDigest": "1e14c16162483613763f1d30a3d63e81f1c98e8b90ae3ab1a97f07b69b8406a9",
+          "affordanceSHA": "206da4626c8d52400800e3246dca77e26befc9ffc3b4e352e859d0e2a304553a",
+          "coverSHA": "9f562decd4304ea154d26be9c0bbdf1f0704fe719349eb29c76373c09d4582b4",
+          "depthSHA": "7c8e24ad350d9064abfac9fe055a5c9433ce6dd80839203b41b1029d504efbb0",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "8c734af6e985472f6b7c8e87482d0da29bd150fc36b823059586c308e4d42d0e",
+            "count": 936,
+            "chunks": 63,
+            "stages": [
+              54,
+              189,
+              693
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.156555879844454,
+            "patchNutrient": 75.11050210800192
+          }
+        },
+        {
+          "day": 94,
+          "frameSHA": "d75eda17b2efafebad6a27779a2896ce06bfc447ab11bf2309fc29ee21e0f33c",
+          "structureSHA": "066a7fd4b0148d3fc08949a4e81011451d2beba9805f402b3f778885f3b7efa0",
+          "environmentDigest": "cb0298ac645c2029382e7b89ac8cdd96358f944d96a517ea1185f221950c4094",
+          "affordanceSHA": "c55cf8a810f5df417a3a5fbafd258ebc491ea7caca70aa6c5532f1f2a6baed08",
+          "coverSHA": "fb4271fd99c8c3be4b5aa9fc63aab91f64be7c71b38a001ef2456b390bc90015",
+          "depthSHA": "7c3e55d4028a99d21f14c73e8315c42a0384d89a783b1853fa999288cc53168c",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "29f16f0626ac97bc4ff2bb7b75343d36ad6ac40bcebe747d023aa31957b42d52",
+            "count": 943,
+            "chunks": 64,
+            "stages": [
+              53,
+              180,
+              710
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.069378007702472,
+            "patchNutrient": 75.1469071134395
+          }
+        },
+        {
+          "day": 95,
+          "frameSHA": "aa0912bb8cbad3f877ea3ee8995fa5adad8374b2db54c26d5285541254140fa2",
+          "structureSHA": "21544144be61515c79903576487d1a9f68548fc68225e4696ef250c0f31c53ab",
+          "environmentDigest": "97807f12c7a2a3c83cd050473e62848465d3423f4d584377cf0dfb032ff02698",
+          "affordanceSHA": "dee338f69c985d074350849b517a50368ee07f8327366940358cf0cf4e66b345",
+          "coverSHA": "a6c4d48e2faa41dc96c7ba2d2c2561a6c6457b1ac4c3ba28f5b2306a4a9d38b6",
+          "depthSHA": "c5ba553685c21a966af69a900779b4fd2621679ebaa170f8d79cc2be9ce4c877",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "782ca4db4b89cbf7239002af368051798bcca402001ae0beeb065291790767b1",
+            "count": 944,
+            "chunks": 64,
+            "stages": [
+              53,
+              178,
+              713
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.04310694740259,
+            "patchNutrient": 75.15923097200098
+          }
+        },
+        {
+          "day": 96,
+          "frameSHA": "2fae5221982821f39598f0768268c67f5a2d5b45f0885f48e10053ecba46fb8b",
+          "structureSHA": "b537e06a4f088dac79a895163e6bec8ffd15835dfacafd0649779760f6f6bd08",
+          "environmentDigest": "41704e4b9e9b6a8ce7e4ad7f62087d2d5a1b249b5369a9416e6df0d585ef3986",
+          "affordanceSHA": "0aa45399da0f391bc66df39ea37c99ba3a2b5d6866b286520d8a6d076ad5c3e0",
+          "coverSHA": "bcfb848ae814028098e040e1286980551f23c41bdc5ff9d408cfa45fb6d8346e",
+          "depthSHA": "088a1504e8fe1297d3a378b680f2b7003f07cde9a19278c2771ff72165f7617f",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "a199c73314fe00d73918da00a3051b329dbd0990e1eaf5df9e6e785853fe50f2",
+            "count": 944,
+            "chunks": 64,
+            "stages": [
+              53,
+              179,
+              712
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 9.018527953119285,
+            "patchNutrient": 75.17177097469285
+          }
+        },
+        {
+          "day": 120,
+          "frameSHA": "3d620e02cfa68f2632bfe90a4c00e47adca972ff604d64a1bacd0299f080117a",
+          "structureSHA": "8c719263ea3f3a87d8f9a1b8817c4a9846975ad102973676ddbb607c29f202c3",
+          "environmentDigest": "1c4ab9d4977d57224e422f5b59f6819f343128236d278b34a49ecdfdcd538408",
+          "affordanceSHA": "fb835bcb531fab56531413b1e4d2a4c6d4d66af1e53a602e0de7d0353132ea6e",
+          "coverSHA": "6d7e03b8781780a6172bad20586de0384b9ec807799c34331f3e71bd6d89ada2",
+          "depthSHA": "b8fe0ec116494273408e4be20171e461112cfe0e8bd4d4d35ffce3c0ddb9e61f",
+          "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "custodySHA": "06163d7bb852453a7b6b072c12e0843edb0c589aebaf8cbb82dafa79ca9f699f",
+          "plants": {
+            "sha": "1b9434d17e2ba279dbec717a0a779b079abd1553ac3ba0e04744ee7163b55b6b",
+            "count": 961,
+            "chunks": 64,
+            "stages": [
+              48,
+              149,
+              764
+            ]
+          },
+          "custody": {
+            "policy": "ecology-consumer-custody-v1",
+            "accounts": 0,
+            "issuedUnits": 0,
+            "heldUnits": 0,
+            "returnedUnits": 0,
+            "transferredUnits": 0,
+            "transferCount": 0,
+            "returnCount": 0,
+            "rejections": {},
+            "patchDetritus": 8.367042672828362,
+            "patchNutrient": 75.5445261860457
+          }
+        }
+      ],
+      "controls": null,
+      "events": null
+    }
+  ],
+  "browser": {
+    "results": [
+      {
+        "mode": "historical",
+        "experiment": "retained",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "a6149263a810b0d31cd9b24b70cee4f64e4a1f4da621363be9937151efa725ce",
+        "affordanceSHA": "de247da8e19696dd57d0bab91f7b4cf47b6325838f06348af88157d5fed2d759",
+        "environmentDigest": "ea3c912b06ec61f763ed00b5d9d42287cf08b66b515cc805677ff9a15dc9f756",
+        "plants": 806,
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "maxStageHeightErrorM": 0.004988985342669533,
+        "rebuilt": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "retained",
+        "day": 89,
+        "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+        "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "a6149263a810b0d31cd9b24b70cee4f64e4a1f4da621363be9937151efa725ce",
+        "affordanceSHA": "b05c63e6d633b72975d64cd6b89c2a089a6ca6f6c0608fcff3198fd50287863f",
+        "environmentDigest": "ef8497806dae7f1d4f176f0c29d88e8c7379c5097e47ac82b13208318532c676",
+        "plants": 794,
+        "plantSHA": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+        "stages": [
+          42,
+          166,
+          586
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 112,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 652.1116145715855,
+            "meanTopM": 5.822425130103442
+          },
+          {
+            "trees": 250,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1909.992854425685,
+            "meanTopM": 7.63997141770274
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 54,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 72784544,
+        "patchCover": 16.230157835
+      },
+      {
+        "mode": "historical",
+        "experiment": "retained",
+        "day": 90,
+        "frameSHA": "c2f6db903e43d0fd4ae89f23ee309855c7806e73fed1bc2a82bfb9ea8fc4e52f",
+        "structureSHA": "9830171e52f08dbc96ebbdd2e944a0271ec398621af68b0e282defb54dcd0e1c",
+        "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+        "custodySHA": "3e11338c00cf3ff5a8b0933e40ddca33bd77c8028a089ac9b53bbbade85c5afd",
+        "affordanceSHA": "c120fa8d2d5734e95a6c45e2c14a801002c7882ab4c5d8a562d692462b6a6723",
+        "environmentDigest": "46a0fd76b8fa781d0bb58831aeeb5ba49a7252c8fa37ff590156c0897ea85640",
+        "plants": 775,
+        "plantSHA": "0ed65f34e0da302a7bdef18ab495e46d5076d778f6b89f0e5a0c02a3bd46e0cf",
+        "stages": [
+          42,
+          164,
+          569
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 112,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 652.1116145715855,
+            "meanTopM": 5.822425130103442
+          },
+          {
+            "trees": 239,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1823.9641728126987,
+            "meanTopM": 7.631649258630539
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 5,
+        "retained": 48,
+        "geometry": 101958,
+        "held": 6746137,
+        "returned": 0,
+        "timber": 70329864,
+        "patchCover": 9.545057326
+      },
+      {
+        "mode": "historical",
+        "experiment": "retained",
+        "day": 91,
+        "frameSHA": "57973f714520d714fdb2ccd94df1ca890861dc53b591d45e46c5beddd503f684",
+        "structureSHA": "d5cf0155528d8c08783f6a604eb7546175f9ba14d36e876dff087bde32843c30",
+        "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+        "custodySHA": "371343633034762dd66dc4f7dcb33936b9ff6c9d4f7ff78f6e50e53b8ff7d88a",
+        "affordanceSHA": "8a9802559821821bca903d65f34fa6eabb9edccd2e4662ff42a23261d8325610",
+        "environmentDigest": "7e1502876de6f5f09f0eb0da57f58ae917049b73f4504f4a2c46952069a0d925",
+        "plants": 775,
+        "plantSHA": "243fd6a2e75e731f8aa3ce95b617ef5c46ab0a381ff846cb63272bcb262f6c43",
+        "stages": [
+          42,
+          161,
+          572
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 242,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1848.7798514618341,
+            "meanTopM": 7.63958616306543
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 4,
+        "retained": 48,
+        "geometry": 101958,
+        "held": 6746137,
+        "returned": 0,
+        "timber": 70320322,
+        "patchCover": 9.574969118
+      },
+      {
+        "mode": "historical",
+        "experiment": "retained",
+        "day": 95,
+        "frameSHA": "4cf0df817d8e03984d208a2fac8fa7d4838fbf1b304bfc66a1bac572d64d8096",
+        "structureSHA": "41e406b62f1b201d0c5ba835b0ab3ea8763688733ac7c2df208d34eb4ab1baa1",
+        "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+        "custodySHA": "371343633034762dd66dc4f7dcb33936b9ff6c9d4f7ff78f6e50e53b8ff7d88a",
+        "affordanceSHA": "46444eb984104f305d55c9fc7750115dabe98578a8e49cc55778db53e8dd88dc",
+        "environmentDigest": "f423932ca435ed60c69a9b61b13f34580118a2162a558f9bba48fa9a869a3523",
+        "plants": 775,
+        "plantSHA": "618ef6ed356be8ca3b9da9c3433a80b0acbc6e9f8f0ca90913733a5f6dee74f9",
+        "stages": [
+          42,
+          147,
+          586
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 101,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.725405377616348,
+            "totalTopM": 588.0355575593877,
+            "meanTopM": 5.822134233261265
+          },
+          {
+            "trees": 252,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 1924.8884600797833,
+            "meanTopM": 7.63844627015787
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 16,
+        "retained": 36,
+        "geometry": 101958,
+        "held": 6746137,
+        "returned": 0,
+        "timber": 69867270,
+        "patchCover": 9.6767393
+      },
+      {
+        "mode": "historical",
+        "experiment": "retained",
+        "day": 120,
+        "frameSHA": "10a82e9e3d99e1ca566b4d9112170989cd5e14495d762723e4ed7e35c580190b",
+        "structureSHA": "3c0849f778c3cf86e70e28afa13f2436a9376896de5c4359a77417c3d6e4839a",
+        "lotsSHA": "e8433bdf2c4d39c2d8ae4fa67982a541329d0b1352e1218aa6ff80b2e696ea55",
+        "custodySHA": "371343633034762dd66dc4f7dcb33936b9ff6c9d4f7ff78f6e50e53b8ff7d88a",
+        "affordanceSHA": "7b49988713fe5017783f9fece4328a1c5bce29117d4de7de6bb3a24303b6e8f8",
+        "environmentDigest": "d253bb3dbefc2fa601b12db02acf05099c4b90563d413af98319d86e30a534d0",
+        "plants": 779,
+        "plantSHA": "06bfcc104d4999ab106baee4c72754f35d11b91c3a97b626dceb9ea678ef108a",
+        "stages": [
+          38,
+          120,
+          621
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 81,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 465.0939242265659,
+            "meanTopM": 5.741900299093406
+          },
+          {
+            "trees": 287,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2200.606098263546,
+            "meanTopM": 7.667617067120369
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 44,
+        "retained": 10,
+        "geometry": 101958,
+        "held": 6746137,
+        "returned": 0,
+        "timber": 85577718,
+        "patchCover": 10.180580761
+      },
+      {
+        "mode": "historical",
+        "experiment": "return",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "6e2734639318f608c77cbf2c372a80cc6f902960e3ac280e3547e8bd4514f63a",
+        "affordanceSHA": "218705ad80361ba9aff582c265af8afe3609cc4b1f4d2ce86873b2f66ffca4aa",
+        "environmentDigest": "9035a35d7b1efa07d056552a136de16b723afb0344eb2da8f82e21ffc6240a1f",
+        "plants": 806,
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "maxStageHeightErrorM": 0.004988985342669533,
+        "rebuilt": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "return",
+        "day": 89,
+        "frameSHA": "8dc9b9b195602cdcd09c69c1c421059769b15030ecc5c9fc37b5a446d007e973",
+        "structureSHA": "575f86615ef1c5b9f80f0ebbf01969f32039bb792c75bbf40aebd989f73c753a",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "6e2734639318f608c77cbf2c372a80cc6f902960e3ac280e3547e8bd4514f63a",
+        "affordanceSHA": "039bbc8f1caadc4799af55557ed2e417e057d109b9baf8cb4bb86218e07b6b29",
+        "environmentDigest": "19b5e3d6d7f340b26ef2160b7675fc097ed25dedc932c17e69ad29da3bff84b6",
+        "plants": 794,
+        "plantSHA": "d9c4b13940427d24d93e8aae673ae4a0e3650bdb1a255850dc132771ee02241c",
+        "stages": [
+          42,
+          166,
+          586
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 112,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 652.1116145715855,
+            "meanTopM": 5.822425130103442
+          },
+          {
+            "trees": 250,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1909.992854425685,
+            "meanTopM": 7.63997141770274
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 54,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 72784544,
+        "patchCover": 16.230157835
+      },
+      {
+        "mode": "historical",
+        "experiment": "return",
+        "day": 90,
+        "frameSHA": "c2f6db903e43d0fd4ae89f23ee309855c7806e73fed1bc2a82bfb9ea8fc4e52f",
+        "structureSHA": "9830171e52f08dbc96ebbdd2e944a0271ec398621af68b0e282defb54dcd0e1c",
+        "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+        "custodySHA": "8f2b1cd0f626391841a709ec2c9f254231d8e9cb2ca7f9435a36f9b97d08539c",
+        "affordanceSHA": "c38863c2d52907d2a004170380d022893cf5cea9d2b118dca2923818ff000637",
+        "environmentDigest": "d856ea385291c504e1a1af1c580db956c7ee532cd4667c22881617c7e228ab94",
+        "plants": 775,
+        "plantSHA": "0ed65f34e0da302a7bdef18ab495e46d5076d778f6b89f0e5a0c02a3bd46e0cf",
+        "stages": [
+          42,
+          164,
+          569
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 112,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 652.1116145715855,
+            "meanTopM": 5.822425130103442
+          },
+          {
+            "trees": 239,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1823.9641728126987,
+            "meanTopM": 7.631649258630539
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 5,
+        "retained": 48,
+        "geometry": 101958,
+        "held": 6746137,
+        "returned": 0,
+        "timber": 70329864,
+        "patchCover": 9.545057326
+      },
+      {
+        "mode": "historical",
+        "experiment": "return",
+        "day": 91,
+        "frameSHA": "57973f714520d714fdb2ccd94df1ca890861dc53b591d45e46c5beddd503f684",
+        "structureSHA": "d5cf0155528d8c08783f6a604eb7546175f9ba14d36e876dff087bde32843c30",
+        "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+        "custodySHA": "fd9167f38fe7c8cdc9678226bec08b906f6c1c494d39638fa8e3845c5bc8810e",
+        "affordanceSHA": "8ddc3e9cce9d959d8d5f17a0f31c573c7012639d674280e1e9a09c9615f8eee4",
+        "environmentDigest": "fa499593bca2f68608c057b78defad2a0f0da3b661fb0a2c263048346cfcebc9",
+        "plants": 775,
+        "plantSHA": "243fd6a2e75e731f8aa3ce95b617ef5c46ab0a381ff846cb63272bcb262f6c43",
+        "stages": [
+          42,
+          161,
+          572
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 242,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1848.7798514618341,
+            "meanTopM": 7.63958616306543
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 4,
+        "retained": 48,
+        "geometry": 101958,
+        "held": 6746137,
+        "returned": 0,
+        "timber": 70320322,
+        "patchCover": 9.574969118
+      },
+      {
+        "mode": "historical",
+        "experiment": "return",
+        "day": 95,
+        "frameSHA": "4cf0df817d8e03984d208a2fac8fa7d4838fbf1b304bfc66a1bac572d64d8096",
+        "structureSHA": "41e406b62f1b201d0c5ba835b0ab3ea8763688733ac7c2df208d34eb4ab1baa1",
+        "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+        "custodySHA": "3dd95b889d4ecfd1987df34c08f82c26ef853672602af378de2994f8cab7a89b",
+        "affordanceSHA": "96897f2137cdd11cbf807691edd33f3323ce984e1699c632913207bf59721d1e",
+        "environmentDigest": "778f82adc28cce3ff8cfb4252d9b422a93417f46bc23d204de8be1bc2b8366c7",
+        "plants": 775,
+        "plantSHA": "618ef6ed356be8ca3b9da9c3433a80b0acbc6e9f8f0ca90913733a5f6dee74f9",
+        "stages": [
+          42,
+          147,
+          586
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 101,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.725405377616348,
+            "totalTopM": 588.0355575593877,
+            "meanTopM": 5.822134233261265
+          },
+          {
+            "trees": 252,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 1924.8884600797833,
+            "meanTopM": 7.63844627015787
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 16,
+        "retained": 36,
+        "geometry": 101958,
+        "held": 5070509,
+        "returned": 1675628,
+        "timber": 69867270,
+        "patchCover": 9.6767393
+      },
+      {
+        "mode": "historical",
+        "experiment": "return",
+        "day": 120,
+        "frameSHA": "10a82e9e3d99e1ca566b4d9112170989cd5e14495d762723e4ed7e35c580190b",
+        "structureSHA": "3c0849f778c3cf86e70e28afa13f2436a9376896de5c4359a77417c3d6e4839a",
+        "lotsSHA": "041362bccce4541c2627c1254315b3174f0e677715b08ed14e39eedfaf82688a",
+        "custodySHA": "3dd95b889d4ecfd1987df34c08f82c26ef853672602af378de2994f8cab7a89b",
+        "affordanceSHA": "14a6e9b031a1c5307887be1e6f04a248b3e36e536067d37b41c89e37918a6608",
+        "environmentDigest": "8136e2446dbb901ff7fd4cea3ba4422ceb3ce0b82eedacd6a1382c6baa97d482",
+        "plants": 779,
+        "plantSHA": "06bfcc104d4999ab106baee4c72754f35d11b91c3a97b626dceb9ea678ef108a",
+        "stages": [
+          38,
+          120,
+          621
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 81,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 465.0939242265659,
+            "meanTopM": 5.741900299093406
+          },
+          {
+            "trees": 287,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2200.606098263546,
+            "meanTopM": 7.667617067120369
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 44,
+        "retained": 10,
+        "geometry": 101958,
+        "held": 5070509,
+        "returned": 1675628,
+        "timber": 85577718,
+        "patchCover": 10.180580761
+      }
+    ],
+    "boots": [
+      {
+        "mode": "historical",
+        "experiment": "retained",
+        "ms": 5790,
+        "throttle": 4
+      },
+      {
+        "mode": "historical",
+        "experiment": "return",
+        "ms": 5405,
+        "throttle": 4
+      }
+    ],
+    "geometryRetained": true,
+    "exact": true,
+    "sourcePackets": true
+  },
+  "qualification": "Same exact native physical source and retained BIO01C baseline; finite local admitted accounts, actual partial same-lot transfers and actual held-to-detritus returns. No animal physiology, occupation, cross-region stock, physical mass or extraction. Return changes actual soil pools, not cover in observed interval."
+}
