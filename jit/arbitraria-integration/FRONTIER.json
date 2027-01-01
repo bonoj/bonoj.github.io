@@ -3,14 +3,20 @@
   "track": "arbitraria-integration",
   "sequence": 35,
   "milestone": "HYD02-runoff-and-settling",
-  "status": "ready",
+  "status": "qualifying",
   "question": "How do finite runoff and settling progress under identical forcing and terrain, and can a bounded conservative operator reduce misleading transient drainage artifacts without manufacturing or deleting water?",
   "comparator": "HYD01 exact TS04A rain benchmark: 98,782.448m³ finite stock, 90.626% land wet, 67,818.384m shared wet edge length with jumps >1cm; median .219907m and crater .825042m, max 5.442084m. Final gross flux 9,423.473m³ / 9.54% stock after two dry relaxation iterations. Both opaque and 100x finer depth precision preserve bands; no deployment. Separate still, flowing, blocked and wet/dry supports.",
   "next": "Execute HYD02 in HYDROLOGY.md using frozen HYD01 qualification and actual TS04A unchanged bed/stock baseline. Separate prescribed 0.6m high-rain forcing from runoff settling iterations, compare baseline donor law at matched checkpoints and lower-rain/no-rain/sill/flat controls; no-evap control after rain versus same explicit evaporation to distinguish physical transfer from stock deletion. Quantify gross and net transfer, remaining water, export, wet land area, step length/head distribution, connected supports and actual basin levels at declared 2/8/32/128 or bounded convergent horizons; prove finite ledger/convergence/positivity, no fake draining, no time calibration without evidence. If running a candidate mobility law, lock criteria before tests, compare identical bed/forcing/outlets and record nonconvergence. Actual source erosion off for clean comparison; HYD03 support/redistribution follows. Native baseline/targeted browser only where meaningful; no visible promotion until HYD05. Reassess DT004B after HYD02; it remains independently ready. PA01 and VM01 independently ready. Preserve warm witness, no private writes/compute, no shadow or unrelated optics work.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
-  "inFlight": null,
+  "inFlight": {
+    "id": "HYD02-runoff-and-settling",
+    "status": "public native scenario matrix queued",
+    "source": "2e22c7e7ad3bbf61317c4058c2ae3618454ce1f0",
+    "qualification": "hyd02-qualification.json",
+    "at": "2027-01-01T05:24:07.300Z"
+  },
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-integration/",

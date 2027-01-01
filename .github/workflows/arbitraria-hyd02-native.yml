@@ -1,0 +1,25 @@
+name: Arbitraria HYD02 runoff and settling
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/hyd02-qualification.json']
+permissions:
+  contents: read
+jobs:
+  qualify:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [controls, high-noevap, high-evap, low-noevap, zero, pair, pair-reverse]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node jit/arbitraria-integration/tests/hyd02-native.mjs
+        env:
+          HYD02_CASE: ${{ matrix.scenario }}

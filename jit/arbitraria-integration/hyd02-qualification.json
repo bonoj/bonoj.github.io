@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "HYD02-runoff-and-settling",
+  "source": "2e22c7e7ad3bbf61317c4058c2ae3618454ce1f0",
+  "at": "2027-01-01T05:24:07.300Z",
+  "diagnostic": "evidence/HYD01-water-grid-diagnosis.json",
+  "geometry": "actual impact-large terrain exact canonical and heights; fixed bed, no erosion",
+  "initial": "Same five high-rain steps (.12m rain, .008m evaporation per step) as TS04A; low rain .012m per step with same .008m explicit evaporation; zero rain zero evap; post-rain intervals explicit.",
+  "scenarios": {
+    "high-noevap": "original TS04A law; same five high rain intervals then no rain or evap",
+    "high-evap": "original TS04A law; same five high rain intervals, then explicit .008m evaporation per sweep; checkpoint 2 must EXACTLY match TS04A snapshot hash",
+    "low-noevap": "original lower forcing comparison, not substitute for original high rain",
+    "zero": "dry control horizon 8",
+    "pair": "diagnostic-only bounded sequential pair candidate, identical high-rain source + no-evap settling",
+    "pair-reverse": "same candidate with opposite initial sweep orientation and alternating directions for bias comparator",
+    "controls": "both laws, closed flat, uneven common level, actual blocked sill, unequal-head closed convergence, actual one-way coastal outlet, original flat hydraulic offsets and zero sediment"
+  },
+  "checkpoints": [
+    0,
+    2,
+    8,
+    32,
+    64,
+    128
+  ],
+  "maxSweeps": 128,
+  "time": "Abstract iterations, not meteorological time. Pair sweep and original synchronous iteration are not equivalent physical timesteps. No speed/accuracy claim from iteration comparison alone.",
+  "metrics": [
+    "stock/input/export/explicit evaporation/positive finite balances and per-cell geometry residual",
+    "gross transfer and normalized gross; L1 net compartment stock change (includes explicit sink/export); reverse directional flow overlap with previous sweep",
+    "actual wet area, equivalent depth threshold counts, head jump distribution length and magnitude, true shared wet support vs one-sided, connected triangle support/pockets, actual crater/steep/rim and center stock and datums",
+    "elapsed software runner time per step and survey (not handset)",
+    "candidate no per-pair equal-head crossing, no physical sill violation, per-sweep original initial 0.45 donor cap and local .18*s*head bound"
+  ],
+  "gates": {
+    "nativeLedger": "positive finite, relative residual <=1e-8; actual geometry volume abs <=1e-5m³, per-cell <=1e-7; exact TS04A checkpoint 2 hash high evaporation",
+    "closedStill": "last five normalized gross <1e-4 and head range <0.01m on known closed connected unequal-head control (common level and flat zero within numeric); blocked sill separate supports, external ocean actual export",
+    "region": "Report convergence/nonconvergence and retained stock, not force a final dry image. 128 sweep bound; if large connected head range or gross flux remains, no global equilibrium claim. Count wet area including physically thin films, report meaningful thresholds, no artificial drains or removal.",
+    "candidate": "Compare matched high/no-evap source, cumulative gross/reversal, head jumps, drainage/export and retained stock; cannot qualify predictive timing. Pair solve cannot overshoot equal head or give away stock below sill; same initial per-source 0.45 cap; report order sensitivity. Keep as experimental comparator unless later physically qualified and selected. Do not use opacity/smoothing to change receipts.",
+    "runtime": "No visible runtime changes/promotion, no browser needed because all changes native diagnostic files. Original native source and master unchanged."
+  }
+}
