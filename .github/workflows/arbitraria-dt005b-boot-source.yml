@@ -1,0 +1,25 @@
+name: Arbitraria DT005B portable source packets
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/dt005b-boot-source-request.json']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node --max-old-space-size=6144 jit/arbitraria-integration/tests/dt005b-boot-source.mjs
+      - name: Persist only qualified source packets to execution branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add jit/arbitraria-integration/present-source-dt005b-*-v1.json
+          git diff --cached --stat
+          git commit -m 'DT005B boot: exact native geographic source packets'
+          git push origin HEAD:execution/arbitraria-integration
