@@ -1,0 +1,2516 @@
+{
+  "publication": "0a75279ce62b54d0dbd67ebf802481855c636bde",
+  "run": 53188030556,
+  "observers": [
+    {
+      "id": 164706717541,
+      "bytes": {
+        "commit": "0a75279ce62b54d0dbd67ebf802481855c636bde",
+        "files": 157,
+        "attempt": 1
+      },
+      "browser": {
+        "experiment": "camp-no-cloth",
+        "live": true,
+        "results": [
+          {
+            "experiment": "camp-no-cloth",
+            "bootMs": 6963,
+            "observations": [
+              {
+                "label": "opening",
+                "at": 0,
+                "globalSHA": "0b28d14e8e910c7d5247257bd7c6ea978efecffd2c1e41d3ba8769da6d118b07",
+                "objects": [],
+                "active": 0,
+                "actualForagingHeads": 0,
+                "activeNativeCohorts": 0,
+                "localMoving": 0
+              },
+              {
+                "label": "dawn-local",
+                "at": 18500,
+                "globalSHA": "0b28d14e8e910c7d5247257bd7c6ea978efecffd2c1e41d3ba8769da6d118b07",
+                "objects": [],
+                "active": 0,
+                "actualForagingHeads": 0,
+                "activeNativeCohorts": 0,
+                "localMoving": 12
+              },
+              {
+                "label": "morning-concurrent",
+                "at": 24000,
+                "globalSHA": "aabd4a725c721ce3d2044c4c298d7447f92b0bcc4720c6508b7366bcd8077b15",
+                "objects": [],
+                "active": 5,
+                "actualForagingHeads": 9,
+                "activeNativeCohorts": 5,
+                "localMoving": 7
+              },
+              {
+                "label": "midday",
+                "at": 36000,
+                "globalSHA": "f6e8b4476dec9d350503308d4eb21a6d7ecc5ca319fac0c4cb5a1640b82fa2fb",
+                "objects": [
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:hearth",
+                    "kind": "hearth",
+                    "installedNative": 400,
+                    "cell": 36325,
+                    "lit": true,
+                    "fuelNative": 800,
+                    "foodNative": 0,
+                    "triangles": 444,
+                    "flamePose": [
+                      [
+                        0.7858297791195874,
+                        0.02819583758959598
+                      ],
+                      [
+                        1.0893025389623563,
+                        0.14776260291556217
+                      ],
+                      [
+                        0.9202352613056454,
+                        0.13147711256311712
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:cache",
+                    "kind": "cache",
+                    "installedNative": 400,
+                    "cell": 36326,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 24,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:barrier",
+                    "kind": "barrier",
+                    "installedNative": 300,
+                    "cell": 36324,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 252,
+                    "flamePose": null
+                  }
+                ],
+                "active": 3,
+                "actualForagingHeads": 8,
+                "activeNativeCohorts": 3,
+                "localMoving": 9
+              },
+              {
+                "label": "afternoon",
+                "at": 48000,
+                "globalSHA": "59c1ddfd0cbbc383ea7f9a774b67baddc8f952d81c4850b007645236a21fa820",
+                "objects": [
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:hearth",
+                    "kind": "hearth",
+                    "installedNative": 400,
+                    "cell": 36325,
+                    "lit": true,
+                    "fuelNative": 600,
+                    "foodNative": 0,
+                    "triangles": 444,
+                    "flamePose": [
+                      [
+                        1.0995184761053824,
+                        -0.1534374574410438
+                      ],
+                      [
+                        0.8661427998608295,
+                        -0.12106632844968113
+                      ],
+                      [
+                        0.6640523717831983,
+                        0.02261262459233923
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:cache",
+                    "kind": "cache",
+                    "installedNative": 400,
+                    "cell": 36326,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 120,
+                    "triangles": 24,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:barrier",
+                    "kind": "barrier",
+                    "installedNative": 300,
+                    "cell": 36324,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 252,
+                    "flamePose": null
+                  }
+                ],
+                "active": 3,
+                "actualForagingHeads": 0,
+                "activeNativeCohorts": 0,
+                "localMoving": 9
+              },
+              {
+                "label": "continuous-midnight-traversal",
+                "diagnostics": {
+                  "frames": 63,
+                  "commits": 5,
+                  "bufferStarvationFrames": 0,
+                  "boundaryCrossings": 1,
+                  "boundaryHeldFrames": 0,
+                  "maxRAFGapMs": 300.9000000000233,
+                  "maxBoundaryGapMs": 300.9000000000233,
+                  "maxCommitMs": 9.599999999976717,
+                  "preparedBatches": 6,
+                  "frameSamples": [
+                    {
+                      "gap": 23.6,
+                      "at": 69023,
+                      "paint": false
+                    },
+                    {
+                      "gap": 24.1,
+                      "at": 69046,
+                      "paint": false
+                    },
+                    {
+                      "gap": 25.1,
+                      "at": 69070,
+                      "paint": false
+                    },
+                    {
+                      "gap": 30.3,
+                      "at": 69099,
+                      "paint": false
+                    },
+                    {
+                      "gap": 22,
+                      "at": 69120,
+                      "paint": false
+                    },
+                    {
+                      "gap": 15.9,
+                      "at": 69136,
+                      "paint": false
+                    },
+                    {
+                      "gap": 15.3,
+                      "at": 69150,
+                      "paint": false
+                    },
+                    {
+                      "gap": 14.6,
+                      "at": 69164,
+                      "paint": false
+                    },
+                    {
+                      "gap": 11.7,
+                      "at": 69176,
+                      "paint": false
+                    },
+                    {
+                      "gap": 21,
+                      "at": 69196,
+                      "paint": false
+                    },
+                    {
+                      "gap": 17.5,
+                      "at": 69213,
+                      "paint": false
+                    },
+                    {
+                      "gap": 17.8,
+                      "at": 69230,
+                      "paint": false
+                    },
+                    {
+                      "gap": 20.2,
+                      "at": 69249,
+                      "paint": false
+                    },
+                    {
+                      "gap": 17.8,
+                      "at": 69266,
+                      "paint": false
+                    },
+                    {
+                      "gap": 30.3,
+                      "at": 69295,
+                      "paint": false
+                    },
+                    {
+                      "gap": 30.8,
+                      "at": 69325,
+                      "paint": false
+                    },
+                    {
+                      "gap": 26.9,
+                      "at": 69351,
+                      "paint": false
+                    },
+                    {
+                      "gap": 27.7,
+                      "at": 69377,
+                      "paint": false
+                    },
+                    {
+                      "gap": 145,
+                      "at": 69516,
+                      "paint": false
+                    },
+                    {
+                      "gap": 141.3,
+                      "at": 69652,
+                      "paint": false
+                    },
+                    {
+                      "gap": 11,
+                      "at": 69663,
+                      "paint": false
+                    },
+                    {
+                      "gap": 286.7,
+                      "at": 69938,
+                      "paint": false
+                    },
+                    {
+                      "gap": 149.7,
+                      "at": 70082,
+                      "paint": false
+                    },
+                    {
+                      "gap": 151.6,
+                      "at": 70227,
+                      "paint": false
+                    },
+                    {
+                      "gap": 143.7,
+                      "at": 70365,
+                      "paint": false
+                    },
+                    {
+                      "gap": 300.9,
+                      "at": 70654,
+                      "paint": false
+                    },
+                    {
+                      "gap": 139.1,
+                      "at": 70787,
+                      "paint": false
+                    },
+                    {
+                      "gap": 157,
+                      "at": 70938,
+                      "paint": false
+                    },
+                    {
+                      "gap": 151.2,
+                      "at": 71083,
+                      "paint": false
+                    },
+                    {
+                      "gap": 148.7,
+                      "at": 71226,
+                      "paint": false
+                    },
+                    {
+                      "gap": 287.2,
+                      "at": 71502,
+                      "paint": false
+                    },
+                    {
+                      "gap": 11.4,
+                      "at": 71513,
+                      "paint": false
+                    },
+                    {
+                      "gap": 225,
+                      "at": 71729,
+                      "paint": false
+                    },
+                    {
+                      "gap": 110.5,
+                      "at": 71835,
+                      "paint": false
+                    },
+                    {
+                      "gap": 23.5,
+                      "at": 71857,
+                      "paint": false
+                    },
+                    {
+                      "gap": 114.7,
+                      "at": 71967,
+                      "paint": false
+                    },
+                    {
+                      "gap": 116.7,
+                      "at": 72079,
+                      "paint": false
+                    },
+                    {
+                      "gap": 128.8,
+                      "at": 72203,
+                      "paint": true
+                    },
+                    {
+                      "gap": 224.4,
+                      "at": 72419,
+                      "paint": true
+                    },
+                    {
+                      "gap": 118,
+                      "at": 72532,
+                      "paint": true
+                    },
+                    {
+                      "gap": 118.1,
+                      "at": 72645,
+                      "paint": true
+                    },
+                    {
+                      "gap": 118.6,
+                      "at": 72759,
+                      "paint": true
+                    },
+                    {
+                      "gap": 124.7,
+                      "at": 72879,
+                      "paint": true
+                    },
+                    {
+                      "gap": 115,
+                      "at": 72989,
+                      "paint": true
+                    },
+                    {
+                      "gap": 112.7,
+                      "at": 73097,
+                      "paint": true
+                    },
+                    {
+                      "gap": 118.6,
+                      "at": 73211,
+                      "paint": true
+                    },
+                    {
+                      "gap": 121.2,
+                      "at": 73328,
+                      "paint": true
+                    },
+                    {
+                      "gap": 115.1,
+                      "at": 73438,
+                      "paint": true
+                    },
+                    {
+                      "gap": 125.5,
+                      "at": 73559,
+                      "paint": true
+                    },
+                    {
+                      "gap": 114.9,
+                      "at": 73669,
+                      "paint": true
+                    },
+                    {
+                      "gap": 116.4,
+                      "at": 73781,
+                      "paint": true
+                    },
+                    {
+                      "gap": 123.2,
+                      "at": 73899,
+                      "paint": true
+                    },
+                    {
+                      "gap": 112.4,
+                      "at": 74007,
+                      "paint": true
+                    },
+                    {
+                      "gap": 118,
+                      "at": 74120,
+                      "paint": true
+                    },
+                    {
+                      "gap": 112.5,
+                      "at": 74228,
+                      "paint": true
+                    },
+                    {
+                      "gap": 124.4,
+                      "at": 74347,
+                      "paint": true
+                    },
+                    {
+                      "gap": 110.7,
+                      "at": 74454,
+                      "paint": true
+                    },
+                    {
+                      "gap": 127.4,
+                      "at": 74576,
+                      "paint": true
+                    },
+                    {
+                      "gap": 118,
+                      "at": 74689,
+                      "paint": true
+                    },
+                    {
+                      "gap": 104.3,
+                      "at": 74789,
+                      "paint": true
+                    },
+                    {
+                      "gap": 121.3,
+                      "at": 74906,
+                      "paint": true
+                    },
+                    {
+                      "gap": 224.6,
+                      "at": 75122,
+                      "paint": true
+                    }
+                  ],
+                  "initialAt": 0,
+                  "covered": 90999,
+                  "queued": 0,
+                  "paint": {
+                    "queued": 4,
+                    "applied": 3,
+                    "coalesced": 0,
+                    "yields": 51,
+                    "maxSliceMs": 11.600000000034925,
+                    "lastAppliedAt": 57721,
+                    "running": true,
+                    "pending": false,
+                    "error": null,
+                    "paintedFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+                    "nativeFrameSHA": "d008c702cecfda2a93450eaffacacb4281126b2417d49462134df98ee543abfb"
+                  }
+                }
+              },
+              {
+                "label": "day-two-midday",
+                "at": 108000,
+                "globalSHA": "adf33344505e71b1f79e6cb6a11ce54cf87edad51c712ef7e3a8c4e67aff3841",
+                "objects": [
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:hearth",
+                    "kind": "hearth",
+                    "installedNative": 400,
+                    "cell": 36325,
+                    "lit": true,
+                    "fuelNative": 1250,
+                    "foodNative": 0,
+                    "triangles": 444,
+                    "flamePose": [
+                      [
+                        0.666506229178756,
+                        0.08108503790629894
+                      ],
+                      [
+                        0.9601723663343259,
+                        0.15987614783385629
+                      ],
+                      [
+                        1.0728342348276294,
+                        0.09167786474959735
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:cache",
+                    "kind": "cache",
+                    "installedNative": 400,
+                    "cell": 36326,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 120,
+                    "triangles": 24,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:barrier",
+                    "kind": "barrier",
+                    "installedNative": 300,
+                    "cell": 36324,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 252,
+                    "flamePose": null
+                  }
+                ],
+                "active": 3,
+                "actualForagingHeads": 12,
+                "activeNativeCohorts": 4,
+                "localMoving": 9
+              }
+            ],
+            "layout": {
+              "w": 393,
+              "h": 700,
+              "scene": {
+                "x": 0,
+                "y": 0,
+                "w": 393,
+                "h": 700,
+                "bottom": 700
+              },
+              "canvas": {
+                "x": 0,
+                "y": 0,
+                "w": 393,
+                "h": 700,
+                "bottom": 700
+              },
+              "top": {
+                "x": 0,
+                "y": 0,
+                "w": 393,
+                "h": 42,
+                "bottom": 42
+              },
+              "dock": {
+                "x": 0,
+                "y": 651,
+                "w": 393,
+                "h": 49,
+                "bottom": 700
+              },
+              "menu": {
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "bottom": 0
+              },
+              "closed": true,
+              "receiptClosed": false,
+              "expanded": "false",
+              "usable": 0.87,
+              "overflow": false
+            }
+          }
+        ],
+        "files": [
+          {
+            "path": "jit/arbitraria-integration/PRESENT-GEOGRAPHY.json",
+            "sha": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db"
+          },
+          {
+            "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+            "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+          },
+          {
+            "path": "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+            "sha": "78bbc0842594164b00de30dde4a872a6eb6310cc"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/architecture/occupation.mjs",
+            "sha": "7226eeec314664321f7f1e0358438795cbd7e682"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+            "sha": "022c0a68ddb43360c969c56908c2549d72849fc2"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/architecture/route-blocker.mjs",
+            "sha": "4cf447943d46932ca5e99cb8cdd013401895e682"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/canonical-route-field-v1.mjs",
+            "sha": "ac8384846ecf2588423f775a6ce42723bcae908a"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/civic-ecological-pressure-v1.mjs",
+            "sha": "cbebe95f5429c1b014146678d217b0c738186abd"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/depot-ledger.mjs",
+            "sha": "1235f3b7fd0bd3b2c82e517648e950048fc90e44"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-camp-rhythm-v1.mjs",
+            "sha": "e09c9433a356c28032fd7e2731f1ea7dd3cd5f9f"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-care-v1.mjs",
+            "sha": "32aafd348bf517777e9cb4d5a2046b74e7b82875"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-intent-v1.mjs",
+            "sha": "7ac1753c63466ec28e5fb20e35c5a622e9beb141"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-local-search-v1.mjs",
+            "sha": "bea5ff704615e12c660b63cc39fe18d3f0645d9d"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-material-member-v1.mjs",
+            "sha": "ea623d495213b0048fb541963783c5cb902f12e0"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-plural-member-v1.mjs",
+            "sha": "494f59a6a52c566655428d0830ace56cdda7fa55"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-management-registry-v1.mjs",
+            "sha": "2b15892c26f097242e5169cd2cafcb0b9f42d7bc"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-paid-regional-material-founding-v1.mjs",
+            "sha": "c7b35e61603c59ca467379d906c660fa111ee0c9"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-portable-rack-v1.mjs",
+            "sha": "da9ee498d815dd6b8dcfe4723bc2df89fe034618"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-shared-place-v1.mjs",
+            "sha": "53f810318fc82b4c2c83eb130367d5f0dff052f4"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-storage-fabric-v1.mjs",
+            "sha": "d4230f104642ab233a8637354c3ed711bdb0a6a8"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-storage-material-v1.mjs",
+            "sha": "8fe473aaad085bdac79b94ea2a2112530b673931"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/regional-ecological-census-rack-v1.mjs",
+            "sha": "766c1508632d2317b5a53c9914529d713aaaa098"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+            "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+            "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+            "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/site-resupply-feasibility-v1.mjs",
+            "sha": "dca4607bf07e01d471755a603721d9ca1953d3cd"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/construction/components.mjs",
+            "sha": "f5e94eb518c4a7c7478ec966377383ff85b9dedb"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/construction/span.mjs",
+            "sha": "40d42cd776e2acb129b16c6600065af2ba2c85be"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/construction/terrain-fitted-support-v1.mjs",
+            "sha": "5c215a0d3cf58b176855e7e41d584fe1d7cdfaf3"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-rhythm-v1.mjs",
+            "sha": "756b782f51c1bc076f688d6ade140bbe880ede98"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/canonical-portal-intent-v1.mjs",
+            "sha": "b56a13a7f9f07161762f2de0b5a02817689f4128"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/community-custody-rhythm-v1.mjs",
+            "sha": "5de2135d97e177ef498a46b1873c37d2d6fa68b5"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/community-resources-checkpoint-v1.mjs",
+            "sha": "ad69b930400eac0a847093cf8a19819bc9de7720"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+            "sha": "271453dd8b835d52cdf00926d9e3770d65509f21"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+            "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+            "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+            "sha": "ed390ab1a72ddd52f30eb0ee311efb9204a535fd"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+            "sha": "d6befc39b21b2fbacd1f6ca8e902b4eb7e22e6c9"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+            "sha": "68db0b3b3c4fa3f55731357e5610e3d48449b293"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/geology.mjs",
+            "sha": "b920d8b1875712d6212bc3321e1a9d11a91bc5b4"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+            "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/habitat-search-canonical-v1.mjs",
+            "sha": "3913da78268545e868540bc0329418d5fbeb8440"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/habitat-search-v1.mjs",
+            "sha": "e79a5ca60a43f209c96d27240bc64b436e152a2f"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/hydrology-checkpoint-v1.mjs",
+            "sha": "8c0e16e111c4fbe1bfa7c6ee694c6989998475eb"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+            "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/landscape-checkpoint-v1.mjs",
+            "sha": "07c6f27ab2ca13ea62702d7b9b24e789d84a2446"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/landscape-site.mjs",
+            "sha": "809654db83b4ef5d9e0a4e9a4de9d8e4a928b075"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/landscape.mjs",
+            "sha": "d71ca1067122394b7d430f21ecee41ee8b2b368e"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+            "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+            "sha": "9771f1a2828a189e8d962e0953fb9cd9ce536905"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+            "sha": "8dc546051c5310cb0d5b740dc316c720934bce8b"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+            "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+            "sha": "cacbf28b677afe9837c24a6c2d0bd9da003c923b"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+            "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+            "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+            "sha": "db21435439e9a89183a1439f498400bfefb5c8af"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/trophic-civic-encounter-v1.mjs",
+            "sha": "4f443e3346d1f03132baff901eaca7d7fb7c6371"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+            "sha": "9eb658bf6e0fa513d4d83efbf5197313b593adbc"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+            "sha": "4d7d1c1f80fff79abe7490f0a488217068b3e2f7"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/wildlife-civic-encounter-v1.mjs",
+            "sha": "2fb5361be60af875626350e3e3717cad499137ff"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/wildlife-managed-care-v1.mjs",
+            "sha": "f75e6793dd82fd54f0020931dde52c79d001b190"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/wildlife-rhythm-v1.mjs",
+            "sha": "1e0c8b2c0dbbfc6376a27f3f798ccff06b8ed191"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/construction.mjs",
+            "sha": "b64f58cf5b43e07bf3d848a788c5cedcc4b78555"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/custody.mjs",
+            "sha": "60508726cf3ceee07c9799d3e3da9a0002a30565"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/mill.mjs",
+            "sha": "310840809625b3c7d3596fc42472e248583c6505"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+            "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+            "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+            "sha": "d771f173bf5f119a379c5688189b0c2ff1773103"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+            "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+            "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/substrate/world.mjs",
+            "sha": "30ade8ebc40b51eaa43a9d376879f290eb7b8676"
+          },
+          {
+            "path": "jit/arbitraria-integration/carcass-projection-v1.mjs",
+            "sha": "462fa30265b71451b88fd3db2cc4532bbfd51c10"
+          },
+          {
+            "path": "jit/arbitraria-integration/construction-intent-v6.mjs",
+            "sha": "a5c8507bbe9c1c4b7f8d7073cf816bfeef309747"
+          },
+          {
+            "path": "jit/arbitraria-integration/crop-projection-v5.mjs",
+            "sha": "9c821ee07d822eb7201eeade36fca8d2c0a7b45d"
+          },
+          {
+            "path": "jit/arbitraria-integration/cultivation-field-v1.mjs",
+            "sha": "569ee1b6f4d16f2c31e6e090d8959e8815ad9e0d"
+          },
+          {
+            "path": "jit/arbitraria-integration/cultivation-work-v1.mjs",
+            "sha": "6b5d825d9bc198b39393d1c249c3cdffd3d451e8"
+          },
+          {
+            "path": "jit/arbitraria-integration/farm-tools-v1.mjs",
+            "sha": "8753bd97c994ce1d9017eb189c1ac7b8c553f11b"
+          },
+          {
+            "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+            "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+          },
+          {
+            "path": "jit/arbitraria-integration/generic-project-v6.mjs",
+            "sha": "8a615d230785aecbe5f76b85814deb76701d7e44"
+          },
+          {
+            "path": "jit/arbitraria-integration/kernel/earthwork-v6.mjs",
+            "sha": "83449b49a382ef20b086546454daeea747fbf0dc"
+          },
+          {
+            "path": "jit/arbitraria-integration/kernel/identity.mjs",
+            "sha": "430dce5ae1e7bf6ce213064ab1b8ba1a4b57e99e"
+          },
+          {
+            "path": "jit/arbitraria-integration/kernel/support.mjs",
+            "sha": "112d8a8b2973e59d0f23436c158de62769175542"
+          },
+          {
+            "path": "jit/arbitraria-integration/kernel/survey.mjs",
+            "sha": "2264cbff79f6aefdd972ccdab549319af25e2270"
+          },
+          {
+            "path": "jit/arbitraria-integration/l01-anchor.json",
+            "sha": "f09f37c06c1295befe19464d6a663805f5c59a5a"
+          },
+          {
+            "path": "jit/arbitraria-integration/living-camp-rhythm.html",
+            "sha": "1f6fcc2ae543dde2db6a6e875f42b819d1b49a28"
+          },
+          {
+            "path": "jit/arbitraria-integration/local-sun-refinement-v1.mjs",
+            "sha": "a249d759f5318f0064a1e911f1fc489101e65af8"
+          },
+          {
+            "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+            "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+          },
+          {
+            "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+            "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+          },
+          {
+            "path": "jit/arbitraria-integration/meso-world-projection-rhythm-v1.mjs",
+            "sha": "b23811b88785925d1cd5615646fb8083116a2926"
+          },
+          {
+            "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+            "sha": "dd179f1bfdd298e30906690f0490ddddd16461be"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+            "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-entry-v1.mjs",
+            "sha": "338ce74cc7a5d245c93baa0ce1110d4a3da3965d"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-loader-v1.mjs",
+            "sha": "95abbddc8b1851f7bb0bc6349d338d0f01413edb"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-main-v1.mjs",
+            "sha": "a57a834bf4f5d9835ed9d9e842131012c31c5bd8"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-owner-v1.mjs",
+            "sha": "1502a7db02c5e6311ce7f84f814e33cc62aaffff"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-worker-v1.mjs",
+            "sha": "054f1f35a943b1959bdd602a5d717d125cc52069"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-community-projection-rhythm-v1.mjs",
+            "sha": "9b65b422b4744b3498f64c57070644a893327218"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-community-sampling-rhythm-v1.mjs",
+            "sha": "0925f5a1e08fdbe4c7748e226f59316cf426a911"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-geography-registry-v1.mjs",
+            "sha": "2718385b053a0b5c5fb51b80162dedd6b21a743a"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-plant-sampling-rhythm-v1.mjs",
+            "sha": "be914af216d41a51806d1a0d2bd9dd0d36a2b2be"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+            "sha": "489ffb5365daf498ce93dfcf0d3360c374e2cc68"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+            "sha": "20ecc588df458fd3558b113edba58d5b226d54c8"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+            "sha": "b368b47eab97d18da739a5dcf31f48af8b1d5535"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+            "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+            "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-world-owner-v3.mjs",
+            "sha": "57fe8891f4f4e4e60c0199c4bc4dd5c07c23b5ae"
+          },
+          {
+            "path": "jit/arbitraria-integration/regional-address-audit-v1.mjs",
+            "sha": "f0c82fda86d09e478f8599393d86d5862bbbddff"
+          },
+          {
+            "path": "jit/arbitraria-integration/regional-habitat-seam-v1.mjs",
+            "sha": "df5b3497ba71d83d4e810cbe22372ef3af57a280"
+          },
+          {
+            "path": "jit/arbitraria-integration/settlement-camera.mjs",
+            "sha": "e802246d0ddefd77ddc1a45dd795ded579f8a20e"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-animal-pose-rhythm-v1.mjs",
+            "sha": "2bddd6c786506a686ae78850376ff76152846390"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-animal-projection-rhythm-v1.mjs",
+            "sha": "586444b54322b9ff4bfa2e84a8e33358343a0499"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-civic-motion-local-search-v1.mjs",
+            "sha": "dfa9b7e470116f21084d80a16c838fd77cbcf709"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-civic-projection-rhythm-v1.mjs",
+            "sha": "48f7bb44eb2b645d9f874d5295a6aba99422c008"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-rhythm-motion-v1.mjs",
+            "sha": "56074d50fee3b2ce4f44e853316901857ac484b9"
+          },
+          {
+            "path": "jit/arbitraria-integration/soil-work-v1.mjs",
+            "sha": "01e8cf994b379fa1b0ad22e800aa0741a23f8ab7"
+          },
+          {
+            "path": "jit/arbitraria-integration/solar-volume-viewport-v1.mjs",
+            "sha": "85cd508d69b2cfe418f865bf732e5d5c662a02ce"
+          },
+          {
+            "path": "jit/arbitraria-integration/temporal-actor-camp-v1.mjs",
+            "sha": "ccfbfd73eede0b8e950931c16a2e45743d9dd633"
+          },
+          {
+            "path": "jit/arbitraria-integration/temporal-data.mjs",
+            "sha": "9079650df664acdb8d7f3c94663d6b324ef2afb3"
+          },
+          {
+            "path": "jit/arbitraria-integration/temporal-host-v61-camp-rhythm.mjs",
+            "sha": "15782f2992a39212f150519589ff8ae7eac8fe55"
+          },
+          {
+            "path": "jit/arbitraria-integration/terrain-lod-v1.mjs",
+            "sha": "51e565d2447614a5563c8f19cc4b3e20298064f0"
+          },
+          {
+            "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+            "sha": "611104197dbc7eaf024067689540af5763138f7a"
+          },
+          {
+            "path": "jit/arbitraria-integration/trophic-placement-v1.mjs",
+            "sha": "3d87233cf34db37dac07c9eb058a49fe24b1ea36"
+          },
+          {
+            "path": "jit/arbitraria-integration/viewport-receiver-v1.mjs",
+            "sha": "ec682a3fdd2d24aca3896e605f8480702dc82e50"
+          },
+          {
+            "path": "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+            "sha": "8cd96b0e04ac293448a247b9397d37d079a9d223"
+          },
+          {
+            "path": "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+            "sha": "d52ea124c03f6d188a36d98ecb9c3f9e3692e03d"
+          },
+          {
+            "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+            "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+          },
+          {
+            "path": "jit/arbitraria-integration/world-first-hud-v1.css",
+            "sha": "c2149f92bb3145223d2c89d59cf14267740409dc"
+          },
+          {
+            "path": "jit/arbitraria-integration/world-first-hud-v1.mjs",
+            "sha": "50459c54836c5139a2c174fa0a0d3b130a9cf5e0"
+          },
+          {
+            "path": "jit/arbitraria-land/strand-dirty.mjs",
+            "sha": "737128af6e0a6d0b7fa03587d52f3d588dacfb57"
+          },
+          {
+            "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+            "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/host-actor.mjs",
+            "sha": "88eec1ab2a382d3727471748f8835732577f36cc"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+            "sha": "9458f2d5ec167463069e93ec9b17dc29bdf5c927"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+            "sha": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-ambient.mjs",
+            "sha": "04d0b7a6102cf0c7f176099f0e8d1a11f55eb3e2"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-cohort.mjs",
+            "sha": "cc3c056ec5beef340d97202ec6b5c888ac94ba61"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-emitters.mjs",
+            "sha": "39ada4f33729560b61fb4277f941b354b3e6fe9f"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+            "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+            "sha": "d7449708affe73c45a0610d0c8053a7b317b1eef"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+            "sha": "ae75b2e97d22005c32c3470dfe356069c9074e8d"
+          },
+          {
+            "path": "jit/arbitraria-visual/stratum-pack.mjs",
+            "sha": "dfddb76da34ef9e684487804cfeee99d2b3b5871"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-ambient.mjs",
+            "sha": "00fc89721fe7145ac7a145543f23ea0b12c603c2"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-atmosphere.mjs",
+            "sha": "0606806e76d3455fec982897a2079a7eaa72f36c"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-cohort.mjs",
+            "sha": "c29690903aa1239079d72d46fe4da21ff4d2e5c8"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-contact.mjs",
+            "sha": "770d50ba247334b229f2aa5f12b0b8739a500a14"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-emitters.mjs",
+            "sha": "12f06616fc8599d3136cbf065a0e313087a88b34"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-ink.mjs",
+            "sha": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-lighting.mjs",
+            "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-materials.mjs",
+            "sha": "cc6e432738146b359d405e4536b07a7de02b5ecf"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-profile.mjs",
+            "sha": "11bf620bfc88c0896b6393244c67f7f313517853"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-roles.mjs",
+            "sha": "37da71120548d2e43f70037054bc752633735d1f"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-shadow-topology.mjs",
+            "sha": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-spatial.mjs",
+            "sha": "3bd8722e13ed7e105636f12453dacb39149015af"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-vegetation.mjs",
+            "sha": "c1b72c4767f3db245803445053784bba1cee87ef"
+          },
+          {
+            "path": "jit/arbitraria/component-grammar.mjs",
+            "sha": "b6e1f26ac850576f6514db01b6e7d15468baf128"
+          },
+          {
+            "path": "jit/arbitraria/component-operators.mjs",
+            "sha": "ab9a7210fdda1a53c31ca49513225afb43f03ea1"
+          },
+          {
+            "path": "jit/arbitraria/family-grammar.mjs",
+            "sha": "64b97d88a951249363d50f19d208dcb3cbbef76d"
+          }
+        ]
+      }
+    },
+    {
+      "id": 164706717706,
+      "bytes": {
+        "commit": "0a75279ce62b54d0dbd67ebf802481855c636bde",
+        "files": 157,
+        "attempt": 1
+      },
+      "browser": {
+        "experiment": "camp-favorable",
+        "live": true,
+        "results": [
+          {
+            "experiment": "camp-favorable",
+            "bootMs": 9983,
+            "observations": [
+              {
+                "label": "opening",
+                "at": 0,
+                "globalSHA": "7c73b1c528242b82e76187c2aca6b6eeb1704d922f79ce3878776aa5e0cea35c",
+                "objects": [],
+                "active": 0,
+                "actualForagingHeads": 0,
+                "activeNativeCohorts": 0,
+                "localMoving": 0
+              },
+              {
+                "label": "dawn-local",
+                "at": 18500,
+                "globalSHA": "7c73b1c528242b82e76187c2aca6b6eeb1704d922f79ce3878776aa5e0cea35c",
+                "objects": [],
+                "active": 0,
+                "actualForagingHeads": 0,
+                "activeNativeCohorts": 0,
+                "localMoving": 12
+              },
+              {
+                "label": "morning-concurrent",
+                "at": 24000,
+                "globalSHA": "5559bc281a0f49017dda28c87388444ddafa51b977ae25cddfbc4e99c4b6184e",
+                "objects": [],
+                "active": 5,
+                "actualForagingHeads": 9,
+                "activeNativeCohorts": 5,
+                "localMoving": 7
+              },
+              {
+                "label": "midday",
+                "at": 36000,
+                "globalSHA": "babc12f5f6e02939fa5c305b3937314c4019f942dbdc0d35ca719d8c5405a4f7",
+                "objects": [
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:tentA",
+                    "kind": "tent",
+                    "installedNative": 1000,
+                    "cell": 36071,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 88,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:tentB",
+                    "kind": "tent",
+                    "installedNative": 1000,
+                    "cell": 36073,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 88,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:leanTo",
+                    "kind": "leanTo",
+                    "installedNative": 700,
+                    "cell": 36577,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 86,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:hearth",
+                    "kind": "hearth",
+                    "installedNative": 400,
+                    "cell": 36325,
+                    "lit": true,
+                    "fuelNative": 800,
+                    "foodNative": 0,
+                    "triangles": 444,
+                    "flamePose": [
+                      [
+                        0.7858297791195874,
+                        0.02819583758959598
+                      ],
+                      [
+                        1.0893025389623563,
+                        0.14776260291556217
+                      ],
+                      [
+                        0.9202352613056454,
+                        0.13147711256311712
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:cache",
+                    "kind": "cache",
+                    "installedNative": 400,
+                    "cell": 36326,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 24,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:barrier",
+                    "kind": "barrier",
+                    "installedNative": 300,
+                    "cell": 36324,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 252,
+                    "flamePose": null
+                  }
+                ],
+                "active": 3,
+                "actualForagingHeads": 8,
+                "activeNativeCohorts": 3,
+                "localMoving": 9
+              },
+              {
+                "label": "afternoon",
+                "at": 48000,
+                "globalSHA": "d0229e0a56b9a9597c016b3084b827bde1c4c9f69250fc21f55d37eda5058c9e",
+                "objects": [
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:tentA",
+                    "kind": "tent",
+                    "installedNative": 1000,
+                    "cell": 36071,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 88,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:tentB",
+                    "kind": "tent",
+                    "installedNative": 1000,
+                    "cell": 36073,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 88,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:leanTo",
+                    "kind": "leanTo",
+                    "installedNative": 700,
+                    "cell": 36577,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 86,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:hearth",
+                    "kind": "hearth",
+                    "installedNative": 400,
+                    "cell": 36325,
+                    "lit": true,
+                    "fuelNative": 600,
+                    "foodNative": 0,
+                    "triangles": 444,
+                    "flamePose": [
+                      [
+                        1.0995184761053824,
+                        -0.1534374574410438
+                      ],
+                      [
+                        0.8661427998608295,
+                        -0.12106632844968113
+                      ],
+                      [
+                        0.6640523717831983,
+                        0.02261262459233923
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:cache",
+                    "kind": "cache",
+                    "installedNative": 400,
+                    "cell": 36326,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 120,
+                    "triangles": 24,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:barrier",
+                    "kind": "barrier",
+                    "installedNative": 300,
+                    "cell": 36324,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 252,
+                    "flamePose": null
+                  }
+                ],
+                "active": 3,
+                "actualForagingHeads": 0,
+                "activeNativeCohorts": 0,
+                "localMoving": 9
+              },
+              {
+                "label": "continuous-midnight-traversal",
+                "diagnostics": {
+                  "frames": 52,
+                  "commits": 5,
+                  "bufferStarvationFrames": 0,
+                  "boundaryCrossings": 1,
+                  "boundaryHeldFrames": 0,
+                  "maxRAFGapMs": 329.8000000000029,
+                  "maxBoundaryGapMs": 329.8000000000029,
+                  "maxCommitMs": 18.10000000000582,
+                  "preparedBatches": 6,
+                  "frameSamples": [
+                    {
+                      "gap": 28.1,
+                      "at": 69039,
+                      "paint": false
+                    },
+                    {
+                      "gap": 15.5,
+                      "at": 69054,
+                      "paint": false
+                    },
+                    {
+                      "gap": 21.7,
+                      "at": 69075,
+                      "paint": false
+                    },
+                    {
+                      "gap": 36.5,
+                      "at": 69110,
+                      "paint": false
+                    },
+                    {
+                      "gap": 33.6,
+                      "at": 69142,
+                      "paint": false
+                    },
+                    {
+                      "gap": 28.3,
+                      "at": 69169,
+                      "paint": false
+                    },
+                    {
+                      "gap": 21,
+                      "at": 69189,
+                      "paint": false
+                    },
+                    {
+                      "gap": 17.2,
+                      "at": 69206,
+                      "paint": false
+                    },
+                    {
+                      "gap": 20.6,
+                      "at": 69226,
+                      "paint": false
+                    },
+                    {
+                      "gap": 15.9,
+                      "at": 69241,
+                      "paint": false
+                    },
+                    {
+                      "gap": 21.6,
+                      "at": 69262,
+                      "paint": false
+                    },
+                    {
+                      "gap": 58.7,
+                      "at": 69318,
+                      "paint": false
+                    },
+                    {
+                      "gap": 46,
+                      "at": 69362,
+                      "paint": false
+                    },
+                    {
+                      "gap": 54.2,
+                      "at": 69414,
+                      "paint": false
+                    },
+                    {
+                      "gap": 42.7,
+                      "at": 69455,
+                      "paint": false
+                    },
+                    {
+                      "gap": 42.9,
+                      "at": 69496,
+                      "paint": false
+                    },
+                    {
+                      "gap": 71.3,
+                      "at": 69565,
+                      "paint": false
+                    },
+                    {
+                      "gap": 163.9,
+                      "at": 69722,
+                      "paint": false
+                    },
+                    {
+                      "gap": 17.4,
+                      "at": 69739,
+                      "paint": false
+                    },
+                    {
+                      "gap": 141.9,
+                      "at": 69875,
+                      "paint": false
+                    },
+                    {
+                      "gap": 181.7,
+                      "at": 70050,
+                      "paint": false
+                    },
+                    {
+                      "gap": 166,
+                      "at": 70209,
+                      "paint": false
+                    },
+                    {
+                      "gap": 167.8,
+                      "at": 70370,
+                      "paint": false
+                    },
+                    {
+                      "gap": 169.3,
+                      "at": 70533,
+                      "paint": false
+                    },
+                    {
+                      "gap": 329.8,
+                      "at": 70849,
+                      "paint": false
+                    },
+                    {
+                      "gap": 163.1,
+                      "at": 71006,
+                      "paint": false
+                    },
+                    {
+                      "gap": 167.9,
+                      "at": 71167,
+                      "paint": false
+                    },
+                    {
+                      "gap": 162.5,
+                      "at": 71323,
+                      "paint": false
+                    },
+                    {
+                      "gap": 165.6,
+                      "at": 71482,
+                      "paint": false
+                    },
+                    {
+                      "gap": 187.9,
+                      "at": 71662,
+                      "paint": false
+                    },
+                    {
+                      "gap": 156.2,
+                      "at": 71812,
+                      "paint": false
+                    },
+                    {
+                      "gap": 324.4,
+                      "at": 72124,
+                      "paint": false
+                    },
+                    {
+                      "gap": 183.5,
+                      "at": 72300,
+                      "paint": true
+                    },
+                    {
+                      "gap": 155.4,
+                      "at": 72449,
+                      "paint": true
+                    },
+                    {
+                      "gap": 174.6,
+                      "at": 72617,
+                      "paint": true
+                    },
+                    {
+                      "gap": 176.9,
+                      "at": 72786,
+                      "paint": true
+                    },
+                    {
+                      "gap": 155.2,
+                      "at": 72935,
+                      "paint": true
+                    },
+                    {
+                      "gap": 176.6,
+                      "at": 73105,
+                      "paint": true
+                    },
+                    {
+                      "gap": 158.5,
+                      "at": 73257,
+                      "paint": true
+                    },
+                    {
+                      "gap": 168.4,
+                      "at": 73419,
+                      "paint": true
+                    },
+                    {
+                      "gap": 173.3,
+                      "at": 73585,
+                      "paint": true
+                    },
+                    {
+                      "gap": 128.2,
+                      "at": 73708,
+                      "paint": true
+                    },
+                    {
+                      "gap": 92.8,
+                      "at": 73797,
+                      "paint": true
+                    },
+                    {
+                      "gap": 259.2,
+                      "at": 74046,
+                      "paint": true
+                    },
+                    {
+                      "gap": 30.3,
+                      "at": 74075,
+                      "paint": true
+                    },
+                    {
+                      "gap": 303.8,
+                      "at": 74367,
+                      "paint": true
+                    },
+                    {
+                      "gap": 38.8,
+                      "at": 74404,
+                      "paint": true
+                    },
+                    {
+                      "gap": 169.5,
+                      "at": 74567,
+                      "paint": true
+                    },
+                    {
+                      "gap": 160.9,
+                      "at": 74721,
+                      "paint": true
+                    },
+                    {
+                      "gap": 180.6,
+                      "at": 74895,
+                      "paint": true
+                    },
+                    {
+                      "gap": 167.1,
+                      "at": 75055,
+                      "paint": true
+                    }
+                  ],
+                  "initialAt": 0,
+                  "covered": 90999,
+                  "queued": 0,
+                  "paint": {
+                    "queued": 4,
+                    "applied": 3,
+                    "coalesced": 0,
+                    "yields": 55,
+                    "maxSliceMs": 13.60000000000582,
+                    "lastAppliedAt": 57721,
+                    "running": true,
+                    "pending": false,
+                    "error": null,
+                    "paintedFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+                    "nativeFrameSHA": "d008c702cecfda2a93450eaffacacb4281126b2417d49462134df98ee543abfb"
+                  }
+                }
+              },
+              {
+                "label": "day-two-midday",
+                "at": 108000,
+                "globalSHA": "31945e56574cc505e4986cea267ce0aa18f92781561128892f8c48e737705fe0",
+                "objects": [
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:tentA",
+                    "kind": "tent",
+                    "installedNative": 1000,
+                    "cell": 36071,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 88,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:tentB",
+                    "kind": "tent",
+                    "installedNative": 1000,
+                    "cell": 36073,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 88,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:leanTo",
+                    "kind": "leanTo",
+                    "installedNative": 700,
+                    "cell": 36577,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 86,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:hearth",
+                    "kind": "hearth",
+                    "installedNative": 400,
+                    "cell": 36325,
+                    "lit": true,
+                    "fuelNative": 1250,
+                    "foodNative": 0,
+                    "triangles": 444,
+                    "flamePose": [
+                      [
+                        0.666506229178756,
+                        0.08108503790629894
+                      ],
+                      [
+                        0.9601723663343259,
+                        0.15987614783385629
+                      ],
+                      [
+                        1.0728342348276294,
+                        0.09167786474959735
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:cache",
+                    "kind": "cache",
+                    "installedNative": 400,
+                    "cell": 36326,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 120,
+                    "triangles": 24,
+                    "flamePose": null
+                  },
+                  {
+                    "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:barrier",
+                    "kind": "barrier",
+                    "installedNative": 300,
+                    "cell": 36324,
+                    "lit": false,
+                    "fuelNative": 0,
+                    "foodNative": 0,
+                    "triangles": 252,
+                    "flamePose": null
+                  }
+                ],
+                "active": 3,
+                "actualForagingHeads": 12,
+                "activeNativeCohorts": 4,
+                "localMoving": 9
+              }
+            ],
+            "layout": {
+              "w": 393,
+              "h": 700,
+              "scene": {
+                "x": 0,
+                "y": 0,
+                "w": 393,
+                "h": 700,
+                "bottom": 700
+              },
+              "canvas": {
+                "x": 0,
+                "y": 0,
+                "w": 393,
+                "h": 700,
+                "bottom": 700
+              },
+              "top": {
+                "x": 0,
+                "y": 0,
+                "w": 393,
+                "h": 42,
+                "bottom": 42
+              },
+              "dock": {
+                "x": 0,
+                "y": 651,
+                "w": 393,
+                "h": 49,
+                "bottom": 700
+              },
+              "menu": {
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0,
+                "bottom": 0
+              },
+              "closed": true,
+              "receiptClosed": false,
+              "expanded": "false",
+              "usable": 0.87,
+              "overflow": false
+            }
+          }
+        ],
+        "files": [
+          {
+            "path": "jit/arbitraria-integration/PRESENT-GEOGRAPHY.json",
+            "sha": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db"
+          },
+          {
+            "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+            "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+          },
+          {
+            "path": "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+            "sha": "78bbc0842594164b00de30dde4a872a6eb6310cc"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/architecture/occupation.mjs",
+            "sha": "7226eeec314664321f7f1e0358438795cbd7e682"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+            "sha": "022c0a68ddb43360c969c56908c2549d72849fc2"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/architecture/route-blocker.mjs",
+            "sha": "4cf447943d46932ca5e99cb8cdd013401895e682"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/canonical-route-field-v1.mjs",
+            "sha": "ac8384846ecf2588423f775a6ce42723bcae908a"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/civic-ecological-pressure-v1.mjs",
+            "sha": "cbebe95f5429c1b014146678d217b0c738186abd"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/depot-ledger.mjs",
+            "sha": "1235f3b7fd0bd3b2c82e517648e950048fc90e44"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-camp-rhythm-v1.mjs",
+            "sha": "e09c9433a356c28032fd7e2731f1ea7dd3cd5f9f"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-care-v1.mjs",
+            "sha": "32aafd348bf517777e9cb4d5a2046b74e7b82875"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-intent-v1.mjs",
+            "sha": "7ac1753c63466ec28e5fb20e35c5a622e9beb141"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-local-search-v1.mjs",
+            "sha": "bea5ff704615e12c660b63cc39fe18d3f0645d9d"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-material-member-v1.mjs",
+            "sha": "ea623d495213b0048fb541963783c5cb902f12e0"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-civic-plural-member-v1.mjs",
+            "sha": "494f59a6a52c566655428d0830ace56cdda7fa55"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-management-registry-v1.mjs",
+            "sha": "2b15892c26f097242e5169cd2cafcb0b9f42d7bc"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-paid-regional-material-founding-v1.mjs",
+            "sha": "c7b35e61603c59ca467379d906c660fa111ee0c9"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-portable-rack-v1.mjs",
+            "sha": "da9ee498d815dd6b8dcfe4723bc2df89fe034618"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-shared-place-v1.mjs",
+            "sha": "53f810318fc82b4c2c83eb130367d5f0dff052f4"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-storage-fabric-v1.mjs",
+            "sha": "d4230f104642ab233a8637354c3ed711bdb0a6a8"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/native-storage-material-v1.mjs",
+            "sha": "8fe473aaad085bdac79b94ea2a2112530b673931"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/regional-ecological-census-rack-v1.mjs",
+            "sha": "766c1508632d2317b5a53c9914529d713aaaa098"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+            "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+            "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+            "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/civilization/site-resupply-feasibility-v1.mjs",
+            "sha": "dca4607bf07e01d471755a603721d9ca1953d3cd"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/construction/components.mjs",
+            "sha": "f5e94eb518c4a7c7478ec966377383ff85b9dedb"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/construction/span.mjs",
+            "sha": "40d42cd776e2acb129b16c6600065af2ba2c85be"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/construction/terrain-fitted-support-v1.mjs",
+            "sha": "5c215a0d3cf58b176855e7e41d584fe1d7cdfaf3"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-rhythm-v1.mjs",
+            "sha": "756b782f51c1bc076f688d6ade140bbe880ede98"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/canonical-portal-intent-v1.mjs",
+            "sha": "b56a13a7f9f07161762f2de0b5a02817689f4128"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/community-custody-rhythm-v1.mjs",
+            "sha": "5de2135d97e177ef498a46b1873c37d2d6fa68b5"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/community-resources-checkpoint-v1.mjs",
+            "sha": "ad69b930400eac0a847093cf8a19819bc9de7720"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+            "sha": "271453dd8b835d52cdf00926d9e3770d65509f21"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+            "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+            "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+            "sha": "ed390ab1a72ddd52f30eb0ee311efb9204a535fd"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+            "sha": "d6befc39b21b2fbacd1f6ca8e902b4eb7e22e6c9"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+            "sha": "68db0b3b3c4fa3f55731357e5610e3d48449b293"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/geology.mjs",
+            "sha": "b920d8b1875712d6212bc3321e1a9d11a91bc5b4"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+            "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/habitat-search-canonical-v1.mjs",
+            "sha": "3913da78268545e868540bc0329418d5fbeb8440"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/habitat-search-v1.mjs",
+            "sha": "e79a5ca60a43f209c96d27240bc64b436e152a2f"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/hydrology-checkpoint-v1.mjs",
+            "sha": "8c0e16e111c4fbe1bfa7c6ee694c6989998475eb"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+            "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/landscape-checkpoint-v1.mjs",
+            "sha": "07c6f27ab2ca13ea62702d7b9b24e789d84a2446"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/landscape-site.mjs",
+            "sha": "809654db83b4ef5d9e0a4e9a4de9d8e4a928b075"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/landscape.mjs",
+            "sha": "d71ca1067122394b7d430f21ecee41ee8b2b368e"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+            "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+            "sha": "9771f1a2828a189e8d962e0953fb9cd9ce536905"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+            "sha": "8dc546051c5310cb0d5b740dc316c720934bce8b"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+            "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+            "sha": "cacbf28b677afe9837c24a6c2d0bd9da003c923b"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+            "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+            "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+            "sha": "db21435439e9a89183a1439f498400bfefb5c8af"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/trophic-civic-encounter-v1.mjs",
+            "sha": "4f443e3346d1f03132baff901eaca7d7fb7c6371"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+            "sha": "9eb658bf6e0fa513d4d83efbf5197313b593adbc"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+            "sha": "4d7d1c1f80fff79abe7490f0a488217068b3e2f7"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/wildlife-civic-encounter-v1.mjs",
+            "sha": "2fb5361be60af875626350e3e3717cad499137ff"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/wildlife-managed-care-v1.mjs",
+            "sha": "f75e6793dd82fd54f0020931dde52c79d001b190"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/environment/wildlife-rhythm-v1.mjs",
+            "sha": "1e0c8b2c0dbbfc6376a27f3f798ccff06b8ed191"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/construction.mjs",
+            "sha": "b64f58cf5b43e07bf3d848a788c5cedcc4b78555"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/custody.mjs",
+            "sha": "60508726cf3ceee07c9799d3e3da9a0002a30565"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/mill.mjs",
+            "sha": "310840809625b3c7d3596fc42472e248583c6505"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+            "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+            "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+            "sha": "d771f173bf5f119a379c5688189b0c2ff1773103"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+            "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+            "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+          },
+          {
+            "path": "jit/arbitraria-integration/capsule/substrate/world.mjs",
+            "sha": "30ade8ebc40b51eaa43a9d376879f290eb7b8676"
+          },
+          {
+            "path": "jit/arbitraria-integration/carcass-projection-v1.mjs",
+            "sha": "462fa30265b71451b88fd3db2cc4532bbfd51c10"
+          },
+          {
+            "path": "jit/arbitraria-integration/construction-intent-v6.mjs",
+            "sha": "a5c8507bbe9c1c4b7f8d7073cf816bfeef309747"
+          },
+          {
+            "path": "jit/arbitraria-integration/crop-projection-v5.mjs",
+            "sha": "9c821ee07d822eb7201eeade36fca8d2c0a7b45d"
+          },
+          {
+            "path": "jit/arbitraria-integration/cultivation-field-v1.mjs",
+            "sha": "569ee1b6f4d16f2c31e6e090d8959e8815ad9e0d"
+          },
+          {
+            "path": "jit/arbitraria-integration/cultivation-work-v1.mjs",
+            "sha": "6b5d825d9bc198b39393d1c249c3cdffd3d451e8"
+          },
+          {
+            "path": "jit/arbitraria-integration/farm-tools-v1.mjs",
+            "sha": "8753bd97c994ce1d9017eb189c1ac7b8c553f11b"
+          },
+          {
+            "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+            "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+          },
+          {
+            "path": "jit/arbitraria-integration/generic-project-v6.mjs",
+            "sha": "8a615d230785aecbe5f76b85814deb76701d7e44"
+          },
+          {
+            "path": "jit/arbitraria-integration/kernel/earthwork-v6.mjs",
+            "sha": "83449b49a382ef20b086546454daeea747fbf0dc"
+          },
+          {
+            "path": "jit/arbitraria-integration/kernel/identity.mjs",
+            "sha": "430dce5ae1e7bf6ce213064ab1b8ba1a4b57e99e"
+          },
+          {
+            "path": "jit/arbitraria-integration/kernel/support.mjs",
+            "sha": "112d8a8b2973e59d0f23436c158de62769175542"
+          },
+          {
+            "path": "jit/arbitraria-integration/kernel/survey.mjs",
+            "sha": "2264cbff79f6aefdd972ccdab549319af25e2270"
+          },
+          {
+            "path": "jit/arbitraria-integration/l01-anchor.json",
+            "sha": "f09f37c06c1295befe19464d6a663805f5c59a5a"
+          },
+          {
+            "path": "jit/arbitraria-integration/living-camp-rhythm.html",
+            "sha": "1f6fcc2ae543dde2db6a6e875f42b819d1b49a28"
+          },
+          {
+            "path": "jit/arbitraria-integration/local-sun-refinement-v1.mjs",
+            "sha": "a249d759f5318f0064a1e911f1fc489101e65af8"
+          },
+          {
+            "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+            "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+          },
+          {
+            "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+            "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+          },
+          {
+            "path": "jit/arbitraria-integration/meso-world-projection-rhythm-v1.mjs",
+            "sha": "b23811b88785925d1cd5615646fb8083116a2926"
+          },
+          {
+            "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+            "sha": "dd179f1bfdd298e30906690f0490ddddd16461be"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+            "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-entry-v1.mjs",
+            "sha": "338ce74cc7a5d245c93baa0ce1110d4a3da3965d"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-loader-v1.mjs",
+            "sha": "95abbddc8b1851f7bb0bc6349d338d0f01413edb"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-main-v1.mjs",
+            "sha": "a57a834bf4f5d9835ed9d9e842131012c31c5bd8"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-owner-v1.mjs",
+            "sha": "1502a7db02c5e6311ce7f84f814e33cc62aaffff"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-canonical-camp-rhythm-worker-v1.mjs",
+            "sha": "054f1f35a943b1959bdd602a5d717d125cc52069"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-community-projection-rhythm-v1.mjs",
+            "sha": "9b65b422b4744b3498f64c57070644a893327218"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-community-sampling-rhythm-v1.mjs",
+            "sha": "0925f5a1e08fdbe4c7748e226f59316cf426a911"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-geography-registry-v1.mjs",
+            "sha": "2718385b053a0b5c5fb51b80162dedd6b21a743a"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-plant-sampling-rhythm-v1.mjs",
+            "sha": "be914af216d41a51806d1a0d2bd9dd0d36a2b2be"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+            "sha": "489ffb5365daf498ce93dfcf0d3360c374e2cc68"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+            "sha": "20ecc588df458fd3558b113edba58d5b226d54c8"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+            "sha": "b368b47eab97d18da739a5dcf31f48af8b1d5535"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+            "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+            "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+          },
+          {
+            "path": "jit/arbitraria-integration/present-world-owner-v3.mjs",
+            "sha": "57fe8891f4f4e4e60c0199c4bc4dd5c07c23b5ae"
+          },
+          {
+            "path": "jit/arbitraria-integration/regional-address-audit-v1.mjs",
+            "sha": "f0c82fda86d09e478f8599393d86d5862bbbddff"
+          },
+          {
+            "path": "jit/arbitraria-integration/regional-habitat-seam-v1.mjs",
+            "sha": "df5b3497ba71d83d4e810cbe22372ef3af57a280"
+          },
+          {
+            "path": "jit/arbitraria-integration/settlement-camera.mjs",
+            "sha": "e802246d0ddefd77ddc1a45dd795ded579f8a20e"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-animal-pose-rhythm-v1.mjs",
+            "sha": "2bddd6c786506a686ae78850376ff76152846390"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-animal-projection-rhythm-v1.mjs",
+            "sha": "586444b54322b9ff4bfa2e84a8e33358343a0499"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-civic-motion-local-search-v1.mjs",
+            "sha": "dfa9b7e470116f21084d80a16c838fd77cbcf709"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-civic-projection-rhythm-v1.mjs",
+            "sha": "48f7bb44eb2b645d9f874d5295a6aba99422c008"
+          },
+          {
+            "path": "jit/arbitraria-integration/situated-rhythm-motion-v1.mjs",
+            "sha": "56074d50fee3b2ce4f44e853316901857ac484b9"
+          },
+          {
+            "path": "jit/arbitraria-integration/soil-work-v1.mjs",
+            "sha": "01e8cf994b379fa1b0ad22e800aa0741a23f8ab7"
+          },
+          {
+            "path": "jit/arbitraria-integration/solar-volume-viewport-v1.mjs",
+            "sha": "85cd508d69b2cfe418f865bf732e5d5c662a02ce"
+          },
+          {
+            "path": "jit/arbitraria-integration/temporal-actor-camp-v1.mjs",
+            "sha": "ccfbfd73eede0b8e950931c16a2e45743d9dd633"
+          },
+          {
+            "path": "jit/arbitraria-integration/temporal-data.mjs",
+            "sha": "9079650df664acdb8d7f3c94663d6b324ef2afb3"
+          },
+          {
+            "path": "jit/arbitraria-integration/temporal-host-v61-camp-rhythm.mjs",
+            "sha": "15782f2992a39212f150519589ff8ae7eac8fe55"
+          },
+          {
+            "path": "jit/arbitraria-integration/terrain-lod-v1.mjs",
+            "sha": "51e565d2447614a5563c8f19cc4b3e20298064f0"
+          },
+          {
+            "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+            "sha": "611104197dbc7eaf024067689540af5763138f7a"
+          },
+          {
+            "path": "jit/arbitraria-integration/trophic-placement-v1.mjs",
+            "sha": "3d87233cf34db37dac07c9eb058a49fe24b1ea36"
+          },
+          {
+            "path": "jit/arbitraria-integration/viewport-receiver-v1.mjs",
+            "sha": "ec682a3fdd2d24aca3896e605f8480702dc82e50"
+          },
+          {
+            "path": "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+            "sha": "8cd96b0e04ac293448a247b9397d37d079a9d223"
+          },
+          {
+            "path": "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+            "sha": "d52ea124c03f6d188a36d98ecb9c3f9e3692e03d"
+          },
+          {
+            "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+            "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+          },
+          {
+            "path": "jit/arbitraria-integration/world-first-hud-v1.css",
+            "sha": "c2149f92bb3145223d2c89d59cf14267740409dc"
+          },
+          {
+            "path": "jit/arbitraria-integration/world-first-hud-v1.mjs",
+            "sha": "50459c54836c5139a2c174fa0a0d3b130a9cf5e0"
+          },
+          {
+            "path": "jit/arbitraria-land/strand-dirty.mjs",
+            "sha": "737128af6e0a6d0b7fa03587d52f3d588dacfb57"
+          },
+          {
+            "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+            "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/host-actor.mjs",
+            "sha": "88eec1ab2a382d3727471748f8835732577f36cc"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+            "sha": "9458f2d5ec167463069e93ec9b17dc29bdf5c927"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+            "sha": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-ambient.mjs",
+            "sha": "04d0b7a6102cf0c7f176099f0e8d1a11f55eb3e2"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-cohort.mjs",
+            "sha": "cc3c056ec5beef340d97202ec6b5c888ac94ba61"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-emitters.mjs",
+            "sha": "39ada4f33729560b61fb4277f941b354b3e6fe9f"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+            "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+            "sha": "d7449708affe73c45a0610d0c8053a7b317b1eef"
+          },
+          {
+            "path": "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+            "sha": "ae75b2e97d22005c32c3470dfe356069c9074e8d"
+          },
+          {
+            "path": "jit/arbitraria-visual/stratum-pack.mjs",
+            "sha": "dfddb76da34ef9e684487804cfeee99d2b3b5871"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-ambient.mjs",
+            "sha": "00fc89721fe7145ac7a145543f23ea0b12c603c2"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-atmosphere.mjs",
+            "sha": "0606806e76d3455fec982897a2079a7eaa72f36c"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-cohort.mjs",
+            "sha": "c29690903aa1239079d72d46fe4da21ff4d2e5c8"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-contact.mjs",
+            "sha": "770d50ba247334b229f2aa5f12b0b8739a500a14"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-emitters.mjs",
+            "sha": "12f06616fc8599d3136cbf065a0e313087a88b34"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-ink.mjs",
+            "sha": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-lighting.mjs",
+            "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-materials.mjs",
+            "sha": "cc6e432738146b359d405e4536b07a7de02b5ecf"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-profile.mjs",
+            "sha": "11bf620bfc88c0896b6393244c67f7f313517853"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-roles.mjs",
+            "sha": "37da71120548d2e43f70037054bc752633735d1f"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-shadow-topology.mjs",
+            "sha": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-spatial.mjs",
+            "sha": "3bd8722e13ed7e105636f12453dacb39149015af"
+          },
+          {
+            "path": "jit/arbitraria-visual/visual-vegetation.mjs",
+            "sha": "c1b72c4767f3db245803445053784bba1cee87ef"
+          },
+          {
+            "path": "jit/arbitraria/component-grammar.mjs",
+            "sha": "b6e1f26ac850576f6514db01b6e7d15468baf128"
+          },
+          {
+            "path": "jit/arbitraria/component-operators.mjs",
+            "sha": "ab9a7210fdda1a53c31ca49513225afb43f03ea1"
+          },
+          {
+            "path": "jit/arbitraria/family-grammar.mjs",
+            "sha": "64b97d88a951249363d50f19d208dcb3cbbef76d"
+          }
+        ]
+      }
+    }
+  ]
+}

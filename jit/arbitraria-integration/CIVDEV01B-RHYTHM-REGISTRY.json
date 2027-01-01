@@ -1,0 +1,2393 @@
+{
+  "schema": 1,
+  "id": "CIVDEV01B-continuous-native-behavior-and-buffered-day-turnover",
+  "source": "6c6fd34db3bba027304bee7dd2ab1c04ae16f088",
+  "qualifiedBrowser": "8833f9d0e3a096249d7040715fc199dd70937f7e",
+  "publication": "0a75279ce62b54d0dbd67ebf802481855c636bde",
+  "cases": [
+    {
+      "experiment": "camp-no-cloth",
+      "opening": {
+        "ration": 5040,
+        "wood": 3400,
+        "stone": 400,
+        "tool": 100,
+        "wild": 351000
+      },
+      "totals": {
+        "global": 80011.60994000001,
+        "regions": [
+          20161.25,
+          20002.5,
+          20002.5,
+          19845.359940000002
+        ],
+        "heldUnits": 419549,
+        "globalResidual": 9.37377953036389e-12
+      },
+      "terminal": {
+        "site": {
+          "cell": 36325,
+          "region": "world:northeast",
+          "world": [
+            332,
+            320
+          ],
+          "origin": [
+            504,
+            504
+          ],
+          "faces": {
+            "tentA": 36071,
+            "tentB": 36073,
+            "leanTo": 36577,
+            "hearth": 36325,
+            "cache": 36326,
+            "fuel": 36578,
+            "hunt": 36327,
+            "recover": 36580,
+            "cook": 36072,
+            "gather": 36323,
+            "deposit": 36579,
+            "barrier": 36324
+          },
+          "people": [
+            {
+              "ordinal": 0,
+              "cell": 35818,
+              "workface": 36071,
+              "role": "tentA"
+            },
+            {
+              "ordinal": 1,
+              "cell": 35820,
+              "workface": 36073,
+              "role": "tentB"
+            },
+            {
+              "ordinal": 2,
+              "cell": 36324,
+              "workface": 36577,
+              "role": "leanTo"
+            },
+            {
+              "ordinal": 3,
+              "cell": 36072,
+              "workface": 36325,
+              "role": "hearth"
+            },
+            {
+              "ordinal": 4,
+              "cell": 36073,
+              "workface": 36326,
+              "role": "cache"
+            },
+            {
+              "ordinal": 5,
+              "cell": 36325,
+              "workface": 36578,
+              "role": "fuel"
+            },
+            {
+              "ordinal": 6,
+              "cell": 36074,
+              "workface": 36327,
+              "role": "hunt"
+            },
+            {
+              "ordinal": 7,
+              "cell": 36579,
+              "workface": 36580,
+              "role": "recover"
+            },
+            {
+              "ordinal": 8,
+              "cell": 35819,
+              "workface": 36072,
+              "role": "cook"
+            },
+            {
+              "ordinal": 9,
+              "cell": 36070,
+              "workface": 36323,
+              "role": "gather"
+            },
+            {
+              "ordinal": 10,
+              "cell": 36326,
+              "workface": 36579,
+              "role": "deposit"
+            },
+            {
+              "ordinal": 11,
+              "cell": 36071,
+              "workface": 36324,
+              "role": "barrier"
+            }
+          ],
+          "prey": [
+            36327,
+            36834,
+            35816,
+            37082,
+            35569,
+            36575
+          ],
+          "offer": {
+            "maxGrade": 0.055,
+            "food": 3144000,
+            "wood": 0,
+            "candidates": 1089,
+            "qualified": "actual dry accessible native domain; favorable opening, no physical soil certification"
+          }
+        },
+        "people": [
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:0",
+            "ordinal": 0,
+            "cell": 36071,
+            "initialCell": 35818,
+            "role": "tentA",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:0:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:0:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:0:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.000822979216276,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                165000,
+                186000
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 193801,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 400
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:1",
+            "ordinal": 1,
+            "cell": 36073,
+            "initialCell": 35820,
+            "role": "tentB",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:1:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:1:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:1:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.000822979216276,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                166000,
+                186800
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 194601,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 400
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:2",
+            "ordinal": 2,
+            "cell": 36577,
+            "initialCell": 36324,
+            "role": "leanTo",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:2:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:2:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:2:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.0001174031031885,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                167000,
+                187600
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 195401,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 300
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:3",
+            "ordinal": 3,
+            "cell": 36325,
+            "initialCell": 36072,
+            "role": "hearth",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:3:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:3:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:3:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "tend",
+            "trackM": 4.000395671076674,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                168000,
+                188400
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 193801,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:4",
+            "ordinal": 4,
+            "cell": 36326,
+            "initialCell": 36073,
+            "role": "cache",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:4:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:4:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:4:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.000395657012441,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                169000,
+                189200
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 197001,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:5",
+            "ordinal": 5,
+            "cell": 36325,
+            "initialCell": 36325,
+            "role": "fuel",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:5:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:5:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:5:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "social",
+            "trackM": 8.000234790883578,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                170000,
+                190000
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 199001,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:6",
+            "ordinal": 6,
+            "cell": 36327,
+            "initialCell": 36074,
+            "role": "hunt",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:6:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:6:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:6:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "social",
+            "trackM": 4.000395671076674,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                171000,
+                190800
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 199801,
+            "carryUnits": 0,
+            "rationUnits": 240,
+            "materialUnits": 100
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:7",
+            "ordinal": 7,
+            "cell": 36072,
+            "initialCell": 36579,
+            "role": "recover",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:7:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:7:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:7:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "cook",
+            "trackM": 20.018649306385402,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                172000,
+                191600
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 197601,
+            "carryUnits": 0,
+            "rationUnits": 480,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:8",
+            "ordinal": 8,
+            "cell": 36072,
+            "initialCell": 35819,
+            "role": "cook",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:8:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:8:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:8:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "social",
+            "trackM": 4.000822958934324,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                173000,
+                192400
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 201401,
+            "carryUnits": 0,
+            "rationUnits": 240,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:9",
+            "ordinal": 9,
+            "cell": 36323,
+            "initialCell": 36070,
+            "role": "gather",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:9:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:9:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:9:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "gather",
+            "trackM": 4.000395671076674,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                174000,
+                193200
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 199801,
+            "carryUnits": 240,
+            "rationUnits": 360,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:10",
+            "ordinal": 10,
+            "cell": 36326,
+            "initialCell": 36326,
+            "role": "deposit",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:10:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:10:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:10:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "withdraw",
+            "trackM": 0,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                175000,
+                194000
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 198201,
+            "carryUnits": 0,
+            "rationUnits": 240,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:person:11",
+            "ordinal": 11,
+            "cell": 36324,
+            "initialCell": 36071,
+            "role": "barrier",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:11:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:11:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:person:11:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.000395657012441,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                176000,
+                194800
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 202601,
+            "carryUnits": 0,
+            "rationUnits": 240,
+            "materialUnits": 0
+          }
+        ],
+        "objects": [
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:hearth",
+            "kind": "hearth",
+            "role": "hearth",
+            "cell": 36325,
+            "geometry": {
+              "kind": "hearth",
+              "cell": 36325,
+              "world": [
+                332,
+                19.296637,
+                320
+              ],
+              "stones": [
+                [
+                  332.43,
+                  19.380287,
+                  320
+                ],
+                [
+                  332.347877,
+                  19.373834,
+                  320.252748
+                ],
+                [
+                  332.132877,
+                  19.360812,
+                  320.408954
+                ],
+                [
+                  331.867123,
+                  19.346196,
+                  320.408954
+                ],
+                [
+                  331.652123,
+                  19.335567,
+                  320.252748
+                ],
+                [
+                  331.57,
+                  19.332987,
+                  320
+                ],
+                [
+                  331.652123,
+                  19.341059,
+                  319.747252
+                ],
+                [
+                  331.867123,
+                  19.355081,
+                  319.591046
+                ],
+                [
+                  332.132877,
+                  19.369697,
+                  319.591046
+                ],
+                [
+                  332.347877,
+                  19.379325,
+                  319.747252
+                ]
+              ],
+              "recipe": {
+                "stone": 400,
+                "timber": 800
+              },
+              "qualification": "declared finite symbolic camp hearth"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:camp:hearth:installed",
+            "installedNative": 400,
+            "at": 29493,
+            "fuelAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:camp:hearth:fuel",
+            "spentAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:camp:hearth:spent",
+            "lastBurn": 209000,
+            "fuelNative": 550,
+            "spentNative": 1050,
+            "lit": true
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:cache",
+            "kind": "cache",
+            "role": "cache",
+            "cell": 36326,
+            "geometry": {
+              "kind": "cache",
+              "cell": 36326,
+              "world": [
+                336,
+                19.516637,
+                320
+              ],
+              "size": [
+                2,
+                1,
+                1
+              ],
+              "capacity": 960,
+              "recipe": {
+                "timber": 400
+              },
+              "qualification": "existing depot capacity coefficient mapped to declared ration units; native shares only"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:camp:cache:installed",
+            "installedNative": 400,
+            "at": 30093,
+            "foodAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:camp:cache:food",
+            "capacity": 960,
+            "foodNative": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:camp-object:barrier",
+            "kind": "barrier",
+            "role": "barrier",
+            "cell": 36324,
+            "geometry": {
+              "kind": "barrier",
+              "cell": 36324,
+              "world": [
+                328,
+                19.076638,
+                320
+              ],
+              "posts": [
+                [
+                  [
+                    327.05,
+                    19.024388,
+                    320
+                  ],
+                  [
+                    327.05,
+                    19.744388,
+                    320
+                  ]
+                ],
+                [
+                  [
+                    327.52,
+                    19.049326,
+                    320.119
+                  ],
+                  [
+                    327.52,
+                    19.84207,
+                    320.119
+                  ]
+                ],
+                [
+                  [
+                    327.99,
+                    19.076519,
+                    319.969335
+                  ],
+                  [
+                    327.99,
+                    19.735975,
+                    319.969335
+                  ]
+                ],
+                [
+                  [
+                    328.46,
+                    19.103501,
+                    319.888902
+                  ],
+                  [
+                    328.46,
+                    19.801148,
+                    319.888902
+                  ]
+                ],
+                [
+                  [
+                    328.93,
+                    19.127333,
+                    320.059294
+                  ],
+                  [
+                    328.93,
+                    19.926482,
+                    320.059294
+                  ]
+                ]
+              ],
+              "rails": [
+                [
+                  [
+                    327.05,
+                    19.374388,
+                    320
+                  ],
+                  [
+                    327.52,
+                    19.399326000000002,
+                    320.119
+                  ]
+                ],
+                [
+                  [
+                    327.52,
+                    19.399326000000002,
+                    320.119
+                  ],
+                  [
+                    327.99,
+                    19.426519000000003,
+                    319.969335
+                  ]
+                ],
+                [
+                  [
+                    327.99,
+                    19.426519000000003,
+                    319.969335
+                  ],
+                  [
+                    328.46,
+                    19.453501000000003,
+                    319.888902
+                  ]
+                ],
+                [
+                  [
+                    328.46,
+                    19.453501000000003,
+                    319.888902
+                  ],
+                  [
+                    328.93,
+                    19.477333,
+                    320.059294
+                  ]
+                ]
+              ],
+              "recipe": {
+                "timber": 300
+              },
+              "qualification": "abstract temporary camp screen, nonstructural game fabric"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:account:camp:barrier:installed",
+            "installedNative": 300,
+            "at": 34293
+          }
+        ],
+        "foodCooked": 300,
+        "cacheDeposited": 240,
+        "cacheWithdrawn": 240
+      },
+      "observations": [
+        {
+          "label": "opening",
+          "at": 0,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "0b28d14e8e910c7d5247257bd7c6ea978efecffd2c1e41d3ba8769da6d118b07"
+        },
+        {
+          "label": "dawn-local",
+          "at": 18500,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "0b28d14e8e910c7d5247257bd7c6ea978efecffd2c1e41d3ba8769da6d118b07"
+        },
+        {
+          "label": "morning-concurrent",
+          "at": 24000,
+          "activeJobs": 5,
+          "wildActives": [
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:1",
+              "action": "forage",
+              "phase": "work",
+              "depart": 19000,
+              "workEnd": 30761
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:2",
+              "action": "forage",
+              "phase": "work",
+              "depart": 20000,
+              "workEnd": 34015
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:3",
+              "action": "forage",
+              "phase": "work",
+              "depart": 21000,
+              "workEnd": 33095
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:4",
+              "action": "travel",
+              "phase": "travel",
+              "depart": 22000,
+              "workEnd": 36348
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:5",
+              "action": "travel",
+              "phase": "travel",
+              "depart": 23000,
+              "workEnd": 37015
+            }
+          ],
+          "globalSHA": "aabd4a725c721ce3d2044c4c298d7447f92b0bcc4720c6508b7366bcd8077b15"
+        },
+        {
+          "label": "late-morning",
+          "at": 30000,
+          "activeJobs": 5,
+          "wildActives": [
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:1",
+              "action": "forage",
+              "phase": "work",
+              "depart": 19000,
+              "workEnd": 30761
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:2",
+              "action": "forage",
+              "phase": "work",
+              "depart": 20000,
+              "workEnd": 34015
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:3",
+              "action": "forage",
+              "phase": "work",
+              "depart": 21000,
+              "workEnd": 33095
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:4",
+              "action": "forage",
+              "phase": "work",
+              "depart": 22000,
+              "workEnd": 36348
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:5",
+              "action": "forage",
+              "phase": "work",
+              "depart": 23000,
+              "workEnd": 37015
+            }
+          ],
+          "globalSHA": "7e8f9d3df6a3f6589962541afefb067844d4872c419e810ae3a6ed124dcab20e"
+        },
+        {
+          "label": "midday",
+          "at": 36000,
+          "activeJobs": 3,
+          "wildActives": [
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:0",
+              "action": "forage",
+              "phase": "work",
+              "depart": 33000,
+              "workEnd": 43801
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:4",
+              "action": "forage",
+              "phase": "work",
+              "depart": 22000,
+              "workEnd": 36348
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:5",
+              "action": "forage",
+              "phase": "work",
+              "depart": 23000,
+              "workEnd": 37015
+            }
+          ],
+          "globalSHA": "f6e8b4476dec9d350503308d4eb21a6d7ecc5ca319fac0c4cb5a1640b82fa2fb"
+        },
+        {
+          "label": "afternoon",
+          "at": 48000,
+          "activeJobs": 3,
+          "wildActives": [],
+          "globalSHA": "59c1ddfd0cbbc383ea7f9a774b67baddc8f952d81c4850b007645236a21fa820"
+        },
+        {
+          "label": "evening",
+          "at": 66000,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "f54d748d22fd0153f13951d826ae5a07f9f6f59e390727a75f846ebef531e4ca"
+        },
+        {
+          "label": "before-midnight",
+          "at": 71999,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "f54d748d22fd0153f13951d826ae5a07f9f6f59e390727a75f846ebef531e4ca"
+        },
+        {
+          "label": "midnight",
+          "at": 72000,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "23bfcba64c646de54edbfe9f20b2cbf9a24443d58116d8af6211f950c933b2eb"
+        },
+        {
+          "label": "after-midnight",
+          "at": 72001,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "23bfcba64c646de54edbfe9f20b2cbf9a24443d58116d8af6211f950c933b2eb"
+        },
+        {
+          "label": "day-two-midday",
+          "at": 108000,
+          "activeJobs": 3,
+          "wildActives": [
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:2",
+              "action": "forage",
+              "phase": "work",
+              "depart": 95400,
+              "workEnd": 110709
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:3",
+              "action": "forage",
+              "phase": "work",
+              "depart": 97600,
+              "workEnd": 109693
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:4",
+              "action": "forage",
+              "phase": "work",
+              "depart": 99800,
+              "workEnd": 112855
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-no-cloth:cohort:5",
+              "action": "forage",
+              "phase": "work",
+              "depart": 102000,
+              "workEnd": 117308
+            }
+          ],
+          "globalSHA": "adf33344505e71b1f79e6cb6a11ce54cf87edad51c712ef7e3a8c4e67aff3841"
+        },
+        {
+          "label": "day-two-evening",
+          "at": 143999,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "1bf341b48ee7b8a76f48fd2fb33fb9d98b188f477aff5d0ab4da9d7a83a541ad"
+        },
+        {
+          "label": "day-three-evening",
+          "at": 215999,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "1dd484a60b47f276d67caa297d2853663fd66ca131cdddf4ef0f51032746f4ee"
+        }
+      ],
+      "rawEvidence": "evidence/CIVDEV01B-native-camp-no-cloth.json"
+    },
+    {
+      "experiment": "camp-favorable",
+      "opening": {
+        "ration": 5040,
+        "wood": 3400,
+        "cloth": 1600,
+        "stone": 400,
+        "tool": 100,
+        "wild": 351000
+      },
+      "totals": {
+        "global": 80011.61154,
+        "regions": [
+          20161.25,
+          20002.5,
+          20002.5,
+          19845.36154
+        ],
+        "heldUnits": 421149,
+        "globalResidual": -1.9417800700693988e-12
+      },
+      "terminal": {
+        "site": {
+          "cell": 36325,
+          "region": "world:northeast",
+          "world": [
+            332,
+            320
+          ],
+          "origin": [
+            504,
+            504
+          ],
+          "faces": {
+            "tentA": 36071,
+            "tentB": 36073,
+            "leanTo": 36577,
+            "hearth": 36325,
+            "cache": 36326,
+            "fuel": 36578,
+            "hunt": 36327,
+            "recover": 36580,
+            "cook": 36072,
+            "gather": 36323,
+            "deposit": 36579,
+            "barrier": 36324
+          },
+          "people": [
+            {
+              "ordinal": 0,
+              "cell": 35818,
+              "workface": 36071,
+              "role": "tentA"
+            },
+            {
+              "ordinal": 1,
+              "cell": 35820,
+              "workface": 36073,
+              "role": "tentB"
+            },
+            {
+              "ordinal": 2,
+              "cell": 36324,
+              "workface": 36577,
+              "role": "leanTo"
+            },
+            {
+              "ordinal": 3,
+              "cell": 36072,
+              "workface": 36325,
+              "role": "hearth"
+            },
+            {
+              "ordinal": 4,
+              "cell": 36073,
+              "workface": 36326,
+              "role": "cache"
+            },
+            {
+              "ordinal": 5,
+              "cell": 36325,
+              "workface": 36578,
+              "role": "fuel"
+            },
+            {
+              "ordinal": 6,
+              "cell": 36074,
+              "workface": 36327,
+              "role": "hunt"
+            },
+            {
+              "ordinal": 7,
+              "cell": 36579,
+              "workface": 36580,
+              "role": "recover"
+            },
+            {
+              "ordinal": 8,
+              "cell": 35819,
+              "workface": 36072,
+              "role": "cook"
+            },
+            {
+              "ordinal": 9,
+              "cell": 36070,
+              "workface": 36323,
+              "role": "gather"
+            },
+            {
+              "ordinal": 10,
+              "cell": 36326,
+              "workface": 36579,
+              "role": "deposit"
+            },
+            {
+              "ordinal": 11,
+              "cell": 36071,
+              "workface": 36324,
+              "role": "barrier"
+            }
+          ],
+          "prey": [
+            36327,
+            36834,
+            35816,
+            37082,
+            35569,
+            36575
+          ],
+          "offer": {
+            "maxGrade": 0.055,
+            "food": 3144000,
+            "wood": 0,
+            "candidates": 1089,
+            "qualified": "actual dry accessible native domain; favorable opening, no physical soil certification"
+          }
+        },
+        "people": [
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:0",
+            "ordinal": 0,
+            "cell": 36071,
+            "initialCell": 35818,
+            "role": "tentA",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:0:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:0:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:0:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.000822979216276,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                165000,
+                186000
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 193801,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:1",
+            "ordinal": 1,
+            "cell": 36073,
+            "initialCell": 35820,
+            "role": "tentB",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:1:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:1:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:1:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.000822979216276,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                166000,
+                186800
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 194601,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:2",
+            "ordinal": 2,
+            "cell": 36577,
+            "initialCell": 36324,
+            "role": "leanTo",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:2:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:2:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:2:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.0001174031031885,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                167000,
+                187600
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 195401,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:3",
+            "ordinal": 3,
+            "cell": 36325,
+            "initialCell": 36072,
+            "role": "hearth",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:3:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:3:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:3:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "tend",
+            "trackM": 4.000395671076674,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                168000,
+                188400
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 193801,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:4",
+            "ordinal": 4,
+            "cell": 36326,
+            "initialCell": 36073,
+            "role": "cache",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:4:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:4:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:4:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.000395657012441,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                169000,
+                189200
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 197001,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:5",
+            "ordinal": 5,
+            "cell": 36325,
+            "initialCell": 36325,
+            "role": "fuel",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:5:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:5:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:5:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "social",
+            "trackM": 8.000234790883578,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                170000,
+                190000
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 199001,
+            "carryUnits": 60,
+            "rationUnits": 420,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:6",
+            "ordinal": 6,
+            "cell": 36327,
+            "initialCell": 36074,
+            "role": "hunt",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:6:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:6:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:6:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "social",
+            "trackM": 4.000395671076674,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                171000,
+                190800
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 199801,
+            "carryUnits": 0,
+            "rationUnits": 240,
+            "materialUnits": 100
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:7",
+            "ordinal": 7,
+            "cell": 36072,
+            "initialCell": 36579,
+            "role": "recover",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:7:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:7:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:7:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "cook",
+            "trackM": 20.018649306385402,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                172000,
+                191600
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 197601,
+            "carryUnits": 0,
+            "rationUnits": 480,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:8",
+            "ordinal": 8,
+            "cell": 36072,
+            "initialCell": 35819,
+            "role": "cook",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:8:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:8:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:8:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "social",
+            "trackM": 4.000822958934324,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                173000,
+                192400
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 201401,
+            "carryUnits": 0,
+            "rationUnits": 240,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:9",
+            "ordinal": 9,
+            "cell": 36323,
+            "initialCell": 36070,
+            "role": "gather",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:9:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:9:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:9:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "gather",
+            "trackM": 4.000395671076674,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                174000,
+                193200
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 199801,
+            "carryUnits": 240,
+            "rationUnits": 360,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:10",
+            "ordinal": 10,
+            "cell": 36326,
+            "initialCell": 36326,
+            "role": "deposit",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:10:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:10:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:10:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "withdraw",
+            "trackM": 0,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                175000,
+                194000
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 198201,
+            "carryUnits": 0,
+            "rationUnits": 240,
+            "materialUnits": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:person:11",
+            "ordinal": 11,
+            "cell": 36324,
+            "initialCell": 36071,
+            "role": "barrier",
+            "active": true,
+            "carry": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:11:carry",
+            "ration": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:11:ration",
+            "material": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:person:11:material",
+            "openingUnits": 420,
+            "consumed": 180,
+            "unmet": 0,
+            "lastTask": "maintain",
+            "trackM": 4.000395657012441,
+            "behavior": {
+              "day": 2,
+              "daylightStart": 162000,
+              "daylightEnd": 210000,
+              "departures": [
+                176000,
+                194800
+              ],
+              "style": "actual local social/rest/wander within native workface when no assigned task"
+            },
+            "lastRationDay": 2,
+            "lastWorkEnd": 202601,
+            "carryUnits": 0,
+            "rationUnits": 240,
+            "materialUnits": 0
+          }
+        ],
+        "objects": [
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:tentA",
+            "kind": "tent",
+            "role": "tentA",
+            "cell": 36071,
+            "geometry": {
+              "kind": "tent",
+              "cell": 36071,
+              "world": [
+                328,
+                19.1329,
+                316
+              ],
+              "poles": [
+                [
+                  [
+                    328,
+                    19.154201,
+                    314.95
+                  ],
+                  [
+                    328,
+                    20.704201,
+                    314.95
+                  ]
+                ],
+                [
+                  [
+                    328,
+                    19.118131,
+                    317.05
+                  ],
+                  [
+                    328,
+                    20.668131,
+                    317.05
+                  ]
+                ],
+                [
+                  [
+                    328,
+                    20.704201,
+                    314.95
+                  ],
+                  [
+                    328,
+                    20.668131,
+                    317.05
+                  ]
+                ]
+              ],
+              "cloth": [
+                [
+                  [
+                    326.75,
+                    19.085451,
+                    314.95
+                  ],
+                  [
+                    328,
+                    20.704201,
+                    314.95
+                  ],
+                  [
+                    328,
+                    20.668131,
+                    317.05
+                  ]
+                ],
+                [
+                  [
+                    326.75,
+                    19.085451,
+                    314.95
+                  ],
+                  [
+                    328,
+                    20.668131,
+                    317.05
+                  ],
+                  [
+                    326.75,
+                    19.049382,
+                    317.05
+                  ]
+                ],
+                [
+                  [
+                    328,
+                    20.704201,
+                    314.95
+                  ],
+                  [
+                    329.25,
+                    19.22295,
+                    314.95
+                  ],
+                  [
+                    329.25,
+                    19.186881,
+                    317.05
+                  ]
+                ],
+                [
+                  [
+                    328,
+                    20.704201,
+                    314.95
+                  ],
+                  [
+                    329.25,
+                    19.186881,
+                    317.05
+                  ],
+                  [
+                    328,
+                    20.668131,
+                    317.05
+                  ]
+                ]
+              ],
+              "footprint": [
+                2.5,
+                2.1
+              ],
+              "recipe": {
+                "timber": 400,
+                "cloth": 600
+              },
+              "qualification": "floorless fitted lightweight game shelter; no physical structural rating"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:tentA:installed",
+            "installedNative": 1000,
+            "at": 27694
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:tentB",
+            "kind": "tent",
+            "role": "tentB",
+            "cell": 36073,
+            "geometry": {
+              "kind": "tent",
+              "cell": 36073,
+              "world": [
+                336,
+                19.572899,
+                316
+              ],
+              "poles": [
+                [
+                  [
+                    336,
+                    19.5942,
+                    314.95
+                  ],
+                  [
+                    336,
+                    21.1442,
+                    314.95
+                  ]
+                ],
+                [
+                  [
+                    336,
+                    19.55813,
+                    317.05
+                  ],
+                  [
+                    336,
+                    21.10813,
+                    317.05
+                  ]
+                ],
+                [
+                  [
+                    336,
+                    21.1442,
+                    314.95
+                  ],
+                  [
+                    336,
+                    21.10813,
+                    317.05
+                  ]
+                ]
+              ],
+              "cloth": [
+                [
+                  [
+                    334.75,
+                    19.52545,
+                    314.95
+                  ],
+                  [
+                    336,
+                    21.1442,
+                    314.95
+                  ],
+                  [
+                    336,
+                    21.10813,
+                    317.05
+                  ]
+                ],
+                [
+                  [
+                    334.75,
+                    19.52545,
+                    314.95
+                  ],
+                  [
+                    336,
+                    21.10813,
+                    317.05
+                  ],
+                  [
+                    334.75,
+                    19.48938,
+                    317.05
+                  ]
+                ],
+                [
+                  [
+                    336,
+                    21.1442,
+                    314.95
+                  ],
+                  [
+                    337.25,
+                    19.662949,
+                    314.95
+                  ],
+                  [
+                    337.25,
+                    19.62688,
+                    317.05
+                  ]
+                ],
+                [
+                  [
+                    336,
+                    21.1442,
+                    314.95
+                  ],
+                  [
+                    337.25,
+                    19.62688,
+                    317.05
+                  ],
+                  [
+                    336,
+                    21.10813,
+                    317.05
+                  ]
+                ]
+              ],
+              "footprint": [
+                2.5,
+                2.1
+              ],
+              "recipe": {
+                "timber": 400,
+                "cloth": 600
+              },
+              "qualification": "floorless fitted lightweight game shelter; no physical structural rating"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:tentB:installed",
+            "installedNative": 1000,
+            "at": 28294
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:leanTo",
+            "kind": "leanTo",
+            "role": "leanTo",
+            "cell": 36577,
+            "geometry": {
+              "kind": "leanTo",
+              "cell": 36577,
+              "world": [
+                328,
+                19.045991,
+                324
+              ],
+              "poles": [
+                [
+                  [
+                    326.75,
+                    18.985286,
+                    322.95
+                  ],
+                  [
+                    326.75,
+                    20.335286,
+                    322.95
+                  ]
+                ],
+                [
+                  [
+                    326.75,
+                    18.976026,
+                    325.05
+                  ],
+                  [
+                    326.75,
+                    20.326026,
+                    325.05
+                  ]
+                ],
+                [
+                  [
+                    326.75,
+                    20.335286,
+                    322.95
+                  ],
+                  [
+                    326.75,
+                    20.326026,
+                    325.05
+                  ]
+                ]
+              ],
+              "cloth": [
+                [
+                  [
+                    326.75,
+                    20.335286,
+                    322.95
+                  ],
+                  [
+                    329.25,
+                    19.122786,
+                    322.95
+                  ],
+                  [
+                    329.25,
+                    19.113525,
+                    325.05
+                  ]
+                ],
+                [
+                  [
+                    326.75,
+                    20.335286,
+                    322.95
+                  ],
+                  [
+                    329.25,
+                    19.113525,
+                    325.05
+                  ],
+                  [
+                    326.75,
+                    20.326026,
+                    325.05
+                  ]
+                ]
+              ],
+              "footprint": [
+                2.5,
+                2.1
+              ],
+              "recipe": {
+                "timber": 300,
+                "cloth": 400
+              },
+              "qualification": "floorless fitted lightweight game shelter; no physical structural rating"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:leanTo:installed",
+            "installedNative": 700,
+            "at": 28893
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:hearth",
+            "kind": "hearth",
+            "role": "hearth",
+            "cell": 36325,
+            "geometry": {
+              "kind": "hearth",
+              "cell": 36325,
+              "world": [
+                332,
+                19.296637,
+                320
+              ],
+              "stones": [
+                [
+                  332.43,
+                  19.380287,
+                  320
+                ],
+                [
+                  332.347877,
+                  19.373834,
+                  320.252748
+                ],
+                [
+                  332.132877,
+                  19.360812,
+                  320.408954
+                ],
+                [
+                  331.867123,
+                  19.346196,
+                  320.408954
+                ],
+                [
+                  331.652123,
+                  19.335567,
+                  320.252748
+                ],
+                [
+                  331.57,
+                  19.332987,
+                  320
+                ],
+                [
+                  331.652123,
+                  19.341059,
+                  319.747252
+                ],
+                [
+                  331.867123,
+                  19.355081,
+                  319.591046
+                ],
+                [
+                  332.132877,
+                  19.369697,
+                  319.591046
+                ],
+                [
+                  332.347877,
+                  19.379325,
+                  319.747252
+                ]
+              ],
+              "recipe": {
+                "stone": 400,
+                "timber": 800
+              },
+              "qualification": "declared finite symbolic camp hearth"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:hearth:installed",
+            "installedNative": 400,
+            "at": 29493,
+            "fuelAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:hearth:fuel",
+            "spentAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:hearth:spent",
+            "lastBurn": 209000,
+            "fuelNative": 550,
+            "spentNative": 1050,
+            "lit": true
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:cache",
+            "kind": "cache",
+            "role": "cache",
+            "cell": 36326,
+            "geometry": {
+              "kind": "cache",
+              "cell": 36326,
+              "world": [
+                336,
+                19.516637,
+                320
+              ],
+              "size": [
+                2,
+                1,
+                1
+              ],
+              "capacity": 960,
+              "recipe": {
+                "timber": 400
+              },
+              "qualification": "existing depot capacity coefficient mapped to declared ration units; native shares only"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:cache:installed",
+            "installedNative": 400,
+            "at": 30093,
+            "foodAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:cache:food",
+            "capacity": 960,
+            "foodNative": 0
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:camp-object:barrier",
+            "kind": "barrier",
+            "role": "barrier",
+            "cell": 36324,
+            "geometry": {
+              "kind": "barrier",
+              "cell": 36324,
+              "world": [
+                328,
+                19.076638,
+                320
+              ],
+              "posts": [
+                [
+                  [
+                    327.05,
+                    19.024388,
+                    320
+                  ],
+                  [
+                    327.05,
+                    19.744388,
+                    320
+                  ]
+                ],
+                [
+                  [
+                    327.52,
+                    19.049326,
+                    320.119
+                  ],
+                  [
+                    327.52,
+                    19.84207,
+                    320.119
+                  ]
+                ],
+                [
+                  [
+                    327.99,
+                    19.076519,
+                    319.969335
+                  ],
+                  [
+                    327.99,
+                    19.735975,
+                    319.969335
+                  ]
+                ],
+                [
+                  [
+                    328.46,
+                    19.103501,
+                    319.888902
+                  ],
+                  [
+                    328.46,
+                    19.801148,
+                    319.888902
+                  ]
+                ],
+                [
+                  [
+                    328.93,
+                    19.127333,
+                    320.059294
+                  ],
+                  [
+                    328.93,
+                    19.926482,
+                    320.059294
+                  ]
+                ]
+              ],
+              "rails": [
+                [
+                  [
+                    327.05,
+                    19.374388,
+                    320
+                  ],
+                  [
+                    327.52,
+                    19.399326000000002,
+                    320.119
+                  ]
+                ],
+                [
+                  [
+                    327.52,
+                    19.399326000000002,
+                    320.119
+                  ],
+                  [
+                    327.99,
+                    19.426519000000003,
+                    319.969335
+                  ]
+                ],
+                [
+                  [
+                    327.99,
+                    19.426519000000003,
+                    319.969335
+                  ],
+                  [
+                    328.46,
+                    19.453501000000003,
+                    319.888902
+                  ]
+                ],
+                [
+                  [
+                    328.46,
+                    19.453501000000003,
+                    319.888902
+                  ],
+                  [
+                    328.93,
+                    19.477333,
+                    320.059294
+                  ]
+                ]
+              ],
+              "recipe": {
+                "timber": 300
+              },
+              "qualification": "abstract temporary camp screen, nonstructural game fabric"
+            },
+            "installedAccount": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:account:camp:barrier:installed",
+            "installedNative": 300,
+            "at": 34293
+          }
+        ],
+        "foodCooked": 300,
+        "cacheDeposited": 240,
+        "cacheWithdrawn": 240
+      },
+      "observations": [
+        {
+          "label": "opening",
+          "at": 0,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "7c73b1c528242b82e76187c2aca6b6eeb1704d922f79ce3878776aa5e0cea35c"
+        },
+        {
+          "label": "dawn-local",
+          "at": 18500,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "7c73b1c528242b82e76187c2aca6b6eeb1704d922f79ce3878776aa5e0cea35c"
+        },
+        {
+          "label": "morning-concurrent",
+          "at": 24000,
+          "activeJobs": 5,
+          "wildActives": [
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:1",
+              "action": "forage",
+              "phase": "work",
+              "depart": 19000,
+              "workEnd": 30761
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:2",
+              "action": "forage",
+              "phase": "work",
+              "depart": 20000,
+              "workEnd": 34015
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:3",
+              "action": "forage",
+              "phase": "work",
+              "depart": 21000,
+              "workEnd": 33095
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:4",
+              "action": "travel",
+              "phase": "travel",
+              "depart": 22000,
+              "workEnd": 36348
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:5",
+              "action": "travel",
+              "phase": "travel",
+              "depart": 23000,
+              "workEnd": 37015
+            }
+          ],
+          "globalSHA": "5559bc281a0f49017dda28c87388444ddafa51b977ae25cddfbc4e99c4b6184e"
+        },
+        {
+          "label": "late-morning",
+          "at": 30000,
+          "activeJobs": 5,
+          "wildActives": [
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:1",
+              "action": "forage",
+              "phase": "work",
+              "depart": 19000,
+              "workEnd": 30761
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:2",
+              "action": "forage",
+              "phase": "work",
+              "depart": 20000,
+              "workEnd": 34015
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:3",
+              "action": "forage",
+              "phase": "work",
+              "depart": 21000,
+              "workEnd": 33095
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:4",
+              "action": "forage",
+              "phase": "work",
+              "depart": 22000,
+              "workEnd": 36348
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:5",
+              "action": "forage",
+              "phase": "work",
+              "depart": 23000,
+              "workEnd": 37015
+            }
+          ],
+          "globalSHA": "3082425516d30ea14a6d6c2083db7d47e766f2f997e9bb3c67649de207a8df53"
+        },
+        {
+          "label": "midday",
+          "at": 36000,
+          "activeJobs": 3,
+          "wildActives": [
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:0",
+              "action": "forage",
+              "phase": "work",
+              "depart": 33000,
+              "workEnd": 43801
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:4",
+              "action": "forage",
+              "phase": "work",
+              "depart": 22000,
+              "workEnd": 36348
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:5",
+              "action": "forage",
+              "phase": "work",
+              "depart": 23000,
+              "workEnd": 37015
+            }
+          ],
+          "globalSHA": "babc12f5f6e02939fa5c305b3937314c4019f942dbdc0d35ca719d8c5405a4f7"
+        },
+        {
+          "label": "afternoon",
+          "at": 48000,
+          "activeJobs": 3,
+          "wildActives": [],
+          "globalSHA": "d0229e0a56b9a9597c016b3084b827bde1c4c9f69250fc21f55d37eda5058c9e"
+        },
+        {
+          "label": "evening",
+          "at": 66000,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "51f264273e1a84df3dc1b3a04c6b19886f37d1a6d4bf4236a1546937064999c3"
+        },
+        {
+          "label": "before-midnight",
+          "at": 71999,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "51f264273e1a84df3dc1b3a04c6b19886f37d1a6d4bf4236a1546937064999c3"
+        },
+        {
+          "label": "midnight",
+          "at": 72000,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "1c8f9f27529650301c29ca98c63b4b309ba04e4f27de0b8b932b0f510a7f7066"
+        },
+        {
+          "label": "after-midnight",
+          "at": 72001,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "1c8f9f27529650301c29ca98c63b4b309ba04e4f27de0b8b932b0f510a7f7066"
+        },
+        {
+          "label": "day-two-midday",
+          "at": 108000,
+          "activeJobs": 3,
+          "wildActives": [
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:2",
+              "action": "forage",
+              "phase": "work",
+              "depart": 95400,
+              "workEnd": 110709
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:3",
+              "action": "forage",
+              "phase": "work",
+              "depart": 97600,
+              "workEnd": 109693
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:4",
+              "action": "forage",
+              "phase": "work",
+              "depart": 99800,
+              "workEnd": 112855
+            },
+            {
+              "actor": "body:one:canonical-ecology:80013:bio03c2:rhythm-v1:camp-favorable:cohort:5",
+              "action": "forage",
+              "phase": "work",
+              "depart": 102000,
+              "workEnd": 117308
+            }
+          ],
+          "globalSHA": "31945e56574cc505e4986cea267ce0aa18f92781561128892f8c48e737705fe0"
+        },
+        {
+          "label": "day-two-evening",
+          "at": 143999,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "2d43d1d292ebcbab04ec311052c4240ca1c17b547445380e7b601e7f42e5c6b7"
+        },
+        {
+          "label": "day-three-evening",
+          "at": 215999,
+          "activeJobs": 0,
+          "wildActives": [],
+          "globalSHA": "45c9baa5c9ccc64bc74ab07e32a8b70a24f1a42281f0b04332ca5e71fdb06f69"
+        }
+      ],
+      "rawEvidence": "evidence/CIVDEV01B-native-camp-favorable.json"
+    }
+  ],
+  "performance": [
+    {
+      "experiment": "camp-favorable",
+      "frames": 68,
+      "boundaryCrossings": 1,
+      "boundaryHeldFrames": 0,
+      "bufferStarvationFrames": 0,
+      "maxCommitMs": 11.5,
+      "maxPaintSliceMs": 12.39999999999418,
+      "maxPreBoundaryRAFGapMs": 226.6,
+      "maxPostBoundaryRAFGapMs": 232.1,
+      "boundaryFrame": {
+        "gap": 232.1,
+        "at": 72065,
+        "paint": false
+      },
+      "qualification": "Software-rendered runner RAF latency variable; no native clock/event hold, not an assertion of zero device frames."
+    },
+    {
+      "experiment": "camp-no-cloth",
+      "frames": 84,
+      "boundaryCrossings": 1,
+      "boundaryHeldFrames": 0,
+      "bufferStarvationFrames": 0,
+      "maxCommitMs": 18.5,
+      "maxPaintSliceMs": 11.300000000046566,
+      "maxPreBoundaryRAFGapMs": 172.1,
+      "maxPostBoundaryRAFGapMs": 198.4,
+      "boundaryFrame": {
+        "gap": 100.4,
+        "at": 72003,
+        "paint": false
+      },
+      "qualification": "Software-rendered runner RAF latency variable; no native clock/event hold, not an assertion of zero device frames."
+    }
+  ],
+  "next": "CIVDEV02-portable-life-and-recurring-camps",
+  "parkedNatural": {
+    "milestone": "CIV01D3A-native-commissioned-ration-storage-and-paid-transfer",
+    "status": "parked-ready-natural-emergence",
+    "question": "Can the commissioned native portable rack admit finite actual ration custody, allow arrived paid deposits and withdrawals from existing people's real stock, and alleviate carrying constraints without inventing food, capacity, or entitlement?",
+    "comparator": "Prior actual surveyed basin second pad has 70.391mm relief versus legacy AGR06B ±32mm per node (64mm total range), exposureClass 0 unclassified, owned extractable material zero. No bank-soil thickness or physical bearing certificate: no earthwork admitted, no terrain mutation or new heightfield. New generic fitted-support operator clips actual native meso terrain triangles to the two existing MET004 0.5×0.5m foot rectangles, preserves true piecewise lower contacts and common top. Basin foot bottom ranges 11.119140–11.187984m and 11.122383–11.189531m; nominal equal top 12.119140m, support volumes .241394/.240801 modeled geometric m³, measured area .25m² each, contact error rounded 0µm (native bound 2µm), level deck 2×.5×.25m. Existing donor nominal stock/joint replay (2 contacts) and exact fitted lower face geometry, no physical weight/bearing claims. Integer-ceil bill 6+6+6=18 modeled units, no extra material. Actual paid inventory and fitting on day169, pickup 900 finished origin day170, second actor actually yields workface; day171 ration priority interrupts work, day172 carrier moves same native third account on 8.048735m two-edge route from 26342 via26341 to26088, actual delivery and co-located consolidation of both 900-native finished shares into distinct assembly account. Day174 actual paid supports 1200 native quanta (left600 first origin; right300 first+300 second), day176 actual deck 600 second origin. Same two origin lots, installed 1800, remaining finished zero, residue 600, total 2400 material-held, global modeled equivalent exact; no free timber, 7 paid ordinary-ration work slots (420 ration total), no same-slot gathering; day171/173/175 actual ration priority returns to food work. Original worker survives, builders terminal ration 180/420. Mid-delivery materialized recovery exact. Native geometrySHA unchanged. Rack is actually commissioned as temporary non-load-rated apparatus, no permanent building or storage capacity yet. Northern actual fitted geometry qualified dry day174 then 900 finished units picked up day175, ration priority day176, actual day177 wet suspension blocks delivery/installation. Retains total18 finished (900 carried and 900 staged), 6 residue, no installed geometry. Sealed fitting after real paid work denies install and leaves all 18 finished; rack off exact D2A terminal. Four native histories pass. Three exact matched browser histories show actual cargo motion, paid supports then deck, no rack before payment, no rack in north/sealed. Actual rendered support underside errors 0.404µm and 0.508µm against current scene terrain. World-first HUD, shadow choice unchanged; 170 exact published dependencies and 2763 previous master blobs unchanged.",
+    "next": "CIV01D3A — actual commissioned portable ration-storage capacity and native paid deposit/withdrawal. Use the real basin rack commissioned day176 at tick12721390, actual place permission, installed 1,800 native timber origin quanta and exact two paid fitted feet/level deck. Do not copy an abstract warehouse or invent a population. Admission requires actual completed installed-part state, current dry accessible workface, active shared claim, declared portable use and finite explicitly modeled ration capacity (prior actual demand 240 ration quanta, two-day buffer, not physical food weight or calibrated volume). Keep permanent building and bearing uncertified. Add distinct nonmobile `place-ration` custody account attached to the actual commissioned rack; food origin lots remain same and stock moves only from actual civic carry/ration or actual admitted co-located storage to authorized member at arrived paid work, no timber/residue cross-transfer. Actual carrier ownership, capacity checks (one quantum short/overfill, wrong place/actor, suspended, residue/food kind), immutable origin shares, native entire ledger and regional census. Derive deposit from actual excess above declared own-ration reserve, withdrawal only from observed shortage and actual eligibility/arrival; distinguish decision intent from admission and daily need. No synthetic stock or imported warm civilization. Native paid action may combine previously qualified physical arrival and ordinary ration consumption without double-spending a work slot; separate actor work and actual travel, no instant credit, no UI stock. Preserve earlier exact commissioned history through day176 and extend the native deterministic horizon narrowly only if actual observation needs more days; compare exact same forcing/history and off/sealed control. Northern suspended site cannot acquire storage; no direct food receipt at unfinished rack. Show physical representative ration stores on actual deck only while actual account holds food, continuous actual worker motion, keep installation visibility. A decline, unused capacity or unmet need is valid; compare subsequent ordinary gathering, actual storage overflow/coupled ration availability and reduced carry constraint only if causal evidence supports it. D3B examine general recurring capacity and actual role specialization before full CIV02/rigid woodland warehouse, retain existing D2B scalable material/stone and structural support track. No private compute/writes, isolated builds, broad regressions, shadows or texture polish.",
+    "lastActual": "CIV01D2A2-native-paid-local-contact-preparation-and-portable-rack",
+    "evidence": "evidence/CIV01D2A2-native-paid-local-contact-preparation-and-portable-rack.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-civic-rack.html?pair=basin-north&experiment=carcass-funded-open&care=open&founding=open&place=open&material=open&fabric=open&rack=open&at=12721390&v=21d88e21359fe09c097c76fadb692d8c66acf457&focus=rack",
+    "at": "2027-01-01T18:30:12.241Z",
+    "reason": "Human selected favorable capability-development entry rather than waiting for naturally arising prerequisites. Preserve natural history through actual fitted rack; later replay capabilities and reuse existing depot contract.",
+    "sourceCommit": "7b0d6270ecc469d0803945bee10ba1b2f9960d2a",
+    "publication": "21d88e21359fe09c097c76fadb692d8c66acf457",
+    "plan": "CIVIC-EMERGENCE.md"
+  }
+}
