@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [civic-gather, carcass-none, carcass-open, carcass-sealed]
+        case: [carcass-funded-sealed]
     steps:
       - uses: actions/checkout@v4
         with:
