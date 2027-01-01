@@ -1,0 +1,522 @@
+{
+  "id": "DT004R2-cross-scale-feature-continuity-and-lod",
+  "source": "ff7a166087aa5eee63aabbe32bb679ec2ff12d17",
+  "nativeSource": "0b9d4eab8eb77a5553dd5bd6aae221ade9ab6ba7",
+  "nativeRun": 53101861935,
+  "browserRun": 53102346582,
+  "firstBrowserRun": 53102152721,
+  "priorMaster": "abe6e0e05f711025b5bd77cc63effc6579ee9eb8",
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/terrain-lod-v1.mjs",
+      "sha": "51e565d2447614a5563c8f19cc4b3e20298064f0"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-lod-v1.mjs",
+      "sha": "623e4ef26e319ba19a635dda3e2526e3c70d9818"
+    },
+    {
+      "path": "jit/arbitraria-integration/cross-scale-terrain-worker-v1.mjs",
+      "sha": "e4f41d026771ff662be83674abe3d545bc54963a"
+    },
+    {
+      "path": "jit/arbitraria-integration/cross-scale-terrain-loader-v1.mjs",
+      "sha": "9cd9137d4d3e2ced2bb6cdafa02d253fff92c9c2"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v27-continuity.mjs",
+      "sha": "483a92e04a5b3e6e5b389c5d8046e31673db3e39"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-main-continuity-v1.mjs",
+      "sha": "c65850ccbee29b7b75bfce3d350825ae5e54e491"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-continuity.html",
+      "sha": "a3035374332d480e3a3b2183a5622f97cf5f0769"
+    },
+    {
+      "path": "jit/arbitraria-integration/visual-terrain-world-v1.mjs",
+      "sha": "dd20b50487b07cfe01ba3a94ac036ad99e7bcd09"
+    }
+  ],
+  "native": {
+    "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+    "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+    "patchSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+    "cave": {
+      "supported": true,
+      "intersectionsM": [
+        9.021781169062056,
+        12.979072043644997,
+        19.34121363
+      ],
+      "intervals": [
+        {
+          "from": -0.5,
+          "to": 9.021781169062056,
+          "occupancy": "modeled-solid"
+        },
+        {
+          "from": 9.021781169062056,
+          "to": 12.979072043644997,
+          "occupancy": "modeled-void"
+        },
+        {
+          "from": 12.979072043644997,
+          "to": 19.34121363,
+          "occupancy": "modeled-solid"
+        },
+        {
+          "from": 19.34121363,
+          "to": 31.5,
+          "occupancy": "modeled-void"
+        }
+      ],
+      "surfaceOnlySupported": false,
+      "highestSurfaceM": 19.34121363,
+      "belowBand": "unknown",
+      "aboveBand": "unknown",
+      "qualification": "same positive-linear-tetra surface as mesh; multi-valued does not authorize navigation",
+      "authority": "bounded signed tetra occupancy",
+      "legacyHeightQuery": {
+        "supported": false,
+        "reason": "multi-valued or no surface; consumer must use occupancy/intersections"
+      },
+      "material": "unknown",
+      "bearingStrength": null,
+      "extractionAuthorized": false
+    },
+    "tiles": [
+      {
+        "key": "centre",
+        "region": "world:basin",
+        "origin": [
+          0,
+          0
+        ],
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b",
+        "blocksSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "stock": 56000,
+        "report": {
+          "accepted": 0,
+          "rejected": 625,
+          "checks": 0,
+          "maxErrorM": 0,
+          "removedTriangles": 0,
+          "nativeTriangles": 101958,
+          "farTriangles": 101958,
+          "contract": {
+            "blockCells": 5,
+            "maxVerticalErrorM": 0.24,
+            "coarsenPixels": 0.45,
+            "refinePixels": 0.8,
+            "authority": "camera presentation only: no physical state or patch change"
+          }
+        }
+      },
+      {
+        "key": "east",
+        "region": "world:east",
+        "origin": [
+          504,
+          0
+        ],
+        "heightSHA": "ab5f57ba9356aea2999f1e8d34f5aea8fb501bb1034d9c2453a19798a15bffc1",
+        "collarSHA": "e1527b2d42390abb19984f5ede12e89aa6b5e2fff6269af148cffd2429cad5e4",
+        "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+        "witnessSHA": "d953c2720c67a78ba62660be7aaa67f6b39166be1c771f4de253e6b480bf25e6",
+        "blocksSHA": "7fc3aa68f81accb043c65a58eccab3a125b8acfada820790e90d4d8d74434ed1",
+        "stock": 0,
+        "report": {
+          "accepted": 502,
+          "rejected": 123,
+          "checks": 55220,
+          "maxErrorM": 0.028055999999999415,
+          "removedTriangles": 15060,
+          "nativeTriangles": 31752,
+          "farTriangles": 16692,
+          "contract": {
+            "blockCells": 5,
+            "maxVerticalErrorM": 0.24,
+            "coarsenPixels": 0.45,
+            "refinePixels": 0.8,
+            "authority": "camera presentation only: no physical state or patch change"
+          }
+        }
+      },
+      {
+        "key": "north",
+        "region": "world:north",
+        "origin": [
+          0,
+          504
+        ],
+        "heightSHA": "69dcd36a2cfdbd3a54873be40666d00a556f03330837eb591377df59a11d131c",
+        "collarSHA": "ee610dfb615649864e0b42e91c4388f213436b0db6e55d54f6ac641a546f9668",
+        "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+        "witnessSHA": "2a6f43601d0112046fa9892daa3b1dd3971dc36d3177807a61ee26f3f44818ba",
+        "blocksSHA": "4c1b2c38290d013f6e66b31a4bca14b43e55ec062e725967b47c8ce1d4471fb5",
+        "stock": 0,
+        "report": {
+          "accepted": 455,
+          "rejected": 170,
+          "checks": 51606,
+          "maxErrorM": 0.23096349999999988,
+          "removedTriangles": 13650,
+          "nativeTriangles": 31752,
+          "farTriangles": 18102,
+          "contract": {
+            "blockCells": 5,
+            "maxVerticalErrorM": 0.24,
+            "coarsenPixels": 0.45,
+            "refinePixels": 0.8,
+            "authority": "camera presentation only: no physical state or patch change"
+          }
+        }
+      },
+      {
+        "key": "northeast",
+        "region": "world:northeast",
+        "origin": [
+          504,
+          504
+        ],
+        "heightSHA": "dd517c0423a8fb35fa48f53158f26678060e300cfa4c5f26a94f86d46c0a06c5",
+        "collarSHA": "a5be0937a4cc0bc9f91868b17739123359eac4960a7e0a1ca544477a3b41aa6c",
+        "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+        "witnessSHA": "5c42af472ea02082498e87146e65a3f603ecb8a8713079a4ff8c335e9622df11",
+        "blocksSHA": "953e8132508db03c59bcad4bf1a7a246205962b42de569cd4e990041bace2a44",
+        "stock": 0,
+        "report": {
+          "accepted": 625,
+          "rejected": 0,
+          "checks": 68750,
+          "maxErrorM": 0.026327500000000725,
+          "removedTriangles": 18750,
+          "nativeTriangles": 31752,
+          "farTriangles": 13002,
+          "contract": {
+            "blockCells": 5,
+            "maxVerticalErrorM": 0.24,
+            "coarsenPixels": 0.45,
+            "refinePixels": 0.8,
+            "authority": "camera presentation only: no physical state or patch change"
+          }
+        }
+      }
+    ],
+    "probes": [
+      {
+        "x": 0.125,
+        "z": 0.125,
+        "query": {
+          "supported": true,
+          "atlas": "atlas:body-one",
+          "body": "body:one",
+          "region": "world:basin",
+          "revision": "final",
+          "epoch": 80013,
+          "world": [
+            0.125,
+            0.125
+          ],
+          "local": [
+            0.125,
+            0.125
+          ],
+          "heightM": 43.2214055,
+          "sourceNode": false,
+          "physicalResolutionM": 4,
+          "requestedSpacingM": 4,
+          "qualification": "native collared meso query",
+          "macroFeatures": [],
+          "inheritedFeatures": [],
+          "source": "global analytic prior and shared macro events",
+          "material": {
+            "supported": false,
+            "reason": "exact native source node required; no interpolated material inventory"
+          },
+          "water": {
+            "supported": false,
+            "reason": "unqualified across registered boundaries; no cross-flow, available/zero stock, route or fresh settlement claims"
+          }
+        }
+      },
+      {
+        "x": 252,
+        "z": 0,
+        "query": {
+          "supported": true,
+          "atlas": "atlas:body-one",
+          "body": "body:one",
+          "region": "world:basin",
+          "revision": "final",
+          "epoch": 80013,
+          "world": [
+            252,
+            0
+          ],
+          "local": [
+            252,
+            0
+          ],
+          "heightM": 59.851868,
+          "sourceNode": true,
+          "physicalResolutionM": 4,
+          "requestedSpacingM": 4,
+          "qualification": "native collared meso query",
+          "macroFeatures": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "inheritedFeatures": [],
+          "source": "exact inherited recorded regional source and shared macro events",
+          "material": {
+            "knownStockM3": 0,
+            "exposureClass": 0,
+            "stockOwner": null,
+            "sourceLots": [],
+            "underlyingMaterial": "unknown",
+            "density": null,
+            "bearingStrength": null,
+            "extractionAuthorized": false
+          },
+          "water": {
+            "supported": false,
+            "reason": "unqualified across registered boundaries; no cross-flow, available/zero stock, route or fresh settlement claims"
+          }
+        }
+      },
+      {
+        "x": 252.125,
+        "z": 0,
+        "query": {
+          "supported": true,
+          "atlas": "atlas:body-one",
+          "body": "body:one",
+          "region": "world:east",
+          "revision": "final",
+          "epoch": 80013,
+          "world": [
+            252.125,
+            0
+          ],
+          "local": [
+            -251.875,
+            0
+          ],
+          "heightM": 59.950566375,
+          "sourceNode": false,
+          "physicalResolutionM": 4,
+          "requestedSpacingM": 4,
+          "qualification": "native collared meso query",
+          "macroFeatures": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "inheritedFeatures": [],
+          "source": "global analytic prior and shared macro events",
+          "material": {
+            "supported": false,
+            "reason": "exact native source node required; no interpolated material inventory"
+          },
+          "water": {
+            "supported": false,
+            "reason": "unqualified across registered boundaries; no cross-flow, available/zero stock, route or fresh settlement claims"
+          }
+        }
+      },
+      {
+        "x": 504.125,
+        "z": 0.125,
+        "query": {
+          "supported": true,
+          "atlas": "atlas:body-one",
+          "body": "body:one",
+          "region": "world:east",
+          "revision": "final",
+          "epoch": 80013,
+          "world": [
+            504.125,
+            0.125
+          ],
+          "local": [
+            0.125,
+            0.125
+          ],
+          "heightM": 32.717691781250004,
+          "sourceNode": false,
+          "physicalResolutionM": 4,
+          "requestedSpacingM": 4,
+          "qualification": "native collared meso query",
+          "macroFeatures": [],
+          "inheritedFeatures": [],
+          "source": "global analytic prior and shared macro events",
+          "material": {
+            "supported": false,
+            "reason": "exact native source node required; no interpolated material inventory"
+          },
+          "water": {
+            "supported": false,
+            "reason": "unqualified across registered boundaries; no cross-flow, available/zero stock, route or fresh settlement claims"
+          }
+        }
+      },
+      {
+        "x": 504.125,
+        "z": 504.125,
+        "query": {
+          "supported": true,
+          "atlas": "atlas:body-one",
+          "body": "body:one",
+          "region": "world:northeast",
+          "revision": "final",
+          "epoch": 80013,
+          "world": [
+            504.125,
+            504.125
+          ],
+          "local": [
+            0.125,
+            0.125
+          ],
+          "heightM": 30.028796250000003,
+          "sourceNode": false,
+          "physicalResolutionM": 4,
+          "requestedSpacingM": 4,
+          "qualification": "native collared meso query",
+          "macroFeatures": [],
+          "inheritedFeatures": [],
+          "source": "global analytic prior and shared macro events",
+          "material": {
+            "supported": false,
+            "reason": "exact native source node required; no interpolated material inventory"
+          },
+          "water": {
+            "supported": false,
+            "reason": "unqualified across registered boundaries; no cross-flow, available/zero stock, route or fresh settlement claims"
+          }
+        }
+      },
+      {
+        "x": -90,
+        "z": 504,
+        "query": {
+          "supported": true,
+          "atlas": "atlas:body-one",
+          "body": "body:one",
+          "region": "world:north",
+          "revision": "final",
+          "epoch": 80013,
+          "world": [
+            -90,
+            504
+          ],
+          "local": [
+            -90,
+            0
+          ],
+          "heightM": -40.798038,
+          "sourceNode": false,
+          "physicalResolutionM": 4,
+          "requestedSpacingM": 4,
+          "qualification": "native collared meso query",
+          "macroFeatures": [
+            "plate:atlas:north-rift:80013"
+          ],
+          "inheritedFeatures": [],
+          "source": "global analytic prior and shared macro events",
+          "material": {
+            "supported": false,
+            "reason": "exact native source node required; no interpolated material inventory"
+          },
+          "water": {
+            "supported": false,
+            "reason": "unqualified across registered boundaries; no cross-flow, available/zero stock, route or fresh settlement claims"
+          }
+        }
+      },
+      {
+        "x": 252,
+        "z": 252,
+        "query": {
+          "supported": true,
+          "atlas": "atlas:body-one",
+          "body": "body:one",
+          "region": "world:basin",
+          "revision": "final",
+          "epoch": 80013,
+          "world": [
+            252,
+            252
+          ],
+          "local": [
+            252,
+            252
+          ],
+          "heightM": 18.035571,
+          "sourceNode": true,
+          "physicalResolutionM": 4,
+          "requestedSpacingM": 4,
+          "qualification": "native collared meso query",
+          "macroFeatures": [],
+          "inheritedFeatures": [],
+          "source": "exact inherited recorded regional source and shared macro events",
+          "material": {
+            "knownStockM3": 0,
+            "exposureClass": 0,
+            "stockOwner": null,
+            "sourceLots": [],
+            "underlyingMaterial": "unknown",
+            "density": null,
+            "bearingStrength": null,
+            "extractionAuthorized": false
+          },
+          "water": {
+            "supported": false,
+            "reason": "unqualified across registered boundaries; no cross-flow, available/zero stock, route or fresh settlement claims"
+          }
+        }
+      },
+      {
+        "x": 76.17,
+        "z": 8.9,
+        "query": {
+          "supported": true,
+          "atlas": "atlas:body-one",
+          "body": "body:one",
+          "region": "world:basin",
+          "revision": "final",
+          "epoch": 80013,
+          "world": [
+            76.17,
+            8.9
+          ],
+          "local": [
+            76.17,
+            8.9
+          ],
+          "heightM": 19.341213630000034,
+          "sourceNode": false,
+          "physicalResolutionM": 4,
+          "requestedSpacingM": 4,
+          "qualification": "native collared meso query",
+          "macroFeatures": [],
+          "inheritedFeatures": [],
+          "source": "global analytic prior and shared macro events",
+          "material": {
+            "supported": false,
+            "reason": "exact native source node required; no interpolated material inventory"
+          },
+          "water": {
+            "supported": false,
+            "reason": "unqualified across registered boundaries; no cross-flow, available/zero stock, route or fresh settlement claims"
+          }
+        }
+      }
+    ]
+  },
+  "qualification": "four actual native tiles, bounded presentation index LOD, world-space material continuity, no change to source/native/patch ownership"
+}
