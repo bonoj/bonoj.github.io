@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "parent": "terrain-benchmark-contract-v1.json",
+  "id": "TS03A-conforming-conservative-refinement",
+  "sourceReference": {
+    "repo": "bonoj/Abyss",
+    "commit": "409c86a6d78738e54007a7273390d4b801d710d6",
+    "path": "shell/arcana/terrain.js",
+    "blob": "0a56805683f5f153a08b100868c983cbace61bd3",
+    "publicSource": "verified",
+    "function": "mesa(cx,cz,r,h) within atlas topology",
+    "parameterControl": {
+      "cx": -10,
+      "cz": 6,
+      "r": 4.4,
+      "h": 1.55
+    },
+    "note": "authored flat-topped irregular steep-sided reference, not evidence of causal mesa geomorphology or true vertical rock; preserve prior source and use as a geometric control"
+  },
+  "criteria": {
+    "flatMaxErrorM": 1e-9,
+    "smoothRMSErrorM": 0.25,
+    "smoothMaxErrorM": 0.75,
+    "sharpCrestHeightErrorM": 0.5,
+    "sharpCrestLocationErrorM": 0.5,
+    "scarpTransitionWidthM": 1,
+    "coarseNodePreservationM": 0.000001,
+    "discreteLedgerResidualQuanta": 0,
+    "sharedEdgePositionToleranceM": 0.000001,
+    "discretePerCellVolumeResidualM3": 1e-7,
+    "discreteRegionNumericalResidualM3": 0.0001,
+    "meshQueryAgreementM": 1e-7,
+    "mesaSummitErrorM": 0.05,
+    "mesaSampleMaxErrorM": 0.3,
+    "mesaReferenceEdge": "retain flat summit and narrow irregular flank; old exact Strand operator as geometric reference"
+  },
+  "scope": "adaptive four-edge conforming fans; discrete reconstruction not fine oracle, exact historical nodal and signed triangle integrals, analytic source separately qualified; true vertical discontinuity remains TS05/06 signed volume"
+}
