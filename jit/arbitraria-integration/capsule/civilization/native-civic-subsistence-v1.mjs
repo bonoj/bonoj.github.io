@@ -1,5 +1,5 @@
 // BIO04A: native paid civic founder and one bounded daily work slot; the ecology ledger owns all food proxy shares.
-import {localNeighbors} from './propagation-v1.mjs';
+import {localNeighbors} from '../environment/propagation-v1.mjs';
 export const CIVIC_POLICY=Object.freeze({id:'native-civic-seed-subsistence-v1',admitDay:91,eligibility:'cereal-seed-proxy-v1',openingRation:180,dailyRation:60,gatherBudget:120,carryCapacity:240,rationCapacity:480,maxMoveEdges:2,shortfallLimit:5,qualification:'declared modeled cereal-seed nutritional proxy quanta, no calibrated human food/body mass, energy or real edible species claim'});
 const P=CIVIC_POLICY,req=(v,m)=>{if(!v)throw Error(m)},cp=x=>structuredClone(x),sum=a=>a.reduce((s,x)=>s+x,0),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 export function createCivic(scope,api,mode){
