@@ -94,7 +94,7 @@ A generated mountain pass, crater lake, mineral-rich volcanic range and river fo
 
 ## Layer II — wild living world (selected after DT005C)
 
-**Active detailed plan:** [BIOLOGY.md](BIOLOGY.md) · [BIOLOGY-FRONTIER.json](BIOLOGY-FRONTIER.json). DT005C completed; [present geography registry](PRESENT-GEOGRAPHY.md) is the exact bounded input, not a new owner. BIO01A first: extend native habitat response and show actual guild evolution; no hand-authored tree placement or invented soil chemistry.
+**Active detailed plan:** [BIOLOGY.md](BIOLOGY.md) · [BIOLOGY-FRONTIER.json](BIOLOGY-FRONTIER.json). DT005C completed; [present geography registry](PRESENT-GEOGRAPHY.md) is the exact bounded input, not a new owner. BIO01A qualified and live: [habitat response contract](HABITAT-CONTRACT.md) · [current living habitat viewer](https://bonoj.github.io/jit/arbitraria-integration/living-habitats.html?origin=historical&experiment=habitat&v=4407a9a91ec13619385166c619af5cb44b516d0c). Actual differing growth/stress under matched physical source and forcing, declared drier control. BIO01B explicit finite propagule establishment and local succession selected; no hand-authored vegetation or invented soil chemistry.
 
 Make environments *live* even before people enter them. Reuse the existing Sylva natural nutrient-equivalent guilds, native ecology/water, forest placement and ACT embodiment rather than invent parallel ecological clocks.
 

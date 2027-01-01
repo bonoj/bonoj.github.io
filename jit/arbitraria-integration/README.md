@@ -5,7 +5,8 @@ One persistent world engine, with the public execution branch as the active deve
 ## Start here
 
 - **[Master world roadmap](ROADMAP.md)** — all 67 systems, ownership, scale, five cooperating world-development layers, and priorities.
-- **[Wild ecology](BIOLOGY.md)** · [BIO frontier](BIOLOGY-FRONTIER.json) — BIO01A selected: native habitat input/response, then succession, wild populations and ecological subsistence.
+- **[Wild ecology](BIOLOGY.md)** · [BIO frontier](BIOLOGY-FRONTIER.json) — BIO01A native habitat response qualified; BIO01B establishment/propagation and succession selected, then wild populations and ecological subsistence.
+- **[Habitat response contract](HABITAT-CONTRACT.md)** · [current living habitat viewer](https://bonoj.github.io/jit/arbitraria-integration/living-habitats.html?origin=historical&experiment=habitat&v=4407a9a91ec13619385166c619af5cb44b516d0c) — actual guild ecology and declared drier contrast over 60 modeled days.
 - **[Present geography registry](PRESENT-GEOGRAPHY.md)** · [exact manifest](PRESENT-GEOGRAPHY.json) — DT005C qualified; four reusable historical regions, one matched supplied control and separate warm entry.
 - **[Detailed deep-time program](DEEP-TIME.md)** — bounded geology DT001–DT005C qualified and parked; further work only when a specific physical interface is needed.
 - **[Geographic affordance contract](GEOGRAPHIC-AFFORDANCE-CONTRACT.md)** — four independent native regions, matched ecology/forcing, unoccupied candidate and route/parcel/soil queries.
