@@ -1,0 +1,24 @@
+import {FIELD_SOIL_POLICY as SOIL} from './field-soil-v1.mjs';
+const req=(v,m)=>{if(!v)throw Error(m)},cp=x=>JSON.parse(JSON.stringify(x)),int=x=>Number.isSafeInteger(x)&&x>=0,same=(a,b)=>a?.length===b?.length&&a.every((v,i)=>Math.abs(v-b[i])<1e-9);
+export const MANAGEMENT=Object.freeze({restBelow:450000,restDays:3,maxRest:4,minimumReserveFraction:.5,recoverPermille:300,organicCapacity:300000,carrierCapacity:25000,storageDays:2,maxApplications:6,authority:'modeled management: newly recovered nonfood processing residue within tracked crop nutrient output, finite aging and actual application to detritus; mineral release only by native ecology'});
+export const rested=(s,r)=>!!r?.rotation&&r.rotation.until>s.start;
+export function rotationDecision(s,population){
+ const p=MANAGEMENT,events=[];if(!s.management.rotation)return events;
+ const active=Object.values(s.records).filter(r=>rested(s,r)),room=Math.max(0,p.maxRest-active.length);
+ if(population.food<population.population*p.minimumReserveFraction||!room)return events;
+ const candidates=Object.values(s.records).filter(r=>!rested(s,r)&&!r.wet&&r.seed&&['residue','unplanted'].includes(r.stage)&&r.soil.nutrientUnits<p.restBelow).sort((a,b)=>a.soil.nutrientUnits-b.soil.nutrientUnits||a.cell-b.cell);
+ for(const r of candidates.slice(0,room)){const q={cell:r.cell,epoch:r.epoch,seedId:r.seed.id,since:s.start,until:s.start+p.restDays*s.dayTicks,openingNutrient:r.soil.nutrientUnits,food:population.food,population:population.population};r.rotation=q;if(r.fallowSince===null)r.fallowSince=s.start;s.rotationEvents.push(q);events.push(q);s.revision++;}
+ return events;
+}
+export function organicHeld(s){return Object.values(s.organicLots).reduce((n,x)=>n+x.units,0);}
+export function recoverOrganic(s,{lot,actor,cell,epoch,at,available}){
+ if(!s.management.return)return 0;req(typeof actor==='string'&&typeof lot==='string'&&int(available),'actual new harvest processing residue provenance');
+ const units=Math.min(Math.floor(available*MANAGEMENT.recoverPermille/1000),MANAGEMENT.organicCapacity-organicHeld(s),MANAGEMENT.carrierCapacity);if(units<=0)return 0;const id='organic:'+lot;req(!s.organicLots[id],'unique organic lot');s.organicLots[id]={id,lot,cell,epoch,units,phase:'raw',owner:actor,at};s.organicCaptured+=units;return units;
+}
+export function depositOrganic(s,delivery){for(const l of delivery.lots){const q=s.organicLots['organic:'+l.id];if(!q)continue;req(q.phase==='raw'&&q.owner===delivery.actor&&q.lot===l.id&&Array.isArray(delivery.point),'actual unloaded crop-derived organic custody');q.phase='depot';q.owner=delivery.facility;q.point=cp(delivery.point);q.face=delivery.face;q.depositedAt=delivery.at;q.readyAt=delivery.at+MANAGEMENT.storageDays*s.dayTicks;s.revision++;}}
+export function organicOffers(s){return Object.values(s.organicLots).filter(q=>q.phase==='depot').sort((a,b)=>a.readyAt-b.readyAt||a.id.localeCompare(b.id));}
+export function organicPickupOffer(s,j,actor){const q=s.organicLots[j.organicId];return q&&q.phase==='depot'&&q.owner===j.facility&&same(q.point,j.from)&&q.units===j.organicUnits&&q.readyAt<=j.at&&!Object.values(s.organicLots).some(v=>v.phase==='carried'&&v.owner===actor)?q:null;}
+export function organicApplyOffer(s,j,actor){const q=s.organicLots[j.organicId],r=s.records[j.plot];return q&&q.phase==='carried'&&q.owner===actor&&q.units===j.organicUnits&&r&&!r.wet&&['residue','unplanted'].includes(r.stage)&&r.soil.nutrientUnits<MANAGEMENT.restBelow?q:null;}
+export function pickupOrganic(s,j,actor,at){const q=organicPickupOffer(s,j,actor);req(q&&j.kind==='organic-pickup'&&at===j.end,'actual ready organic lot and exclusive actor');q.phase='carried';q.owner=actor;q.pickedAt=at;s.revision++;return cp(q);}
+export function applyOrganic(s,j,actor,at){const q=organicApplyOffer(s,j,actor);req(q&&j.kind==='organic-apply'&&at===j.end,'actual carried organic and eligible dry bare plot');delete s.organicLots[q.id];s.organicApplied+=q.units;s.nutrientReturned+=q.units;s.soilEvents.push({kind:'organic-return',cell:j.plot,epoch:Math.max(1,s.records[j.plot].epoch),units:q.units,at,organicId:q.id});s.organicApplications.push({id:q.id,source:q.cell,cell:j.plot,units:q.units,at,actor,day:s.day});s.revision++;return {id:q.id,cell:j.plot,units:q.units,at};}
+export function verifyOrganic(s){const held=organicHeld(s),carried=new Set();req(int(s.organicCaptured)&&int(s.organicApplied)&&held===s.organicCaptured-s.organicApplied&&held<=MANAGEMENT.organicCapacity,'exact organic custody');for(const [id,q]of Object.entries(s.organicLots)){req(q.id===id&&id==='organic:'+q.lot&&int(q.units)&&q.units>0&&q.units<=MANAGEMENT.carrierCapacity&&['raw','depot','carried'].includes(q.phase)&&typeof q.owner==='string','unique actual organic lot');if(q.phase==='carried'){req(!carried.has(q.owner),'one carried organic lot');carried.add(q.owner);}if(q.phase==='depot')req(int(q.readyAt)&&Array.isArray(q.point),'dated actual depot location');}return held;}
