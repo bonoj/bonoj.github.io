@@ -1,0 +1,26 @@
+// BIO03B: two exact native local worlds observed on one accepted calendar.
+// Never aggregate the overlapping local cell pools into a global inventory.
+import {recoverPresentTransport,digest} from './present-source-transport-v1.mjs';
+import {loadGeographyRegistry,lookupGeography} from './present-geography-registry-v1.mjs';
+import {openHabitatWorld} from './present-habitat-search-owner-v1.mjs';
+import {openSeasonalRegion} from './present-seasonal-habitat-owner-v1.mjs';
+import {REGIONAL_PAIRS,qualifySeam,surveySeam,createPortalInspection} from './regional-habitat-seam-v1.mjs';
+const req=(v,m)=>{if(!v)throw Error(m)},cp=x=>structuredClone(x),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+export async function openRegionalHabitat({pair='basin-east',experiment='rich-trophic',entry='fresh',checkpoint=null,readSource,onProgress=()=>{}}={}){
+ const spec=REGIONAL_PAIRS[pair];req(spec&&['rich-trophic','depleted-trophic'].includes(experiment),'unknown regional habitat pair or experiment');req(entry==='fresh'?!checkpoint:entry==='restore-fresh'&&checkpoint,'regional checkpoint scope');
+ const registry=await loadGeographyRegistry(readSource?{read:readSource}:{}),ea=lookupGeography(registry,spec.a),eb=lookupGeography(registry,spec.b);req(ea.role==='registered-region'&&eb.role==='registered-region','unregistered region');
+ const [sa,sb]=await Promise.all([recoverPresentTransport(spec.a,{read:readSource}),recoverPresentTransport(spec.b,{read:readSource})]),geometry=qualifySeam(pair,sa,sb),geometrySHA=await digest(geometry);
+ const initA=ck=>(spec.a==='historical'?openHabitatWorld:openSeasonalRegion)({mode:spec.a,experiment,entry:ck?'restore-fresh':'fresh',checkpoint:ck,readSource,onProgress:q=>onProgress({...q,region:spec.a})});
+ const initB=ck=>openSeasonalRegion({mode:spec.b,experiment,entry:ck?'restore-fresh':'fresh',checkpoint:ck,readSource,onProgress:q=>onProgress({...q,region:spec.b})});
+ let [a,b]=await Promise.all([initA(checkpoint?.a),initB(checkpoint?.b)]),busy=false,report=null,stamp=null,geometrySent=false;
+ req(same(a.calendar,b.calendar)&&a.horizon===b.horizon&&a.inspect().now===b.inspect().now,'incompatible paired native time');
+ if(checkpoint)req(checkpoint.schema===1&&checkpoint.kind==='regional-habitat-checkpoint'&&checkpoint.pair===pair&&checkpoint.experiment===experiment&&checkpoint.geometrySHA===geometrySHA&&checkpoint.at===a.inspect().now,'regional checkpoint identity');
+ const getPacket=(owner,includeHistory=false)=>owner.observation({includeHistory});
+ const atCell=(owner,i)=>{const n=owner.descriptor.frame.size,s=owner.descriptor.frame.spacing;return owner.query((i%n-(n-1)/2)*s,(Math.floor(i/n)-(n-1)/2)*s);};
+ function actualSurvey(){const aPacket=getPacket(a),bPacket=getPacket(b),k=[aPacket.clock.now,aPacket.summary.environmentDigest,bPacket.summary.environmentDigest].join('|');if(stamp!==k){report=surveySeam(geometry,aPacket,bPacket,i=>atCell(a,i),i=>atCell(b,i));stamp=k;}return cp(report);}
+ let inspection=createPortalInspection(geometry,actualSurvey);function save(){req(!busy,'paired snapshot during evolution');return {schema:1,kind:'regional-habitat-checkpoint',pair,experiment,at:a.inspect().now,geometrySHA,a:a.checkpoint(),b:b.checkpoint(),inspection:inspection.inspect()};}
+ if(checkpoint)req(checkpoint.inspection.pending.length===0&&checkpoint.inspection.journal.length===0,'inspection receipt is not a persistable active migration lease');
+ async function advanceTo(target){req(!busy&&Number.isSafeInteger(target)&&target>=a.inspect().now,'nonmonotonic/concurrent regional clock');const before={at:a.inspect().now,a:a.observation({includeFrame:false,includeHistory:false}).summary.environmentDigest,b:b.observation({includeFrame:false,includeHistory:false}).summary.environmentDigest};busy=true;try{await a.advanceTo(target);await b.advanceTo(target);req(a.inspect().now===b.inspect().now,'regional clock disagreement');return {at:a.inspect().now};}catch(err){[a,b]=await Promise.all([initA(null),initB(null)]);await a.advanceTo(before.at);await b.advanceTo(before.at);stamp=null;report=null;req(a.inspect().now===before.at&&b.inspect().now===before.at&&a.observation({includeFrame:false}).summary.environmentDigest===before.a&&b.observation({includeFrame:false}).summary.environmentDigest===before.b,'paired rollback mismatch');throw err;}finally{busy=false;}}
+ function observation({includeFrame=true,includeHistory=false,includeCompanion=true,includePortal=false}={}){const p=a.observation({includeFrame,includeHistory});const q={...p,pair,regionalClock:{at:p.clock.now,companionAt:b.inspect().now,geometrySHA,sourceMode:spec.a,targetMode:spec.b,globalInventoryAdmitted:false},...(includeCompanion?{companion:b.observation({includeFrame:true,includeHistory:false})}:{}),...(includePortal?{portal:actualSurvey(),portalGeometry:cp(geometry)}:{})};return q;}
+ return {advanceTo,observation,actualSurvey,geometry:cp(geometry),geometrySHA,pair,experiment,calendar:a.calendar,horizon:a.horizon,descriptor:a.descriptor,query:(x,z)=>a.query(x,z),queryWorld:(x,z)=>a.queryWorld(x,z),position:id=>a.position(id),inspect:()=>a.inspect(),companionInspect:()=>b.inspect(),checkpoint:save,prepareInspection:input=>inspection.prepare(input),commitInspection:token=>inspection.commit(token),abortInspection:token=>inspection.abort(token),inspection:()=>inspection.inspect()};
+}
