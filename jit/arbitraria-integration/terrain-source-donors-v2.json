@@ -1,0 +1,36 @@
+{
+  "schema": 2,
+  "parent": "terrain-source-donors-v1.json",
+  "decision": "human asked about mesas and sheer cliffs; preserve exact prior donor and qualify geometry without making authored forms canonical geological history",
+  "sources": [
+    {
+      "repo": "bonoj/Abyss",
+      "visibility": "public verified",
+      "commit": "409c86a6d78738e54007a7273390d4b801d710d6",
+      "path": "shell/arcana/terrain.js",
+      "blob": "0a56805683f5f153a08b100868c983cbace61bd3",
+      "symbol": "mesa(cx,cz,r,h) within atlas topology",
+      "actual": "flat topped irregular radial boundary and 1.05m flank transition; signed positive-solid mesh, local marching tetrahedra and contact",
+      "limitation": "authored geometry reference, not causal mesa history or exact vertical topology"
+    },
+    {
+      "repo": "bonoj/bonoj.github.io",
+      "path": "jit/painterly-world/engine/substrate/strand-terrain.mjs",
+      "blob": "2f1324ec5a71a289fd2b22a632362915d2cce50b",
+      "actual": "public r160 adapter of same mesa and positive-solid field",
+      "limitation": "bounded signed volume donor, not yet adopted native volume in Arbitraria"
+    },
+    {
+      "path": "capsule/qualification/beyond/geological-history.mjs",
+      "actual": "stratigraphy, resistance-weighted erosion, block tilt, fault and incision; ingredients for causal retained plateau",
+      "limitation": "actual geological material provenance and erosion coupling still DT004A/B"
+    }
+  ],
+  "benchmark": "terrain-benchmark-extension-v2.json",
+  "evidence": "evidence/TS03A-conforming-conservative-meso.json",
+  "placement": [
+    "TS03A known geometric mesa fixture qualified",
+    "TS04/DT004B causal mesa/caprock/erosion/volume basis",
+    "TS05/06 true vertical, undercut, occupancy and contact"
+  ]
+}

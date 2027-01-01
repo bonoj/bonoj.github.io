@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "track": "arbitraria-integration",
-  "sequence": 31,
-  "milestone": "DT004A-TS03-conservative-meso-refinement",
+  "sequence": 32,
+  "milestone": "DT004A-TS04-water-and-erosion-on-authoritative-meso",
   "status": "ready",
-  "question": "Can feature-constrained local refinement recover supported sharp relief and reduce native/mesh discrepancy without silently changing known anchors or discrete material volume?",
-  "comparator": "DT004R0 known 32m fixture: 4m sample loses 5m crest height and shifts 1.25m, 1m loses 1m, 0.25m oracle sampled recovers target crest; ideal scarp width 3.625m vs .875m at 1m. Actual DT002B broad fold section only .212m max reference error; actual DT003A crater native bilinear/triangle section discrepancy max 1.63m/1.50m, no fine oracle, exact signed ledger. All six previous canonical histories exact.",
-  "next": "Execute TS03 first bounded increment in DT004A and TERRAIN-SCALES.md using exact DT004R0 query/benchmark evidence and terrain-benchmark-contract-v1.json. Use the qualified actual analytic prior + fold component and known sharp/scarp/smooth/flat references to choose local feature-aware tessellation/sample resolution, measure actual crest and cross-sections against predeclared targets. Preserve prior grid anchor heights and declared volume/ledger; discrete crater/volcanic and shear histories have no fine physical oracle: use conservative explicitly labeled reconstruction/reference or admit a new bounded physical representation with exact transfer accounting, never rerun old allocation on a finer grid as if unchanged. Investigate measured bilinear native query versus existing triangle surface mismatch, establish a single physical surface query for affected qualified refined patches and shared edges. Reuse Strand locality and actual integrated host, no isolated project, global blur, arbitrary synthetic crests, dense planet mesh or shadow work. Deliver real locally refined geometry where qualified, targeted native/browser/live proof, no private writes/Actions or unauthorized private source relay. TS04 coupled erosion/water follows once physical representation admission is earned.",
+  "question": "Can the actual water and erosion owners mature this refined geological terrain without reintroducing conflicting surface, water or material authority?",
+  "comparator": "TS03A: actual Strand mesa control max error 1.06446m→0.08530m with full summit retained; sharp crest 5m previous loss→0. Real crater large 767/15876 refined cells, small410, identical coarse anchors, shared edges and meso mesh physical query. Conservative discrete per-cell integral <4.55e-13m³ residual; no new source mass. Actual native/browser selected meshes exact, warm separate. Coarse source water datum projected over refined mesh only; actual water/erosion coupling remains next.",
+  "next": "Execute DT004A / TS04 in DEEP-TIME.md and TERRAIN-SCALES.md. Recover exact TS03A meso physical surface, existing native landscape/water/erosion/soil contracts, Crucible shallow-water and true-flat hydraulic reference. Establish conservative coarse↔resolved surface hydraulic area/volume/flux mapping (native source water currently coarse; actual meso renderer clips source datum without changing inventory); use actual physical surface for affected grade/flow and terrain contact where supported. Matched rain/no rain, erosion on/off, dry/retained basin and steep/ridge/mesa-relevant controls. Native finite sediment redistribution with exact/bounded transfer and explicit external terms; no decorative river or renderer-authorized water. Distinguish physical erodible geology from non-erodible hydraulic offsets. Add the causal mesa/flat summit and true cliff requirements from the Strand reference to TS04/DT004B and TS05–06; no source material resistance invented until qualified. Keep actual warm woodland and prior crater/volcanic histories, targeted integrated native/browser/live proof, no isolated JIT, global smoothing, unrelated shadows or private writes/Actions.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
@@ -130,185 +130,525 @@
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/temporal-v3.html?v=b0a31381f5dcb5bc2f98d4fef4a3e4f438867d72"
   },
   "last": {
-    "id": "DT004R0-source-qualified-feature-resolution",
-    "status": "complete-native",
-    "at": "2027-01-01T04:03:15.227Z",
-    "source": "3f18cf1daa9df582df3e9dea45468ce12741d1f3",
-    "nativeRun": 53085711584,
-    "evidence": "evidence/DT004R0-feature-source-and-sharpness-benchmarks.json",
+    "id": "TS03A-conforming-conservative-meso",
+    "status": "complete",
+    "at": "2027-01-01T04:20:28.370Z",
+    "source": "6204fc9525b8bf71dae3c9306179bfd60b852f6c",
+    "nativeRun": 53087385990,
+    "browserRun": 53087385950,
+    "published": "ae1916ec50c6d77621f1a43d25146bef756c7184",
+    "publisher": 53087496520,
+    "observer": 53087509866,
+    "evidence": "evidence/TS03A-conforming-conservative-meso.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=ae1916ec50c6d77621f1a43d25146bef756c7184",
+    "priorWitness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
     "proof": {
-      "benchmark": "24ac08ab772f30411ba1b41dab9be3ad7b0883f469403d6d6ffdb33bc264788d",
-      "sharp": [
-        {
-          "spacing": 4,
-          "vertices": 81,
-          "maxErrorM": 7.362500000000004,
-          "rmsErrorM": 1.1635008002465221,
-          "maxTriangleBilinearDifferenceM": 2.8000000000000007,
-          "crest": {
-            "x": 0,
-            "height": 21,
-            "referenceX": 1.25,
-            "referenceHeight": 26,
-            "heightErrorM": 5,
-            "locationErrorM": 1.25
-          },
-          "scarpTransitionM": null
-        },
-        {
-          "spacing": 1,
-          "vertices": 1089,
-          "maxErrorM": 2,
-          "rmsErrorM": 0.14484589322185357,
-          "maxTriangleBilinearDifferenceM": 0.7000000000000028,
-          "crest": {
-            "x": 1,
-            "height": 25,
-            "referenceX": 1.25,
-            "referenceHeight": 26,
-            "heightErrorM": 1,
-            "locationErrorM": 0.25
-          },
-          "scarpTransitionM": null
-        },
-        {
-          "spacing": 0.25,
-          "vertices": 16641,
-          "maxErrorM": 0.5,
-          "rmsErrorM": 0.017919967221275444,
-          "maxTriangleBilinearDifferenceM": 0.1750000000000007,
+      "fixtureProof": {
+        "sharp": {
+          "maxErrorM": 0.9000000000000021,
+          "rmsErrorM": 0.022708539239556246,
+          "coarseMaxErrorM": 7.362500000000004,
+          "crestHeightErrorM": 0,
+          "crestLocationErrorM": 0,
           "crest": {
             "x": 1.25,
-            "height": 26,
-            "referenceX": 1.25,
-            "referenceHeight": 26,
-            "heightErrorM": 0,
-            "locationErrorM": 0
+            "y": 26,
+            "truth": 26
           },
-          "scarpTransitionM": null
-        }
-      ],
-      "scarp": [
-        {
-          "spacing": 4,
-          "vertices": 81,
-          "maxErrorM": 9.75,
-          "rmsErrorM": 1.8501761405262913,
-          "maxTriangleBilinearDifferenceM": 0,
-          "crest": {
-            "x": 4,
-            "height": 14,
-            "referenceX": 0.75,
-            "referenceHeight": 14,
-            "heightErrorM": 0,
-            "locationErrorM": 3.25
+          "known": {
+            "x": 1.25,
+            "y": 26,
+            "truth": 26
           },
-          "scarpTransitionM": 3.625
+          "transitionWidthM": null,
+          "report": {
+            "sourceNodes": 81,
+            "refinedCells": 33,
+            "transitionCells": 17,
+            "totalCells": 64,
+            "triangles": 22492,
+            "cellVertexRefs": 12446,
+            "changedCells": 64,
+            "dirtyChunks": 1,
+            "totalChunks": 1,
+            "maxCellVolumeResidualM3": 46.31770833333326,
+            "globalIntegralDeltaM3": -24.923958333334667,
+            "boundedFallbacks": 0,
+            "reference": "qualified analytic model with exact recorded anchors; volume not inferred"
+          }
         },
-        {
-          "spacing": 1,
-          "vertices": 1089,
-          "maxErrorM": 7.5,
-          "rmsErrorM": 0.7247701903319247,
-          "maxTriangleBilinearDifferenceM": 0,
+        "smooth": {
+          "maxErrorM": 0.12270805244696437,
+          "rmsErrorM": 0.01245033569629229,
+          "coarseMaxErrorM": 4.784246255386314,
+          "crestHeightErrorM": 0,
+          "crestLocationErrorM": 0,
           "crest": {
-            "x": 1,
-            "height": 14,
-            "referenceX": 0.75,
-            "referenceHeight": 14,
-            "heightErrorM": 0,
-            "locationErrorM": 0.25
+            "x": 1.25,
+            "y": 18.450761334882106,
+            "truth": 18.450761334882106
           },
-          "scarpTransitionM": 0.875
+          "known": {
+            "x": 1.25,
+            "y": 18.450761334882106,
+            "truth": 18.450761334882106
+          },
+          "transitionWidthM": null,
+          "report": {
+            "sourceNodes": 81,
+            "refinedCells": 28,
+            "transitionCells": 19,
+            "totalCells": 64,
+            "triangles": 7118,
+            "cellVertexRefs": 4183,
+            "changedCells": 64,
+            "dirtyChunks": 1,
+            "totalChunks": 1,
+            "maxCellVolumeResidualM3": 47.98697141273243,
+            "globalIntegralDeltaM3": 5.37933934148532,
+            "boundedFallbacks": 0,
+            "reference": "qualified analytic model with exact recorded anchors; volume not inferred"
+          }
         },
-        {
-          "spacing": 0.25,
-          "vertices": 16641,
+        "flat": {
+          "maxErrorM": 0,
+          "rmsErrorM": 0,
+          "coarseMaxErrorM": 0,
+          "crestHeightErrorM": 0,
+          "crestLocationErrorM": 0,
+          "crest": {
+            "x": -16,
+            "y": 6,
+            "truth": 6
+          },
+          "known": {
+            "x": -16,
+            "y": 6,
+            "truth": 6
+          },
+          "transitionWidthM": null,
+          "report": {
+            "sourceNodes": 81,
+            "refinedCells": 0,
+            "transitionCells": 0,
+            "totalCells": 64,
+            "triangles": 128,
+            "cellVertexRefs": 256,
+            "changedCells": 64,
+            "dirtyChunks": 1,
+            "totalChunks": 1,
+            "maxCellVolumeResidualM3": 0,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "qualified analytic model with exact recorded anchors; volume not inferred"
+          }
+        },
+        "scarp": {
           "maxErrorM": 6,
-          "rmsErrorM": 0.3742697169310832,
-          "maxTriangleBilinearDifferenceM": 0,
+          "rmsErrorM": 0.2651630356015692,
+          "coarseMaxErrorM": 9.75,
+          "crestHeightErrorM": 0,
+          "crestLocationErrorM": 0,
           "crest": {
             "x": 0.75,
-            "height": 14,
-            "referenceX": 0.75,
-            "referenceHeight": 14,
-            "heightErrorM": 0,
-            "locationErrorM": 0
+            "y": 14,
+            "truth": 14
           },
-          "scarpTransitionM": 0.125
-        }
-      ],
-      "actualRidge": {
-        "feature": "plate:contact:one:10000",
-        "gridNodeReferenceMaxErrorM": 0,
-        "reference": "verified analytic prior plus known historical fold delta, not admitted finer physical terrain",
-        "sectionMaxErrorM": 0.21167681577924924,
-        "sectionRMSErrorM": 0.05750257745124115,
-        "sampledCrest": {
-          "x": 8,
-          "y": 48.466072
+          "known": {
+            "x": 0.75,
+            "y": 14,
+            "truth": 14
+          },
+          "transitionWidthM": 0.125,
+          "report": {
+            "sourceNodes": 81,
+            "refinedCells": 8,
+            "transitionCells": 16,
+            "totalCells": 64,
+            "triangles": 8576,
+            "cellVertexRefs": 4840,
+            "changedCells": 64,
+            "dirtyChunks": 1,
+            "totalChunks": 1,
+            "maxCellVolumeResidualM3": 63.99999999999966,
+            "globalIntegralDeltaM3": 511.9999999999982,
+            "boundedFallbacks": 0,
+            "reference": "qualified analytic model with exact recorded anchors; volume not inferred"
+          }
         },
-        "knownModelCrest": {
-          "x": 8.5,
-          "y": 48.47593739940936
+        "mesa": {
+          "maxErrorM": 0.08529753570758647,
+          "rmsErrorM": 0.003211958843332488,
+          "coarseMaxErrorM": 1.0644587497366746,
+          "crestHeightErrorM": 0,
+          "crestLocationErrorM": 0.125,
+          "crest": {
+            "x": -13.75,
+            "y": 2.7,
+            "truth": 2.7
+          },
+          "known": {
+            "x": -13.875,
+            "y": 2.698135238667678,
+            "truth": 2.7
+          },
+          "transitionWidthM": null,
+          "report": {
+            "sourceNodes": 81,
+            "refinedCells": 8,
+            "transitionCells": 10,
+            "totalCells": 64,
+            "triangles": 8519,
+            "cellVertexRefs": 4789,
+            "changedCells": 64,
+            "dirtyChunks": 1,
+            "totalChunks": 1,
+            "maxCellVolumeResidualM3": 4.591235672049002,
+            "globalIntegralDeltaM3": 5.647460685341684,
+            "boundedFallbacks": 0,
+            "reference": "qualified analytic model with exact recorded anchors; volume not inferred"
+          }
         }
       },
-      "craters": {
-        "small": {
-          "rimPeakRangeM": [
-            3.273950000000001,
-            6.388034080011739
-          ],
-          "rimRadiusRangeM": [
-            28.25,
-            32
-          ],
-          "maxNativeVsMeshDifferenceM": 1.6265709524163867,
-          "netQuanta": 0
+      "regions": {
+        "volcano-repeat": {
+          "heightSHA": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+          "mesoSHA": "84987ae8919bb0c60721004a8d25eac5c2214b864b876fbe25e5add55473424b",
+          "anchorErrorM": 0,
+          "seamErrorM": 0,
+          "meshQueryErrorM": 0,
+          "oldInterpolationMismatchM": 0,
+          "reconstructionVsOldBilinearM": 0,
+          "report": {
+            "sourceNodes": 16129,
+            "refinedCells": 815,
+            "transitionCells": 489,
+            "totalCells": 15876,
+            "triangles": 101776,
+            "cellVertexRefs": 105100,
+            "changedCells": 15876,
+            "dirtyChunks": 169,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 4.547473508864641e-13,
+            "globalIntegralDeltaM3": -4.656612873077393e-10,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+          }
         },
-        "large": {
-          "rimPeakRangeM": [
-            10.747139336902507,
-            13.821286480294518
-          ],
-          "rimRadiusRangeM": [
-            59.5,
-            62.25
-          ],
-          "maxNativeVsMeshDifferenceM": 1.4979627012513426,
-          "netQuanta": 0
+        "impact-large": {
+          "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+          "anchorErrorM": 0,
+          "seamErrorM": 0,
+          "meshQueryErrorM": 0,
+          "oldInterpolationMismatchM": 1.4979627012513426,
+          "reconstructionVsOldBilinearM": 0.9111607684551188,
+          "report": {
+            "sourceNodes": 16129,
+            "refinedCells": 767,
+            "transitionCells": 443,
+            "totalCells": 15876,
+            "triangles": 99238,
+            "cellVertexRefs": 103560,
+            "changedCells": 665,
+            "dirtyChunks": 15,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 4.547473508864641e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+          }
+        },
+        "impact-small": {
+          "heightSHA": "308641c092fdaafe72a688155e47ad133ff86a4ea755ae330c5331b6526716c4",
+          "mesoSHA": "400047d43bdce5dd5306d2abd0a72cdb4d28ac7f98d8b48182908232cfd8ace2",
+          "anchorErrorM": 0,
+          "seamErrorM": 0,
+          "meshQueryErrorM": 0,
+          "oldInterpolationMismatchM": 1.6265709524163867,
+          "reconstructionVsOldBilinearM": 1.0075180790409561,
+          "report": {
+            "sourceNodes": 16129,
+            "refinedCells": 410,
+            "transitionCells": 232,
+            "totalCells": 15876,
+            "triangles": 61398,
+            "cellVertexRefs": 81200,
+            "changedCells": 1570,
+            "dirtyChunks": 29,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 3.410605131648481e-13,
+            "globalIntegralDeltaM3": 0,
+            "boundedFallbacks": 0,
+            "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle"
+          }
+        },
+        "convergence": {
+          "heightSHA": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+          "mesoSHA": "5b391ae10aeb04741440cad5345e493e0ae034ba810f7b44179c66aa2e25f579",
+          "anchorErrorM": 0,
+          "seamErrorM": 0,
+          "meshQueryErrorM": 0,
+          "oldInterpolationMismatchM": 0,
+          "reconstructionVsOldBilinearM": 0,
+          "report": {
+            "sourceNodes": 16129,
+            "refinedCells": 457,
+            "transitionCells": 319,
+            "totalCells": 15876,
+            "triangles": 39171,
+            "cellVertexRefs": 68319,
+            "changedCells": 15876,
+            "dirtyChunks": 169,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 2.1698233333332837,
+            "globalIntegralDeltaM3": 8.06827200204134,
+            "boundedFallbacks": 0,
+            "reference": "qualified analytic model with exact recorded anchors; volume not inferred"
+          }
+        },
+        "prior": {
+          "heightSHA": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+          "mesoSHA": "61f621e83bdfc6d9fddabc3adb1ed8f97a7ddc3c92c92d283c5f7386a21dcc12",
+          "anchorErrorM": 0,
+          "seamErrorM": 0,
+          "meshQueryErrorM": 0,
+          "oldInterpolationMismatchM": 0,
+          "reconstructionVsOldBilinearM": 0,
+          "report": {
+            "sourceNodes": 16129,
+            "refinedCells": 168,
+            "transitionCells": 144,
+            "totalCells": 15876,
+            "triangles": 34571,
+            "cellVertexRefs": 65339,
+            "changedCells": 4060,
+            "dirtyChunks": 56,
+            "totalChunks": 169,
+            "maxCellVolumeResidualM3": 1.8146200000000006,
+            "globalIntegralDeltaM3": -183.0346566652879,
+            "boundedFallbacks": 0,
+            "reference": "qualified analytic model with exact recorded anchors; volume not inferred"
+          }
         }
-      },
-      "priorCanonicalExact": [
-        [
-          "prior",
-          true
-        ],
-        [
-          "ridge",
-          true
-        ],
-        [
-          "cross",
-          true
-        ],
-        [
-          "small",
-          true
-        ],
-        [
-          "large",
-          true
-        ],
-        [
-          "volc",
-          true
-        ]
-      ]
+      }
     },
-    "publication": null,
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
-    "knownIssue": "New read-only feature survey classifies analytic model contributions versus discrete/unknown physical subgrid; no new physical samples admitted yet. Actual crater bilinear native query and triangular projected surface differ by up to 1.62657m / 1.49796m in sampled rim sections. Coarse fixture crest 5m loss; resolution refinement and unified terrain contact remain DT004A/TS03, not solved. Public Abyss signed occupancy actual donor recovered; volumetric integration not yet qualified."
+    "knownIssue": "Conservative discrete reconstruction preserves exact old coarse triangle integrals and anchors but cannot recover unknowable missing subgrid geology; remaining source-lattice rim shapes not necessarily eliminated. Analytic references are not material-conserving terrain event claims. Native meso physical query now matches projected triangles; water owner still coarse, renderer uses existing water datum and wet support, refined drainage/erosion next TS04. True vertical cliffs, holes and signed volumes remain TS05–06.",
+    "live": {
+      "bytes": {
+        "commit": "ae1916ec50c6d77621f1a43d25146bef756c7184",
+        "files": 12,
+        "attempt": 2
+      },
+      "projection": {
+        "live": true,
+        "results": [
+          {
+            "mode": "volcano-repeat",
+            "sha": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+            "mesoSHA": "84987ae8919bb0c60721004a8d25eac5c2214b864b876fbe25e5add55473424b",
+            "meshError": 0.000001907191823136145,
+            "meso": {
+              "sourceNodes": 16129,
+              "refinedCells": 815,
+              "transitionCells": 489,
+              "totalCells": 15876,
+              "triangles": 101776,
+              "cellVertexRefs": 105100,
+              "changedCells": 0,
+              "dirtyChunks": 0,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 4.547473508864641e-13,
+              "globalIntegralDeltaM3": -4.656612873077393e-10,
+              "boundedFallbacks": 0,
+              "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+              "initial": false,
+              "actualVertices": 54971,
+              "actualTriangles": 101776,
+              "dirtyProjectionChunks": 0,
+              "retainedChunks": 169,
+              "replacedChunks": 0,
+              "rootPreserved": true,
+              "maxVertexErrorM": 0.000001907191823136145,
+              "waterProjection": "actual coarse source water datum and wet support clipped against resolved physical surface; no new hydraulic stock; refined flow pending TS04"
+            },
+            "draw": 109048,
+            "shadow": "off"
+          },
+          {
+            "mode": "impact-large",
+            "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+            "mesoSHA": "cd3ca98aef6595df5cfa36cfedeaed0afd61edcc9ce2e84c565bc2d4ac6d5d50",
+            "meshError": 0.000001907191823136145,
+            "meso": {
+              "sourceNodes": 16129,
+              "refinedCells": 767,
+              "transitionCells": 443,
+              "totalCells": 15876,
+              "triangles": 99238,
+              "cellVertexRefs": 103560,
+              "changedCells": 665,
+              "dirtyChunks": 15,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 4.547473508864641e-13,
+              "globalIntegralDeltaM3": 0,
+              "boundedFallbacks": 0,
+              "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+              "initial": false,
+              "actualVertices": 53656,
+              "actualTriangles": 99238,
+              "dirtyProjectionChunks": 20,
+              "retainedChunks": 149,
+              "replacedChunks": 20,
+              "rootPreserved": true,
+              "maxVertexErrorM": 0.000001907191823136145,
+              "waterProjection": "actual coarse source water datum and wet support clipped against resolved physical surface; no new hydraulic stock; refined flow pending TS04"
+            },
+            "draw": 106316,
+            "shadow": "off"
+          },
+          {
+            "mode": "impact-small",
+            "sha": "308641c092fdaafe72a688155e47ad133ff86a4ea755ae330c5331b6526716c4",
+            "mesoSHA": "400047d43bdce5dd5306d2abd0a72cdb4d28ac7f98d8b48182908232cfd8ace2",
+            "meshError": 0.0000019050292863198592,
+            "meso": {
+              "sourceNodes": 16129,
+              "refinedCells": 410,
+              "transitionCells": 232,
+              "totalCells": 15876,
+              "triangles": 61398,
+              "cellVertexRefs": 81200,
+              "changedCells": 1570,
+              "dirtyChunks": 29,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 3.410605131648481e-13,
+              "globalIntegralDeltaM3": 0,
+              "boundedFallbacks": 0,
+              "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+              "initial": false,
+              "actualVertices": 34386,
+              "actualTriangles": 61398,
+              "dirtyProjectionChunks": 33,
+              "retainedChunks": 136,
+              "replacedChunks": 33,
+              "rootPreserved": true,
+              "maxVertexErrorM": 0.0000019050292863198592,
+              "waterProjection": "actual coarse source water datum and wet support clipped against resolved physical surface; no new hydraulic stock; refined flow pending TS04"
+            },
+            "draw": 67034,
+            "shadow": "off"
+          },
+          {
+            "mode": "convergence",
+            "sha": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+            "mesoSHA": "5b391ae10aeb04741440cad5345e493e0ae034ba810f7b44179c66aa2e25f579",
+            "meshError": 0.000001906249998739895,
+            "meso": {
+              "sourceNodes": 16129,
+              "refinedCells": 457,
+              "transitionCells": 319,
+              "totalCells": 15876,
+              "triangles": 39171,
+              "cellVertexRefs": 68319,
+              "changedCells": 15876,
+              "dirtyChunks": 169,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 2.1698233333332837,
+              "globalIntegralDeltaM3": 8.06827200204134,
+              "boundedFallbacks": 0,
+              "reference": "qualified analytic model with exact recorded anchors; volume not inferred",
+              "initial": false,
+              "actualVertices": 23122,
+              "actualTriangles": 39171,
+              "dirtyProjectionChunks": 169,
+              "retainedChunks": 0,
+              "replacedChunks": 169,
+              "rootPreserved": true,
+              "maxVertexErrorM": 0.000001906249998739895,
+              "waterProjection": "actual coarse source water datum and wet support clipped against resolved physical surface; no new hydraulic stock; refined flow pending TS04"
+            },
+            "draw": 44695,
+            "shadow": "off"
+          },
+          {
+            "mode": "prior",
+            "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+            "mesoSHA": "61f621e83bdfc6d9fddabc3adb1ed8f97a7ddc3c92c92d283c5f7386a21dcc12",
+            "meshError": 0.0000018981933607165047,
+            "meso": {
+              "sourceNodes": 16129,
+              "refinedCells": 168,
+              "transitionCells": 144,
+              "totalCells": 15876,
+              "triangles": 34571,
+              "cellVertexRefs": 65339,
+              "changedCells": 4060,
+              "dirtyChunks": 56,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 1.8146200000000006,
+              "globalIntegralDeltaM3": -183.0346566652879,
+              "boundedFallbacks": 0,
+              "reference": "qualified analytic model with exact recorded anchors; volume not inferred",
+              "initial": false,
+              "actualVertices": 20769,
+              "actualTriangles": 34571,
+              "dirtyProjectionChunks": 68,
+              "retainedChunks": 101,
+              "replacedChunks": 68,
+              "rootPreserved": true,
+              "maxVertexErrorM": 0.0000018981933607165047,
+              "waterProjection": "actual coarse source water datum and wet support clipped against resolved physical surface; no new hydraulic stock; refined flow pending TS04"
+            },
+            "draw": 39999,
+            "shadow": "off"
+          },
+          {
+            "mode": "volcano-repeat",
+            "sha": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+            "mesoSHA": "84987ae8919bb0c60721004a8d25eac5c2214b864b876fbe25e5add55473424b",
+            "meshError": 0.000001907191823136145,
+            "meso": {
+              "sourceNodes": 16129,
+              "refinedCells": 815,
+              "transitionCells": 489,
+              "totalCells": 15876,
+              "triangles": 101776,
+              "cellVertexRefs": 105100,
+              "changedCells": 15876,
+              "dirtyChunks": 169,
+              "totalChunks": 169,
+              "maxCellVolumeResidualM3": 4.547473508864641e-13,
+              "globalIntegralDeltaM3": -4.656612873077393e-10,
+              "boundedFallbacks": 0,
+              "reference": "discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle",
+              "initial": false,
+              "actualVertices": 54971,
+              "actualTriangles": 101776,
+              "dirtyProjectionChunks": 169,
+              "retainedChunks": 0,
+              "replacedChunks": 169,
+              "rootPreserved": true,
+              "maxVertexErrorM": 0.000001907191823136145,
+              "waterProjection": "actual coarse source water datum and wet support clipped against resolved physical surface; no new hydraulic stock; refined flow pending TS04"
+            },
+            "draw": 109048,
+            "shadow": "off"
+          }
+        ],
+        "viewport": [
+          430,
+          740
+        ],
+        "errors": []
+      },
+      "warm": {
+        "day": 87,
+        "time": 24300,
+        "errors": []
+      },
+      "job": 164391213577
+    }
   },
   "priorConstruction": {
     "id": "L04",
@@ -979,7 +1319,7 @@
     "map": "L07 AGR01 native map modes; L08 split remains historical comparator",
     "humanDecision": "Sentinel_e323af445844819186b7bf72d4ef861e"
   },
-  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+  "activeWitness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=ae1916ec50c6d77621f1a43d25146bef756c7184",
   "priorShadowChoice": {
     "id": "CHOICE01-optional-shadow-renderers",
     "status": "complete",
@@ -1819,7 +2159,7 @@
     "knownIssue": "Historical terrain operator remains the exact legacy fold/fault proxy. Divergence and transform classify distinctly but still produce identical fault geometry; no new inhabited regional runtime or rendered geometry admitted yet."
   },
   "livingWitness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-soilwork.html?v=a10067142eb9e378a936e803d970353a23e122aa",
-  "geologicalWitness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+  "geologicalWitness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=ae1916ec50c6d77621f1a43d25146bef756c7184",
   "priorDistinctTectonics": {
     "id": "DT002B-distinct-kinematic-deformation",
     "status": "complete",
@@ -2178,7 +2518,7 @@
   "terrainScalePlan": "TERRAIN-SCALES.md",
   "terrainScaleSelection": {
     "at": "2027-01-01T03:44:42.158Z",
-    "status": "TS01-qualified-TS03-ready",
+    "status": "TS03A-qualified-TS04-ready",
     "decision": "Human requested detailed macro/meso/micro plan after DT003A handset review; preserve actual sharp peaks and eliminate sampling-induced rim serration without global smoothing.",
     "gates": [
       "DT004R0",
@@ -2949,5 +3289,186 @@
       },
       "job": 164382869594
     }
+  },
+  "priorFeatureResolution": {
+    "id": "DT004R0-source-qualified-feature-resolution",
+    "status": "complete-native",
+    "at": "2027-01-01T04:03:15.227Z",
+    "source": "3f18cf1daa9df582df3e9dea45468ce12741d1f3",
+    "nativeRun": 53085711584,
+    "evidence": "evidence/DT004R0-feature-source-and-sharpness-benchmarks.json",
+    "proof": {
+      "benchmark": "24ac08ab772f30411ba1b41dab9be3ad7b0883f469403d6d6ffdb33bc264788d",
+      "sharp": [
+        {
+          "spacing": 4,
+          "vertices": 81,
+          "maxErrorM": 7.362500000000004,
+          "rmsErrorM": 1.1635008002465221,
+          "maxTriangleBilinearDifferenceM": 2.8000000000000007,
+          "crest": {
+            "x": 0,
+            "height": 21,
+            "referenceX": 1.25,
+            "referenceHeight": 26,
+            "heightErrorM": 5,
+            "locationErrorM": 1.25
+          },
+          "scarpTransitionM": null
+        },
+        {
+          "spacing": 1,
+          "vertices": 1089,
+          "maxErrorM": 2,
+          "rmsErrorM": 0.14484589322185357,
+          "maxTriangleBilinearDifferenceM": 0.7000000000000028,
+          "crest": {
+            "x": 1,
+            "height": 25,
+            "referenceX": 1.25,
+            "referenceHeight": 26,
+            "heightErrorM": 1,
+            "locationErrorM": 0.25
+          },
+          "scarpTransitionM": null
+        },
+        {
+          "spacing": 0.25,
+          "vertices": 16641,
+          "maxErrorM": 0.5,
+          "rmsErrorM": 0.017919967221275444,
+          "maxTriangleBilinearDifferenceM": 0.1750000000000007,
+          "crest": {
+            "x": 1.25,
+            "height": 26,
+            "referenceX": 1.25,
+            "referenceHeight": 26,
+            "heightErrorM": 0,
+            "locationErrorM": 0
+          },
+          "scarpTransitionM": null
+        }
+      ],
+      "scarp": [
+        {
+          "spacing": 4,
+          "vertices": 81,
+          "maxErrorM": 9.75,
+          "rmsErrorM": 1.8501761405262913,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": 4,
+            "height": 14,
+            "referenceX": 0.75,
+            "referenceHeight": 14,
+            "heightErrorM": 0,
+            "locationErrorM": 3.25
+          },
+          "scarpTransitionM": 3.625
+        },
+        {
+          "spacing": 1,
+          "vertices": 1089,
+          "maxErrorM": 7.5,
+          "rmsErrorM": 0.7247701903319247,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": 1,
+            "height": 14,
+            "referenceX": 0.75,
+            "referenceHeight": 14,
+            "heightErrorM": 0,
+            "locationErrorM": 0.25
+          },
+          "scarpTransitionM": 0.875
+        },
+        {
+          "spacing": 0.25,
+          "vertices": 16641,
+          "maxErrorM": 6,
+          "rmsErrorM": 0.3742697169310832,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": 0.75,
+            "height": 14,
+            "referenceX": 0.75,
+            "referenceHeight": 14,
+            "heightErrorM": 0,
+            "locationErrorM": 0
+          },
+          "scarpTransitionM": 0.125
+        }
+      ],
+      "actualRidge": {
+        "feature": "plate:contact:one:10000",
+        "gridNodeReferenceMaxErrorM": 0,
+        "reference": "verified analytic prior plus known historical fold delta, not admitted finer physical terrain",
+        "sectionMaxErrorM": 0.21167681577924924,
+        "sectionRMSErrorM": 0.05750257745124115,
+        "sampledCrest": {
+          "x": 8,
+          "y": 48.466072
+        },
+        "knownModelCrest": {
+          "x": 8.5,
+          "y": 48.47593739940936
+        }
+      },
+      "craters": {
+        "small": {
+          "rimPeakRangeM": [
+            3.273950000000001,
+            6.388034080011739
+          ],
+          "rimRadiusRangeM": [
+            28.25,
+            32
+          ],
+          "maxNativeVsMeshDifferenceM": 1.6265709524163867,
+          "netQuanta": 0
+        },
+        "large": {
+          "rimPeakRangeM": [
+            10.747139336902507,
+            13.821286480294518
+          ],
+          "rimRadiusRangeM": [
+            59.5,
+            62.25
+          ],
+          "maxNativeVsMeshDifferenceM": 1.4979627012513426,
+          "netQuanta": 0
+        }
+      },
+      "priorCanonicalExact": [
+        [
+          "prior",
+          true
+        ],
+        [
+          "ridge",
+          true
+        ],
+        [
+          "cross",
+          true
+        ],
+        [
+          "small",
+          true
+        ],
+        [
+          "large",
+          true
+        ],
+        [
+          "volc",
+          true
+        ]
+      ]
+    },
+    "publication": null,
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+    "knownIssue": "New read-only feature survey classifies analytic model contributions versus discrete/unknown physical subgrid; no new physical samples admitted yet. Actual crater bilinear native query and triangular projected surface differ by up to 1.62657m / 1.49796m in sampled rim sections. Coarse fixture crest 5m loss; resolution refinement and unified terrain contact remain DT004A/TS03, not solved. Public Abyss signed occupancy actual donor recovered; volumetric integration not yet qualified."
   }
 }

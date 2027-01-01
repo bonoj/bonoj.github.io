@@ -2,7 +2,7 @@
 
 **Decision:** 2026-12-31 Eastern / 2027-01-01T03:43:44.627Z UTC. The human reviewed the DT003A natural-crater region on a phone and wondered how we would reconcile geological landscape evolution with genuine sharp peaks. Both views show a meaningful high ridge and basin, but also a regular serrated silhouette along a narrow rim and broadly softened slopes. The visible regularity is consistent with coarse sampling, not proof of a particular mesh bug. Some small blue fragments are also visible; their relationship to actual water depth or clipping has not been measured. Do not smooth away legitimate relief to conceal sampling artifacts.
 
-This is a detailed subprogram of [DEEP-TIME.md](DEEP-TIME.md), indexed from [ROADMAP.md](ROADMAP.md). It governs the three terrain scales, especially the DT004 representation gates before DT005 living-world handoff. It now governs DT004A/TS03 conservative meso refinement following the qualified DT004R0 source preflight; it does not authorize a visual-polish detour, or replace the existing integrated runtime. No code or deployment is changed by selecting this plan.
+This is a detailed subprogram of [DEEP-TIME.md](DEEP-TIME.md), indexed from [ROADMAP.md](ROADMAP.md). It governs the three terrain scales, especially the DT004 representation gates before DT005 living-world handoff. It now governs DT004A/TS04 coupled water and landscape evolution following the qualified DT004R0 and TS03A meso refinement; it does not authorize a visual-polish detour, or replace the existing integrated runtime. No code or deployment is changed by selecting this plan.
 
 ## 1. Starting evidence and non-negotiable distinctions
 
@@ -81,7 +81,7 @@ Authoring and historical generation remain equivalent initial inputs. A supplied
 
 ## 4. Meso — feature-preserving physical regional terrain
 
-### TS03 — Conservatively refine actual regional terrain (next)
+### TS03 — Conservatively refine actual regional terrain (TS03A qualified)
 
 **Purpose:** stop a 4m regular lattice from defining the smallest possible crater rim, and retain a ridge peak or scarp when the geological source calls for it.
 
@@ -102,7 +102,17 @@ Authoring and historical generation remain equivalent initial inputs. A supplied
 
 **Gate:** refined meso terrain has less sampling-induced silhouette error without reducing true crest height/sharpness, altering old anchor/volume authority, creating spurious peaks or introducing seams. No camera-dependent changes to actual ground. Report the precise limits of the chosen representation and retain the original warm baseline.
 
-### TS04 — Terrain, water, erosion, material and land all query the same surface
+**Actual TS03A evidence:** [native/browser/live proof](evidence/TS03A-conforming-conservative-meso.json) · [actual region](https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=ae1916ec50c6d77621f1a43d25146bef756c7184) · [mesa/edge benchmark extension](terrain-benchmark-extension-v2.json). Local conforming cell fan/edge refinement with exact source anchors, shared edge samples, conservative per-cell old triangle integral for discrete histories and explicitly nonconservative analytic reference only where whole model source is verified. Known sharp crest full height recovered; smooth fixture max error .123m. Actual Strand atlas mesa reference max shape error 1.06446→.08530m, summit exact, 8 of 64 control cells refined. Scarp reference transition width .125m, not exact vertical occupancy. Actual large crater 767 of 15,876 coarse cells refined, small 410; native anchor/mesh/edge errors zero, old discrete max cell integral residual 4.55e-13m³, accumulated regional residual ≤5e-10m³. Native physical meso query equals every projected triangle; actual browser buffer error under 2µm and height/query SHA matches. Prior coarse native bilinear-vs-mesh discrepancy not used as physical query in refined region; relative to old bilinear, conservative reconstruction has residual 0.911m large / 1.008m small, no claim finer geological truth. Large→small compare updates 33/169 projection chunks and retains 136, no replacement of world/ground root. Original terrain source, signed ledger and features retained. Exact native prior, connected geology and warm view preserved. Water currently coarse physical owner, same source datum and wet support clipped onto resolved geometry; actual refined drainage/erosion is TS04 next. Mesh topology at true vertical, cave or overhang remains TS05/06. Analytic-mode integrated volume differences are explicitly representation effects, not created material or closed rock model.
+
+### Mesa and cliff reference extension (human direction)
+
+Exact previous **[Strand Arcana mesa operator](https://github.com/bonoj/Abyss/blob/409c86a6d78738e54007a7273390d4b801d710d6/shell/arcana/terrain.js)**, blob 0a56805683f5f153a08b100868c983cbace61bd3, and **[public Painterly signed terrain adapter](../painterly-world/engine/substrate/strand-terrain.mjs)**. The atlas contains explicit flat summit/irregular radial boundary/1.05m transition mesa reference shapes; signed positive-solid occupancy and actual local marching-tetrahedra extraction/contact are already donor capabilities. That is a valuable reference, not evidence mesas have naturally emerged in Arbitraria. The exact 1.55m-high donor mesa fixture now passes TS03A; preserve its summit and steep flank in future refinements. [Extended donor receipt](terrain-source-donors-v2.json).
+
+- **Meso:** actual plateau and mesa with qualified native source, flat-top tolerance and steep flank cross-sections. Preserve summit elevation, top area and flank break; no smoothing across legitimate contact and no regular grid jaggies mistaken for cliffs. The existing mesa reference establishes geometric target only.
+- **Causal geology / TS04 and DT004B:** uplift or original plateau plus finite surrounding erosion/deposition and differentiated material resistance, with qualified cap/substrate provenance. Test matched resistance/erosion controls, retained high summit and actual removal/deposit balances. Do not pretend every mesa has the same origin; no obligatory mesa generator in historical world.
+- **Micro / TS05–06:** actual truly vertical wall, undercut, overhang and cavity require a bounded signed-solid patch and explicit surface/occupancy/contact, not a one-valued elevation interpolation. Recover donor positive-solid sign and distinguish metric distance, ledger volume and mesh volume; qualify steep wall crease and unsupported multi-valued query/transition. Preserve geological edge location and actual contact in both scales. No claim that previous tetrahedral extractor already guarantees arbitrary sharp vertical corners.
+
+### TS04 — Terrain, water, erosion, material and land all query the same surface (next)
 
 **Purpose:** do not smooth the land for display while the world still routes water, roots and settlements across the old shape.
 
@@ -189,4 +199,4 @@ Execution notes:
 - Keep public computation scoped, no private writes/Actions or unauthorized source relay. No detached JIT; no broad regressions unless actual shared contract/release is affected. Preserve actual old warm witness and prior qualified geological histories.
 - The only human visual requirement at this stage is that the physical terrain's intended forms are legible and not arbitrarily smoothed or tessellated. Materials, shading, terrain self-shadow and full volumetric rendering remain later explicit research with reasoned gates.
 
-**Current status:** DT004R0/TS01 now qualified natively; DT004A/TS03 is the next arrow-authorized increment. Source/benchmark evidence is actual; no new physical refinement, occupancy or LOD gate is claimed complete.
+**Current status:** DT004R0/TS01 and TS03A qualify native source and conservative local meso representation with actual integrated geometry. DT004A/TS04 is now the next arrow-authorized increment. Signed-volume occupancy, broad atlas and full LOD qualification remain later. No new geological material transfer or water budget was claimed by TS03A.
