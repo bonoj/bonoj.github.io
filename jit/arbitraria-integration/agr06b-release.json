@@ -1,0 +1,1258 @@
+{
+  "schema": 1,
+  "id": "AGR06B",
+  "source": "a95f687d122fccb4e8ba7134b3000104eca4c126",
+  "previous": "f77400b55b1ca96eafcfe18b10026f4f80a10793",
+  "scope": [
+    {
+      "path": "jit/arbitraria-integration/soil-work-v1.mjs",
+      "blob": "01e8cf994b379fa1b0ad22e800aa0741a23f8ab7"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-planner-v12.mjs",
+      "blob": "1affad39e8dbeecf7441bbcb6942e05412d176f5"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-domain-v12.mjs",
+      "blob": "58222b219a98ee2ad044177bd2dd7842a8ef8a36"
+    },
+    {
+      "path": "jit/arbitraria-integration/daily-owner-v13.mjs",
+      "blob": "03d0f47a7439bcf0ac9fe39ce45e2d46928c250c"
+    },
+    {
+      "path": "jit/arbitraria-integration/reserve-policy-v7.mjs",
+      "blob": "17fe2ae56271eb21c56fe0f306f5dec304656928"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-world-v13.mjs",
+      "blob": "265d491812018740ac98484a95b376c0e0731cab"
+    },
+    {
+      "path": "jit/arbitraria-integration/construction-worker-v9.mjs",
+      "blob": "e0a065e220c6f597fb1bcfaf18bd223ae36930ae"
+    },
+    {
+      "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+      "blob": "dd179f1bfdd298e30906690f0490ddddd16461be"
+    },
+    {
+      "path": "jit/arbitraria-integration/crop-projection-v5.mjs",
+      "blob": "9c821ee07d822eb7201eeade36fca8d2c0a7b45d"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v18.mjs",
+      "blob": "523b89e6cff7d7d787135216727d6500687ef7a1"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-main-v22.mjs",
+      "blob": "36285030460ead423947abd20a2265f2fdca04c7"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-soilwork.html",
+      "blob": "fbd18036c7267f2a98d44f6ee3c011ba4cf2ab7e"
+    }
+  ],
+  "nativeRun": 53073862783,
+  "browserRun": 53074276109,
+  "native": {
+    "witness": {
+      "day": 88,
+      "actor": "site:11300:slot:006",
+      "job": {
+        "kind": "care",
+        "toolId": "site:11300:slot:006:cultivator-kit",
+        "toolKind": "hoe",
+        "at": 115976,
+        "end": 116394,
+        "from": [
+          232,
+          14.294962045464462,
+          99.6
+        ],
+        "to": [
+          232,
+          14.294962045464462,
+          99.6
+        ],
+        "fromHeading": 3.141592654,
+        "toHeading": 3.141592653589793,
+        "plot": 11297,
+        "area": 2.8464495993376224,
+        "cropEpoch": 2,
+        "heading": 3.141592653589793,
+        "station": [
+          232,
+          14.294962045464462,
+          99.6
+        ],
+        "row": 99.38666666666667
+      },
+      "receipt": {
+        "id": "88:site:11300:slot:006:115976",
+        "day": 88,
+        "plot": 11297,
+        "actor": "site:11300:slot:006",
+        "at": 116394,
+        "ok": true,
+        "epoch": 2,
+        "toolId": "site:11300:slot:006:cultivator-kit",
+        "workface": [
+          232,
+          99.38666666666667
+        ],
+        "cut": 2747160,
+        "fill": 2745175,
+        "beforeCut": 0,
+        "beforeFill": 0,
+        "afterCut": -8000,
+        "afterFill": 8000,
+        "units": 8000,
+        "maxGrade": 0.07535763964740146,
+        "netUnits": 0
+      },
+      "before": {
+        "target": 116393,
+        "sha": "41044f72353edb74ac5a7b2cf111ba4f470ce80237c8fd2493af4ea299f8feb6",
+        "revision": 0
+      },
+      "after": {
+        "target": 116394,
+        "sha": "4ffbc77c006fdfbdda6e791356cb397e95e3f5c9511492b024f0f5253e6f0d1f",
+        "revision": 1
+      },
+      "samples": [
+        {
+          "key": 2745175,
+          "x": 231.93145161290323,
+          "z": 99.07258064516128,
+          "before": 0,
+          "after": 0.008
+        },
+        {
+          "key": 2747160,
+          "x": 231.93145161290323,
+          "z": 99.3266129032258,
+          "before": 0,
+          "after": -0.008
+        }
+      ],
+      "integration": {
+        "cells": 6,
+        "integral": 1.3552527156068805e-20
+      },
+      "restore": true
+    },
+    "trace": [
+      {
+        "day": 88,
+        "soil": {
+          "revision": 0,
+          "attempts": 0,
+          "applied": 0,
+          "declined": 0,
+          "nodes": 0,
+          "movedUnits": 0,
+          "cutM3": 0,
+          "fillM3": 0,
+          "netM3": 0,
+          "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+        },
+        "paid": 37,
+        "food": 51,
+        "population": 27,
+        "crop": {
+          "stock": 120,
+          "initial": 26512,
+          "grown": 0,
+          "harvested": 26336,
+          "lost": 56,
+          "propagated": 0,
+          "residual": 0
+        },
+        "ecologyResidual": 7.639755494892597e-11,
+        "waterResidual": -2.704382495721802e-9,
+        "sha": "9ce01584c5a3445909e25b6d6306073546c019fe54881e596cd2f4b930e890eb"
+      },
+      {
+        "day": 89,
+        "soil": {
+          "revision": 21,
+          "attempts": 21,
+          "applied": 21,
+          "declined": 0,
+          "nodes": 42,
+          "movedUnits": 168000,
+          "cutM3": 0.010841441207075963,
+          "fillM3": 0.010841441207075963,
+          "netM3": 0,
+          "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+        },
+        "paid": 37,
+        "food": 34,
+        "population": 27,
+        "crop": {
+          "stock": 5000,
+          "initial": 26512,
+          "grown": 14642,
+          "harvested": 36093,
+          "lost": 61,
+          "propagated": 0,
+          "residual": 0
+        },
+        "ecologyResidual": 2.1464074961841106e-10,
+        "waterResidual": -2.7412170311436057e-9,
+        "sha": "4aa0a91f469bbe4b864c623d29f41df80b2e8fa997f6dfdf0088361fa8652260"
+      },
+      {
+        "day": 90,
+        "soil": {
+          "revision": 21,
+          "attempts": 21,
+          "applied": 21,
+          "declined": 0,
+          "nodes": 42,
+          "movedUnits": 168000,
+          "cutM3": 0.010841441207075963,
+          "fillM3": 0.010841441207075963,
+          "netM3": 0,
+          "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+        },
+        "paid": 37,
+        "food": 39,
+        "population": 27,
+        "crop": {
+          "stock": 1665,
+          "initial": 26512,
+          "grown": 44805,
+          "harvested": 69591,
+          "lost": 61,
+          "propagated": 0,
+          "residual": 0
+        },
+        "ecologyResidual": 1.6370904631912708e-10,
+        "waterResidual": -2.80624590232037e-9,
+        "sha": "2311ba964ce67f05d20c2044df70e97961cb287929b4fb536eb005360d5b8eb4"
+      },
+      {
+        "day": 91,
+        "soil": {
+          "revision": 41,
+          "attempts": 41,
+          "applied": 41,
+          "declined": 0,
+          "nodes": 56,
+          "movedUnits": 328000,
+          "cutM3": 0.021166623309053067,
+          "fillM3": 0.021166623309053067,
+          "netM3": 0,
+          "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+        },
+        "paid": 43,
+        "food": 23,
+        "population": 27,
+        "crop": {
+          "stock": 3546,
+          "initial": 26512,
+          "grown": 54874,
+          "harvested": 77772,
+          "lost": 68,
+          "propagated": 0,
+          "residual": 0
+        },
+        "ecologyResidual": -9.094947017729282e-11,
+        "waterResidual": -2.890374162234366e-9,
+        "sha": "abf3cc0129ec57d5d11aa4661a92ffa309b6714d942e6efebaf78b332b255c5c"
+      },
+      {
+        "day": 92,
+        "soil": {
+          "revision": 41,
+          "attempts": 41,
+          "applied": 41,
+          "declined": 0,
+          "nodes": 56,
+          "movedUnits": 328000,
+          "cutM3": 0.021166623309053067,
+          "fillM3": 0.021166623309053067,
+          "netM3": 0,
+          "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+        },
+        "paid": 59,
+        "food": 13,
+        "population": 27,
+        "crop": {
+          "stock": 1185,
+          "initial": 26512,
+          "grown": 87111,
+          "harvested": 112368,
+          "lost": 70,
+          "propagated": 0,
+          "residual": 0
+        },
+        "ecologyResidual": -4.3655745685100555e-11,
+        "waterResidual": -2.9367583920247853e-9,
+        "sha": "99e22f0ec4f53e3541e1b40b5f40edcb31e386555ead1eb0ca560003dc8f1f32"
+      },
+      {
+        "day": 93,
+        "soil": {
+          "revision": 53,
+          "attempts": 53,
+          "applied": 53,
+          "declined": 0,
+          "nodes": 58,
+          "movedUnits": 424000,
+          "cutM3": 0.02736173257023933,
+          "fillM3": 0.02736173257023933,
+          "netM3": 0,
+          "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+        },
+        "paid": 65,
+        "food": 12,
+        "population": 27,
+        "crop": {
+          "stock": 2147,
+          "initial": 26512,
+          "grown": 94892,
+          "harvested": 119182,
+          "lost": 75,
+          "propagated": 0,
+          "residual": 0
+        },
+        "ecologyResidual": -2.000888343900442e-10,
+        "waterResidual": -3.026798367500305e-9,
+        "sha": "523874de0ba2b878532f96ad7f96d9d0f6bcedba13eb35030958f61b0886a9a2"
+      },
+      {
+        "day": 94,
+        "soil": {
+          "revision": 53,
+          "attempts": 53,
+          "applied": 53,
+          "declined": 0,
+          "nodes": 58,
+          "movedUnits": 424000,
+          "cutM3": 0.02736173257023933,
+          "fillM3": 0.02736173257023933,
+          "netM3": 0,
+          "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+        },
+        "paid": 66,
+        "food": 15,
+        "population": 27,
+        "crop": {
+          "stock": 965,
+          "initial": 26512,
+          "grown": 126496,
+          "harvested": 151965,
+          "lost": 78,
+          "propagated": 0,
+          "residual": 0
+        },
+        "ecologyResidual": -7.639755494892597e-11,
+        "waterResidual": -3.0927367333788425e-9,
+        "sha": "2495b0c3ecb6e4e91d0fcc2f8fe3fcf5f68297475bfa7c96177e6edeb7d61e42"
+      },
+      {
+        "day": 95,
+        "soil": {
+          "revision": 73,
+          "attempts": 73,
+          "applied": 73,
+          "declined": 0,
+          "nodes": 76,
+          "movedUnits": 572000,
+          "cutM3": 0.03691252601456815,
+          "fillM3": 0.03691252601456815,
+          "netM3": 0,
+          "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+        },
+        "paid": 69,
+        "food": 4,
+        "population": 27,
+        "crop": {
+          "stock": 1514,
+          "initial": 26512,
+          "grown": 135103,
+          "harvested": 160020,
+          "lost": 81,
+          "propagated": 0,
+          "residual": 0
+        },
+        "ecologyResidual": -1.8189894035458565e-11,
+        "waterResidual": -2.89628587779589e-9,
+        "sha": "21075cc6e87597e1cdf54aaa372d9e0dc0741d86845e1a26b39cf8aa566a63f6"
+      }
+    ],
+    "controls": [
+      "wet record, wet support and insufficient cultivated core denied"
+    ]
+  },
+  "browser": {
+    "witness": {
+      "day": 88,
+      "actor": "site:11300:slot:006",
+      "job": {
+        "kind": "care",
+        "toolId": "site:11300:slot:006:cultivator-kit",
+        "toolKind": "hoe",
+        "at": 115976,
+        "end": 116394,
+        "from": [
+          232,
+          14.294962045464462,
+          99.6
+        ],
+        "to": [
+          232,
+          14.294962045464462,
+          99.6
+        ],
+        "fromHeading": 3.141592654,
+        "toHeading": 3.141592653589793,
+        "plot": 11297,
+        "area": 2.8464495993376224,
+        "cropEpoch": 2,
+        "heading": 3.141592653589793,
+        "station": [
+          232,
+          14.294962045464462,
+          99.6
+        ],
+        "row": 99.38666666666667
+      },
+      "receipt": {
+        "id": "88:site:11300:slot:006:115976",
+        "day": 88,
+        "plot": 11297,
+        "actor": "site:11300:slot:006",
+        "at": 116394,
+        "ok": true,
+        "epoch": 2,
+        "toolId": "site:11300:slot:006:cultivator-kit",
+        "workface": [
+          232,
+          99.38666666666667
+        ],
+        "cut": 2747160,
+        "fill": 2745175,
+        "beforeCut": 0,
+        "beforeFill": 0,
+        "afterCut": -8000,
+        "afterFill": 8000,
+        "units": 8000,
+        "maxGrade": 0.07535763964740146,
+        "netUnits": 0
+      },
+      "before": {
+        "target": 116393,
+        "sha": "41044f72353edb74ac5a7b2cf111ba4f470ce80237c8fd2493af4ea299f8feb6",
+        "revision": 0
+      },
+      "after": {
+        "target": 116394,
+        "sha": "4ffbc77c006fdfbdda6e791356cb397e95e3f5c9511492b024f0f5253e6f0d1f",
+        "revision": 1
+      },
+      "samples": [
+        {
+          "key": 2745175,
+          "x": 231.93145161290323,
+          "z": 99.07258064516128,
+          "before": 0,
+          "after": 0.008
+        },
+        {
+          "key": 2747160,
+          "x": 231.93145161290323,
+          "z": 99.3266129032258,
+          "before": 0,
+          "after": -0.008
+        }
+      ],
+      "integration": {
+        "cells": 6,
+        "integral": 1.3552527156068805e-20
+      },
+      "restore": true
+    },
+    "before": [
+      {
+        "x": 231.93145161290323,
+        "z": 99.07258064516128,
+        "delta": 0,
+        "surface": 14.327076555597616,
+        "rendered": [
+          14.32707691192627
+        ],
+        "revision": 0
+      },
+      {
+        "x": 231.93145161290323,
+        "z": 99.3266129032258,
+        "delta": 0,
+        "surface": 14.292504752130258,
+        "rendered": [
+          14.29250431060791
+        ],
+        "revision": 0
+      }
+    ],
+    "after": [
+      {
+        "x": 231.93145161290323,
+        "z": 99.07258064516128,
+        "delta": 0.008,
+        "surface": 14.335076555597615,
+        "rendered": [
+          14.335076332092285
+        ],
+        "revision": 1
+      },
+      {
+        "x": 231.93145161290323,
+        "z": 99.3266129032258,
+        "delta": -0.008,
+        "surface": 14.284504752130259,
+        "rendered": [
+          14.284504890441895
+        ],
+        "revision": 1
+      }
+    ],
+    "far0": {
+      "x": 235.99596774190323,
+      "z": 103.13709677416128,
+      "delta": 0,
+      "surface": 14.48796790839988,
+      "rendered": [
+        14.487967491149902
+      ],
+      "revision": 0
+    },
+    "far1": {
+      "x": 235.99596774190323,
+      "z": 103.13709677416128,
+      "delta": 0,
+      "surface": 14.48796790839988,
+      "rendered": [
+        14.487967491149902
+      ],
+      "revision": 1
+    },
+    "patch": {
+      "revision": 1,
+      "changedNodes": 2,
+      "dirtyBounds": [
+        {
+          "x0": 119,
+          "x1": 119.125,
+          "z0": 86.3125,
+          "z1": 86.4375
+        },
+        {
+          "x0": 119,
+          "x1": 119.125,
+          "z0": 86.375,
+          "z1": 86.5
+        }
+      ],
+      "affectedCells": [
+        11297
+      ],
+      "selectedChunks": 1,
+      "touchedChunks": 1,
+      "surfaceVertices": 2,
+      "normalVertices": 16,
+      "clodVertices": 0,
+      "geometryPreserved": 1,
+      "rebuiltChunks": 0,
+      "coarseIndexPreserved": true,
+      "fullBuilds": 0,
+      "supportAdded": 0,
+      "seconds": 0.004300000000046566,
+      "authority": "exact native signed microheight; in-place Strand dirty chunks"
+    },
+    "vis": {
+      "revision": 1,
+      "changedNodes": 2,
+      "dirtyBounds": [
+        {
+          "x0": 119,
+          "x1": 119.125,
+          "z0": 86.3125,
+          "z1": 86.4375
+        },
+        {
+          "x0": 119,
+          "x1": 119.125,
+          "z0": 86.375,
+          "z1": 86.5
+        }
+      ],
+      "affectedCells": [
+        11297
+      ],
+      "selectedChunks": 1,
+      "touchedChunks": 1,
+      "surfaceVertices": 2,
+      "normalVertices": 16,
+      "clodVertices": 0,
+      "geometryPreserved": 1,
+      "rebuiltChunks": 0,
+      "coarseIndexPreserved": true,
+      "fullBuilds": 0,
+      "supportAdded": 0,
+      "seconds": 0.004300000000046566,
+      "authority": "exact native signed microheight; in-place Strand dirty chunks",
+      "crops": {
+        "instances": 0,
+        "batches": 0,
+        "maxDelta": 0,
+        "geometryPreserved": true
+      }
+    },
+    "tilth": {
+      "seam": 0,
+      "outer": 0,
+      "contact": 5.88133808321345e-9,
+      "checked": 62628,
+      "invalidMeshes": 0,
+      "oneSurface": true
+    },
+    "crops": {
+      "drawn": 10841,
+      "unique": 10841,
+      "outside": 0,
+      "boundary": 0,
+      "wet": 0,
+      "route": 0,
+      "structure": 0,
+      "rowError": 0,
+      "maxContact": 9.527010931265067e-7,
+      "nonfinite": 0,
+      "planDigest": "d748d0e6b67296c22035419e9a7f5ad4222ef816436815d41b27295eeb73b5a8",
+      "allStableKeys": true,
+      "physicalGeometry": true
+    },
+    "ledger": "Physical soil: 1 completed hoe transfers · 0.52 litres cut and refilled · 0 declined at water/grade/support/cap. Signed volume residual 0.",
+    "roll": {
+      "target": 144000,
+      "sha": "4aa0a91f469bbe4b864c623d29f41df80b2e8fa997f6dfdf0088361fa8652260",
+      "patch": {
+        "revision": 21,
+        "changedNodes": 40,
+        "dirtyBounds": [
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 80.4375,
+            "z1": 80.5625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 80.4375,
+            "z1": 80.5625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 80.4375,
+            "z1": 80.5625
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 80.5,
+            "z1": 80.625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 80.5,
+            "z1": 80.625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 80.5,
+            "z1": 80.625
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 81.4375,
+            "z1": 81.5625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 81.4375,
+            "z1": 81.5625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 81.4375,
+            "z1": 81.5625
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 81.5,
+            "z1": 81.625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 81.5,
+            "z1": 81.625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 81.5,
+            "z1": 81.625
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 82.375,
+            "z1": 82.5
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 82.375,
+            "z1": 82.5
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 82.375,
+            "z1": 82.5
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 82.375,
+            "z1": 82.5
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 82.4375,
+            "z1": 82.5625
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 82.4375,
+            "z1": 82.5625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 82.4375,
+            "z1": 82.5625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 82.4375,
+            "z1": 82.5625
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 83.375,
+            "z1": 83.5
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 83.375,
+            "z1": 83.5
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 83.4375,
+            "z1": 83.5625
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 83.4375,
+            "z1": 83.5625
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 84.375,
+            "z1": 84.5
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 84.375,
+            "z1": 84.5
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 84.4375,
+            "z1": 84.5625
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 84.4375,
+            "z1": 84.5625
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 85.3125,
+            "z1": 85.4375
+          },
+          {
+            "x0": 119,
+            "x1": 119.125,
+            "z0": 85.3125,
+            "z1": 85.4375
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 85.375,
+            "z1": 85.5
+          },
+          {
+            "x0": 119,
+            "x1": 119.125,
+            "z0": 85.375,
+            "z1": 85.5
+          },
+          {
+            "x0": 117.0625,
+            "x1": 117.1875,
+            "z0": 85.6875,
+            "z1": 85.8125
+          },
+          {
+            "x0": 117.0625,
+            "x1": 117.1875,
+            "z0": 85.75,
+            "z1": 85.875
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 86.3125,
+            "z1": 86.4375
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 86.3125,
+            "z1": 86.4375
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 86.375,
+            "z1": 86.5
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 86.375,
+            "z1": 86.5
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 89.25,
+            "z1": 89.375
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 89.3125,
+            "z1": 89.4375
+          }
+        ],
+        "affectedCells": [
+          10538,
+          10539,
+          10540,
+          10665,
+          10666,
+          10667,
+          10790,
+          10792,
+          10793,
+          10794,
+          10917,
+          10918,
+          11042,
+          11045,
+          11168,
+          11169,
+          11170,
+          11296,
+          11298,
+          11680
+        ],
+        "selectedChunks": 5,
+        "touchedChunks": 4,
+        "surfaceVertices": 46,
+        "normalVertices": 292,
+        "clodVertices": 1200,
+        "geometryPreserved": 4,
+        "rebuiltChunks": 0,
+        "coarseIndexPreserved": true,
+        "fullBuilds": 0,
+        "supportAdded": 0,
+        "seconds": 0.008599999999860301,
+        "authority": "exact native signed microheight; in-place Strand dirty chunks"
+      },
+      "vis": {
+        "revision": 21,
+        "changedNodes": 40,
+        "dirtyBounds": [
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 80.4375,
+            "z1": 80.5625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 80.4375,
+            "z1": 80.5625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 80.4375,
+            "z1": 80.5625
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 80.5,
+            "z1": 80.625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 80.5,
+            "z1": 80.625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 80.5,
+            "z1": 80.625
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 81.4375,
+            "z1": 81.5625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 81.4375,
+            "z1": 81.5625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 81.4375,
+            "z1": 81.5625
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 81.5,
+            "z1": 81.625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 81.5,
+            "z1": 81.625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 81.5,
+            "z1": 81.625
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 82.375,
+            "z1": 82.5
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 82.375,
+            "z1": 82.5
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 82.375,
+            "z1": 82.5
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 82.375,
+            "z1": 82.5
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 82.4375,
+            "z1": 82.5625
+          },
+          {
+            "x0": 122,
+            "x1": 122.125,
+            "z0": 82.4375,
+            "z1": 82.5625
+          },
+          {
+            "x0": 122.9375,
+            "x1": 123.0625,
+            "z0": 82.4375,
+            "z1": 82.5625
+          },
+          {
+            "x0": 123.8125,
+            "x1": 123.9375,
+            "z0": 82.4375,
+            "z1": 82.5625
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 83.375,
+            "z1": 83.5
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 83.375,
+            "z1": 83.5
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 83.4375,
+            "z1": 83.5625
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 83.4375,
+            "z1": 83.5625
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 84.375,
+            "z1": 84.5
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 84.375,
+            "z1": 84.5
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 84.4375,
+            "z1": 84.5625
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 84.4375,
+            "z1": 84.5625
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 85.3125,
+            "z1": 85.4375
+          },
+          {
+            "x0": 119,
+            "x1": 119.125,
+            "z0": 85.3125,
+            "z1": 85.4375
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 85.375,
+            "z1": 85.5
+          },
+          {
+            "x0": 119,
+            "x1": 119.125,
+            "z0": 85.375,
+            "z1": 85.5
+          },
+          {
+            "x0": 117.0625,
+            "x1": 117.1875,
+            "z0": 85.6875,
+            "z1": 85.8125
+          },
+          {
+            "x0": 117.0625,
+            "x1": 117.1875,
+            "z0": 85.75,
+            "z1": 85.875
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 86.3125,
+            "z1": 86.4375
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 86.3125,
+            "z1": 86.4375
+          },
+          {
+            "x0": 118.0625,
+            "x1": 118.1875,
+            "z0": 86.375,
+            "z1": 86.5
+          },
+          {
+            "x0": 120,
+            "x1": 120.125,
+            "z0": 86.375,
+            "z1": 86.5
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 89.25,
+            "z1": 89.375
+          },
+          {
+            "x0": 121,
+            "x1": 121.125,
+            "z0": 89.3125,
+            "z1": 89.4375
+          }
+        ],
+        "affectedCells": [
+          10538,
+          10539,
+          10540,
+          10665,
+          10666,
+          10667,
+          10790,
+          10792,
+          10793,
+          10794,
+          10917,
+          10918,
+          11042,
+          11045,
+          11168,
+          11169,
+          11170,
+          11296,
+          11298,
+          11680
+        ],
+        "selectedChunks": 5,
+        "touchedChunks": 4,
+        "surfaceVertices": 46,
+        "normalVertices": 292,
+        "clodVertices": 1200,
+        "geometryPreserved": 4,
+        "rebuiltChunks": 0,
+        "coarseIndexPreserved": true,
+        "fullBuilds": 0,
+        "supportAdded": 0,
+        "seconds": 0.008599999999860301,
+        "authority": "exact native signed microheight; in-place Strand dirty chunks",
+        "crops": {
+          "instances": 1,
+          "batches": 1,
+          "maxDelta": 0.0006078306878301021,
+          "geometryPreserved": true
+        }
+      },
+      "crops": {
+        "drawn": 10350,
+        "unique": 10350,
+        "outside": 0,
+        "boundary": 0,
+        "wet": 0,
+        "route": 0,
+        "structure": 0,
+        "rowError": 0,
+        "maxContact": 9.527010931265067e-7,
+        "nonfinite": 0,
+        "planDigest": "c1e9eb7bca262a9c62801f894c01a4cf7062053ac7945c68181844c25d191e44",
+        "allStableKeys": true,
+        "physicalGeometry": true
+      },
+      "tilth": {
+        "seam": 0,
+        "outer": 0,
+        "contact": 5.88133808321345e-9,
+        "checked": 61200,
+        "invalidMeshes": 0,
+        "oneSurface": true
+      },
+      "scars": [
+        {
+          "x": 231.93145161290323,
+          "z": 99.07258064516128,
+          "delta": 0.008,
+          "surface": 14.335076555597615,
+          "rendered": [
+            14.335076332092285
+          ],
+          "revision": 21
+        },
+        {
+          "x": 231.93145161290323,
+          "z": 99.3266129032258,
+          "delta": -0.008,
+          "surface": 14.284504752130259,
+          "rendered": [
+            14.284504890441895
+          ],
+          "revision": 21
+        }
+      ]
+    },
+    "errors": []
+  },
+  "authority": "Actual finite hoe care creates equal cut and fill on existing refined Strand lattice, exact signed volume, bounded dry support and grade, sparse native physical soil history. In-place local geometry and crop-root contact, coarse geology and water owner unchanged. No private compute or shadow work."
+}
