@@ -14,10 +14,14 @@ jobs:
           - {mode: open, experiment: carcass-funded-open}
           - {mode: sealed, experiment: carcass-funded-open}
           - {mode: off, experiment: carcass-funded-open}
+          - {mode: none, experiment: carcass-funded-none}
           - {mode: open, experiment: carcass-shared-open}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/bio04b2-native.mjs ${{ matrix.mode }} ${{ matrix.experiment }}
+      - if: matrix.mode != 'none'
+        run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/bio04b2-native.mjs ${{ matrix.mode }} ${{ matrix.experiment }}
+      - if: matrix.mode == 'none'
+        run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/bio04b2-no-civic.mjs
