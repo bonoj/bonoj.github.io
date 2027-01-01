@@ -2,7 +2,7 @@
 
 **Decision:** 2026-12-31 Eastern / 2027-01-01T03:43:44.627Z UTC. The human reviewed the DT003A natural-crater region on a phone and wondered how we would reconcile geological landscape evolution with genuine sharp peaks. Both views show a meaningful high ridge and basin, but also a regular serrated silhouette along a narrow rim and broadly softened slopes. The visible regularity is consistent with coarse sampling, not proof of a particular mesh bug. Some small blue fragments are also visible; their relationship to actual water depth or clipping has not been measured. Do not smooth away legitimate relief to conceal sampling artifacts.
 
-This is a detailed subprogram of [DEEP-TIME.md](DEEP-TIME.md), indexed from [ROADMAP.md](ROADMAP.md). It governs the three terrain scales, especially the DT004 representation gates before DT005 living-world handoff. It now governs the selected DT004R0 source-qualified preflight following sourced volcanism; it does not authorize a visual-polish detour, or replace the existing integrated runtime. No code or deployment is changed by selecting this plan.
+This is a detailed subprogram of [DEEP-TIME.md](DEEP-TIME.md), indexed from [ROADMAP.md](ROADMAP.md). It governs the three terrain scales, especially the DT004 representation gates before DT005 living-world handoff. It now governs DT004A/TS03 conservative meso refinement following the qualified DT004R0 source preflight; it does not authorize a visual-polish detour, or replace the existing integrated runtime. No code or deployment is changed by selecting this plan.
 
 ## 1. Starting evidence and non-negotiable distinctions
 
@@ -50,7 +50,7 @@ Authoring and historical generation remain equivalent initial inputs. A supplied
 
 ## 3. Macro — persistent body, structural history and connected atlas
 
-### TS01 — Geological feature intent, evaluability and time
+### TS01 — Geological feature intent, evaluability and time (native complete)
 
 **Purpose:** ensure high-relief structure comes from geological causes rather than postprocessing. Implement a minimal versioned feature/field query contract and a way for later refinements to know which parts of the history deserve resolution.
 
@@ -63,6 +63,8 @@ Authoring and historical generation remain equivalent initial inputs. A supplied
 **Tests:** use matched DT002B ridge, rift, cross-cut/flat stationary and DT003A small/large crater histories. Recover exact existing coarse heights, event identities and signed volume ledger. Sample at known crests/rims and off-support; repeat exact query, stale/malformed input denial, explicit unknown authored subgrid. A wider region sampling same feature must identify same source event. Negative controls include legacy discrete event with unsupported fine evaluation. Qualify native; no visual claim until projection compared.
 
 **Gate:** feature/field capability and actual provenance distinguish a legitimate narrow/high-relief feature from a discretization artifact. Old source is unchanged; unsupported fine geometry is explicit.
+
+**Actual TS01 evidence:** [source-query and benchmark proof](evidence/DT004R0-feature-source-and-sharpness-benchmarks.json) · [predeclared benchmark/tolerances](terrain-benchmark-contract-v1.json) · [recovered exact donor source](terrain-source-donors-v1.json). Actual native source read-only survey now explicitly distinguishes verified historical analytic prior and analytic fold/rift component, discrete inverse shear remap, exact discrete crater/volcanic ledgers and unknown authored fine shape. All previous actual grid and canonical hashes preserved. A known off-grid crease has 5m lost crest and 1.25m shift at 4m; 1m still loses 1m, 0.25m reference resolves it, while broad actual fold's section max error only .212m. Actual small/large crater rim samples disagree between native bilinear and projected triangular geometry by up to 1.627m / 1.498m respectively. These are interpolation differences, not a known fine oracle or proof all observed serration is numerical. Historical crater and volcanic cut/deposit ledgers do not authorize rerunning allocation at another spacing. TS03 must address actual physical surface consistency and local known-feature accuracy, with conservative ledger-preserving refinement. Recovered public Abyss/Strand positive-solid occupancy and local marching tetrahedra donor; its node counts are not calibrated volume, and no micro topology or sharp-corner capability newly claimed. Native-only preflight, no visible geometry change.
 
 ### TS02 — Body/atlas and boundary identity
 
@@ -79,7 +81,7 @@ Authoring and historical generation remain equivalent initial inputs. A supplied
 
 ## 4. Meso — feature-preserving physical regional terrain
 
-### TS03 — Conservatively refine actual regional terrain
+### TS03 — Conservatively refine actual regional terrain (next)
 
 **Purpose:** stop a 4m regular lattice from defining the smallest possible crater rim, and retain a ridge peak or scarp when the geological source calls for it.
 
@@ -172,7 +174,7 @@ This is a **dependency order**, not eight parallel lab projects. Keep visible wo
 | Placement in deep-time | Planned increment(s) | Exit |
 |---|---|---|
 | DT003B (complete) | Finite sourced volcanism, geological event history; reuse current representation. | Native material/source and geometry proof; no global smoothing. |
-| DT004A preflight / DT004R0 | TS01: actual source model, feature query and sharpness/uncertainty contract; select a native known sharp and smooth reference, actual crater/ridge comparison. | Source semantics and benchmark locked; old evidence exact. |
+| DT004A preflight / DT004R0 (native complete) | TS01: actual source model, feature query and sharpness/uncertainty contract; select a native known sharp and smooth reference, actual crater/ridge comparison. | Source semantics and benchmark locked; old evidence exact. |
 | DT004A implementation | TS03 minimal meso refinement as needed for actual surface and narrow-feature proof, TS04 matched water/erosion on actual terrain (stage as independent qualified increments). | Shape and meaningful drainage/erosion, conservative refinement ledger. |
 | DT004B | Material/strata/exposure and support; TS04 consumers; no inference of physical strength or composition. | Actual resource/support distinction and declared queries. |
 | DT004C | TS02 bounded atlas + TS03 shared resolution seams. | Two connected region windows and common feature/boundary/volume identity. |
@@ -187,4 +189,4 @@ Execution notes:
 - Keep public computation scoped, no private writes/Actions or unauthorized source relay. No detached JIT; no broad regressions unless actual shared contract/release is affected. Preserve actual old warm witness and prior qualified geological histories.
 - The only human visual requirement at this stage is that the physical terrain's intended forms are legible and not arbitrarily smoothed or tessellated. Materials, shading, terrain self-shadow and full volumetric rendering remain later explicit research with reasoned gates.
 
-**Current status:** DT003B is natively and visibly qualified. DT004R0/TS01 is now the next arrow-authorized increment; this document specifies the work and does not itself claim the new representation gates are complete.
+**Current status:** DT004R0/TS01 now qualified natively; DT004A/TS03 is the next arrow-authorized increment. Source/benchmark evidence is actual; no new physical refinement, occupancy or LOD gate is claimed complete.

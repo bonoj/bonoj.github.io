@@ -1,0 +1,1106 @@
+{
+  "schema": 1,
+  "id": "DT004R0-source-qualified-feature-resolution",
+  "status": "complete-native",
+  "at": "2027-01-01T04:03:15.227Z",
+  "source": "3f18cf1daa9df582df3e9dea45468ce12741d1f3",
+  "nativeRun": 53085711584,
+  "evidence": "evidence/DT004R0-feature-source-and-sharpness-benchmarks.json",
+  "proof": {
+    "benchmark": "24ac08ab772f30411ba1b41dab9be3ad7b0883f469403d6d6ffdb33bc264788d",
+    "sharp": [
+      {
+        "spacing": 4,
+        "vertices": 81,
+        "maxErrorM": 7.362500000000004,
+        "rmsErrorM": 1.1635008002465221,
+        "maxTriangleBilinearDifferenceM": 2.8000000000000007,
+        "crest": {
+          "x": 0,
+          "height": 21,
+          "referenceX": 1.25,
+          "referenceHeight": 26,
+          "heightErrorM": 5,
+          "locationErrorM": 1.25
+        },
+        "scarpTransitionM": null
+      },
+      {
+        "spacing": 1,
+        "vertices": 1089,
+        "maxErrorM": 2,
+        "rmsErrorM": 0.14484589322185357,
+        "maxTriangleBilinearDifferenceM": 0.7000000000000028,
+        "crest": {
+          "x": 1,
+          "height": 25,
+          "referenceX": 1.25,
+          "referenceHeight": 26,
+          "heightErrorM": 1,
+          "locationErrorM": 0.25
+        },
+        "scarpTransitionM": null
+      },
+      {
+        "spacing": 0.25,
+        "vertices": 16641,
+        "maxErrorM": 0.5,
+        "rmsErrorM": 0.017919967221275444,
+        "maxTriangleBilinearDifferenceM": 0.1750000000000007,
+        "crest": {
+          "x": 1.25,
+          "height": 26,
+          "referenceX": 1.25,
+          "referenceHeight": 26,
+          "heightErrorM": 0,
+          "locationErrorM": 0
+        },
+        "scarpTransitionM": null
+      }
+    ],
+    "scarp": [
+      {
+        "spacing": 4,
+        "vertices": 81,
+        "maxErrorM": 9.75,
+        "rmsErrorM": 1.8501761405262913,
+        "maxTriangleBilinearDifferenceM": 0,
+        "crest": {
+          "x": 4,
+          "height": 14,
+          "referenceX": 0.75,
+          "referenceHeight": 14,
+          "heightErrorM": 0,
+          "locationErrorM": 3.25
+        },
+        "scarpTransitionM": 3.625
+      },
+      {
+        "spacing": 1,
+        "vertices": 1089,
+        "maxErrorM": 7.5,
+        "rmsErrorM": 0.7247701903319247,
+        "maxTriangleBilinearDifferenceM": 0,
+        "crest": {
+          "x": 1,
+          "height": 14,
+          "referenceX": 0.75,
+          "referenceHeight": 14,
+          "heightErrorM": 0,
+          "locationErrorM": 0.25
+        },
+        "scarpTransitionM": 0.875
+      },
+      {
+        "spacing": 0.25,
+        "vertices": 16641,
+        "maxErrorM": 6,
+        "rmsErrorM": 0.3742697169310832,
+        "maxTriangleBilinearDifferenceM": 0,
+        "crest": {
+          "x": 0.75,
+          "height": 14,
+          "referenceX": 0.75,
+          "referenceHeight": 14,
+          "heightErrorM": 0,
+          "locationErrorM": 0
+        },
+        "scarpTransitionM": 0.125
+      }
+    ],
+    "actualRidge": {
+      "feature": "plate:contact:one:10000",
+      "gridNodeReferenceMaxErrorM": 0,
+      "reference": "verified analytic prior plus known historical fold delta, not admitted finer physical terrain",
+      "sectionMaxErrorM": 0.21167681577924924,
+      "sectionRMSErrorM": 0.05750257745124115,
+      "sampledCrest": {
+        "x": 8,
+        "y": 48.466072
+      },
+      "knownModelCrest": {
+        "x": 8.5,
+        "y": 48.47593739940936
+      }
+    },
+    "craters": {
+      "small": {
+        "rimPeakRangeM": [
+          3.273950000000001,
+          6.388034080011739
+        ],
+        "rimRadiusRangeM": [
+          28.25,
+          32
+        ],
+        "maxNativeVsMeshDifferenceM": 1.6265709524163867,
+        "netQuanta": 0
+      },
+      "large": {
+        "rimPeakRangeM": [
+          10.747139336902507,
+          13.821286480294518
+        ],
+        "rimRadiusRangeM": [
+          59.5,
+          62.25
+        ],
+        "maxNativeVsMeshDifferenceM": 1.4979627012513426,
+        "netQuanta": 0
+      }
+    },
+    "priorCanonicalExact": [
+      [
+        "prior",
+        true
+      ],
+      [
+        "ridge",
+        true
+      ],
+      [
+        "cross",
+        true
+      ],
+      [
+        "small",
+        true
+      ],
+      [
+        "large",
+        true
+      ],
+      [
+        "volc",
+        true
+      ]
+    ]
+  },
+  "publication": null,
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+  "knownIssue": "New read-only feature survey classifies analytic model contributions versus discrete/unknown physical subgrid; no new physical samples admitted yet. Actual crater bilinear native query and triangular projected surface differ by up to 1.62657m / 1.49796m in sampled rim sections. Coarse fixture crest 5m loss; resolution refinement and unified terrain contact remain DT004A/TS03, not solved. Public Abyss signed occupancy actual donor recovered; volumetric integration not yet qualified.",
+  "actualNative": {
+    "schema": 1,
+    "benchmark": "24ac08ab772f30411ba1b41dab9be3ad7b0883f469403d6d6ffdb33bc264788d",
+    "fixtures": {
+      "flat": [
+        {
+          "spacing": 4,
+          "vertices": 81,
+          "maxErrorM": 0,
+          "rmsErrorM": 0,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": -16,
+            "height": 6,
+            "referenceX": -16,
+            "referenceHeight": 6,
+            "heightErrorM": 0,
+            "locationErrorM": 0
+          },
+          "scarpTransitionM": null
+        },
+        {
+          "spacing": 1,
+          "vertices": 1089,
+          "maxErrorM": 0,
+          "rmsErrorM": 0,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": -16,
+            "height": 6,
+            "referenceX": -16,
+            "referenceHeight": 6,
+            "heightErrorM": 0,
+            "locationErrorM": 0
+          },
+          "scarpTransitionM": null
+        },
+        {
+          "spacing": 0.25,
+          "vertices": 16641,
+          "maxErrorM": 0,
+          "rmsErrorM": 0,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": -16,
+            "height": 6,
+            "referenceX": -16,
+            "referenceHeight": 6,
+            "heightErrorM": 0,
+            "locationErrorM": 0
+          },
+          "scarpTransitionM": null
+        }
+      ],
+      "smooth": [
+        {
+          "spacing": 4,
+          "vertices": 81,
+          "maxErrorM": 4.784246255386314,
+          "rmsErrorM": 0.5530040022140951,
+          "maxTriangleBilinearDifferenceM": 1.682910998649473,
+          "crest": {
+            "x": 0,
+            "height": 17.454060091215105,
+            "referenceX": 1.25,
+            "referenceHeight": 18.450761334882106,
+            "heightErrorM": 0.9967012436670011,
+            "locationErrorM": 1.25
+          },
+          "scarpTransitionM": null
+        },
+        {
+          "spacing": 1,
+          "vertices": 1089,
+          "maxErrorM": 0.3546539502275934,
+          "rmsErrorM": 0.038174468988181276,
+          "maxTriangleBilinearDifferenceM": 0.12824414262135608,
+          "crest": {
+            "x": 1,
+            "height": 18.40968579736031,
+            "referenceX": 1.25,
+            "referenceHeight": 18.450761334882106,
+            "heightErrorM": 0.04107553752179527,
+            "locationErrorM": 0.25
+          },
+          "scarpTransitionM": null
+        },
+        {
+          "spacing": 0.25,
+          "vertices": 16641,
+          "maxErrorM": 0.02245785348817364,
+          "rmsErrorM": 0.0023266281376462233,
+          "maxTriangleBilinearDifferenceM": 0.00826007149582253,
+          "crest": {
+            "x": 1.25,
+            "height": 18.450761334882106,
+            "referenceX": 1.25,
+            "referenceHeight": 18.450761334882106,
+            "heightErrorM": 0,
+            "locationErrorM": 0
+          },
+          "scarpTransitionM": null
+        }
+      ],
+      "sharp": [
+        {
+          "spacing": 4,
+          "vertices": 81,
+          "maxErrorM": 7.362500000000004,
+          "rmsErrorM": 1.1635008002465221,
+          "maxTriangleBilinearDifferenceM": 2.8000000000000007,
+          "crest": {
+            "x": 0,
+            "height": 21,
+            "referenceX": 1.25,
+            "referenceHeight": 26,
+            "heightErrorM": 5,
+            "locationErrorM": 1.25
+          },
+          "scarpTransitionM": null
+        },
+        {
+          "spacing": 1,
+          "vertices": 1089,
+          "maxErrorM": 2,
+          "rmsErrorM": 0.14484589322185357,
+          "maxTriangleBilinearDifferenceM": 0.7000000000000028,
+          "crest": {
+            "x": 1,
+            "height": 25,
+            "referenceX": 1.25,
+            "referenceHeight": 26,
+            "heightErrorM": 1,
+            "locationErrorM": 0.25
+          },
+          "scarpTransitionM": null
+        },
+        {
+          "spacing": 0.25,
+          "vertices": 16641,
+          "maxErrorM": 0.5,
+          "rmsErrorM": 0.017919967221275444,
+          "maxTriangleBilinearDifferenceM": 0.1750000000000007,
+          "crest": {
+            "x": 1.25,
+            "height": 26,
+            "referenceX": 1.25,
+            "referenceHeight": 26,
+            "heightErrorM": 0,
+            "locationErrorM": 0
+          },
+          "scarpTransitionM": null
+        }
+      ],
+      "scarp": [
+        {
+          "spacing": 4,
+          "vertices": 81,
+          "maxErrorM": 9.75,
+          "rmsErrorM": 1.8501761405262913,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": 4,
+            "height": 14,
+            "referenceX": 0.75,
+            "referenceHeight": 14,
+            "heightErrorM": 0,
+            "locationErrorM": 3.25
+          },
+          "scarpTransitionM": 3.625
+        },
+        {
+          "spacing": 1,
+          "vertices": 1089,
+          "maxErrorM": 7.5,
+          "rmsErrorM": 0.7247701903319247,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": 1,
+            "height": 14,
+            "referenceX": 0.75,
+            "referenceHeight": 14,
+            "heightErrorM": 0,
+            "locationErrorM": 0.25
+          },
+          "scarpTransitionM": 0.875
+        },
+        {
+          "spacing": 0.25,
+          "vertices": 16641,
+          "maxErrorM": 6,
+          "rmsErrorM": 0.3742697169310832,
+          "maxTriangleBilinearDifferenceM": 0,
+          "crest": {
+            "x": 0.75,
+            "height": 14,
+            "referenceX": 0.75,
+            "referenceHeight": 14,
+            "heightErrorM": 0,
+            "locationErrorM": 0
+          },
+          "scarpTransitionM": 0.125
+        }
+      ]
+    },
+    "actualRidge": {
+      "feature": "plate:contact:one:10000",
+      "gridNodeReferenceMaxErrorM": 0,
+      "reference": "verified analytic prior plus known historical fold delta, not admitted finer physical terrain",
+      "sectionMaxErrorM": 0.21167681577924924,
+      "sectionRMSErrorM": 0.05750257745124115,
+      "sampledCrest": {
+        "x": 8,
+        "y": 48.466072
+      },
+      "knownModelCrest": {
+        "x": 8.5,
+        "y": 48.47593739940936
+      }
+    },
+    "craterReports": {
+      "small": {
+        "feature": "crater:natural:basin-small",
+        "ledgerCutQuanta": 398081324,
+        "ledgerFillQuanta": 398081324,
+        "netQuanta": 0,
+        "reference": "no finer physical oracle for discrete rim ledger; measured cross-section of current recorded grid only",
+        "rimPeakRangeM": [
+          3.273950000000001,
+          6.388034080011739
+        ],
+        "rimRadiusRangeM": [
+          28.25,
+          32
+        ],
+        "maxNativeVsMeshDifferenceM": 1.6265709524163867,
+        "sections": [
+          {
+            "azimuth": 0,
+            "peakDeltaM": 3.7643819999999995,
+            "peakRadiusM": 32,
+            "nativeVsMeshMaxM": 0
+          },
+          {
+            "azimuth": 0.39269908169872414,
+            "peakDeltaM": 6.388034080011732,
+            "peakRadiusM": 30.25,
+            "nativeVsMeshMaxM": 0.6301609094992919
+          },
+          {
+            "azimuth": 0.7853981633974483,
+            "peakDeltaM": 5.396439906345851,
+            "peakRadiusM": 31,
+            "nativeVsMeshMaxM": 1.5990712010316646
+          },
+          {
+            "azimuth": 1.1780972450961724,
+            "peakDeltaM": 5.868195612194043,
+            "peakRadiusM": 30.25,
+            "nativeVsMeshMaxM": 0.577009095864975
+          },
+          {
+            "azimuth": 1.5707963267948966,
+            "peakDeltaM": 3.273950000000001,
+            "peakRadiusM": 32,
+            "nativeVsMeshMaxM": 0
+          },
+          {
+            "azimuth": 1.9634954084936207,
+            "peakDeltaM": 5.4131173728963216,
+            "peakRadiusM": 30.25,
+            "nativeVsMeshMaxM": 0.19727583874080246
+          },
+          {
+            "azimuth": 2.356194490192345,
+            "peakDeltaM": 3.533480705653531,
+            "peakRadiusM": 28.25,
+            "nativeVsMeshMaxM": 1.6091217712387973
+          },
+          {
+            "azimuth": 2.748893571891069,
+            "peakDeltaM": 5.932490013585955,
+            "peakRadiusM": 30.25,
+            "nativeVsMeshMaxM": 0.2045622859926297
+          },
+          {
+            "azimuth": 3.141592653589793,
+            "peakDeltaM": 3.7643820000000012,
+            "peakRadiusM": 32,
+            "nativeVsMeshMaxM": 0
+          },
+          {
+            "azimuth": 3.5342917352885173,
+            "peakDeltaM": 6.388034080011739,
+            "peakRadiusM": 30.25,
+            "nativeVsMeshMaxM": 0.6388877272976998
+          },
+          {
+            "azimuth": 3.9269908169872414,
+            "peakDeltaM": 5.396439906345851,
+            "peakRadiusM": 31,
+            "nativeVsMeshMaxM": 1.6265709524163867
+          },
+          {
+            "azimuth": 4.319689898685965,
+            "peakDeltaM": 5.868195612194041,
+            "peakRadiusM": 30.25,
+            "nativeVsMeshMaxM": 0.4840654625813787
+          },
+          {
+            "azimuth": 4.71238898038469,
+            "peakDeltaM": 3.273950000000001,
+            "peakRadiusM": 32,
+            "nativeVsMeshMaxM": 0
+          },
+          {
+            "azimuth": 5.105088062083414,
+            "peakDeltaM": 5.41311737289632,
+            "peakRadiusM": 30.25,
+            "nativeVsMeshMaxM": 0.1944368845060076
+          },
+          {
+            "azimuth": 5.497787143782138,
+            "peakDeltaM": 3.5334807056534796,
+            "peakRadiusM": 28.25,
+            "nativeVsMeshMaxM": 1.555263163960154
+          },
+          {
+            "azimuth": 5.890486225480862,
+            "peakDeltaM": 5.932490013585879,
+            "peakRadiusM": 30.25,
+            "nativeVsMeshMaxM": 0.218069830191709
+          }
+        ]
+      },
+      "large": {
+        "feature": "crater:natural:basin-large",
+        "ledgerCutQuanta": 3362608816,
+        "ledgerFillQuanta": 3362608816,
+        "netQuanta": 0,
+        "reference": "no finer physical oracle for discrete rim ledger; measured cross-section of current recorded grid only",
+        "rimPeakRangeM": [
+          10.747139336902507,
+          13.821286480294518
+        ],
+        "rimRadiusRangeM": [
+          59.5,
+          62.25
+        ],
+        "maxNativeVsMeshDifferenceM": 1.4979627012513426,
+        "sections": [
+          {
+            "azimuth": 0,
+            "peakDeltaM": 13.812180999999999,
+            "peakRadiusM": 60,
+            "nativeVsMeshMaxM": 0
+          },
+          {
+            "azimuth": 0.39269908169872414,
+            "peakDeltaM": 13.821286480294518,
+            "peakRadiusM": 60.5,
+            "nativeVsMeshMaxM": 1.136585380346645
+          },
+          {
+            "azimuth": 0.7853981633974483,
+            "peakDeltaM": 13.368597620666742,
+            "peakRadiusM": 59.5,
+            "nativeVsMeshMaxM": 1.480539780378031
+          },
+          {
+            "azimuth": 1.1780972450961724,
+            "peakDeltaM": 12.69653632638547,
+            "peakRadiusM": 60.5,
+            "nativeVsMeshMaxM": 1.0365159629874299
+          },
+          {
+            "azimuth": 1.5707963267948966,
+            "peakDeltaM": 12.218019,
+            "peakRadiusM": 60,
+            "nativeVsMeshMaxM": 0
+          },
+          {
+            "azimuth": 1.9634954084936207,
+            "peakDeltaM": 11.633220919344119,
+            "peakRadiusM": 60.5,
+            "nativeVsMeshMaxM": 0.9037867814160894
+          },
+          {
+            "azimuth": 2.356194490192345,
+            "peakDeltaM": 10.747139336902507,
+            "peakRadiusM": 62.25,
+            "nativeVsMeshMaxM": 1.4979627012513426
+          },
+          {
+            "azimuth": 2.748893571891069,
+            "peakDeltaM": 12.750376291477778,
+            "peakRadiusM": 60.5,
+            "nativeVsMeshMaxM": 1.0485393204943847
+          },
+          {
+            "azimuth": 3.141592653589793,
+            "peakDeltaM": 13.812181000000002,
+            "peakRadiusM": 60,
+            "nativeVsMeshMaxM": 0
+          },
+          {
+            "azimuth": 3.5342917352885173,
+            "peakDeltaM": 13.821286480294518,
+            "peakRadiusM": 60.5,
+            "nativeVsMeshMaxM": 1.1240578660258222
+          },
+          {
+            "azimuth": 3.9269908169872414,
+            "peakDeltaM": 13.368597620666748,
+            "peakRadiusM": 59.5,
+            "nativeVsMeshMaxM": 1.3829964512226596
+          },
+          {
+            "azimuth": 4.319689898685965,
+            "peakDeltaM": 12.696536326385418,
+            "peakRadiusM": 60.5,
+            "nativeVsMeshMaxM": 1.011088813941054
+          },
+          {
+            "azimuth": 4.71238898038469,
+            "peakDeltaM": 12.218018999999998,
+            "peakRadiusM": 60,
+            "nativeVsMeshMaxM": 0
+          },
+          {
+            "azimuth": 5.105088062083414,
+            "peakDeltaM": 11.633220919344037,
+            "peakRadiusM": 60.5,
+            "nativeVsMeshMaxM": 0.9314151279218468
+          },
+          {
+            "azimuth": 5.497787143782138,
+            "peakDeltaM": 10.747139336902507,
+            "peakRadiusM": 62.25,
+            "nativeVsMeshMaxM": 1.44733297147625
+          },
+          {
+            "azimuth": 5.890486225480862,
+            "peakDeltaM": 12.750376291477677,
+            "peakRadiusM": 60.5,
+            "nativeVsMeshMaxM": 1.042133525081912
+          }
+        ]
+      }
+    },
+    "receipts": {
+      "prior": {
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "canonicalSHA": "caf379b194fc986e9abde4d2cabe737e1cde35d300c9d06077641a0064da0fc2",
+        "revision": {
+          "region": "world:basin",
+          "epoch": 0,
+          "event": "genesis",
+          "fingerprint": "7dd6a4c7"
+        },
+        "features": []
+      },
+      "ridge": {
+        "sha": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+        "canonicalSHA": "7138c6ba98f5a83b45589e7927d25eacb46e1f920d3802fd4f557293b7fd1bd3",
+        "revision": {
+          "region": "world:basin",
+          "epoch": 10000,
+          "event": "epoch:plate:contact:one:10000",
+          "fingerprint": "00b70fee"
+        },
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "representation": "analytic-component",
+            "sharpness": "known smooth bounded source response; not a declared discontinuity",
+            "ledger": null
+          }
+        ]
+      },
+      "cross": {
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "canonicalSHA": "1d89de8979ecaf6bcf18d3dfab6d8a143016cb9567365c46c0ba7c8ea68ed290",
+        "revision": {
+          "region": "world:basin",
+          "epoch": 30000,
+          "event": "epoch:plate:contact:one:30000",
+          "fingerprint": "dd9c2026"
+        },
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "representation": "analytic-component",
+            "sharpness": "known smooth bounded source response; not a declared discontinuity",
+            "ledger": null
+          },
+          {
+            "id": "plate:contact:cross:20000",
+            "kind": "shear",
+            "representation": "discrete-inverse-remap",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": null
+          },
+          {
+            "id": "plate:contact:one:30000",
+            "kind": "observation",
+            "representation": "no-displacement",
+            "sharpness": "no geometric response",
+            "ledger": null
+          }
+        ]
+      },
+      "small": {
+        "sha": "308641c092fdaafe72a688155e47ad133ff86a4ea755ae330c5331b6526716c4",
+        "canonicalSHA": "c9ea0f13bb90ce7e79593cc07d7f980ac73353abac58771556a32abd08327389",
+        "revision": {
+          "region": "world:basin",
+          "epoch": 40000,
+          "event": "epoch:crater:natural:basin-small",
+          "fingerprint": "d4309c78"
+        },
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "representation": "analytic-component",
+            "sharpness": "known smooth bounded source response; not a declared discontinuity",
+            "ledger": null
+          },
+          {
+            "id": "plate:contact:cross:20000",
+            "kind": "shear",
+            "representation": "discrete-inverse-remap",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": null
+          },
+          {
+            "id": "plate:contact:one:30000",
+            "kind": "observation",
+            "representation": "no-displacement",
+            "sharpness": "no geometric response",
+            "ledger": null
+          },
+          {
+            "id": "crater:natural:basin-small",
+            "kind": "natural-crater",
+            "representation": "discrete-ledger",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": {
+              "cutQuanta": 398081324,
+              "fillQuanta": 398081324,
+              "netQuanta": 0,
+              "volumeQuantumM3": 0.000016,
+              "material": "unknown local substrate; no mixing or strata claims"
+            }
+          }
+        ]
+      },
+      "large": {
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "revision": {
+          "region": "world:basin",
+          "epoch": 40000,
+          "event": "epoch:crater:natural:basin-large",
+          "fingerprint": "6dc862b5"
+        },
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "representation": "analytic-component",
+            "sharpness": "known smooth bounded source response; not a declared discontinuity",
+            "ledger": null
+          },
+          {
+            "id": "plate:contact:cross:20000",
+            "kind": "shear",
+            "representation": "discrete-inverse-remap",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": null
+          },
+          {
+            "id": "plate:contact:one:30000",
+            "kind": "observation",
+            "representation": "no-displacement",
+            "sharpness": "no geometric response",
+            "ledger": null
+          },
+          {
+            "id": "crater:natural:basin-large",
+            "kind": "natural-crater",
+            "representation": "discrete-ledger",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": {
+              "cutQuanta": 3362608816,
+              "fillQuanta": 3362608816,
+              "netQuanta": 0,
+              "volumeQuantumM3": 0.000016,
+              "material": "unknown local substrate; no mixing or strata claims"
+            }
+          }
+        ]
+      },
+      "volc": {
+        "sha": "409140210c5eddd59e40480c6f8b77c13c5c78672af14c14883bb5b7e2179c6d",
+        "canonicalSHA": "8920b0870a01580ac21c641aaf6e3d79d886ea642bb75fa5e8615ebeb793e9c2",
+        "revision": {
+          "region": "world:basin",
+          "epoch": 60000,
+          "event": "epoch:volcanic:vent:west:second",
+          "fingerprint": "5ebdfbb8"
+        },
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "representation": "analytic-component",
+            "sharpness": "known smooth bounded source response; not a declared discontinuity",
+            "ledger": null
+          },
+          {
+            "id": "plate:contact:cross:20000",
+            "kind": "shear",
+            "representation": "discrete-inverse-remap",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": null
+          },
+          {
+            "id": "plate:contact:one:30000",
+            "kind": "observation",
+            "representation": "no-displacement",
+            "sharpness": "no geometric response",
+            "ledger": null
+          },
+          {
+            "id": "crater:natural:basin-large",
+            "kind": "natural-crater",
+            "representation": "discrete-ledger",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": {
+              "cutQuanta": 3362608816,
+              "fillQuanta": 3362608816,
+              "netQuanta": 0,
+              "volumeQuantumM3": 0.000016,
+              "material": "unknown local substrate; no mixing or strata claims"
+            }
+          },
+          {
+            "id": "volcanic:vent:west:first",
+            "kind": "volcanic-deposit",
+            "representation": "discrete-ledger",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": {
+              "depositQuanta": 2000000000,
+              "sourceBefore": 3500000000,
+              "sourceAfter": 1500000000,
+              "thermalDebit": 2000,
+              "material": "modeled-igneous"
+            }
+          },
+          {
+            "id": "volcanic:vent:west:second",
+            "kind": "volcanic-deposit",
+            "representation": "discrete-ledger",
+            "sharpness": "fine crest/scarp/edge shape not established from discrete history",
+            "ledger": {
+              "depositQuanta": 1500000000,
+              "sourceBefore": 1500000000,
+              "sourceAfter": 0,
+              "thermalDebit": 1500,
+              "material": "modeled-igneous"
+            }
+          }
+        ]
+      }
+    },
+    "negative": [
+      "stale revision",
+      "invalid requested spacing",
+      "out of region",
+      "discrete subgrid unsupported",
+      "authored unknown fine source",
+      "changed-owner stale query"
+    ],
+    "projectionNote": "native bilinear authoritative current query versus existing triangle interpolation diagnostic; do not replace either during TS01"
+  },
+  "sourceFiles": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/region-genesis-site.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b578f661780452288b299160278e7dffa587bd3d"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db21435439e9a89183a1439f498400bfefb5c8af"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c36dcdf64462d4c2c9c6632051a1f5a76100fe56"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d11e6d8492af8b86a95cca87e6bba2e4991b610c"
+    },
+    {
+      "path": "jit/arbitraria-integration/terrain-benchmark-contract-v1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b17ff540886222492f8d6b35ca705fbbd402a42"
+    },
+    {
+      "path": "jit/arbitraria-integration/tests/dt004r0-native.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3231c24a9f6cd0cec8c630feae61af007aeb4e88"
+    },
+    {
+      "path": ".github/workflows/arbitraria-dt004r0-native.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65e6a67481c0318163ec130d9c80a506d705db19"
+    },
+    {
+      "path": "jit/arbitraria-integration/dt004r0-qualification.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "689a84a8e749eb64e082f98bf4933efbc3289c1a"
+    },
+    {
+      "path": "jit/arbitraria-integration/terrain-source-donors-v1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00f2ce65422ffcb1b95cbf62392473ce33d9b3d7"
+    }
+  ],
+  "donors": {
+    "schema": 1,
+    "scope": "source-recovery receipt only, not proof of new volumetric capability",
+    "publicExecution": {
+      "source": "b2c750b01256e08be9b1978d38280ad3e9bb6825",
+      "files": [
+        {
+          "path": "jit/arbitraria-land/STRAND-LOCAL.md",
+          "blob": "271bd48472040e271b6b00679a371774026cec8a"
+        },
+        {
+          "path": "jit/arbitraria-land/strand-dirty.mjs",
+          "blob": "737128af6e0a6d0b7fa03587d52f3d588dacfb57"
+        },
+        {
+          "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+          "blob": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+        },
+        {
+          "path": "jit/painterly-world/engine/substrate/strand-terrain.mjs",
+          "blob": "2f1324ec5a71a289fd2b22a632362915d2cce50b"
+        },
+        {
+          "path": "jit/hermeticon-wanderer/geological-history-torture.js",
+          "blob": "42aba6ee6ea73482a051ef01caee2c1ed1160e71"
+        },
+        {
+          "path": "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+          "blob": "d771f173bf5f119a379c5688189b0c2ff1773103"
+        },
+        {
+          "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+          "blob": "dd179f1bfdd298e30906690f0490ddddd16461be"
+        }
+      ]
+    },
+    "publicAbyss": {
+      "repo": "bonoj/Abyss",
+      "visibilityVerified": "public",
+      "commit": "409c86a6d78738e54007a7273390d4b801d710d6",
+      "files": [
+        {
+          "path": "shell/arcana/terrain.js",
+          "blob": "0a56805683f5f153a08b100868c983cbace61bd3"
+        },
+        {
+          "path": "shell/codex/strand/world.js",
+          "blob": "db9799ab628c06425109793a739808f0c6fb4b93"
+        },
+        {
+          "path": "shell/codex/strand/README.md",
+          "blob": "ad86bfbf023a37d5658f31afb54e3ff87cc1673a"
+        }
+      ]
+    },
+    "findings": [
+      {
+        "source": "Arcana terrain at pinned source / public Painterly r160 adapter",
+        "actual": "positive-solid signed occupancy (not metric SDF); bounded 85x21x85 lattice in original, marching tetrahedra, per-chunk extraction/triangle/AABB and contact, local extraction node accounting explicitly not calibrated volume",
+        "limit": "not an arbitrary adaptive volume implementation, no claim of exact geology volume, region seam/dual contour feature preservation unqualified; TS05/06 must actually qualify adaptation"
+      },
+      {
+        "source": "Strand dirty and local surface v2",
+        "actual": "existing indexed heightfield with persistent geometry and selected dirty chunk/normal halo/water reclip; explicit changed ocean option",
+        "limit": "2.5D, no occupancy or undercut/cave authority"
+      },
+      {
+        "source": "Beyond geological-history",
+        "actual": "actual fault/fold mathematical primitives, stratigraphy/erosion helpers, block tilt and basin operations",
+        "limit": "versioned geometric ingredients; not an automatic reference for discrete conserved events or certified material inventory"
+      },
+      {
+        "source": "AGR06B physical tilth v2",
+        "actual": "existing local refined lattice and sparse physical micro soil work, explicit crop-field scope and bounded update",
+        "limit": "fixed warm-world assumptions, no general regional adaptive terrain and no signed volume occupancy"
+      }
+    ]
+  },
+  "contract": {
+    "schema": 1,
+    "id": "DT004R0-TS01-benchmark-v1",
+    "scope": "predeclared source/representation baseline, not TS03 refinement acceptance",
+    "extentM": 32,
+    "coarseSpacingM": 4,
+    "comparisonSpacingM": [
+      1,
+      0.25
+    ],
+    "referenceEvaluationSpacingM": 0.125,
+    "fixtures": {
+      "flat": {
+        "heightM": 6
+      },
+      "smooth": {
+        "kind": "Gaussian continuous",
+        "centre": [
+          1.25,
+          1.5
+        ],
+        "heightM": 18,
+        "widthM": 5
+      },
+      "sharp": {
+        "kind": "explicit piecewise linear crest at x=1.25-0.35z",
+        "centreX": 1.25,
+        "baseM": 2,
+        "reliefM": 24,
+        "sideSlope": 4
+      },
+      "scarp": {
+        "kind": "explicit ideal vertical height discontinuity, x=.75",
+        "lowM": 2,
+        "highM": 14
+      }
+    },
+    "futureTS03Targets": {
+      "flatMaxErrorM": 1e-9,
+      "smoothRMSErrorM": 0.25,
+      "smoothMaxErrorM": 0.75,
+      "sharpCrestHeightErrorM": 0.5,
+      "sharpCrestLocationErrorM": 0.5,
+      "scarpTransitionWidthM": 1,
+      "coarseNodePreservationM": 0.000001,
+      "discreteLedgerResidualQuanta": 0,
+      "sharedEdgePositionToleranceM": 0.000001
+    },
+    "actualControls": {
+      "ridge": "DT002B convergence: qualified analytic prior + source delta, compare coarse interpolation against reference, no physical subgrid claim",
+      "crater": "DT003A large and small on crosscut prior: historical discrete ledger, radial sections diagnostic only; exact ledger and outside support, no fine oracle",
+      "volcanic": "DT003B finite discrete deposit; source ledger and layer provenance, no finer rescaling"
+    },
+    "qualification": "measure pre-existing coarse performance versus known controls; failing future refinement targets is a legitimate baseline, not a failed source-query contract. Fine fixture samples isolate representation error; not actual admitted additional world surface."
+  },
+  "qualification": {
+    "job": 164385449549,
+    "conclusion": "success",
+    "priorCanonicalExact": [
+      [
+        "prior",
+        true
+      ],
+      [
+        "ridge",
+        true
+      ],
+      [
+        "cross",
+        true
+      ],
+      [
+        "small",
+        true
+      ],
+      [
+        "large",
+        true
+      ],
+      [
+        "volc",
+        true
+      ]
+    ],
+    "scope": "exact native old histories, read-only query, source-derived analytic reference and locked synthetic/actual benchmark; not adaptive physical refinement"
+  },
+  "constraints": {
+    "publicOnly": true,
+    "privateWrites": false,
+    "canonicalAdoption": false,
+    "projectionChanged": false,
+    "masterUnchanged": "f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+    "sharpness": "known fixture constraints; actual discrete crater has no fine oracle",
+    "volume": "old exact historical ledger, no refinement or material transfer performed"
+  }
+}
