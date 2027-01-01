@@ -1,5 +1,6 @@
 import {createWorld,replay} from '../substrate/world.mjs';
 import {faultDisplacement,compressiveFold} from '../qualification/beyond/geological-history.mjs';
+import {proposeNaturalCrater} from './natural-crater-v1.mjs';
 import {distinctResponse} from './tectonic-response-v2.mjs';
 import {genesisIdentity,plateProposal} from './geological-provenance.mjs';
 const cfg={domains:['geology'],frames:{regional:{unit:'m',metresPerUnit:1}},relations:{feature:{owner:'geology',from:'feature',to:'region'}},phases:['epoch'],secondsPerTick:31557600};
@@ -30,6 +31,10 @@ export function createGeology({id='region',size=33,spacing=100,epoch=0,heights,a
  }
  function apply({id,tick,kind,x,z,radius,amplitude,angle}){return applyFeature({id,tick,kind,x,z,radius,amplitude,angle});}
  function applyPlateBoundary(input){const state=w.snapshot(),region=state.entities[id],features=Object.values(state.entities).filter(e=>e.type==='feature'&&e.data.tectonic).sort((a,b)=>a.data.tick-b.data.tick);return applyFeature(plateProposal(region,features,input));}
+ function applyNaturalImpact(input){
+  const state=w.snapshot(),region=state.entities[id],history=Object.values(state.entities).filter(x=>x.type==='feature'),proposal=proposeNaturalCrater(region,history,input),f=proposal.feature,feature=f.naturalImpact.featureId;
+  return w.commit({id:'epoch:'+feature,tick:f.tick,phase:'epoch',ops:[{kind:'replace',owner:'geology',id,data:{...region.data,epoch:f.tick,heights:proposal.heights}},{kind:'create',owner:'geology',id:feature,type:'feature',data:f},{kind:'link',owner:'geology',id:'feature:'+feature,type:'feature',from:feature,to:id}]});
+ }
  function redistribute({id:feature,tick,transfers}){
  const d=w.snapshot().entities[id].data,h=d.heights.slice(),dirty=new Set();
  check(Number.isSafeInteger(tick)&&tick>d.epoch&&Array.isArray(transfers),'redistribution chronology');
@@ -46,5 +51,5 @@ export function createGeology({id='region',size=33,spacing=100,epoch=0,heights,a
  const tick=d.epoch+1;return w.commit({id:'epoch:'+feature,tick,phase:'epoch',ops:[{kind:'replace',owner:'geology',id,data:{...d,epoch:tick,heights:h}},{kind:'create',owner:'geology',id:feature,type:'feature',data:{kind:'paid-site-preparation',tick,changes,dirty:nodes,receipt:receipt.hash,volume,provenance:'modeled paid local redistribution; epoch is revision, not elapsed geologic time'}},{kind:'link',owner:'geology',id:'feature:'+feature,type:'feature',from:feature,to:id}]});
  }
  function surface(x,z){const d=w.snapshot().entities[id].data,u=x/spacing+(size-1)/2,v=z/spacing+(size-1)/2;if(!finite(u)||!finite(v)||u<0||v<0||u>size-1||v>size-1)return null;const i=Math.min(size-2,Math.floor(u)),j=Math.min(size-2,Math.floor(v)),a=u-i,b=v-j,H=(i,j)=>d.heights[i+j*size];return (1-b)*((1-a)*H(i,j)+a*H(i+1,j))+b*((1-a)*H(i,j+1)+a*H(i+1,j+1))}
- return {apply,applyPlateBoundary,redistribute,applySitePatch,surface,snapshot:w.snapshot,canonical:w.canonical,verify:()=>replay(cfg,w.snapshot().events).canonical()===w.canonical(),capabilities:{surface:true,occupancy:false,strata:false,thermal:false,volatile:false}};
+ return {apply,applyPlateBoundary,applyNaturalImpact,redistribute,applySitePatch,surface,snapshot:w.snapshot,canonical:w.canonical,verify:()=>replay(cfg,w.snapshot().events).canonical()===w.canonical(),capabilities:{surface:true,occupancy:false,strata:false,thermal:false,volatile:false}};
 }

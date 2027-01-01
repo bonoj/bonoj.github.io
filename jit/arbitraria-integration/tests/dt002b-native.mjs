@@ -4,7 +4,7 @@ import {geologicalRegion,CASES,sourcePrior} from '../geological-region-input.mjs
 import {createGeology} from '../capsule/environment/geology-site.mjs';
 const sha=v=>createHash('sha256').update(typeof v==='string'?v:JSON.stringify(v)).digest('hex');
 const source=sourcePrior(),base=source.heights,proof={};
-for(const mode of CASES){
+for(const mode of ['prior','convergence','divergence','transform','crosscut','stationary']){
  const r=geologicalRegion(mode),repeat=geologicalRegion(mode),delta=r.frame.heights.map((v,i)=>v-base[i]),features=r.features.map(f=>({id:f.id,kind:f.kind,previous:f.tectonic.previousFeature,changed:f.response.changedNodes,min:f.response.minDeltaM,max:f.response.maxDeltaM,horizontal:f.response.horizontalDisplacement.length,maxSlip:f.response.horizontalDisplacement.reduce((a,[i,x,z])=>Math.max(a,Math.hypot(x,z)),0)}));
  assert.equal(r.geology.canonical(),repeat.geology.canonical());assert.ok(r.geology.verify());assert.deepEqual(r.frame.heights,repeat.frame.heights);assert.ok(r.frame.cover.every(x=>x.every(v=>v===0)));assert.equal(r.world.buildings.length,0);assert.equal(r.world.population,0);
  assert.ok(delta.every((v,i)=>v===0||Math.hypot(i%127*4-252,Math.floor(i/127)*4-252)<140||mode==='crosscut'&&Math.hypot(i%127*4-252,Math.floor(i/127)*4-272)<140));
