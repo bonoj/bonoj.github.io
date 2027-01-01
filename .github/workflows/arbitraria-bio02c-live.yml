@@ -1,0 +1,22 @@
+name: Arbitraria BIO02C live communities verification
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/bio02c-live-request.json']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: git fetch --depth=1 origin 1f092cfc0ef63c823dae299ce511ae17948ef3d2
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/bio02c-live.mjs
