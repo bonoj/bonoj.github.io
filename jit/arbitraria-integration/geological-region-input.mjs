@@ -5,13 +5,13 @@ import {waterModel} from './capsule/environment/hydrology.mjs';
 const region='world:basin',body='body:one',seed=73;
 let cached;
 export function sourcePrior(){
- if(!cached){const g=generateRegion(seed,{size:127,spacing:4}).frame.land.geology.entities.region.data;cached={size:g.size,spacing:g.spacing,heights:g.heights};}
+ if(!cached){const g=generateRegion(seed,{size:127,spacing:4}).frame.land.geology.entities.region.data;cached={size:g.size,spacing:g.spacing,heights:g.heights.map(v=>Math.round(v*1e6)/1e6)};}
  return structuredClone(cached);
 }
 export const CASES=['prior','convergence','divergence','transform','crosscut','stationary'];
 export function geologicalRegion(mode='crosscut'){
  if(!CASES.includes(mode))throw Error('unknown geological history');
- const base=sourcePrior(),g=createGeology({...base,id:region,ancestry:'generated',identity:{mode:'historical',body:{id:body},source:'region-genesis-site analytic prior',seed}});
+ const base=sourcePrior(),g=createGeology({...base,id:region,ancestry:'generated',identity:{mode:'historical',body:{id:body},source:'region-genesis-site analytic prior; micrometre canonical lattice',seed}});
  function event(tick,expectedEpoch,velocity,id='contact:one',normal=[1,0],x=0,z=0){
  return g.applyPlateBoundary({region,body,tick,expectedEpoch,durationYears:tick-expectedEpoch,maxAmplitudeM:65,responseModel:'distinct-v2',boundary:{id,left:{id:id+':left',velocity:[0,0]},right:{id:id+':right',velocity},normal,x,z,radius:140}});
  }

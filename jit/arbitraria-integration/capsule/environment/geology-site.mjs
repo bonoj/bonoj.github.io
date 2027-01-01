@@ -26,7 +26,7 @@ export function createGeology({id='region',size=33,spacing=100,epoch=0,heights,a
    return v+taper*delta;
   });
   check(h.every(v=>finite(v)&&Math.abs(v)<=20000),'elevation bounds');
-  return w.commit({id:'epoch:'+feature,tick,phase:'epoch',ops:[{kind:'replace',owner:'geology',id,data:{...d,epoch:tick,heights:h}},{kind:'create',owner:'geology',id:feature,type:'feature',data:{kind,tick,x,z,radius,amplitude,angle,provenance:'generated',model:'regional-proxy-v1',...(tectonic===null?{}:{tectonic,...(response?{response:response.receipt}:{})})}},{kind:'link',owner:'geology',id:'feature:'+feature,type:'feature',from:feature,to:id}]});
+  return w.commit({id:'epoch:'+feature,tick,phase:'epoch',ops:[{kind:'replace',owner:'geology',id,data:{...d,epoch:tick,heights:h}},{kind:'create',owner:'geology',id:feature,type:'feature',data:{kind,tick,x,z,radius,amplitude,angle,provenance:'generated',model:tectonic?.schema===2?'regional-proxy-v2':'regional-proxy-v1',...(tectonic===null?{}:{tectonic,...(response?{response:response.receipt}:{})})}},{kind:'link',owner:'geology',id:'feature:'+feature,type:'feature',from:feature,to:id}]});
  }
  function apply({id,tick,kind,x,z,radius,amplitude,angle}){return applyFeature({id,tick,kind,x,z,radius,amplitude,angle});}
  function applyPlateBoundary(input){const state=w.snapshot(),region=state.entities[id],features=Object.values(state.entities).filter(e=>e.type==='feature'&&e.data.tectonic).sort((a,b)=>a.data.tick-b.data.tick);return applyFeature(plateProposal(region,features,input));}

@@ -22,7 +22,9 @@ export function distinctResponse(d,{kind,x,z,radius,amplitude,angle,tectonic}){
    const ux=tangent[0]*slip,uz=tangent[1]*slip;
    if(Math.abs(slip)>1e-12){horizontal.push([i,ux,uz]);out=sample(X-ux,Z-uz);}
   }
+  // Regional serialized heights use a fixed one-micrometre lattice for portable replay.
+  if(out!==h)out=Math.round(out*1e6)/1e6;
   if(out!==h){nChanged++;lo=Math.min(lo,out-h);hi=Math.max(hi,out-h);total+=out-h;}return out;
  });
- return {heights,receipt:{schema:1,operator:kind,support:{x,z,radius},changedNodes:nChanged,minDeltaM:lo,maxDeltaM:hi,meanGridDeltaM:total/old.length,horizontalDisplacement:horizontal,horizontalConvention:'forward local node displacement in metres; inverse sample of previous heights; nonconservative proxy',volumeConservation:'unsupported'}};
+ return {heights,receipt:{schema:1,operator:kind,support:{x,z,radius},changedNodes:nChanged,minDeltaM:lo,maxDeltaM:hi,meanGridDeltaM:total/old.length,horizontalDisplacement:horizontal,horizontalConvention:'forward local node displacement in metres; inverse sample of previous heights; nonconservative proxy',heightQuantumM:0.000001,volumeConservation:'unsupported'}};
 }
