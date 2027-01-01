@@ -34,11 +34,18 @@ export function qualifySeam(pair,sa,sb){
 const ctx=packet=>({n:packet.frame.size,s:packet.frame.spacing,heights:packet.frame.heights,water:{depth:packet.frame.depth,ocean:packet.frame.ocean}});
 function pool(q){return q.soilPool.nutrient+q.soilPool.detritus+sum(q.guildCover)+sum(q.propagules.seedUnits)/Q;}
 function claim(q){return {browse:q.community.claims.browse.accessible,forage:q.community.claims.forage.accessible,seed:q.community.claims['seed-forage'].accessible};}
+// Derive the analytic metric from the completed path, not an intermediate BFS scalar.
+// Whole micrometres per 4m edge make the receipt reproducible across browser/native runtimes.
+export function pathMetricMicrometres(path,spacing,heights){
+ req(Array.isArray(path)&&path.length>0&&Number.isFinite(spacing)&&spacing>0,'invalid path metric');let total=0;
+ for(let i=1;i<path.length;i++){const dy=heights[path[i]]-heights[path[i-1]],edge=Math.round(Math.sqrt(spacing*spacing+dy*dy)*1000000);req(Number.isSafeInteger(edge)&&edge>=Math.round(spacing*1000000),'invalid analytical edge metric');total+=edge;}
+ req(Number.isSafeInteger(total)&&total>=Math.round((path.length-1)*spacing*1000000),'invalid analytical path metric');return total;
+}
 function pathToPortal(co,c,open){
  const targets=new Map(open.map(r=>[r.source.interior,r]));const start=co.cell,q=[start],prev=new Int32Array(c.n*c.n).fill(-2);prev[start]=-1;let end=null;
  for(let i=0;i<q.length;i++){const k=q[i];if(targets.has(k)){end=k;break;}for(const v of localNeighbors(k,c.n).sort((a,b)=>a-b)){if(prev[v]!==-2||!habitatEdge(k,v,c))continue;prev[v]=k;q.push(v);}}if(end===null)return {cohort:co.id,ordinal:co.ordinal,heads:co.heads,cell:start,reachable:false,visitedNodes:q.length};
- const path=[];for(let k=end;k!==-1;k=prev[k])path.push(k);path.reverse();let metricM=0;for(let j=1;j<path.length;j++)metricM+=Math.hypot(c.s,c.heights[path[j]]-c.heights[path[j-1]]);
- return {cohort:co.id,ordinal:co.ordinal,heads:co.heads,cell:start,reachable:true,portal:targets.get(end).id,path,edges:path.length-1,metricM,minimumDays:Math.ceil((path.length-1)/PORTAL_POLICY.dailyEdges),qualification:'analyst shortest cardinal dry path on actual current snapshot, not cohort knowledge or admitted journey'};
+ const path=[];for(let k=end;k!==-1;k=prev[k])path.push(k);path.reverse();
+ return {cohort:co.id,ordinal:co.ordinal,heads:co.heads,cell:start,reachable:true,portal:targets.get(end).id,path,edges:path.length-1,metricM:null,minimumDays:Math.ceil((path.length-1)/PORTAL_POLICY.dailyEdges),qualification:'analyst shortest cardinal dry path on actual current snapshot, not cohort knowledge or admitted journey'};
 }
 export function surveySeam(geometry,a,b,queryA,queryB,{includeRoutes=true}={}){
  req(a.descriptor.region===geometry.source.region&&b.descriptor.region===geometry.target.region&&a.descriptor.source.heightSHA===geometry.source.heightSHA&&b.descriptor.source.heightSHA===geometry.target.heightSHA&&a.clock.now===b.clock.now&&a.summary.day===b.summary.day,'wrong scope or asynchronous seasonal snapshots');
@@ -48,7 +55,7 @@ export function surveySeam(geometry,a,b,queryA,queryB,{includeRoutes=true}={}){
   if(g.junction)reason='junction';else if(wet.some(x=>!Number.isFinite(x))||ocean.some(x=>x===undefined))reason='unknown';else if(wet.some(v=>v>R.maxDepthM)||ocean.some(Boolean))reason='wet';else if(g.gradeA>R.maxGrade||g.gradeB>R.maxGrade||!habitatEdge(ia,sa,A)||!habitatEdge(sb,ib,B))reason='steep';counts[reason]++;
   const r={...g,reason,wet,sourceBoundaryPool:pa,targetBoundaryPool:pb,actualA:claim(queryA(ia)),actualB:claim(queryB(ib)),admission:'not-admitted: independent ecological and water owners'};rows.push(r);
  }
- const dry=rows.filter(r=>r.reason==='dry'),cohorts=includeRoutes?a.wildlifeFrame.cohorts.filter(c=>c.heads>0).map(c=>pathToPortal(c,A,dry)):[];
+ const dry=rows.filter(r=>r.reason==='dry'),cohorts=[];if(includeRoutes)for(const c of a.wildlifeFrame.cohorts){if(c.heads<=0)continue;const result=pathToPortal(c,A,dry);if(result.reachable){result.metricM=pathMetricMicrometres(result.path,A.s,A.heights)/1000000;req(result.metricM>=result.edges*A.s,'analytical path length below cardinal lower bound');}cohorts.push(result);}
  const authority={surfaceQualified:true,physicalCorridors:dry.length,canonicalGeometryAddress:true,finiteSharedEcologicalPool:false,duplicateBoundaryPoolExcluded:false,globalOriginRegistry:false,atomicCrossScopeCustody:false,crossRegionHydrology:false,canTransfer:false,reason:'independent present owners each contain actual finite ecological shares at the same canonical boundary; local custody accepts only its own scope and local pool is closed. Do not add regional totals or admit migration.'};
  return {schema:1,id:geometry.id+':day:'+day,pair:geometry.pair,day,at:a.clock.now,sourceDigest:a.environmentDigest??a.summary.environmentDigest,targetDigest:b.environmentDigest??b.summary.environmentDigest,counts,boundary,rows,cohorts,authority,sourceHeads:a.summary.ecology.wildlife.headcount,targetHeads:b.summary.ecology.wildlife.headcount,sourceWater:a.summary.water,targetWater:b.summary.water};
 }
