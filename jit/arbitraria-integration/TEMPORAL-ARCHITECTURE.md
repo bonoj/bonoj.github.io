@@ -76,3 +76,10 @@ First execution is L01A; do not attempt all domains at once, nor deliver a stand
 [Habitat search contract](HABITAT-SEARCH-CONTRACT.md) · [Registry](HABITAT-SEARCH-REGISTRY.json) · [Evidence](evidence/BIO03A-native-habitat-connectivity-and-resource-seeking.json) · [Running world](https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=rich-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83) · [Depleted](https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=depleted-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83)
 
 Resource-search intent persists across macro barriers, each meso leg remains a prior causal workface action; no independently advanced rendering clock. Midjourney checkpoints restore exact existing route and durable goal, then converge to the exact native terminal state.
+
+
+## BIO03B paired regional calendar
+
+[Regional habitat contract](REGIONAL-HABITAT-CONTRACT.md) · [Registry](REGIONAL-HABITAT-REGISTRY.json) · [Evidence](evidence/BIO03B-seasonal-habitat-and-regional-portal-admission.json) · [Basin/North](https://bonoj.github.io/jit/arbitraria-integration/living-regional-habitats.html?pair=basin-north&experiment=rich-trophic&v=708c8bc0abab23b54f631185e52099646e8cbf3e) · [Basin/East](https://bonoj.github.io/jit/arbitraria-integration/living-regional-habitats.html?pair=basin-east&experiment=rich-trophic&v=708c8bc0abab23b54f631185e52099646e8cbf3e)
+
+Native source and unoccupied neighbor advance to same accepted tick; actual paired snapshot and native midjourney checkpoint exact. A regional observer does not introduce a separate render clock or global inventory.

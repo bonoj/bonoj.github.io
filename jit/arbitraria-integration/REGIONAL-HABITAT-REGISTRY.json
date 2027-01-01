@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "native-seasonal-seam-v1",
+  "qualified": "BIO03B",
+  "runtime": {
+    "owner": "present-regional-habitat-owner-v1.mjs",
+    "sourceBasinOwner": "present-habitat-search-owner-v1.mjs",
+    "companionOwner": "present-seasonal-habitat-owner-v1.mjs",
+    "companionEcology": "capsule/environment/ecology-site-v12.mjs",
+    "seam": "regional-habitat-seam-v1.mjs",
+    "addressAudit": "regional-address-audit-v1.mjs",
+    "host": "temporal-host-v40-regional-habitat.mjs",
+    "viewer": "living-regional-habitats.html"
+  },
+  "registeredGeography": "PRESENT-GEOGRAPHY.json",
+  "sourceRegistryBlob": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db",
+  "qualifiedPairs": [
+    {
+      "pair": "basin-east",
+      "geometrySHA": "9fd0dd0731be04c2651e40fa50bf58184a94be78e456203044d491232dd706b5"
+    },
+    {
+      "pair": "basin-north",
+      "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15"
+    },
+    {
+      "pair": "east-northeast",
+      "geometrySHA": "ddd98a25f021ba424f6183c4f170bf66d0634dd1104defd89a13bab88f66fff6"
+    },
+    {
+      "pair": "north-northeast",
+      "geometrySHA": "4594d7cbcb17bf4c6b4f627fb738ba40c4d3dd62dd187770445590cc83d92bc2"
+    }
+  ],
+  "policy": {
+    "maxDepthM": 0.1,
+    "maxGrade": 0.2,
+    "dailyEdges": 2,
+    "metric": "completed path, integer micrometres per native edge",
+    "geometryToleranceM": 1e-9
+  },
+  "ownership": {
+    "nativeAddresses": 64516,
+    "uniqueWorldAddresses": 64009,
+    "duplicateAddressInstances": 507,
+    "canonicalCounts": {
+      "world:basin": 16129,
+      "world:east": 16002,
+      "world:north": 16002,
+      "world:northeast": 15876
+    },
+    "multiplicities": {
+      "1": 63504,
+      "2": 504,
+      "4": 1
+    },
+    "declaredInitialLocalEquivalentPerNode": 1.25,
+    "independentTotalIfIncorrectlySummed": 80645,
+    "uniqueAddressInitialEquivalentIfExplicitlyAdmitted": 80011.25,
+    "duplicateOpeningSharesIfIncorrectlySummed": 633.75,
+    "qualification": "Arithmetic audit of actual registered native address extents and declared genesis; no shared ecology or global material stock admitted."
+  },
+  "crossRegionHydrology": false,
+  "migrationAdmitted": false,
+  "globalInventoryAdmitted": false,
+  "published": "708c8bc0abab23b54f631185e52099646e8cbf3e",
+  "release": "bio03b-release-v2.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-regional-habitats.html?pair=basin-north&experiment=rich-trophic&v=708c8bc0abab23b54f631185e52099646e8cbf3e",
+  "eastWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-regional-habitats.html?pair=basin-east&experiment=rich-trophic&v=708c8bc0abab23b54f631185e52099646e8cbf3e",
+  "sourceEvidence": "evidence/BIO03B-seasonal-habitat-and-regional-portal-admission.json",
+  "priorExact": "bio03a-release.json",
+  "next": "BIO03C-canonical-regional-ecology-and-finite-portal-custody"
+}
