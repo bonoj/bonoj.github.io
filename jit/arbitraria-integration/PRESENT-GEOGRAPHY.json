@@ -1,0 +1,1379 @@
+{
+  "schema": 1,
+  "id": "DT005C-present-geography-registry-v1",
+  "authority": "read-only registration of qualified immutable sources and explicit independent present entries; no second state, physical stock, or simulation",
+  "sourceRevision": "9edc108fddc247f5f83c11d4c605c147cb89648b",
+  "master": "8d8f4234021f556facbae3b22aeea4d2cdb2641c",
+  "atlas": {
+    "body": "body:one",
+    "epoch": 80013,
+    "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+    "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+    "extentM": 1008,
+    "tileExtentM": 504,
+    "nativeSpacingM": 4,
+    "overviewSpacingM": 8,
+    "materialReferenceOwner": "world:basin",
+    "knownMaterialM3": 56000,
+    "patchSHA": "29faf7646eb5a8d0ebc7cdfac09459c547f5f3b4c8d32ebd5dc61494071ca0e4",
+    "adjacent": [
+      [
+        "world:basin",
+        "world:east",
+        "east"
+      ],
+      [
+        "world:basin",
+        "world:north",
+        "north"
+      ],
+      [
+        "world:east",
+        "world:northeast",
+        "north"
+      ],
+      [
+        "world:north",
+        "world:northeast",
+        "east"
+      ]
+    ],
+    "qualification": "four registered windows of one source; no jointly evolving atlas-wide environment; shared source seams, not cross-region transfers"
+  },
+  "entries": [
+    {
+      "id": "living:body-one:basin:dt005a",
+      "mode": "historical",
+      "role": "registered-region",
+      "region": "world:basin",
+      "body": "body:one",
+      "epoch": 80013,
+      "source": {
+        "owner": "fresh-present-living-owner",
+        "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "materialSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+        "epoch": 80013,
+        "descriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6"
+      },
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present",
+        "worldId": "living:body-one:basin:dt005a",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 12,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        }
+      },
+      "descriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+      "packet": {
+        "path": "present-source-dt005b-historical-v1.json",
+        "blob": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e",
+        "sha": "588de09cc018d2954192aa3e4bcacff778bf5ee729e92f400e039746c51e0079",
+        "bytes": 359989
+      },
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b",
+        "tileKey": "centre",
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "displayOnlyFarTriangles": 101958
+      },
+      "checkpoints": [
+        {
+          "day": 0,
+          "descriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "environmentDigest": "a25f2bf128ceb001e5dc67b167e7d2397d624de3b9452a073f6b2413e09bcebe",
+          "frameSHA": "49e6d5051689f79b0f58fd778c92383a96733645f2a34dcd46cbcf406964243e",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "affordanceSHA": "d2568655f172a136e6686daff3826df6131696eb26b64734b8f70ce68a0099d1",
+          "plants": {
+            "count": 4787,
+            "chunks": 169,
+            "sha": "96050b6677e73ed391af5d8f8f949b64cfc71a31d1a7a7405bb0ffad25de6746"
+          },
+          "counts": {
+            "sites": 6527,
+            "parcels": 638,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 1278,
+            "wetCells": 0
+          }
+        },
+        {
+          "day": 4,
+          "descriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "environmentDigest": "6407a5e2cfb2b16b8dcf6d6f06a19c775e018a86c3b9db733e8c5f1757ca705f",
+          "frameSHA": "b08c3680cf4a96e22a352d4d5ce345d13a6320ded12c0543f682fc51d3d431fa",
+          "coverSHA": "7e602ae5f5f589f9d789b586a1bd683370754f8e75a666902ec2c9cc8b534a5b",
+          "depthSHA": "f32cea9665640d3ed455c66510134e9190420f664ca37c643ce607af06c357a4",
+          "affordanceSHA": "57a746f4691200349c8000d299a36ca5c98c0b60b76dffd92e42c6fe141fa103",
+          "plants": {
+            "count": 4789,
+            "chunks": 169,
+            "sha": "71918169ebe0aab926fc169e517bc1cfc26a6a8d8528fc9982a19d7ba8c94704"
+          },
+          "counts": {
+            "sites": 6511,
+            "parcels": 638,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 1278,
+            "wetCells": 29
+          }
+        },
+        {
+          "day": 12,
+          "descriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "environmentDigest": "38cc7ee104945a9aad9cf1d538a6a72aec3b7f9e238bdccbe4a08d763a7037e0",
+          "frameSHA": "67b6bc1ff84aabc782b7e14dd68987f7b8742962addafcb4c300bf69e052cf35",
+          "coverSHA": "4a92f1e47f8495b99cfae68c6a2ed45e3a820b87d568f0bb66e356b4cd39bc09",
+          "depthSHA": "f59d4ccff905f95f71daaf1943a2f41cb1585a742c7ae3d366232c6a7e7ea404",
+          "affordanceSHA": "727ba82ccd8996b9c2f5173a48e2db7ff8f6566df1ff08135d4149372be1a949",
+          "plants": {
+            "count": 5073,
+            "chunks": 169,
+            "sha": "e9383e32286989721a97209ab779d7202d040a66b32020d32185900cd2b4f063"
+          },
+          "counts": {
+            "sites": 5986,
+            "parcels": 638,
+            "pairs": 10,
+            "reachable": 6,
+            "markers": 5,
+            "segments": 535,
+            "wetCells": 784
+          }
+        }
+      ],
+      "finalCheckpointSHA": "5b39a21c0fced44276c49f8de78b523e4c11347b287d3bb682c2e083b3c2a0f7",
+      "entry": {
+        "kind": "fresh-present",
+        "module": "present-world-owner-v3.mjs",
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c"
+      },
+      "knownMaterialReferenceM3": 56000,
+      "extractableM3": 0,
+      "ownedMaterialReference": "world:basin",
+      "terrainAuthority": "native uncut conformed heightfield; source packet contains exact immutable physical input",
+      "scope": "independent experiment; no adjacent world/stock transfer; no population/occupation"
+    },
+    {
+      "id": "living:body-one:east:dt005b",
+      "mode": "historical-east",
+      "role": "registered-region",
+      "region": "world:east",
+      "body": "body:one",
+      "epoch": 80013,
+      "source": {
+        "owner": "fresh-present-living-owner",
+        "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "heightSHA": "ab5f57ba9356aea2999f1e8d34f5aea8fb501bb1034d9c2453a19798a15bffc1",
+        "collarSHA": "e1527b2d42390abb19984f5ede12e89aa6b5e2fff6269af148cffd2429cad5e4",
+        "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+        "epoch": 80013,
+        "descriptorSHA": "78f593976dd941c7ede8462cdd66ba612afb99e1694e3101e87098c6af8a4f3d"
+      },
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present",
+        "worldId": "living:body-one:east:dt005b",
+        "region": "world:east",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-east",
+          "revision": "final",
+          "heightSHA": "ab5f57ba9356aea2999f1e8d34f5aea8fb501bb1034d9c2453a19798a15bffc1",
+          "collarSHA": "e1527b2d42390abb19984f5ede12e89aa6b5e2fff6269af148cffd2429cad5e4",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            0
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": 15.282679000000002,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 12,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        }
+      },
+      "descriptorSHA": "78f593976dd941c7ede8462cdd66ba612afb99e1694e3101e87098c6af8a4f3d",
+      "packet": {
+        "path": "present-source-dt005b-historical-east-v1.json",
+        "blob": "489ffb5365daf498ce93dfcf0d3360c374e2cc68",
+        "sha": "f26d58a4abd21b24dbf0621ca1c1c570e98e2c60b9be189e5c4a12116adacceb",
+        "bytes": 366895
+      },
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "d953c2720c67a78ba62660be7aaa67f6b39166be1c771f4de253e6b480bf25e6",
+        "tileKey": "east",
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            0
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "displayOnlyFarTriangles": 16692
+      },
+      "checkpoints": [
+        {
+          "day": 0,
+          "descriptorSHA": "78f593976dd941c7ede8462cdd66ba612afb99e1694e3101e87098c6af8a4f3d",
+          "environmentDigest": "4c07f338d2bc4847fc00f8dd15518cb7bcee20e7fe062e437409aa6dc7d89e04",
+          "frameSHA": "e2242394ba2c39348f650e2bb64a87c115fcc11969e8cc819ba993f895aab8b9",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "affordanceSHA": "de3463fbb162359f29d3bd9adafaf9f36ce2e73a05c47f60ca0b33538e4b06c3",
+          "plants": {
+            "count": 4787,
+            "chunks": 169,
+            "sha": "9803e5fef18fd16e6687fd43569677b5232d6aba045e9ad4592f77490314d9e7"
+          },
+          "counts": {
+            "sites": 13773,
+            "parcels": 608,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 550,
+            "wetCells": 0
+          }
+        },
+        {
+          "day": 4,
+          "descriptorSHA": "78f593976dd941c7ede8462cdd66ba612afb99e1694e3101e87098c6af8a4f3d",
+          "environmentDigest": "29e3cec561dffab2e7a76105952da6f55212491165e7a60e311a8a81f44d442e",
+          "frameSHA": "cc5447e4bb760d5f182543d7c033cd161b33c505383d2c7ca9091c4f7068a6ca",
+          "coverSHA": "c0d838f6c314632bbe2a61ffd6765d7bd051d47037832302c5806c411644c53f",
+          "depthSHA": "d0cb54999c95c07a3aab8c9a82e2415d626f4017c03729726f25d82ed7f00b14",
+          "affordanceSHA": "c317ee9a3bad79db066d474885edaaaa57d5d7a9f07baebdac2161fd9d1a4db6",
+          "plants": {
+            "count": 4801,
+            "chunks": 169,
+            "sha": "0adf0208d2123d21b55ec644f959d9942dcc9da8de5769483362f7da2bb03fbb"
+          },
+          "counts": {
+            "sites": 13773,
+            "parcels": 608,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 550,
+            "wetCells": 2
+          }
+        },
+        {
+          "day": 12,
+          "descriptorSHA": "78f593976dd941c7ede8462cdd66ba612afb99e1694e3101e87098c6af8a4f3d",
+          "environmentDigest": "ff391ab42712c419e757ece37fcf3010e168e6b5ec76a307a6218ea3925ca516",
+          "frameSHA": "bc78f17a2de0f04a8c20bbd423b1ddcddcabe2179b89c61724e5d73d12eff9b0",
+          "coverSHA": "42e6b4684dc5cdfaf306cd7621df84e05aa4de8069a61cd7ae83af28dd5c28cb",
+          "depthSHA": "b42776b1fe5588b262bdafd87d8cacf1b44b950c0bfe35dd1c4a1a73e7f53907",
+          "affordanceSHA": "e764efc033fc704fd8be5eb4e0b38ef0247a6a6b9d93fe831641a7991296aac6",
+          "plants": {
+            "count": 5112,
+            "chunks": 169,
+            "sha": "689122c59a9348c3de038da609308c7d21db72e4208bf8c1ea5cb57a0bb60ffe"
+          },
+          "counts": {
+            "sites": 13281,
+            "parcels": 577,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 782,
+            "wetCells": 444
+          }
+        }
+      ],
+      "finalCheckpointSHA": "0068379807f91f2fe4bcbd587b41135a01b31179ad99ae9d051a370db55093ce",
+      "entry": {
+        "kind": "fresh-present",
+        "module": "present-world-owner-v3.mjs",
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical-east&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c"
+      },
+      "knownMaterialReferenceM3": null,
+      "extractableM3": 0,
+      "ownedMaterialReference": null,
+      "terrainAuthority": "native uncut conformed heightfield; source packet contains exact immutable physical input",
+      "scope": "independent experiment; no adjacent world/stock transfer; no population/occupation"
+    },
+    {
+      "id": "living:body-one:north:dt005b",
+      "mode": "historical-north",
+      "role": "registered-region",
+      "region": "world:north",
+      "body": "body:one",
+      "epoch": 80013,
+      "source": {
+        "owner": "fresh-present-living-owner",
+        "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "heightSHA": "69dcd36a2cfdbd3a54873be40666d00a556f03330837eb591377df59a11d131c",
+        "collarSHA": "ee610dfb615649864e0b42e91c4388f213436b0db6e55d54f6ac641a546f9668",
+        "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+        "epoch": 80013,
+        "descriptorSHA": "1126fe4f54a97aefe4ba2913acb9bb9c6656eb587c25bb773416b8ef281d6aa0"
+      },
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present",
+        "worldId": "living:body-one:north:dt005b",
+        "region": "world:north",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-north",
+          "revision": "final",
+          "heightSHA": "69dcd36a2cfdbd3a54873be40666d00a556f03330837eb591377df59a11d131c",
+          "collarSHA": "ee610dfb615649864e0b42e91c4388f213436b0db6e55d54f6ac641a546f9668",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:north-rift:80013"
+          ],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            504
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -42.016658,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 12,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        }
+      },
+      "descriptorSHA": "1126fe4f54a97aefe4ba2913acb9bb9c6656eb587c25bb773416b8ef281d6aa0",
+      "packet": {
+        "path": "present-source-dt005b-historical-north-v1.json",
+        "blob": "20ecc588df458fd3558b113edba58d5b226d54c8",
+        "sha": "c1d0a13b32073616d444b81a2b34913e9c745fe9451fc0785fb8b8a068f29e97",
+        "bytes": 358612
+      },
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "2a6f43601d0112046fa9892daa3b1dd3971dc36d3177807a61ee26f3f44818ba",
+        "tileKey": "north",
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            504
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "displayOnlyFarTriangles": 18102
+      },
+      "checkpoints": [
+        {
+          "day": 0,
+          "descriptorSHA": "1126fe4f54a97aefe4ba2913acb9bb9c6656eb587c25bb773416b8ef281d6aa0",
+          "environmentDigest": "7bc1faab867e5f70381f017e9d803bdca521f1f091f142c5b95966c41a7291ba",
+          "frameSHA": "ca2b76f1cf555da0708107fc46c5da8c8f776e42c0773d13a6310a2bb2024246",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "affordanceSHA": "88b0ebdf9a2d6f95654ca1061d66536788212b38357303c03a43941c59f963ca",
+          "plants": {
+            "count": 4787,
+            "chunks": 169,
+            "sha": "051653c05d7d7e3b3a295dda8dd0de24040fccb19d113de54728bc9728442444"
+          },
+          "counts": {
+            "sites": 12521,
+            "parcels": 522,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 502,
+            "wetCells": 0
+          }
+        },
+        {
+          "day": 4,
+          "descriptorSHA": "1126fe4f54a97aefe4ba2913acb9bb9c6656eb587c25bb773416b8ef281d6aa0",
+          "environmentDigest": "2000ef27aace92cf8123916cdd57d1c429690f1a391ddd37f03d7e1cf758df74",
+          "frameSHA": "34a3d722058129eb0979ccc9d8fac6ca11614c288ce0bc4fcd670fc34266652a",
+          "coverSHA": "1a93071ec7a689d670ebe4868119c414e9cb0667ddd2858ce28137cfc1c3ab18",
+          "depthSHA": "319096ee2308fdcb22500433a135df04b8cb7afe9709e845080e5c7b2ebfe05a",
+          "affordanceSHA": "aa03b15229432380686e9994883bf2ebd8bc25d88fd7ffd33ddd80275d50eae3",
+          "plants": {
+            "count": 4794,
+            "chunks": 169,
+            "sha": "e329e90bdca306716d5864fe398d248466593eeffb7ada2f462b119f5da12168"
+          },
+          "counts": {
+            "sites": 12519,
+            "parcels": 522,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 502,
+            "wetCells": 3
+          }
+        },
+        {
+          "day": 12,
+          "descriptorSHA": "1126fe4f54a97aefe4ba2913acb9bb9c6656eb587c25bb773416b8ef281d6aa0",
+          "environmentDigest": "c65bb49cf321a2aff789101326d071d72c225d243ab5e386f744f2accf0d8802",
+          "frameSHA": "eb503c1a6fe41b01bc2af98cc1c92ffa90f890c94efea60e46652a2a7c18aa27",
+          "coverSHA": "556ec48408656710302f2f58ef4f23bb809db2f1edf62b26e088a370ecc748cd",
+          "depthSHA": "660d34c4edabff1db45f0a0bab1ae2d459708ef6cacc399beaec71e9217295b6",
+          "affordanceSHA": "07912c480a44eaed1a8f947c50f485456a91bb5b09b4ff70946b9fbe2998d2ae",
+          "plants": {
+            "count": 5098,
+            "chunks": 169,
+            "sha": "6bfabe3b8e344d74797292e73e09c02a2605fd2db63f112eeb62eeea3704c68d"
+          },
+          "counts": {
+            "sites": 12365,
+            "parcels": 482,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 520,
+            "wetCells": 391
+          }
+        }
+      ],
+      "finalCheckpointSHA": "ba9272f098da954aae41c3ba9a06a631e225949ef814f765f1c6b7f033e13783",
+      "entry": {
+        "kind": "fresh-present",
+        "module": "present-world-owner-v3.mjs",
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical-north&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c"
+      },
+      "knownMaterialReferenceM3": null,
+      "extractableM3": 0,
+      "ownedMaterialReference": null,
+      "terrainAuthority": "native uncut conformed heightfield; source packet contains exact immutable physical input",
+      "scope": "independent experiment; no adjacent world/stock transfer; no population/occupation"
+    },
+    {
+      "id": "living:body-one:northeast:dt005b",
+      "mode": "historical-northeast",
+      "role": "registered-region",
+      "region": "world:northeast",
+      "body": "body:one",
+      "epoch": 80013,
+      "source": {
+        "owner": "fresh-present-living-owner",
+        "atlasCanonicalSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+        "anchorCanonicalSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+        "heightSHA": "dd517c0423a8fb35fa48f53158f26678060e300cfa4c5f26a94f86d46c0a06c5",
+        "collarSHA": "a5be0937a4cc0bc9f91868b17739123359eac4960a7e0a1ca544477a3b41aa6c",
+        "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+        "epoch": 80013,
+        "descriptorSHA": "10a4344affa118e7770d1442c691a58a0e33d8a6aa2658fd32b7aa980254a800"
+      },
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present",
+        "worldId": "living:body-one:northeast:dt005b",
+        "region": "world:northeast",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-northeast",
+          "revision": "final",
+          "heightSHA": "dd517c0423a8fb35fa48f53158f26678060e300cfa4c5f26a94f86d46c0a06c5",
+          "collarSHA": "a5be0937a4cc0bc9f91868b17739123359eac4960a7e0a1ca544477a3b41aa6c",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            504
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": 13.861552,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 12,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        }
+      },
+      "descriptorSHA": "10a4344affa118e7770d1442c691a58a0e33d8a6aa2658fd32b7aa980254a800",
+      "packet": {
+        "path": "present-source-dt005b-historical-northeast-v1.json",
+        "blob": "b368b47eab97d18da739a5dcf31f48af8b1d5535",
+        "sha": "ce08a9dc6ff71ba0808e03d7cba7061762c0617de2ec6fd80794e389e67d2f56",
+        "bytes": 366130
+      },
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "5c42af472ea02082498e87146e65a3f603ecb8a8713079a4ff8c335e9622df11",
+        "tileKey": "northeast",
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            504
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "displayOnlyFarTriangles": 13002
+      },
+      "checkpoints": [
+        {
+          "day": 0,
+          "descriptorSHA": "10a4344affa118e7770d1442c691a58a0e33d8a6aa2658fd32b7aa980254a800",
+          "environmentDigest": "4a8922faea82b2110cf7f19c3343558c4e5cd4d89b1d051bd78a8d62fa7f896e",
+          "frameSHA": "27d2548613ad6ac0b7c8d579fd031fb5df1a3a3c2801032054a77ab61017985f",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "affordanceSHA": "e1f56ca3a6d987b05e825591c84abc2e29d1f0a7c6bdd8f1b83fb9c5f0952757",
+          "plants": {
+            "count": 4787,
+            "chunks": 169,
+            "sha": "454e58e969bf4b6a40cdee44bcc3b4352d787b8486ec83227ce6134e14e7a0ff"
+          },
+          "counts": {
+            "sites": 15129,
+            "parcels": 700,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 602,
+            "wetCells": 0
+          }
+        },
+        {
+          "day": 4,
+          "descriptorSHA": "10a4344affa118e7770d1442c691a58a0e33d8a6aa2658fd32b7aa980254a800",
+          "environmentDigest": "927e35bac3f1f7cda37c4c830d8520ff5e08c0b556a1606d33e88a6e41df6f04",
+          "frameSHA": "9335119ca52d0c5a2a7e20f9296c29503c672765fc7749dc94b236c0cb0a6ab7",
+          "coverSHA": "e96ab501161721b955faee742ab8dfd5a631afb9af0c1a39859e71df14d89bdf",
+          "depthSHA": "1db1e8ab4a2a43326f6602c1ef3a3faa76989ca3118a756ed3a6ffd9426f5814",
+          "affordanceSHA": "65ebaa00d5be8e5cee32146a695348947127fd3f9bbd389b7c51269d643e7dec",
+          "plants": {
+            "count": 4801,
+            "chunks": 169,
+            "sha": "96aae564941bbebfe4f35c68d375f5915ff1c0c25b5ee8c63febab1c121d820c"
+          },
+          "counts": {
+            "sites": 15129,
+            "parcels": 689,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 620,
+            "wetCells": 0
+          }
+        },
+        {
+          "day": 12,
+          "descriptorSHA": "10a4344affa118e7770d1442c691a58a0e33d8a6aa2658fd32b7aa980254a800",
+          "environmentDigest": "364b533564e493c7fac9b177d8917af7b7acbe48cdca0679b8513f76f496b8ba",
+          "frameSHA": "dec31be451f19c99f14a1a9541a93ba87e0b7e8213d8cb223ee776f234296cb7",
+          "coverSHA": "13e562b975f96b262901d7dcecfacac4fa6267ae4673e9aa6da7b7f8358bf6a1",
+          "depthSHA": "5737b66dc5495db2c095f91ebe69875eae04f2fe05195b40542325ea4b35b6c1",
+          "affordanceSHA": "5f818af9d8901cd805cbd0b7c4bc3a81605737c71dc40dfd53d3502edf8af870",
+          "plants": {
+            "count": 5115,
+            "chunks": 169,
+            "sha": "8f6920f58282d5aff0801ffa74d4586fc03afed15a4b52afd7140d6132d62d4a"
+          },
+          "counts": {
+            "sites": 15121,
+            "parcels": 687,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 610,
+            "wetCells": 127
+          }
+        }
+      ],
+      "finalCheckpointSHA": "cd291a700be14e40cc68a50049e9fe3abd99e8ff450f4b6cbb7d555fb861522c",
+      "entry": {
+        "kind": "fresh-present",
+        "module": "present-world-owner-v3.mjs",
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical-northeast&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c"
+      },
+      "knownMaterialReferenceM3": null,
+      "extractableM3": 0,
+      "ownedMaterialReference": null,
+      "terrainAuthority": "native uncut conformed heightfield; source packet contains exact immutable physical input",
+      "scope": "independent experiment; no adjacent world/stock transfer; no population/occupation"
+    },
+    {
+      "id": "control:supplied:basin:dt005a",
+      "mode": "authored-control",
+      "role": "matched-authored-control",
+      "region": "control:authored-basin",
+      "body": null,
+      "epoch": 0,
+      "source": {
+        "owner": "fresh-present-living-owner",
+        "atlasCanonicalSHA": null,
+        "anchorCanonicalSHA": null,
+        "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+        "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+        "materialSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+        "epoch": 0,
+        "descriptorSHA": "797ef49b75f7c345ce1a29d70328849608e8c4e56d05ca72cf3b095a7c1e5550"
+      },
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present",
+        "worldId": "control:supplied:basin:dt005a",
+        "region": "control:authored-basin",
+        "localRegionAlias": "region",
+        "body": null,
+        "epoch": 0,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "authored-control",
+          "revision": "supplied",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "unknown",
+          "atlasSHA": null,
+          "anchorSHA": null,
+          "featureIds": [],
+          "historyAuthority": "matched supplied heightfield control; no geological ancestry claim"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 12,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        }
+      },
+      "descriptorSHA": "797ef49b75f7c345ce1a29d70328849608e8c4e56d05ca72cf3b095a7c1e5550",
+      "packet": {
+        "path": "present-source-dt005b-authored-control-v1.json",
+        "blob": "d465a464686cfb954b7d71f2a8cff84004587f2b",
+        "sha": "e8e44f1c8de4ad05d694dbaacc45e48f467d8f9f450199883f6a876529db2336",
+        "bytes": 357222
+      },
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b",
+        "tileKey": null,
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "displayOnlyFarTriangles": null
+      },
+      "checkpoints": [
+        {
+          "day": 0,
+          "descriptorSHA": "797ef49b75f7c345ce1a29d70328849608e8c4e56d05ca72cf3b095a7c1e5550",
+          "environmentDigest": "7dfa9808befde7d63703c4bb5bd97e36843e4f23cb166a480653bd5a166892f1",
+          "frameSHA": "49e6d5051689f79b0f58fd778c92383a96733645f2a34dcd46cbcf406964243e",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "affordanceSHA": "6a0a36871ba34cedd439a8dd1c4a646998e5b83a230a56a93d8857e091aae94b",
+          "plants": {
+            "count": 4787,
+            "chunks": 169,
+            "sha": "96050b6677e73ed391af5d8f8f949b64cfc71a31d1a7a7405bb0ffad25de6746"
+          },
+          "counts": {
+            "sites": 6527,
+            "parcels": 638,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 1278,
+            "wetCells": 0
+          }
+        },
+        {
+          "day": 4,
+          "descriptorSHA": "797ef49b75f7c345ce1a29d70328849608e8c4e56d05ca72cf3b095a7c1e5550",
+          "environmentDigest": "35d195bcbc8d78331f4816805922ae824960dd303f7de50aab5b9606d9103792",
+          "frameSHA": "b08c3680cf4a96e22a352d4d5ce345d13a6320ded12c0543f682fc51d3d431fa",
+          "coverSHA": "7e602ae5f5f589f9d789b586a1bd683370754f8e75a666902ec2c9cc8b534a5b",
+          "depthSHA": "f32cea9665640d3ed455c66510134e9190420f664ca37c643ce607af06c357a4",
+          "affordanceSHA": "ee943bccd8dda414da9455655282c48548cb219c695334faa7a826b82380d7d0",
+          "plants": {
+            "count": 4789,
+            "chunks": 169,
+            "sha": "71918169ebe0aab926fc169e517bc1cfc26a6a8d8528fc9982a19d7ba8c94704"
+          },
+          "counts": {
+            "sites": 6511,
+            "parcels": 638,
+            "pairs": 10,
+            "reachable": 10,
+            "markers": 5,
+            "segments": 1278,
+            "wetCells": 29
+          }
+        },
+        {
+          "day": 12,
+          "descriptorSHA": "797ef49b75f7c345ce1a29d70328849608e8c4e56d05ca72cf3b095a7c1e5550",
+          "environmentDigest": "be21f7112dcb30aeb7ec24e0c597ce3e4ec23b86cee8457809666d1f6e2b7d39",
+          "frameSHA": "67b6bc1ff84aabc782b7e14dd68987f7b8742962addafcb4c300bf69e052cf35",
+          "coverSHA": "4a92f1e47f8495b99cfae68c6a2ed45e3a820b87d568f0bb66e356b4cd39bc09",
+          "depthSHA": "f59d4ccff905f95f71daaf1943a2f41cb1585a742c7ae3d366232c6a7e7ea404",
+          "affordanceSHA": "f02d3c2469f479c58d804e03a26a89535ba78e7783b317e7d151af8946e2bfb0",
+          "plants": {
+            "count": 5073,
+            "chunks": 169,
+            "sha": "e9383e32286989721a97209ab779d7202d040a66b32020d32185900cd2b4f063"
+          },
+          "counts": {
+            "sites": 5986,
+            "parcels": 638,
+            "pairs": 10,
+            "reachable": 6,
+            "markers": 5,
+            "segments": 535,
+            "wetCells": 784
+          }
+        }
+      ],
+      "finalCheckpointSHA": "dc730ba98997e5341f49889abc65a68392d37e8d1268158c99307a3b2cbe3744",
+      "entry": {
+        "kind": "fresh-present",
+        "module": "present-world-owner-v3.mjs",
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=authored-control&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c"
+      },
+      "knownMaterialReferenceM3": null,
+      "extractableM3": 0,
+      "ownedMaterialReference": null,
+      "terrainAuthority": "native uncut conformed heightfield; source packet contains exact immutable physical input",
+      "scope": "independent experiment; no adjacent world/stock transfer; no population/occupation"
+    }
+  ],
+  "warm": {
+    "id": "warm:woodland:agr06b",
+    "role": "preserved-warm-entry",
+    "origin": null,
+    "anchorDay": 87,
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-soilwork.html?v=a10067142eb9e378a936e803d970353a23e122aa",
+    "release": "a10067142eb9e378a936e803d970353a23e122aa",
+    "files": [
+      {
+        "path": "soil-work-v1.mjs",
+        "blob": "01e8cf994b379fa1b0ad22e800aa0741a23f8ab7"
+      },
+      {
+        "path": "farm-planner-v12.mjs",
+        "blob": "1affad39e8dbeecf7441bbcb6942e05412d176f5"
+      },
+      {
+        "path": "farm-domain-v12.mjs",
+        "blob": "58222b219a98ee2ad044177bd2dd7842a8ef8a36"
+      },
+      {
+        "path": "daily-owner-v13.mjs",
+        "blob": "03d0f47a7439bcf0ac9fe39ce45e2d46928c250c"
+      },
+      {
+        "path": "reserve-policy-v7.mjs",
+        "blob": "17fe2ae56271eb21c56fe0f306f5dec304656928"
+      },
+      {
+        "path": "temporal-world-v13.mjs",
+        "blob": "265d491812018740ac98484a95b376c0e0731cab"
+      },
+      {
+        "path": "construction-worker-v9.mjs",
+        "blob": "e0a065e220c6f597fb1bcfaf18bd223ae36930ae"
+      },
+      {
+        "path": "physical-tilth-v2.mjs",
+        "blob": "dd179f1bfdd298e30906690f0490ddddd16461be"
+      },
+      {
+        "path": "crop-projection-v5.mjs",
+        "blob": "9c821ee07d822eb7201eeade36fca8d2c0a7b45d"
+      },
+      {
+        "path": "temporal-host-v18.mjs",
+        "blob": "523b89e6cff7d7d787135216727d6500687ef7a1"
+      },
+      {
+        "path": "temporal-main-v22.mjs",
+        "blob": "36285030460ead423947abd20a2265f2fdca04c7"
+      },
+      {
+        "path": "settlement-soilwork.html",
+        "blob": "fbd18036c7267f2a98d44f6ee3c011ba4cf2ab7e"
+      },
+      {
+        "path": "agr06b-release.json",
+        "blob": "1e3b260ce7820579c1736a7c1d625191fa416a22"
+      }
+    ],
+    "authority": "existing occupied warm owner, not rebased or convertible to fresh geography"
+  },
+  "lineage": [
+    {
+      "id": "DT002A-geological-provenance-reconciliation",
+      "status": "complete-native",
+      "path": "evidence/DT002A-geological-provenance.json",
+      "blob": "e7489116626fd7fc2db4b60bd499401bd1c89bf0",
+      "source": "be85db74282c6f79fde42db1083e8b227e5ebb5f",
+      "nativeSource": null,
+      "published": null,
+      "runs": {
+        "nativeRun": 53079998183
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-soilwork.html?v=a10067142eb9e378a936e803d970353a23e122aa"
+    },
+    {
+      "id": "DT002B-distinct-kinematic-deformation",
+      "status": "complete",
+      "path": "evidence/DT002B-distinct-tectonics.json",
+      "blob": "004c090eee80964c05e96947ff4038045e77d6cf",
+      "source": "29d984cbd39a450f0fadadcaa97d1464f805274a",
+      "nativeSource": null,
+      "published": "26e3ab2e1d3cf2071e505b309f0d34d37898bb20",
+      "runs": {
+        "nativeRun": 53080930161,
+        "browserRun": 53080930163,
+        "observer": 53081268340
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?v=26e3ab2e1d3cf2071e505b309f0d34d37898bb20"
+    },
+    {
+      "id": "DT003A-natural-impact-and-crater-history",
+      "status": "complete",
+      "path": "evidence/DT003A-natural-crater-history.json",
+      "blob": "c02e5371d55d9022703cfd1aa3b57903494b1122",
+      "source": "22b2b1814c2ceba0dd612fc62e2ab2f5ee76e511",
+      "nativeSource": null,
+      "published": "2a6a054653a2f70380adb8844cdbcbda60ea9773",
+      "runs": {
+        "nativeRun": 53081957579,
+        "browserRun": 53081957557,
+        "observer": 53082075612
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=2a6a054653a2f70380adb8844cdbcbda60ea9773"
+    },
+    {
+      "id": "DT003B-sourced-volcanism",
+      "status": "complete",
+      "path": "evidence/DT003B-finite-volcanic-source.json",
+      "blob": "5b180f14eaf7c355a61176d9e3fe8ba3200e8ebc",
+      "source": "a35315cea24109fb71f93f3e5d46e71db75ff4b8",
+      "nativeSource": null,
+      "published": "f6c2224f6d7049e104cc95124e76d47dba9e4bb3",
+      "runs": {
+        "nativeRun": 53084784116,
+        "browserRun": 53084784117,
+        "observer": 53084887996
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3"
+    },
+    {
+      "id": "DT004R0-source-qualified-feature-resolution",
+      "status": "complete-native",
+      "path": "evidence/DT004R0-feature-source-and-sharpness-benchmarks.json",
+      "blob": "5e9bcd00733e52f0eea3b08883e309c0d5f5a26a",
+      "source": "3f18cf1daa9df582df3e9dea45468ce12741d1f3",
+      "nativeSource": null,
+      "published": null,
+      "runs": {
+        "nativeRun": 53085711584
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=volcano-repeat&v=f6c2224f6d7049e104cc95124e76d47dba9e4bb3"
+    },
+    {
+      "id": "TS03A-conforming-conservative-meso",
+      "status": "complete",
+      "path": "evidence/TS03A-conforming-conservative-meso.json",
+      "blob": "04ca343cdf0700f59710f606ae360ec27491b57c",
+      "source": "6204fc9525b8bf71dae3c9306179bfd60b852f6c",
+      "nativeSource": null,
+      "published": "ae1916ec50c6d77621f1a43d25146bef756c7184",
+      "runs": {
+        "nativeRun": 53087385990,
+        "browserRun": 53087385950,
+        "observer": 53087509866
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=ae1916ec50c6d77621f1a43d25146bef756c7184"
+    },
+    {
+      "id": "TS04A-water-and-erosion-on-authoritative-meso",
+      "status": "complete",
+      "path": "evidence/TS04A-resolved-water-and-conserved-sediment.json",
+      "blob": "25c52cbbb32009a7f31fa3d5c635f5e24547ce7f",
+      "source": "7afad53f7e58d3f7348be249d0de21ae08e3f77f",
+      "nativeSource": "a85baf45ad1a716db9361c7fab4f38c359235c0b",
+      "published": "9d34ae64cdeb6cec95d99617d7ba3186345f9624",
+      "runs": {
+        "nativeRun": 53089043576,
+        "browserRun": 53089178023,
+        "mesaRun": 53089347362,
+        "observer": 53089389221
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624"
+    },
+    {
+      "id": "HYD01-water-grid-diagnosis",
+      "status": "complete",
+      "path": "evidence/HYD01-water-grid-diagnosis.json",
+      "blob": "53cc9ae3e6c042e57065b67face744f514556c8a",
+      "source": "2a3923d86c423fbac00ea102eacd7377b0e96e6b",
+      "nativeSource": null,
+      "published": null,
+      "runs": {
+        "nativeRun": 53093178716,
+        "browserRun": 53093178704,
+        "depthRun": 53093398341
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624"
+    },
+    {
+      "id": "HYD02-runoff-and-settling",
+      "status": "complete-diagnostic",
+      "path": "evidence/HYD02-runoff-and-settling.json",
+      "blob": "fcc692eacaf7cc93931ac199ce40fe0579e84821",
+      "source": "6292c9963bf81fb8dffb2bab5bb57212122fe350",
+      "nativeSource": null,
+      "published": null,
+      "runs": {
+        "nativeRun": 53094147139,
+        "candidateRun": 53094324990,
+        "longRun": 53094429850
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=water-rain&v=9d34ae64cdeb6cec95d99617d7ba3186345f9624"
+    },
+    {
+      "id": "DT004B-material-stratigraphic-exposure",
+      "status": "complete",
+      "path": "evidence/DT004B-material-stratigraphic-exposure.json",
+      "blob": "72679c099bf4e83caee537070aa380421f67323c",
+      "source": "aeb98da8e2933d015b5041419ac4a56451242c7e",
+      "nativeSource": "43b13920cc23ee5a76c3eb04d26034380e0163a3",
+      "published": "f52e92b2b21053b0ffaab352b970c19ad9833f40",
+      "runs": {
+        "browserRun": 53096137728,
+        "nativeRun": 53095851241,
+        "transitionRun": 53096256419,
+        "observer": 53096400324
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-strata.html?case=strata-initial&v=f52e92b2b21053b0ffaab352b970c19ad9833f40"
+    },
+    {
+      "id": "DT004C-connected-atlas-and-scale-interface",
+      "status": "complete",
+      "path": "evidence/DT004C-connected-atlas-and-scale-interface.json",
+      "blob": "a88c0a7f28b2dbe799229478ed6aa225bbb51a8c",
+      "source": "c7ea17f0c244e5c9de3591f5eb4aaa422aa8e217",
+      "nativeSource": "5f78b6949d147d24d7fdbfa3db68b04e51c4f966",
+      "published": "dcbd1ec157049a4a000d2bc4b6d81f0c0497c480",
+      "runs": {
+        "nativeRun": 53097941813,
+        "browserRun": 53098279540,
+        "collarRun": 53098279540,
+        "surveyRun": 53098464846,
+        "observer": 53098618400
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-atlas.html?case=atlas-overview-final&v=dcbd1ec157049a4a000d2bc4b6d81f0c0497c480"
+    },
+    {
+      "id": "DT004R1-situated-signed-solid",
+      "status": "complete",
+      "path": "evidence/DT004R1-situated-signed-solid.json",
+      "blob": "c48bd533d7458a4cfcefeec5423dd4a02f8830fd",
+      "source": "a8d144c49cd2c2af16e7e85fc1e951618bd494a5",
+      "nativeSource": "0d8b8779829ca1250e0f507f20276ea617321cb6",
+      "published": "abe6e0e05f711025b5bd77cc63effc6579ee9eb8",
+      "runs": {
+        "nativeRun": 53100098312,
+        "browserRun": 53100793144,
+        "initialBrowserRun": 53100479448,
+        "observer": 53100990534
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-solid.html?case=solid-undercut&v=abe6e0e05f711025b5bd77cc63effc6579ee9eb8"
+    },
+    {
+      "id": "DT004R2-cross-scale-feature-continuity-and-lod",
+      "status": "complete",
+      "path": "evidence/DT004R2-cross-scale-feature-continuity-and-lod.json",
+      "blob": "878c1ee8624cf02d43ce85dd4a51909a5a696418",
+      "source": "ff7a166087aa5eee63aabbe32bb679ec2ff12d17",
+      "nativeSource": "0b9d4eab8eb77a5553dd5bd6aae221ade9ab6ba7",
+      "published": "8532dac85428fd3cf0159cfd330a61c59981b2e3",
+      "runs": {
+        "nativeRun": 53101861935,
+        "browserRun": 53102346582,
+        "firstBrowserRun": 53102152721,
+        "observer": 53102514301
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-continuity.html?case=solid-undercut&v=8532dac85428fd3cf0159cfd330a61c59981b2e3"
+    },
+    {
+      "id": "DT005A-geological-present-state-adapter",
+      "status": "complete",
+      "path": "evidence/DT005A-geological-present-state-adapter.json",
+      "blob": "a407e13ed1be8c9ff5ff0fd7bfdf4962d05aef81",
+      "source": "8ed2ea60ea3d81a1e497cce0f17b2d67d7b4a369",
+      "nativeSource": "5513339f006dcf3f5cc141805e12f93c7426a1c6",
+      "published": "779ce0cd0e471d5142f4fbc2e80ea2365ea8e586",
+      "runs": {
+        "nativeRun": 53103588065,
+        "browserRun": 53104306552,
+        "firstBrowserRun": 53103992883,
+        "firstLiveRun": 53104527210,
+        "observer": 53105211830
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-geology.html?origin=historical&v=779ce0cd0e471d5142f4fbc2e80ea2365ea8e586"
+    },
+    {
+      "id": "DT005B-geography-to-affordance-comparison",
+      "status": "complete",
+      "path": "evidence/DT005B-geography-to-affordance-comparison.json",
+      "blob": "5964c73fdb352f21cd637d0273ffce7415134729",
+      "source": "1e13f5ef995500571a795bef1791ce3905752481",
+      "nativeSource": "b0f9a624e5562d9e40ddaca8a2ab26935874246f",
+      "published": "0e04064705bf9fb4e962a2d207405ac64a8a6f59",
+      "runs": {
+        "nativeRun": 53106045746,
+        "browserRun": 53106385877,
+        "observer": 53106723999
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical&v=0e04064705bf9fb4e962a2d207405ac64a8a6f59"
+    },
+    {
+      "id": "DT005B-boot-repair",
+      "status": "complete",
+      "path": "evidence/DT005B-boot-repair.json",
+      "blob": "88269f22933ac92d99f3598ef0360ae9f14b4c84",
+      "source": "e524c16536f5e5b5696f8be214b5cb2c892aa392",
+      "nativeSource": null,
+      "published": "8d8f4234021f556facbae3b22aeea4d2cdb2641c",
+      "runs": {
+        "nativeRun": 53108640701,
+        "browserRun": 53108816284,
+        "liveRun": 53109074106
+      },
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c"
+    }
+  ],
+  "originalCanonical": {
+    "reference": "DEEP-TIME.md §1: previously recorded read-only DT001/DT002 qualification; no private source copied into registry",
+    "publicEvidence": "evidence/DT002A-geological-provenance.json"
+  },
+  "independentLanes": {
+    "HYDROLOGY-FRONTIER.json": {
+      "blob": "9183b191c1f74a636f640f328f2a428ce1003e6d",
+      "milestone": "HYD03-wet-support-body-connectivity",
+      "status": "ready-independent"
+    },
+    "PHYSICAL-ACCOUNTING-FRONTIER.json": {
+      "blob": "81490b53931ddd822af96e0b08d2b41613a1bf15",
+      "milestone": "PA01-authority-units-donor-audit",
+      "status": "ready-independent"
+    },
+    "METEOROLOGY-FRONTIER.json": {
+      "blob": "fe417dc615de13fb11e254b1aa8cac55e253af74",
+      "milestone": "VM01-source-baseline-weather-contract",
+      "status": "ready-independent"
+    }
+  },
+  "capabilityBoundaries": {
+    "physicalGeometry": "native conformed PL; camera projection and LOD read-only",
+    "signedSolid": "DT004R1 local geometry-only 0.5m occupancy control; no present admission for multi-valued column",
+    "hydrology": "independent closed finite local proxy; no cross-region flow; coherent free surface rejected; HYD03 independent",
+    "soil": "exposure reference only, uniform nutrient genesis, no mineral chemistry or aridity claim; PEDO01–05 parked",
+    "ecology": "native finite dimensionless guild pools; plant representatives, no individuals",
+    "civic": "read-only potential candidate/parcel/path queries; no occupation or extraction",
+    "unknown": "no calibrated global geology/planet physics, true mass of displacement, unknown substrate, material strength/extraction, signed material/remap, cave navigation, global climate, no cross-window stock or route admission"
+  },
+  "boot": {
+    "receipt": "evidence/DT005B-boot-repair.json",
+    "release": "dt005b-boot-release.json",
+    "mode": "exact immutable source packets; no geology reconstruction on client; actual native owner evolves daily, not cached day states",
+    "sourceModule": "present-source-transport-v1.mjs",
+    "owner": "present-world-owner-v3.mjs",
+    "currentWitness": "https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c"
+  },
+  "next": "BIO01A habitat inputs and native ecological response"
+}
