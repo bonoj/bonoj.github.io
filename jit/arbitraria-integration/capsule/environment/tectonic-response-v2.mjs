@@ -1,5 +1,13 @@
 import {compressiveFold} from '../qualification/beyond/geological-history.mjs';
 // Regional kinematic descriptions, not physical mantle or material simulation.
+// The same evaluator supplies an analytic *component* reference, not a new current surface.
+export function analyticTectonicDelta({kind,x,z,radius,amplitude,angle},spacing,X,Z){
+ if(!['uplift-fold','rift'].includes(kind))return null;
+ const dx=X-x,dz=Z-z,r=Math.hypot(dx,dz)/radius;if(r>=1)return 0;
+ const taper=(1-r*r)**2,q=(dx*Math.cos(angle)+dz*Math.sin(angle))/radius;
+ if(kind==='uplift-fold'){const ridge=Math.exp(-((q/.34)**2)),fold=compressiveFold(dx/spacing,dz/spacing,()=>0,{angle,wavelength:radius/spacing*.48,amplitude:amplitude*.20,noisePhase:0});return taper*(amplitude*.82*ridge+fold);}
+ const trench=Math.exp(-((q/.20)**2)),shoulder=Math.exp(-(((Math.abs(q)-.36)/.12)**2));return taper*amplitude*(-trench+.12*shoulder);
+}
 export function distinctResponse(d,{kind,x,z,radius,amplitude,angle,tectonic}){
  const n=d.size,s=d.spacing,half=(n-1)*s/2,old=d.heights,normal=[Math.cos(angle),Math.sin(angle)],tangent=[-normal[1],normal[0]],horizontal=[];
  const sample=(x,z)=>{const u=(x+half)/s,v=(z+half)/s;if(u<0||v<0||u>n-1||v>n-1)throw Error('shear source outside grid');const a=Math.min(n-2,Math.floor(u)),b=Math.min(n-2,Math.floor(v)),i=u-a,j=v-b,k=b*n+a;return (1-j)*((1-i)*old[k]+i*old[k+1])+j*((1-i)*old[k+n]+i*old[k+n+1]);};
@@ -9,12 +17,8 @@ export function distinctResponse(d,{kind,x,z,radius,amplitude,angle,tectonic}){
   const X=i%n*s-half,Z=Math.floor(i/n)*s-half,dx=X-x,dz=Z-z,r=Math.hypot(dx,dz)/radius;
   if(r>=1||kind==='observation')return h;
   const taper=(1-r*r)**2,q=(dx*normal[0]+dz*normal[1])/radius;let out=h;
-  if(kind==='uplift-fold'){
-   const ridge=Math.exp(-((q/.34)**2)),fold=compressiveFold(dx/s,dz/s,()=>0,{angle,wavelength:radius/s*.48,amplitude:amplitude*.20,noisePhase:0});
-   out=h+taper*(amplitude*.82*ridge+fold);
-  }else if(kind==='rift'){
-   const trench=Math.exp(-((q/.20)**2)),shoulder=Math.exp(-(((Math.abs(q)-.36)/.12)**2));
-   out=h+taper*amplitude*(-trench+.12*shoulder);
+  if(kind==='uplift-fold'||kind==='rift'){
+   out=h+analyticTectonicDelta({kind,x,z,radius,amplitude,angle},s,X,Z);
   }else if(kind==='shear'){
    // Opposite signed slips about boundary centre, continuous collar. Inverse map
    // of pre-event heights, not a vertical fault stamp; a flat prior stays flat.

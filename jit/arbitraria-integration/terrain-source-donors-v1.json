@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "scope": "source-recovery receipt only, not proof of new volumetric capability",
+  "publicExecution": {
+    "source": "b2c750b01256e08be9b1978d38280ad3e9bb6825",
+    "files": [
+      {
+        "path": "jit/arbitraria-land/STRAND-LOCAL.md",
+        "blob": "271bd48472040e271b6b00679a371774026cec8a"
+      },
+      {
+        "path": "jit/arbitraria-land/strand-dirty.mjs",
+        "blob": "737128af6e0a6d0b7fa03587d52f3d588dacfb57"
+      },
+      {
+        "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+        "blob": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+      },
+      {
+        "path": "jit/painterly-world/engine/substrate/strand-terrain.mjs",
+        "blob": "2f1324ec5a71a289fd2b22a632362915d2cce50b"
+      },
+      {
+        "path": "jit/hermeticon-wanderer/geological-history-torture.js",
+        "blob": "42aba6ee6ea73482a051ef01caee2c1ed1160e71"
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+        "blob": "d771f173bf5f119a379c5688189b0c2ff1773103"
+      },
+      {
+        "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+        "blob": "dd179f1bfdd298e30906690f0490ddddd16461be"
+      }
+    ]
+  },
+  "publicAbyss": {
+    "repo": "bonoj/Abyss",
+    "visibilityVerified": "public",
+    "commit": "409c86a6d78738e54007a7273390d4b801d710d6",
+    "files": [
+      {
+        "path": "shell/arcana/terrain.js",
+        "blob": "0a56805683f5f153a08b100868c983cbace61bd3"
+      },
+      {
+        "path": "shell/codex/strand/world.js",
+        "blob": "db9799ab628c06425109793a739808f0c6fb4b93"
+      },
+      {
+        "path": "shell/codex/strand/README.md",
+        "blob": "ad86bfbf023a37d5658f31afb54e3ff87cc1673a"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "source": "Arcana terrain at pinned source / public Painterly r160 adapter",
+      "actual": "positive-solid signed occupancy (not metric SDF); bounded 85x21x85 lattice in original, marching tetrahedra, per-chunk extraction/triangle/AABB and contact, local extraction node accounting explicitly not calibrated volume",
+      "limit": "not an arbitrary adaptive volume implementation, no claim of exact geology volume, region seam/dual contour feature preservation unqualified; TS05/06 must actually qualify adaptation"
+    },
+    {
+      "source": "Strand dirty and local surface v2",
+      "actual": "existing indexed heightfield with persistent geometry and selected dirty chunk/normal halo/water reclip; explicit changed ocean option",
+      "limit": "2.5D, no occupancy or undercut/cave authority"
+    },
+    {
+      "source": "Beyond geological-history",
+      "actual": "actual fault/fold mathematical primitives, stratigraphy/erosion helpers, block tilt and basin operations",
+      "limit": "versioned geometric ingredients; not an automatic reference for discrete conserved events or certified material inventory"
+    },
+    {
+      "source": "AGR06B physical tilth v2",
+      "actual": "existing local refined lattice and sparse physical micro soil work, explicit crop-field scope and bounded update",
+      "limit": "fixed warm-world assumptions, no general regional adaptive terrain and no signed volume occupancy"
+    }
+  ]
+}

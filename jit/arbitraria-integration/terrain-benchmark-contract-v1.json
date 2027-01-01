@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "DT004R0-TS01-benchmark-v1",
+  "scope": "predeclared source/representation baseline, not TS03 refinement acceptance",
+  "extentM": 32,
+  "coarseSpacingM": 4,
+  "comparisonSpacingM": [
+    1,
+    0.25
+  ],
+  "referenceEvaluationSpacingM": 0.125,
+  "fixtures": {
+    "flat": {
+      "heightM": 6
+    },
+    "smooth": {
+      "kind": "Gaussian continuous",
+      "centre": [
+        1.25,
+        1.5
+      ],
+      "heightM": 18,
+      "widthM": 5
+    },
+    "sharp": {
+      "kind": "explicit piecewise linear crest at x=1.25-0.35z",
+      "centreX": 1.25,
+      "baseM": 2,
+      "reliefM": 24,
+      "sideSlope": 4
+    },
+    "scarp": {
+      "kind": "explicit ideal vertical height discontinuity, x=.75",
+      "lowM": 2,
+      "highM": 14
+    }
+  },
+  "futureTS03Targets": {
+    "flatMaxErrorM": 1e-9,
+    "smoothRMSErrorM": 0.25,
+    "smoothMaxErrorM": 0.75,
+    "sharpCrestHeightErrorM": 0.5,
+    "sharpCrestLocationErrorM": 0.5,
+    "scarpTransitionWidthM": 1,
+    "coarseNodePreservationM": 0.000001,
+    "discreteLedgerResidualQuanta": 0,
+    "sharedEdgePositionToleranceM": 0.000001
+  },
+  "actualControls": {
+    "ridge": "DT002B convergence: qualified analytic prior + source delta, compare coarse interpolation against reference, no physical subgrid claim",
+    "crater": "DT003A large and small on crosscut prior: historical discrete ledger, radial sections diagnostic only; exact ledger and outside support, no fine oracle",
+    "volcanic": "DT003B finite discrete deposit; source ledger and layer provenance, no finer rescaling"
+  },
+  "qualification": "measure pre-existing coarse performance versus known controls; failing future refinement targets is a legitimate baseline, not a failed source-query contract. Fine fixture samples isolate representation error; not actual admitted additional world surface."
+}
