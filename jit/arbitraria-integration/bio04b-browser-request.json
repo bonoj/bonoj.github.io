@@ -6,6 +6,7 @@
       "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
       "replay": null,
       "openingClaim": null,
+      "expectedShared": [],
       "firstClaim": null,
       "firstDenial": null,
       "denialRoute": null,
@@ -541,6 +542,7 @@
       "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
       "replay": null,
       "openingClaim": null,
+      "expectedShared": [],
       "firstClaim": null,
       "firstDenial": null,
       "denialRoute": null,
@@ -906,6 +908,7 @@
       "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
       "replay": null,
       "openingClaim": null,
+      "expectedShared": [],
       "firstClaim": null,
       "firstDenial": null,
       "denialRoute": null,
@@ -1271,6 +1274,7 @@
       "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
       "replay": null,
       "openingClaim": null,
+      "expectedShared": [],
       "firstClaim": null,
       "firstDenial": null,
       "denialRoute": null,
@@ -2113,6 +2117,7 @@
         "cause": "starvation",
         "wildConsumed": 0
       },
+      "expectedShared": [],
       "firstClaim": {
         "id": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:civic:148:carcass-claim:12",
         "scope": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open",
@@ -2811,6 +2816,7 @@
         "cause": "starvation",
         "wildConsumed": 0
       },
+      "expectedShared": [],
       "firstClaim": null,
       "firstDenial": {
         "plan": {
@@ -3531,6 +3537,7 @@
       "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
       "replay": null,
       "openingClaim": null,
+      "expectedShared": [],
       "firstClaim": null,
       "firstDenial": null,
       "denialRoute": null,
@@ -3904,6 +3911,694 @@
           },
           "carcassGathered": 0,
           "wildIntake": 156000
+        }
+      ]
+    },
+    {
+      "experiment": "carcass-shared-open",
+      "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
+      "replay": null,
+      "openingClaim": {
+        "id": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:civic:146:opening-carcass:2",
+        "scope": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open",
+        "day": 146,
+        "revision": 1788,
+        "at": 10512000,
+        "operation": "civic-carcass-claim",
+        "phase": "opening",
+        "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:4",
+        "deathId": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:145:death:1627",
+        "sourceAccount": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:carcass:4",
+        "consumer": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0",
+        "receiver": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:person:0:carry",
+        "units": 180,
+        "path": [
+          30602,
+          30349
+        ],
+        "allocations": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:91:feed:18:lot",
+            "units": 180
+          }
+        ],
+        "eligibility": "native-carcass-proxy-v1",
+        "receipts": [
+          "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:civic:146:opening-carcass:2:share:0"
+        ],
+        "sourceHeld": 2000,
+        "targetHeld": 0,
+        "sourceAfter": 1820,
+        "targetAfter": 180,
+        "before": {
+          "global": 80011.25000000003,
+          "regions": [
+            20161.249723000004,
+            20002.498809000004,
+            20002.501407000007,
+            19845.000061000006
+          ],
+          "heldUnits": 1065664,
+          "globalResidual": 2.9103830456733704e-11
+        },
+        "after": {
+          "global": 80011.25000000003,
+          "regions": [
+            20161.249723000004,
+            20002.498809000004,
+            20002.501407000007,
+            19845.000061000006
+          ],
+          "heldUnits": 1065664,
+          "globalResidual": 2.9103830456733704e-11
+        },
+        "cause": "predation",
+        "wildConsumed": 10000
+      },
+      "expectedShared": [
+        {
+          "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:3",
+          "sharedLots": [
+            "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:91:feed:14:lot"
+          ]
+        },
+        {
+          "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:4",
+          "sharedLots": [
+            "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:91:feed:18:lot"
+          ]
+        },
+        {
+          "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:5",
+          "sharedLots": [
+            "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:91:feed:14:lot"
+          ]
+        },
+        {
+          "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:7",
+          "sharedLots": [
+            "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:91:feed:22:lot"
+          ]
+        },
+        {
+          "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:8",
+          "sharedLots": [
+            "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:91:feed:14:lot"
+          ]
+        },
+        {
+          "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:18",
+          "sharedLots": [
+            "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:100:feed:216:lot"
+          ]
+        }
+      ],
+      "firstClaim": {
+        "id": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:civic:146:carcass-claim:6",
+        "scope": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open",
+        "day": 146,
+        "revision": 1863,
+        "at": 10552895,
+        "operation": "civic-carcass-claim",
+        "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:5",
+        "deathId": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:146:death:1691",
+        "sourceAccount": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:carcass:5",
+        "consumer": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0",
+        "receiver": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:person:0:carry",
+        "units": 120,
+        "path": [
+          30603,
+          30350
+        ],
+        "allocations": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:91:feed:14:lot",
+            "units": 120
+          }
+        ],
+        "eligibility": "native-carcass-proxy-v1",
+        "receipts": [
+          "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:civic:146:carcass-claim:6:share:0"
+        ],
+        "sourceHeld": 4320,
+        "targetHeld": 0,
+        "sourceAfter": 4200,
+        "targetAfter": 120,
+        "before": {
+          "global": 80011.25000000003,
+          "regions": [
+            20161.249723000004,
+            20002.498809000004,
+            20002.501407000007,
+            19845.000061000006
+          ],
+          "heldUnits": 1052939,
+          "globalResidual": 2.9103830456733704e-11
+        },
+        "after": {
+          "global": 80011.25000000003,
+          "regions": [
+            20161.249723000004,
+            20002.498809000004,
+            20002.501407000007,
+            19845.000061000006
+          ],
+          "heldUnits": 1052939,
+          "globalResidual": 2.9103830456733704e-11
+        },
+        "cause": "predation",
+        "wildConsumed": 7680
+      },
+      "firstDenial": null,
+      "denialRoute": null,
+      "firstWork": {
+        "id": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:situated:146:civic:0",
+        "scope": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open",
+        "actor": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0",
+        "guild": "civic",
+        "ordinal": 0,
+        "day": 146,
+        "from": 30349,
+        "to": 30350,
+        "path": [
+          30349,
+          30350
+        ],
+        "points": [
+          [
+            464,
+            44.337289,
+            -28
+          ],
+          [
+            468,
+            44.557289,
+            -28
+          ]
+        ],
+        "plan": {
+          "id": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:civic:146:move:4",
+          "scope": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open",
+          "day": 146,
+          "revision": 1862,
+          "operation": "relocate",
+          "entity": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0",
+          "accounts": [
+            "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:person:0:carry",
+            "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:person:0:ration"
+          ],
+          "from": 30349,
+          "to": 30350,
+          "path": [
+            30349,
+            30350
+          ],
+          "distanceM": 4.006045431594605,
+          "sourceOwner": "world:east",
+          "targetOwner": "world:east",
+          "portalEdges": []
+        },
+        "depart": 10550400,
+        "arrival": 10551695,
+        "workEnd": 10552895,
+        "duration": 1295,
+        "length": 4.006045431594605,
+        "legs": [
+          {
+            "start": 0,
+            "end": 1295,
+            "length": 4.006045431594605,
+            "heading": 1.5707963267948966,
+            "a": [
+              464,
+              44.337289,
+              -28
+            ],
+            "b": [
+              468,
+              44.557289,
+              -28
+            ],
+            "metresBefore": 0
+          }
+        ],
+        "priorHeading": 0,
+        "finalHeading": 1.5707963267948966
+      },
+      "admissionDay": 146,
+      "proof": [
+        {
+          "day": 0,
+          "at": 36000,
+          "globalSHA": "18b174df7bd1775b964bf470615da2eae868003d7dca78ddab896c6d01799a18",
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+          "structureSHA": "277c8745b4ab60e6423b20f7a47b36c5a36617ef777800050c793d114b5881f7",
+          "companionStructureSHA": "dadab583d8435d1524b4d04aa0139218a5ed5feba1db1fdac13d689c1a67a685",
+          "motionSHA": "7eac8412f5a6b841343feb11101796f5acd1647bb7f6fa4d01b6929544821c60",
+          "motionStateSHA": "1c9297c2a80c93d18b78a4107153f318859eda59f8f17b9cd1c793581d10d5c8",
+          "civicMotionSHA": "562e757c7b8b1e94d7a5c7a181514aeb962662180dac96b6881910dc293b58d8",
+          "crossings": 0,
+          "mobileUnits": 0,
+          "headcount": 0,
+          "trophicCount": 0,
+          "carcasses": 0,
+          "civic": {
+            "population": 0,
+            "person": null,
+            "flow": {
+              "admissions": 0,
+              "denials": 0,
+              "openingUnits": 0,
+              "gatheredUnits": 0,
+              "consumedUnits": 0,
+              "transferredUnits": 0,
+              "departures": 0,
+              "arrivals": 0,
+              "workSlots": 0,
+              "failedSlots": 0,
+              "moves": 0,
+              "distanceM": 0,
+              "unmetUnits": 0,
+              "withdrawals": 0,
+              "carcassGatheredUnits": 0,
+              "carcassClaims": 0,
+              "carcassDenied": 0,
+              "carcassFailed": 0,
+              "carcassOpeningUnits": 0,
+              "openingClaims": 0
+            },
+            "probes": {}
+          },
+          "carcassGathered": 0,
+          "wildIntake": 0
+        },
+        {
+          "day": 60,
+          "at": 4356000,
+          "globalSHA": "9a31810d7b700bdcede133deb83bd7b0260e7b5c1f1afbec7de731844332463d",
+          "frameSHA": "a39960e2fe3a04dacdb43fff581325e5e2c4b03ade8fd44b63ecdcf7081e5e21",
+          "companionFrameSHA": "403b798e3199d3f7d60c8b22df07d9087b28eb5c306dae43df1243e9f5ee161a",
+          "structureSHA": "da5557b781ce8589caa7464caad3a200aeaee0da78e73aea788db6cd53bae22a",
+          "companionStructureSHA": "912fa377c607842f4fbfd30a6da0f70ae8fe2d645b68c89db475ced113a1cf90",
+          "motionSHA": "7eac8412f5a6b841343feb11101796f5acd1647bb7f6fa4d01b6929544821c60",
+          "motionStateSHA": "1c9297c2a80c93d18b78a4107153f318859eda59f8f17b9cd1c793581d10d5c8",
+          "civicMotionSHA": "562e757c7b8b1e94d7a5c7a181514aeb962662180dac96b6881910dc293b58d8",
+          "crossings": 0,
+          "mobileUnits": 0,
+          "headcount": 0,
+          "trophicCount": 0,
+          "carcasses": 0,
+          "civic": {
+            "population": 0,
+            "person": null,
+            "flow": {
+              "admissions": 0,
+              "denials": 0,
+              "openingUnits": 0,
+              "gatheredUnits": 0,
+              "consumedUnits": 0,
+              "transferredUnits": 0,
+              "departures": 0,
+              "arrivals": 0,
+              "workSlots": 0,
+              "failedSlots": 0,
+              "moves": 0,
+              "distanceM": 0,
+              "unmetUnits": 0,
+              "withdrawals": 0,
+              "carcassGatheredUnits": 0,
+              "carcassClaims": 0,
+              "carcassDenied": 0,
+              "carcassFailed": 0,
+              "carcassOpeningUnits": 0,
+              "openingClaims": 0
+            },
+            "probes": {}
+          },
+          "carcassGathered": 0,
+          "wildIntake": 0
+        },
+        {
+          "day": 91,
+          "at": 6588000,
+          "globalSHA": "ff2f6ffc86511e9012d2f22d92fa3e2997659d24bbd033794cf46e82f788083d",
+          "frameSHA": "11215df73b10e647435063f482654e87e5885ec36471748f5f64caaede2fb1a6",
+          "companionFrameSHA": "82a0812997b10812cb3771b965c40f3e8ab163271695e67c02374f73196a02ac",
+          "structureSHA": "f8ca2ae9eb2f5338619ca1100484926ab0b17bfa0a701390200a7f205f710615",
+          "companionStructureSHA": "ea1143ba4e2ed6327e4446a00b4ca0396db62c675801117d8cd26107e8c6426b",
+          "motionSHA": "7eac8412f5a6b841343feb11101796f5acd1647bb7f6fa4d01b6929544821c60",
+          "motionStateSHA": "1c9297c2a80c93d18b78a4107153f318859eda59f8f17b9cd1c793581d10d5c8",
+          "civicMotionSHA": "562e757c7b8b1e94d7a5c7a181514aeb962662180dac96b6881910dc293b58d8",
+          "crossings": 0,
+          "mobileUnits": 0,
+          "headcount": 18,
+          "trophicCount": 0,
+          "carcasses": 0,
+          "civic": {
+            "population": 0,
+            "person": null,
+            "flow": {
+              "admissions": 0,
+              "denials": 0,
+              "openingUnits": 0,
+              "gatheredUnits": 0,
+              "consumedUnits": 0,
+              "transferredUnits": 0,
+              "departures": 0,
+              "arrivals": 0,
+              "workSlots": 0,
+              "failedSlots": 0,
+              "moves": 0,
+              "distanceM": 0,
+              "unmetUnits": 0,
+              "withdrawals": 0,
+              "carcassGatheredUnits": 0,
+              "carcassClaims": 0,
+              "carcassDenied": 0,
+              "carcassFailed": 0,
+              "carcassOpeningUnits": 0,
+              "openingClaims": 0
+            },
+            "probes": {}
+          },
+          "carcassGathered": 0,
+          "wildIntake": 0
+        },
+        {
+          "day": 120,
+          "at": 8676000,
+          "globalSHA": "d24e36dba7147b00c45db99a83e7e3d7ca288a03811457499798bdc40f4d856e",
+          "frameSHA": "1ee6e4f20986e7b0e2c7cc1fb7f2357e640076270fbe1151ef3e81dd3118d9c4",
+          "companionFrameSHA": "25ec97c42cfdec98a6f473bf3d151f9394274cc92809ed629ec47501b2a426d9",
+          "structureSHA": "e562f8d71b545ece4fb2bbf33cec5bcf63df564f22d98ce061de2f570785c287",
+          "companionStructureSHA": "cfa351b79077650b9adf26575f303352ec78cbeb9d3e4153806257fea1e0d77e",
+          "motionSHA": "fb85dc3070deaef240d36d72cfc36339e2d00b2170fa2f478fb150a388288ace",
+          "motionStateSHA": "22f758f79a5d35ab806add974a9c8a8e14bbb6d831aa73503c276447a250d53e",
+          "civicMotionSHA": "562e757c7b8b1e94d7a5c7a181514aeb962662180dac96b6881910dc293b58d8",
+          "crossings": 0,
+          "mobileUnits": 0,
+          "headcount": 48,
+          "trophicCount": 0,
+          "carcasses": 0,
+          "civic": {
+            "population": 0,
+            "person": null,
+            "flow": {
+              "admissions": 0,
+              "denials": 0,
+              "openingUnits": 0,
+              "gatheredUnits": 0,
+              "consumedUnits": 0,
+              "transferredUnits": 0,
+              "departures": 0,
+              "arrivals": 0,
+              "workSlots": 0,
+              "failedSlots": 0,
+              "moves": 0,
+              "distanceM": 0,
+              "unmetUnits": 0,
+              "withdrawals": 0,
+              "carcassGatheredUnits": 0,
+              "carcassClaims": 0,
+              "carcassDenied": 0,
+              "carcassFailed": 0,
+              "carcassOpeningUnits": 0,
+              "openingClaims": 0
+            },
+            "probes": {}
+          },
+          "carcassGathered": 0,
+          "wildIntake": 0
+        },
+        {
+          "day": 135,
+          "at": 9756000,
+          "globalSHA": "24c3efa197ac85ce9b70b5169ed3f8615da5c5aa2b355bd8a0d0243e2a12e01e",
+          "frameSHA": "722cefa1012211b712890511aa4a374c33f2aecb0ce7befe92923367c268c96e",
+          "companionFrameSHA": "c78a758ac4a4d906b27bf18d88cb9dea59bde6609d0e80adf2653a2a98c3581c",
+          "structureSHA": "0c53c34c09f8b1312053aabf2445e3daae8b7269288b78216e892edb850a8d75",
+          "companionStructureSHA": "a94949812a2aaa87f993deb66fdc00941d292b0bf1c08b8eb9d296d7ab4b8b5f",
+          "motionSHA": "503037a93d4fc4cc7020b25c14c7b657b762d630a6eb45043d59a86ff50e22fa",
+          "motionStateSHA": "853d6d761bcae645dbc5764bc155c7fb1c69d5561642894558ed7cc3486d6c37",
+          "civicMotionSHA": "562e757c7b8b1e94d7a5c7a181514aeb962662180dac96b6881910dc293b58d8",
+          "crossings": 0,
+          "mobileUnits": 0,
+          "headcount": 66,
+          "trophicCount": 0,
+          "carcasses": 0,
+          "civic": {
+            "population": 0,
+            "person": null,
+            "flow": {
+              "admissions": 0,
+              "denials": 0,
+              "openingUnits": 0,
+              "gatheredUnits": 0,
+              "consumedUnits": 0,
+              "transferredUnits": 0,
+              "departures": 0,
+              "arrivals": 0,
+              "workSlots": 0,
+              "failedSlots": 0,
+              "moves": 0,
+              "distanceM": 0,
+              "unmetUnits": 0,
+              "withdrawals": 0,
+              "carcassGatheredUnits": 0,
+              "carcassClaims": 0,
+              "carcassDenied": 0,
+              "carcassFailed": 0,
+              "carcassOpeningUnits": 0,
+              "openingClaims": 0
+            },
+            "probes": {}
+          },
+          "carcassGathered": 0,
+          "wildIntake": 0
+        },
+        {
+          "day": 145,
+          "at": 10476000,
+          "globalSHA": "554936413c16dd3bb45648c82f72d1d2b5e7b215659848b82798e17a41f29952",
+          "frameSHA": "71434fa0e830cd47741404a0c0738d9424ae1f1c14a523e414ef88befec00fe0",
+          "companionFrameSHA": "a43a47e8a78ff2ea0aa767c34f9d6aa9c7332cedce32bfa3a6057c7eff35acc2",
+          "structureSHA": "88ddbd8a48fbdfd738238856a6261360edf3bfc776ff78dd6ff27e0cea28c55e",
+          "companionStructureSHA": "00252d5d6e95c377c83d3f3ed18b2c5eb7ed10b17255a4536840586882955e01",
+          "motionSHA": "319b985c6d5ada24d26d6e0dc49f990e7000156a09e58cde75d748e4c5100129",
+          "motionStateSHA": "3b7fb55793f419dcd876a48c8f54564b2ae5769c585e2482e949e29a40070fbd",
+          "civicMotionSHA": "562e757c7b8b1e94d7a5c7a181514aeb962662180dac96b6881910dc293b58d8",
+          "crossings": 0,
+          "mobileUnits": 0,
+          "headcount": 67,
+          "trophicCount": 1,
+          "carcasses": 4,
+          "civic": {
+            "population": 0,
+            "person": null,
+            "flow": {
+              "admissions": 0,
+              "denials": 0,
+              "openingUnits": 0,
+              "gatheredUnits": 0,
+              "consumedUnits": 0,
+              "transferredUnits": 0,
+              "departures": 0,
+              "arrivals": 0,
+              "workSlots": 0,
+              "failedSlots": 0,
+              "moves": 0,
+              "distanceM": 0,
+              "unmetUnits": 0,
+              "withdrawals": 0,
+              "carcassGatheredUnits": 0,
+              "carcassClaims": 0,
+              "carcassDenied": 0,
+              "carcassFailed": 0,
+              "carcassOpeningUnits": 0,
+              "openingClaims": 0
+            },
+            "probes": {}
+          },
+          "carcassGathered": 0,
+          "wildIntake": 22000
+        },
+        {
+          "day": 150,
+          "at": 10836000,
+          "globalSHA": "0d8e38a4f585eae0284447c64163bcddee4e94b75681c9d6d8dbc52e048118f9",
+          "frameSHA": "8e11a1d01eb1c2b5f992b10a642596e788d64fa8cc9e35fdc192845bc743091d",
+          "companionFrameSHA": "09d3e4d0ee536d898bb0d22d75e013304287967fd207c00938ab59eb29954094",
+          "structureSHA": "be24f943a91c49cda0d495924a91d3c25042ea5885262cb056965e750bf275f9",
+          "companionStructureSHA": "28621bcdfce2cfc5f72d041c2cb7f4c058765f8327126617d4a4b1b54e3ca3b8",
+          "motionSHA": "2f6593aa56a69173da217018e49f86c2cf8abe84211f93074ba9f5cc09075812",
+          "motionStateSHA": "e4608048baa99607154c4afc8dc4506bbf77b51f2ed70d40a2e1c2ae967a1b84",
+          "civicMotionSHA": "16194e38874299fb96063aee73a3d27fc3fc576f0d9257af9b20da6a2613a494",
+          "crossings": 0,
+          "mobileUnits": 0,
+          "headcount": 62,
+          "trophicCount": 2,
+          "carcasses": 7,
+          "civic": {
+            "population": 1,
+            "person": {
+              "id": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0",
+              "ordinal": 0,
+              "cell": 29846,
+              "initialCell": 30349,
+              "carry": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:person:0:carry",
+              "ration": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:person:0:ration",
+              "admittedDay": 146,
+              "active": true,
+              "shortfallDays": 0,
+              "withdrawnDay": null,
+              "visits": {
+                "30098": 1,
+                "30349": 1,
+                "30350": 1,
+                "30604": 1
+              },
+              "trackM": 28.019179571786598,
+              "carryUnits": 0,
+              "rationUnits": 300
+            },
+            "flow": {
+              "admissions": 1,
+              "denials": 0,
+              "openingUnits": 180,
+              "gatheredUnits": 0,
+              "consumedUnits": 240,
+              "transferredUnits": 540,
+              "departures": 4,
+              "arrivals": 4,
+              "workSlots": 4,
+              "failedSlots": 1,
+              "moves": 4,
+              "distanceM": 28.019179571786598,
+              "unmetUnits": 0,
+              "withdrawals": 0,
+              "carcassGatheredUnits": 360,
+              "carcassClaims": 3,
+              "carcassDenied": 0,
+              "carcassFailed": 1,
+              "carcassOpeningUnits": 180,
+              "openingClaims": 1
+            },
+            "probes": {
+              "duplicateShare": true,
+              "earlyCarcass": true,
+              "earlyWork": true,
+              "carcassUnauthorizedGeneric": true,
+              "carcassWrongScope": true,
+              "carcassWrongReceiver": true,
+              "carcassOverdraw": true,
+              "carcassWrongPath": true,
+              "carcassWet": true,
+              "carcassDuplicate": true,
+              "carcassStale": true
+            }
+          },
+          "carcassGathered": 540,
+          "wildIntake": 49500
+        },
+        {
+          "day": 180,
+          "at": 12996000,
+          "globalSHA": "9b2e27f1bbb8345ce80507f2e28d20bc31b92f39f9099b68572ed9f12214eb92",
+          "frameSHA": "96aaa2392589f22b9e2efbf890ec2e5c74711e693f3f21952bd5509146a1f0a4",
+          "companionFrameSHA": "c8135b85e519056adaf3643407ae30b4f5e0e8e204ee912318f92e5716847c40",
+          "structureSHA": "679168e204a37a7d9df45a1814da131c39e98fb8b01100badf0ade0b114b8199",
+          "companionStructureSHA": "271b2a740ca773cad0809acf39ae6a1a949a8052c3d255f8cbc557a421526592",
+          "motionSHA": "db02a4dc4109684842e731343a2064ac6ae72e9125bade5712ebcf3cde2da4b9",
+          "motionStateSHA": "7ee1d576a2af46bd87a6c260af6fbec5af89b42d41d34fc5a95d70048c886f69",
+          "civicMotionSHA": "5377e6cffdfc813773b9126ec03271dc43cb6df6db2bc4a7a2a38756b86d3eea",
+          "crossings": 0,
+          "mobileUnits": 0,
+          "headcount": 39,
+          "trophicCount": 0,
+          "carcasses": 25,
+          "civic": {
+            "population": 1,
+            "person": {
+              "id": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0",
+              "ordinal": 0,
+              "cell": 21751,
+              "initialCell": 30349,
+              "carry": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:person:0:carry",
+              "ration": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:person:0:ration",
+              "admittedDay": 146,
+              "active": true,
+              "shortfallDays": 0,
+              "withdrawnDay": null,
+              "visits": {
+                "22257": 1,
+                "22763": 1,
+                "23269": 1,
+                "23775": 1,
+                "24281": 1,
+                "24787": 1,
+                "25293": 1,
+                "25799": 1,
+                "26305": 1,
+                "26811": 1,
+                "27317": 1,
+                "27823": 1,
+                "28329": 1,
+                "28835": 1,
+                "29088": 1,
+                "29340": 1,
+                "29592": 1,
+                "29594": 3,
+                "29844": 1,
+                "29846": 8,
+                "30098": 1,
+                "30099": 1,
+                "30349": 1,
+                "30350": 1,
+                "30604": 1
+              },
+              "trackM": 208.16644791844197,
+              "carryUnits": 0,
+              "rationUnits": 2
+            },
+            "flow": {
+              "admissions": 1,
+              "denials": 0,
+              "openingUnits": 180,
+              "gatheredUnits": 0,
+              "consumedUnits": 2040,
+              "transferredUnits": 2042,
+              "departures": 34,
+              "arrivals": 34,
+              "workSlots": 34,
+              "failedSlots": 13,
+              "moves": 28,
+              "distanceM": 208.16644791844197,
+              "unmetUnits": 0,
+              "withdrawals": 0,
+              "carcassGatheredUnits": 1862,
+              "carcassClaims": 21,
+              "carcassDenied": 0,
+              "carcassFailed": 13,
+              "carcassOpeningUnits": 180,
+              "openingClaims": 1
+            },
+            "probes": {
+              "duplicateShare": true,
+              "earlyCarcass": true,
+              "earlyWork": true,
+              "carcassUnauthorizedGeneric": true,
+              "carcassWrongScope": true,
+              "carcassWrongReceiver": true,
+              "carcassOverdraw": true,
+              "carcassWrongPath": true,
+              "carcassWet": true,
+              "carcassDuplicate": true,
+              "carcassStale": true
+            }
+          },
+          "carcassGathered": 2042,
+          "wildIntake": 193460
         }
       ]
     }
