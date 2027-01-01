@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "milestone": "HYD01-water-grid-diagnosis",
+  "source": "62b0210a427f8557dfcc0a9a2f3126d44786c70e",
+  "sourceLastActual": "TS04A-water-and-erosion-on-authoritative-meso",
+  "at": "2027-01-01T05:14:48.195Z",
+  "native": "tests/hyd01-native.mjs",
+  "browser": "tests/hyd01-browser.mjs",
+  "hypotheses": [
+    "separate flat control-compartment datums with actual wet-overlap produce internal vertical steps",
+    "short forcing horizon produces transient widely wet slope; account quantitative flow not a steady equilibrium",
+    "render-only depth/transparency or overlapping geometry could add artifact; compare exactly same geometry in opaque vs original vs hidden"
+  ],
+  "diagnosticThresholds": {
+    "headStepMeters": [
+      0.001,
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1,
+      2,
+      5
+    ],
+    "positiveSharedWetIntervalM": 1e-10,
+    "geometricStockAbsM3": 0.00001,
+    "cellGeometricVolumeAbsM3": 1e-7,
+    "sourceNativeClearanceM": 1e-7,
+    "roundedNativeClearanceM": 0.0001,
+    "browserClearanceM": 0.001,
+    "stillHeadJumpM": 1e-8,
+    "meshSeamM": 1e-7,
+    "restoredMeanPixelDelta": 0.1
+  },
+  "futureGate": {
+    "hyd02": "At minimum 3–5 consecutive stable checkpoints for still connected controls: no greater than 1e-4 normalized gross residual transfer and 1cm connected head range; exact common datum flat fixture within numerical tolerance. Open moving flux cannot be claimed still; compare gross/stock change and head step distribution; fixed rain, explicit no-evap settling and declared time-free iteration limits; conserve and characterize nonconvergence.",
+    "hyd03": "Zero false cross-sill joins; closed still body uniform datum within 1e-6 m numerical, exact stock per body; validate actual subcell support, no inferred equilibrium from visual connectivity.",
+    "hyd04": "Compare length-weighted step histogram and artificial interior gap: still body no visible internal edge >1mm; smooth flowing surface shared edge mismatch <=1mm except physically justified discontinuity; no false dry wet support or ridge leakage, per-body projection volume <=0.1%, absolute wet-volume floor qualified and per-cell error explicitly reported; actual surface clearance >= -1e-4m numerical. Never force criteria by undocumented mass correction.",
+    "hyd05": "Human accepted coherent actual region under dry, rain, basin, coast, steep slope, erosion controls; same native stock and terrain authority; no grid artifact; no arbitrary shadow work."
+  },
+  "retained": "TS04A exact current source master unchanged; no runtime modifications or new deployment."
+}

@@ -3,14 +3,21 @@
   "track": "arbitraria-integration",
   "sequence": 34,
   "milestone": "HYD01-water-grid-diagnosis",
-  "status": "ready",
+  "status": "qualifying",
   "question": "Which physical, reconstruction and projection characteristics of the TS04A region produce the visible water chessboard?",
   "comparator": "TS04A actual native finite compartment storage and exact clipped geometry: 4m per-cell datums, 0.6m total rain + two dry relaxation steps, 98,782.448m³ retained and 11,340 inland wet compartments, both erosion/no erosion handset views show strong regular grid bands. Numeric stock ledger valid, current water presentation rejected as quality baseline. Original terrain and warm settlement preserved.",
   "next": "Execute HYD01 in HYDROLOGY.md and HYDROLOGY-FRONTIER.json. Recover exact TS04A native rain-only/eroded/dry data, resolved mesh, worker canonical/water digest and current separate-flat projection; reproduce matched camera/viewport views plus true flat, common-level basin and blocked-sill controls. Quantify actual stored water/forcing and settling horizon, wet/wet edge level jumps and connected supports, per-cell/internal visible breaks, physical terrain clipping/volume and dry/ocean baseline. Diagnose model discretization versus reconstruction versus any actual depth/z-fighting defect with differential controls, not global smoothing or shadow tweaks. Persist locked native/browser baseline, metrics and predeclared candidate qualification thresholds; no arbitrary visual patch before cause established. Targeted existing integrated-world fixture/view only, native/browser/live if visible or runtime changes; default shadows off, no private writes/Actions/unapproved source relay. Advance HYD02 when diagnosis qualified; keep DT004B independently ready, use only genuinely nonconflicting independent tasks during external waits.",
   "program": "PROGRAM.md",
   "chronicle": "CHRONICLE.md",
   "donors": "DONORS.json",
-  "inFlight": null,
+  "inFlight": {
+    "id": "HYD01-water-grid-diagnosis",
+    "kind": "diagnostic",
+    "qualification": "hyd01-qualification.json",
+    "at": "2027-01-01T05:14:48.195Z",
+    "status": "public native and browser qualification queued",
+    "source": "62b0210a427f8557dfcc0a9a2f3126d44786c70e"
+  },
   "publication": {
     "branch": "master",
     "runtimePrefix": "jit/arbitraria-integration/",
