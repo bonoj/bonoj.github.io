@@ -1,0 +1,1435 @@
+{
+  "id": "BIO01A-habitat-inputs-and-native-response",
+  "source": "fda7bae7719db5e0a058b0882b5124206d529d1a",
+  "priorMaster": "8d8f4234021f556facbae3b22aeea4d2cdb2641c",
+  "nativeSource": "b420af2959d13f8ad6998bb6a566aa9d8c32b12a",
+  "nativeRun": 53112391272,
+  "initialNativeRun": 53111723057,
+  "initialBrowserRun": 53112021641,
+  "browserRun": 53112519586,
+  "terminalMinute": 720,
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+      "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v4.mjs",
+      "sha": "b971b9a93f1adb6ce1b3b6a9acb993274f32f2aa"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-owner-v1.mjs",
+      "sha": "0dd57dd2b79ae80549bc8b40d9bb4fafee92f66c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-worker-v1.mjs",
+      "sha": "ce3b508e8c3f96434b56fe6ef7259f560f85ebf0"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-loader-v1.mjs",
+      "sha": "78c53543d3cb0a5f69f9f184333eedddd359635c"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v31-habitat.mjs",
+      "sha": "90125e4ba4b6b8a172341069c203504241c7783d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-main-v1.mjs",
+      "sha": "3ee1d87dae572888546b11c3ad48304fddfaba7d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-entry-v1.mjs",
+      "sha": "d112b1e6a0ad8fdd5c4be6e1ae3ac4c652e49db4"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-habitats.html",
+      "sha": "10181c442af9b108cba1b396e4054445c406a685"
+    },
+    {
+      "path": "jit/arbitraria-integration/bio01a-comparison-v1.json",
+      "sha": "0c0a2c25f1806e67f4c3193018b3c0ed744139ed"
+    }
+  ],
+  "existingDependencies": [
+    {
+      "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+      "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+      "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-labor.mjs",
+      "sha": "0b9350e0627fdbea0a27ddeebe54a1964debfadc"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+      "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+      "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+      "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+      "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+      "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+      "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+      "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+      "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+      "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+      "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+      "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+      "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+    },
+    {
+      "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+      "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+      "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+      "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+      "sha": "fb036b91b1a92c562528bb89d4f0c952b8f5cd0e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+      "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-entry-v1.mjs",
+      "sha": "63090a293c9dc13cd9b776ef86f5f28799b8a2ab"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-main-v3.mjs",
+      "sha": "c555f8ecedacf67cc1550bea1164c7ff069c659a"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-projection-v1.mjs",
+      "sha": "aaccc62e4e2468a887b5bcd0e084fc1e851cf944"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+      "sha": "eb6f66c95bfb92e8d747f0ff770a12dc246d2366"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-authored-control-v1.json",
+      "sha": "d465a464686cfb954b7d71f2a8cff84004587f2b"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+      "sha": "489ffb5365daf498ce93dfcf0d3360c374e2cc68"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+      "sha": "20ecc588df458fd3558b113edba58d5b226d54c8"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+      "sha": "b368b47eab97d18da739a5dcf31f48af8b1d5535"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+      "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+      "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-loader-v3.mjs",
+      "sha": "e72bcdf5bac18f46ffed73506689be17bc67adf8"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-owner-v3.mjs",
+      "sha": "57fe8891f4f4e4e60c0199c4bc4dd5c07c23b5ae"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-worker-v3.mjs",
+      "sha": "abe933eb4fd64f07f58a45bad7dfc2bbd770cb03"
+    },
+    {
+      "path": "jit/arbitraria-integration/regional-economy-detailed-v2.mjs",
+      "sha": "66efb4b82f723ef95d03553fc121dd7ae586b244"
+    },
+    {
+      "path": "jit/arbitraria-integration/time-kernel-v2.mjs",
+      "sha": "9a6a2f5fd1600931f7ececd08b5861667b5910c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+      "sha": "611104197dbc7eaf024067689540af5763138f7a"
+    },
+    {
+      "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+      "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+    },
+    {
+      "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+      "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+    },
+    {
+      "path": "jit/arbitraria-land/strand-local-surface.mjs",
+      "sha": "45f35692d406f1d7d7a7b9cb8c4739fd0aade1a3"
+    },
+    {
+      "path": "jit/arbitraria-visual/regional-data.json",
+      "sha": "55ab2cb17e30455f9ddb74aa47f46873a8751976"
+    }
+  ],
+  "comparison": {
+    "schema": 1,
+    "day": 60,
+    "source": "b420af2959d13f8ad6998bb6a566aa9d8c32b12a",
+    "run": 53112391272,
+    "rows": [
+      {
+        "mode": "historical",
+        "response": "legacy",
+        "climate": "matched",
+        "cover": 2370.430805333767,
+        "treeCover": 1025.4102465962424,
+        "steepCells": 1954,
+        "steepTree": 0.060425233,
+        "gentleCells": 8716,
+        "gentleTree": 0.064358947,
+        "waterM3": 15859.207860808265,
+        "plants": 6711,
+        "frameSHA": "072b2ec763fbf177874dd9ea18da8d748ef470412b9c180fd7f9acf05a307405",
+        "environmentDigest": "3cabe5c91001b1c6261285034d2c003d2786f848fd384279a6dc31085440f3ee",
+        "checkpointSHA": "a63b3e7d0af94ba3fb59581f86ad5eb99b6976124b0625bb9b652d1229c40845"
+      },
+      {
+        "mode": "historical",
+        "response": "habitat",
+        "climate": "matched",
+        "cover": 1947.5345421651255,
+        "treeCover": 859.2665423364213,
+        "steepCells": 1954,
+        "steepTree": 0.024657933,
+        "gentleCells": 8716,
+        "gentleTree": 0.0582999,
+        "waterM3": 15859.207860808265,
+        "plants": 5593,
+        "frameSHA": "3e1a2861441a6d72d2670f30edc0abb7cd68fefe8e54d2530fdc340ecdf8f8b4",
+        "environmentDigest": "203e27e9a5c56df8d57dc32e07a154f3b8f7299aa5988d2275afe7ba611ab102",
+        "checkpointSHA": "99704f66edbea9ce2fede972279630faa79a3c85b9a092deffe32c1d45728e75"
+      },
+      {
+        "mode": "historical",
+        "response": "habitat",
+        "climate": "dry",
+        "cover": 355.74878453772936,
+        "treeCover": 127.70577225428426,
+        "steepCells": 1954,
+        "steepTree": 0.007917774,
+        "gentleCells": 8716,
+        "gentleTree": 0.007917774,
+        "waterM3": 0,
+        "plants": 1029,
+        "frameSHA": "7b8a80ce3368960e8fc4a0f69a6d394b22a444ee20038dddf97be2ee61adc441",
+        "environmentDigest": "b2a6c2ebb1acebd4dfb80d17e87788609d74aca0387b3c953ff970cbad118dbb",
+        "checkpointSHA": "b7e45eaaf3b6661479207fcd495e08bb8c50e02660dd9924946d1b64793d7e90"
+      },
+      {
+        "mode": "historical-east",
+        "response": "habitat",
+        "climate": "matched",
+        "cover": 2205.559815858632,
+        "treeCover": 956.1006670538708,
+        "steepCells": 479,
+        "steepTree": 0.023853437,
+        "gentleCells": 14881,
+        "gentleTree": 0.060731535,
+        "waterM3": 11947.154801937302,
+        "plants": 6428,
+        "frameSHA": "fb740389f493ae7204dd59b2dd5bdea7f5d694282c09c01bab2e47b61f326a64",
+        "environmentDigest": "bdef41cb38553d21ce221f640e7b1699b7b723edfe2d2ecb916d5dc1e4dce029",
+        "checkpointSHA": "63f0710d9c1012e632823eb4cb55700963a56c34f3252f1786335609d47cce03"
+      },
+      {
+        "mode": "historical-north",
+        "response": "habitat",
+        "climate": "matched",
+        "cover": 2143.1629439432336,
+        "treeCover": 928.6120155063448,
+        "steepCells": 550,
+        "steepTree": 0.019523961,
+        "gentleCells": 13844,
+        "gentleTree": 0.059547349,
+        "waterM3": 13126.610808624971,
+        "plants": 6233,
+        "frameSHA": "2c9b304a350b91e56d8a1503155c6949e3579522e7d2adfa393f3c411c5bc170",
+        "environmentDigest": "a5911bedf3eec21f3562103fceaa1ee560b645569972a9d5f64975012d9b54c0",
+        "checkpointSHA": "f3d7351a181d37c61bc1ba090c5e2060774906a54716969ec0ebf4cbb59b6441"
+      },
+      {
+        "mode": "historical-northeast",
+        "response": "habitat",
+        "climate": "matched",
+        "cover": 2290.8311348708135,
+        "treeCover": 990.0736509138019,
+        "steepCells": 0,
+        "steepTree": null,
+        "gentleCells": 16129,
+        "gentleTree": 0.061384689,
+        "waterM3": 10241.636217490159,
+        "plants": 6729,
+        "frameSHA": "6918040310aaf5d8a342839f80c354f472a895ec6aa2079e62c7a5d1176b6094",
+        "environmentDigest": "d7d6b08d9bbd2cbc33f57500065ab7a64126ab55d47ca1977c88f7128d76d96b",
+        "checkpointSHA": "8c128c8033d74706a2508318667469d1fcaa0fd95335ae6f4c61974cfccd5b76"
+      },
+      {
+        "mode": "authored-control",
+        "response": "habitat",
+        "climate": "matched",
+        "cover": 1947.5345421651255,
+        "treeCover": 859.2665423364213,
+        "steepCells": 1954,
+        "steepTree": 0.024657933,
+        "gentleCells": 8716,
+        "gentleTree": 0.0582999,
+        "waterM3": 15859.207860808265,
+        "plants": 5593,
+        "frameSHA": "3e1a2861441a6d72d2670f30edc0abb7cd68fefe8e54d2530fdc340ecdf8f8b4",
+        "environmentDigest": "bb0fd34bb274ad79dccbbcfca6d1d64790d2727313e0621851cb71c2adacface",
+        "checkpointSHA": "071115d45a55c58d25e431aea3e4e89e801ebafa68c9e76fb7f6b8f92dfef5fe"
+      }
+    ],
+    "qualification": "Actual 60 native modeled days; matched legacy and habitat same physical water/weather, dry control rain×.30 evaporation +.003. No species calibration, mass, mineral chemistry or real-world climate.",
+    "terminalMinute": 720
+  },
+  "native": [
+    {
+      "mode": "historical-north",
+      "response": "habitat",
+      "climate": "matched",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-habitat",
+        "worldId": "living:body-one:north:dt005b:bio01a:habitat:matched",
+        "region": "world:north",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-north",
+          "revision": "final",
+          "heightSHA": "69dcd36a2cfdbd3a54873be40666d00a556f03330837eb591377df59a11d131c",
+          "collarSHA": "ee610dfb615649864e0b42e91c4388f213436b0db6e55d54f6ac641a546f9668",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:north-rift:80013"
+          ],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            504
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -42.016658,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 60,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01A",
+          "parentDescriptorSHA": "1126fe4f54a97aefe4ba2913acb9bb9c6656eb587c25bb773416b8ef281d6aa0",
+          "response": "habitat",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "terminalMinute": 720,
+          "forcing": "two repetitions of existing 30-interval seasonal calendar; dry multiplies rain by .30 and adds .003 evaporation; declared matched model forcing, not calibrated climate"
+        }
+      },
+      "descriptorSHA": "045115fffff78a1e2a12f5cb82f5d6392f22d803a9c777031e06096a3f04b944",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "2a6f43601d0112046fa9892daa3b1dd3971dc36d3177807a61ee26f3f44818ba"
+      },
+      "checkpointSHA": "f3d7351a181d37c61bc1ba090c5e2060774906a54716969ec0ebf4cbb59b6441",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "ca2b76f1cf555da0708107fc46c5da8c8f776e42c0773d13a6310a2bb2024246",
+          "environmentDigest": "79b8aa160ce2a04cd768979b01ec5c9719d6a1030b85893023b9e13ea84ba558",
+          "affordanceSHA": "7ba459dfdb9d1f79edeac5b3fbcba94bb068f8bd67a5a0025be8c717ff352c0c",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "051653c05d7d7e3b3a295dda8dd0de24040fccb19d113de54728bc9728442444",
+            "count": 4787,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 12,
+          "frameSHA": "7a7a8e7efdcc217a7c11224a799fb2e24a78dc1d09d15d605abb0fd61fb5d16c",
+          "environmentDigest": "c7d62df5d1932ec47832ce752dea54105817e173265ecb4837b9cf4a19090953",
+          "affordanceSHA": "eda80df6102a749edf7994491b0303a4b24daca0dbc71b4173a95f1981fd8531",
+          "coverSHA": "858259e8d809cca8e592d4c16857734bd621b2211ab2f93931c1d7e1a14cc169",
+          "depthSHA": "660d34c4edabff1db45f0a0bab1ae2d459708ef6cacc399beaec71e9217295b6",
+          "plants": {
+            "sha": "433c50e8b42bba8b6d42856159c8ef67515d3be0b9af9bddf3d00602578d1136",
+            "count": 4859,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "8fa706ae8e83b5d556adfaf6db6ffb57b7391d3c5fe2acecef9678f7d4d0329c",
+          "environmentDigest": "16dca5fb49a9446f27386038bd07ef1f639e5461586cb8cde3ffe4487bd5abf4",
+          "affordanceSHA": "0817bbf58e7e626251783a853d47fd077ff316ea88d704d8a555399731189d88",
+          "coverSHA": "412de48fec447f874afe0b3aa412d8ff1f03646a8cf7a4eca9ca46c32b791663",
+          "depthSHA": "5775b23afcb2fd9d42c995dd2c7559e44af1ae857a30dceaf42fe04225b649ec",
+          "plants": {
+            "sha": "bf96e3102f42551a9552aea8cc7fe042202bbe8827324bc4253830ce021072d3",
+            "count": 5306,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "2c9b304a350b91e56d8a1503155c6949e3579522e7d2adfa393f3c411c5bc170",
+          "environmentDigest": "a5911bedf3eec21f3562103fceaa1ee560b645569972a9d5f64975012d9b54c0",
+          "affordanceSHA": "6f04a5b5da82e9950ac302c6ad914bd5e0375c49a4aa88d453a1910bf6cf8eca",
+          "coverSHA": "1b9ba6142d3b4fe581d870475851f1036610ab4c53e9ba4edf44a3b3208e8362",
+          "depthSHA": "6fbe861382dbde12c2e8d6d0e1bab52deef0c6052f3b3f657f0f1834c6beae17",
+          "plants": {
+            "sha": "9ddac815e8f9bcaa64c32fb23b475474c18fef2019efaa301ae4a11bbc4200a8",
+            "count": 6233,
+            "chunks": 169
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical",
+      "response": "habitat",
+      "climate": "matched",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-habitat",
+        "worldId": "living:body-one:basin:dt005a:bio01a:habitat:matched",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 60,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01A",
+          "parentDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "response": "habitat",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "terminalMinute": 720,
+          "forcing": "two repetitions of existing 30-interval seasonal calendar; dry multiplies rain by .30 and adds .003 evaporation; declared matched model forcing, not calibrated climate"
+        }
+      },
+      "descriptorSHA": "fa99471709ca2b4f40c99499904845a7ae01881500ba88e513dc3bd5050f111f",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "99704f66edbea9ce2fede972279630faa79a3c85b9a092deffe32c1d45728e75",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "49e6d5051689f79b0f58fd778c92383a96733645f2a34dcd46cbcf406964243e",
+          "environmentDigest": "8ba1ae9c9c11508a05095c3dd508e6e4f22a15dccf6d35bca3590f9e48848363",
+          "affordanceSHA": "af3d429adc76e23d4ccadd8441b05c3f15d176591a3f8c408d519ccc62e3c6c4",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "96050b6677e73ed391af5d8f8f949b64cfc71a31d1a7a7405bb0ffad25de6746",
+            "count": 4787,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 12,
+          "frameSHA": "f5a5fddf51cf2494d5933d3d534c18ee5b22b6cf8d09ac2a1463eacbd5ada41b",
+          "environmentDigest": "0dd954263f483ad93299f6bd4b9231b0fba183e5afcc2e2b0be1e4cab740242c",
+          "affordanceSHA": "5b26453057ccadd35655bdaea18a0a15c7e9a467b2007ae3a0a43b90ce58e110",
+          "coverSHA": "8901b8fc46e97de8acd99b597616859f21fc549a3c3d42cbf6ec8a36dcf2634e",
+          "depthSHA": "f59d4ccff905f95f71daaf1943a2f41cb1585a742c7ae3d366232c6a7e7ea404",
+          "plants": {
+            "sha": "dc8e6f80fda55dc83ba81de5b38b2c6d1e8530c7e8125e5eb9c00928e6d1d323",
+            "count": 4725,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "13ff3269778905c3851ece01af4dac957ec3f6b0221958393b90719ea4f00193",
+          "environmentDigest": "20d0d472f3539ed0145a72c6f9d74bd877a0a787f116b46713104d94337b7255",
+          "affordanceSHA": "3a23a43c43851dec22b555c806a62043d99e1eba828ca311acc40964f27a3e22",
+          "coverSHA": "bbad8eae36fd42a4933bc655afe7efab4923888892f60300d684a9bb43f3a766",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "40eb419b1523febc9baa1476f78ca79bed2b17211da56c58a62f4502877367ac",
+            "count": 4990,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "3e1a2861441a6d72d2670f30edc0abb7cd68fefe8e54d2530fdc340ecdf8f8b4",
+          "environmentDigest": "203e27e9a5c56df8d57dc32e07a154f3b8f7299aa5988d2275afe7ba611ab102",
+          "affordanceSHA": "f753bf1840fd39a06a298bb97121943af27fb7489084890edf60ca1d5e4890ad",
+          "coverSHA": "1195d771713f0183079cbcc8297d936bc2eccc0c42fc09f04c9873191e843efd",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "5c035ef6909a79aff580a85f95a794bf52405e94f9a1eb25a3019793dc9ea3a3",
+            "count": 5593,
+            "chunks": 169
+          }
+        }
+      ],
+      "controls": {
+        "restoredDay30Exact": true,
+        "wrongResponseCheckpointDenied": true,
+        "zeroResourceGain": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "steepWillowGain": [
+          0.0003168,
+          0
+        ],
+        "steepWillowLoss": [
+          0.0000348,
+          0.000574
+        ],
+        "floodChestnutGain": [
+          0.0001458,
+          0
+        ],
+        "floodChestnutLoss": [
+          0.00003232187499999999,
+          0.000496
+        ],
+        "dryGain": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "oceanCover": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "deterministic": true
+      }
+    },
+    {
+      "mode": "historical-east",
+      "response": "habitat",
+      "climate": "matched",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-habitat",
+        "worldId": "living:body-one:east:dt005b:bio01a:habitat:matched",
+        "region": "world:east",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-east",
+          "revision": "final",
+          "heightSHA": "ab5f57ba9356aea2999f1e8d34f5aea8fb501bb1034d9c2453a19798a15bffc1",
+          "collarSHA": "e1527b2d42390abb19984f5ede12e89aa6b5e2fff6269af148cffd2429cad5e4",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            0
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": 15.282679000000002,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 60,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01A",
+          "parentDescriptorSHA": "78f593976dd941c7ede8462cdd66ba612afb99e1694e3101e87098c6af8a4f3d",
+          "response": "habitat",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "terminalMinute": 720,
+          "forcing": "two repetitions of existing 30-interval seasonal calendar; dry multiplies rain by .30 and adds .003 evaporation; declared matched model forcing, not calibrated climate"
+        }
+      },
+      "descriptorSHA": "e6895c6ec5e439ff168879926eea35782fdeebbda89877fe47cb75e945fffe42",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "d953c2720c67a78ba62660be7aaa67f6b39166be1c771f4de253e6b480bf25e6"
+      },
+      "checkpointSHA": "63f0710d9c1012e632823eb4cb55700963a56c34f3252f1786335609d47cce03",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "e2242394ba2c39348f650e2bb64a87c115fcc11969e8cc819ba993f895aab8b9",
+          "environmentDigest": "4b1f93635ca8fd9b612aad47c266caa702d7badf8dee929da98cda995d30ffba",
+          "affordanceSHA": "a1fc5c13b963819095998c538985854d8bf7c8752a3da642dba5c9ea58a071a6",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "9803e5fef18fd16e6687fd43569677b5232d6aba045e9ad4592f77490314d9e7",
+            "count": 4787,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 12,
+          "frameSHA": "0185f9f561828ff97a480f4a1d9058d82b15908db1eef48b88b2f9abd212b4b6",
+          "environmentDigest": "4465526d67be7debc579b9558fa2b342955fbedc34d378047d82314a3735b0f5",
+          "affordanceSHA": "c5052d8e5c181529c661b9f76075f21d51ab055c5f6fedd7adb87410ebae8a0a",
+          "coverSHA": "18b86ee4c3354aa559aaadbf2e001d1de8fbea705b13d4996b8e4c53bcc63bd4",
+          "depthSHA": "b42776b1fe5588b262bdafd87d8cacf1b44b950c0bfe35dd1c4a1a73e7f53907",
+          "plants": {
+            "sha": "e1d062e1a5d29fbdd5c09782fe8459da927486d131a6b5ff512cfebc702f2fcc",
+            "count": 4893,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "c98dda0030e872d6c0b16dd2a3a1a1ed9653ba8dfe3f7f491891f2ed3f4e566d",
+          "environmentDigest": "15e5ae1ecc6047cecbb9bd3cc3739ff300760fe4e6d02fde6c6fb8c7e4e6efab",
+          "affordanceSHA": "70dd3d2ac302ca9ec1138aabb1cba3d4bbcc0fab4c131b56acd1c6ede926345e",
+          "coverSHA": "58ac08fbf93d456021805359229038f9e89d9630202312d699eb2a233f0be4b3",
+          "depthSHA": "8887adc6424473181f022ba78cbbda39d4042f7739f74222302a67cdb5f24cac",
+          "plants": {
+            "sha": "fea68a3aebe51dcf8c06835f25693647141edb90b6260fa22860feb03d46f243",
+            "count": 5416,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "fb740389f493ae7204dd59b2dd5bdea7f5d694282c09c01bab2e47b61f326a64",
+          "environmentDigest": "bdef41cb38553d21ce221f640e7b1699b7b723edfe2d2ecb916d5dc1e4dce029",
+          "affordanceSHA": "079480ed29c2668cb01ff4b93e8ebc94e876fd3a171cfa187f77d780b2d87522",
+          "coverSHA": "9da7a064266509954d7a2b7b10104d2c884ddd93d424d26943c0d19be2aec796",
+          "depthSHA": "57775fc29f0583b29f469f3bab3e3f686decbb516b89517bae8074c6b16c68ca",
+          "plants": {
+            "sha": "a92a3e2c53a4e5549876e66fd04c8e76df37e1ed325bc82ebbcf553a6d9e53ce",
+            "count": 6428,
+            "chunks": 169
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "authored-control",
+      "response": "habitat",
+      "climate": "matched",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-habitat",
+        "worldId": "control:supplied:basin:dt005a:bio01a:habitat:matched",
+        "region": "control:authored-basin",
+        "localRegionAlias": "region",
+        "body": null,
+        "epoch": 0,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "authored-control",
+          "revision": "supplied",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "unknown",
+          "atlasSHA": null,
+          "anchorSHA": null,
+          "featureIds": [],
+          "historyAuthority": "matched supplied heightfield control; no geological ancestry claim"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 60,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01A",
+          "parentDescriptorSHA": "797ef49b75f7c345ce1a29d70328849608e8c4e56d05ca72cf3b095a7c1e5550",
+          "response": "habitat",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "terminalMinute": 720,
+          "forcing": "two repetitions of existing 30-interval seasonal calendar; dry multiplies rain by .30 and adds .003 evaporation; declared matched model forcing, not calibrated climate"
+        }
+      },
+      "descriptorSHA": "45380d3b3d2443fd11a3f75c94c6f93a16b6e1d83b47ea11dd0c5199e7d60818",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "071115d45a55c58d25e431aea3e4e89e801ebafa68c9e76fb7f6b8f92dfef5fe",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "49e6d5051689f79b0f58fd778c92383a96733645f2a34dcd46cbcf406964243e",
+          "environmentDigest": "cf82f6c0baf96280ac40c952f1f2ebaa2fe9f83f051af88267a4370d13d4b0ba",
+          "affordanceSHA": "46d2e09994071fcb1cf1172d7ffba3a561d2cddca88cf85ed018a74ce5b57556",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "96050b6677e73ed391af5d8f8f949b64cfc71a31d1a7a7405bb0ffad25de6746",
+            "count": 4787,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 12,
+          "frameSHA": "f5a5fddf51cf2494d5933d3d534c18ee5b22b6cf8d09ac2a1463eacbd5ada41b",
+          "environmentDigest": "0e128693cf31bb4b6a2c91544da46c12076aaec93fc8c15969f19579c5d38a22",
+          "affordanceSHA": "35c20f4ed2bb17d4dfdd429c18cab728fb87f07a5e4632d54a6444c5650e3203",
+          "coverSHA": "8901b8fc46e97de8acd99b597616859f21fc549a3c3d42cbf6ec8a36dcf2634e",
+          "depthSHA": "f59d4ccff905f95f71daaf1943a2f41cb1585a742c7ae3d366232c6a7e7ea404",
+          "plants": {
+            "sha": "dc8e6f80fda55dc83ba81de5b38b2c6d1e8530c7e8125e5eb9c00928e6d1d323",
+            "count": 4725,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "13ff3269778905c3851ece01af4dac957ec3f6b0221958393b90719ea4f00193",
+          "environmentDigest": "44797ce096293024fb6913ffeb69ae2f029878085bc1740af31f451b52f86069",
+          "affordanceSHA": "f48e33aacf42b833fa59d7601fde8ab42fdaf18489c073b5418f593d98a97f50",
+          "coverSHA": "bbad8eae36fd42a4933bc655afe7efab4923888892f60300d684a9bb43f3a766",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "40eb419b1523febc9baa1476f78ca79bed2b17211da56c58a62f4502877367ac",
+            "count": 4990,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "3e1a2861441a6d72d2670f30edc0abb7cd68fefe8e54d2530fdc340ecdf8f8b4",
+          "environmentDigest": "bb0fd34bb274ad79dccbbcfca6d1d64790d2727313e0621851cb71c2adacface",
+          "affordanceSHA": "61b56628b09ee465c412be277c5006a1dfa8fbdcecd26139764a012f3aef34e1",
+          "coverSHA": "1195d771713f0183079cbcc8297d936bc2eccc0c42fc09f04c9873191e843efd",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "5c035ef6909a79aff580a85f95a794bf52405e94f9a1eb25a3019793dc9ea3a3",
+            "count": 5593,
+            "chunks": 169
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical",
+      "response": "habitat",
+      "climate": "dry",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-habitat",
+        "worldId": "living:body-one:basin:dt005a:bio01a:habitat:dry",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 60,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01A",
+          "parentDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "response": "habitat",
+          "climate": "dry",
+          "habitatPolicy": "habitat-response-v1",
+          "terminalMinute": 720,
+          "forcing": "two repetitions of existing 30-interval seasonal calendar; dry multiplies rain by .30 and adds .003 evaporation; declared matched model forcing, not calibrated climate"
+        }
+      },
+      "descriptorSHA": "038b7fea183b0df25ab615b7aaa11a464c38b2751c8ebee48bacc8df038fdf65",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "b7e45eaaf3b6661479207fcd495e08bb8c50e02660dd9924946d1b64793d7e90",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "49e6d5051689f79b0f58fd778c92383a96733645f2a34dcd46cbcf406964243e",
+          "environmentDigest": "8ba1ae9c9c11508a05095c3dd508e6e4f22a15dccf6d35bca3590f9e48848363",
+          "affordanceSHA": "8ea2e245e451b06a50763cce42fbfca75816cf46e39bb6446af43b924d846404",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "96050b6677e73ed391af5d8f8f949b64cfc71a31d1a7a7405bb0ffad25de6746",
+            "count": 4787,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 12,
+          "frameSHA": "b175da8192d9f1f5def53327e3f90ad30f2ca4d5218249002d5ecb80e1e6d8be",
+          "environmentDigest": "3a429665ef3669f2710bc33668b223a3ddd2da7e8743270f42ce8a04708d47b0",
+          "affordanceSHA": "466934a3cc2e558135456ba1da54089d2269a1585d21bcb66f96e8e1dfd5afb1",
+          "coverSHA": "928eba3d1ac5d0ce41b85509a3cb858db425cf78798d6ce01e6d9bddec421b3c",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "a83d5cb7c052b6f0b16498912248d04fd0b35956d6f00c447da94aa2a7de1b79",
+            "count": 3454,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "49e882c881815e2174889c6569b2d6213c4c84f2828479b58cd94578d4e0a286",
+          "environmentDigest": "4b9f20dc63711f216e6a979d035d2482305a1725cebeccab5a7831ead600abe7",
+          "affordanceSHA": "ace7ca31be8449419b15bbbe677e57d5bfa591f55346be4f5b6a52923afc0c18",
+          "coverSHA": "d81ed7c0fdb85778265be6115444983e58f1be611d49d95fc73a373a28c8cc56",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "6b388e973e17f8929e206e273d8348c287b3eef9bea7a5b603a373ae861ff56f",
+            "count": 2159,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "7b8a80ce3368960e8fc4a0f69a6d394b22a444ee20038dddf97be2ee61adc441",
+          "environmentDigest": "b2a6c2ebb1acebd4dfb80d17e87788609d74aca0387b3c953ff970cbad118dbb",
+          "affordanceSHA": "834e2eb3b1bf86b9ac6f3f54effcfead68025d3dbadec61f56e73e875237fd0c",
+          "coverSHA": "c5034bf74665f9d9232e0c0f968e21aa63228a66f9aedce7f9fe97246801b6f6",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "820c2e3d5b23b339c319de386e43ff788ba4ba249174a802486dae5b597f8262",
+            "count": 1029,
+            "chunks": 169
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical",
+      "response": "legacy",
+      "climate": "matched",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-habitat",
+        "worldId": "living:body-one:basin:dt005a:bio01a:legacy:matched",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 60,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01A",
+          "parentDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "response": "legacy",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "terminalMinute": 720,
+          "forcing": "two repetitions of existing 30-interval seasonal calendar; dry multiplies rain by .30 and adds .003 evaporation; declared matched model forcing, not calibrated climate"
+        }
+      },
+      "descriptorSHA": "e3216e5e29151feea4ced54d160a81c429469d6d6c4deb8822822dca131f70f4",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "a63b3e7d0af94ba3fb59581f86ad5eb99b6976124b0625bb9b652d1229c40845",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "49e6d5051689f79b0f58fd778c92383a96733645f2a34dcd46cbcf406964243e",
+          "environmentDigest": "a25f2bf128ceb001e5dc67b167e7d2397d624de3b9452a073f6b2413e09bcebe",
+          "affordanceSHA": "6159e88fa8fc924859079a7f2f30f94bd0868a6414e38aeee97c4abd177c3b75",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "96050b6677e73ed391af5d8f8f949b64cfc71a31d1a7a7405bb0ffad25de6746",
+            "count": 4787,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 12,
+          "frameSHA": "67b6bc1ff84aabc782b7e14dd68987f7b8742962addafcb4c300bf69e052cf35",
+          "environmentDigest": "38cc7ee104945a9aad9cf1d538a6a72aec3b7f9e238bdccbe4a08d763a7037e0",
+          "affordanceSHA": "ac1dccdb99ba0350da70382bd20b0bf2975934469a2c0d29f777ba5473694472",
+          "coverSHA": "4a92f1e47f8495b99cfae68c6a2ed45e3a820b87d568f0bb66e356b4cd39bc09",
+          "depthSHA": "f59d4ccff905f95f71daaf1943a2f41cb1585a742c7ae3d366232c6a7e7ea404",
+          "plants": {
+            "sha": "e9383e32286989721a97209ab779d7202d040a66b32020d32185900cd2b4f063",
+            "count": 5073,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "ded7ace17287cd1654359b8758281e0dec3309c61effb317daa622984e68a366",
+          "environmentDigest": "28acbf8a26d118aed39ed4047e357bb04de8e0daab9598e94a04fd5f422d55e8",
+          "affordanceSHA": "e405fcd6aae07f920abcf6a3e49d402fa66ddf13d27226d09e1e48d8eea70f7a",
+          "coverSHA": "12842f9ff955ff2fd493360e39bfc0e544f2812ea4804ed60e889dfc3fa6b0f3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "d5f1fcaa0e9a603437904042c806b4d7f02db5b6dd8dad4889f68bbcb38bc377",
+            "count": 5653,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "072b2ec763fbf177874dd9ea18da8d748ef470412b9c180fd7f9acf05a307405",
+          "environmentDigest": "3cabe5c91001b1c6261285034d2c003d2786f848fd384279a6dc31085440f3ee",
+          "affordanceSHA": "74bd5c9dda0a4c06b369dabdf71772dc50ebd9fced35bca167e0c7406157e38b",
+          "coverSHA": "241bc4408a3f0446f15c4f225e1d2faeda164d45df9f57b788b254bb4d02bafb",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "bd1c56eb23f3805b8d795b972d2b7fabd5eda45338e920a7c697852a03bc6752",
+            "count": 6711,
+            "chunks": 169
+          }
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical-northeast",
+      "response": "habitat",
+      "climate": "matched",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-habitat",
+        "worldId": "living:body-one:northeast:dt005b:bio01a:habitat:matched",
+        "region": "world:northeast",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-northeast",
+          "revision": "final",
+          "heightSHA": "dd517c0423a8fb35fa48f53158f26678060e300cfa4c5f26a94f86d46c0a06c5",
+          "collarSHA": "a5be0937a4cc0bc9f91868b17739123359eac4960a7e0a1ca544477a3b41aa6c",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            504
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": 13.861552,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 60,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01A",
+          "parentDescriptorSHA": "10a4344affa118e7770d1442c691a58a0e33d8a6aa2658fd32b7aa980254a800",
+          "response": "habitat",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "terminalMinute": 720,
+          "forcing": "two repetitions of existing 30-interval seasonal calendar; dry multiplies rain by .30 and adds .003 evaporation; declared matched model forcing, not calibrated climate"
+        }
+      },
+      "descriptorSHA": "dd755bab0c2d67f51d76a68c4f8f4b699566aa73eb049a1f8d1ec3876b59eb6d",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "5c42af472ea02082498e87146e65a3f603ecb8a8713079a4ff8c335e9622df11"
+      },
+      "checkpointSHA": "8c128c8033d74706a2508318667469d1fcaa0fd95335ae6f4c61974cfccd5b76",
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "27d2548613ad6ac0b7c8d579fd031fb5df1a3a3c2801032054a77ab61017985f",
+          "environmentDigest": "c39b38f109959c378efad69d332cbe1601e8742b21a6696ef8b4cf582d945f6b",
+          "affordanceSHA": "21e014b74f5f23e7d6c77c772590e378a00a38d9c8208e8b973639c87d8c0aba",
+          "coverSHA": "50d4cbcadad664e45b3b9358a9be253d6719895c188c5da14c6319de16bd4b5e",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "454e58e969bf4b6a40cdee44bcc3b4352d787b8486ec83227ce6134e14e7a0ff",
+            "count": 4787,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 12,
+          "frameSHA": "8726caf21e285356f442102861c15ac7a59bc231b83742376fbbdc600231937e",
+          "environmentDigest": "a5fc3e7616e05a3cb5e499856a28983292a846262228b9e1009c0efb07db039e",
+          "affordanceSHA": "221d8a20146675c938b4ed71fd6a3f7958b899b297dfed010b8eb9967b149fac",
+          "coverSHA": "2e6bb97ca1088c6a5436360eec33984ccd0a6dac3de58287472e0bf6db672e47",
+          "depthSHA": "5737b66dc5495db2c095f91ebe69875eae04f2fe05195b40542325ea4b35b6c1",
+          "plants": {
+            "sha": "19e201468fdcb649257f2177a87e85412dad7a05fa1ea38060716454ed20a205",
+            "count": 4936,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 30,
+          "frameSHA": "d89801dae7c75244fd2767e195f3c44ec7ad36523c2bf8900dd7cedd33cb2996",
+          "environmentDigest": "a884de55663c88adc5dcbae077b07d37b9f69eec5dcd678d9a4065b470085381",
+          "affordanceSHA": "515548a2b7ac9127731d5832d4816d052827b9e39d3752b6dfa773b98e531643",
+          "coverSHA": "33ebead1182f8f1e4c6e5f87c1c279c7b895c101c6838a5251789ac303916473",
+          "depthSHA": "cf392d649f37373b3ed7fe64ed4078a1f09de6c43190ac38c5707fd64172278b",
+          "plants": {
+            "sha": "4d85157a630c673e267c35835a3457691f6904d1dbddfd9022fc65e7480089c2",
+            "count": 5541,
+            "chunks": 169
+          }
+        },
+        {
+          "day": 60,
+          "frameSHA": "6918040310aaf5d8a342839f80c354f472a895ec6aa2079e62c7a5d1176b6094",
+          "environmentDigest": "d7d6b08d9bbd2cbc33f57500065ab7a64126ab55d47ca1977c88f7128d76d96b",
+          "affordanceSHA": "38db873aa2b4281f945940cfb78143164161fcb2c49cda15914c8040cd37d54c",
+          "coverSHA": "0651ab1a658a88ccec30178ecd9d458b36f8e5adac7567648cf436e8f8dcedb4",
+          "depthSHA": "41140f7d8acb5e467d576e698655eb4cedf87a6c200882ae00878aef8baa74ff",
+          "plants": {
+            "sha": "4ccb8e50a82c14fc18720e692b540358d9db67dbfaf122b965058a1a9977e1f1",
+            "count": 6729,
+            "chunks": 169
+          }
+        }
+      ],
+      "controls": null
+    }
+  ],
+  "browser": {
+    "initial": [
+      {
+        "mode": "historical",
+        "response": "habitat",
+        "climate": "matched",
+        "bootMs": 11427,
+        "throttle": 4
+      },
+      {
+        "mode": "historical",
+        "response": "legacy",
+        "climate": "matched",
+        "bootMs": 3268,
+        "throttle": 1
+      },
+      {
+        "mode": "historical",
+        "response": "habitat",
+        "climate": "dry",
+        "bootMs": 3326,
+        "throttle": 1
+      },
+      {
+        "mode": "historical-northeast",
+        "response": "habitat",
+        "climate": "matched",
+        "bootMs": 2796,
+        "throttle": 1
+      }
+    ],
+    "terminal": [
+      {
+        "mode": "historical",
+        "response": "habitat",
+        "climate": "matched",
+        "bootMs": 10896,
+        "throttle": 4
+      },
+      {
+        "mode": "historical",
+        "response": "habitat",
+        "climate": "dry",
+        "bootMs": 3281,
+        "throttle": 1
+      }
+    ],
+    "geometryRetained": true,
+    "exact": true
+  },
+  "qualification": "Opt-in actual native habitat-aware growth and turnover with conserved existing equivalent pools, unchanged exact source and warm state. Matched controls and drier forcing actual. Terminal actual noon after 60 native daily barriers, no physics change from initial qualification. No soil or species calibration, political population or extraction, no private compute."
+}
