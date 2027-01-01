@@ -42,11 +42,18 @@ export const SOURCE_IDENTITIES=Object.freeze({
     "nativeTriangles": 101958
   }
 });
+export const PACKET_SHA=Object.freeze({
+  "historical": "588de09cc018d2954192aa3e4bcacff778bf5ee729e92f400e039746c51e0079",
+  "historical-east": "f26d58a4abd21b24dbf0621ca1c1c570e98e2c60b9be189e5c4a12116adacceb",
+  "historical-north": "c1d0a13b32073616d444b81a2b34913e9c745fe9451fc0785fb8b8a068f29e97",
+  "historical-northeast": "ce08a9dc6ff71ba0808e03d7cba7061762c0617de2ec6fd80794e389e67d2f56",
+  "authored-control": "e8e44f1c8de4ad05d694dbaacc45e48f467d8f9f450199883f6a876529db2336"
+});
 const req=(v,m)=>{if(!v)throw Error(m)};
 export async function recoverPresentTransport(mode='historical',{occupiedPatch=false,expectedRevision='final',read=async url=>{const r=await fetch(url,{cache:'force-cache'});if(!r.ok)throw Error('geology packet HTTP '+r.status);return r.json()}}={}){
  const e=SOURCE_IDENTITIES[mode];req(e&&!occupiedPatch&&expectedRevision==='final','unqualified region, revision or occupancy');
  const envelope=await read(new URL('./present-source-dt005b-'+mode+'-v1.json',import.meta.url));
- req(envelope.schema===1&&envelope.mode===mode&&typeof envelope.sha==='string','geology packet envelope');
+ req(envelope.schema===1&&envelope.mode===mode&&envelope.sha===PACKET_SHA[mode],'geology packet envelope');
  const s=envelope.source,d=s.descriptor;req(await digest(s)===envelope.sha,'geology packet transport integrity');
  req(d.source.mode===mode&&s.descriptorSHA===e.descriptorSHA&&await digest(d)===e.descriptorSHA,'geology packet descriptor identity');
  req(await digest(s.heights)===e.heightSHA&&await digest(s.collarFrame.heights)===e.collarSHA&&await digest(s.materialView.classes)===e.materialSHA,'geology packet physical identity');
