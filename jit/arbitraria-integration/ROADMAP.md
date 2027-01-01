@@ -26,6 +26,7 @@
 | [Civilization capability advancement](CIVILIZATION-CAPABILITIES.md) · [profiles](CIVILIZATION-DEVELOPMENT-PROFILES.json) | Active: favorable finite scenarios, existing machinery adoption and new survival-to-polity capabilities. |
 | [Integrated settlement / civilization](PROGRAM.md) | IV001–06, real need→site→paid construction→occupation→production. Qualified donor machinery for CIVDEV, not restarted. |
 | [Cultivation](CULTIVATION.md) | AGR01–06 mechanically delivered; long-horizon evidence and known limitations. |
+| [Animation pipeline](ANIMATION.md) · [registry](ANIMATION-REGISTRY.json) | ANIM01–05: shared contact planner, ACT geometry, semantic actions, actual matrix traces and admission. |
 | [Temporal architecture](TEMPORAL-ARCHITECTURE.md) · [legibility](LEGIBILITY.md) | One causal local clock; actual worker/route/job/plant/geometry projection. |
 | [Visual revisit](VISUAL-REVISIT.md) | Deferred RV01–05: HDR/tone mapping, color grading, higher-poly PBR, volumetrics, Crucible shallow-water optics. |
 | [Exact donor inventory](DONORS.json) · [Chronicle](CHRONICLE.md) | Source provenance, actual development, negative results and verified releases. |
