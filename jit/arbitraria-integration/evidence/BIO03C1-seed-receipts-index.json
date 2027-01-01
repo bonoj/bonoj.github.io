@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "scopeA": "body:one:canonical-ecology:80013:bio03c1:coupled",
+  "scopeC": "body:one:canonical-ecology:80013:bio03c1:custody",
+  "columns": [
+    "day",
+    "guild",
+    "units",
+    "sourceAddress",
+    "sourceIndex",
+    "sourceOwner",
+    "sourceBeginningBank",
+    "sourceAfterTransportBank",
+    "recipientAddress",
+    "recipientIndex",
+    "recipientOwner",
+    "recipientBeginningBank",
+    "recipientAfterTransportBank",
+    "sourceMaxDepthM",
+    "recipientMaxDepthM",
+    "grade"
+  ],
+  "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage",
+  "idFormula": "scope + ':seed-edge:' + day + ':' + sourceAddress + ':' + recipientAddress + ':guild:' + guild",
+  "receiptCount": 5751,
+  "coupledAndCustodyReceiptsExactlyReconstructible": true,
+  "chunks": [
+    {
+      "path": "evidence/BIO03C1-seed-receipts-01.json",
+      "firstIndex": 0,
+      "count": 1000
+    },
+    {
+      "path": "evidence/BIO03C1-seed-receipts-02.json",
+      "firstIndex": 1000,
+      "count": 1000
+    },
+    {
+      "path": "evidence/BIO03C1-seed-receipts-03.json",
+      "firstIndex": 2000,
+      "count": 1000
+    },
+    {
+      "path": "evidence/BIO03C1-seed-receipts-04.json",
+      "firstIndex": 3000,
+      "count": 1000
+    },
+    {
+      "path": "evidence/BIO03C1-seed-receipts-05.json",
+      "firstIndex": 4000,
+      "count": 1000
+    },
+    {
+      "path": "evidence/BIO03C1-seed-receipts-06.json",
+      "firstIndex": 5000,
+      "count": 751
+    }
+  ],
+  "actualFirst": {
+    "id": "body:one:canonical-ecology:80013:bio03c1:coupled:seed-edge:4:body:one:ecology:256:628:body:one:ecology:252:628:guild:0",
+    "day": 4,
+    "guild": 0,
+    "units": 1,
+    "source": {
+      "address": "body:one:ecology:256:628",
+      "index": 55787,
+      "owner": "world:northeast",
+      "beginningBank": 8,
+      "afterTransportBank": 19
+    },
+    "recipient": {
+      "address": "body:one:ecology:252:628",
+      "index": 55786,
+      "owner": "world:north",
+      "beginningBank": 0,
+      "afterTransportBank": 1
+    },
+    "maxNativeDepthM": [
+      0.015342086018815638,
+      0.034029963229477385
+    ],
+    "grade": 0.054999999999999716,
+    "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage"
+  },
+  "actualLast": {
+    "id": "body:one:canonical-ecology:80013:bio03c1:coupled:seed-edge:120:body:one:ecology:256:268:body:one:ecology:252:268:guild:0",
+    "day": 120,
+    "guild": 0,
+    "units": 1,
+    "source": {
+      "address": "body:one:ecology:256:268",
+      "index": 33017,
+      "owner": "world:northeast",
+      "beginningBank": 3,
+      "afterTransportBank": 2
+    },
+    "recipient": {
+      "address": "body:one:ecology:252:268",
+      "index": 33016,
+      "owner": "world:north",
+      "beginningBank": 3,
+      "afterTransportBank": 3
+    },
+    "maxNativeDepthM": [
+      0.03332939556863986,
+      0.09044692608349802
+    ],
+    "grade": 0.05117349999999998,
+    "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage"
+  }
+}
