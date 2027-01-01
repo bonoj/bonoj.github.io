@@ -1,0 +1,27 @@
+name: Arbitraria BIO03A remaining regional habitat surveys
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/bio03a-survey-request.json']
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - experiment: rich-trophic
+            region: historical-east
+          - experiment: rich-trophic
+            region: historical-north
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node --max-old-space-size=6144 jit/arbitraria-integration/tests/bio03a-native.mjs ${{ matrix.experiment }} ${{ matrix.region }}
