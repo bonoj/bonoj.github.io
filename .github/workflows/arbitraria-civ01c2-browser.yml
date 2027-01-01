@@ -1,0 +1,26 @@
+name: Arbitraria CIV01C2 browser
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/civ01c2-browser-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {mode: open, experiment: carcass-funded-open, place: open}
+          - {mode: off, experiment: carcass-funded-open, place: open}
+          - {mode: open, experiment: carcass-shared-open, place: open}
+          - {mode: open, experiment: carcass-funded-open, place: sealed}
+          - {mode: open, experiment: carcass-funded-open, place: off}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock three@0.160.0 three-mesh-bvh@0.8.3 playwright@1.51.1
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/civ01c2-browser.mjs ${{ matrix.mode }} ${{ matrix.experiment }} ${{ matrix.place }}
