@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [basin]
+        case: [regional-sealed]
     steps:
       - uses: actions/checkout@v4
         with:
