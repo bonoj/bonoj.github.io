@@ -1,0 +1,19 @@
+name: Arbitraria BIO02C additional depleted decay native comparator
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/bio02c-depleted-carcass-request.json']
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node --max-old-space-size=6144 jit/arbitraria-integration/tests/bio02c-native.mjs depleted-carcass
