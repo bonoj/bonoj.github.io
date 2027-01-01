@@ -1,0 +1,3627 @@
+{
+  "id": "BIO03C1",
+  "source": "d33e2629e36590c5b9bc93698dc242e39080f199",
+  "priorMaster": "708c8bc0abab23b54f631185e52099646e8cbf3e",
+  "nativeSource": "f8b821ff1e8e71972ac7640eba470b543430e6be",
+  "nativeRun": 53133235163,
+  "browserSource": "f7760ef716e8365d1f496135884ae33d1d6634ae",
+  "browserRun": 53133712287,
+  "pairSource": "d33e2629e36590c5b9bc93698dc242e39080f199",
+  "pairRun": 53134212058,
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dc546051c5310cb0d5b740dc316c720934bce8b"
+    },
+    {
+      "path": "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78bbc0842594164b00de30dde4a872a6eb6310cc"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3d2f52abf48486e7cd190d2a5f15e6dfbd31657"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-owner-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7f913d60816b9d62122e37cca84cb46679b9067"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-worker-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "892925cad83223b40088fe6003c2844786c2b02e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-loader-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "355474378ce210bb05c051820c3b4ebcab689245"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v41-canonical-ecology.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97bbecdea2f9552cf1142d233ee695cb21c37167"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-main-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "784cd1a7acc1239e3a16171272bda760651e8145"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-ecology-entry-v1.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c8f9e6f92b1055ca063cbf126112e7e11c8b637"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-canonical-ecology.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a04d62245bceb345e4ab19fb443a21064269b3b6"
+    }
+  ],
+  "canonical": [
+    {
+      "experiment": "coupled",
+      "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
+      "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+      "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+      "states": [
+        {
+          "day": 0,
+          "at": 36000,
+          "globalSHA": "214b8029647112a85199226b105ce8e3387249afbcc5e335713b915e64166fd5",
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+          "sharedStateSHA": "09580a6ce13dbddb4009096a2109676b98c81022029340db128f7a126fc2d8f5",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+            "day": 0,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "214b8029647112a85199226b105ce8e3387249afbcc5e335713b915e64166fd5",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 424,
+                "wet": 0,
+                "steep": 82,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 0,
+              "maxDepthDisagreementM": 0,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 101,
+            "wet": 0,
+            "steep": 24,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 1,
+          "at": 108000,
+          "globalSHA": "b7800a50d5d71550552792035b0a0faf5e05ba8200f3ff822fa27d9cbb52474c",
+          "frameSHA": "6e9ccd6330349bb97b31f83b502260f213b1ca0bff8bbf4dbffaddb79eb56040",
+          "companionFrameSHA": "d52e9fec43e1859b64c4137e52c49a12522a18b740adcaf6bdb3c3316df1a742",
+          "sharedStateSHA": "c6a5d90b0f26af5f157672bf9205a4a2f6cfd63f2fb8e714620dd15d7a161bef",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+            "day": 1,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "b7800a50d5d71550552792035b0a0faf5e05ba8200f3ff822fa27d9cbb52474c",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 424,
+                "wet": 0,
+                "steep": 82,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.018427340627423912,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 101,
+            "wet": 0,
+            "steep": 24,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 15,
+          "at": 1116000,
+          "globalSHA": "f03d56bd2f03463f62c61dd6997dd15b357fec67646ceb498056a09270bea19e",
+          "frameSHA": "564a9a08bcbd5a434b7c9c14f24b51e28f8d9448ce18e01f0e9448a0dad72d8d",
+          "companionFrameSHA": "70b1a77695b3cc81b74fa39907629b1960a28661a4fafe239e3bfc8b1cba7875",
+          "sharedStateSHA": "978c3e52a3710aabee9f757b57d45b47c2fd156bcc235501583220ec8b62b960",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+            "day": 15,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "f03d56bd2f03463f62c61dd6997dd15b357fec67646ceb498056a09270bea19e",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249985000002
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.49996
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500379
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999676000003
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 609,
+            "crossSeedByGuild": [
+              52,
+              38,
+              264,
+              111,
+              144
+            ],
+            "crossReceiptCount": 269,
+            "crossByPair": {
+              "world:northeast → world:north": 454,
+              "world:east → world:northeast": 60,
+              "world:north → world:basin": 1,
+              "world:north → world:northeast": 74,
+              "world:northeast → world:east": 4,
+              "world:basin → world:east": 16
+            },
+            "lastSeedNet": [
+              -4,
+              3,
+              0,
+              1
+            ],
+            "lastRegionResiduals": [
+              2.2838357834197996e-12,
+              1.0156072675421767e-12,
+              0,
+              3.3853575591797833e-13
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 61,
+                "wet": 414,
+                "steep": 31,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 491,
+              "maxDepthDisagreementM": 0.4408509714497304,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 18,
+            "wet": 99,
+            "steep": 8,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 30,
+          "at": 2196000,
+          "globalSHA": "5f744bbaee6bfc9304be437ef8c5e7630daa256dbc29702d6944bc4bfde4c1e2",
+          "frameSHA": "25819fa44efeb54301d0280c76843c44ed383b676f5f37d6a6ffb7464365726a",
+          "companionFrameSHA": "031882b94559215de6ce43f681d3e74067a48311c81b7bec9f7c4ff407b4f59b",
+          "sharedStateSHA": "0bc18dda58d8e5efb7e87a86fb900657976f89f170e15cf1da871ebe8966151a",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+            "day": 30,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "5f744bbaee6bfc9304be437ef8c5e7630daa256dbc29702d6944bc4bfde4c1e2",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249797
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.499291000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501544000002
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999368
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 7093,
+            "crossSeedByGuild": [
+              429,
+              572,
+              2569,
+              690,
+              2833
+            ],
+            "crossReceiptCount": 3252,
+            "crossByPair": {
+              "world:northeast → world:north": 3139,
+              "world:east → world:northeast": 1375,
+              "world:north → world:basin": 14,
+              "world:north → world:northeast": 1607,
+              "world:northeast → world:east": 475,
+              "world:basin → world:east": 324,
+              "world:east → world:basin": 133,
+              "world:basin → world:north": 26
+            },
+            "lastSeedNet": [
+              -13,
+              -30,
+              45,
+              -2
+            ],
+            "lastRegionResiduals": [
+              -7.629860200537636e-13,
+              7.578637458533714e-13,
+              6.821937830717335e-13,
+              -6.770715118359567e-13
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 145,
+                "wet": 308,
+                "steep": 53,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.6062585193500346,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 24,
+            "wet": 82,
+            "steep": 19,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 31,
+          "at": 2268000,
+          "globalSHA": "5dc96c0bd4c8076359e4f74afb9b109fded1fc4b031abeb689e318a1cedfd7fd",
+          "frameSHA": "51bf63c84d9dda0bf62140e19964e027109fdeb96e8bdee6171d23d9d5c2f17e",
+          "companionFrameSHA": "4e7ca451785b4cd07e7bb82d07d32cb8efadef9da72d6fb42a5e33511265e21a",
+          "sharedStateSHA": "020f96505b346fa3fbad349e581469ac109241264dfd99dca328acdfb9bb31e0",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+            "day": 31,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "5dc96c0bd4c8076359e4f74afb9b109fded1fc4b031abeb689e318a1cedfd7fd",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249780000002
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.499268000003
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501589000003
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999363000003
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 7453,
+            "crossSeedByGuild": [
+              446,
+              604,
+              2680,
+              730,
+              2993
+            ],
+            "crossReceiptCount": 3435,
+            "crossByPair": {
+              "world:northeast → world:north": 3260,
+              "world:east → world:northeast": 1447,
+              "world:north → world:basin": 17,
+              "world:north → world:northeast": 1682,
+              "world:northeast → world:east": 506,
+              "world:basin → world:east": 361,
+              "world:east → world:basin": 152,
+              "world:basin → world:north": 28
+            },
+            "lastSeedNet": [
+              -17,
+              -23,
+              45,
+              -5
+            ],
+            "lastRegionResiduals": [
+              1.520849764213069e-12,
+              -5.103647708712845e-13,
+              6.821937830717335e-13,
+              1.945300028137096e-12
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 124,
+                "wet": 365,
+                "steep": 17,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.6214259209569565,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 19,
+            "wet": 99,
+            "steep": 7,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 60,
+          "at": 4356000,
+          "globalSHA": "ed9562fa669516706821f6023be201d07a14cfba3591ed369477bce12dda5db8",
+          "frameSHA": "a39960e2fe3a04dacdb43fff581325e5e2c4b03ade8fd44b63ecdcf7081e5e21",
+          "companionFrameSHA": "403b798e3199d3f7d60c8b22df07d9087b28eb5c306dae43df1243e9f5ee161a",
+          "sharedStateSHA": "c97ec9261523597fc52c10e0417d01c1b22227385f8099b5bd03eeab0be29c2e",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+            "day": 60,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "ed9562fa669516706821f6023be201d07a14cfba3591ed369477bce12dda5db8",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249722000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.499113
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501566000003
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999599000002
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 8437,
+            "crossSeedByGuild": [
+              471,
+              662,
+              3013,
+              829,
+              3462
+            ],
+            "crossReceiptCount": 4271,
+            "crossByPair": {
+              "world:northeast → world:north": 3352,
+              "world:east → world:northeast": 1817,
+              "world:north → world:basin": 50,
+              "world:north → world:northeast": 1820,
+              "world:northeast → world:east": 686,
+              "world:basin → world:east": 436,
+              "world:east → world:basin": 192,
+              "world:basin → world:north": 84
+            },
+            "lastSeedNet": [
+              -1,
+              -5,
+              1,
+              5
+            ],
+            "lastRegionResiduals": [
+              -3.3853575591797833e-13,
+              -1.692678778954617e-12,
+              3.3853575591797833e-13,
+              -1.945300028137096e-12
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 23,
+                "wet": 453,
+                "steep": 30,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.1358214963340458,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 12,
+            "wet": 105,
+            "steep": 8,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 90,
+          "at": 6516000,
+          "globalSHA": "f617630baf513ccfd33ddad52211b427a4ea5f8426be8ea5ec92768bef29fdd2",
+          "frameSHA": "e10de48abe6a8a97e41e7764de2e95166ef5b7e03694aae29ff0f14183e36696",
+          "companionFrameSHA": "eb64787c5e234955d00996b3ce0648243d86b90f90a7fc89c5b248d27434aabe",
+          "sharedStateSHA": "4da0aaf29231dbf6fe1be4154614facf7650e52fdd8fc4edf8bcdda40d2d420b",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+            "day": 90,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "f617630baf513ccfd33ddad52211b427a4ea5f8426be8ea5ec92768bef29fdd2",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249723000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.498987000003
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501508000005
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999782000006
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 9171,
+            "crossSeedByGuild": [
+              503,
+              715,
+              3260,
+              926,
+              3767
+            ],
+            "crossReceiptCount": 4986,
+            "crossByPair": {
+              "world:northeast → world:north": 3414,
+              "world:east → world:northeast": 2152,
+              "world:north → world:basin": 55,
+              "world:north → world:northeast": 1939,
+              "world:northeast → world:east": 895,
+              "world:basin → world:east": 436,
+              "world:east → world:basin": 192,
+              "world:basin → world:north": 88
+            },
+            "lastSeedNet": [
+              0,
+              -6,
+              1,
+              5
+            ],
+            "lastRegionResiduals": [
+              0,
+              -2.0312145350843535e-12,
+              3.3853575591797833e-13,
+              1.692678778954617e-12
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 20,
+                "wet": 457,
+                "steep": 29,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.5410468679007454,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 10,
+            "wet": 108,
+            "steep": 7,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 120,
+          "at": 8676000,
+          "globalSHA": "97fd374b45a73da089d94e6e95bf7e9b820562f9241c486b244fc86f4a1b8e4b",
+          "frameSHA": "1ee6e4f20986e7b0e2c7cc1fb7f2357e640076270fbe1151ef3e81dd3118d9c4",
+          "companionFrameSHA": "615dab0808d2f7083929bda36e79ed6d84323e575c82596df2911c42a2fbd496",
+          "sharedStateSHA": "b54c52ead980ddb96016541d2c4e51b64a9db5a924076a9f560080e909aea4a6",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+            "day": 120,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "97fd374b45a73da089d94e6e95bf7e9b820562f9241c486b244fc86f4a1b8e4b",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249723000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.498894000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501448000006
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999935000007
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 9946,
+            "crossSeedByGuild": [
+              544,
+              781,
+              3493,
+              1027,
+              4101
+            ],
+            "crossReceiptCount": 5751,
+            "crossByPair": {
+              "world:northeast → world:north": 3484,
+              "world:east → world:northeast": 2486,
+              "world:north → world:basin": 55,
+              "world:north → world:northeast": 2069,
+              "world:northeast → world:east": 1136,
+              "world:basin → world:east": 436,
+              "world:east → world:basin": 192,
+              "world:basin → world:north": 88
+            },
+            "lastSeedNet": [
+              0,
+              0,
+              -4,
+              4
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              2.2838357834197996e-12,
+              1.3541430236719133e-12
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 20,
+                "wet": 459,
+                "steep": 27,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.8612763042556342,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 9,
+            "wet": 111,
+            "steep": 5,
+            "junction": 2,
+            "unknown": 0
+          }
+        }
+      ],
+      "replay": {
+        "checkpointSHA": "915d0d0501e8b1a80b5d42802a1b84d2db1f6bb01daa625ac3d2066aab990b14",
+        "terminalExact": true
+      },
+      "controls": [
+        {
+          "day": 1,
+          "actualMoves": 94408,
+          "actualCross": null,
+          "rejections": {
+            "duplicateSeedEdge": 1,
+            "wrongSeedScope": 1,
+            "staleSeedBank": 1
+          },
+          "before": {
+            "global": 80011.25,
+            "regions": [
+              20161.25,
+              20002.5,
+              20002.5,
+              19845
+            ],
+            "heldUnits": 0,
+            "globalResidual": 0
+          },
+          "after": {
+            "global": 80011.25,
+            "regions": [
+              20161.25,
+              20002.5,
+              20002.5,
+              19845
+            ],
+            "heldUnits": 0,
+            "globalResidual": 0
+          }
+        },
+        {
+          "day": 15,
+          "actualMoves": 393925,
+          "actualCross": [
+            8222,
+            8223,
+            2,
+            1
+          ],
+          "rejections": {
+            "duplicateSeedEdge": 1,
+            "wrongSeedScope": 1,
+            "staleSeedBank": 1,
+            "wetCrossEdge": 1
+          },
+          "before": {
+            "global": 80011.25,
+            "regions": [
+              20161.249985000002,
+              20002.49996,
+              20002.500379,
+              19844.999676000003
+            ],
+            "heldUnits": 0,
+            "globalResidual": 0
+          },
+          "after": {
+            "global": 80011.25,
+            "regions": [
+              20161.249985000002,
+              20002.49996,
+              20002.500379,
+              19844.999676000003
+            ],
+            "heldUnits": 0,
+            "globalResidual": 0
+          }
+        }
+      ],
+      "receiptCount": 5751,
+      "firstReceipt": {
+        "id": "body:one:canonical-ecology:80013:bio03c1:coupled:seed-edge:4:body:one:ecology:256:628:body:one:ecology:252:628:guild:0",
+        "day": 4,
+        "guild": 0,
+        "units": 1,
+        "source": {
+          "address": "body:one:ecology:256:628",
+          "index": 55787,
+          "owner": "world:northeast",
+          "beginningBank": 8,
+          "afterTransportBank": 19
+        },
+        "recipient": {
+          "address": "body:one:ecology:252:628",
+          "index": 55786,
+          "owner": "world:north",
+          "beginningBank": 0,
+          "afterTransportBank": 1
+        },
+        "maxNativeDepthM": [
+          0.015342086018815638,
+          0.034029963229477385
+        ],
+        "grade": 0.054999999999999716,
+        "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage"
+      },
+      "lastReceipt": {
+        "id": "body:one:canonical-ecology:80013:bio03c1:coupled:seed-edge:120:body:one:ecology:256:268:body:one:ecology:252:268:guild:0",
+        "day": 120,
+        "guild": 0,
+        "units": 1,
+        "source": {
+          "address": "body:one:ecology:256:268",
+          "index": 33017,
+          "owner": "world:northeast",
+          "beginningBank": 3,
+          "afterTransportBank": 2
+        },
+        "recipient": {
+          "address": "body:one:ecology:252:268",
+          "index": 33016,
+          "owner": "world:north",
+          "beginningBank": 3,
+          "afterTransportBank": 3
+        },
+        "maxNativeDepthM": [
+          0.03332939556863986,
+          0.09044692608349802
+        ],
+        "grade": 0.05117349999999998,
+        "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage"
+      },
+      "actualControl": null,
+      "heldLots": {
+        "schema": 2,
+        "policy": "ecology-consumer-custody-v3",
+        "scope": "body:one:canonical-ecology:80013:bio03c1:coupled",
+        "accounts": [],
+        "lots": [],
+        "issuedUnits": 0,
+        "heldUnits": 0,
+        "returnedUnits": 0,
+        "transferredUnits": 0,
+        "receipts": [],
+        "qualification": "scoped ecological lot shares, bounded mobile cohort bundles and fixed finite carcass accounts; no physical mass or calories"
+      }
+    },
+    {
+      "experiment": "sealed",
+      "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
+      "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+      "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+      "states": [
+        {
+          "day": 0,
+          "at": 36000,
+          "globalSHA": "e31cc25a678bb164a912c12856b989b566d523f4bcc1c88541e75b24c0a67350",
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+          "sharedStateSHA": "09580a6ce13dbddb4009096a2109676b98c81022029340db128f7a126fc2d8f5",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+            "day": 0,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "e31cc25a678bb164a912c12856b989b566d523f4bcc1c88541e75b24c0a67350",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 0,
+                "wet": 0,
+                "steep": 0,
+                "control-closed": 506
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 0,
+              "maxDepthDisagreementM": 0,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 101,
+            "wet": 0,
+            "steep": 24,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 1,
+          "at": 108000,
+          "globalSHA": "044154349d0f4afa68fd474b05c13a2e94c8f68bde81493754c0cd91a4ed1fd1",
+          "frameSHA": "6e9ccd6330349bb97b31f83b502260f213b1ca0bff8bbf4dbffaddb79eb56040",
+          "companionFrameSHA": "d52e9fec43e1859b64c4137e52c49a12522a18b740adcaf6bdb3c3316df1a742",
+          "sharedStateSHA": "c6a5d90b0f26af5f157672bf9205a4a2f6cfd63f2fb8e714620dd15d7a161bef",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+            "day": 1,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "044154349d0f4afa68fd474b05c13a2e94c8f68bde81493754c0cd91a4ed1fd1",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 0,
+                "wet": 0,
+                "steep": 0,
+                "control-closed": 506
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.018427340627423912,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 101,
+            "wet": 0,
+            "steep": 24,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 15,
+          "at": 1116000,
+          "globalSHA": "a34e9bad2f3ca8b8b6e2e0fa1ff890cb1c299a135ded72adee04439acb998a25",
+          "frameSHA": "cf230fb6f2f7f4377b181088cc261e814a9732202f6bbedee340d78270270232",
+          "companionFrameSHA": "8d5fcf6f7d668f67cbae46066891c2a3802424062468b73dc48bbe1d7cbe4677",
+          "sharedStateSHA": "978c3e52a3710aabee9f757b57d45b47c2fd156bcc235501583220ec8b62b960",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+            "day": 15,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "a34e9bad2f3ca8b8b6e2e0fa1ff890cb1c299a135ded72adee04439acb998a25",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 0,
+                "wet": 0,
+                "steep": 0,
+                "control-closed": 506
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 491,
+              "maxDepthDisagreementM": 0.4408509714497304,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 18,
+            "wet": 99,
+            "steep": 8,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 30,
+          "at": 2196000,
+          "globalSHA": "6557c0e2da1df750a61d641cea57799875581321bac60ed94557bbaf51c73987",
+          "frameSHA": "e8a17f185327f44c3d363a83f42d12d58beb2903cbf884d81655c25305ad2335",
+          "companionFrameSHA": "1b9c0dd4a27b5c134b2dc64097c5d4f2ae8468a22418de6aca56e18e498f246d",
+          "sharedStateSHA": "7b903cbbaeb0110cdba424d81ee34faa9d7b2a2b385cd09c94278d6e9e314494",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+            "day": 30,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "6557c0e2da1df750a61d641cea57799875581321bac60ed94557bbaf51c73987",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845.000000000004
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              3.637978807091713e-12,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 0,
+                "wet": 0,
+                "steep": 0,
+                "control-closed": 506
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.6062585193500346,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 24,
+            "wet": 82,
+            "steep": 19,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 31,
+          "at": 2268000,
+          "globalSHA": "c1b77c0b556c9c96ecbe311a96f536e2476af6f879a58490ac9e9b2fad5ca512",
+          "frameSHA": "9e8f188990fecbd1e362dbc5304995f3baf0004cd0b8ea414591d8b75e5e2888",
+          "companionFrameSHA": "f9b1706f004f2400c8905f9dd117fed8f7f70f60beea4a30c5eb4c824a7d265f",
+          "sharedStateSHA": "bc23aed9c9e8d9231869c951974984998610071f0944de2ff022623ffa9d3f65",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+            "day": 31,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "c1b77c0b556c9c96ecbe311a96f536e2476af6f879a58490ac9e9b2fad5ca512",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845.000000000004
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 0,
+                "wet": 0,
+                "steep": 0,
+                "control-closed": 506
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.6214259209569565,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 19,
+            "wet": 99,
+            "steep": 7,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 60,
+          "at": 4356000,
+          "globalSHA": "35237dc6b3985fe6e8c4bdf1c0dfd99adf2f425e6c8d624911883617e04235a9",
+          "frameSHA": "ed32833de91b034b0002f47b070c53f8251d188c16011cadb8b48a1af0bdff76",
+          "companionFrameSHA": "943b46a3349a4db2fc6bf9be8fc5cefb341691e55c7a618a5e3947ae9113c885",
+          "sharedStateSHA": "4cac6a9ea5ada02b44740f338c88ae42791a52b703ffcc15c5bdfe75dc218959",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+            "day": 60,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "35237dc6b3985fe6e8c4bdf1c0dfd99adf2f425e6c8d624911883617e04235a9",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.250000000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845.000000000004
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 0,
+                "wet": 0,
+                "steep": 0,
+                "control-closed": 506
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.1358214963340458,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 12,
+            "wet": 105,
+            "steep": 8,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 90,
+          "at": 6516000,
+          "globalSHA": "71ab4ff8f051d83a32b0ac1a8d43fdba85cdb2584dcc83771a1f4399b84b6c19",
+          "frameSHA": "7240eecf999ce22344e549840cc734b74df0b97aa0724808270f8a91ce283f29",
+          "companionFrameSHA": "6d0f4e58d9fb3921c9b1c4b454631b1ee0bcb4389c4cb54e412832c0b1d8e982",
+          "sharedStateSHA": "e33bedce0234e9f27f6062b28e385e15c6b3f30748e6e7bfe1ffec01b943217e",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+            "day": 90,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "71ab4ff8f051d83a32b0ac1a8d43fdba85cdb2584dcc83771a1f4399b84b6c19",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.250000000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845.000000000004
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 0,
+                "wet": 0,
+                "steep": 0,
+                "control-closed": 506
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.5410468679007454,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 10,
+            "wet": 108,
+            "steep": 7,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 120,
+          "at": 8676000,
+          "globalSHA": "58eb22544403a3277f5d55b55112a7bdafbe2abac3202b43675cc0cc59ef68f0",
+          "frameSHA": "095ab148b219028c72ef2df27ed2afd3646a63c3824f4450210c2a8e7eb30dfa",
+          "companionFrameSHA": "3f89a1838f37571a593ecff41c194124e3ef72c19a67914c75a1ee7c49545e28",
+          "sharedStateSHA": "e58516e860d57a519b7dc8dc884eb65393c1a11d94033977fd836fa2007104ec",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+            "day": 120,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "58eb22544403a3277f5d55b55112a7bdafbe2abac3202b43675cc0cc59ef68f0",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.250000000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500000000007
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845.000000000007
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              3.637978807091713e-12,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 0,
+                "wet": 0,
+                "steep": 0,
+                "control-closed": 506
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.8612763042556342,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 9,
+            "wet": 111,
+            "steep": 5,
+            "junction": 2,
+            "unknown": 0
+          }
+        }
+      ],
+      "replay": null,
+      "controls": [],
+      "receiptCount": 0,
+      "firstReceipt": null,
+      "lastReceipt": null,
+      "actualControl": null,
+      "heldLots": {
+        "schema": 2,
+        "policy": "ecology-consumer-custody-v3",
+        "scope": "body:one:canonical-ecology:80013:bio03c1:sealed",
+        "accounts": [],
+        "lots": [],
+        "issuedUnits": 0,
+        "heldUnits": 0,
+        "returnedUnits": 0,
+        "transferredUnits": 0,
+        "receipts": [],
+        "qualification": "scoped ecological lot shares, bounded mobile cohort bundles and fixed finite carcass accounts; no physical mass or calories"
+      }
+    },
+    {
+      "experiment": "custody",
+      "geometrySHA": "8b204cad7e22d512a03b7d784e70318f419757667b859151f9315cb80fdf6d15",
+      "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+      "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+      "states": [
+        {
+          "day": 0,
+          "at": 36000,
+          "globalSHA": "0fd69b0ba37cf9e998779f5750f71498b7906734221a3068cf0a66b8aa0b1f0a",
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+          "sharedStateSHA": "09580a6ce13dbddb4009096a2109676b98c81022029340db128f7a126fc2d8f5",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 0,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "0fd69b0ba37cf9e998779f5750f71498b7906734221a3068cf0a66b8aa0b1f0a",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 424,
+                "wet": 0,
+                "steep": 82,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 0,
+              "maxDepthDisagreementM": 0,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 101,
+            "wet": 0,
+            "steep": 24,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 1,
+          "at": 108000,
+          "globalSHA": "a7f5a7a46dfcd7b47bef9c6a6d65507dc81abafd6de68d0b48524864b9f246b7",
+          "frameSHA": "6e9ccd6330349bb97b31f83b502260f213b1ca0bff8bbf4dbffaddb79eb56040",
+          "companionFrameSHA": "d52e9fec43e1859b64c4137e52c49a12522a18b740adcaf6bdb3c3316df1a742",
+          "sharedStateSHA": "c6a5d90b0f26af5f157672bf9205a4a2f6cfd63f2fb8e714620dd15d7a161bef",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 1,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "a7f5a7a46dfcd7b47bef9c6a6d65507dc81abafd6de68d0b48524864b9f246b7",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.25
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.5
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19845
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 0,
+            "crossSeedByGuild": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "crossReceiptCount": 0,
+            "crossByPair": {},
+            "lastSeedNet": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 424,
+                "wet": 0,
+                "steep": 82,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.018427340627423912,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 101,
+            "wet": 0,
+            "steep": 24,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 15,
+          "at": 1116000,
+          "globalSHA": "38c48c2dc34b27d82015834cdae4b4566ce801dfb45a2e5637e3b14b03a6a5e6",
+          "frameSHA": "564a9a08bcbd5a434b7c9c14f24b51e28f8d9448ce18e01f0e9448a0dad72d8d",
+          "companionFrameSHA": "70b1a77695b3cc81b74fa39907629b1960a28661a4fafe239e3bfc8b1cba7875",
+          "sharedStateSHA": "978c3e52a3710aabee9f757b57d45b47c2fd156bcc235501583220ec8b62b960",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 15,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "38c48c2dc34b27d82015834cdae4b4566ce801dfb45a2e5637e3b14b03a6a5e6",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25,
+            "globalResidual": 0,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249985000002
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.49996
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.500379
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999676000003
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 609,
+            "crossSeedByGuild": [
+              52,
+              38,
+              264,
+              111,
+              144
+            ],
+            "crossReceiptCount": 269,
+            "crossByPair": {
+              "world:northeast → world:north": 454,
+              "world:east → world:northeast": 60,
+              "world:north → world:basin": 1,
+              "world:north → world:northeast": 74,
+              "world:northeast → world:east": 4,
+              "world:basin → world:east": 16
+            },
+            "lastSeedNet": [
+              -4,
+              3,
+              0,
+              1
+            ],
+            "lastRegionResiduals": [
+              2.2838357834197996e-12,
+              1.0156072675421767e-12,
+              0,
+              3.3853575591797833e-13
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 61,
+                "wet": 414,
+                "steep": 31,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 491,
+              "maxDepthDisagreementM": 0.4408509714497304,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 0,
+            "issuedUnits": 0,
+            "returnedUnits": 0,
+            "control": null,
+            "rejections": {},
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 18,
+            "wet": 99,
+            "steep": 8,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 30,
+          "at": 2196000,
+          "globalSHA": "58b62088d812413132a94a67af29b1748066f429f79317d943270a7a0fe4ebfd",
+          "frameSHA": "58c3d89952f7aa0f29541f312390bfc09cd5fde03bacaec0c51dfe64082110ca",
+          "companionFrameSHA": "031882b94559215de6ce43f681d3e74067a48311c81b7bec9f7c4ff407b4f59b",
+          "sharedStateSHA": "0bc18dda58d8e5efb7e87a86fb900657976f89f170e15cf1da871ebe8966151a",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 30,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "58b62088d812413132a94a67af29b1748066f429f79317d943270a7a0fe4ebfd",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249797
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.499291000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501544000002
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999368
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 7093,
+            "crossSeedByGuild": [
+              429,
+              572,
+              2569,
+              690,
+              2833
+            ],
+            "crossReceiptCount": 3252,
+            "crossByPair": {
+              "world:northeast → world:north": 3139,
+              "world:east → world:northeast": 1375,
+              "world:north → world:basin": 14,
+              "world:north → world:northeast": 1607,
+              "world:northeast → world:east": 475,
+              "world:basin → world:east": 324,
+              "world:east → world:basin": 133,
+              "world:basin → world:north": 26
+            },
+            "lastSeedNet": [
+              -13,
+              -30,
+              45,
+              -2
+            ],
+            "lastRegionResiduals": [
+              -7.629860200537636e-13,
+              7.578637458533714e-13,
+              6.821937830717335e-13,
+              -6.770715118359567e-13
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 145,
+                "wet": 308,
+                "steep": 53,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.6062585193500346,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 563,
+            "issuedUnits": 563,
+            "returnedUnits": 0,
+            "control": {
+              "day": 30,
+              "cell": 30982,
+              "address": "body:one:ecology:212:236",
+              "owner": "world:basin",
+              "shared": false,
+              "aliases": [
+                {
+                  "region": "world:basin",
+                  "mode": "historical",
+                  "tile": 0,
+                  "local": 15610
+                }
+              ],
+              "workface": 30729,
+              "kind": "browse",
+              "quantity": 563,
+              "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+              "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+              "before": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 0,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "after": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 563,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "ghost": {
+                "address": "body:one:ecology:252:-252",
+                "owner": "world:basin",
+                "deniedAlias": "world:east"
+              },
+              "return": null
+            },
+            "rejections": {
+              "ghostMutation": 1,
+              "wrongScope": 1,
+              "overdraw": 1,
+              "crossOwnerPath": 1,
+              "duplicateLot": 1,
+              "staleLot": 1
+            },
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 24,
+            "wet": 82,
+            "steep": 19,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 31,
+          "at": 2268000,
+          "globalSHA": "2d97b132dbbaf62b0074bd1c684dccff140f73e444c79f2e0df421c87c143bf8",
+          "frameSHA": "d66e088ab992230859a96350bc54bfbe9056133c87c06255cdaa05a8d4d62634",
+          "companionFrameSHA": "4e7ca451785b4cd07e7bb82d07d32cb8efadef9da72d6fb42a5e33511265e21a",
+          "sharedStateSHA": "020f96505b346fa3fbad349e581469ac109241264dfd99dca328acdfb9bb31e0",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 31,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "2d97b132dbbaf62b0074bd1c684dccff140f73e444c79f2e0df421c87c143bf8",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249780000002
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.499268000003
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501589000003
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999363000003
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 7453,
+            "crossSeedByGuild": [
+              446,
+              604,
+              2680,
+              730,
+              2993
+            ],
+            "crossReceiptCount": 3435,
+            "crossByPair": {
+              "world:northeast → world:north": 3260,
+              "world:east → world:northeast": 1447,
+              "world:north → world:basin": 17,
+              "world:north → world:northeast": 1682,
+              "world:northeast → world:east": 506,
+              "world:basin → world:east": 361,
+              "world:east → world:basin": 152,
+              "world:basin → world:north": 28
+            },
+            "lastSeedNet": [
+              -17,
+              -23,
+              45,
+              -5
+            ],
+            "lastRegionResiduals": [
+              1.520849764213069e-12,
+              -5.103647708712845e-13,
+              6.821937830717335e-13,
+              1.945300028137096e-12
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 124,
+                "wet": 365,
+                "steep": 17,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 0.6214259209569565,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 282,
+            "issuedUnits": 563,
+            "returnedUnits": 281,
+            "control": {
+              "day": 30,
+              "cell": 30982,
+              "address": "body:one:ecology:212:236",
+              "owner": "world:basin",
+              "shared": false,
+              "aliases": [
+                {
+                  "region": "world:basin",
+                  "mode": "historical",
+                  "tile": 0,
+                  "local": 15610
+                }
+              ],
+              "workface": 30729,
+              "kind": "browse",
+              "quantity": 563,
+              "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+              "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+              "before": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 0,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "after": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 563,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "ghost": {
+                "address": "body:one:ecology:252:-252",
+                "owner": "world:basin",
+                "deniedAlias": "world:east"
+              },
+              "return": {
+                "day": 31,
+                "quantity": 281,
+                "detritusBefore": 0.12178981714409637,
+                "detritusAfter": 0.12207081714409637,
+                "held": 282,
+                "receipt": "body:one:canonical-ecology:80013:bio03c1:custody:return:31:30982:33"
+              }
+            },
+            "rejections": {
+              "ghostMutation": 1,
+              "wrongScope": 1,
+              "overdraw": 1,
+              "crossOwnerPath": 1,
+              "duplicateLot": 1,
+              "staleLot": 1,
+              "duplicateReturn": 1
+            },
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 19,
+            "wet": 99,
+            "steep": 7,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 60,
+          "at": 4356000,
+          "globalSHA": "4f6aebda6badcbf522cadeb63b64f41f86ee1d28f7d0413c520bfa7bd9a9dcf8",
+          "frameSHA": "9436b4d9bcfe5a29e2ec04f32f70b74e58364c578f055b69fe26c048c43c3d0d",
+          "companionFrameSHA": "403b798e3199d3f7d60c8b22df07d9087b28eb5c306dae43df1243e9f5ee161a",
+          "sharedStateSHA": "c97ec9261523597fc52c10e0417d01c1b22227385f8099b5bd03eeab0be29c2e",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 60,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "4f6aebda6badcbf522cadeb63b64f41f86ee1d28f7d0413c520bfa7bd9a9dcf8",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249722000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.499113
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501566000003
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999599000002
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 8437,
+            "crossSeedByGuild": [
+              471,
+              662,
+              3013,
+              829,
+              3462
+            ],
+            "crossReceiptCount": 4271,
+            "crossByPair": {
+              "world:northeast → world:north": 3352,
+              "world:east → world:northeast": 1817,
+              "world:north → world:basin": 50,
+              "world:north → world:northeast": 1820,
+              "world:northeast → world:east": 686,
+              "world:basin → world:east": 436,
+              "world:east → world:basin": 192,
+              "world:basin → world:north": 84
+            },
+            "lastSeedNet": [
+              -1,
+              -5,
+              1,
+              5
+            ],
+            "lastRegionResiduals": [
+              -3.3853575591797833e-13,
+              -1.692678778954617e-12,
+              3.3853575591797833e-13,
+              -1.945300028137096e-12
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 23,
+                "wet": 453,
+                "steep": 30,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.1358214963340458,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 282,
+            "issuedUnits": 563,
+            "returnedUnits": 281,
+            "control": {
+              "day": 30,
+              "cell": 30982,
+              "address": "body:one:ecology:212:236",
+              "owner": "world:basin",
+              "shared": false,
+              "aliases": [
+                {
+                  "region": "world:basin",
+                  "mode": "historical",
+                  "tile": 0,
+                  "local": 15610
+                }
+              ],
+              "workface": 30729,
+              "kind": "browse",
+              "quantity": 563,
+              "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+              "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+              "before": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 0,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "after": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 563,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "ghost": {
+                "address": "body:one:ecology:252:-252",
+                "owner": "world:basin",
+                "deniedAlias": "world:east"
+              },
+              "return": {
+                "day": 31,
+                "quantity": 281,
+                "detritusBefore": 0.12178981714409637,
+                "detritusAfter": 0.12207081714409637,
+                "held": 282,
+                "receipt": "body:one:canonical-ecology:80013:bio03c1:custody:return:31:30982:33"
+              }
+            },
+            "rejections": {
+              "ghostMutation": 1,
+              "wrongScope": 1,
+              "overdraw": 1,
+              "crossOwnerPath": 1,
+              "duplicateLot": 1,
+              "staleLot": 1,
+              "duplicateReturn": 1
+            },
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 12,
+            "wet": 105,
+            "steep": 8,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 90,
+          "at": 6516000,
+          "globalSHA": "bd8d160ada6f4ac643fd2ed406bb8c991f8827829b50b430e0c7eddcbcf0f539",
+          "frameSHA": "b8ec43ff4f37fe32a6fb08c2fb46dfce0841cea4835f8da91fd4973aa58a1dc4",
+          "companionFrameSHA": "eb64787c5e234955d00996b3ce0648243d86b90f90a7fc89c5b248d27434aabe",
+          "sharedStateSHA": "4da0aaf29231dbf6fe1be4154614facf7650e52fdd8fc4edf8bcdda40d2d420b",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 90,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "bd8d160ada6f4ac643fd2ed406bb8c991f8827829b50b430e0c7eddcbcf0f539",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249723000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.498987000003
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501508000005
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999782000006
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 9171,
+            "crossSeedByGuild": [
+              503,
+              715,
+              3260,
+              926,
+              3767
+            ],
+            "crossReceiptCount": 4986,
+            "crossByPair": {
+              "world:northeast → world:north": 3414,
+              "world:east → world:northeast": 2152,
+              "world:north → world:basin": 55,
+              "world:north → world:northeast": 1939,
+              "world:northeast → world:east": 895,
+              "world:basin → world:east": 436,
+              "world:east → world:basin": 192,
+              "world:basin → world:north": 88
+            },
+            "lastSeedNet": [
+              0,
+              -6,
+              1,
+              5
+            ],
+            "lastRegionResiduals": [
+              0,
+              -2.0312145350843535e-12,
+              3.3853575591797833e-13,
+              1.692678778954617e-12
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 20,
+                "wet": 457,
+                "steep": 29,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.5410468679007454,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 282,
+            "issuedUnits": 563,
+            "returnedUnits": 281,
+            "control": {
+              "day": 30,
+              "cell": 30982,
+              "address": "body:one:ecology:212:236",
+              "owner": "world:basin",
+              "shared": false,
+              "aliases": [
+                {
+                  "region": "world:basin",
+                  "mode": "historical",
+                  "tile": 0,
+                  "local": 15610
+                }
+              ],
+              "workface": 30729,
+              "kind": "browse",
+              "quantity": 563,
+              "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+              "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+              "before": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 0,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "after": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 563,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "ghost": {
+                "address": "body:one:ecology:252:-252",
+                "owner": "world:basin",
+                "deniedAlias": "world:east"
+              },
+              "return": {
+                "day": 31,
+                "quantity": 281,
+                "detritusBefore": 0.12178981714409637,
+                "detritusAfter": 0.12207081714409637,
+                "held": 282,
+                "receipt": "body:one:canonical-ecology:80013:bio03c1:custody:return:31:30982:33"
+              }
+            },
+            "rejections": {
+              "ghostMutation": 1,
+              "wrongScope": 1,
+              "overdraw": 1,
+              "crossOwnerPath": 1,
+              "duplicateLot": 1,
+              "staleLot": 1,
+              "duplicateReturn": 1
+            },
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 10,
+            "wet": 108,
+            "steep": 7,
+            "junction": 2,
+            "unknown": 0
+          }
+        },
+        {
+          "day": 120,
+          "at": 8676000,
+          "globalSHA": "e8843b9c291171c9a6e0d5964c5315dca2d0e09115313d5066bfc404d2449b3f",
+          "frameSHA": "57c662c30aaef2f9f1417510840c66b86e9999dd48a5c07a35d45c12e32182ac",
+          "companionFrameSHA": "615dab0808d2f7083929bda36e79ed6d84323e575c82596df2911c42a2fbd496",
+          "sharedStateSHA": "b54c52ead980ddb96016541d2c4e51b64a9db5a924076a9f560080e909aea4a6",
+          "atlas": {
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 120,
+            "addressSHA": "c94378881fae92b0fd7b31762ccf17401da3f0059d353504f970097f07941d8a",
+            "donorSHA": "9e4bca7c0392aad1e2e111faecb03285c7f7880e22dee02b9e53f0978584d9d7",
+            "globalSHA": "e8843b9c291171c9a6e0d5964c5315dca2d0e09115313d5066bfc404d2449b3f",
+            "nativeNodes": 64009,
+            "localViewSlots": 64516,
+            "ghostSlots": 507,
+            "initialEquivalent": 80011.25,
+            "globalEquivalent": 80011.25000000001,
+            "globalResidual": 1.4551915228366852e-11,
+            "owned": [
+              {
+                "region": "world:basin",
+                "ownedNodes": 16129,
+                "viewNodes": 16129,
+                "ghostNodes": 0,
+                "equivalent": 20161.249723000004
+              },
+              {
+                "region": "world:east",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.498894000004
+              },
+              {
+                "region": "world:north",
+                "ownedNodes": 16002,
+                "viewNodes": 16129,
+                "ghostNodes": 127,
+                "equivalent": 20002.501448000006
+              },
+              {
+                "region": "world:northeast",
+                "ownedNodes": 15876,
+                "viewNodes": 16129,
+                "ghostNodes": 253,
+                "equivalent": 19844.999935000007
+              }
+            ],
+            "donorCenters": 80,
+            "initialDonorNodes": 3904,
+            "crossSeedUnits": 9946,
+            "crossSeedByGuild": [
+              544,
+              781,
+              3493,
+              1027,
+              4101
+            ],
+            "crossReceiptCount": 5751,
+            "crossByPair": {
+              "world:northeast → world:north": 3484,
+              "world:east → world:northeast": 2486,
+              "world:north → world:basin": 55,
+              "world:north → world:northeast": 2069,
+              "world:northeast → world:east": 1136,
+              "world:basin → world:east": 436,
+              "world:east → world:basin": 192,
+              "world:basin → world:north": 88
+            },
+            "lastSeedNet": [
+              0,
+              0,
+              -4,
+              4
+            ],
+            "lastRegionResiduals": [
+              0,
+              0,
+              2.2838357834197996e-12,
+              1.3541430236719133e-12
+            ],
+            "edgeSummary": {
+              "crossOwnerEdges": 506,
+              "counts": {
+                "open": 20,
+                "wet": 459,
+                "steep": 27,
+                "control-closed": 0
+              },
+              "sharedAddresses": 505,
+              "differingIndependentDepths": 505,
+              "maxDepthDisagreementM": 1.8612763042556342,
+              "waterInventory": "four local water proxies; not additive or exchanged"
+            },
+            "heldUnits": 282,
+            "issuedUnits": 563,
+            "returnedUnits": 281,
+            "control": {
+              "day": 30,
+              "cell": 30982,
+              "address": "body:one:ecology:212:236",
+              "owner": "world:basin",
+              "shared": false,
+              "aliases": [
+                {
+                  "region": "world:basin",
+                  "mode": "historical",
+                  "tile": 0,
+                  "local": 15610
+                }
+              ],
+              "workface": 30729,
+              "kind": "browse",
+              "quantity": 563,
+              "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+              "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+              "before": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 0,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "after": {
+                "global": 80011.25000000001,
+                "regions": [
+                  20161.249797,
+                  20002.499291000004,
+                  20002.501544000002,
+                  19844.999368
+                ],
+                "heldUnits": 563,
+                "globalResidual": 1.4551915228366852e-11
+              },
+              "ghost": {
+                "address": "body:one:ecology:252:-252",
+                "owner": "world:basin",
+                "deniedAlias": "world:east"
+              },
+              "return": {
+                "day": 31,
+                "quantity": 281,
+                "detritusBefore": 0.12178981714409637,
+                "detritusAfter": 0.12207081714409637,
+                "held": 282,
+                "receipt": "body:one:canonical-ecology:80013:bio03c1:custody:return:31:30982:33"
+              }
+            },
+            "rejections": {
+              "ghostMutation": 1,
+              "wrongScope": 1,
+              "overdraw": 1,
+              "crossOwnerPath": 1,
+              "duplicateLot": 1,
+              "staleLot": 1,
+              "duplicateReturn": 1
+            },
+            "crossRegionHydrology": false,
+            "migrationAdmitted": false,
+            "globalInventoryAdmitted": true,
+            "qualification": "unique finite modeled ecology; no common water stock or mobile population"
+          },
+          "portalCounts": {
+            "dry": 9,
+            "wet": 111,
+            "steep": 5,
+            "junction": 2,
+            "unknown": 0
+          }
+        }
+      ],
+      "replay": null,
+      "controls": [],
+      "receiptCount": 5751,
+      "firstReceipt": {
+        "id": "body:one:canonical-ecology:80013:bio03c1:custody:seed-edge:4:body:one:ecology:256:628:body:one:ecology:252:628:guild:0",
+        "day": 4,
+        "guild": 0,
+        "units": 1,
+        "source": {
+          "address": "body:one:ecology:256:628",
+          "index": 55787,
+          "owner": "world:northeast",
+          "beginningBank": 8,
+          "afterTransportBank": 19
+        },
+        "recipient": {
+          "address": "body:one:ecology:252:628",
+          "index": 55786,
+          "owner": "world:north",
+          "beginningBank": 0,
+          "afterTransportBank": 1
+        },
+        "maxNativeDepthM": [
+          0.015342086018815638,
+          0.034029963229477385
+        ],
+        "grade": 0.054999999999999716,
+        "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage"
+      },
+      "lastReceipt": {
+        "id": "body:one:canonical-ecology:80013:bio03c1:custody:seed-edge:120:body:one:ecology:256:268:body:one:ecology:252:268:guild:0",
+        "day": 120,
+        "guild": 0,
+        "units": 1,
+        "source": {
+          "address": "body:one:ecology:256:268",
+          "index": 33017,
+          "owner": "world:northeast",
+          "beginningBank": 3,
+          "afterTransportBank": 2
+        },
+        "recipient": {
+          "address": "body:one:ecology:252:268",
+          "index": 33016,
+          "owner": "world:north",
+          "beginningBank": 3,
+          "afterTransportBank": 3
+        },
+        "maxNativeDepthM": [
+          0.03332939556863986,
+          0.09044692608349802
+        ],
+        "grade": 0.05117349999999998,
+        "qualification": "simultaneous beginning-bank debit and recipient credit; not individual seed lineage"
+      },
+      "actualControl": {
+        "day": 30,
+        "cell": 30982,
+        "address": "body:one:ecology:212:236",
+        "owner": "world:basin",
+        "shared": false,
+        "aliases": [
+          {
+            "region": "world:basin",
+            "mode": "historical",
+            "tile": 0,
+            "local": 15610
+          }
+        ],
+        "workface": 30729,
+        "kind": "browse",
+        "quantity": 563,
+        "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+        "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+        "before": {
+          "global": 80011.25000000001,
+          "regions": [
+            20161.249797,
+            20002.499291000004,
+            20002.501544000002,
+            19844.999368
+          ],
+          "heldUnits": 0,
+          "globalResidual": 1.4551915228366852e-11
+        },
+        "after": {
+          "global": 80011.25000000001,
+          "regions": [
+            20161.249797,
+            20002.499291000004,
+            20002.501544000002,
+            19844.999368
+          ],
+          "heldUnits": 563,
+          "globalResidual": 1.4551915228366852e-11
+        },
+        "ghost": {
+          "address": "body:one:ecology:252:-252",
+          "owner": "world:basin",
+          "deniedAlias": "world:east"
+        },
+        "return": {
+          "day": 31,
+          "quantity": 281,
+          "detritusBefore": 0.12178981714409637,
+          "detritusAfter": 0.12207081714409637,
+          "held": 282,
+          "receipt": "body:one:canonical-ecology:80013:bio03c1:custody:return:31:30982:33"
+        }
+      },
+      "heldLots": {
+        "schema": 2,
+        "policy": "ecology-consumer-custody-v3",
+        "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+        "accounts": [
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "cell": 30729,
+            "capacity": 1000000,
+            "role": "control",
+            "admittedDay": 30,
+            "held": 282,
+            "shares": [
+              {
+                "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+                "units": 282
+              }
+            ]
+          }
+        ],
+        "lots": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+            "issued": 563,
+            "held": 282,
+            "returned": 281,
+            "kind": "browse",
+            "source": {
+              "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+              "region": "world:basin",
+              "cell": 30982,
+              "address": "body:one:ecology:212:236",
+              "world": [
+                212,
+                236
+              ],
+              "ownerLocal": 15610
+            }
+          }
+        ],
+        "issuedUnits": 563,
+        "heldUnits": 282,
+        "returnedUnits": 281,
+        "transferredUnits": 0,
+        "receipts": [
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c1:custody:account:30:30729:30",
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 30,
+            "revision": 30,
+            "account": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+            "cell": 30729,
+            "role": "control",
+            "capacity": 1000000,
+            "ownerRegion": "world:basin",
+            "operation": "admit"
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31",
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 30,
+            "revision": 31,
+            "operation": "issue",
+            "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+            "to": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+            "units": 563
+          },
+          {
+            "id": "body:one:canonical-ecology:80013:bio03c1:custody:return:31:30982:33",
+            "scope": "body:one:canonical-ecology:80013:bio03c1:custody",
+            "day": 31,
+            "revision": 33,
+            "operation": "return",
+            "lot": "body:one:canonical-ecology:80013:bio03c1:custody:resource:30:30982:31:lot",
+            "from": "body:one:canonical-ecology:80013:bio03c1:custody:account:control:30729",
+            "cell": 30982,
+            "units": 281,
+            "path": [
+              30729,
+              30982
+            ],
+            "distanceM": 4.010876763642084,
+            "unit": "millionth nutrient-equivalent"
+          }
+        ],
+        "qualification": "scoped ecological lot shares, bounded mobile cohort bundles and fixed finite carcass accounts; no physical mass or calories"
+      }
+    }
+  ],
+  "rawReceiptIndex": "evidence/BIO03C1-seed-receipts-index.json",
+  "browser": [
+    {
+      "job": 164535739910,
+      "results": [
+        {
+          "experiment": "sealed",
+          "states": [
+            {
+              "day": 0,
+              "globalSHA": "e31cc25a678bb164a912c12856b989b566d523f4bcc1c88541e75b24c0a67350",
+              "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+              "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "9b5d706e4d0e336f0692c7a22e8d6f93b74a5b794b808be264672a86ed753bc8"
+            },
+            {
+              "day": 15,
+              "globalSHA": "a34e9bad2f3ca8b8b6e2e0fa1ff890cb1c299a135ded72adee04439acb998a25",
+              "frameSHA": "cf230fb6f2f7f4377b181088cc261e814a9732202f6bbedee340d78270270232",
+              "companionFrameSHA": "8d5fcf6f7d668f67cbae46066891c2a3802424062468b73dc48bbe1d7cbe4677",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "92ec90d3e3a2bd0b2568c6059d94b404217f2ae50a80f790bc739c3728d813c6"
+            },
+            {
+              "day": 30,
+              "globalSHA": "6557c0e2da1df750a61d641cea57799875581321bac60ed94557bbaf51c73987",
+              "frameSHA": "e8a17f185327f44c3d363a83f42d12d58beb2903cbf884d81655c25305ad2335",
+              "companionFrameSHA": "1b9c0dd4a27b5c134b2dc64097c5d4f2ae8468a22418de6aca56e18e498f246d",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "c82f20b9664e1b78d038e3ad5dbc9d8f6a7cfd2eb7d29f8334811ab328f048ba"
+            },
+            {
+              "day": 31,
+              "globalSHA": "c1b77c0b556c9c96ecbe311a96f536e2476af6f879a58490ac9e9b2fad5ca512",
+              "frameSHA": "9e8f188990fecbd1e362dbc5304995f3baf0004cd0b8ea414591d8b75e5e2888",
+              "companionFrameSHA": "f9b1706f004f2400c8905f9dd117fed8f7f70f60beea4a30c5eb4c824a7d265f",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "e2ae04bbdb3795cd469e8b5b2511741de45412af523bc23e2fc25c28d9a1ea4a"
+            },
+            {
+              "day": 60,
+              "globalSHA": "35237dc6b3985fe6e8c4bdf1c0dfd99adf2f425e6c8d624911883617e04235a9",
+              "frameSHA": "ed32833de91b034b0002f47b070c53f8251d188c16011cadb8b48a1af0bdff76",
+              "companionFrameSHA": "943b46a3349a4db2fc6bf9be8fc5cefb341691e55c7a618a5e3947ae9113c885",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "014a84b0a5d05fbac2299d3c9f3ba08419ff291945990ddda898266beb16114f"
+            },
+            {
+              "day": 90,
+              "globalSHA": "71ab4ff8f051d83a32b0ac1a8d43fdba85cdb2584dcc83771a1f4399b84b6c19",
+              "frameSHA": "7240eecf999ce22344e549840cc734b74df0b97aa0724808270f8a91ce283f29",
+              "companionFrameSHA": "6d0f4e58d9fb3921c9b1c4b454631b1ee0bcb4389c4cb54e412832c0b1d8e982",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "d2c7590a18abab46d40c693af67bd356681ee1e52f6dbadc68a28daaa570e762"
+            },
+            {
+              "day": 120,
+              "globalSHA": "58eb22544403a3277f5d55b55112a7bdafbe2abac3202b43675cc0cc59ef68f0",
+              "frameSHA": "095ab148b219028c72ef2df27ed2afd3646a63c3824f4450210c2a8e7eb30dfa",
+              "companionFrameSHA": "3f89a1838f37571a593ecff41c194124e3ef72c19a67914c75a1ee7c49545e28",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "7a653aafe0d1bd7cd03e2933217be4569dbac22bfc95d12c54f7627b8344ff00"
+            }
+          ],
+          "geometryPreserved": true,
+          "pairSwitch": null,
+          "atlasLedger": true,
+          "sharedSeamLedger": true,
+          "finalGlobalSHA": "58eb22544403a3277f5d55b55112a7bdafbe2abac3202b43675cc0cc59ef68f0"
+        }
+      ],
+      "boots": [
+        {
+          "experiment": "sealed",
+          "ms": 8964
+        }
+      ],
+      "closure": [],
+      "attempt": 0
+    },
+    {
+      "job": 164535740137,
+      "results": [
+        {
+          "experiment": "custody",
+          "states": [
+            {
+              "day": 0,
+              "globalSHA": "0fd69b0ba37cf9e998779f5750f71498b7906734221a3068cf0a66b8aa0b1f0a",
+              "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+              "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "eba086a460e5e0ebd84fc3d8685e7fae13c1d632a4084e7909ce6a633f26274d"
+            },
+            {
+              "day": 15,
+              "globalSHA": "38c48c2dc34b27d82015834cdae4b4566ce801dfb45a2e5637e3b14b03a6a5e6",
+              "frameSHA": "564a9a08bcbd5a434b7c9c14f24b51e28f8d9448ce18e01f0e9448a0dad72d8d",
+              "companionFrameSHA": "70b1a77695b3cc81b74fa39907629b1960a28661a4fafe239e3bfc8b1cba7875",
+              "crossReceiptCount": 269,
+              "crossSeedUnits": 609,
+              "portalSHA": "246141e4e12b358590cce75374a83714ccb7f2a57997cd2567639b9a2e013394"
+            },
+            {
+              "day": 30,
+              "globalSHA": "58b62088d812413132a94a67af29b1748066f429f79317d943270a7a0fe4ebfd",
+              "frameSHA": "58c3d89952f7aa0f29541f312390bfc09cd5fde03bacaec0c51dfe64082110ca",
+              "companionFrameSHA": "031882b94559215de6ce43f681d3e74067a48311c81b7bec9f7c4ff407b4f59b",
+              "crossReceiptCount": 3252,
+              "crossSeedUnits": 7093,
+              "portalSHA": "716fdb7cbebed1f3501227ecc7170010bdd43528744bd260d3382d2c855b223e"
+            },
+            {
+              "day": 31,
+              "globalSHA": "2d97b132dbbaf62b0074bd1c684dccff140f73e444c79f2e0df421c87c143bf8",
+              "frameSHA": "d66e088ab992230859a96350bc54bfbe9056133c87c06255cdaa05a8d4d62634",
+              "companionFrameSHA": "4e7ca451785b4cd07e7bb82d07d32cb8efadef9da72d6fb42a5e33511265e21a",
+              "crossReceiptCount": 3435,
+              "crossSeedUnits": 7453,
+              "portalSHA": "b67996904c43210d4a12dae8bc7fbf0f390b439c38b8683c8c5dd84a264f57ff"
+            },
+            {
+              "day": 60,
+              "globalSHA": "4f6aebda6badcbf522cadeb63b64f41f86ee1d28f7d0413c520bfa7bd9a9dcf8",
+              "frameSHA": "9436b4d9bcfe5a29e2ec04f32f70b74e58364c578f055b69fe26c048c43c3d0d",
+              "companionFrameSHA": "403b798e3199d3f7d60c8b22df07d9087b28eb5c306dae43df1243e9f5ee161a",
+              "crossReceiptCount": 4271,
+              "crossSeedUnits": 8437,
+              "portalSHA": "72cb329acdbd10482e3178071635dbea21ccbc1520e9d9db2c98da0f16cca63d"
+            },
+            {
+              "day": 90,
+              "globalSHA": "bd8d160ada6f4ac643fd2ed406bb8c991f8827829b50b430e0c7eddcbcf0f539",
+              "frameSHA": "b8ec43ff4f37fe32a6fb08c2fb46dfce0841cea4835f8da91fd4973aa58a1dc4",
+              "companionFrameSHA": "eb64787c5e234955d00996b3ce0648243d86b90f90a7fc89c5b248d27434aabe",
+              "crossReceiptCount": 4986,
+              "crossSeedUnits": 9171,
+              "portalSHA": "557c6ac2fbcad6ca22997ab36c63958f56131130dce97c58890a9eb7a92ac6c7"
+            },
+            {
+              "day": 120,
+              "globalSHA": "e8843b9c291171c9a6e0d5964c5315dca2d0e09115313d5066bfc404d2449b3f",
+              "frameSHA": "57c662c30aaef2f9f1417510840c66b86e9999dd48a5c07a35d45c12e32182ac",
+              "companionFrameSHA": "615dab0808d2f7083929bda36e79ed6d84323e575c82596df2911c42a2fbd496",
+              "crossReceiptCount": 5751,
+              "crossSeedUnits": 9946,
+              "portalSHA": "8915eafbcf0c358bb5a9b101a80d9896e0f2dcccedb89d11a4f502229232b9ed"
+            }
+          ],
+          "geometryPreserved": true,
+          "pairSwitch": null,
+          "atlasLedger": true,
+          "sharedSeamLedger": true,
+          "finalGlobalSHA": "e8843b9c291171c9a6e0d5964c5315dca2d0e09115313d5066bfc404d2449b3f"
+        }
+      ],
+      "boots": [
+        {
+          "experiment": "custody",
+          "ms": 15645
+        }
+      ],
+      "closure": [],
+      "attempt": 0
+    },
+    {
+      "job": 164537312726,
+      "results": [
+        {
+          "experiment": "coupled",
+          "states": [
+            {
+              "day": 0,
+              "globalSHA": "214b8029647112a85199226b105ce8e3387249afbcc5e335713b915e64166fd5",
+              "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+              "companionFrameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+              "crossReceiptCount": 0,
+              "crossSeedUnits": 0,
+              "portalSHA": "4c8f08c83ccdbef9b15a0220df6e6d6ca41e340790cfc6882744f872f216f706"
+            },
+            {
+              "day": 15,
+              "globalSHA": "f03d56bd2f03463f62c61dd6997dd15b357fec67646ceb498056a09270bea19e",
+              "frameSHA": "564a9a08bcbd5a434b7c9c14f24b51e28f8d9448ce18e01f0e9448a0dad72d8d",
+              "companionFrameSHA": "70b1a77695b3cc81b74fa39907629b1960a28661a4fafe239e3bfc8b1cba7875",
+              "crossReceiptCount": 269,
+              "crossSeedUnits": 609,
+              "portalSHA": "b59c7887620b8b8ee09fec455f841021ba9b4ccdb792b70bda269cb9939c561e"
+            },
+            {
+              "day": 30,
+              "globalSHA": "5f744bbaee6bfc9304be437ef8c5e7630daa256dbc29702d6944bc4bfde4c1e2",
+              "frameSHA": "25819fa44efeb54301d0280c76843c44ed383b676f5f37d6a6ffb7464365726a",
+              "companionFrameSHA": "031882b94559215de6ce43f681d3e74067a48311c81b7bec9f7c4ff407b4f59b",
+              "crossReceiptCount": 3252,
+              "crossSeedUnits": 7093,
+              "portalSHA": "f2c6b5763d0ee932171caac917505adc61cf8ba5b19799628e12c23629494944"
+            },
+            {
+              "day": 31,
+              "globalSHA": "5dc96c0bd4c8076359e4f74afb9b109fded1fc4b031abeb689e318a1cedfd7fd",
+              "frameSHA": "51bf63c84d9dda0bf62140e19964e027109fdeb96e8bdee6171d23d9d5c2f17e",
+              "companionFrameSHA": "4e7ca451785b4cd07e7bb82d07d32cb8efadef9da72d6fb42a5e33511265e21a",
+              "crossReceiptCount": 3435,
+              "crossSeedUnits": 7453,
+              "portalSHA": "ffd312873b9e06d553f492fb86df7fc9565ad8be96b59a207d9d9dda504c7828"
+            },
+            {
+              "day": 60,
+              "globalSHA": "ed9562fa669516706821f6023be201d07a14cfba3591ed369477bce12dda5db8",
+              "frameSHA": "a39960e2fe3a04dacdb43fff581325e5e2c4b03ade8fd44b63ecdcf7081e5e21",
+              "companionFrameSHA": "403b798e3199d3f7d60c8b22df07d9087b28eb5c306dae43df1243e9f5ee161a",
+              "crossReceiptCount": 4271,
+              "crossSeedUnits": 8437,
+              "portalSHA": "9bb9f4f85bc2e22b9c20c123c777d0bc5d69927c02d99a53595ac30c6ebf950f"
+            },
+            {
+              "day": 90,
+              "globalSHA": "f617630baf513ccfd33ddad52211b427a4ea5f8426be8ea5ec92768bef29fdd2",
+              "frameSHA": "e10de48abe6a8a97e41e7764de2e95166ef5b7e03694aae29ff0f14183e36696",
+              "companionFrameSHA": "eb64787c5e234955d00996b3ce0648243d86b90f90a7fc89c5b248d27434aabe",
+              "crossReceiptCount": 4986,
+              "crossSeedUnits": 9171,
+              "portalSHA": "c8d060c8a722ad0066346557a2e7bcc24a9c565dc64aaea1313dcea03c195a22"
+            },
+            {
+              "day": 120,
+              "globalSHA": "97fd374b45a73da089d94e6e95bf7e9b820562f9241c486b244fc86f4a1b8e4b",
+              "frameSHA": "1ee6e4f20986e7b0e2c7cc1fb7f2357e640076270fbe1151ef3e81dd3118d9c4",
+              "companionFrameSHA": "615dab0808d2f7083929bda36e79ed6d84323e575c82596df2911c42a2fbd496",
+              "crossReceiptCount": 5751,
+              "crossSeedUnits": 9946,
+              "portalSHA": "27b21ced22dcbf114bff4e9a6a1668a8d8faee9f0e054dfa997049320958cecc"
+            }
+          ],
+          "geometryPreserved": true,
+          "pairSwitch": {
+            "at": 2196000,
+            "globalSHA": "5f744bbaee6bfc9304be437ef8c5e7630daa256dbc29702d6944bc4bfde4c1e2",
+            "preserved": true
+          },
+          "atlasLedger": true,
+          "sharedSeamLedger": true,
+          "finalGlobalSHA": "97fd374b45a73da089d94e6e95bf7e9b820562f9241c486b244fc86f4a1b8e4b"
+        }
+      ],
+      "boots": [
+        {
+          "experiment": "coupled",
+          "ms": 9492
+        }
+      ],
+      "closure": [],
+      "attempt": 0
+    }
+  ],
+  "qualification": "One actual canonical atlas ecological pool, 64,009 unique cells, 507 read-only duplicate address views; existing native donor policy, 5751 actual cross-owner seed receipts; four closed regional water owners; global finite shares and actual resource lot custody; no migration, new fertility or canonical private adoption."
+}
