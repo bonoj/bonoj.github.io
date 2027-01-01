@@ -47,3 +47,7 @@ Native search is a durable non-owning intent above the existing route/arrival/wo
 [Regional habitat contract](REGIONAL-HABITAT-CONTRACT.md) · [Registry](REGIONAL-HABITAT-REGISTRY.json) · [Evidence](evidence/BIO03B-seasonal-habitat-and-regional-portal-admission.json) · [Basin/North](https://bonoj.github.io/jit/arbitraria-integration/living-regional-habitats.html?pair=basin-north&experiment=rich-trophic&v=708c8bc0abab23b54f631185e52099646e8cbf3e) · [Basin/East](https://bonoj.github.io/jit/arbitraria-integration/living-regional-habitats.html?pair=basin-east&experiment=rich-trophic&v=708c8bc0abab23b54f631185e52099646e8cbf3e)
 
 No change to native animal action or ownership. Two previously closed native owners observed on the same accepted clock; native paired restore exact. No portal movement admitted because physical seasonality and finite shared ownership must be separately qualified.
+
+## BIO03C2 canonical global mobile owner extension (opt-in)
+
+[CANONICAL-MOBILE-CONTRACT.md](CANONICAL-MOBILE-CONTRACT.md) · [Registry](CANONICAL-MOBILE-REGISTRY.json) · [Evidence](evidence/BIO03C2-global-native-cohort-and-finite-regional-portal.json). One paid global mobile owner on exact C1 addresses and existing clock; original qualified local histories unchanged. The basin and matched near-seam open/sealed actual cases report zero regional crossings. Local route ownership and midjourney restore exact; cross-region actual arrival remains conditional. Next BIO03C2B-actual-regional-portal-arrival-control.
