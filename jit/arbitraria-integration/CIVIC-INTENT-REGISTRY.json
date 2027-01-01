@@ -1,0 +1,3358 @@
+{
+  "schema": 1,
+  "contract": "CIVIC-INTENT-CONTRACT.md",
+  "frontier": "CIVIC-FRONTIER.json",
+  "plan": "CIVIC-EMERGENCE.md",
+  "owner": "present-canonical-civic-intent-owner-v1.mjs",
+  "kernel": "capsule/civilization/native-civic-intent-v1.mjs",
+  "entry": "living-civic-intent.html",
+  "qualification": {
+    "id": "CIV01A-native-civic-need-and-place-intent",
+    "status": "complete",
+    "disposition": "actual-native-need-and-conservative-place-intent-qualified",
+    "at": "2027-01-01T16:27:59.404Z",
+    "source": "50169975aefce3f10305aa67615545bb19ce9e47",
+    "nativeSources": {
+      "qualified": "9858803ef344c14719979663711f5fe9dd0d631a"
+    },
+    "nativeRuns": {
+      "qualified": 53165138886
+    },
+    "browserSources": {
+      "qualified": "50169975aefce3f10305aa67615545bb19ce9e47"
+    },
+    "browserRuns": {
+      "qualified": 53165364961
+    },
+    "liveSource": "4d4a5c6915ba7bcc100f832171d1910142f19cce",
+    "observer": 53165659081,
+    "published": "9a2d5c5310404da1cfd5b3907b46dd6f06a5f3de",
+    "priorPublished": "c7366424920e45bf1a1d6a7cf1f723860d6e79fd",
+    "verifiedFiles": 10,
+    "liveScopeFiles": 144,
+    "previousMasterBlobsUnchanged": 2681,
+    "changedExistingMasterBlobs": 0,
+    "evidence": "evidence/CIV01A-native-civic-need-and-place-intent.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-civic-intent.html?pair=basin-north&experiment=carcass-funded-open&care=open&at=11418190&v=9a2d5c5310404da1cfd5b3907b46dd6f06a5f3de",
+    "sharedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-civic-intent.html?pair=basin-north&experiment=carcass-shared-open&care=open&at=11778190&v=9a2d5c5310404da1cfd5b3907b46dd6f06a5f3de",
+    "priorWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-civic-intent.html?pair=basin-north&experiment=carcass-funded-open&care=off&at=10476000&v=9a2d5c5310404da1cfd5b3907b46dd6f06a5f3de",
+    "rawReceipts": [
+      "evidence/CIV01A-native-carcass-funded-open-off.json",
+      "evidence/CIV01A-native-carcass-funded-open-open.json",
+      "evidence/CIV01A-native-carcass-shared-open-open.json"
+    ],
+    "liveEvidence": "evidence/CIV01A-live-observers.json",
+    "summary": "Actual first active completed personal ration shortfalls on day 158 (tick 11418190, east cell 30609) and day 163 (tick 11778190, east cell 28582), 60 unfilled units, zero held/carry in both. No intent one tick earlier; association-only actual zero unmet and exact old terminal. Both native decisions stay/local-search. Primary's nearest positive civic seed is 41 quanta at 168.21m including access (21 travel slots); no positive source within bounded same-owner work slot. Closest geometric east proposal 24260 has 86 conditional units in local reach but is 196.23m away, 25 minimum movement slots/1500 ration; east top 560.68m/4200 ration, NE 280.30m/2100 and cross-owner not qualified, basin and north no native path. Shared nearest positive is 12 quanta at 124.19m, closest east proposal 24490 240.35m/1800 ration with 89 local conditional units. Ten actual proposals, three unreachable, seven reachable but insufficient paid ration, three additional cross-owner restrictions. 736 directional path edge checks, 14 native authority rejection checks, both exact materialized checkpoint recoveries. Original physical/civic/animal motion/custody digest exact at accepted C1B barriers and horizon; new registry digest distinct only after actual need. No actor relocation, stock change, admission, building, population or authority from the decision. Integrated mobile browser exact actor/frame/civic and global digests; decision-time route rendered once, no shadows, cleared at subsequent tick. On all three browser cases world owns 100% of viewport (87% unobscured with closed panels); actual live primary and shared histories exact through day180, 144 exact dependency files, 2681 previous master blobs unchanged.",
+    "qualification": "Native durable intent from actual completed active personal ration shortfall; conditional alternatives, no physical or civic action/admission authority.",
+    "next": "CIV01B-situated-local-survey-and-bounded-place-admission"
+  },
+  "decisions": [
+    {
+      "experiment": "carcass-funded-open",
+      "careMode": "off",
+      "receipt": null,
+      "priorTerminal": "0585ade374dff4be378a5e5f471a2bad45f6c741e2509833a0799d3bcf9ca888",
+      "terminal": "0585ade374dff4be378a5e5f471a2bad45f6c741e2509833a0799d3bcf9ca888"
+    },
+    {
+      "experiment": "carcass-funded-open",
+      "careMode": "open",
+      "receipt": {
+        "schema": 1,
+        "policy": "native-civic-need-place-intent-v1",
+        "scope": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open",
+        "id": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:need:body:one:canonical-ecology:80013:bio04b:carcass-funded-open:person:0:11418190",
+        "actor": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:person:0",
+        "at": 11418190,
+        "day": 158,
+        "revision": 2607,
+        "need": {
+          "kind": "personal-ration",
+          "units": 60,
+          "unit": "modeled civic ration quanta",
+          "receipt": {
+            "operation": "daily-work",
+            "day": 158,
+            "at": 11418190,
+            "person": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:person:0",
+            "from": 30607,
+            "cell": 30609,
+            "movement": {
+              "path": [
+                30607,
+                30608,
+                30609
+              ],
+              "distanceM": 8.01209086318921,
+              "receipt": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:civic:158:move:42"
+            },
+            "heldBefore": 0,
+            "harvest": {
+              "units": 0,
+              "receipts": []
+            },
+            "carcass": {
+              "units": 0,
+              "claims": [],
+              "denials": []
+            },
+            "carcassIntent": {
+              "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:carcass:24",
+              "account": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:account:carcass:24",
+              "deathId": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:wild:158:death:2225",
+              "cause": "starvation",
+              "source": 30864,
+              "workface": 30611,
+              "remaining": 12000,
+              "wildConsumed": 0,
+              "civicClaimed": 0,
+              "path": [
+                30607,
+                30608,
+                30609,
+                30610,
+                30611
+              ],
+              "claimPath": [
+                30864,
+                30611
+              ]
+            },
+            "care": {
+              "operation": "managed-care",
+              "outcome": "deferred",
+              "units": 0,
+              "day": 158,
+              "at": 11418190,
+              "deferred": true,
+              "relation": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:management:0",
+              "cohort": "body:one:canonical-ecology:80013:bio04b:carcass-funded-open:cohort:5",
+              "reason": "own-ration-priority",
+              "availableRation": 0
+            },
+            "transfer": {
+              "units": 0,
+              "receipts": []
+            },
+            "consumed": {
+              "units": 0,
+              "receipts": []
+            },
+            "unmet": 60,
+            "heldAfter": 0,
+            "active": true
+          }
+        },
+        "origin": {
+          "index": 30609,
+          "address": "body:one:ecology:744:228",
+          "owner": "world:east",
+          "world": [
+            744,
+            228
+          ],
+          "heightM": 45.817637,
+          "waterDepthM": 0.026410900436528703
+        },
+        "budget": {
+          "heldRation": 0,
+          "carryUnits": 0,
+          "dailyRation": 60,
+          "maxMoveEdges": 2,
+          "workSlotsPerDay": 1
+        },
+        "stay": {
+          "location": {
+            "index": 30609,
+            "address": "body:one:ecology:744:228",
+            "owner": "world:east",
+            "world": [
+              744,
+              228
+            ],
+            "heightM": 45.817637,
+            "waterDepthM": 0.026410900436528703
+          },
+          "food": {
+            "nearest": {
+              "source": {
+                "index": 28551,
+                "address": "body:one:ecology:608:196",
+                "owner": "world:east",
+                "world": [
+                  608,
+                  196
+                ],
+                "heightM": 38.098577,
+                "waterDepthM": 0.05118536900435588
+              },
+              "units": 41,
+              "workface": {
+                "index": 28552,
+                "address": "body:one:ecology:612:196",
+                "owner": "world:east",
+                "world": [
+                  612,
+                  196
+                ],
+                "heightM": 38.318577,
+                "waterDepthM": 0.051185369004355115
+              },
+              "route": {
+                "path": [
+                  30609,
+                  30356,
+                  30103,
+                  30102,
+                  29849,
+                  29848,
+                  29847,
+                  29846,
+                  29845,
+                  29592,
+                  29339,
+                  29086,
+                  28833,
+                  28580,
+                  28579,
+                  28578,
+                  28577,
+                  28576,
+                  28575,
+                  28574,
+                  28573,
+                  28572,
+                  28571,
+                  28570,
+                  28569,
+                  28568,
+                  28567,
+                  28566,
+                  28565,
+                  28564,
+                  28563,
+                  28562,
+                  28561,
+                  28560,
+                  28559,
+                  28558,
+                  28557,
+                  28556,
+                  28555,
+                  28554,
+                  28553,
+                  28552
+                ],
+                "walkM": 164.203767,
+                "edges": 41,
+                "crossings": 0,
+                "minimumSlots": 21
+              },
+              "accessM": 4.006045,
+              "totalM": 168.209812
+            },
+            "withinWorkSlot": null,
+            "unit": "civic seed proxy quanta"
+          },
+          "timber": {
+            "nearest": {
+              "source": {
+                "index": 30355,
+                "address": "body:one:ecology:740:224",
+                "owner": "world:east",
+                "world": [
+                  740,
+                  224
+                ],
+                "heightM": 45.657289,
+                "waterDepthM": 0.029726649797664484
+              },
+              "units": 80,
+              "workface": {
+                "index": 30356,
+                "address": "body:one:ecology:744:224",
+                "owner": "world:east",
+                "world": [
+                  744,
+                  224
+                ],
+                "heightM": 45.877289,
+                "waterDepthM": 0.023731687886756794
+              },
+              "route": {
+                "path": [
+                  30609,
+                  30356
+                ],
+                "walkM": 4.000445,
+                "edges": 1,
+                "crossings": 0,
+                "minimumSlots": 1
+              },
+              "accessM": 4.006045,
+              "totalM": 8.00649
+            },
+            "withinWorkSlot": {
+              "source": {
+                "index": 30355,
+                "address": "body:one:ecology:740:224",
+                "owner": "world:east",
+                "world": [
+                  740,
+                  224
+                ],
+                "heightM": 45.657289,
+                "waterDepthM": 0.029726649797664484
+              },
+              "units": 80,
+              "workface": {
+                "index": 30356,
+                "address": "body:one:ecology:744:224",
+                "owner": "world:east",
+                "world": [
+                  744,
+                  224
+                ],
+                "heightM": 45.877289,
+                "waterDepthM": 0.023731687886756794
+              },
+              "route": {
+                "path": [
+                  30609,
+                  30356
+                ],
+                "walkM": 4.000445,
+                "edges": 1,
+                "crossings": 0,
+                "minimumSlots": 1
+              },
+              "accessM": 4.006045,
+              "totalM": 8.00649
+            },
+            "unit": "modeled timber alternative quanta"
+          },
+          "heldRation": 0
+        },
+        "candidates": [
+          {
+            "placeId": "place:body:one:ecology:224:220",
+            "location": {
+              "index": 29973,
+              "address": "body:one:ecology:224:220",
+              "owner": "world:basin",
+              "world": [
+                224,
+                220
+              ],
+              "heightM": 18.75971,
+              "waterDepthM": 0.05409686191352736
+            },
+            "siteRank": 1,
+            "proposal": {
+              "id": "site:15105",
+              "cell": 15105,
+              "x": 224,
+              "z": 220,
+              "elevation": 18.75971,
+              "relief": 0.45084099999999694,
+              "cover": 0.3337261680771563,
+              "score": 0.28864206807715664,
+              "address": "body:one:ecology:224:220",
+              "index": 29973,
+              "owner": "world:basin",
+              "world": [
+                224,
+                220
+              ],
+              "admitted": false,
+              "rank": 1
+            },
+            "admitted": false,
+            "route": null,
+            "minimumTravelRation": null,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 29974,
+                  "address": "body:one:ecology:228:220",
+                  "owner": "world:basin",
+                  "world": [
+                    228,
+                    220
+                  ],
+                  "heightM": 18.680615,
+                  "waterDepthM": 0.0777765300191893
+                },
+                "units": 39,
+                "workface": {
+                  "index": 29973,
+                  "address": "body:one:ecology:224:220",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    220
+                  ],
+                  "heightM": 18.75971,
+                  "waterDepthM": 0.05409686191352736
+                },
+                "route": {
+                  "path": [
+                    29973
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000782,
+                "totalM": 4.000782
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 29974,
+                  "address": "body:one:ecology:228:220",
+                  "owner": "world:basin",
+                  "world": [
+                    228,
+                    220
+                  ],
+                  "heightM": 18.680615,
+                  "waterDepthM": 0.0777765300191893
+                },
+                "units": 39,
+                "workface": {
+                  "index": 29973,
+                  "address": "body:one:ecology:224:220",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    220
+                  ],
+                  "heightM": 18.75971,
+                  "waterDepthM": 0.05409686191352736
+                },
+                "route": {
+                  "path": [
+                    29973
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000782,
+                "totalM": 4.000782
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 29974,
+                  "address": "body:one:ecology:228:220",
+                  "owner": "world:basin",
+                  "world": [
+                    228,
+                    220
+                  ],
+                  "heightM": 18.680615,
+                  "waterDepthM": 0.0777765300191893
+                },
+                "units": 141180,
+                "workface": {
+                  "index": 29973,
+                  "address": "body:one:ecology:224:220",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    220
+                  ],
+                  "heightM": 18.75971,
+                  "waterDepthM": 0.05409686191352736
+                },
+                "route": {
+                  "path": [
+                    29973
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000782,
+                "totalM": 4.000782
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 29974,
+                  "address": "body:one:ecology:228:220",
+                  "owner": "world:basin",
+                  "world": [
+                    228,
+                    220
+                  ],
+                  "heightM": 18.680615,
+                  "waterDepthM": 0.0777765300191893
+                },
+                "units": 141180,
+                "workface": {
+                  "index": 29973,
+                  "address": "body:one:ecology:224:220",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    220
+                  ],
+                  "heightM": 18.75971,
+                  "waterDepthM": 0.05409686191352736
+                },
+                "route": {
+                  "path": [
+                    29973
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000782,
+                "totalM": 4.000782
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "unreachable-current-graph"
+            ]
+          },
+          {
+            "placeId": "place:body:one:ecology:416:-4",
+            "location": {
+              "index": 15853,
+              "address": "body:one:ecology:416:-4",
+              "owner": "world:east",
+              "world": [
+                416,
+                -4
+              ],
+              "heightM": 27.879421,
+              "waterDepthM": 0.03988897947421242
+            },
+            "siteRank": 1,
+            "proposal": {
+              "id": "site:7915",
+              "cell": 7915,
+              "x": -88,
+              "z": -4,
+              "elevation": 27.879421,
+              "relief": 0.4585310000000007,
+              "cover": 0.33593982913666476,
+              "score": 0.29008672913666467,
+              "address": "body:one:ecology:416:-4",
+              "index": 15853,
+              "owner": "world:east",
+              "world": [
+                416,
+                -4
+              ],
+              "admitted": false,
+              "rank": 1
+            },
+            "admitted": false,
+            "route": {
+              "path": [
+                30609,
+                30356,
+                30103,
+                29850,
+                29597,
+                29344,
+                29091,
+                28838,
+                28585,
+                28332,
+                28079,
+                27826,
+                27573,
+                27320,
+                27067,
+                26814,
+                26561,
+                26308,
+                26055,
+                25802,
+                25549,
+                25296,
+                25043,
+                24790,
+                24537,
+                24284,
+                24031,
+                23778,
+                23777,
+                23776,
+                23775,
+                23774,
+                23521,
+                23268,
+                23015,
+                22762,
+                22509,
+                22256,
+                22003,
+                21750,
+                21497,
+                21244,
+                20991,
+                20738,
+                20485,
+                20232,
+                19979,
+                19978,
+                19977,
+                19976,
+                19975,
+                19974,
+                19973,
+                19972,
+                19971,
+                19970,
+                19969,
+                19968,
+                19967,
+                19966,
+                19965,
+                19712,
+                19459,
+                19206,
+                18953,
+                18700,
+                18447,
+                18446,
+                18445,
+                18444,
+                18443,
+                18442,
+                18441,
+                18440,
+                18439,
+                18438,
+                18437,
+                18436,
+                18435,
+                18434,
+                18433,
+                18432,
+                18431,
+                18430,
+                18429,
+                18428,
+                18427,
+                18426,
+                18425,
+                18424,
+                18423,
+                18422,
+                18421,
+                18420,
+                18419,
+                18418,
+                18417,
+                18416,
+                18415,
+                18414,
+                18413,
+                18412,
+                18411,
+                18410,
+                18409,
+                18408,
+                18407,
+                18406,
+                18405,
+                18404,
+                18403,
+                18402,
+                18401,
+                18400,
+                18399,
+                18398,
+                18397,
+                18396,
+                18395,
+                18394,
+                18393,
+                18392,
+                18391,
+                18390,
+                18389,
+                18388,
+                18387,
+                18386,
+                18133,
+                17880,
+                17627,
+                17374,
+                17121,
+                16868,
+                16615,
+                16362,
+                16109,
+                15856,
+                15855,
+                15854,
+                15853
+              ],
+              "walkM": 560.675539,
+              "edges": 140,
+              "crossings": 0,
+              "minimumSlots": 70
+            },
+            "minimumTravelRation": 4200,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 16106,
+                  "address": "body:one:ecology:416:0",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    0
+                  ],
+                  "heightM": 27.871865,
+                  "waterDepthM": 0.0404936700330125
+                },
+                "units": 222,
+                "workface": {
+                  "index": 15853,
+                  "address": "body:one:ecology:416:-4",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    -4
+                  ],
+                  "heightM": 27.879421,
+                  "waterDepthM": 0.03988897947421242
+                },
+                "route": {
+                  "path": [
+                    15853
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000007,
+                "totalM": 4.000007
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 16106,
+                  "address": "body:one:ecology:416:0",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    0
+                  ],
+                  "heightM": 27.871865,
+                  "waterDepthM": 0.0404936700330125
+                },
+                "units": 222,
+                "workface": {
+                  "index": 15853,
+                  "address": "body:one:ecology:416:-4",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    -4
+                  ],
+                  "heightM": 27.879421,
+                  "waterDepthM": 0.03988897947421242
+                },
+                "route": {
+                  "path": [
+                    15853
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000007,
+                "totalM": 4.000007
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 16106,
+                  "address": "body:one:ecology:416:0",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    0
+                  ],
+                  "heightM": 27.871865,
+                  "waterDepthM": 0.0404936700330125
+                },
+                "units": 142531,
+                "workface": {
+                  "index": 15853,
+                  "address": "body:one:ecology:416:-4",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    -4
+                  ],
+                  "heightM": 27.879421,
+                  "waterDepthM": 0.03988897947421242
+                },
+                "route": {
+                  "path": [
+                    15853
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000007,
+                "totalM": 4.000007
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 16106,
+                  "address": "body:one:ecology:416:0",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    0
+                  ],
+                  "heightM": 27.871865,
+                  "waterDepthM": 0.0404936700330125
+                },
+                "units": 142531,
+                "workface": {
+                  "index": 15853,
+                  "address": "body:one:ecology:416:-4",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    -4
+                  ],
+                  "heightM": 27.879421,
+                  "waterDepthM": 0.03988897947421242
+                },
+                "route": {
+                  "path": [
+                    15853
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000007,
+                "totalM": 4.000007
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "insufficient-held-ration-for-minimum-travel"
+            ]
+          },
+          {
+            "placeId": "place:body:one:ecology:-44:332",
+            "location": {
+              "index": 36990,
+              "address": "body:one:ecology:-44:332",
+              "owner": "world:north",
+              "world": [
+                -44,
+                332
+              ],
+              "heightM": -1.397187,
+              "waterDepthM": 0.09143685674160817
+            },
+            "siteRank": 1,
+            "proposal": {
+              "id": "site:2592",
+              "cell": 2592,
+              "x": -44,
+              "z": -172,
+              "elevation": -1.397187,
+              "relief": 0.508689,
+              "cover": 0.34162867406499703,
+              "score": 0.29075977406499703,
+              "address": "body:one:ecology:-44:332",
+              "index": 36990,
+              "owner": "world:north",
+              "world": [
+                -44,
+                332
+              ],
+              "admitted": false,
+              "rank": 1
+            },
+            "admitted": false,
+            "route": null,
+            "minimumTravelRation": null,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 36737,
+                  "address": "body:one:ecology:-44:328",
+                  "owner": "world:north",
+                  "world": [
+                    -44,
+                    328
+                  ],
+                  "heightM": -1.41863,
+                  "waterDepthM": 0.0968394760531476
+                },
+                "units": 33,
+                "workface": {
+                  "index": 36990,
+                  "address": "body:one:ecology:-44:332",
+                  "owner": "world:north",
+                  "world": [
+                    -44,
+                    332
+                  ],
+                  "heightM": -1.397187,
+                  "waterDepthM": 0.09143685674160817
+                },
+                "route": {
+                  "path": [
+                    36990
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000057,
+                "totalM": 4.000057
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 36737,
+                  "address": "body:one:ecology:-44:328",
+                  "owner": "world:north",
+                  "world": [
+                    -44,
+                    328
+                  ],
+                  "heightM": -1.41863,
+                  "waterDepthM": 0.0968394760531476
+                },
+                "units": 33,
+                "workface": {
+                  "index": 36990,
+                  "address": "body:one:ecology:-44:332",
+                  "owner": "world:north",
+                  "world": [
+                    -44,
+                    332
+                  ],
+                  "heightM": -1.397187,
+                  "waterDepthM": 0.09143685674160817
+                },
+                "route": {
+                  "path": [
+                    36990
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000057,
+                "totalM": 4.000057
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 36737,
+                  "address": "body:one:ecology:-44:328",
+                  "owner": "world:north",
+                  "world": [
+                    -44,
+                    328
+                  ],
+                  "heightM": -1.41863,
+                  "waterDepthM": 0.0968394760531476
+                },
+                "units": 143463,
+                "workface": {
+                  "index": 36990,
+                  "address": "body:one:ecology:-44:332",
+                  "owner": "world:north",
+                  "world": [
+                    -44,
+                    332
+                  ],
+                  "heightM": -1.397187,
+                  "waterDepthM": 0.09143685674160817
+                },
+                "route": {
+                  "path": [
+                    36990
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000057,
+                "totalM": 4.000057
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 36737,
+                  "address": "body:one:ecology:-44:328",
+                  "owner": "world:north",
+                  "world": [
+                    -44,
+                    328
+                  ],
+                  "heightM": -1.41863,
+                  "waterDepthM": 0.0968394760531476
+                },
+                "units": 143463,
+                "workface": {
+                  "index": 36990,
+                  "address": "body:one:ecology:-44:332",
+                  "owner": "world:north",
+                  "world": [
+                    -44,
+                    332
+                  ],
+                  "heightM": -1.397187,
+                  "waterDepthM": 0.09143685674160817
+                },
+                "route": {
+                  "path": [
+                    36990
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000057,
+                "totalM": 4.000057
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "unreachable-current-graph"
+            ]
+          },
+          {
+            "placeId": "place:body:one:ecology:672:428",
+            "location": {
+              "index": 43241,
+              "address": "body:one:ecology:672:428",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                428
+              ],
+              "heightM": 41.899018,
+              "waterDepthM": 0.04396680790611772
+            },
+            "siteRank": 1,
+            "proposal": {
+              "id": "site:5693",
+              "cell": 5693,
+              "x": 168,
+              "z": -76,
+              "elevation": 41.899018,
+              "relief": 0.5517820000000029,
+              "cover": 0.33656808692997287,
+              "score": 0.2813898869299726,
+              "address": "body:one:ecology:672:428",
+              "index": 43241,
+              "owner": "world:northeast",
+              "world": [
+                672,
+                428
+              ],
+              "admitted": false,
+              "rank": 1
+            },
+            "admitted": false,
+            "route": {
+              "path": [
+                30609,
+                30862,
+                31115,
+                31368,
+                31621,
+                31874,
+                31875,
+                32128,
+                32381,
+                32634,
+                32887,
+                33140,
+                33393,
+                33646,
+                33899,
+                34152,
+                34405,
+                34658,
+                34911,
+                35164,
+                35417,
+                35670,
+                35923,
+                36176,
+                36429,
+                36682,
+                36935,
+                37188,
+                37441,
+                37694,
+                37947,
+                38200,
+                38453,
+                38706,
+                38959,
+                39212,
+                39465,
+                39718,
+                39971,
+                40224,
+                40477,
+                40730,
+                40983,
+                41236,
+                41489,
+                41742,
+                41995,
+                42248,
+                42501,
+                42754,
+                43007,
+                43006,
+                43005,
+                43004,
+                43003,
+                43002,
+                43001,
+                43000,
+                42999,
+                42998,
+                42997,
+                42996,
+                42995,
+                42994,
+                43247,
+                43246,
+                43245,
+                43244,
+                43243,
+                43242,
+                43241
+              ],
+              "walkM": 280.299253,
+              "edges": 70,
+              "crossings": 1,
+              "minimumSlots": 35
+            },
+            "minimumTravelRation": 2100,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 43494,
+                  "address": "body:one:ecology:672:432",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    432
+                  ],
+                  "heightM": 41.94226,
+                  "waterDepthM": 0.041341055256339715
+                },
+                "units": 179,
+                "workface": {
+                  "index": 43241,
+                  "address": "body:one:ecology:672:428",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    428
+                  ],
+                  "heightM": 41.899018,
+                  "waterDepthM": 0.04396680790611772
+                },
+                "route": {
+                  "path": [
+                    43241
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 43494,
+                  "address": "body:one:ecology:672:432",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    432
+                  ],
+                  "heightM": 41.94226,
+                  "waterDepthM": 0.041341055256339715
+                },
+                "units": 179,
+                "workface": {
+                  "index": 43241,
+                  "address": "body:one:ecology:672:428",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    428
+                  ],
+                  "heightM": 41.899018,
+                  "waterDepthM": 0.04396680790611772
+                },
+                "route": {
+                  "path": [
+                    43241
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 43494,
+                  "address": "body:one:ecology:672:432",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    432
+                  ],
+                  "heightM": 41.94226,
+                  "waterDepthM": 0.041341055256339715
+                },
+                "units": 141437,
+                "workface": {
+                  "index": 43241,
+                  "address": "body:one:ecology:672:428",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    428
+                  ],
+                  "heightM": 41.899018,
+                  "waterDepthM": 0.04396680790611772
+                },
+                "route": {
+                  "path": [
+                    43241
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 43494,
+                  "address": "body:one:ecology:672:432",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    432
+                  ],
+                  "heightM": 41.94226,
+                  "waterDepthM": 0.041341055256339715
+                },
+                "units": 141437,
+                "workface": {
+                  "index": 43241,
+                  "address": "body:one:ecology:672:428",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    428
+                  ],
+                  "heightM": 41.899018,
+                  "waterDepthM": 0.04396680790611772
+                },
+                "route": {
+                  "path": [
+                    43241
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "native civic cross-owner movement not qualified",
+              "insufficient-held-ration-for-minimum-travel"
+            ]
+          },
+          {
+            "placeId": "place:body:one:ecology:648:128",
+            "location": {
+              "index": 24260,
+              "address": "body:one:ecology:648:128",
+              "owner": "world:east",
+              "world": [
+                648,
+                128
+              ],
+              "heightM": 36.995875,
+              "waterDepthM": 0.07582858156064395
+            },
+            "siteRank": 5,
+            "proposal": {
+              "id": "site:12164",
+              "cell": 12164,
+              "x": 144,
+              "z": 128,
+              "elevation": 36.995875,
+              "relief": 0.6997289999999978,
+              "cover": 0.3452627376842025,
+              "score": 0.27528983768420273,
+              "address": "body:one:ecology:648:128",
+              "index": 24260,
+              "owner": "world:east",
+              "world": [
+                648,
+                128
+              ],
+              "admitted": false,
+              "rank": 5
+            },
+            "admitted": false,
+            "route": {
+              "path": [
+                30609,
+                30356,
+                30103,
+                30102,
+                29849,
+                29848,
+                29847,
+                29846,
+                29845,
+                29592,
+                29339,
+                29086,
+                28833,
+                28580,
+                28327,
+                28074,
+                27821,
+                27568,
+                27567,
+                27566,
+                27565,
+                27564,
+                27563,
+                27562,
+                27561,
+                27560,
+                27559,
+                27558,
+                27557,
+                27556,
+                27555,
+                27554,
+                27301,
+                27048,
+                27047,
+                26794,
+                26541,
+                26288,
+                26035,
+                25782,
+                25529,
+                25276,
+                25023,
+                24770,
+                24517,
+                24264,
+                24263,
+                24262,
+                24261,
+                24260
+              ],
+              "walkM": 196.231397,
+              "edges": 49,
+              "crossings": 0,
+              "minimumSlots": 25
+            },
+            "minimumTravelRation": 1500,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 24007,
+                  "address": "body:one:ecology:648:124",
+                  "owner": "world:east",
+                  "world": [
+                    648,
+                    124
+                  ],
+                  "heightM": 36.876736,
+                  "waterDepthM": 0.08615070615466161
+                },
+                "units": 86,
+                "workface": {
+                  "index": 24260,
+                  "address": "body:one:ecology:648:128",
+                  "owner": "world:east",
+                  "world": [
+                    648,
+                    128
+                  ],
+                  "heightM": 36.995875,
+                  "waterDepthM": 0.07582858156064395
+                },
+                "route": {
+                  "path": [
+                    24260
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.001774,
+                "totalM": 4.001774
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 24007,
+                  "address": "body:one:ecology:648:124",
+                  "owner": "world:east",
+                  "world": [
+                    648,
+                    124
+                  ],
+                  "heightM": 36.876736,
+                  "waterDepthM": 0.08615070615466161
+                },
+                "units": 86,
+                "workface": {
+                  "index": 24260,
+                  "address": "body:one:ecology:648:128",
+                  "owner": "world:east",
+                  "world": [
+                    648,
+                    128
+                  ],
+                  "heightM": 36.995875,
+                  "waterDepthM": 0.07582858156064395
+                },
+                "route": {
+                  "path": [
+                    24260
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.001774,
+                "totalM": 4.001774
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 24007,
+                  "address": "body:one:ecology:648:124",
+                  "owner": "world:east",
+                  "world": [
+                    648,
+                    124
+                  ],
+                  "heightM": 36.876736,
+                  "waterDepthM": 0.08615070615466161
+                },
+                "units": 146911,
+                "workface": {
+                  "index": 24260,
+                  "address": "body:one:ecology:648:128",
+                  "owner": "world:east",
+                  "world": [
+                    648,
+                    128
+                  ],
+                  "heightM": 36.995875,
+                  "waterDepthM": 0.07582858156064395
+                },
+                "route": {
+                  "path": [
+                    24260
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.001774,
+                "totalM": 4.001774
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 24007,
+                  "address": "body:one:ecology:648:124",
+                  "owner": "world:east",
+                  "world": [
+                    648,
+                    124
+                  ],
+                  "heightM": 36.876736,
+                  "waterDepthM": 0.08615070615466161
+                },
+                "units": 146911,
+                "workface": {
+                  "index": 24260,
+                  "address": "body:one:ecology:648:128",
+                  "owner": "world:east",
+                  "world": [
+                    648,
+                    128
+                  ],
+                  "heightM": 36.995875,
+                  "waterDepthM": 0.07582858156064395
+                },
+                "route": {
+                  "path": [
+                    24260
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.001774,
+                "totalM": 4.001774
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "insufficient-held-ration-for-minimum-travel"
+            ]
+          }
+        ],
+        "choice": {
+          "kind": "stay-local-search",
+          "placeId": null,
+          "reason": "no qualified improvement over local search within held ration and movement authority"
+        },
+        "graph": {
+          "edges": 127512,
+          "open": 92322,
+          "openLocal": 92311,
+          "openCross": 11,
+          "wet": 25493,
+          "steep": 9688,
+          "nativeCrossDenied": 9,
+          "nativeLocalDenied": 0
+        },
+        "unknowns": [
+          "future source renewal and route passability",
+          "en-route procurement and return trip",
+          "drinking water, bearing, material conversion, occupancy and capacity"
+        ],
+        "qualification": "first actual completed personal ration deficit; conditional snapshot alternatives only; no admission, movement, stock reservation, or ownership",
+        "status": "pending",
+        "admitted": false
+      },
+      "priorTerminal": "53d909bbe1cbc9b21cbdca492ddd0993a26ddb189eab146c1d0a5b5fb42b2477",
+      "terminal": "0bf2bc9710cc4292627ac3ee9e9eab55ea4c6ec9f4ed1aef1e510b0ee53784a6"
+    },
+    {
+      "experiment": "carcass-shared-open",
+      "careMode": "open",
+      "receipt": {
+        "schema": 1,
+        "policy": "native-civic-need-place-intent-v1",
+        "scope": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open",
+        "id": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:need:body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0:11778190",
+        "actor": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0",
+        "at": 11778190,
+        "day": 163,
+        "revision": 2820,
+        "need": {
+          "kind": "personal-ration",
+          "units": 60,
+          "unit": "modeled civic ration quanta",
+          "receipt": {
+            "operation": "daily-work",
+            "day": 163,
+            "at": 11778190,
+            "person": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:person:0",
+            "from": 28580,
+            "cell": 28582,
+            "movement": {
+              "path": [
+                28580,
+                28581,
+                28582
+              ],
+              "distanceM": 8.01209086318921,
+              "receipt": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:civic:163:move:59"
+            },
+            "heldBefore": 0,
+            "harvest": {
+              "units": 0,
+              "receipts": []
+            },
+            "carcass": {
+              "units": 0,
+              "claims": [],
+              "denials": []
+            },
+            "carcassIntent": {
+              "carcass": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:carcass:7",
+              "account": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:account:carcass:7",
+              "deathId": "body:one:canonical-ecology:80013:bio04b:carcass-shared-open:wild:148:death:1796",
+              "cause": "starvation",
+              "source": 29847,
+              "workface": 29594,
+              "remaining": 159,
+              "wildConsumed": 4500,
+              "civicClaimed": 420,
+              "path": [
+                28580,
+                28581,
+                28582,
+                28835,
+                29088,
+                29341,
+                29594
+              ],
+              "claimPath": [
+                29847,
+                29594
+              ]
+            },
+            "transfer": {
+              "units": 0,
+              "receipts": []
+            },
+            "consumed": {
+              "units": 0,
+              "receipts": []
+            },
+            "unmet": 60,
+            "heldAfter": 0,
+            "active": true
+          }
+        },
+        "origin": {
+          "index": 28582,
+          "address": "body:one:ecology:732:196",
+          "owner": "world:east",
+          "world": [
+            732,
+            196
+          ],
+          "heightM": 44.918577,
+          "waterDepthM": 0.03674648458549389
+        },
+        "budget": {
+          "heldRation": 0,
+          "carryUnits": 0,
+          "dailyRation": 60,
+          "maxMoveEdges": 2,
+          "workSlotsPerDay": 1
+        },
+        "stay": {
+          "location": {
+            "index": 28582,
+            "address": "body:one:ecology:732:196",
+            "owner": "world:east",
+            "world": [
+              732,
+              196
+            ],
+            "heightM": 44.918577,
+            "waterDepthM": 0.03674648458549389
+          },
+          "food": {
+            "nearest": {
+              "source": {
+                "index": 28551,
+                "address": "body:one:ecology:608:196",
+                "owner": "world:east",
+                "world": [
+                  608,
+                  196
+                ],
+                "heightM": 38.098577,
+                "waterDepthM": 0.04558038469311863
+              },
+              "units": 12,
+              "workface": {
+                "index": 28552,
+                "address": "body:one:ecology:612:196",
+                "owner": "world:east",
+                "world": [
+                  612,
+                  196
+                ],
+                "heightM": 38.318577,
+                "waterDepthM": 0.045580384692818096
+              },
+              "route": {
+                "path": [
+                  28582,
+                  28581,
+                  28580,
+                  28579,
+                  28578,
+                  28577,
+                  28576,
+                  28575,
+                  28574,
+                  28573,
+                  28572,
+                  28571,
+                  28570,
+                  28569,
+                  28568,
+                  28567,
+                  28566,
+                  28565,
+                  28564,
+                  28563,
+                  28562,
+                  28561,
+                  28560,
+                  28559,
+                  28558,
+                  28557,
+                  28556,
+                  28555,
+                  28554,
+                  28553,
+                  28552
+                ],
+                "walkM": 120.181363,
+                "edges": 30,
+                "crossings": 0,
+                "minimumSlots": 15
+              },
+              "accessM": 4.006045,
+              "totalM": 124.187408
+            },
+            "withinWorkSlot": null,
+            "unit": "civic seed proxy quanta"
+          },
+          "timber": {
+            "nearest": {
+              "source": {
+                "index": 29088,
+                "address": "body:one:ecology:732:204",
+                "owner": "world:east",
+                "world": [
+                  732,
+                  204
+                ],
+                "heightM": 45.128681,
+                "waterDepthM": 0.02892907306524075
+              },
+              "units": 1720,
+              "workface": {
+                "index": 28835,
+                "address": "body:one:ecology:732:200",
+                "owner": "world:east",
+                "world": [
+                  732,
+                  200
+                ],
+                "heightM": 45.03521,
+                "waterDepthM": 0.03291160076877786
+              },
+              "route": {
+                "path": [
+                  28582,
+                  28835
+                ],
+                "walkM": 4.0017,
+                "edges": 1,
+                "crossings": 0,
+                "minimumSlots": 1
+              },
+              "accessM": 4.001092,
+              "totalM": 8.002792
+            },
+            "withinWorkSlot": {
+              "source": {
+                "index": 29088,
+                "address": "body:one:ecology:732:204",
+                "owner": "world:east",
+                "world": [
+                  732,
+                  204
+                ],
+                "heightM": 45.128681,
+                "waterDepthM": 0.02892907306524075
+              },
+              "units": 1720,
+              "workface": {
+                "index": 28835,
+                "address": "body:one:ecology:732:200",
+                "owner": "world:east",
+                "world": [
+                  732,
+                  200
+                ],
+                "heightM": 45.03521,
+                "waterDepthM": 0.03291160076877786
+              },
+              "route": {
+                "path": [
+                  28582,
+                  28835
+                ],
+                "walkM": 4.0017,
+                "edges": 1,
+                "crossings": 0,
+                "minimumSlots": 1
+              },
+              "accessM": 4.001092,
+              "totalM": 8.002792
+            },
+            "unit": "modeled timber alternative quanta"
+          },
+          "heldRation": 0
+        },
+        "candidates": [
+          {
+            "placeId": "place:body:one:ecology:224:216",
+            "location": {
+              "index": 29720,
+              "address": "body:one:ecology:224:216",
+              "owner": "world:basin",
+              "world": [
+                224,
+                216
+              ],
+              "heightM": 18.861136,
+              "waterDepthM": 0.04784236519457295
+            },
+            "siteRank": 1,
+            "proposal": {
+              "id": "site:14978",
+              "cell": 14978,
+              "x": 224,
+              "z": 216,
+              "elevation": 18.861136,
+              "relief": 0.4337799999999987,
+              "cover": 0.3300730613563135,
+              "score": 0.2866950613563136,
+              "address": "body:one:ecology:224:216",
+              "index": 29720,
+              "owner": "world:basin",
+              "world": [
+                224,
+                216
+              ],
+              "admitted": false,
+              "rank": 1
+            },
+            "admitted": false,
+            "route": null,
+            "minimumTravelRation": null,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 29467,
+                  "address": "body:one:ecology:224:212",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    212
+                  ],
+                  "heightM": 18.934649,
+                  "waterDepthM": 0.043297349506358544
+                },
+                "units": 57,
+                "workface": {
+                  "index": 29720,
+                  "address": "body:one:ecology:224:216",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    216
+                  ],
+                  "heightM": 18.861136,
+                  "waterDepthM": 0.04784236519457295
+                },
+                "route": {
+                  "path": [
+                    29720
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000675,
+                "totalM": 4.000675
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 29467,
+                  "address": "body:one:ecology:224:212",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    212
+                  ],
+                  "heightM": 18.934649,
+                  "waterDepthM": 0.043297349506358544
+                },
+                "units": 57,
+                "workface": {
+                  "index": 29720,
+                  "address": "body:one:ecology:224:216",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    216
+                  ],
+                  "heightM": 18.861136,
+                  "waterDepthM": 0.04784236519457295
+                },
+                "route": {
+                  "path": [
+                    29720
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000675,
+                "totalM": 4.000675
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 29467,
+                  "address": "body:one:ecology:224:212",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    212
+                  ],
+                  "heightM": 18.934649,
+                  "waterDepthM": 0.043297349506358544
+                },
+                "units": 141817,
+                "workface": {
+                  "index": 29720,
+                  "address": "body:one:ecology:224:216",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    216
+                  ],
+                  "heightM": 18.861136,
+                  "waterDepthM": 0.04784236519457295
+                },
+                "route": {
+                  "path": [
+                    29720
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000675,
+                "totalM": 4.000675
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 29467,
+                  "address": "body:one:ecology:224:212",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    212
+                  ],
+                  "heightM": 18.934649,
+                  "waterDepthM": 0.043297349506358544
+                },
+                "units": 141817,
+                "workface": {
+                  "index": 29720,
+                  "address": "body:one:ecology:224:216",
+                  "owner": "world:basin",
+                  "world": [
+                    224,
+                    216
+                  ],
+                  "heightM": 18.861136,
+                  "waterDepthM": 0.04784236519457295
+                },
+                "route": {
+                  "path": [
+                    29720
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000675,
+                "totalM": 4.000675
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "unreachable-current-graph"
+            ]
+          },
+          {
+            "placeId": "place:body:one:ecology:416:-4",
+            "location": {
+              "index": 15853,
+              "address": "body:one:ecology:416:-4",
+              "owner": "world:east",
+              "world": [
+                416,
+                -4
+              ],
+              "heightM": 27.879421,
+              "waterDepthM": 0.031080307795367933
+            },
+            "siteRank": 1,
+            "proposal": {
+              "id": "site:7915",
+              "cell": 7915,
+              "x": -88,
+              "z": -4,
+              "elevation": 27.879421,
+              "relief": 0.4585310000000007,
+              "cover": 0.3375132495766026,
+              "score": 0.2916601495766025,
+              "address": "body:one:ecology:416:-4",
+              "index": 15853,
+              "owner": "world:east",
+              "world": [
+                416,
+                -4
+              ],
+              "admitted": false,
+              "rank": 1
+            },
+            "admitted": false,
+            "route": {
+              "path": [
+                28582,
+                28329,
+                28076,
+                27823,
+                27570,
+                27317,
+                27064,
+                26811,
+                26558,
+                26305,
+                26052,
+                25799,
+                25546,
+                25293,
+                25040,
+                24787,
+                24534,
+                24281,
+                24028,
+                23775,
+                23522,
+                23269,
+                23016,
+                22763,
+                22510,
+                22257,
+                22256,
+                22255,
+                22002,
+                21749,
+                21496,
+                21495,
+                21242,
+                20989,
+                20736,
+                20483,
+                20230,
+                19977,
+                19724,
+                19471,
+                19218,
+                18965,
+                18712,
+                18459,
+                18206,
+                17953,
+                17700,
+                17447,
+                17194,
+                16941,
+                16688,
+                16687,
+                16686,
+                16685,
+                16684,
+                16683,
+                16682,
+                16681,
+                16680,
+                16679,
+                16678,
+                16677,
+                16676,
+                16675,
+                16422,
+                16169,
+                16168,
+                16167,
+                16166,
+                16165,
+                16164,
+                16163,
+                16162,
+                16161,
+                16160,
+                16159,
+                16158,
+                16157,
+                16156,
+                16155,
+                16154,
+                16153,
+                16152,
+                16151,
+                16150,
+                16149,
+                16148,
+                16147,
+                16146,
+                16145,
+                16144,
+                16143,
+                16142,
+                16141,
+                16140,
+                16139,
+                16138,
+                16137,
+                16136,
+                16135,
+                16134,
+                16133,
+                16132,
+                16131,
+                16130,
+                16129,
+                16128,
+                16127,
+                16126,
+                16125,
+                16124,
+                16123,
+                16122,
+                16121,
+                16120,
+                16119,
+                16118,
+                16117,
+                16116,
+                16115,
+                16114,
+                16113,
+                16112,
+                16111,
+                16110,
+                16109,
+                16108,
+                16107,
+                15854,
+                15853
+              ],
+              "walkM": 516.653135,
+              "edges": 129,
+              "crossings": 0,
+              "minimumSlots": 65
+            },
+            "minimumTravelRation": 3900,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 16106,
+                  "address": "body:one:ecology:416:0",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    0
+                  ],
+                  "heightM": 27.871865,
+                  "waterDepthM": 0.03180096127797546
+                },
+                "units": 199,
+                "workface": {
+                  "index": 15853,
+                  "address": "body:one:ecology:416:-4",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    -4
+                  ],
+                  "heightM": 27.879421,
+                  "waterDepthM": 0.031080307795367933
+                },
+                "route": {
+                  "path": [
+                    15853
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000007,
+                "totalM": 4.000007
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 16106,
+                  "address": "body:one:ecology:416:0",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    0
+                  ],
+                  "heightM": 27.871865,
+                  "waterDepthM": 0.03180096127797546
+                },
+                "units": 199,
+                "workface": {
+                  "index": 15853,
+                  "address": "body:one:ecology:416:-4",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    -4
+                  ],
+                  "heightM": 27.879421,
+                  "waterDepthM": 0.031080307795367933
+                },
+                "route": {
+                  "path": [
+                    15853
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000007,
+                "totalM": 4.000007
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 16106,
+                  "address": "body:one:ecology:416:0",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    0
+                  ],
+                  "heightM": 27.871865,
+                  "waterDepthM": 0.03180096127797546
+                },
+                "units": 145231,
+                "workface": {
+                  "index": 15853,
+                  "address": "body:one:ecology:416:-4",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    -4
+                  ],
+                  "heightM": 27.879421,
+                  "waterDepthM": 0.031080307795367933
+                },
+                "route": {
+                  "path": [
+                    15853
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000007,
+                "totalM": 4.000007
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 16106,
+                  "address": "body:one:ecology:416:0",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    0
+                  ],
+                  "heightM": 27.871865,
+                  "waterDepthM": 0.03180096127797546
+                },
+                "units": 145231,
+                "workface": {
+                  "index": 15853,
+                  "address": "body:one:ecology:416:-4",
+                  "owner": "world:east",
+                  "world": [
+                    416,
+                    -4
+                  ],
+                  "heightM": 27.879421,
+                  "waterDepthM": 0.031080307795367933
+                },
+                "route": {
+                  "path": [
+                    15853
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000007,
+                "totalM": 4.000007
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "insufficient-held-ration-for-minimum-travel"
+            ]
+          },
+          {
+            "placeId": "place:body:one:ecology:168:428",
+            "location": {
+              "index": 43115,
+              "address": "body:one:ecology:168:428",
+              "owner": "world:north",
+              "world": [
+                168,
+                428
+              ],
+              "heightM": 14.17902,
+              "waterDepthM": 0.03591845171217811
+            },
+            "siteRank": 1,
+            "proposal": {
+              "id": "site:5693",
+              "cell": 5693,
+              "x": 168,
+              "z": -76,
+              "elevation": 14.17902,
+              "relief": 0.5517789999999998,
+              "cover": 0.33808343644302297,
+              "score": 0.28290553644302296,
+              "address": "body:one:ecology:168:428",
+              "index": 43115,
+              "owner": "world:north",
+              "world": [
+                168,
+                428
+              ],
+              "admitted": false,
+              "rank": 1
+            },
+            "admitted": false,
+            "route": {
+              "path": [
+                28582,
+                28835,
+                29088,
+                29341,
+                29594,
+                29847,
+                29848,
+                30101,
+                30354,
+                30607,
+                30860,
+                31113,
+                31366,
+                31619,
+                31872,
+                31873,
+                31874,
+                31875,
+                32128,
+                32381,
+                32380,
+                32379,
+                32378,
+                32377,
+                32376,
+                32375,
+                32374,
+                32373,
+                32372,
+                32371,
+                32370,
+                32369,
+                32368,
+                32367,
+                32366,
+                32365,
+                32364,
+                32363,
+                32362,
+                32361,
+                32360,
+                32359,
+                32358,
+                32357,
+                32356,
+                32355,
+                32354,
+                32353,
+                32352,
+                32351,
+                32350,
+                32349,
+                32348,
+                32347,
+                32346,
+                32345,
+                32344,
+                32343,
+                32342,
+                32341,
+                32340,
+                32339,
+                32338,
+                32337,
+                32336,
+                32335,
+                32334,
+                32333,
+                32332,
+                32331,
+                32330,
+                32329,
+                32328,
+                32327,
+                32326,
+                32325,
+                32324,
+                32323,
+                32322,
+                32321,
+                32320,
+                32319,
+                32318,
+                32317,
+                32316,
+                32315,
+                32314,
+                32313,
+                32312,
+                32311,
+                32310,
+                32309,
+                32308,
+                32307,
+                32306,
+                32305,
+                32304,
+                32303,
+                32302,
+                32301,
+                32300,
+                32299,
+                32298,
+                32297,
+                32296,
+                32295,
+                32294,
+                32293,
+                32292,
+                32291,
+                32290,
+                32289,
+                32288,
+                32287,
+                32286,
+                32285,
+                32284,
+                32283,
+                32282,
+                32281,
+                32280,
+                32279,
+                32278,
+                32277,
+                32276,
+                32275,
+                32274,
+                32273,
+                32272,
+                32271,
+                32270,
+                32269,
+                32268,
+                32267,
+                32266,
+                32265,
+                32264,
+                32263,
+                32262,
+                32515,
+                32514,
+                32513,
+                32512,
+                32511,
+                32510,
+                32763,
+                33016,
+                33269,
+                33522,
+                33775,
+                34028,
+                34281,
+                34280,
+                34279,
+                34278,
+                34531,
+                34530,
+                34529,
+                34528,
+                34781,
+                35034,
+                35287,
+                35540,
+                35793,
+                36046,
+                36299,
+                36552,
+                36805,
+                37058,
+                37311,
+                37310,
+                37309,
+                37562,
+                37561,
+                37560,
+                37559,
+                37558,
+                37811,
+                37810,
+                37809,
+                37808,
+                38061,
+                38060,
+                38059,
+                38058,
+                38057,
+                38056,
+                38055,
+                38308,
+                38561,
+                38814,
+                39067,
+                39320,
+                39573,
+                39826,
+                40079,
+                40332,
+                40585,
+                40838,
+                41091,
+                41344,
+                41597,
+                41850,
+                42103,
+                42356,
+                42609,
+                42862,
+                43115
+              ],
+              "walkM": 829.079572,
+              "edges": 207,
+              "crossings": 2,
+              "minimumSlots": 104
+            },
+            "minimumTravelRation": 6240,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 43368,
+                  "address": "body:one:ecology:168:432",
+                  "owner": "world:north",
+                  "world": [
+                    168,
+                    432
+                  ],
+                  "heightM": 14.222261,
+                  "waterDepthM": 0.03277590244454148
+                },
+                "units": 154,
+                "workface": {
+                  "index": 43115,
+                  "address": "body:one:ecology:168:428",
+                  "owner": "world:north",
+                  "world": [
+                    168,
+                    428
+                  ],
+                  "heightM": 14.17902,
+                  "waterDepthM": 0.03591845171217811
+                },
+                "route": {
+                  "path": [
+                    43115
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 43368,
+                  "address": "body:one:ecology:168:432",
+                  "owner": "world:north",
+                  "world": [
+                    168,
+                    432
+                  ],
+                  "heightM": 14.222261,
+                  "waterDepthM": 0.03277590244454148
+                },
+                "units": 154,
+                "workface": {
+                  "index": 43115,
+                  "address": "body:one:ecology:168:428",
+                  "owner": "world:north",
+                  "world": [
+                    168,
+                    428
+                  ],
+                  "heightM": 14.17902,
+                  "waterDepthM": 0.03591845171217811
+                },
+                "route": {
+                  "path": [
+                    43115
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 43368,
+                  "address": "body:one:ecology:168:432",
+                  "owner": "world:north",
+                  "world": [
+                    168,
+                    432
+                  ],
+                  "heightM": 14.222261,
+                  "waterDepthM": 0.03277590244454148
+                },
+                "units": 144099,
+                "workface": {
+                  "index": 43115,
+                  "address": "body:one:ecology:168:428",
+                  "owner": "world:north",
+                  "world": [
+                    168,
+                    428
+                  ],
+                  "heightM": 14.17902,
+                  "waterDepthM": 0.03591845171217811
+                },
+                "route": {
+                  "path": [
+                    43115
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 43368,
+                  "address": "body:one:ecology:168:432",
+                  "owner": "world:north",
+                  "world": [
+                    168,
+                    432
+                  ],
+                  "heightM": 14.222261,
+                  "waterDepthM": 0.03277590244454148
+                },
+                "units": 144099,
+                "workface": {
+                  "index": 43115,
+                  "address": "body:one:ecology:168:428",
+                  "owner": "world:north",
+                  "world": [
+                    168,
+                    428
+                  ],
+                  "heightM": 14.17902,
+                  "waterDepthM": 0.03591845171217811
+                },
+                "route": {
+                  "path": [
+                    43115
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "native civic cross-owner movement not qualified",
+              "insufficient-held-ration-for-minimum-travel"
+            ]
+          },
+          {
+            "placeId": "place:body:one:ecology:672:428",
+            "location": {
+              "index": 43241,
+              "address": "body:one:ecology:672:428",
+              "owner": "world:northeast",
+              "world": [
+                672,
+                428
+              ],
+              "heightM": 41.899018,
+              "waterDepthM": 0.03591838837948433
+            },
+            "siteRank": 1,
+            "proposal": {
+              "id": "site:5693",
+              "cell": 5693,
+              "x": 168,
+              "z": -76,
+              "elevation": 41.899018,
+              "relief": 0.5517820000000029,
+              "cover": 0.33808835065194315,
+              "score": 0.28291015065194286,
+              "address": "body:one:ecology:672:428",
+              "index": 43241,
+              "owner": "world:northeast",
+              "world": [
+                672,
+                428
+              ],
+              "admitted": false,
+              "rank": 1
+            },
+            "admitted": false,
+            "route": {
+              "path": [
+                28582,
+                28835,
+                29088,
+                29341,
+                29594,
+                29847,
+                29848,
+                30101,
+                30354,
+                30607,
+                30860,
+                31113,
+                31366,
+                31619,
+                31872,
+                31873,
+                31874,
+                31875,
+                32128,
+                32381,
+                32634,
+                32887,
+                33140,
+                33393,
+                33646,
+                33899,
+                34152,
+                34405,
+                34658,
+                34911,
+                35164,
+                35417,
+                35670,
+                35923,
+                36176,
+                36429,
+                36682,
+                36935,
+                37188,
+                37441,
+                37694,
+                37947,
+                38200,
+                38453,
+                38706,
+                38959,
+                39212,
+                39465,
+                39718,
+                39717,
+                39716,
+                39715,
+                39714,
+                39713,
+                39712,
+                39711,
+                39710,
+                39709,
+                39708,
+                39707,
+                39706,
+                39705,
+                39704,
+                39957,
+                40210,
+                40463,
+                40716,
+                40969,
+                41222,
+                41475,
+                41728,
+                41981,
+                42234,
+                42487,
+                42740,
+                42993,
+                43246,
+                43245,
+                43244,
+                43243,
+                43242,
+                43241
+              ],
+              "walkM": 324.321657,
+              "edges": 81,
+              "crossings": 1,
+              "minimumSlots": 41
+            },
+            "minimumTravelRation": 2460,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 43494,
+                  "address": "body:one:ecology:672:432",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    432
+                  ],
+                  "heightM": 41.94226,
+                  "waterDepthM": 0.03277570936959127
+                },
+                "units": 153,
+                "workface": {
+                  "index": 43241,
+                  "address": "body:one:ecology:672:428",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    428
+                  ],
+                  "heightM": 41.899018,
+                  "waterDepthM": 0.03591838837948433
+                },
+                "route": {
+                  "path": [
+                    43241
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 43494,
+                  "address": "body:one:ecology:672:432",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    432
+                  ],
+                  "heightM": 41.94226,
+                  "waterDepthM": 0.03277570936959127
+                },
+                "units": 153,
+                "workface": {
+                  "index": 43241,
+                  "address": "body:one:ecology:672:428",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    428
+                  ],
+                  "heightM": 41.899018,
+                  "waterDepthM": 0.03591838837948433
+                },
+                "route": {
+                  "path": [
+                    43241
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 43494,
+                  "address": "body:one:ecology:672:432",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    432
+                  ],
+                  "heightM": 41.94226,
+                  "waterDepthM": 0.03277570936959127
+                },
+                "units": 144091,
+                "workface": {
+                  "index": 43241,
+                  "address": "body:one:ecology:672:428",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    428
+                  ],
+                  "heightM": 41.899018,
+                  "waterDepthM": 0.03591838837948433
+                },
+                "route": {
+                  "path": [
+                    43241
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 43494,
+                  "address": "body:one:ecology:672:432",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    432
+                  ],
+                  "heightM": 41.94226,
+                  "waterDepthM": 0.03277570936959127
+                },
+                "units": 144091,
+                "workface": {
+                  "index": 43241,
+                  "address": "body:one:ecology:672:428",
+                  "owner": "world:northeast",
+                  "world": [
+                    672,
+                    428
+                  ],
+                  "heightM": 41.899018,
+                  "waterDepthM": 0.03591838837948433
+                },
+                "route": {
+                  "path": [
+                    43241
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.000234,
+                "totalM": 4.000234
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "native civic cross-owner movement not qualified",
+              "insufficient-held-ration-for-minimum-travel"
+            ]
+          },
+          {
+            "placeId": "place:body:one:ecology:556:132",
+            "location": {
+              "index": 24490,
+              "address": "body:one:ecology:556:132",
+              "owner": "world:east",
+              "world": [
+                556,
+                132
+              ],
+              "heightM": 32.076465,
+              "waterDepthM": 0.0800757044932229
+            },
+            "siteRank": 5,
+            "proposal": {
+              "id": "site:12268",
+              "cell": 12268,
+              "x": 52,
+              "z": 132,
+              "elevation": 32.076465,
+              "relief": 0.740796999999997,
+              "cover": 0.34991270986104905,
+              "score": 0.27583300986104936,
+              "address": "body:one:ecology:556:132",
+              "index": 24490,
+              "owner": "world:east",
+              "world": [
+                556,
+                132
+              ],
+              "admitted": false,
+              "rank": 5
+            },
+            "admitted": false,
+            "route": {
+              "path": [
+                28582,
+                28329,
+                28328,
+                28327,
+                28074,
+                28073,
+                27820,
+                27819,
+                27818,
+                27565,
+                27312,
+                27059,
+                27058,
+                26805,
+                26552,
+                26299,
+                26298,
+                26297,
+                26296,
+                26295,
+                26294,
+                26293,
+                26292,
+                26291,
+                26290,
+                26289,
+                26288,
+                26287,
+                26286,
+                26285,
+                26284,
+                26283,
+                26030,
+                25777,
+                25524,
+                25271,
+                25018,
+                24765,
+                24512,
+                24511,
+                24510,
+                24509,
+                24508,
+                24507,
+                24506,
+                24505,
+                24504,
+                24503,
+                24502,
+                24501,
+                24500,
+                24499,
+                24498,
+                24497,
+                24496,
+                24495,
+                24494,
+                24493,
+                24492,
+                24491,
+                24490
+              ],
+              "walkM": 240.345569,
+              "edges": 60,
+              "crossings": 0,
+              "minimumSlots": 30
+            },
+            "minimumTravelRation": 1800,
+            "food": {
+              "nearest": {
+                "source": {
+                  "index": 24237,
+                  "address": "body:one:ecology:556:128",
+                  "owner": "world:east",
+                  "world": [
+                    556,
+                    128
+                  ],
+                  "heightM": 31.935875,
+                  "waterDepthM": 0.09050823620014806
+                },
+                "units": 89,
+                "workface": {
+                  "index": 24490,
+                  "address": "body:one:ecology:556:132",
+                  "owner": "world:east",
+                  "world": [
+                    556,
+                    132
+                  ],
+                  "heightM": 32.076465,
+                  "waterDepthM": 0.0800757044932229
+                },
+                "route": {
+                  "path": [
+                    24490
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.00247,
+                "totalM": 4.00247
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 24237,
+                  "address": "body:one:ecology:556:128",
+                  "owner": "world:east",
+                  "world": [
+                    556,
+                    128
+                  ],
+                  "heightM": 31.935875,
+                  "waterDepthM": 0.09050823620014806
+                },
+                "units": 89,
+                "workface": {
+                  "index": 24490,
+                  "address": "body:one:ecology:556:132",
+                  "owner": "world:east",
+                  "world": [
+                    556,
+                    132
+                  ],
+                  "heightM": 32.076465,
+                  "waterDepthM": 0.0800757044932229
+                },
+                "route": {
+                  "path": [
+                    24490
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.00247,
+                "totalM": 4.00247
+              },
+              "unit": "civic seed proxy quanta"
+            },
+            "timber": {
+              "nearest": {
+                "source": {
+                  "index": 24237,
+                  "address": "body:one:ecology:556:128",
+                  "owner": "world:east",
+                  "world": [
+                    556,
+                    128
+                  ],
+                  "heightM": 31.935875,
+                  "waterDepthM": 0.09050823620014806
+                },
+                "units": 149693,
+                "workface": {
+                  "index": 24490,
+                  "address": "body:one:ecology:556:132",
+                  "owner": "world:east",
+                  "world": [
+                    556,
+                    132
+                  ],
+                  "heightM": 32.076465,
+                  "waterDepthM": 0.0800757044932229
+                },
+                "route": {
+                  "path": [
+                    24490
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.00247,
+                "totalM": 4.00247
+              },
+              "withinWorkSlot": {
+                "source": {
+                  "index": 24237,
+                  "address": "body:one:ecology:556:128",
+                  "owner": "world:east",
+                  "world": [
+                    556,
+                    128
+                  ],
+                  "heightM": 31.935875,
+                  "waterDepthM": 0.09050823620014806
+                },
+                "units": 149693,
+                "workface": {
+                  "index": 24490,
+                  "address": "body:one:ecology:556:132",
+                  "owner": "world:east",
+                  "world": [
+                    556,
+                    132
+                  ],
+                  "heightM": 32.076465,
+                  "waterDepthM": 0.0800757044932229
+                },
+                "route": {
+                  "path": [
+                    24490
+                  ],
+                  "walkM": 0,
+                  "edges": 0,
+                  "crossings": 0,
+                  "minimumSlots": 0
+                },
+                "accessM": 4.00247,
+                "totalM": 4.00247
+              },
+              "unit": "modeled timber alternative quanta"
+            },
+            "eligibleForSurvey": false,
+            "reasons": [
+              "insufficient-held-ration-for-minimum-travel"
+            ]
+          }
+        ],
+        "choice": {
+          "kind": "stay-local-search",
+          "placeId": null,
+          "reason": "no qualified improvement over local search within held ration and movement authority"
+        },
+        "graph": {
+          "edges": 127512,
+          "open": 89005,
+          "openLocal": 88994,
+          "openCross": 11,
+          "wet": 28960,
+          "steep": 9538,
+          "nativeCrossDenied": 9,
+          "nativeLocalDenied": 0
+        },
+        "unknowns": [
+          "future source renewal and route passability",
+          "en-route procurement and return trip",
+          "drinking water, bearing, material conversion, occupancy and capacity"
+        ],
+        "qualification": "first actual completed personal ration deficit; conditional snapshot alternatives only; no admission, movement, stock reservation, or ownership",
+        "status": "pending",
+        "admitted": false
+      },
+      "priorTerminal": "1673b144ed143d6dbb89fcca1db64d417afb49b0028c17d31d1e8e853b9ff563",
+      "terminal": "6a8269687fa71121a3461699bc689518003c7985e6c9d86ba882b55e04a6aea0"
+    }
+  ]
+}
