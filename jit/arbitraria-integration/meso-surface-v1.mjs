@@ -25,7 +25,7 @@ export function createMesoSurface(frame,{reference=null,previous=null,chunkCells
   const c=corners(i,j),x=i*s-half,z=j*s-half,residual=reference?c.map((h,k)=>h-reference.sample(x+(k%2)*s,z+Math.floor(k/2)*s)):null;
   const cell={i,j,c,residual,level:1,metric:0,refKey:reference?.cellKey(i,j,x,z,s)??null};
   if(reference){for(const u of [.25,.5,.75])for(const v of [.25,.5,.75])cell.metric=Math.max(cell.metric,Math.abs(targetAt(cell,u,v)-tri(c,u,v)));}else cell.metric=Math.abs(c[0]+c[3]-c[1]-c[2])/4;
-  cell.level=levelFor(cell.metric);info[at(i,j)]=cell;
+  cell.level=Math.max(levelFor(cell.metric),reference?.minimumLevel?.(i,j,x,z,s)??1);check([1,2,4,8,16].includes(cell.level),'admitted resolution level');info[at(i,j)]=cell;
  }
  const chunks=new Map(),cells=[],changedCells=[],dirtyChunks=new Set(),chunkN=Math.ceil(N/chunkCells);let refined=0,transitions=0,maxResidual=0,oldVolume=0,newVolume=0,boundedFallbacks=0,triangles=0,vertices=0;
  function build(cell,edge){
