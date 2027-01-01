@@ -41,8 +41,12 @@ export function plateProposal(region,priorFeatures,input){
  check([dx,dz,normalRate,tangentRate,requestedM].every(finite),'motion overflow');
  const epsilon=1e-12;
  const classification=normalRate < -epsilon?'convergence':normalRate > epsilon?'divergence':Math.abs(tangentRate)>epsilon?'transform':'stationary';
- const operation={convergence:'fold',divergence:'fault',transform:'fault',stationary:'observation'}[classification];
- const amplitude=classification==='stationary'?0:Math.min(input.maxAmplitudeM,requestedM),featureId='plate:'+b.id+':'+input.tick;
+ const model=input.responseModel??'legacy-v1';check(['legacy-v1','distinct-v2'].includes(model),'response model');
+ const distinct=model==='distinct-v2';
+ const operation=(distinct?{convergence:'uplift-fold',divergence:'rift',transform:'shear',stationary:'observation'}:{convergence:'fold',divergence:'fault',transform:'fault',stationary:'observation'})[classification];
+ const effectiveM=distinct?Math.abs(classification==='transform'?tangentRate:normalRate)*input.durationYears:requestedM;
+ const amplitude=classification==='stationary'?0:Math.min(input.maxAmplitudeM,effectiveM,distinct?b.radius*.35:Infinity),featureId='plate:'+b.id+':'+input.tick;
  const tectonic={schema:1,source:'regional-plate-kinematic-proxy-v1',region:region.id,body:identity.body.id,eventId:'epoch:'+featureId,featureId,previousFeature:prev.at(-1)?.id??null,epochStart:input.tick-input.durationYears,epochEnd:input.tick,durationYears:input.durationYears,boundary:{id:b.id,left:b.left.id,right:b.right.id,x:b.x,z:b.z,radius:b.radius,normal:b.normal.slice()},velocities:{left:b.left.velocity.slice(),right:b.right.velocity.slice(),relative:[dx,dz],unit:'m/year'},normalRate,tangentRate,classification,operation,requestedM,amplitudeM:amplitude,amplitudeLimitM:input.maxAmplitudeM,limitations:operation==='fault'?'divergence/transform share legacy vertical fault proxy':operation==='fold'?'legacy heightfield fold; not material conserving or mantle physics':'no displacement'};
+ if(distinct){tectonic.schema=2;tectonic.source='regional-plate-kinematic-proxy-v2';tectonic.responseModel=model;tectonic.effectiveMotionM=effectiveM;tectonic.lateralSign=Math.sign(tangentRate);tectonic.limitations=({ 'uplift-fold':'bounded positive ridge and qualified folding; no calibrated crustal volume balance','rift':'bounded negative rift; no crustal mass model','shear':'bounded tangential inverse heightfield remap; horizontal field retained, material conservation unsupported','observation':'no displacement'})[operation];}
  return {id:featureId,tick:input.tick,kind:operation,x:b.x,z:b.z,radius:b.radius,amplitude,angle:Math.atan2(b.normal[1],b.normal[0]),tectonic};
 }
