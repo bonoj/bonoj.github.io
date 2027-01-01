@@ -1,0 +1,19 @@
+name: Arbitraria DT004R2 native cross-scale gate
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/dt004r2-native-request.json']
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node --max-old-space-size=6144 jit/arbitraria-integration/tests/dt004r2-native.mjs
