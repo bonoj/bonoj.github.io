@@ -2,7 +2,7 @@
 // character rigs consume contact targets, never translate independently.
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),smooth=x=>x*x*(3-2*x),TAU=2*Math.PI;
 const add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,v)=>a.map(x=>x*v),dot=(a,b)=>a.reduce((v,x,i)=>v+x*b[i],0),norm=a=>mul(a,1/(Math.hypot(...a)||1)),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],mix=(a,b,u)=>a.map((x,i)=>x+(b[i]-x)*u),angle=(a,b,u)=>a+Math.atan2(Math.sin(b-a),Math.cos(b-a))*u;
-export const ANIMATION_PROFILES=Object.freeze({human:Object.freeze({stride:.94,lift:.13,groups:2}),herbivore:Object.freeze({stride:.60,lift:.11,groups:4}),trophic:Object.freeze({stride:.53,lift:.095,groups:4})});
+export const ANIMATION_PROFILES=Object.freeze({human:Object.freeze({stride:.94,lift:.13,groups:2,swingSteps:1}),herbivore:Object.freeze({stride:.60,lift:.11,groups:4,swingSteps:1.65}),trophic:Object.freeze({stride:.53,lift:.095,groups:4,swingSteps:1.65})});
 export const CONTACT_PIPELINE='contact-pipeline-v1';
 export function circuitPoint({origin,radius,heading,direction},distance){const t=direction*distance/radius,forward=Math.sin(t)*radius*direction,side=(1-Math.cos(t))*radius*direction;return {position:[origin[0]+Math.sin(heading)*forward+Math.cos(heading)*side,origin[1],origin[2]+Math.cos(heading)*forward-Math.sin(heading)*side],heading:heading+t};}
 export function localCircuit({origin,heading,seed,start,end,tick}){
@@ -25,8 +25,8 @@ function anchor(path,d,side,fore){const q=path.sample(d),h=q.heading;return {pos
 // Explicit alternating footfall sequence. A stance's target is a fixed
 // world-space point, keyed by its touchdown, until the next swing begins.
 export function planContacts({path,profile,feet}){
- const n=profile.groups,k=path.scale??1,L=path.length,d=clamp(path.distance,0,L),count=L>1e-7?Math.max(n,Math.ceil(L/(profile.stride*k/n)/n)*n):0,step=count?L/count:0,j=count?Math.min(count-1,Math.floor(d/step)):0,u=count?clamp((d-j*step)/step,0,1):0;
- const contacts={};for(const f of feet){const g=f.group,prev=j-((j-g+n)%n),swing=count>0&&j%n===g&&d>0&&d<L,land=i=>i<0?0:i>=count-n?L:Math.min(L,(i+1+(n-1)/2)*step),prior=swing?prev-n:prev,from=anchor(path,count?land(prior):0,f.side,f.fore),dest=swing?anchor(path,land(j),f.side,f.fore):from,t=swing?smooth(u):0,lift=swing?profile.lift*k*Math.sin(Math.PI*u):0;
+ const n=profile.groups,k=path.scale??1,L=path.length,d=clamp(path.distance,0,L),count=L>1e-7?Math.max(n,Math.ceil(L/(profile.stride*k/n)/n)*n):0,step=count?L/count:0,phase=count?d/step:0,duty=profile.swingSteps??1;
+ const contacts={};for(const f of feet){const g=f.group,j=count?Math.min(count-1,g+n*Math.floor((phase-g)/n)):-n,begin=j*step,finish=Math.min(L,(j+duty)*step),swing=count>0&&j>=0&&d>0&&d<L&&d>=begin&&d<finish,u=swing?clamp((d-begin)/(finish-begin),0,1):0,land=i=>i<0?0:i>=count-n?L:Math.min(L,(i+(n+duty)/2)*step),prior=swing?j-n:j,from=anchor(path,count?land(prior):0,f.side,f.fore),dest=swing?anchor(path,land(j),f.side,f.fore):from,t=swing?smooth(u):0,lift=swing?profile.lift*k*Math.sin(Math.PI*u):0;
  // At the exact beginning/end all support feet meet the stationary pose.
  const endpoint=d<=0||d>=L,at=endpoint?anchor(path,d,f.side,f.fore):null,point=at??{position:mix(from.position,dest.position,t),heading:angle(from.heading,dest.heading,t)};
  contacts[f.id]={...point,lift,stance:!swing||endpoint,contactId:path.id+':'+f.id+':'+(endpoint?(d>=L?'end':'start'):prior),phase:swing?u:0};}
