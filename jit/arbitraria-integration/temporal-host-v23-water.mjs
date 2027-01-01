@@ -25,9 +25,9 @@ import {plantSurface,vegetationReceipt,installVegetationFinish} from '../arbitra
 import {foundationFootprint,createContactField,installContactFinish} from '../arbitraria-visual/visual-contact.mjs?v=visual-v06';
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 import {createMesoProjection} from './meso-world-projection-v2.mjs';
-import {geologicalRegion} from './geological-region-input.mjs?v=ts04';
+import {loadGeologicalRegion} from './resolved-region-loader.mjs';
 const deepTime=document.body.dataset.specimen==='geological';
-let deepInput=deepTime?geologicalRegion(new URLSearchParams(location.search).get('case')??'water-rain'):null;
+let deepInput=deepTime?await loadGeologicalRegion(new URLSearchParams(location.search).get('case')??'water-rain'):null;
 const seasonMode=document.body.dataset.specimen==='season-cargo',constructionMode=seasonMode||document.body.dataset.specimen==='component-cargo',cargoMode=constructionMode||document.body.dataset.specimen==='cargo',metabolic=document.body.dataset.specimen==='metabolism',localMode=cargoMode||metabolic,multi=localMode||document.body.dataset.specimen==='civilizations',woodland=multi||document.body.dataset.specimen==='woodland';
 const metabolismData=metabolic?await (await fetch('../arbitraria-visual/metabolism-data.json?v=met002')).json():null;if(metabolic&&(metabolismData.kind!=='metabolism-local-loop'||metabolismData.worldTick!==144))throw Error('metabolic witness identity');
 const cargoData=seasonMode?await (await fetch('../arbitraria-visual/season-cargo-data.json?v=met005')).json():constructionMode?await (await fetch('../arbitraria-visual/component-cargo-data.json?v=met004')).json():cargoMode?await (await fetch('../arbitraria-visual/cargo-data.json?v=met003')).json():null;if(cargoMode&&(cargoData.kind!==(seasonMode?'metabolism-season-history':constructionMode?'metabolism-construction-history':'metabolism-cargo-history')||cargoData.worldTick!==144))throw Error('cargo witness identity');const localData=metabolismData??cargoData;let cargoCase=cargoMode?cargoData.cases.find(c=>c.kind===cargoData.defaultCase):null;
@@ -398,7 +398,7 @@ export function applyOperationalFrame(receipt,water,{preservePlants=false}={}){
 let deepGround=null,mesoReport=null;
 export async function geologicalProjection(mode=null){
  if(!deepTime)throw Error('geological region input required');
- const next=mode===null||mode===deepInput.mode?deepInput:geologicalRegion(mode);
+ const next=mode===null||mode===deepInput.mode?deepInput:await loadGeologicalRegion(mode);
  if(next.region!==deepInput.region||next.frame.size!==growth.frame.size||next.frame.spacing!==growth.frame.spacing)throw Error('region identity');
  if(!next.frame.cover.every((a,i)=>a.every((v,j)=>v===deepInput.frame.cover[i][j])))throw Error('geological cover change requires ecology admission');
  if(!mesoProjection){
@@ -413,6 +413,6 @@ export async function geologicalProjection(mode=null){
  if(!dynamicLighting)$('dynamic-lighting').onclick();solarMinute=solarClock=720;syncSolar();weatherRunning=false;if(mesoReport.initial)setView({target:[0,8,0],distance:470,tilt:.98,angle:.72},{name:'geological region',duration:0});
  const digest=async a=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(a)))),v=>v.toString(16).padStart(2,'0')).join('');
  const heightSHA=await digest(next.frame.heights),mesoSHA=await digest(mesoReport.witnesses);delete mesoReport.witnesses;
- const report={mode:next.mode,epoch:next.epoch,region:next.region,heightSHA,mesoSHA,vertices:mesoReport.actualVertices,maximumHeightError:mesoReport.maxVertexErrorM,groundPreserved:mesoProjection.root===deepGround,shadow:shadowChoice,buildings:buildings.length,sites:sites.length,actors:actualActors.children.length,featureKinds:next.features.map(f=>f.kind),craters:next.features.filter(f=>f.naturalImpact).map(f=>{const a=f.naturalImpact;return {id:f.id,cutM3:a.cutM3,fillM3:a.fillM3,netQuanta:a.netQuanta,radiusM:a.supportRadiusM/1.65};}),volcanism:next.sources.map(s=>({id:s.id,depositedM3:s.depositedQuanta*s.volumePerQuantumM3,remainingM3:s.remainingQuanta*s.volumePerQuantumM3,heatRemaining:s.remainingHeatUnits})),waterResidual:next.water.input-next.water.exported-next.water.evaporated-next.water.storage,hydrology:next.landscape??null,meso:mesoReport,source:'native conforming meso physical surface + integrated Strand locality projection'};
+ const report={mode:next.mode,epoch:next.epoch,region:next.region,heightSHA,mesoSHA,vertices:mesoReport.actualVertices,maximumHeightError:mesoReport.maxVertexErrorM,groundPreserved:mesoProjection.root===deepGround,shadow:shadowChoice,buildings:buildings.length,sites:sites.length,actors:actualActors.children.length,featureKinds:next.features.map(f=>f.kind),craters:next.features.filter(f=>f.naturalImpact).map(f=>{const a=f.naturalImpact;return {id:f.id,cutM3:a.cutM3,fillM3:a.fillM3,netQuanta:a.netQuanta,radiusM:a.supportRadiusM/1.65};}),volcanism:next.sources.map(s=>({id:s.id,depositedM3:s.depositedQuanta*s.volumePerQuantumM3,remainingM3:s.remainingQuanta*s.volumePerQuantumM3,heatRemaining:s.remainingHeatUnits})),waterResidual:next.water.input-next.water.exported-next.water.evaporated-next.water.storage,hydrology:next.landscape??null,projectionSource:next.projectionSource??null,meso:mesoReport,source:'native conforming meso physical surface + integrated Strand locality projection'};
  document.body.dataset.geologicalProjection=JSON.stringify(report);document.body.dataset.terrainGeometry=JSON.stringify(mesoReport);weatherStep(0);dirty=true;return report;
 }

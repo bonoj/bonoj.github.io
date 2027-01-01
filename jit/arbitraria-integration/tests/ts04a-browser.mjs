@@ -22,9 +22,9 @@ try{
   assert.ok(r.maximumHeightError<1e-4&&r.groundPreserved&&r.shadow==='off');assert.equal(r.buildings+r.actors+r.sites,0);
   assert.equal(r.meso.refinedCells,m.report.refinedCells);assert.equal(r.meso.triangles,m.report.triangles);assert.equal(r.meso.actualTriangles,m.report.triangles);
   assert.ok(r.meso.maxCellVolumeResidualM3<1e-7);
-  if(native.resolvedWater){const w=r.meso.resolvedWater,nw=native.resolvedWater;assert.ok(w);assert.ok(Math.abs(w.finiteVolume-nw.storage)<1e-5&&Math.abs(w.area-nw.wetArea.reduce((a,b)=>a+b,0))<1e-5&&w.maxDatumError<1e-4);assert.ok(Math.abs(r.waterResidual)<1e-5);assert.deepEqual(r.hydrology.water,native.landscape.water);assert.equal(r.hydrology.grossMovedM3,native.landscape.grossMovedM3);}else assert.equal(r.meso.resolvedWater,null);
+  if(native.resolvedWater){const w=r.meso.resolvedWater,nw=native.resolvedWater;assert.ok(w);assert.ok(Math.abs(w.finiteVolume-nw.storage)<1e-5&&Math.abs(w.area-nw.wetArea.reduce((a,b)=>a+b,0))<1e-5&&w.maxDatumError<1e-4);assert.ok(Math.abs(r.waterResidual)<1e-5);assert.deepEqual(r.hydrology.water,native.landscape.water);assert.equal(r.hydrology.grossMovedM3,native.landscape.grossMovedM3);assert.equal(r.projectionSource.canonicalSHA,createHash('sha256').update(native.geology.canonical()).digest('hex'));assert.equal(r.projectionSource.waterSHA,sha(native.resolvedWater));}else assert.equal(r.meso.resolvedWater,null);
   await page.waitForTimeout(120);const draw=await page.locator('body').getAttribute('data-scene-submission');assert.ok(draw&&JSON.parse(draw).triangles>0);
-  results.push({mode:r.mode,sha:r.heightSHA,mesoSHA:r.mesoSHA,meshError:r.maximumHeightError,meso:r.meso,draw:JSON.parse(draw).triangles,shadow:r.shadow,hydrology:r.hydrology?.water??null,sediment:r.hydrology?.grossMovedM3??0});previous=m;
+  results.push({mode:r.mode,sha:r.heightSHA,mesoSHA:r.mesoSHA,meshError:r.maximumHeightError,meso:r.meso,draw:JSON.parse(draw).triangles,shadow:r.shadow,hydrology:r.hydrology?.water??null,sediment:r.hydrology?.grossMovedM3??0,worker:r.projectionSource??null});previous=m;
  }
  assert.deepEqual(errors,[]);assert.equal(results[0].mesoSHA,results.at(-1).mesoSHA);
  console.log('TS04A_BROWSER '+JSON.stringify({live,results,viewport:[430,740],errors}));

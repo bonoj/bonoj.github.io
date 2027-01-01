@@ -87,6 +87,13 @@ export function createMesoSurface(frame,{reference=null,previous=null,chunkCells
  return {size:n,spacing:s,half,chunkCells,chunkN,cells,chunks,changedCells,dirtyChunks:[...dirtyChunks].sort((a,b)=>a-b),sample,report:{sourceNodes:n*n,refinedCells:refined,transitionCells:transitions,totalCells:N*N,triangles,cellVertexRefs:vertices,changedCells:changedCells.length,dirtyChunks:dirtyChunks.size,totalChunks:chunkN*chunkN,maxCellVolumeResidualM3:maxResidual,globalIntegralDeltaM3:newVolume-oldVolume,boundedFallbacks,reference:reference?'qualified analytic model with exact recorded anchors; volume not inferred':'discrete conservative reconstruction; old per-cell triangle integral, range and boundary preserved; no subgrid geological oracle'}};
 }
 export function createGeologicalMeso(region,previous=null){
+ // An explicitly native worker-projected packet is a read-only representation
+ // of the completed discrete region, not a second geological mutation owner.
+ if(!region.geology){
+  const p=region.projectionSource;
+  check(p?.schema===1&&p.owner==='native-resolved-landscape-worker'&&p.representation==='discrete-conservative'&&p.region===region.region&&p.epoch===region.epoch&&typeof p.canonicalSHA==='string'&&region.resolvedWater?.epoch===region.epoch,'unqualified worker region packet');
+  return createMesoSurface(region.frame,{reference:null,previous});
+ }
  const survey=region.geology.featureSurvey(),d=survey.describe(),analytic=d.initialPrior.representation==='verified-analytic-model'&&d.features.every(f=>['analytic-component','no-displacement'].includes(f.representation));
  let reference=null;if(analytic){const shapes=d.features.filter(x=>x.representation==='analytic-component'),state=region.geology.snapshot();
   reference={sample:(x,z)=>Math.round((Math.round(survey.query({x,z}).initialModelReferenceM*1e6)/1e6+shapes.reduce((sum,f)=>sum+(survey.featureSample({id:f.id,x,z}).deltaM??0),0))*1e6)/1e6,cellKey:(i,j,x,z,s)=>'prior:'+d.initialPrior.seed+':'+shapes.filter(f=>Math.hypot(x+s/2-f.support.x,z+s/2-f.support.z)<f.support.radiusM+s).map(f=>{const k=state.entities[f.id].data;return JSON.stringify([f.id,k.kind,k.x,k.z,k.radius,k.amplitude,k.angle]);}).join('|')};
