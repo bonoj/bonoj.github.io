@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "baselineSource": "6292c9963bf81fb8dffb2bab5bb57212122fe350",
+  "baselineRun": 53094147139,
+  "expected128WaterSHA": "85b8303d4ae7a751e00e51f393cc3bb1b48c53e173f002a52f6812c1d89c19ec",
+  "reason": "128-sweep no-evap reference remains dynamic (~2.5% gross/stock; almost 50 km internal >1cm steps). Extend *only* the original law and matched initial storm to 1024 sweeps to characterize long-horizon retention without tuning parameters; verify exact 128 checkpoint. Report support-component finite-volume bins to distinguish trace pockets from meaningful stock; no new threshold or physical-time claim. Candidate comparator remains 128 sweeps. Actual static convergence not presumed.",
+  "checkpoints": [
+    0,
+    2,
+    8,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "at": "2027-01-01T05:26:54.962Z"
+}
