@@ -1,0 +1,22 @@
+name: Arbitraria HUD01 browser
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/hud01-browser-request.json, jit/arbitraria-integration/hud01-live-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock three@0.160.0 three-mesh-bvh@0.8.3 playwright@1.51.1
+      - run: npx playwright install chromium
+      - run: |
+          if git show --format= --name-only HEAD | grep -q 'hud01-live-request.json'; then
+            node jit/arbitraria-integration/tests/hud01-browser.mjs open carcass-funded-open --live
+          else
+            node jit/arbitraria-integration/tests/hud01-browser.mjs open carcass-funded-open
+          fi
