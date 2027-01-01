@@ -46,6 +46,10 @@
     {
       "path": "jit/arbitraria-integration/living-geology.html",
       "sha": "09f85c1fe2ef5e6494166180fca1a4d9055bd3ef"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+      "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
     }
   ],
   "native": {
@@ -3307,5 +3311,10 @@
       "chunks": 169
     }
   },
-  "qualification": "actual fresh livingLandscape and causal world, uninhabited, exact immutable historical/native geometry and authored control; no inherited material/water/civic stock or active signed patch"
+  "qualification": "actual fresh livingLandscape and causal world, uninhabited, exact immutable historical/native geometry and authored control; no inherited material/water/civic stock or active signed patch",
+  "relayRepair": {
+    "priorPublication": "dd3b561755a96e193d04d316bbce909e2389a445",
+    "priorLiveRun": 53104527210,
+    "reason": "Exact published bytes verified but live boot timed out: newly used existing regionalSites module was absent from master; copy exact qualified public execution-branch blob. No runtime source change."
+  }
 }
