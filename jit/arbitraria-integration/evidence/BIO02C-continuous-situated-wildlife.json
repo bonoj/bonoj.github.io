@@ -1,0 +1,5482 @@
+{
+  "schema": 1,
+  "receipt": {
+    "id": "BIO02C-continuous-situated-wildlife",
+    "status": "complete",
+    "at": "2027-01-01T10:46:05.317Z",
+    "source": "37fd51f15fd47df6ded51ff9f56b203130b6acdf",
+    "nativeSource": "f6b1f85d760eceaede173599c2c9635b0d5d8ec2",
+    "nativeRun": 53125836578,
+    "fourthNativeSource": "c313d90a1040642248aeffdeacb9490818e3366a",
+    "fourthNativeRun": 53126752678,
+    "poseSource": "8212122dc6a9700ceaca455dc17d22f576941d55",
+    "poseRun": 53126477619,
+    "browserSource": "37b2de41beaec036927b83181fe75fab3ac31947",
+    "browserRun": 53126707144,
+    "fourthBrowserSource": "1467b5b125ad4f514a8fc41724dc36b509c03098",
+    "fourthBrowserRun": 53126898795,
+    "observer": 53127147036,
+    "liveSource": "9761e746056af177d30b6531815601d7f20cad85",
+    "published": "1f092cfc0ef63c823dae299ce511ae17948ef3d2",
+    "priorPublished": "1e281c820bcf411cda2bb387e8c80aac034130b3",
+    "verifiedFiles": 15,
+    "liveScopeFiles": 114,
+    "evidence": "evidence/BIO02C-continuous-situated-wildlife.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-situated.html?origin=historical&experiment=rich-trophic&v=1f092cfc0ef63c823dae299ce511ae17948ef3d2",
+    "depletedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-situated.html?origin=historical&experiment=depleted-trophic&v=1f092cfc0ef63c823dae299ce511ae17948ef3d2",
+    "carcassWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-situated.html?origin=historical&experiment=rich-carcass&v=1f092cfc0ef63c823dae299ce511ae17948ef3d2",
+    "summary": {
+      "nativeCases": 4,
+      "observations": 68,
+      "terminalDay": 180,
+      "terminalMinute": 720,
+      "allFourPriorNoonPhysicalStagePopulationFlowAndPositionExact": true,
+      "totals": {
+        "departures": 1431,
+        "movingRoutes": 935,
+        "stationaryRoutes": 496,
+        "arrivals": 1431,
+        "workCompletions": 1431,
+        "travelM": 5422.615733725213,
+        "forageWorks": 1368,
+        "scavengeWorks": 22,
+        "encounterWorks": 18,
+        "restWorks": 23
+      },
+      "comparison": [
+        {
+          "mode": "historical",
+          "experiment": "rich-trophic",
+          "herbivores": 0,
+          "trophic": 0,
+          "kills": 10,
+          "carcassHeldUnits": 1943,
+          "firstTrophicTick": 9676320,
+          "firstCarcassTick": 9660574,
+          "firstRouteTick": 6624960,
+          "firstTrophicRouteTick": 9964320,
+          "firstRouteDuration": 2590,
+          "motion": {
+            "departures": 445,
+            "movingRoutes": 298,
+            "stationaryRoutes": 147,
+            "arrivals": 445,
+            "workCompletions": 445,
+            "travelM": 1714.0800204974933,
+            "forageWorks": 410,
+            "scavengeWorks": 14,
+            "encounterWorks": 10,
+            "restWorks": 11
+          },
+          "patchCover": 3.684727104,
+          "daylightRouteTick": 6647760
+        },
+        {
+          "mode": "historical",
+          "experiment": "rich-carcass",
+          "herbivores": 0,
+          "trophic": 0,
+          "kills": 0,
+          "carcassHeldUnits": 1843,
+          "firstTrophicTick": null,
+          "firstCarcassTick": 9660574,
+          "firstRouteTick": 6624960,
+          "firstTrophicRouteTick": null,
+          "firstRouteDuration": 2590,
+          "motion": {
+            "departures": 427,
+            "movingRoutes": 287,
+            "stationaryRoutes": 140,
+            "arrivals": 427,
+            "workCompletions": 427,
+            "travelM": 1642.0195555489925,
+            "forageWorks": 427,
+            "scavengeWorks": 0,
+            "encounterWorks": 0,
+            "restWorks": 0
+          },
+          "patchCover": 3.6723038,
+          "daylightRouteTick": 6647760
+        },
+        {
+          "mode": "historical",
+          "experiment": "depleted-trophic",
+          "herbivores": 0,
+          "trophic": 0,
+          "kills": 8,
+          "carcassHeldUnits": 3,
+          "firstTrophicTick": 8452320,
+          "firstCarcassTick": 8445695,
+          "firstRouteTick": 6624960,
+          "firstTrophicRouteTick": null,
+          "firstRouteDuration": 2590,
+          "motion": {
+            "departures": 287,
+            "movingRoutes": 177,
+            "stationaryRoutes": 110,
+            "arrivals": 287,
+            "workCompletions": 287,
+            "travelM": 1049.2786877412725,
+            "forageWorks": 259,
+            "scavengeWorks": 8,
+            "encounterWorks": 8,
+            "restWorks": 12
+          },
+          "patchCover": 3.845056323,
+          "daylightRouteTick": 6647760
+        },
+        {
+          "mode": "historical",
+          "experiment": "depleted-carcass",
+          "herbivores": 0,
+          "trophic": 0,
+          "kills": 0,
+          "carcassHeldUnits": 0,
+          "firstTrophicTick": null,
+          "firstCarcassTick": 8445695,
+          "firstRouteTick": 6624960,
+          "firstTrophicRouteTick": null,
+          "firstRouteDuration": 2590,
+          "motion": {
+            "departures": 272,
+            "movingRoutes": 173,
+            "stationaryRoutes": 99,
+            "arrivals": 272,
+            "workCompletions": 272,
+            "travelM": 1017.2374699374551,
+            "forageWorks": 272,
+            "scavengeWorks": 0,
+            "encounterWorks": 0,
+            "restWorks": 0
+          },
+          "patchCover": 3.836383594,
+          "daylightRouteTick": 6647760
+        }
+      ],
+      "firstHerbRoute": {
+        "id": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+        "scope": "living:body-one:basin:dt005a:bio02c:rich-trophic",
+        "actor": "living:body-one:basin:dt005a:bio02c:rich-trophic:cohort:0",
+        "guild": "herbivore",
+        "ordinal": 0,
+        "day": 92,
+        "from": 8529,
+        "to": 8531,
+        "path": [
+          8529,
+          8530,
+          8531
+        ],
+        "points": [
+          [
+            -172,
+            -4.730771,
+            16
+          ],
+          [
+            -168,
+            -4.502531,
+            16
+          ],
+          [
+            -164,
+            -4.271303,
+            16
+          ]
+        ],
+        "plan": {
+          "id": "living:body-one:basin:dt005a:bio02c:rich-trophic:wild:92:move:24",
+          "scope": "living:body-one:basin:dt005a:bio02c:rich-trophic",
+          "day": 92,
+          "revision": 116,
+          "operation": "relocate",
+          "entity": "living:body-one:basin:dt005a:bio02c:rich-trophic:cohort:0",
+          "accounts": [
+            "living:body-one:basin:dt005a:bio02c:rich-trophic:account:cohort:0:body",
+            "living:body-one:basin:dt005a:bio02c:rich-trophic:account:cohort:0:reserve"
+          ],
+          "from": 8529,
+          "to": 8531,
+          "path": [
+            8529,
+            8530,
+            8531
+          ],
+          "distanceM": 8.013184120049559
+        },
+        "depart": 6624960,
+        "arrival": 6627550,
+        "workEnd": 6628750,
+        "duration": 2590,
+        "length": 8.013184120049559,
+        "legs": [
+          {
+            "start": 0,
+            "end": 1295,
+            "length": 4.006506395552115,
+            "heading": 1.5707963267948966,
+            "a": [
+              -172,
+              -4.730771,
+              16
+            ],
+            "b": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "metresBefore": 0
+          },
+          {
+            "start": 1295,
+            "end": 2590,
+            "length": 4.006677724497443,
+            "heading": 1.5707963267948966,
+            "a": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "b": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "metresBefore": 4.006506395552115
+          }
+        ],
+        "priorHeading": 0,
+        "finalHeading": 1.5707963267948966
+      },
+      "firstHerbSamples": [
+        {
+          "at": 6624960,
+          "position": [
+            -172,
+            -4.730771,
+            16
+          ],
+          "heading": 0,
+          "metres": 0,
+          "account": 8529,
+          "speed": 0,
+          "phase": "travel"
+        },
+        {
+          "at": 6625607,
+          "position": [
+            -170.00174672489084,
+            -4.616750668122271,
+            16
+          ],
+          "heading": 1.5707963267948966,
+          "metres": 2.001503631664463,
+          "account": 8529,
+          "speed": 0.4198958667827545,
+          "phase": "travel"
+        },
+        {
+          "at": 6626255,
+          "position": [
+            -168,
+            -4.502531,
+            16
+          ],
+          "heading": 1.5707963267948966,
+          "metres": 4.006506395552115,
+          "account": 8529,
+          "speed": 0,
+          "phase": "travel"
+        },
+        {
+          "at": 6627549,
+          "position": [
+            -164.0000116448326,
+            -4.271303673152838,
+            16
+          ],
+          "heading": 1.5707963267948966,
+          "metres": 8.013172455776708,
+          "account": 8529,
+          "speed": 0.0027994254843650263,
+          "phase": "travel"
+        }
+      ],
+      "firstTrophicRoute": {
+        "id": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "scope": "living:body-one:basin:dt005a:bio02c:rich-trophic",
+        "actor": "living:body-one:basin:dt005a:bio02c:rich-trophic:cohort:trophic:0",
+        "guild": "trophic",
+        "ordinal": 0,
+        "day": 138,
+        "from": 8662,
+        "to": 8535,
+        "path": [
+          8662,
+          8535
+        ],
+        "points": [
+          [
+            -148,
+            -3.387689,
+            20
+          ],
+          [
+            -148,
+            -3.295054,
+            16
+          ]
+        ],
+        "plan": {
+          "id": "living:body-one:basin:dt005a:bio02c:rich-trophic:trophic:138:move:56",
+          "scope": "living:body-one:basin:dt005a:bio02c:rich-trophic",
+          "day": 138,
+          "revision": 2059,
+          "operation": "relocate",
+          "entity": "living:body-one:basin:dt005a:bio02c:rich-trophic:cohort:trophic:0",
+          "accounts": [
+            "living:body-one:basin:dt005a:bio02c:rich-trophic:account:trophic:0:body",
+            "living:body-one:basin:dt005a:bio02c:rich-trophic:account:trophic:0:reserve"
+          ],
+          "from": 8662,
+          "to": 8535,
+          "path": [
+            8662,
+            8535
+          ],
+          "distanceM": 4.001072511617979
+        },
+        "depart": 9964320,
+        "arrival": 9965614,
+        "workEnd": 9966814,
+        "duration": 1294,
+        "length": 4.001072511617979,
+        "legs": [
+          {
+            "start": 0,
+            "end": 1294,
+            "length": 4.001072511617979,
+            "heading": 3.141592653589793,
+            "a": [
+              -148,
+              -3.387689,
+              20
+            ],
+            "b": [
+              -148,
+              -3.295054,
+              16
+            ],
+            "metresBefore": 0
+          }
+        ],
+        "priorHeading": 0,
+        "finalHeading": 3.141592653589793
+      },
+      "firstTrophicSamples": [
+        {
+          "at": 9964320,
+          "position": [
+            -148,
+            -3.387689,
+            20
+          ],
+          "heading": 0,
+          "account": 8662,
+          "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+          "authority": "travel",
+          "action": "travel",
+          "environmentDigest": "6c87443f8d5a49009ff077a83186a137e756edc98c391c12a1bbb730b6a5db03",
+          "motionStateSHA": "9b5f98410a577ea60ce9e9e0e5a48c0ec182f95b2b5e7f255ae5fecc325bb047",
+          "intake": 36000
+        },
+        {
+          "at": 9964751,
+          "position": [
+            -148,
+            -3.3588620244755245,
+            18.755244755244757
+          ],
+          "heading": 3.141592653589793,
+          "account": 8662,
+          "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+          "authority": "travel",
+          "action": "travel",
+          "environmentDigest": "6c87443f8d5a49009ff077a83186a137e756edc98c391c12a1bbb730b6a5db03",
+          "motionStateSHA": "9b5f98410a577ea60ce9e9e0e5a48c0ec182f95b2b5e7f255ae5fecc325bb047",
+          "intake": 36000
+        },
+        {
+          "at": 9965182,
+          "position": [
+            -148,
+            -3.323961950174825,
+            17.248251748251747
+          ],
+          "heading": 3.141592653589793,
+          "account": 8662,
+          "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+          "authority": "travel",
+          "action": "travel",
+          "environmentDigest": "6c87443f8d5a49009ff077a83186a137e756edc98c391c12a1bbb730b6a5db03",
+          "motionStateSHA": "9b5f98410a577ea60ce9e9e0e5a48c0ec182f95b2b5e7f255ae5fecc325bb047",
+          "intake": 36000
+        },
+        {
+          "at": 9965613,
+          "position": [
+            -148,
+            -3.295054269915501,
+            16.000011655011654
+          ],
+          "heading": 3.141592653589793,
+          "account": 8662,
+          "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+          "authority": "travel",
+          "action": "travel",
+          "environmentDigest": "6c87443f8d5a49009ff077a83186a137e756edc98c391c12a1bbb730b6a5db03",
+          "motionStateSHA": "9b5f98410a577ea60ce9e9e0e5a48c0ec182f95b2b5e7f255ae5fecc325bb047",
+          "intake": 36000
+        },
+        {
+          "at": 9965614,
+          "position": [
+            -148,
+            -3.295054,
+            16
+          ],
+          "heading": 3.141592653589793,
+          "account": 8535,
+          "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+          "authority": "work",
+          "action": "encounter",
+          "environmentDigest": "44b891faa771ba20520fd2b4565bf27cc522fc681bfef4c14e1b0dd23e322eed",
+          "motionStateSHA": "44b63ea2205527aacc220f197cc3d174e4177e4ba7c7c7a4680b11ee6f002f5d",
+          "intake": 36000
+        },
+        {
+          "at": 9966813,
+          "position": [
+            -148,
+            -3.295054,
+            16
+          ],
+          "heading": 3.141592653589793,
+          "account": 8535,
+          "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+          "authority": "work",
+          "action": "encounter",
+          "environmentDigest": "44b891faa771ba20520fd2b4565bf27cc522fc681bfef4c14e1b0dd23e322eed",
+          "motionStateSHA": "44b63ea2205527aacc220f197cc3d174e4177e4ba7c7c7a4680b11ee6f002f5d",
+          "intake": 36000
+        },
+        {
+          "at": 9966814,
+          "position": [
+            -148,
+            -3.295054,
+            16
+          ],
+          "heading": 3.141592653589793,
+          "account": 8535,
+          "route": null,
+          "authority": "workface",
+          "action": "rest",
+          "environmentDigest": "72c8c4c552e30d7b34a0fc6947bfa6e500e3fc36af74c0868972eae284d09079",
+          "motionStateSHA": "222eed07916160eb710b0d12dcac2a0501485401b41d7df95a2a2aea8d9a3930",
+          "intake": 36000
+        }
+      ],
+      "nativePoseSamples": 3278,
+      "nativePoseRouteCount": 298,
+      "nativeStanceSamples": 7994,
+      "nativeMaxJointEndErrorM": 0,
+      "nativeMaxSupportErrorM": 0,
+      "maxPoolResidual": 1.0477378964424133e-9,
+      "maxStagePartitionError": 1.3877787807814457e-17,
+      "restoredMidRouteExact": true,
+      "wrongVariantDenied": true,
+      "earlyArrivalDenied": true,
+      "wrongArrivalDenied": true,
+      "workBeforeArrivalDenied": true,
+      "overlapDenied": true,
+      "failedWetArrivalRetainsIntent": true,
+      "wallRatePauseExact": true,
+      "browserBootMs": [
+        6613,
+        6548,
+        7121
+      ],
+      "liveBootMs": [
+        7778,
+        8172
+      ],
+      "browserNoonStates": 23,
+      "localIntradayChecks": 28,
+      "localPauseRate": [
+        {
+          "experiment": "rich-trophic",
+          "playedFrom": 6625607,
+          "firstVisual": 6625636,
+          "pausedAt": 6625673,
+          "stableAfterPause": true
+        },
+        {
+          "experiment": "depleted-trophic",
+          "playedFrom": 6625607,
+          "firstVisual": 6625622,
+          "pausedAt": 6625744,
+          "stableAfterPause": true
+        },
+        {
+          "experiment": "depleted-carcass",
+          "playedFrom": 6625607,
+          "firstVisual": 6625626,
+          "pausedAt": 6625626,
+          "stableAfterPause": true
+        }
+      ],
+      "liveNoonStates": 15,
+      "liveRouteChecks": 18,
+      "maxAnimalCarcassDraws": 42,
+      "maxRenderedJointErrorM": 0,
+      "maxRenderedStanceErrorM": 7.422564065606707e-7,
+      "maxRenderedHoofMatrixErrorM": 0.000007607849377063028,
+      "sharedDisplaySlotsUnique": true,
+      "liveScopeFiles": 114,
+      "previousMasterBlobsUnchanged": 2488,
+      "changedExistingMasterBlobs": 0,
+      "publicationAttempts": 3,
+      "daylightRouteTick": 6647760
+    },
+    "qualification": "Actual same L01 causal time: native daily ecology, staggered authorized departure, continuous native route sample, valid atomic arrival, separate workface completion and later decay. Source accounts stay origin through transit; material only on eligible actual completed work. Exact four prior BIO02B noon physical, stage, headcount, positions and flow outcomes, midroute replay exact. Ground-aware ACT joint pose, accepted-distance gait/time work intent, pause/rate/seek, actual daylight route choice with no sun override; renderer does not own motion. No measured animal physiology/cognition, physical resource masses, cross-region movement, private compute/writes or canonical adoption; old witnesses unchanged.",
+    "next": "BIO03A-native-habitat-connectivity-and-resource-seeking"
+  },
+  "sourceRegistry": {
+    "path": "PRESENT-GEOGRAPHY.json",
+    "blob": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db",
+    "sha256": "834f69ae8f5843f7d5b0ee941d0f37ac7f7cf7ca7045ec4aacc5c39816ec19c5"
+  },
+  "qualifiedRegistry": "BIO02C-situated-capabilities-v1",
+  "releaseManifest": "bio02c-release.json",
+  "scopedPublication": {
+    "unchanged": 2488,
+    "added": 15,
+    "changed": 0,
+    "master": "1f092cfc0ef63c823dae299ce511ae17948ef3d2",
+    "total": 2503
+  },
+  "comparison": [
+    {
+      "mode": "historical",
+      "experiment": "rich-trophic",
+      "herbivores": 0,
+      "trophic": 0,
+      "kills": 10,
+      "carcassHeldUnits": 1943,
+      "firstTrophicTick": 9676320,
+      "firstCarcassTick": 9660574,
+      "firstRouteTick": 6624960,
+      "firstTrophicRouteTick": 9964320,
+      "firstRouteDuration": 2590,
+      "motion": {
+        "departures": 445,
+        "movingRoutes": 298,
+        "stationaryRoutes": 147,
+        "arrivals": 445,
+        "workCompletions": 445,
+        "travelM": 1714.0800204974933,
+        "forageWorks": 410,
+        "scavengeWorks": 14,
+        "encounterWorks": 10,
+        "restWorks": 11
+      },
+      "patchCover": 3.684727104,
+      "daylightRouteTick": 6647760
+    },
+    {
+      "mode": "historical",
+      "experiment": "rich-carcass",
+      "herbivores": 0,
+      "trophic": 0,
+      "kills": 0,
+      "carcassHeldUnits": 1843,
+      "firstTrophicTick": null,
+      "firstCarcassTick": 9660574,
+      "firstRouteTick": 6624960,
+      "firstTrophicRouteTick": null,
+      "firstRouteDuration": 2590,
+      "motion": {
+        "departures": 427,
+        "movingRoutes": 287,
+        "stationaryRoutes": 140,
+        "arrivals": 427,
+        "workCompletions": 427,
+        "travelM": 1642.0195555489925,
+        "forageWorks": 427,
+        "scavengeWorks": 0,
+        "encounterWorks": 0,
+        "restWorks": 0
+      },
+      "patchCover": 3.6723038,
+      "daylightRouteTick": 6647760
+    },
+    {
+      "mode": "historical",
+      "experiment": "depleted-trophic",
+      "herbivores": 0,
+      "trophic": 0,
+      "kills": 8,
+      "carcassHeldUnits": 3,
+      "firstTrophicTick": 8452320,
+      "firstCarcassTick": 8445695,
+      "firstRouteTick": 6624960,
+      "firstTrophicRouteTick": null,
+      "firstRouteDuration": 2590,
+      "motion": {
+        "departures": 287,
+        "movingRoutes": 177,
+        "stationaryRoutes": 110,
+        "arrivals": 287,
+        "workCompletions": 287,
+        "travelM": 1049.2786877412725,
+        "forageWorks": 259,
+        "scavengeWorks": 8,
+        "encounterWorks": 8,
+        "restWorks": 12
+      },
+      "patchCover": 3.845056323,
+      "daylightRouteTick": 6647760
+    },
+    {
+      "mode": "historical",
+      "experiment": "depleted-carcass",
+      "herbivores": 0,
+      "trophic": 0,
+      "kills": 0,
+      "carcassHeldUnits": 0,
+      "firstTrophicTick": null,
+      "firstCarcassTick": 8445695,
+      "firstRouteTick": 6624960,
+      "firstTrophicRouteTick": null,
+      "firstRouteDuration": 2590,
+      "motion": {
+        "departures": 272,
+        "movingRoutes": 173,
+        "stationaryRoutes": 99,
+        "arrivals": 272,
+        "workCompletions": 272,
+        "travelM": 1017.2374699374551,
+        "forageWorks": 272,
+        "scavengeWorks": 0,
+        "encounterWorks": 0,
+        "restWorks": 0
+      },
+      "patchCover": 3.836383594,
+      "daylightRouteTick": 6647760
+    }
+  ],
+  "nativeCases": [
+    {
+      "experiment": "rich-trophic",
+      "descriptorSHA": "686dc22c548065751d11b2c7ae21fae808c9687cbcbcf14194202c821faa1275",
+      "checkpointSHA": "e85b90973518583b94b2d59ac4ea9dc01f8aa8d0644a12ae3c619956f0f9633a",
+      "controls": null,
+      "intraday": {
+        "route": {
+          "id": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+          "scope": "living:body-one:basin:dt005a:bio02c:rich-trophic",
+          "actor": "living:body-one:basin:dt005a:bio02c:rich-trophic:cohort:0",
+          "guild": "herbivore",
+          "ordinal": 0,
+          "day": 92,
+          "from": 8529,
+          "to": 8531,
+          "path": [
+            8529,
+            8530,
+            8531
+          ],
+          "points": [
+            [
+              -172,
+              -4.730771,
+              16
+            ],
+            [
+              -168,
+              -4.502531,
+              16
+            ],
+            [
+              -164,
+              -4.271303,
+              16
+            ]
+          ],
+          "plan": {
+            "id": "living:body-one:basin:dt005a:bio02c:rich-trophic:wild:92:move:24",
+            "scope": "living:body-one:basin:dt005a:bio02c:rich-trophic",
+            "day": 92,
+            "revision": 116,
+            "operation": "relocate",
+            "entity": "living:body-one:basin:dt005a:bio02c:rich-trophic:cohort:0",
+            "accounts": [
+              "living:body-one:basin:dt005a:bio02c:rich-trophic:account:cohort:0:body",
+              "living:body-one:basin:dt005a:bio02c:rich-trophic:account:cohort:0:reserve"
+            ],
+            "from": 8529,
+            "to": 8531,
+            "path": [
+              8529,
+              8530,
+              8531
+            ],
+            "distanceM": 8.013184120049559
+          },
+          "depart": 6624960,
+          "arrival": 6627550,
+          "workEnd": 6628750,
+          "duration": 2590,
+          "length": 8.013184120049559,
+          "legs": [
+            {
+              "start": 0,
+              "end": 1295,
+              "length": 4.006506395552115,
+              "heading": 1.5707963267948966,
+              "a": [
+                -172,
+                -4.730771,
+                16
+              ],
+              "b": [
+                -168,
+                -4.502531,
+                16
+              ],
+              "metresBefore": 0
+            },
+            {
+              "start": 1295,
+              "end": 2590,
+              "length": 4.006677724497443,
+              "heading": 1.5707963267948966,
+              "a": [
+                -168,
+                -4.502531,
+                16
+              ],
+              "b": [
+                -164,
+                -4.271303,
+                16
+              ],
+              "metresBefore": 4.006506395552115
+            }
+          ],
+          "priorHeading": 0,
+          "finalHeading": 1.5707963267948966
+        },
+        "samples": [
+          {
+            "at": 6624960,
+            "position": [
+              -172,
+              -4.730771,
+              16
+            ],
+            "heading": 0,
+            "metres": 0,
+            "account": 8529,
+            "speed": 0,
+            "phase": "travel"
+          },
+          {
+            "at": 6625607,
+            "position": [
+              -170.00174672489084,
+              -4.616750668122271,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 2.001503631664463,
+            "account": 8529,
+            "speed": 0.4198958667827545,
+            "phase": "travel"
+          },
+          {
+            "at": 6626255,
+            "position": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 4.006506395552115,
+            "account": 8529,
+            "speed": 0,
+            "phase": "travel"
+          },
+          {
+            "at": 6627549,
+            "position": [
+              -164.0000116448326,
+              -4.271303673152838,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 8.013172455776708,
+            "account": 8529,
+            "speed": 0.0027994254843650263,
+            "phase": "travel"
+          }
+        ],
+        "departMotionStateSHA": "281a6b392a053f9d9591de5c50dfa4dd66e253a947dffe44eb6fbb35657bd7f2",
+        "arrivalMotionStateSHA": "96329fc58fdf3bf31785fbbe7713ffc2732012ef970f864d8653b9f3486c179c",
+        "finishMotionStateSHA": "69f0fca996f85b835d7258e17296d8d9356efbb5070ed873ae18282d81259d5d",
+        "headcount": 18,
+        "sourceIntake": 351000,
+        "finishIntake": 385500,
+        "earlyArrivalDenied": true,
+        "wrongArrivalDenied": true,
+        "workBeforeArrivalDenied": true,
+        "overlapDenied": true,
+        "failedArrivalRetainsIntent": true,
+        "wallRatePauseExact": true
+      },
+      "finalMotion": {
+        "departures": 445,
+        "movingRoutes": 298,
+        "stationaryRoutes": 147,
+        "arrivals": 445,
+        "workCompletions": 445,
+        "travelM": 1714.0800204974933,
+        "forageWorks": 410,
+        "scavengeWorks": 14,
+        "encounterWorks": 10,
+        "restWorks": 11
+      }
+    },
+    {
+      "experiment": "rich-carcass",
+      "descriptorSHA": "1973089751bac0fb71f375b69e40a86b3f353f63248a2e7c85c3bdaac53f62c1",
+      "checkpointSHA": "20a5abe1f64ddb4d225cf9359a1566b5f12abd83c93f6a5d2e5fb1e97058e52f",
+      "controls": null,
+      "intraday": {
+        "route": {
+          "id": "living:body-one:basin:dt005a:bio02c:rich-carcass:situated:92:herbivore:0",
+          "scope": "living:body-one:basin:dt005a:bio02c:rich-carcass",
+          "actor": "living:body-one:basin:dt005a:bio02c:rich-carcass:cohort:0",
+          "guild": "herbivore",
+          "ordinal": 0,
+          "day": 92,
+          "from": 8529,
+          "to": 8531,
+          "path": [
+            8529,
+            8530,
+            8531
+          ],
+          "points": [
+            [
+              -172,
+              -4.730771,
+              16
+            ],
+            [
+              -168,
+              -4.502531,
+              16
+            ],
+            [
+              -164,
+              -4.271303,
+              16
+            ]
+          ],
+          "plan": {
+            "id": "living:body-one:basin:dt005a:bio02c:rich-carcass:wild:92:move:24",
+            "scope": "living:body-one:basin:dt005a:bio02c:rich-carcass",
+            "day": 92,
+            "revision": 116,
+            "operation": "relocate",
+            "entity": "living:body-one:basin:dt005a:bio02c:rich-carcass:cohort:0",
+            "accounts": [
+              "living:body-one:basin:dt005a:bio02c:rich-carcass:account:cohort:0:body",
+              "living:body-one:basin:dt005a:bio02c:rich-carcass:account:cohort:0:reserve"
+            ],
+            "from": 8529,
+            "to": 8531,
+            "path": [
+              8529,
+              8530,
+              8531
+            ],
+            "distanceM": 8.013184120049559
+          },
+          "depart": 6624960,
+          "arrival": 6627550,
+          "workEnd": 6628750,
+          "duration": 2590,
+          "length": 8.013184120049559,
+          "legs": [
+            {
+              "start": 0,
+              "end": 1295,
+              "length": 4.006506395552115,
+              "heading": 1.5707963267948966,
+              "a": [
+                -172,
+                -4.730771,
+                16
+              ],
+              "b": [
+                -168,
+                -4.502531,
+                16
+              ],
+              "metresBefore": 0
+            },
+            {
+              "start": 1295,
+              "end": 2590,
+              "length": 4.006677724497443,
+              "heading": 1.5707963267948966,
+              "a": [
+                -168,
+                -4.502531,
+                16
+              ],
+              "b": [
+                -164,
+                -4.271303,
+                16
+              ],
+              "metresBefore": 4.006506395552115
+            }
+          ],
+          "priorHeading": 0,
+          "finalHeading": 1.5707963267948966
+        },
+        "samples": [
+          {
+            "at": 6624960,
+            "position": [
+              -172,
+              -4.730771,
+              16
+            ],
+            "heading": 0,
+            "metres": 0,
+            "account": 8529,
+            "speed": 0,
+            "phase": "travel"
+          },
+          {
+            "at": 6625607,
+            "position": [
+              -170.00174672489084,
+              -4.616750668122271,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 2.001503631664463,
+            "account": 8529,
+            "speed": 0.4198958667827545,
+            "phase": "travel"
+          },
+          {
+            "at": 6626255,
+            "position": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 4.006506395552115,
+            "account": 8529,
+            "speed": 0,
+            "phase": "travel"
+          },
+          {
+            "at": 6627549,
+            "position": [
+              -164.0000116448326,
+              -4.271303673152838,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 8.013172455776708,
+            "account": 8529,
+            "speed": 0.0027994254843650263,
+            "phase": "travel"
+          }
+        ],
+        "departMotionStateSHA": "46803d534427539848161d99690ce95c4dbd8cae6328f14c1dbe1252c5f39483",
+        "arrivalMotionStateSHA": "85942bc15b7bb938f14762642194c968cbf61ccf6ffc509dc994db87c4039e65",
+        "finishMotionStateSHA": "b9490ad4d7b816304efbd16a833ca4b45962681eaf440d75bd3e7875bb5ea966",
+        "headcount": 18,
+        "sourceIntake": 351000,
+        "finishIntake": 385500,
+        "earlyArrivalDenied": true,
+        "wrongArrivalDenied": true,
+        "workBeforeArrivalDenied": true,
+        "overlapDenied": true,
+        "failedArrivalRetainsIntent": true,
+        "wallRatePauseExact": true
+      },
+      "finalMotion": {
+        "departures": 427,
+        "movingRoutes": 287,
+        "stationaryRoutes": 140,
+        "arrivals": 427,
+        "workCompletions": 427,
+        "travelM": 1642.0195555489925,
+        "forageWorks": 427,
+        "scavengeWorks": 0,
+        "encounterWorks": 0,
+        "restWorks": 0
+      }
+    },
+    {
+      "experiment": "depleted-trophic",
+      "descriptorSHA": "aab8a2d5adb7bcdc4d7dbe9d63bc8a22e8572348f1ef50a317b03b4af8eb98df",
+      "checkpointSHA": "23b78d079fb30813febfcbfdf11d024cebaa9c2505ca0d6642aa4c54848803aa",
+      "controls": {
+        "restoredMidRouteExact": true,
+        "wrongVariantDenied": true
+      },
+      "intraday": {
+        "route": {
+          "id": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0",
+          "scope": "living:body-one:basin:dt005a:bio02c:depleted-trophic",
+          "actor": "living:body-one:basin:dt005a:bio02c:depleted-trophic:cohort:0",
+          "guild": "herbivore",
+          "ordinal": 0,
+          "day": 92,
+          "from": 8529,
+          "to": 8531,
+          "path": [
+            8529,
+            8530,
+            8531
+          ],
+          "points": [
+            [
+              -172,
+              -4.730771,
+              16
+            ],
+            [
+              -168,
+              -4.502531,
+              16
+            ],
+            [
+              -164,
+              -4.271303,
+              16
+            ]
+          ],
+          "plan": {
+            "id": "living:body-one:basin:dt005a:bio02c:depleted-trophic:wild:92:move:24",
+            "scope": "living:body-one:basin:dt005a:bio02c:depleted-trophic",
+            "day": 92,
+            "revision": 485,
+            "operation": "relocate",
+            "entity": "living:body-one:basin:dt005a:bio02c:depleted-trophic:cohort:0",
+            "accounts": [
+              "living:body-one:basin:dt005a:bio02c:depleted-trophic:account:cohort:0:body",
+              "living:body-one:basin:dt005a:bio02c:depleted-trophic:account:cohort:0:reserve"
+            ],
+            "from": 8529,
+            "to": 8531,
+            "path": [
+              8529,
+              8530,
+              8531
+            ],
+            "distanceM": 8.013184120049559
+          },
+          "depart": 6624960,
+          "arrival": 6627550,
+          "workEnd": 6628750,
+          "duration": 2590,
+          "length": 8.013184120049559,
+          "legs": [
+            {
+              "start": 0,
+              "end": 1295,
+              "length": 4.006506395552115,
+              "heading": 1.5707963267948966,
+              "a": [
+                -172,
+                -4.730771,
+                16
+              ],
+              "b": [
+                -168,
+                -4.502531,
+                16
+              ],
+              "metresBefore": 0
+            },
+            {
+              "start": 1295,
+              "end": 2590,
+              "length": 4.006677724497443,
+              "heading": 1.5707963267948966,
+              "a": [
+                -168,
+                -4.502531,
+                16
+              ],
+              "b": [
+                -164,
+                -4.271303,
+                16
+              ],
+              "metresBefore": 4.006506395552115
+            }
+          ],
+          "priorHeading": 0,
+          "finalHeading": 1.5707963267948966
+        },
+        "samples": [
+          {
+            "at": 6624960,
+            "position": [
+              -172,
+              -4.730771,
+              16
+            ],
+            "heading": 0,
+            "metres": 0,
+            "account": 8529,
+            "speed": 0,
+            "phase": "travel"
+          },
+          {
+            "at": 6625607,
+            "position": [
+              -170.00174672489084,
+              -4.616750668122271,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 2.001503631664463,
+            "account": 8529,
+            "speed": 0.4198958667827545,
+            "phase": "travel"
+          },
+          {
+            "at": 6626255,
+            "position": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 4.006506395552115,
+            "account": 8529,
+            "speed": 0,
+            "phase": "travel"
+          },
+          {
+            "at": 6627549,
+            "position": [
+              -164.0000116448326,
+              -4.271303673152838,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 8.013172455776708,
+            "account": 8529,
+            "speed": 0.0027994254843650263,
+            "phase": "travel"
+          }
+        ],
+        "departMotionStateSHA": "74de2138ae1e04ea463e0da662eb3b5974cf7a23b213502b1349a8408ffe13c8",
+        "arrivalMotionStateSHA": "f74309ad30a1dceef38b7ca641836151add086d7cd028e5f15d939f5eab78580",
+        "finishMotionStateSHA": "9b344e26602d0a2f2d577e1b4fc5c129b6307d4a40cfe534fd880e1425f47004",
+        "headcount": 18,
+        "sourceIntake": 351000,
+        "finishIntake": 385500,
+        "earlyArrivalDenied": true,
+        "wrongArrivalDenied": true,
+        "workBeforeArrivalDenied": true,
+        "overlapDenied": true,
+        "failedArrivalRetainsIntent": true,
+        "wallRatePauseExact": true
+      },
+      "finalMotion": {
+        "departures": 287,
+        "movingRoutes": 177,
+        "stationaryRoutes": 110,
+        "arrivals": 287,
+        "workCompletions": 287,
+        "travelM": 1049.2786877412725,
+        "forageWorks": 259,
+        "scavengeWorks": 8,
+        "encounterWorks": 8,
+        "restWorks": 12
+      }
+    },
+    {
+      "experiment": "depleted-carcass",
+      "descriptorSHA": "199f0382017e00833f029c0a1925b6dd962b417794105ae854b82bd48c90d7fc",
+      "checkpointSHA": "ec102e6a04f71cef502a68f797642d38b070df065f1c92bf73bad8a7e56d3321",
+      "controls": null,
+      "intraday": {
+        "route": {
+          "id": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0",
+          "scope": "living:body-one:basin:dt005a:bio02c:depleted-carcass",
+          "actor": "living:body-one:basin:dt005a:bio02c:depleted-carcass:cohort:0",
+          "guild": "herbivore",
+          "ordinal": 0,
+          "day": 92,
+          "from": 8529,
+          "to": 8531,
+          "path": [
+            8529,
+            8530,
+            8531
+          ],
+          "points": [
+            [
+              -172,
+              -4.730771,
+              16
+            ],
+            [
+              -168,
+              -4.502531,
+              16
+            ],
+            [
+              -164,
+              -4.271303,
+              16
+            ]
+          ],
+          "plan": {
+            "id": "living:body-one:basin:dt005a:bio02c:depleted-carcass:wild:92:move:24",
+            "scope": "living:body-one:basin:dt005a:bio02c:depleted-carcass",
+            "day": 92,
+            "revision": 485,
+            "operation": "relocate",
+            "entity": "living:body-one:basin:dt005a:bio02c:depleted-carcass:cohort:0",
+            "accounts": [
+              "living:body-one:basin:dt005a:bio02c:depleted-carcass:account:cohort:0:body",
+              "living:body-one:basin:dt005a:bio02c:depleted-carcass:account:cohort:0:reserve"
+            ],
+            "from": 8529,
+            "to": 8531,
+            "path": [
+              8529,
+              8530,
+              8531
+            ],
+            "distanceM": 8.013184120049559
+          },
+          "depart": 6624960,
+          "arrival": 6627550,
+          "workEnd": 6628750,
+          "duration": 2590,
+          "length": 8.013184120049559,
+          "legs": [
+            {
+              "start": 0,
+              "end": 1295,
+              "length": 4.006506395552115,
+              "heading": 1.5707963267948966,
+              "a": [
+                -172,
+                -4.730771,
+                16
+              ],
+              "b": [
+                -168,
+                -4.502531,
+                16
+              ],
+              "metresBefore": 0
+            },
+            {
+              "start": 1295,
+              "end": 2590,
+              "length": 4.006677724497443,
+              "heading": 1.5707963267948966,
+              "a": [
+                -168,
+                -4.502531,
+                16
+              ],
+              "b": [
+                -164,
+                -4.271303,
+                16
+              ],
+              "metresBefore": 4.006506395552115
+            }
+          ],
+          "priorHeading": 0,
+          "finalHeading": 1.5707963267948966
+        },
+        "samples": [
+          {
+            "at": 6624960,
+            "position": [
+              -172,
+              -4.730771,
+              16
+            ],
+            "heading": 0,
+            "metres": 0,
+            "account": 8529,
+            "speed": 0,
+            "phase": "travel"
+          },
+          {
+            "at": 6625607,
+            "position": [
+              -170.00174672489084,
+              -4.616750668122271,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 2.001503631664463,
+            "account": 8529,
+            "speed": 0.4198958667827545,
+            "phase": "travel"
+          },
+          {
+            "at": 6626255,
+            "position": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 4.006506395552115,
+            "account": 8529,
+            "speed": 0,
+            "phase": "travel"
+          },
+          {
+            "at": 6627549,
+            "position": [
+              -164.0000116448326,
+              -4.271303673152838,
+              16
+            ],
+            "heading": 1.5707963267948966,
+            "metres": 8.013172455776708,
+            "account": 8529,
+            "speed": 0.0027994254843650263,
+            "phase": "travel"
+          }
+        ],
+        "departMotionStateSHA": "3614fc118294c5a9e0bddc64999e5ae28787f01a1f5b9148761427a2e1017da5",
+        "arrivalMotionStateSHA": "a130a596a003fc273d7690bbbf84b530621e663a51505d4f8febfdcd8aea8db6",
+        "finishMotionStateSHA": "f65d843b043b7cd16ee03e20eddffeceb1f294ae7bd068491a0d85437935554c",
+        "headcount": 18,
+        "sourceIntake": 351000,
+        "finishIntake": 385500,
+        "earlyArrivalDenied": true,
+        "wrongArrivalDenied": true,
+        "workBeforeArrivalDenied": true,
+        "overlapDenied": true,
+        "failedArrivalRetainsIntent": true,
+        "wallRatePauseExact": true
+      },
+      "finalMotion": {
+        "departures": 272,
+        "movingRoutes": 173,
+        "stationaryRoutes": 99,
+        "arrivals": 272,
+        "workCompletions": 272,
+        "travelM": 1017.2374699374551,
+        "forageWorks": 272,
+        "scavengeWorks": 0,
+        "encounterWorks": 0,
+        "restWorks": 0
+      }
+    }
+  ],
+  "actualPoseProof": {
+    "routeCount": 298,
+    "poseSamples": 3278,
+    "stanceSamples": 7994,
+    "movedSamples": 2590,
+    "maxJoint": 0,
+    "maxSupport": 0,
+    "predRoute": {
+      "id": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+      "scope": "living:body-one:basin:dt005a:bio02c:rich-trophic",
+      "actor": "living:body-one:basin:dt005a:bio02c:rich-trophic:cohort:trophic:0",
+      "guild": "trophic",
+      "ordinal": 0,
+      "day": 138,
+      "from": 8662,
+      "to": 8535,
+      "path": [
+        8662,
+        8535
+      ],
+      "points": [
+        [
+          -148,
+          -3.387689,
+          20
+        ],
+        [
+          -148,
+          -3.295054,
+          16
+        ]
+      ],
+      "plan": {
+        "id": "living:body-one:basin:dt005a:bio02c:rich-trophic:trophic:138:move:56",
+        "scope": "living:body-one:basin:dt005a:bio02c:rich-trophic",
+        "day": 138,
+        "revision": 2059,
+        "operation": "relocate",
+        "entity": "living:body-one:basin:dt005a:bio02c:rich-trophic:cohort:trophic:0",
+        "accounts": [
+          "living:body-one:basin:dt005a:bio02c:rich-trophic:account:trophic:0:body",
+          "living:body-one:basin:dt005a:bio02c:rich-trophic:account:trophic:0:reserve"
+        ],
+        "from": 8662,
+        "to": 8535,
+        "path": [
+          8662,
+          8535
+        ],
+        "distanceM": 4.001072511617979
+      },
+      "depart": 9964320,
+      "arrival": 9965614,
+      "workEnd": 9966814,
+      "duration": 1294,
+      "length": 4.001072511617979,
+      "legs": [
+        {
+          "start": 0,
+          "end": 1294,
+          "length": 4.001072511617979,
+          "heading": 3.141592653589793,
+          "a": [
+            -148,
+            -3.387689,
+            20
+          ],
+          "b": [
+            -148,
+            -3.295054,
+            16
+          ],
+          "metresBefore": 0
+        }
+      ],
+      "priorHeading": 0,
+      "finalHeading": 3.141592653589793
+    },
+    "predSamples": [
+      {
+        "at": 9964320,
+        "position": [
+          -148,
+          -3.387689,
+          20
+        ],
+        "heading": 0,
+        "account": 8662,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "travel",
+        "action": "travel",
+        "environmentDigest": "6c87443f8d5a49009ff077a83186a137e756edc98c391c12a1bbb730b6a5db03",
+        "motionStateSHA": "9b5f98410a577ea60ce9e9e0e5a48c0ec182f95b2b5e7f255ae5fecc325bb047",
+        "intake": 36000
+      },
+      {
+        "at": 9964751,
+        "position": [
+          -148,
+          -3.3588620244755245,
+          18.755244755244757
+        ],
+        "heading": 3.141592653589793,
+        "account": 8662,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "travel",
+        "action": "travel",
+        "environmentDigest": "6c87443f8d5a49009ff077a83186a137e756edc98c391c12a1bbb730b6a5db03",
+        "motionStateSHA": "9b5f98410a577ea60ce9e9e0e5a48c0ec182f95b2b5e7f255ae5fecc325bb047",
+        "intake": 36000
+      },
+      {
+        "at": 9965182,
+        "position": [
+          -148,
+          -3.323961950174825,
+          17.248251748251747
+        ],
+        "heading": 3.141592653589793,
+        "account": 8662,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "travel",
+        "action": "travel",
+        "environmentDigest": "6c87443f8d5a49009ff077a83186a137e756edc98c391c12a1bbb730b6a5db03",
+        "motionStateSHA": "9b5f98410a577ea60ce9e9e0e5a48c0ec182f95b2b5e7f255ae5fecc325bb047",
+        "intake": 36000
+      },
+      {
+        "at": 9965613,
+        "position": [
+          -148,
+          -3.295054269915501,
+          16.000011655011654
+        ],
+        "heading": 3.141592653589793,
+        "account": 8662,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "travel",
+        "action": "travel",
+        "environmentDigest": "6c87443f8d5a49009ff077a83186a137e756edc98c391c12a1bbb730b6a5db03",
+        "motionStateSHA": "9b5f98410a577ea60ce9e9e0e5a48c0ec182f95b2b5e7f255ae5fecc325bb047",
+        "intake": 36000
+      },
+      {
+        "at": 9965614,
+        "position": [
+          -148,
+          -3.295054,
+          16
+        ],
+        "heading": 3.141592653589793,
+        "account": 8535,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "work",
+        "action": "encounter",
+        "environmentDigest": "44b891faa771ba20520fd2b4565bf27cc522fc681bfef4c14e1b0dd23e322eed",
+        "motionStateSHA": "44b63ea2205527aacc220f197cc3d174e4177e4ba7c7c7a4680b11ee6f002f5d",
+        "intake": 36000
+      },
+      {
+        "at": 9966813,
+        "position": [
+          -148,
+          -3.295054,
+          16
+        ],
+        "heading": 3.141592653589793,
+        "account": 8535,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "work",
+        "action": "encounter",
+        "environmentDigest": "44b891faa771ba20520fd2b4565bf27cc522fc681bfef4c14e1b0dd23e322eed",
+        "motionStateSHA": "44b63ea2205527aacc220f197cc3d174e4177e4ba7c7c7a4680b11ee6f002f5d",
+        "intake": 36000
+      },
+      {
+        "at": 9966814,
+        "position": [
+          -148,
+          -3.295054,
+          16
+        ],
+        "heading": 3.141592653589793,
+        "account": 8535,
+        "route": null,
+        "authority": "workface",
+        "action": "rest",
+        "environmentDigest": "72c8c4c552e30d7b34a0fc6947bfa6e500e3fc36af74c0868972eae284d09079",
+        "motionStateSHA": "222eed07916160eb710b0d12dcac2a0501485401b41d7df95a2a2aea8d9a3930",
+        "intake": 36000
+      }
+    ],
+    "source": "686dc22c548065751d11b2c7ae21fae808c9687cbcbcf14194202c821faa1275",
+    "checkpoint": "e85b90973518583b94b2d59ac4ea9dc01f8aa8d0644a12ae3c619956f0f9633a"
+  },
+  "localBrowser": {
+    "results": [
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "c69ede65e43f0d1e70421aa7e71ab1596808bcdd77c923207c5dbabff7380591",
+        "wildlifeSHA": "0aa22eda1b6a40a0962075284987325154ab2ba75977285724f14f51100a53b2",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "1038af7e6ac49dd50be1be579240e79faec90fef04d9c00d951e83066bc6dbca",
+        "motionStateSHA": "12516df9625cf6f34508652be2ada7b0f561fb3108ebeee301e72f2e417596e7",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 0,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "e1e72666fd5e0712818cf03fe2ca47ecc8f694ea09412bdf744660b973fb4c7a",
+        "environmentDigest": "a939fefa53d4a205961de72b082c4b1b87af145c52fb13d7542ce6437ac8210e",
+        "plants": 806,
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "maxStageHeightErrorM": 0.004988985342669533,
+        "rebuilt": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 91,
+        "frameSHA": "3f0e6dc2e6ccdfe1901d0158d08c984e8877f9227f7f440915cc4933f34fda62",
+        "structureSHA": "d922177828ec57c8a7a3c0076834431732da3c6810594f950a813decf0d43ad3",
+        "lotsSHA": "26dbbab9bc44096938f57688768b196833c20d48ac810f1dbdc9fb2926409c5a",
+        "custodySHA": "828da1e3704636d4bb469950c4ee7e347bc1541ce03d8c66007e650ff6d88de5",
+        "wildlifeSHA": "138c82238dd1248892f6de8ac74afd2e908a86afd7de3b8ac57448da6a8fe71c",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "1038af7e6ac49dd50be1be579240e79faec90fef04d9c00d951e83066bc6dbca",
+        "motionStateSHA": "12516df9625cf6f34508652be2ada7b0f561fb3108ebeee301e72f2e417596e7",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.0000018526773803988837,
+        "maxStanceErrorM": 2.6383495299597826e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "90ccffab9795b280d484d875860dbfab673c4823d534b2912994c84285f17a90",
+        "environmentDigest": "22976d13f57473267bfcdc43fb211b1b71d99c862e35b232269aa508ed1181a0",
+        "plants": 792,
+        "plantSHA": "944859dcd65796459316d3586298fb034605963fd34c21ddba9aea954b522dc5",
+        "stages": [
+          42,
+          162,
+          588
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 252,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1926.7965436953164,
+            "meanTopM": 7.64601803053697
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 351000,
+        "returned": 0,
+        "timber": 73174637,
+        "patchCover": 15.916244281
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 92,
+        "frameSHA": "dde66cf2ee08f891ab9d1137d1420d2c2660e88f3f34349004356837d9c90a2a",
+        "structureSHA": "3e941a0e82af72034a77b18af2e703ed92f8a1cea5a717218851003393a26044",
+        "lotsSHA": "2df59173efac0edf692612987db31fe7a02bb4efb533cb19cde190da5872abf2",
+        "custodySHA": "04697f2d554062bf82c30dc060ab1bdc70e48928cf95f3d6fa569d222fdb30ce",
+        "wildlifeSHA": "c65ca4514caa78f5f4301d7ba64b4a7eca06df63be392a87bc5ff5f27b37343e",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "1ce21ea194b90ca288e54dff7fa4b2a323c3bf24739778a8344cfd615acb6f96",
+        "motionStateSHA": "69d7dba41ae980edcef2686bfcfe6c91d8155ad017ea3bdc20dfc8194ccfe16d",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007299650134196796,
+        "maxStanceErrorM": 6.479706797790641e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "5f55ff001c2da68e75e31ab5bd54500f473e259a7bfde853aca350a25231e566",
+        "environmentDigest": "4e3a97b44463514f61a344aa72b0b9bd1b61e62bcc9e96926cbae94d501c67e1",
+        "plants": 790,
+        "plantSHA": "d5fcee18dec5e207b2b5a40902cfb825a7dcda812f29dba0d2f565c712b14f2c",
+        "stages": [
+          42,
+          162,
+          586
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 252,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1926.7965436953164,
+            "meanTopM": 7.64601803053697
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 0,
+        "retained": 53,
+        "geometry": 101958,
+        "held": 423000,
+        "returned": 135000,
+        "timber": 72999161,
+        "patchCover": 15.728293285
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 110,
+        "frameSHA": "d04e6fb29a553f94a9223940438b62b14d8841459f93ce021d24c880b76c1d3f",
+        "structureSHA": "488d564d93cb6c6d67e5bbbeed32a3be8300cc63fdb1d630985c7ebd375c4c24",
+        "lotsSHA": "93ecb24a574e43c31cf80d803fbf6122353c6325ed8ef8277047006cbd45066f",
+        "custodySHA": "e5607b8245d066fc653e74279262805ec01f4bc1c19ca6782d39ff275dff57ab",
+        "wildlifeSHA": "455faa59be83d4c2aacaa79f233488481ef76d5c069dbf1b299fe2f8fcd8fbae",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "b7f12e8ad429490b3661896e10237ee4186268d8346a18976ddba420d1ee6570",
+        "motionStateSHA": "f3af90447f4f859c047430efd459d927e551ddd0d9c14e35b46575b4647bdf3d",
+        "heads": 36,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007607849377063028,
+        "maxStanceErrorM": 7.16556306734617e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "e5936d86d4286ebde4dae3225439c8d2cd8de602749d298d8b9fb7041390170c",
+        "environmentDigest": "a8ed88dd925d7cf37f067592c904b9746419e372264ad8e57ef39ced53dd3b3b",
+        "plants": 781,
+        "plantSHA": "70a9357803175db73e91d8445480a0f82be9c6ab1270c90d1d579ced32949e54",
+        "stages": [
+          37,
+          132,
+          612
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 20,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 72.04646000453188,
+            "meanTopM": 3.602323000226594
+          },
+          {
+            "trees": 88,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.725405377616348,
+            "totalTopM": 510.43559398295804,
+            "meanTopM": 5.800404477079069
+          },
+          {
+            "trees": 275,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2102.7349637059206,
+            "meanTopM": 7.646308958930621
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 39,
+        "retained": 14,
+        "geometry": 101958,
+        "held": 774000,
+        "returned": 3780000,
+        "timber": 82772577,
+        "patchCover": 12.014451845
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 120,
+        "frameSHA": "f2735421af1517cb16870862f5c1f741f63f6ce8c6df7f6dce83ad7098dc8abd",
+        "structureSHA": "ec631970565416fb20a89ca67662ec70ce2be53da27f0a8caeb9811a6a455ef3",
+        "lotsSHA": "addbf8f920f6dd2332b2c484f7ce9f2d4dff3d2123262e22fe6dc13d217f9441",
+        "custodySHA": "e448ecb0a1bbd4ed3660d589c68605f9a50924d864617a8c749e225f5efd7c8e",
+        "wildlifeSHA": "8751013d75cb94b35ca1db981d97abd8f93fd78375af5b9a93d7994d6ab3185c",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "bfd157073a647914d1811ddd2fb84174034a58ee2d5500610b31a0af08e66d05",
+        "motionStateSHA": "5943307ed17b729ef08b43de7dfbc7ea673dec22a1dc459495ce5e18733d85d1",
+        "heads": 48,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007591412600781218,
+        "maxStanceErrorM": 7.283794909440644e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "43477bd36293edd1974c3f0cc95953ce53c08726c508ec1c2ed4c86a7ef1925e",
+        "environmentDigest": "7a5abb0404da050a17360f08475a6a1debc0d10bd816f0bdbbce9aaa1c20c78c",
+        "plants": 774,
+        "plantSHA": "e1d4fef41bd85244a24e06ac7f2e4f128e8cb38b2bea68a4c69a5668c47d1597",
+        "stages": [
+          38,
+          118,
+          618
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 80,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 460.7160423471592,
+            "meanTopM": 5.75895052933949
+          },
+          {
+            "trees": 287,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2199.875144632128,
+            "meanTopM": 7.665070190355847
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 30,
+        "retained": 24,
+        "geometry": 101958,
+        "held": 1008000,
+        "returned": 7065000,
+        "timber": 85669606,
+        "patchCover": 8.714667304
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 150,
+        "frameSHA": "1275b3c2f4bcd84b5fe490ec6b0e23c2bbcd6430a716606fff0ff99e812e4702",
+        "structureSHA": "12b751cd89de19e4c41b1eb10c5de270794eff7eac01141794444f2f24308c45",
+        "lotsSHA": "5993864602b6dbd6f9d47d6d6ba5dd18aee5897adabaed1acce104a61681b3bb",
+        "custodySHA": "3aebd94a096d7b83a57cf671a20192525ff94d6966fd0d0db3b79c676474acb8",
+        "wildlifeSHA": "12b1406cbf75ec9da0a7ab41c0119485c476dc5f04879b1eaab67f2bd3129477",
+        "trophicSHA": "362194c2d9b186db51e0a765ed61d5a1c6610d61d5d6c4773e4bd5dc12a88cba",
+        "motionSHA": "614d003bc5b5f17fdfc6431e541636d0d1f30f6a35c37a138c038ad6209f8431",
+        "motionStateSHA": "9eb178cb4c039a156b867bc144c1ad7e7b58879a330f3ba88e01a6ed9200e03b",
+        "heads": 22,
+        "trophicHeads": 3,
+        "carcasses": 23,
+        "draws": 42,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007607443763091468,
+        "maxStanceErrorM": 7.422564065606707e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0.000006713867179541921,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "affordanceSHA": "cbcb629b33ce56dc8586116a53b58013bd98b326f55ee6d28175453b05930581",
+        "environmentDigest": "4dfba0078f68930c700019265fe9a16b40c384f4741ee3857526b1303c5a29ba",
+        "plants": 785,
+        "plantSHA": "cff90308aa5c9ef5e5d6dce7c6893c500dfa8ffd307d4a9203ce46e1a4f5dcda",
+        "stages": [
+          38,
+          96,
+          651
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 20,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 71.8210539080815,
+            "meanTopM": 3.5910526954040747
+          },
+          {
+            "trees": 64,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 367.9682829624935,
+            "meanTopM": 5.749504421288961
+          },
+          {
+            "trees": 330,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2544.735672096117,
+            "meanTopM": 7.711320218473082
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 28,
+        "retained": 24,
+        "geometry": 101958,
+        "held": 385864,
+        "returned": 13022051,
+        "timber": 94011995,
+        "patchCover": 3.684298315
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 180,
+        "frameSHA": "6a80704988047f576473c7fbb84442a4f5933766b2d5936fef613104114cfaa0",
+        "structureSHA": "c73c839ad02b8a68da003deb73614e211c72fd9592ba7daac20684ee8b843cd2",
+        "lotsSHA": "d3bbb88ca23c607b85f1bd10203e586044373ec24f4e69718df7be7ddf487fd8",
+        "custodySHA": "903a893eab42285426b2f4a5879d9a74abf9d25bca855d4c6a05730cc950562d",
+        "wildlifeSHA": "ffb6b17fce1800f7d49278298964ba41b886ffe77bff8b27f8ba885f39129c3a",
+        "trophicSHA": "19f55df3ec76f7b56146d6fd4ee104d83e178e6cfb59a423b323a741723fb4a1",
+        "motionSHA": "c26af0661fb9d4822c1b5b1f80a927bd13ffe62ff35ebcc899318069cbd0ad77",
+        "motionStateSHA": "2f4fa567af74a550249ab208ee49ed85390f877362adead992036f9800b0c27d",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 25,
+        "draws": 4,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "affordanceSHA": "cce4f15ced0a59840478f97cdbc1cf16ba587be70fa8cbb02ba00b4a4cf38093",
+        "environmentDigest": "a3a52bfc999ffb3dcd8ca61c225bd655db74c50f327e1dfeb9adc971a0d1437b",
+        "plants": 808,
+        "plantSHA": "e196e95441f9ce3c890af610b8f14fd4eb9df2c1454239e8c48189d020caf6d6",
+        "stages": [
+          40,
+          84,
+          684
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 24,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 86.14847621418846,
+            "meanTopM": 3.5895198422578525
+          },
+          {
+            "trees": 53,
+            "minTopM": 3.994281908814834,
+            "maxTopM": 7.580595594030449,
+            "totalTopM": 308.3286621346834,
+            "meanTopM": 5.817521927069498
+          },
+          {
+            "trees": 363,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2803.895612390516,
+            "meanTopM": 7.724230337163956
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 43,
+        "retained": 13,
+        "geometry": 101958,
+        "held": 1943,
+        "returned": 13460866,
+        "timber": 103100345,
+        "patchCover": 3.684727104
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "7300e9575fd1a971cc502e9aa8c48c1470767407d6f8bbc6fe7e8fdfe9ba8afc",
+        "wildlifeSHA": "0aa22eda1b6a40a0962075284987325154ab2ba75977285724f14f51100a53b2",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "104389e28b6eb34aed29fa36ac7fa9a163cd3b132083ed7b01558eb1755e6fe1",
+        "motionStateSHA": "a94ddfc13b94b5cd36340e0a9260cd7ccb0552816bcae8940d2ba5daf7af0661",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 0,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "5bf211dd9a3bd3ff9f51885be09496251dc5f5d3d0900609689fc612f5a68141",
+        "environmentDigest": "fc1131324c4199227c9378cb0c79d457bdc927d66d8917c964eb322265a65bff",
+        "plants": 806,
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "maxStageHeightErrorM": 0.004988985342669533,
+        "rebuilt": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 91,
+        "frameSHA": "1755b36fdee686a3b9fbf1e03dd115053786fff10c12a0648998d8946d79ec70",
+        "structureSHA": "f198095361196972ad8473e35474d464cee2d28f87537f07f619a2bb76a0b524",
+        "lotsSHA": "6e5a1e53f000a0475948221879d6dd171bcd69ae08a72999a5a573a24adf890a",
+        "custodySHA": "a64a2f86c6363bc538477bc0acc93052226b17cde018e81ec7f3a773b928ea7d",
+        "wildlifeSHA": "4e7ce7c3eec63c450d493ffc3c47042fd6c0f438d23ad28bff1adbca3e1a863b",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "104389e28b6eb34aed29fa36ac7fa9a163cd3b132083ed7b01558eb1755e6fe1",
+        "motionStateSHA": "a94ddfc13b94b5cd36340e0a9260cd7ccb0552816bcae8940d2ba5daf7af0661",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.0000018526773803988837,
+        "maxStanceErrorM": 2.6383495299597826e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "cd1d30aa19e95dd62ece9596823e2f1d0d7cd1eb0c958126cbffa6f988b96989",
+        "environmentDigest": "3473adeae6b54a065a35bf097df1ea5f3c4b3ec2a1d8286df8e54bbae5d115fd",
+        "plants": 773,
+        "plantSHA": "e7c02d702e3f73231634ccd42415be92913c8a7af71918825d37afe86ddc5c69",
+        "stages": [
+          42,
+          160,
+          571
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 242,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1848.7798514618341,
+            "meanTopM": 7.63958616306543
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 52,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 7097137,
+        "returned": 0,
+        "timber": 70320322,
+        "patchCover": 9.223969118
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 92,
+        "frameSHA": "8662e2ad1f362fd17433154b27ebe5c991736428fd2640d09764e1763a3bb8c7",
+        "structureSHA": "cfdb891e180ba7467511607fbde4e40e35c977595d89d67e6c5288a8a094ebd0",
+        "lotsSHA": "4b14026d6983a17d3017322b4540ee23ed61759a8c6d11cc76779cda8aeea3f7",
+        "custodySHA": "4b714dd67de523fce853ebebc1da1b0e6046dc86afe9be07e2f95420b4bb2296",
+        "wildlifeSHA": "90094afaa51d4ebca8adc3dfd96dc6944e2158ac2d77c165d9fe133e7fb3386c",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "b3af0b540f0d971eb930dc09de0d738485a94f4e1d2fb5bb7ba1043fdfdbffc6",
+        "motionStateSHA": "811b8b28a85ece1d690663636144f4668646e86a1cbac1951b865f203513b128",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007300066382798997,
+        "maxStanceErrorM": 6.747820409103156e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "471a55d6b589fa74fc18c5ac88f822fcb666cc98e52e79f351b88ac9daf1ee43",
+        "environmentDigest": "e9e4023d290845e015a29541f21942b2670d2c3e9fe965fcadec2804c9376805",
+        "plants": 769,
+        "plantSHA": "7b5ddd953898a0c78c2802a652a429a470046868f6b22616a8b3beb1d943215d",
+        "stages": [
+          42,
+          160,
+          567
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 242,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1848.7798514618341,
+            "meanTopM": 7.63958616306543
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 1,
+        "retained": 51,
+        "geometry": 101958,
+        "held": 7169137,
+        "returned": 135000,
+        "timber": 70168459,
+        "patchCover": 9.045079156
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 110,
+        "frameSHA": "15d5053f3183ca22fe46b018ce51196b7972f650630bef0179d69650ace44eb8",
+        "structureSHA": "83685ea52af10a788f6f104d542c8580174b129aac89b9ee22672bee21982fcd",
+        "lotsSHA": "1dd39a8187dfe1d2b43744431a2e105b6f489679d281700f7f7a9f9726a90be3",
+        "custodySHA": "211642f84e6dd7dbae87c4415820cb2069224d164c1bdbe4c9a8b9f1b9a600d5",
+        "wildlifeSHA": "6c351b31aea37102090ee9fd191688fca7bcbe8566c11c69564561b3c8ec46d8",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "0e26e39ee61adf66f61cd27962c3d35d075c88826f4a77a980ba3be2668178d5",
+        "motionStateSHA": "cb0430345f4ee7f1c1d43413945f9ae5589ee2e4acb8e71aa2601f9ac249ee92",
+        "heads": 36,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007300704449265422,
+        "maxStanceErrorM": 6.663334399803489e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "af895052004b9f9eb858d1cf407b05d166cd36269dc1612b67e92a44902bc77f",
+        "environmentDigest": "1226d633eb0bcbb856ec6dcdd2ccb2f51072513c59c3edfe7d92c17c5c5836e3",
+        "plants": 759,
+        "plantSHA": "5441a57172766b10b6482695d4537986645260a4cc91a700ac974041836da077",
+        "stages": [
+          37,
+          132,
+          590
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 20,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 72.04646000453188,
+            "meanTopM": 3.602323000226594
+          },
+          {
+            "trees": 88,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.725405377616348,
+            "totalTopM": 510.43559398295804,
+            "meanTopM": 5.800404477079069
+          },
+          {
+            "trees": 266,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2042.347887053534,
+            "meanTopM": 7.677999575389225
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 38,
+        "retained": 14,
+        "geometry": 101958,
+        "held": 7520137,
+        "returned": 3780000,
+        "timber": 80259408,
+        "patchCover": 5.348148982
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 120,
+        "frameSHA": "9fd580f664d3d9986bd95d3204aff675a6d38942dad6237153277a0d40f2681c",
+        "structureSHA": "c6ed006f0d69b42a4b117100b8ec89c82826a3c6dadd163d6c47ea43f1262002",
+        "lotsSHA": "2fd1cfe41337860b03ebce019fa39b9f3ba1ebd3341afcb7ac8af258ad6afddf",
+        "custodySHA": "70ede70238394bcd79e444d948518a56395458397fb0fd2634e43fd6ee1f45fc",
+        "wildlifeSHA": "9c794931b0a3918430b515814ae01f4b1a6f963c69c757f532c63d3df3ba74cf",
+        "trophicSHA": "44de5832ec2a6ee10430deab879f8d06617129fd66c8d7f46340d0bb301b9aed",
+        "motionSHA": "2c154aaecc30ef710895a69b8f90cd66164d765457fe525c8191d864fb511395",
+        "motionStateSHA": "8c8f74cec5f6307e4a5bdbcbfea5841aaefe1ece380c10ebb4c6388c612546c9",
+        "heads": 34,
+        "trophicHeads": 1,
+        "carcasses": 5,
+        "draws": 42,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007606974016386853,
+        "maxStanceErrorM": 6.693632634835467e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0.000006713867179541921,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "affordanceSHA": "03b0179fae7c4d8b095a57e66b7d8ec50bfd156d893edc5618e2f8ecd59aec83",
+        "environmentDigest": "b41d3f515eca3b5b1bceddd9356b4e3c3174cebe94cdb5975058aa963d1bab3a",
+        "plants": 756,
+        "plantSHA": "1934feb42a6d2269ba7d04f9052a1e643f3bce915773c8910893e3bbf9101786",
+        "stages": [
+          38,
+          118,
+          600
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 80,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 460.7160423471592,
+            "meanTopM": 5.75895052933949
+          },
+          {
+            "trees": 278,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2129.9921593096215,
+            "meanTopM": 7.661842299674897
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 14,
+        "retained": 39,
+        "geometry": 101958,
+        "held": 7219319,
+        "returned": 5692406,
+        "timber": 83514710,
+        "patchCover": 3.829473196
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 135,
+        "frameSHA": "ca08b78433e21cc361b8e36987ccf83f449434dff4249077c37829609fc90448",
+        "structureSHA": "d727dfb9d856269d6295837ebb0a284557bac6a09b354512ef1e8fd1e5c6cbe1",
+        "lotsSHA": "41eb39a465dbec546f8b0da30df4f06e247e65636d2cb831f19ca5ce855d0864",
+        "custodySHA": "d5878bac7c3a3d0ad70ef2a718b5cc39b12686f55014d156d736d871d5e1d978",
+        "wildlifeSHA": "e9778367012b2bfb1b9b89343a87a8584e8fbc8222fa90f3dcdb307df93a47a0",
+        "trophicSHA": "7db74a1e13c757c85b6ab2f79307c428649fc936fd0d4cc7fae5498717e30708",
+        "motionSHA": "89874f39e903ba2e908906b23f11571b336676dcf85287c092c9e28ae4c3cc05",
+        "motionStateSHA": "3421e0a6d7d8a3642d6d84aa61f101a6879ec809d4fba7174a904c83d92bdb7f",
+        "heads": 4,
+        "trophicHeads": 2,
+        "carcasses": 28,
+        "draws": 42,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007328820485652911,
+        "maxStanceErrorM": 6.005125046115722e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0.000006713867179541921,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "affordanceSHA": "44c2101e1000e66feb70ad7023261db1248bee9a166760f0604b1fd58d710ef9",
+        "environmentDigest": "5c472853046ec2d6f005009e3bd2ad8862c35797510c58ef9c3c851ddee64974",
+        "plants": 767,
+        "plantSHA": "e7f57d93cc056f901d17a10cc89615e8ea3c5e90a12f5b5fc1bcf49ae8f541bf",
+        "stages": [
+          34,
+          109,
+          624
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 18,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 65.10367607474822,
+            "meanTopM": 3.616870893041568
+          },
+          {
+            "trees": 74,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 427.0177184389809,
+            "meanTopM": 5.7705097086348776
+          },
+          {
+            "trees": 302,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2325.014170990879,
+            "meanTopM": 7.698722420499599
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 34,
+        "retained": 18,
+        "geometry": 101958,
+        "held": 6879771,
+        "returned": 6138734,
+        "timber": 82762978,
+        "patchCover": 3.775232329
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 150,
+        "frameSHA": "fe3e4463aa20d6dc94eb19f5469977b9c9a46779e1d770af645e6dda12739d52",
+        "structureSHA": "60c472eab03efb21e2cd4a1b49f85f1c6eac902611ac1f589aac7d588cbbca1f",
+        "lotsSHA": "320ef6fe33f55a820fd456ec97f7703f3167387d9b67c025fd6b33c1a4716cc3",
+        "custodySHA": "0ff4cd6326520a7ebdbc2c94208fb4fe7bd6883ca24c7817b1b53dd27f0161cb",
+        "wildlifeSHA": "31e1fa2af44aa07baedece66143bd5a6923e4e4660f5cfdf655aa9dc12148841",
+        "trophicSHA": "f91247f8ec3a9800b20e83586f223d7d7b4cdc2bcffa07da4eb932c316def8be",
+        "motionSHA": "71bdd138f2e50f3627c63648924b3e8112a167b642e382085a932f744e604449",
+        "motionStateSHA": "bfcd10d423326dd78afd8589f3121e5af270690d1d48041c0c030f16d6b31649",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 26,
+        "draws": 4,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "affordanceSHA": "4121ad981dbefc9a1ebfea3cd74f22c6006f8bec60dc4e13517bd1be1255a2bc",
+        "environmentDigest": "fafbdb2a42a23531daa01f68ed9eec3ac30a55711fdb5b52161b32dcd0ecfdbf",
+        "plants": 785,
+        "plantSHA": "cff90308aa5c9ef5e5d6dce7c6893c500dfa8ffd307d4a9203ce46e1a4f5dcda",
+        "stages": [
+          38,
+          96,
+          651
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 20,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 71.8210539080815,
+            "meanTopM": 3.5910526954040747
+          },
+          {
+            "trees": 64,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 367.9682829624935,
+            "meanTopM": 5.749504421288961
+          },
+          {
+            "trees": 330,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2544.735672096117,
+            "meanTopM": 7.711320218473082
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 32,
+        "retained": 20,
+        "geometry": 101958,
+        "held": 6751933,
+        "returned": 6272089,
+        "timber": 94060384,
+        "patchCover": 3.783075297
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 180,
+        "frameSHA": "8ef379d89d726f14f137ee60e054a590a0523bb41d5101fd7d99f19c2a36a3e0",
+        "structureSHA": "bd460c347f93545b95e5b775ce474414260b136c1aa7c9a353289c05c8c27482",
+        "lotsSHA": "320ef6fe33f55a820fd456ec97f7703f3167387d9b67c025fd6b33c1a4716cc3",
+        "custodySHA": "cbe71942473895509aa862ee660853aa2cae6116a56193e82753335d6999b70a",
+        "wildlifeSHA": "c091c0d8ff77aa656ba583e932ab66970e6a0db408e57c515ff2a0e54fffc6cc",
+        "trophicSHA": "e6041fc0bc45bd239795ad0b8090296f86e5bbe309a1081c4a3c972a6daef30a",
+        "motionSHA": "71bdd138f2e50f3627c63648924b3e8112a167b642e382085a932f744e604449",
+        "motionStateSHA": "bfcd10d423326dd78afd8589f3121e5af270690d1d48041c0c030f16d6b31649",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 1,
+        "draws": 4,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 1.8432617121533212e-7,
+        "affordanceSHA": "198be76f32c6acb0e22a84c1af8bf997ca1d288f719ea1a68cdf2ac89801bf05",
+        "environmentDigest": "7f4fc170a809af3e8f1b05b82c4ed7eaeeb2757322170ccfffeb48abf7c88bbe",
+        "plants": 808,
+        "plantSHA": "09ac64da10a82588823402ce8f34d4e6fcdad7acbeba2263e4f87cf5e5cf962b",
+        "stages": [
+          40,
+          83,
+          685
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 24,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 86.14847621418846,
+            "meanTopM": 3.5895198422578525
+          },
+          {
+            "trees": 53,
+            "minTopM": 3.994281908814834,
+            "maxTopM": 7.580595594030449,
+            "totalTopM": 308.3286621346834,
+            "meanTopM": 5.817521927069498
+          },
+          {
+            "trees": 363,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2803.895612390516,
+            "meanTopM": 7.724230337163956
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 43,
+        "retained": 13,
+        "geometry": 101958,
+        "held": 6746140,
+        "returned": 6277882,
+        "timber": 103181608,
+        "patchCover": 3.845056323
+      }
+    ],
+    "boots": [
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "ms": 6613,
+        "throttle": 4
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "ms": 6548,
+        "throttle": 4
+      }
+    ],
+    "eventChecks": [
+      {
+        "experiment": "rich-trophic",
+        "firstRouteTick": 6624960,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0"
+      },
+      {
+        "experiment": "depleted-trophic",
+        "firstRouteTick": 6624960,
+        "route": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0"
+      }
+    ],
+    "intraday": [
+      {
+        "experiment": "rich-trophic",
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+        "samples": [
+          {
+            "at": 6624960,
+            "position": [
+              -172,
+              -4.730771,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000018526773803988837,
+            "stanceError": 2.6383495299597826e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6625607,
+            "position": [
+              -170.00174672489084,
+              -4.616750668122271,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.22389292407162564,
+            "weight": 1,
+            "feed": false,
+            "hoofError": 0.000007347499303588969,
+            "stanceError": 4.446258543566728e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6626255,
+            "position": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.4516737728356839,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000025396061990157073,
+            "stanceError": 3.7042713252333215e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6627549,
+            "position": [
+              -164.0000116448326,
+              -4.271303673152838,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.9035249508630088,
+            "weight": 0.006666666666666667,
+            "feed": false,
+            "hoofError": 0.000007093187724095606,
+            "stanceError": 5.031831271651299e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6627550,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+            "authority": "work",
+            "action": "forage",
+            "intake": 351000,
+            "phase": 0.9035379111661754,
+            "weight": 0,
+            "feed": true,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6628150,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:92:herbivore:0",
+            "authority": "work",
+            "action": "forage",
+            "intake": 351000,
+            "phase": 0.9035379111661754,
+            "weight": 0,
+            "feed": true,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6628750,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": null,
+            "authority": "workface",
+            "action": "rest",
+            "intake": 385500,
+            "phase": 0,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          }
+        ]
+      },
+      {
+        "experiment": "depleted-trophic",
+        "route": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0",
+        "samples": [
+          {
+            "at": 6624960,
+            "position": [
+              -172,
+              -4.730771,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000018526773803988837,
+            "stanceError": 2.6383495299597826e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6625607,
+            "position": [
+              -170.00174672489084,
+              -4.616750668122271,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.22389292407162564,
+            "weight": 1,
+            "feed": false,
+            "hoofError": 0.000007347499303588969,
+            "stanceError": 4.446258543566728e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6626255,
+            "position": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.4516737728356839,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000025396061990157073,
+            "stanceError": 3.7042713252333215e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6627549,
+            "position": [
+              -164.0000116448326,
+              -4.271303673152838,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.9035249508630088,
+            "weight": 0.006666666666666667,
+            "feed": false,
+            "hoofError": 0.000007093187724095606,
+            "stanceError": 5.031831271651299e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6627550,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0",
+            "authority": "work",
+            "action": "forage",
+            "intake": 351000,
+            "phase": 0.9035379111661754,
+            "weight": 0,
+            "feed": true,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6628150,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-trophic:situated:92:herbivore:0",
+            "authority": "work",
+            "action": "forage",
+            "intake": 351000,
+            "phase": 0.9035379111661754,
+            "weight": 0,
+            "feed": true,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6628750,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": null,
+            "authority": "workface",
+            "action": "rest",
+            "intake": 385500,
+            "phase": 0,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          }
+        ]
+      }
+    ],
+    "trophicChecks": [
+      {
+        "at": 9964320,
+        "position": [
+          -148,
+          -3.387689,
+          20
+        ],
+        "account": 8662,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "travel",
+        "action": "travel",
+        "intake": 36000,
+        "phase": 0,
+        "weight": 0,
+        "feed": false,
+        "hoofError": 0.0000037142928822438434,
+        "stanceError": 3.671836856788957e-7,
+        "jointError": 0
+      },
+      {
+        "at": 9964751,
+        "position": [
+          -148,
+          -3.3588620244755245,
+          18.755244755244757
+        ],
+        "account": 8662,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "travel",
+        "action": "travel",
+        "intake": 36000,
+        "phase": 0.5563612479632873,
+        "weight": 1,
+        "feed": false,
+        "hoofError": 0.0000037601566989625304,
+        "stanceError": 2.894139292664022e-7,
+        "jointError": 0
+      },
+      {
+        "at": 9965182,
+        "position": [
+          -148,
+          -3.323961950174825,
+          17.248251748251747
+        ],
+        "account": 8662,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "travel",
+        "action": "travel",
+        "intake": 36000,
+        "phase": 0.4406075903008624,
+        "weight": 1,
+        "feed": false,
+        "hoofError": 0.0000037827361076417846,
+        "stanceError": 2.4261045439288864e-7,
+        "jointError": 0
+      },
+      {
+        "at": 9965613,
+        "position": [
+          -148,
+          -3.295054269915501,
+          16.000011655011654
+        ],
+        "account": 8662,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "travel",
+        "action": "travel",
+        "intake": 36000,
+        "phase": 0.0013260668516119622,
+        "weight": 0.006666666666666667,
+        "feed": false,
+        "hoofError": 0.0000037410043207168824,
+        "stanceError": 2.934269907051146e-7,
+        "jointError": 0
+      },
+      {
+        "at": 9965614,
+        "position": [
+          -148,
+          -3.295054,
+          16
+        ],
+        "account": 8535,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "work",
+        "action": "encounter",
+        "intake": 36000,
+        "phase": 0.0013406395224730971,
+        "weight": 0,
+        "feed": false,
+        "hoofError": 0.0000037131617358742253,
+        "stanceError": 3.019881247290357e-7,
+        "jointError": 0
+      },
+      {
+        "at": 9966813,
+        "position": [
+          -148,
+          -3.295054,
+          16
+        ],
+        "account": 8535,
+        "route": "living:body-one:basin:dt005a:bio02c:rich-trophic:situated:138:trophic:0",
+        "authority": "work",
+        "action": "encounter",
+        "intake": 36000,
+        "phase": 0.0013406395224730971,
+        "weight": 0,
+        "feed": false,
+        "hoofError": 0.0000037131617358742253,
+        "stanceError": 3.019881247290357e-7,
+        "jointError": 0
+      },
+      {
+        "at": 9966814,
+        "position": [
+          -148,
+          -3.295054,
+          16
+        ],
+        "account": 8535,
+        "route": null,
+        "authority": "workface",
+        "action": "rest",
+        "intake": 36000,
+        "phase": 0,
+        "weight": 0,
+        "feed": false,
+        "hoofError": 0.0000037131617358742253,
+        "stanceError": 3.019881247290357e-7,
+        "jointError": 0
+      }
+    ],
+    "poseChecks": [
+      {
+        "experiment": "rich-trophic",
+        "playedFrom": 6625607,
+        "firstVisual": 6625636,
+        "pausedAt": 6625673,
+        "stableAfterPause": true
+      },
+      {
+        "experiment": "depleted-trophic",
+        "playedFrom": 6625607,
+        "firstVisual": 6625622,
+        "pausedAt": 6625744,
+        "stableAfterPause": true
+      }
+    ],
+    "geometryRetained": true,
+    "exact": true,
+    "sourcePackets": true
+  },
+  "additionalDecayBrowser": {
+    "results": [
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "614424b96b225e5667fcb6cda7aedfc3b45b7bb1bf9e6464c38944fc658cec15",
+        "wildlifeSHA": "0aa22eda1b6a40a0962075284987325154ab2ba75977285724f14f51100a53b2",
+        "trophicSHA": "80f7ee239c974f2b24ba5734bb97e7233c7012bf66061d73d7ddb3b69e5d958b",
+        "motionSHA": "1477340a3a6b66d5236f6196d9bb6b4f933210a39b2ea96745c85e0ee0a1e665",
+        "motionStateSHA": "f016d427c648bdaae88e5296c738b8be5607d9cfedfaff3e52bfe0df709db001",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 0,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "1665ed5a9afb36ef43ae84637133abdd523c25895778728d31408eaa1c3ff2c4",
+        "environmentDigest": "3faa4cd7a2023deedb2b3a148b0c7e74d135a6c612074b7fd8bee766a2f2d7be",
+        "plants": 806,
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "maxStageHeightErrorM": 0.004988985342669533,
+        "rebuilt": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "day": 91,
+        "frameSHA": "1755b36fdee686a3b9fbf1e03dd115053786fff10c12a0648998d8946d79ec70",
+        "structureSHA": "f198095361196972ad8473e35474d464cee2d28f87537f07f619a2bb76a0b524",
+        "lotsSHA": "a24f2212308290546012a6d812f45cb043404b269f1de3fc472e8ccd1ffea7f5",
+        "custodySHA": "590205c6c3ec4a68c23b520fea69e40714656c2f266ff540b2926365f279f2f8",
+        "wildlifeSHA": "ba866666e5d537256b315f50fa1edc1b0281cf39d79eae7ecdcd7434c59ce366",
+        "trophicSHA": "80f7ee239c974f2b24ba5734bb97e7233c7012bf66061d73d7ddb3b69e5d958b",
+        "motionSHA": "1477340a3a6b66d5236f6196d9bb6b4f933210a39b2ea96745c85e0ee0a1e665",
+        "motionStateSHA": "f016d427c648bdaae88e5296c738b8be5607d9cfedfaff3e52bfe0df709db001",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.0000018526773803988837,
+        "maxStanceErrorM": 2.6383495299597826e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "59094fbd8a837eaf273b70af3877b676976cc2c8582a73796a3278d2c4af4b5d",
+        "environmentDigest": "5ee9c3b93b29b77dc82f427a0fd8d3ac5cf1692dcd5f3391651be8da31b160f1",
+        "plants": 773,
+        "plantSHA": "e7c02d702e3f73231634ccd42415be92913c8a7af71918825d37afe86ddc5c69",
+        "stages": [
+          42,
+          160,
+          571
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 242,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1848.7798514618341,
+            "meanTopM": 7.63958616306543
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 52,
+        "retained": 0,
+        "geometry": 101958,
+        "held": 7097137,
+        "returned": 0,
+        "timber": 70320322,
+        "patchCover": 9.223969118
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "day": 92,
+        "frameSHA": "8662e2ad1f362fd17433154b27ebe5c991736428fd2640d09764e1763a3bb8c7",
+        "structureSHA": "cfdb891e180ba7467511607fbde4e40e35c977595d89d67e6c5288a8a094ebd0",
+        "lotsSHA": "6a8eb9f4e552523da68c75a109aeb2b80b7bd795303a4fb83c052ef1ec1bd8e4",
+        "custodySHA": "6602242e2bf2b3f367a6f326ad109f6394e1fdb7b14111cc54acbfcad52747ab",
+        "wildlifeSHA": "c0a2f8c98ea68ae7c1c8e631abe8df1798f01074e8b0bb69b4106fa660debe16",
+        "trophicSHA": "80f7ee239c974f2b24ba5734bb97e7233c7012bf66061d73d7ddb3b69e5d958b",
+        "motionSHA": "ff5e095b233d42a86e8f45b2d7dfcb72fcd73964fd4f4150c34b79c64db77645",
+        "motionStateSHA": "51ad2d6210ab59ff487e66441a4db6a4ad918a220bc1d508fcef4bba7ac418a0",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007300066382798997,
+        "maxStanceErrorM": 6.747820409103156e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "f9ac99c1e62b35bb2a65259bc7f2de7e39d431914315f09738ea49ca9433d61e",
+        "environmentDigest": "4d9ff65fdc68afccc794f39a756dc482416236dbd7c5ac4f89db14a80c18602f",
+        "plants": 769,
+        "plantSHA": "7b5ddd953898a0c78c2802a652a429a470046868f6b22616a8b3beb1d943215d",
+        "stages": [
+          42,
+          160,
+          567
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 242,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1848.7798514618341,
+            "meanTopM": 7.63958616306543
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 1,
+        "retained": 51,
+        "geometry": 101958,
+        "held": 7169137,
+        "returned": 135000,
+        "timber": 70168459,
+        "patchCover": 9.045079156
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "day": 110,
+        "frameSHA": "15d5053f3183ca22fe46b018ce51196b7972f650630bef0179d69650ace44eb8",
+        "structureSHA": "83685ea52af10a788f6f104d542c8580174b129aac89b9ee22672bee21982fcd",
+        "lotsSHA": "f1d519434eb016fdb540b11c6987a60edc13ecbb7af3abdd1499e30b1e745a63",
+        "custodySHA": "5a62aa9cf65fa3c54146bd9e7bd827bbc9957d728208fa261007ca3cf92c1277",
+        "wildlifeSHA": "8a29c971873ddd505a93d66bca2eb450ec9eb8032d1224aa3aee33f86fc0474d",
+        "trophicSHA": "80f7ee239c974f2b24ba5734bb97e7233c7012bf66061d73d7ddb3b69e5d958b",
+        "motionSHA": "e091dabd6d1c7bcd966fafead43a6698e6a4d4c848c95a4fda1457f2ccd5aeca",
+        "motionStateSHA": "92bb44cf67d4cd52074b8022707506a39fa546bc7323e38a406e76192ea09386",
+        "heads": 36,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007300704449265422,
+        "maxStanceErrorM": 6.663334399803489e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "f23b1c9c36da864eb355fbf2421d1ec95f8ef4bb6060d1e57d83bf86b85816c0",
+        "environmentDigest": "8594f4d3223989fe50294a6f384102365db387d70ddaaf5bfaece265c3a6e3dd",
+        "plants": 759,
+        "plantSHA": "5441a57172766b10b6482695d4537986645260a4cc91a700ac974041836da077",
+        "stages": [
+          37,
+          132,
+          590
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 20,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 72.04646000453188,
+            "meanTopM": 3.602323000226594
+          },
+          {
+            "trees": 88,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.725405377616348,
+            "totalTopM": 510.43559398295804,
+            "meanTopM": 5.800404477079069
+          },
+          {
+            "trees": 266,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2042.347887053534,
+            "meanTopM": 7.677999575389225
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 38,
+        "retained": 14,
+        "geometry": 101958,
+        "held": 7520137,
+        "returned": 3780000,
+        "timber": 80259408,
+        "patchCover": 5.348148982
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "day": 120,
+        "frameSHA": "9fd580f664d3d9986bd95d3204aff675a6d38942dad6237153277a0d40f2681c",
+        "structureSHA": "c6ed006f0d69b42a4b117100b8ec89c82826a3c6dadd163d6c47ea43f1262002",
+        "lotsSHA": "9a38a1df377d229fdb0012aae75e9c4cc2a4537fd488de5f11690ee0dd4f6ee2",
+        "custodySHA": "de097e7e4afeec461c981255ff3d91af1e5204a0a40b2c85d4a8edc3c3af5d10",
+        "wildlifeSHA": "0f328331665c275bea5ab52f42f7a9e11bf65faf43825724e03bf7f2a3e645d5",
+        "trophicSHA": "eb26a2129ce7786f4ed2d1056fca1340fbd74ac28b3f802c78278cbf09c1c2b8",
+        "motionSHA": "d8ab51ce083c87cd19d3d431f552f0840877b276dc54da1208d26dcbf8c4646f",
+        "motionStateSHA": "e6b6ee0729699f305cf90dd4150389bb9836d2d66e13945ab6b0978df098b846",
+        "heads": 35,
+        "trophicHeads": 0,
+        "carcasses": 7,
+        "draws": 23,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007606974016386853,
+        "maxStanceErrorM": 6.693632634835467e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "affordanceSHA": "f5cfb10ad3e9499b380b98bb4dd812c019bb4ad1ff577883d7da6a684bef70fb",
+        "environmentDigest": "acfd247da72b6210679d551bd2669e887aefde6ad862eba8d2d392c7c38a2915",
+        "plants": 756,
+        "plantSHA": "1934feb42a6d2269ba7d04f9052a1e643f3bce915773c8910893e3bbf9101786",
+        "stages": [
+          38,
+          118,
+          600
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 80,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 460.7160423471592,
+            "meanTopM": 5.75895052933949
+          },
+          {
+            "trees": 278,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2129.9921593096215,
+            "meanTopM": 7.661842299674897
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 14,
+        "retained": 39,
+        "geometry": 101958,
+        "held": 7226514,
+        "returned": 5685211,
+        "timber": 83514710,
+        "patchCover": 3.829473196
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "day": 135,
+        "frameSHA": "86333a24fa995568a4731d1dd90152be2b4742201f4a9bd69f95bc7b2287d8e7",
+        "structureSHA": "efdf066dcbfddfdb1c3b818e3ca69b7e2fb7518b108fa3056b56529d2688223e",
+        "lotsSHA": "23b9fc10c3f09a3367507588049baddfc443fd7611fb5249db18510a358bb17e",
+        "custodySHA": "c462fcfd9c7375be03dead6b46de92c22a7daaf9fb6903585a0b22d06a083993",
+        "wildlifeSHA": "d4b10dd40ff5e32b6727d00a9bf7e8065f6ffdf5c5446faa743e7ce0ff28597e",
+        "trophicSHA": "2a82de4da5d232e15c1ad19cd26d0b32c3b7fb5d96776caa8735e842c8822c17",
+        "motionSHA": "b33e3b4b795ff5c9e9770a57cfab6792d7cb421ea120cd52eda256ec9d91698c",
+        "motionStateSHA": "7e4024962f0869f4778059da03c9627c399ca52d42f99f20fb705345b7060922",
+        "heads": 5,
+        "trophicHeads": 0,
+        "carcasses": 37,
+        "draws": 23,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.00000611444881561082,
+        "maxStanceErrorM": 4.3007850614174004e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "affordanceSHA": "4bc3cbd64fbe116373d1c62dbc3f97742047dd0fad0f9ae373ac75d58623b611",
+        "environmentDigest": "58aae8dec217e34e2c2b082bda9f38dcb12b8ba92368a1f53e8dc9f4bea44ad9",
+        "plants": 767,
+        "plantSHA": "e7f57d93cc056f901d17a10cc89615e8ea3c5e90a12f5b5fc1bcf49ae8f541bf",
+        "stages": [
+          34,
+          109,
+          624
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 18,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 65.10367607474822,
+            "meanTopM": 3.616870893041568
+          },
+          {
+            "trees": 74,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 427.0177184389809,
+            "meanTopM": 5.7705097086348776
+          },
+          {
+            "trees": 302,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2325.014170990879,
+            "meanTopM": 7.698722420499599
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 34,
+        "retained": 18,
+        "geometry": 101958,
+        "held": 6909204,
+        "returned": 6117784,
+        "timber": 82759296,
+        "patchCover": 3.769161735
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "day": 150,
+        "frameSHA": "763237da3405e0a0139d0d19f50dd20ed56f41b879a5e6fadc66563ae9e8c429",
+        "structureSHA": "cd8d76e941740b55b43241389609839a245eb9faed373c1d22a74279a46663c5",
+        "lotsSHA": "c64b28a01f86f4bd7478724e53202147f0b779757c94c0b584ec9760e1c44224",
+        "custodySHA": "87d830378bad6c6b09142d4ff712e29aabeffa43741efda0222ac76f4f6323f3",
+        "wildlifeSHA": "0172fba3cf9e87db8699afb2fb8650fef9616dcc5b5e78cc2028f9cf2e09f60b",
+        "trophicSHA": "0c0db4fd27bec88e8f93ee68268f826455f954de82299592ffda358fc2863545",
+        "motionSHA": "113045a46c948c7eae1f270df399dbf723c6d1be816a8cddc31036885ac4aa80",
+        "motionStateSHA": "2a81debc96591f7f19dfb2f9c1c19acfbd789dc6627ffa5e1a3cf06d996df63c",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 42,
+        "draws": 4,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "affordanceSHA": "22ef2b9516c9ac58e3dbae262eedccb77de1f8427dc9413c11132e2091b4b31b",
+        "environmentDigest": "90a090a6352c4c824619ddcb0f923d7234ff7096f976ca9b657d21d1280d6b86",
+        "plants": 785,
+        "plantSHA": "cff90308aa5c9ef5e5d6dce7c6893c500dfa8ffd307d4a9203ce46e1a4f5dcda",
+        "stages": [
+          38,
+          96,
+          651
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 20,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 71.8210539080815,
+            "meanTopM": 3.5910526954040747
+          },
+          {
+            "trees": 64,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 367.9682829624935,
+            "meanTopM": 5.749504421288961
+          },
+          {
+            "trees": 330,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2544.735672096117,
+            "meanTopM": 7.711320218473082
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 32,
+        "retained": 20,
+        "geometry": 101958,
+        "held": 6750891,
+        "returned": 6282646,
+        "timber": 94055804,
+        "patchCover": 3.775545546
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "day": 180,
+        "frameSHA": "f3a7594d28ef7abc596c059553b343b1a79e4f914bd7aa8ba027163bb9352787",
+        "structureSHA": "c33d7b0d12109daabf0caf75a8eed3ec49986ba2f9d4d91b91a4c80823c30353",
+        "lotsSHA": "c64b28a01f86f4bd7478724e53202147f0b779757c94c0b584ec9760e1c44224",
+        "custodySHA": "053c3d9caed2ca8c1b02fe0b6ddd08575bf0c8b0f07e29ac50149d0492aaddb7",
+        "wildlifeSHA": "75cc8bdda0c78093d232716407a39a6995d7e0a4647fde949490cad4c4017daa",
+        "trophicSHA": "0f89c9d521943a764521098f8aff70b7a5c7d00a92fd7af2f698850549725780",
+        "motionSHA": "113045a46c948c7eae1f270df399dbf723c6d1be816a8cddc31036885ac4aa80",
+        "motionStateSHA": "2a81debc96591f7f19dfb2f9c1c19acfbd789dc6627ffa5e1a3cf06d996df63c",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 0,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "affordanceSHA": "c44ef0dd04056e730bce435528a7214f1aef7190d5c7cfc840bdaffc1d48d8ae",
+        "environmentDigest": "eb128b36061d7a688180d8f3b938092242070c441ec7f12711318ed21db9443d",
+        "plants": 808,
+        "plantSHA": "09ac64da10a82588823402ce8f34d4e6fcdad7acbeba2263e4f87cf5e5cf962b",
+        "stages": [
+          40,
+          83,
+          685
+        ],
+        "stageHeightStats": [
+          {
+            "trees": 24,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 86.14847621418846,
+            "meanTopM": 3.5895198422578525
+          },
+          {
+            "trees": 53,
+            "minTopM": 3.994281908814834,
+            "maxTopM": 7.580595594030449,
+            "totalTopM": 308.3286621346834,
+            "meanTopM": 5.817521927069498
+          },
+          {
+            "trees": 363,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2803.895612390516,
+            "meanTopM": 7.724230337163956
+          }
+        ],
+        "maxStageHeightErrorM": 0.004993291840654557,
+        "rebuilt": 43,
+        "retained": 13,
+        "geometry": 101958,
+        "held": 6746137,
+        "returned": 6287400,
+        "timber": 103176368,
+        "patchCover": 3.836383594
+      }
+    ],
+    "boots": [
+      {
+        "mode": "historical",
+        "experiment": "depleted-carcass",
+        "ms": 7121,
+        "throttle": 4
+      }
+    ],
+    "eventChecks": [
+      {
+        "experiment": "depleted-carcass",
+        "firstRouteTick": 6624960,
+        "route": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0"
+      }
+    ],
+    "intraday": [
+      {
+        "experiment": "depleted-carcass",
+        "route": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0",
+        "samples": [
+          {
+            "at": 6624960,
+            "position": [
+              -172,
+              -4.730771,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000018526773803988837,
+            "stanceError": 2.6383495299597826e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6625607,
+            "position": [
+              -170.00174672489084,
+              -4.616750668122271,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.22389292407162564,
+            "weight": 1,
+            "feed": false,
+            "hoofError": 0.000007347499303588969,
+            "stanceError": 4.446258543566728e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6626255,
+            "position": [
+              -168,
+              -4.502531,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.4516737728356839,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000025396061990157073,
+            "stanceError": 3.7042713252333215e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6627549,
+            "position": [
+              -164.0000116448326,
+              -4.271303673152838,
+              16
+            ],
+            "account": 8529,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0",
+            "authority": "travel",
+            "action": "travel",
+            "intake": 351000,
+            "phase": 0.9035249508630088,
+            "weight": 0.006666666666666667,
+            "feed": false,
+            "hoofError": 0.000007093187724095606,
+            "stanceError": 5.031831271651299e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6627550,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0",
+            "authority": "work",
+            "action": "forage",
+            "intake": 351000,
+            "phase": 0.9035379111661754,
+            "weight": 0,
+            "feed": true,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6628150,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": "living:body-one:basin:dt005a:bio02c:depleted-carcass:situated:92:herbivore:0",
+            "authority": "work",
+            "action": "forage",
+            "intake": 351000,
+            "phase": 0.9035379111661754,
+            "weight": 0,
+            "feed": true,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          },
+          {
+            "at": 6628750,
+            "position": [
+              -164,
+              -4.271303,
+              16
+            ],
+            "account": 8531,
+            "route": null,
+            "authority": "workface",
+            "action": "rest",
+            "intake": 385500,
+            "phase": 0,
+            "weight": 0,
+            "feed": false,
+            "hoofError": 0.0000025369738301606573,
+            "stanceError": 3.6449050888620604e-7,
+            "jointError": 0
+          }
+        ]
+      }
+    ],
+    "trophicChecks": [],
+    "poseChecks": [
+      {
+        "experiment": "depleted-carcass",
+        "playedFrom": 6625607,
+        "firstVisual": 6625626,
+        "pausedAt": 6625626,
+        "stableAfterPause": true
+      }
+    ],
+    "geometryRetained": true,
+    "exact": true,
+    "sourcePackets": true
+  },
+  "live": {
+    "commit": "1f092cfc0ef63c823dae299ce511ae17948ef3d2",
+    "boots": [
+      {
+        "experiment": "rich-trophic",
+        "ms": 7778,
+        "throttle": 4
+      },
+      {
+        "experiment": "depleted-trophic",
+        "ms": 8172,
+        "throttle": 4
+      }
+    ],
+    "results": [
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "c69ede65e43f0d1e70421aa7e71ab1596808bcdd77c923207c5dbabff7380591",
+        "wildlifeSHA": "0aa22eda1b6a40a0962075284987325154ab2ba75977285724f14f51100a53b2",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "1038af7e6ac49dd50be1be579240e79faec90fef04d9c00d951e83066bc6dbca",
+        "motionStateSHA": "12516df9625cf6f34508652be2ada7b0f561fb3108ebeee301e72f2e417596e7",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 0,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 806,
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeights": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "affordanceSHA": "e1e72666fd5e0712818cf03fe2ca47ecc8f694ea09412bdf744660b973fb4c7a",
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 91,
+        "frameSHA": "3f0e6dc2e6ccdfe1901d0158d08c984e8877f9227f7f440915cc4933f34fda62",
+        "structureSHA": "d922177828ec57c8a7a3c0076834431732da3c6810594f950a813decf0d43ad3",
+        "lotsSHA": "26dbbab9bc44096938f57688768b196833c20d48ac810f1dbdc9fb2926409c5a",
+        "custodySHA": "828da1e3704636d4bb469950c4ee7e347bc1541ce03d8c66007e650ff6d88de5",
+        "wildlifeSHA": "138c82238dd1248892f6de8ac74afd2e908a86afd7de3b8ac57448da6a8fe71c",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "1038af7e6ac49dd50be1be579240e79faec90fef04d9c00d951e83066bc6dbca",
+        "motionStateSHA": "12516df9625cf6f34508652be2ada7b0f561fb3108ebeee301e72f2e417596e7",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.0000018526773803988837,
+        "maxStanceErrorM": 2.6383495299597826e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 792,
+        "stages": [
+          42,
+          162,
+          588
+        ],
+        "stageHeights": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 252,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1926.7965436953164,
+            "meanTopM": 7.64601803053697
+          }
+        ],
+        "plantSHA": "944859dcd65796459316d3586298fb034605963fd34c21ddba9aea954b522dc5",
+        "affordanceSHA": "90ccffab9795b280d484d875860dbfab673c4823d534b2912994c84285f17a90",
+        "geometry": 101958,
+        "held": 351000,
+        "returned": 0,
+        "timber": 73174637,
+        "patchCover": 15.916244281
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 92,
+        "frameSHA": "dde66cf2ee08f891ab9d1137d1420d2c2660e88f3f34349004356837d9c90a2a",
+        "structureSHA": "3e941a0e82af72034a77b18af2e703ed92f8a1cea5a717218851003393a26044",
+        "lotsSHA": "2df59173efac0edf692612987db31fe7a02bb4efb533cb19cde190da5872abf2",
+        "custodySHA": "04697f2d554062bf82c30dc060ab1bdc70e48928cf95f3d6fa569d222fdb30ce",
+        "wildlifeSHA": "c65ca4514caa78f5f4301d7ba64b4a7eca06df63be392a87bc5ff5f27b37343e",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "1ce21ea194b90ca288e54dff7fa4b2a323c3bf24739778a8344cfd615acb6f96",
+        "motionStateSHA": "69d7dba41ae980edcef2686bfcfe6c91d8155ad017ea3bdc20dfc8194ccfe16d",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007299650134196796,
+        "maxStanceErrorM": 6.479706797790641e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 790,
+        "stages": [
+          42,
+          162,
+          586
+        ],
+        "stageHeights": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 252,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1926.7965436953164,
+            "meanTopM": 7.64601803053697
+          }
+        ],
+        "plantSHA": "d5fcee18dec5e207b2b5a40902cfb825a7dcda812f29dba0d2f565c712b14f2c",
+        "affordanceSHA": "5f55ff001c2da68e75e31ab5bd54500f473e259a7bfde853aca350a25231e566",
+        "geometry": 101958,
+        "held": 423000,
+        "returned": 135000,
+        "timber": 72999161,
+        "patchCover": 15.728293285
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 110,
+        "frameSHA": "d04e6fb29a553f94a9223940438b62b14d8841459f93ce021d24c880b76c1d3f",
+        "structureSHA": "488d564d93cb6c6d67e5bbbeed32a3be8300cc63fdb1d630985c7ebd375c4c24",
+        "lotsSHA": "93ecb24a574e43c31cf80d803fbf6122353c6325ed8ef8277047006cbd45066f",
+        "custodySHA": "e5607b8245d066fc653e74279262805ec01f4bc1c19ca6782d39ff275dff57ab",
+        "wildlifeSHA": "455faa59be83d4c2aacaa79f233488481ef76d5c069dbf1b299fe2f8fcd8fbae",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "b7f12e8ad429490b3661896e10237ee4186268d8346a18976ddba420d1ee6570",
+        "motionStateSHA": "f3af90447f4f859c047430efd459d927e551ddd0d9c14e35b46575b4647bdf3d",
+        "heads": 36,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007607849377063028,
+        "maxStanceErrorM": 7.16556306734617e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 781,
+        "stages": [
+          37,
+          132,
+          612
+        ],
+        "stageHeights": [
+          {
+            "trees": 20,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 72.04646000453188,
+            "meanTopM": 3.602323000226594
+          },
+          {
+            "trees": 88,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.725405377616348,
+            "totalTopM": 510.43559398295804,
+            "meanTopM": 5.800404477079069
+          },
+          {
+            "trees": 275,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2102.7349637059206,
+            "meanTopM": 7.646308958930621
+          }
+        ],
+        "plantSHA": "70a9357803175db73e91d8445480a0f82be9c6ab1270c90d1d579ced32949e54",
+        "affordanceSHA": "e5936d86d4286ebde4dae3225439c8d2cd8de602749d298d8b9fb7041390170c",
+        "geometry": 101958,
+        "held": 774000,
+        "returned": 3780000,
+        "timber": 82772577,
+        "patchCover": 12.014451845
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 120,
+        "frameSHA": "f2735421af1517cb16870862f5c1f741f63f6ce8c6df7f6dce83ad7098dc8abd",
+        "structureSHA": "ec631970565416fb20a89ca67662ec70ce2be53da27f0a8caeb9811a6a455ef3",
+        "lotsSHA": "addbf8f920f6dd2332b2c484f7ce9f2d4dff3d2123262e22fe6dc13d217f9441",
+        "custodySHA": "e448ecb0a1bbd4ed3660d589c68605f9a50924d864617a8c749e225f5efd7c8e",
+        "wildlifeSHA": "8751013d75cb94b35ca1db981d97abd8f93fd78375af5b9a93d7994d6ab3185c",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "bfd157073a647914d1811ddd2fb84174034a58ee2d5500610b31a0af08e66d05",
+        "motionStateSHA": "5943307ed17b729ef08b43de7dfbc7ea673dec22a1dc459495ce5e18733d85d1",
+        "heads": 48,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007591412600781218,
+        "maxStanceErrorM": 7.283794909440644e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 774,
+        "stages": [
+          38,
+          118,
+          618
+        ],
+        "stageHeights": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 80,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 460.7160423471592,
+            "meanTopM": 5.75895052933949
+          },
+          {
+            "trees": 287,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2199.875144632128,
+            "meanTopM": 7.665070190355847
+          }
+        ],
+        "plantSHA": "e1d4fef41bd85244a24e06ac7f2e4f128e8cb38b2bea68a4c69a5668c47d1597",
+        "affordanceSHA": "43477bd36293edd1974c3f0cc95953ce53c08726c508ec1c2ed4c86a7ef1925e",
+        "geometry": 101958,
+        "held": 1008000,
+        "returned": 7065000,
+        "timber": 85669606,
+        "patchCover": 8.714667304
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 150,
+        "frameSHA": "1275b3c2f4bcd84b5fe490ec6b0e23c2bbcd6430a716606fff0ff99e812e4702",
+        "structureSHA": "12b751cd89de19e4c41b1eb10c5de270794eff7eac01141794444f2f24308c45",
+        "lotsSHA": "5993864602b6dbd6f9d47d6d6ba5dd18aee5897adabaed1acce104a61681b3bb",
+        "custodySHA": "3aebd94a096d7b83a57cf671a20192525ff94d6966fd0d0db3b79c676474acb8",
+        "wildlifeSHA": "12b1406cbf75ec9da0a7ab41c0119485c476dc5f04879b1eaab67f2bd3129477",
+        "trophicSHA": "362194c2d9b186db51e0a765ed61d5a1c6610d61d5d6c4773e4bd5dc12a88cba",
+        "motionSHA": "614d003bc5b5f17fdfc6431e541636d0d1f30f6a35c37a138c038ad6209f8431",
+        "motionStateSHA": "9eb178cb4c039a156b867bc144c1ad7e7b58879a330f3ba88e01a6ed9200e03b",
+        "heads": 22,
+        "trophicHeads": 3,
+        "carcasses": 23,
+        "draws": 42,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007607443763091468,
+        "maxStanceErrorM": 7.422564065606707e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0.000006713867179541921,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "plants": 785,
+        "stages": [
+          38,
+          96,
+          651
+        ],
+        "stageHeights": [
+          {
+            "trees": 20,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 71.8210539080815,
+            "meanTopM": 3.5910526954040747
+          },
+          {
+            "trees": 64,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 367.9682829624935,
+            "meanTopM": 5.749504421288961
+          },
+          {
+            "trees": 330,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2544.735672096117,
+            "meanTopM": 7.711320218473082
+          }
+        ],
+        "plantSHA": "cff90308aa5c9ef5e5d6dce7c6893c500dfa8ffd307d4a9203ce46e1a4f5dcda",
+        "affordanceSHA": "cbcb629b33ce56dc8586116a53b58013bd98b326f55ee6d28175453b05930581",
+        "geometry": 101958,
+        "held": 385864,
+        "returned": 13022051,
+        "timber": 94011995,
+        "patchCover": 3.684298315
+      },
+      {
+        "mode": "historical",
+        "experiment": "rich-trophic",
+        "day": 180,
+        "frameSHA": "6a80704988047f576473c7fbb84442a4f5933766b2d5936fef613104114cfaa0",
+        "structureSHA": "c73c839ad02b8a68da003deb73614e211c72fd9592ba7daac20684ee8b843cd2",
+        "lotsSHA": "d3bbb88ca23c607b85f1bd10203e586044373ec24f4e69718df7be7ddf487fd8",
+        "custodySHA": "903a893eab42285426b2f4a5879d9a74abf9d25bca855d4c6a05730cc950562d",
+        "wildlifeSHA": "ffb6b17fce1800f7d49278298964ba41b886ffe77bff8b27f8ba885f39129c3a",
+        "trophicSHA": "19f55df3ec76f7b56146d6fd4ee104d83e178e6cfb59a423b323a741723fb4a1",
+        "motionSHA": "c26af0661fb9d4822c1b5b1f80a927bd13ffe62ff35ebcc899318069cbd0ad77",
+        "motionStateSHA": "2f4fa567af74a550249ab208ee49ed85390f877362adead992036f9800b0c27d",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 25,
+        "draws": 4,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "plants": 808,
+        "stages": [
+          40,
+          84,
+          684
+        ],
+        "stageHeights": [
+          {
+            "trees": 24,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 86.14847621418846,
+            "meanTopM": 3.5895198422578525
+          },
+          {
+            "trees": 53,
+            "minTopM": 3.994281908814834,
+            "maxTopM": 7.580595594030449,
+            "totalTopM": 308.3286621346834,
+            "meanTopM": 5.817521927069498
+          },
+          {
+            "trees": 363,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2803.895612390516,
+            "meanTopM": 7.724230337163956
+          }
+        ],
+        "plantSHA": "e196e95441f9ce3c890af610b8f14fd4eb9df2c1454239e8c48189d020caf6d6",
+        "affordanceSHA": "cce4f15ced0a59840478f97cdbc1cf16ba587be70fa8cbb02ba00b4a4cf38093",
+        "geometry": 101958,
+        "held": 1943,
+        "returned": 13460866,
+        "timber": 103100345,
+        "patchCover": 3.684727104
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "structureSHA": "f61908b1e589bb596ea20936f9609069fa23373bc14e4832595a570ce489a1e5",
+        "lotsSHA": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "custodySHA": "7300e9575fd1a971cc502e9aa8c48c1470767407d6f8bbc6fe7e8fdfe9ba8afc",
+        "wildlifeSHA": "0aa22eda1b6a40a0962075284987325154ab2ba75977285724f14f51100a53b2",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "104389e28b6eb34aed29fa36ac7fa9a163cd3b132083ed7b01558eb1755e6fe1",
+        "motionStateSHA": "a94ddfc13b94b5cd36340e0a9260cd7ccb0552816bcae8940d2ba5daf7af0661",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 0,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 806,
+        "stages": [
+          806,
+          0,
+          0
+        ],
+        "stageHeights": [
+          {
+            "trees": 325,
+            "minTopM": 2.486159775118394,
+            "maxTopM": 4.6189343308109665,
+            "totalTopM": 1139.1511424696785,
+            "meanTopM": 3.5050804383682412
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          },
+          {
+            "trees": 0,
+            "minTopM": null,
+            "maxTopM": null,
+            "totalTopM": 0,
+            "meanTopM": null
+          }
+        ],
+        "plantSHA": "957a3fa582c8af7dbe64d16ac37a4c51af6f6f65cf917afb534a8a61610ecb6a",
+        "affordanceSHA": "5bf211dd9a3bd3ff9f51885be09496251dc5f5d3d0900609689fc612f5a68141",
+        "geometry": 101958,
+        "held": 0,
+        "returned": 0,
+        "timber": 0,
+        "patchCover": 14.7
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 91,
+        "frameSHA": "1755b36fdee686a3b9fbf1e03dd115053786fff10c12a0648998d8946d79ec70",
+        "structureSHA": "f198095361196972ad8473e35474d464cee2d28f87537f07f619a2bb76a0b524",
+        "lotsSHA": "6e5a1e53f000a0475948221879d6dd171bcd69ae08a72999a5a573a24adf890a",
+        "custodySHA": "a64a2f86c6363bc538477bc0acc93052226b17cde018e81ec7f3a773b928ea7d",
+        "wildlifeSHA": "4e7ce7c3eec63c450d493ffc3c47042fd6c0f438d23ad28bff1adbca3e1a863b",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "104389e28b6eb34aed29fa36ac7fa9a163cd3b132083ed7b01558eb1755e6fe1",
+        "motionStateSHA": "a94ddfc13b94b5cd36340e0a9260cd7ccb0552816bcae8940d2ba5daf7af0661",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.0000018526773803988837,
+        "maxStanceErrorM": 2.6383495299597826e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 773,
+        "stages": [
+          42,
+          160,
+          571
+        ],
+        "stageHeights": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 242,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1848.7798514618341,
+            "meanTopM": 7.63958616306543
+          }
+        ],
+        "plantSHA": "e7c02d702e3f73231634ccd42415be92913c8a7af71918825d37afe86ddc5c69",
+        "affordanceSHA": "cd1d30aa19e95dd62ece9596823e2f1d0d7cd1eb0c958126cbffa6f988b96989",
+        "geometry": 101958,
+        "held": 7097137,
+        "returned": 0,
+        "timber": 70320322,
+        "patchCover": 9.223969118
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 92,
+        "frameSHA": "8662e2ad1f362fd17433154b27ebe5c991736428fd2640d09764e1763a3bb8c7",
+        "structureSHA": "cfdb891e180ba7467511607fbde4e40e35c977595d89d67e6c5288a8a094ebd0",
+        "lotsSHA": "4b14026d6983a17d3017322b4540ee23ed61759a8c6d11cc76779cda8aeea3f7",
+        "custodySHA": "4b714dd67de523fce853ebebc1da1b0e6046dc86afe9be07e2f95420b4bb2296",
+        "wildlifeSHA": "90094afaa51d4ebca8adc3dfd96dc6944e2158ac2d77c165d9fe133e7fb3386c",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "b3af0b540f0d971eb930dc09de0d738485a94f4e1d2fb5bb7ba1043fdfdbffc6",
+        "motionStateSHA": "811b8b28a85ece1d690663636144f4668646e86a1cbac1951b865f203513b128",
+        "heads": 18,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007300066382798997,
+        "maxStanceErrorM": 6.747820409103156e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 769,
+        "stages": [
+          42,
+          160,
+          567
+        ],
+        "stageHeights": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.90092230121876,
+            "meanTopM": 3.566710585772322
+          },
+          {
+            "trees": 109,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.753819960303694,
+            "totalTopM": 633.9756389196577,
+            "meanTopM": 5.816290265317961
+          },
+          {
+            "trees": 242,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.586387640938066,
+            "totalTopM": 1848.7798514618341,
+            "meanTopM": 7.63958616306543
+          }
+        ],
+        "plantSHA": "7b5ddd953898a0c78c2802a652a429a470046868f6b22616a8b3beb1d943215d",
+        "affordanceSHA": "471a55d6b589fa74fc18c5ac88f822fcb666cc98e52e79f351b88ac9daf1ee43",
+        "geometry": 101958,
+        "held": 7169137,
+        "returned": 135000,
+        "timber": 70168459,
+        "patchCover": 9.045079156
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 110,
+        "frameSHA": "15d5053f3183ca22fe46b018ce51196b7972f650630bef0179d69650ace44eb8",
+        "structureSHA": "83685ea52af10a788f6f104d542c8580174b129aac89b9ee22672bee21982fcd",
+        "lotsSHA": "1dd39a8187dfe1d2b43744431a2e105b6f489679d281700f7f7a9f9726a90be3",
+        "custodySHA": "211642f84e6dd7dbae87c4415820cb2069224d164c1bdbe4c9a8b9f1b9a600d5",
+        "wildlifeSHA": "6c351b31aea37102090ee9fd191688fca7bcbe8566c11c69564561b3c8ec46d8",
+        "trophicSHA": "46d881a7a24f5d7f4897bc523f67dc9a6d7f85a84186b3cd6834ffd5cdefc49a",
+        "motionSHA": "0e26e39ee61adf66f61cd27962c3d35d075c88826f4a77a980ba3be2668178d5",
+        "motionStateSHA": "cb0430345f4ee7f1c1d43413945f9ae5589ee2e4acb8e71aa2601f9ac249ee92",
+        "heads": 36,
+        "trophicHeads": 0,
+        "carcasses": 0,
+        "draws": 19,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007300704449265422,
+        "maxStanceErrorM": 6.663334399803489e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0,
+        "plants": 759,
+        "stages": [
+          37,
+          132,
+          590
+        ],
+        "stageHeights": [
+          {
+            "trees": 20,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 72.04646000453188,
+            "meanTopM": 3.602323000226594
+          },
+          {
+            "trees": 88,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.725405377616348,
+            "totalTopM": 510.43559398295804,
+            "meanTopM": 5.800404477079069
+          },
+          {
+            "trees": 266,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2042.347887053534,
+            "meanTopM": 7.677999575389225
+          }
+        ],
+        "plantSHA": "5441a57172766b10b6482695d4537986645260a4cc91a700ac974041836da077",
+        "affordanceSHA": "af895052004b9f9eb858d1cf407b05d166cd36269dc1612b67e92a44902bc77f",
+        "geometry": 101958,
+        "held": 7520137,
+        "returned": 3780000,
+        "timber": 80259408,
+        "patchCover": 5.348148982
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 120,
+        "frameSHA": "9fd580f664d3d9986bd95d3204aff675a6d38942dad6237153277a0d40f2681c",
+        "structureSHA": "c6ed006f0d69b42a4b117100b8ec89c82826a3c6dadd163d6c47ea43f1262002",
+        "lotsSHA": "2fd1cfe41337860b03ebce019fa39b9f3ba1ebd3341afcb7ac8af258ad6afddf",
+        "custodySHA": "70ede70238394bcd79e444d948518a56395458397fb0fd2634e43fd6ee1f45fc",
+        "wildlifeSHA": "9c794931b0a3918430b515814ae01f4b1a6f963c69c757f532c63d3df3ba74cf",
+        "trophicSHA": "44de5832ec2a6ee10430deab879f8d06617129fd66c8d7f46340d0bb301b9aed",
+        "motionSHA": "2c154aaecc30ef710895a69b8f90cd66164d765457fe525c8191d864fb511395",
+        "motionStateSHA": "8c8f74cec5f6307e4a5bdbcbfea5841aaefe1ece380c10ebb4c6388c612546c9",
+        "heads": 34,
+        "trophicHeads": 1,
+        "carcasses": 5,
+        "draws": 42,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007606974016386853,
+        "maxStanceErrorM": 6.693632634835467e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0.000006713867179541921,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "plants": 756,
+        "stages": [
+          38,
+          118,
+          600
+        ],
+        "stageHeights": [
+          {
+            "trees": 21,
+            "minTopM": 2.4883727148527193,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 74.0911129378338,
+            "meanTopM": 3.528148235134943
+          },
+          {
+            "trees": 80,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 460.7160423471592,
+            "meanTopM": 5.75895052933949
+          },
+          {
+            "trees": 278,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2129.9921593096215,
+            "meanTopM": 7.661842299674897
+          }
+        ],
+        "plantSHA": "1934feb42a6d2269ba7d04f9052a1e643f3bce915773c8910893e3bbf9101786",
+        "affordanceSHA": "03b0179fae7c4d8b095a57e66b7d8ec50bfd156d893edc5618e2f8ecd59aec83",
+        "geometry": 101958,
+        "held": 7219319,
+        "returned": 5692406,
+        "timber": 83514710,
+        "patchCover": 3.829473196
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 135,
+        "frameSHA": "ca08b78433e21cc361b8e36987ccf83f449434dff4249077c37829609fc90448",
+        "structureSHA": "d727dfb9d856269d6295837ebb0a284557bac6a09b354512ef1e8fd1e5c6cbe1",
+        "lotsSHA": "41eb39a465dbec546f8b0da30df4f06e247e65636d2cb831f19ca5ce855d0864",
+        "custodySHA": "d5878bac7c3a3d0ad70ef2a718b5cc39b12686f55014d156d736d871d5e1d978",
+        "wildlifeSHA": "e9778367012b2bfb1b9b89343a87a8584e8fbc8222fa90f3dcdb307df93a47a0",
+        "trophicSHA": "7db74a1e13c757c85b6ab2f79307c428649fc936fd0d4cc7fae5498717e30708",
+        "motionSHA": "89874f39e903ba2e908906b23f11571b336676dcf85287c092c9e28ae4c3cc05",
+        "motionStateSHA": "3421e0a6d7d8a3642d6d84aa61f101a6879ec809d4fba7174a904c83d92bdb7f",
+        "heads": 4,
+        "trophicHeads": 2,
+        "carcasses": 28,
+        "draws": 42,
+        "maxWildRootErrorM": 0.000006713867179541921,
+        "maxHoofErrorM": 0.000007328820485652911,
+        "maxStanceErrorM": 6.005125046115722e-7,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0.000006713867179541921,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "plants": 767,
+        "stages": [
+          34,
+          109,
+          624
+        ],
+        "stageHeights": [
+          {
+            "trees": 18,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 65.10367607474822,
+            "meanTopM": 3.616870893041568
+          },
+          {
+            "trees": 74,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 427.0177184389809,
+            "meanTopM": 5.7705097086348776
+          },
+          {
+            "trees": 302,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2325.014170990879,
+            "meanTopM": 7.698722420499599
+          }
+        ],
+        "plantSHA": "e7f57d93cc056f901d17a10cc89615e8ea3c5e90a12f5b5fc1bcf49ae8f541bf",
+        "affordanceSHA": "44c2101e1000e66feb70ad7023261db1248bee9a166760f0604b1fd58d710ef9",
+        "geometry": 101958,
+        "held": 6879771,
+        "returned": 6138734,
+        "timber": 82762978,
+        "patchCover": 3.775232329
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 150,
+        "frameSHA": "fe3e4463aa20d6dc94eb19f5469977b9c9a46779e1d770af645e6dda12739d52",
+        "structureSHA": "60c472eab03efb21e2cd4a1b49f85f1c6eac902611ac1f589aac7d588cbbca1f",
+        "lotsSHA": "320ef6fe33f55a820fd456ec97f7703f3167387d9b67c025fd6b33c1a4716cc3",
+        "custodySHA": "0ff4cd6326520a7ebdbc2c94208fb4fe7bd6883ca24c7817b1b53dd27f0161cb",
+        "wildlifeSHA": "31e1fa2af44aa07baedece66143bd5a6923e4e4660f5cfdf655aa9dc12148841",
+        "trophicSHA": "f91247f8ec3a9800b20e83586f223d7d7b4cdc2bcffa07da4eb932c316def8be",
+        "motionSHA": "71bdd138f2e50f3627c63648924b3e8112a167b642e382085a932f744e604449",
+        "motionStateSHA": "bfcd10d423326dd78afd8589f3121e5af270690d1d48041c0c030f16d6b31649",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 26,
+        "draws": 4,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 0.000006713867179541921,
+        "plants": 785,
+        "stages": [
+          38,
+          96,
+          651
+        ],
+        "stageHeights": [
+          {
+            "trees": 20,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 71.8210539080815,
+            "meanTopM": 3.5910526954040747
+          },
+          {
+            "trees": 64,
+            "minTopM": 3.7966101203961804,
+            "maxTopM": 7.621573701326742,
+            "totalTopM": 367.9682829624935,
+            "meanTopM": 5.749504421288961
+          },
+          {
+            "trees": 330,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2544.735672096117,
+            "meanTopM": 7.711320218473082
+          }
+        ],
+        "plantSHA": "cff90308aa5c9ef5e5d6dce7c6893c500dfa8ffd307d4a9203ce46e1a4f5dcda",
+        "affordanceSHA": "4121ad981dbefc9a1ebfea3cd74f22c6006f8bec60dc4e13517bd1be1255a2bc",
+        "geometry": 101958,
+        "held": 6751933,
+        "returned": 6272089,
+        "timber": 94060384,
+        "patchCover": 3.783075297
+      },
+      {
+        "mode": "historical",
+        "experiment": "depleted-trophic",
+        "day": 180,
+        "frameSHA": "8ef379d89d726f14f137ee60e054a590a0523bb41d5101fd7d99f19c2a36a3e0",
+        "structureSHA": "bd460c347f93545b95e5b775ce474414260b136c1aa7c9a353289c05c8c27482",
+        "lotsSHA": "320ef6fe33f55a820fd456ec97f7703f3167387d9b67c025fd6b33c1a4716cc3",
+        "custodySHA": "cbe71942473895509aa862ee660853aa2cae6116a56193e82753335d6999b70a",
+        "wildlifeSHA": "c091c0d8ff77aa656ba583e932ab66970e6a0db408e57c515ff2a0e54fffc6cc",
+        "trophicSHA": "e6041fc0bc45bd239795ad0b8090296f86e5bbe309a1081c4a3c972a6daef30a",
+        "motionSHA": "71bdd138f2e50f3627c63648924b3e8112a167b642e382085a932f744e604449",
+        "motionStateSHA": "bfcd10d423326dd78afd8589f3121e5af270690d1d48041c0c030f16d6b31649",
+        "heads": 0,
+        "trophicHeads": 0,
+        "carcasses": 1,
+        "draws": 4,
+        "maxWildRootErrorM": 0,
+        "maxHoofErrorM": 0,
+        "maxStanceErrorM": 0,
+        "maxJointErrorM": 0,
+        "maxTrophicRootErrorM": 0,
+        "maxCarcassRootErrorM": 1.8432617121533212e-7,
+        "plants": 808,
+        "stages": [
+          40,
+          83,
+          685
+        ],
+        "stageHeights": [
+          {
+            "trees": 24,
+            "minTopM": 2.5388381259153316,
+            "maxTopM": 4.600063138266499,
+            "totalTopM": 86.14847621418846,
+            "meanTopM": 3.5895198422578525
+          },
+          {
+            "trees": 53,
+            "minTopM": 3.994281908814834,
+            "maxTopM": 7.580595594030449,
+            "totalTopM": 308.3286621346834,
+            "meanTopM": 5.817521927069498
+          },
+          {
+            "trees": 363,
+            "minTopM": 5.055912286233202,
+            "maxTopM": 10.678314346022994,
+            "totalTopM": 2803.895612390516,
+            "meanTopM": 7.724230337163956
+          }
+        ],
+        "plantSHA": "09ac64da10a82588823402ce8f34d4e6fcdad7acbeba2263e4f87cf5e5cf962b",
+        "affordanceSHA": "198be76f32c6acb0e22a84c1af8bf997ca1d288f719ea1a68cdf2ac89801bf05",
+        "geometry": 101958,
+        "held": 6746140,
+        "returned": 6277882,
+        "timber": 103181608,
+        "patchCover": 3.845056323
+      }
+    ],
+    "routeChecks": [
+      {
+        "case": "rich-trophic",
+        "kind": "herbivore",
+        "at": 6624960,
+        "account": 8529,
+        "position": [
+          -172,
+          -4.730771,
+          16
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 351000,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.0000018526773803988837,
+        "stanceError": 2.6383495299597826e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "herbivore",
+        "at": 6626255,
+        "account": 8529,
+        "position": [
+          -168,
+          -4.502531,
+          16
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 351000,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.0000025396061990157073,
+        "stanceError": 3.7042713252333215e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "herbivore",
+        "at": 6627550,
+        "account": 8531,
+        "position": [
+          -164,
+          -4.271303,
+          16
+        ],
+        "authority": "work",
+        "action": "forage",
+        "intake": 351000,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.0000025369738301606573,
+        "stanceError": 3.6449050888620604e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "herbivore",
+        "at": 6628750,
+        "account": 8531,
+        "position": [
+          -164,
+          -4.271303,
+          16
+        ],
+        "authority": "workface",
+        "action": "rest",
+        "intake": 385500,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.0000025369738301606573,
+        "stanceError": 3.6449050888620604e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "herbivore",
+        "at": 6647760,
+        "account": 9166,
+        "position": [
+          -164,
+          -5.002544,
+          36
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 523500,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.000007299650134196796,
+        "stanceError": 6.479706797790641e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "herbivore",
+        "at": 6648407,
+        "account": 9166,
+        "position": [
+          -164,
+          -4.918400500000001,
+          34
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 523500,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.000007299650134196796,
+        "stanceError": 6.479706797790641e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "herbivore",
+        "at": 6649054,
+        "account": 9039,
+        "position": [
+          -164,
+          -4.834257,
+          32
+        ],
+        "authority": "work",
+        "action": "forage",
+        "intake": 523500,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.000007299650134196796,
+        "stanceError": 6.479706797790641e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "trophic",
+        "at": 9964320,
+        "account": 8662,
+        "position": [
+          -148,
+          -3.387689,
+          20
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 36000,
+        "rootError": 8.712768728713627e-9,
+        "hoofError": 0.0000037142928822438434,
+        "stanceError": 3.671836856788957e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "trophic",
+        "at": 9965182,
+        "account": 8662,
+        "position": [
+          -148,
+          -3.323961950174825,
+          17.248251748251747
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 36000,
+        "rootError": 7.869480356248459e-7,
+        "hoofError": 0.0000037827361076417846,
+        "stanceError": 2.4261045439288864e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "trophic",
+        "at": 9965614,
+        "account": 8535,
+        "position": [
+          -148,
+          -3.295054,
+          16
+        ],
+        "authority": "work",
+        "action": "encounter",
+        "intake": 36000,
+        "rootError": 9.24072267594056e-8,
+        "hoofError": 0.0000037131617358742253,
+        "stanceError": 3.019881247290357e-7
+      },
+      {
+        "case": "rich-trophic",
+        "kind": "trophic",
+        "at": 9966814,
+        "account": 8535,
+        "position": [
+          -148,
+          -3.295054,
+          16
+        ],
+        "authority": "workface",
+        "action": "rest",
+        "intake": 36000,
+        "rootError": 9.24072267594056e-8,
+        "hoofError": 0.0000037131617358742253,
+        "stanceError": 3.019881247290357e-7
+      },
+      {
+        "case": "depleted-trophic",
+        "kind": "herbivore",
+        "at": 6624960,
+        "account": 8529,
+        "position": [
+          -172,
+          -4.730771,
+          16
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 351000,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.0000018526773803988837,
+        "stanceError": 2.6383495299597826e-7
+      },
+      {
+        "case": "depleted-trophic",
+        "kind": "herbivore",
+        "at": 6626255,
+        "account": 8529,
+        "position": [
+          -168,
+          -4.502531,
+          16
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 351000,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.0000025396061990157073,
+        "stanceError": 3.7042713252333215e-7
+      },
+      {
+        "case": "depleted-trophic",
+        "kind": "herbivore",
+        "at": 6627550,
+        "account": 8531,
+        "position": [
+          -164,
+          -4.271303,
+          16
+        ],
+        "authority": "work",
+        "action": "forage",
+        "intake": 351000,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.0000025369738301606573,
+        "stanceError": 3.6449050888620604e-7
+      },
+      {
+        "case": "depleted-trophic",
+        "kind": "herbivore",
+        "at": 6628750,
+        "account": 8531,
+        "position": [
+          -164,
+          -4.271303,
+          16
+        ],
+        "authority": "workface",
+        "action": "rest",
+        "intake": 385500,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.0000025369738301606573,
+        "stanceError": 3.6449050888620604e-7
+      },
+      {
+        "case": "depleted-trophic",
+        "kind": "herbivore",
+        "at": 6647760,
+        "account": 9166,
+        "position": [
+          -164,
+          -5.002544,
+          36
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 523500,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.000007299650134196796,
+        "stanceError": 6.479706797790641e-7
+      },
+      {
+        "case": "depleted-trophic",
+        "kind": "herbivore",
+        "at": 6648407,
+        "account": 9166,
+        "position": [
+          -164,
+          -4.918400500000001,
+          34
+        ],
+        "authority": "travel",
+        "action": "travel",
+        "intake": 523500,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.000007299650134196796,
+        "stanceError": 6.479706797790641e-7
+      },
+      {
+        "case": "depleted-trophic",
+        "kind": "herbivore",
+        "at": 6649054,
+        "account": 9039,
+        "position": [
+          -164,
+          -4.834257,
+          32
+        ],
+        "authority": "work",
+        "action": "forage",
+        "intake": 523500,
+        "rootError": 0.000006713867179541921,
+        "hoofError": 0.000007300066382798997,
+        "stanceError": 6.747820409103156e-7
+      }
+    ],
+    "scope": [
+      {
+        "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+        "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019",
+        "bytes": 2545
+      },
+      {
+        "path": "jit/arbitraria-integration/bio02c-comparison-v1.json",
+        "sha": "471413dd6e25d8da3e6dfcfeea87c786a7130e64",
+        "bytes": 2976
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/architecture/occupation.mjs",
+        "sha": "7226eeec314664321f7f1e0358438795cbd7e682",
+        "bytes": 1135
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+        "sha": "022c0a68ddb43360c969c56908c2549d72849fc2",
+        "bytes": 2975
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/architecture/route-blocker.mjs",
+        "sha": "4cf447943d46932ca5e99cb8cdd013401895e682",
+        "bytes": 819
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+        "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e",
+        "bytes": 4243
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+        "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0",
+        "bytes": 1749
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+        "sha": "4a80309a1fa64949be7e2988d75f400676b661ba",
+        "bytes": 1046
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/community-custody-v1.mjs",
+        "sha": "8fe9bb5cdf84ab23214c9e187f51a804ac87b8b6",
+        "bytes": 5717
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/community-custody-v2.mjs",
+        "sha": "ebc961076ca80029d8aa850492299a6ba2c929b9",
+        "bytes": 7702
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/community-custody-v3.mjs",
+        "sha": "dfe32f7df4a91eb641ea610083a69ac0c1ef82e2",
+        "bytes": 7758
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+        "sha": "271453dd8b835d52cdf00926d9e3770d65509f21",
+        "bytes": 8655
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v10.mjs",
+        "sha": "ecdf3533bdba10ec20710a003ac7327877a793f5",
+        "bytes": 15957
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+        "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553",
+        "bytes": 8025
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v4.mjs",
+        "sha": "b971b9a93f1adb6ce1b3b6a9acb993274f32f2aa",
+        "bytes": 7838
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v5.mjs",
+        "sha": "31cb9d876dac4385533cf4d5a2ccf1a04b23b551",
+        "bytes": 8578
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v6.mjs",
+        "sha": "c4573a8c39dc33d20530607ce1a0969fe77a348f",
+        "bytes": 8595
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v7.mjs",
+        "sha": "6a57bf1bec1e9ca79bfde98c08821c964c9f431b",
+        "bytes": 12695
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v8.mjs",
+        "sha": "6986fb4cc10d7e4fbe923a5e6d5dd24232f200f3",
+        "bytes": 13238
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v9.mjs",
+        "sha": "e8ad5715438f18bae1625b58dd95f2ce34c2ebd4",
+        "bytes": 13832
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+        "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33",
+        "bytes": 4476
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+        "sha": "ed390ab1a72ddd52f30eb0ee311efb9204a535fd",
+        "bytes": 7970
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+        "sha": "d6befc39b21b2fbacd1f6ca8e902b4eb7e22e6c9",
+        "bytes": 6197
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+        "sha": "68db0b3b3c4fa3f55731357e5610e3d48449b293",
+        "bytes": 9799
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/geology.mjs",
+        "sha": "b920d8b1875712d6212bc3321e1a9d11a91bc5b4",
+        "bytes": 4158
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+        "sha": "501483bdefbce5c16bc25de19bf423751fb020d5",
+        "bytes": 6013
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+        "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92",
+        "bytes": 3331
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/landscape-site.mjs",
+        "sha": "809654db83b4ef5d9e0a4e9a4de9d8e4a928b075",
+        "bytes": 2596
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/landscape.mjs",
+        "sha": "d71ca1067122394b7d430f21ecee41ee8b2b368e",
+        "bytes": 1563
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+        "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9",
+        "bytes": 3934
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+        "sha": "9771f1a2828a189e8d962e0953fb9cd9ce536905",
+        "bytes": 4334
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+        "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965",
+        "bytes": 12680
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+        "sha": "cacbf28b677afe9837c24a6c2d0bd9da003c923b",
+        "bytes": 13168
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+        "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664",
+        "bytes": 1351
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+        "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4",
+        "bytes": 975
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+        "sha": "db21435439e9a89183a1439f498400bfefb5c8af",
+        "bytes": 2904
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/trophic-v1.mjs",
+        "sha": "e1498f4cf035f3b53c6982385631e3edeab6ae21",
+        "bytes": 16861
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/trophic-v2.mjs",
+        "sha": "a6e93de755d3c3dcf07d750fdcaf9a2373840722",
+        "bytes": 18666
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+        "sha": "9eb658bf6e0fa513d4d83efbf5197313b593adbc",
+        "bytes": 7109
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+        "sha": "4d7d1c1f80fff79abe7490f0a488217068b3e2f7",
+        "bytes": 710
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/wildlife-v1.mjs",
+        "sha": "7c39f7216dfd18b731e525461ad1f35363e001cb",
+        "bytes": 10547
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/wildlife-v2.mjs",
+        "sha": "5b0846f0282d2d9db1b9892153527c8c7d15dd07",
+        "bytes": 12180
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/environment/wildlife-v3.mjs",
+        "sha": "008f50d68a96108c45c7c34ab06f05816318a105",
+        "bytes": 13912
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/metabolism/custody.mjs",
+        "sha": "60508726cf3ceee07c9799d3e3da9a0002a30565",
+        "bytes": 6916
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/metabolism/mill.mjs",
+        "sha": "310840809625b3c7d3596fc42472e248583c6505",
+        "bytes": 7329
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+        "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e",
+        "bytes": 13807
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+        "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973",
+        "bytes": 3861
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+        "sha": "d771f173bf5f119a379c5688189b0c2ff1773103",
+        "bytes": 5509
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+        "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c",
+        "bytes": 3687
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+        "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31",
+        "bytes": 2555
+      },
+      {
+        "path": "jit/arbitraria-integration/capsule/substrate/world.mjs",
+        "sha": "30ade8ebc40b51eaa43a9d376879f290eb7b8676",
+        "bytes": 4276
+      },
+      {
+        "path": "jit/arbitraria-integration/carcass-projection-v1.mjs",
+        "sha": "462fa30265b71451b88fd3db2cc4532bbfd51c10",
+        "bytes": 3230
+      },
+      {
+        "path": "jit/arbitraria-integration/crop-projection-v5.mjs",
+        "sha": "9c821ee07d822eb7201eeade36fca8d2c0a7b45d",
+        "bytes": 17341
+      },
+      {
+        "path": "jit/arbitraria-integration/cultivation-field-v1.mjs",
+        "sha": "569ee1b6f4d16f2c31e6e090d8959e8815ad9e0d",
+        "bytes": 8649
+      },
+      {
+        "path": "jit/arbitraria-integration/cultivation-work-v1.mjs",
+        "sha": "6b5d825d9bc198b39393d1c249c3cdffd3d451e8",
+        "bytes": 11883
+      },
+      {
+        "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+        "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d",
+        "bytes": 2015
+      },
+      {
+        "path": "jit/arbitraria-integration/kernel/identity.mjs",
+        "sha": "430dce5ae1e7bf6ce213064ab1b8ba1a4b57e99e",
+        "bytes": 449
+      },
+      {
+        "path": "jit/arbitraria-integration/l01-anchor.json",
+        "sha": "f09f37c06c1295befe19464d6a663805f5c59a5a",
+        "bytes": 135435
+      },
+      {
+        "path": "jit/arbitraria-integration/living-situated.html",
+        "sha": "7d1bba394a5beae3d5d66414324f557795f9427c",
+        "bytes": 16402
+      },
+      {
+        "path": "jit/arbitraria-integration/local-sun-refinement-v1.mjs",
+        "sha": "a249d759f5318f0064a1e911f1fc489101e65af8",
+        "bytes": 9035
+      },
+      {
+        "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+        "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967",
+        "bytes": 9336
+      },
+      {
+        "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+        "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899",
+        "bytes": 800
+      },
+      {
+        "path": "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+        "sha": "fb036b91b1a92c562528bb89d4f0c952b8f5cd0e",
+        "bytes": 19938
+      },
+      {
+        "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+        "sha": "dd179f1bfdd298e30906690f0490ddddd16461be",
+        "bytes": 15772
+      },
+      {
+        "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+        "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620",
+        "bytes": 7357
+      },
+      {
+        "path": "jit/arbitraria-integration/present-community-projection-v1.mjs",
+        "sha": "27dc6f6e23b0ca043df0ffdd4d14f671c4714fd8",
+        "bytes": 4585
+      },
+      {
+        "path": "jit/arbitraria-integration/present-community-sampling-v1.mjs",
+        "sha": "e4e39670638e7a840cf9ef488a97d1d61f48aa38",
+        "bytes": 1054
+      },
+      {
+        "path": "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+        "sha": "eb6f66c95bfb92e8d747f0ff770a12dc246d2366",
+        "bytes": 1595
+      },
+      {
+        "path": "jit/arbitraria-integration/present-situated-entry-v1.mjs",
+        "sha": "fc15705f3ff5d32ea3d2f16b1744886aad11f966",
+        "bytes": 951
+      },
+      {
+        "path": "jit/arbitraria-integration/present-situated-loader-v1.mjs",
+        "sha": "56904a40490686f9ff8fb262e2b5d1d28a997f0a",
+        "bytes": 2130
+      },
+      {
+        "path": "jit/arbitraria-integration/present-situated-main-v1.mjs",
+        "sha": "3b6636678369cb13eb9b5a3395f0d09b486298ce",
+        "bytes": 18603
+      },
+      {
+        "path": "jit/arbitraria-integration/present-situated-owner-v1.mjs",
+        "sha": "1dbbb3557ae00478f0be82c6d2b4bc1c757d663a",
+        "bytes": 17118
+      },
+      {
+        "path": "jit/arbitraria-integration/present-situated-worker-v1.mjs",
+        "sha": "7ec47f8b7b14c06569203320005c650152e20148",
+        "bytes": 1501
+      },
+      {
+        "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+        "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e",
+        "bytes": 359989
+      },
+      {
+        "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+        "sha": "421b8edd6359677bde719bf970b7c5270ad57263",
+        "bytes": 4638
+      },
+      {
+        "path": "jit/arbitraria-integration/settlement-camera.mjs",
+        "sha": "e802246d0ddefd77ddc1a45dd795ded579f8a20e",
+        "bytes": 2292
+      },
+      {
+        "path": "jit/arbitraria-integration/situated-animal-pose-v1.mjs",
+        "sha": "9a08f6d21cab3ab5dd98206ea6b516b535f7ec5e",
+        "bytes": 3914
+      },
+      {
+        "path": "jit/arbitraria-integration/situated-animal-projection-v1.mjs",
+        "sha": "1e2ad7dc7354dbe1956b9ab06a0fe2ef85d973b6",
+        "bytes": 6809
+      },
+      {
+        "path": "jit/arbitraria-integration/situated-wild-motion-v1.mjs",
+        "sha": "7150c8d851f3f879afb4836e8b873e68bae1476b",
+        "bytes": 8329
+      },
+      {
+        "path": "jit/arbitraria-integration/soil-work-v1.mjs",
+        "sha": "01e8cf994b379fa1b0ad22e800aa0741a23f8ab7",
+        "bytes": 6198
+      },
+      {
+        "path": "jit/arbitraria-integration/solar-volume-viewport-v1.mjs",
+        "sha": "85cd508d69b2cfe418f865bf732e5d5c662a02ce",
+        "bytes": 9896
+      },
+      {
+        "path": "jit/arbitraria-integration/temporal-data.mjs",
+        "sha": "9079650df664acdb8d7f3c94663d6b324ef2afb3",
+        "bytes": 1255
+      },
+      {
+        "path": "jit/arbitraria-integration/temporal-host-v38-situated.mjs",
+        "sha": "74b02779719036955f7ba7501159b3caf4da24d0",
+        "bytes": 154722
+      },
+      {
+        "path": "jit/arbitraria-integration/terrain-lod-v1.mjs",
+        "sha": "51e565d2447614a5563c8f19cc4b3e20298064f0",
+        "bytes": 4983
+      },
+      {
+        "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+        "sha": "611104197dbc7eaf024067689540af5763138f7a",
+        "bytes": 5520
+      },
+      {
+        "path": "jit/arbitraria-integration/trophic-placement-v1.mjs",
+        "sha": "3d87233cf34db37dac07c9eb058a49fe24b1ea36",
+        "bytes": 1493
+      },
+      {
+        "path": "jit/arbitraria-integration/viewport-receiver-v1.mjs",
+        "sha": "ec682a3fdd2d24aca3896e605f8480702dc82e50",
+        "bytes": 6789
+      },
+      {
+        "path": "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+        "sha": "8cd96b0e04ac293448a247b9397d37d079a9d223",
+        "bytes": 13692
+      },
+      {
+        "path": "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+        "sha": "d52ea124c03f6d188a36d98ecb9c3f9e3692e03d",
+        "bytes": 15526
+      },
+      {
+        "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+        "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0",
+        "bytes": 4259
+      },
+      {
+        "path": "jit/arbitraria-land/strand-dirty.mjs",
+        "sha": "737128af6e0a6d0b7fa03587d52f3d588dacfb57",
+        "bytes": 2122
+      },
+      {
+        "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+        "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0",
+        "bytes": 7608
+      },
+      {
+        "path": "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+        "sha": "9458f2d5ec167463069e93ec9b17dc29bdf5c927",
+        "bytes": 7436
+      },
+      {
+        "path": "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+        "sha": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf",
+        "bytes": 7750
+      },
+      {
+        "path": "jit/arbitraria-visual/portable/v2/visual-ambient.mjs",
+        "sha": "04d0b7a6102cf0c7f176099f0e8d1a11f55eb3e2",
+        "bytes": 7279
+      },
+      {
+        "path": "jit/arbitraria-visual/portable/v2/visual-cohort.mjs",
+        "sha": "cc3c056ec5beef340d97202ec6b5c888ac94ba61",
+        "bytes": 14086
+      },
+      {
+        "path": "jit/arbitraria-visual/portable/v2/visual-emitters.mjs",
+        "sha": "39ada4f33729560b61fb4277f941b354b3e6fe9f",
+        "bytes": 8998
+      },
+      {
+        "path": "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+        "sha": "af26f40c2170de395bd390ba68740a7345a3acec",
+        "bytes": 5444
+      },
+      {
+        "path": "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+        "sha": "d7449708affe73c45a0610d0c8053a7b317b1eef",
+        "bytes": 8133
+      },
+      {
+        "path": "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+        "sha": "ae75b2e97d22005c32c3470dfe356069c9074e8d",
+        "bytes": 8518
+      },
+      {
+        "path": "jit/arbitraria-visual/stratum-pack.mjs",
+        "sha": "dfddb76da34ef9e684487804cfeee99d2b3b5871",
+        "bytes": 11934
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-ambient.mjs",
+        "sha": "00fc89721fe7145ac7a145543f23ea0b12c603c2",
+        "bytes": 124
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-atmosphere.mjs",
+        "sha": "0606806e76d3455fec982897a2079a7eaa72f36c",
+        "bytes": 1518
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-cohort.mjs",
+        "sha": "c29690903aa1239079d72d46fe4da21ff4d2e5c8",
+        "bytes": 123
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-contact.mjs",
+        "sha": "770d50ba247334b229f2aa5f12b0b8739a500a14",
+        "bytes": 4517
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-emitters.mjs",
+        "sha": "12f06616fc8599d3136cbf065a0e313087a88b34",
+        "bytes": 125
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-ink.mjs",
+        "sha": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a",
+        "bytes": 1944
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-lighting.mjs",
+        "sha": "af26f40c2170de395bd390ba68740a7345a3acec",
+        "bytes": 5444
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-materials.mjs",
+        "sha": "cc6e432738146b359d405e4536b07a7de02b5ecf",
+        "bytes": 5335
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-profile.mjs",
+        "sha": "11bf620bfc88c0896b6393244c67f7f313517853",
+        "bytes": 633
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-roles.mjs",
+        "sha": "37da71120548d2e43f70037054bc752633735d1f",
+        "bytes": 122
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-shadow-topology.mjs",
+        "sha": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24",
+        "bytes": 3671
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-spatial.mjs",
+        "sha": "3bd8722e13ed7e105636f12453dacb39149015af",
+        "bytes": 4263
+      },
+      {
+        "path": "jit/arbitraria-visual/visual-vegetation.mjs",
+        "sha": "c1b72c4767f3db245803445053784bba1cee87ef",
+        "bytes": 4508
+      }
+    ],
+    "scopeFiles": 114,
+    "exact": true,
+    "sourcePackets": true,
+    "transient": []
+  },
+  "liveBytes": {
+    "commit": "1f092cfc0ef63c823dae299ce511ae17948ef3d2",
+    "files": 15,
+    "attempt": 3
+  },
+  "visualReview": "Internal actual night route/forage and trophic stills inspected. First work slot is genuine midnight darkness; added a shortcut to existing day92 ordinal5 morning departure, not illumination alteration. Deployed daylight screenshot inspected: actual grounded moving quadruped group among existing native forest. Default 8× and follow camera. No individual collision/anatomy calibration claim.",
+  "nativeFullProof": "bio02c-browser-request.json plus bio02c-decay-browser-request.json"
+}

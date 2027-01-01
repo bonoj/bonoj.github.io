@@ -7,7 +7,7 @@
 | Read this | When |
 |---|---|
 | [Active frontier](FRONTIER.json) | Exact next authorized increment, source, status and latest receipt. One arrow advances one substantial increment. |
-| [Deep geological time](DEEP-TIME.md) | **DT001–DT005C qualified and parked**; immutable geological present admission and native regions. BIO02C is now selected. |
+| [Deep geological time](DEEP-TIME.md) | **DT001–DT005C qualified and parked**; immutable geological present admission and native regions. BIO03A is now selected. |
 | [Wild ecology](BIOLOGY.md) · [BIO cursor](BIOLOGY-FRONTIER.json) · [wild registry](WILD-ECOLOGY-REGISTRY.json) | **BIO02C selected: continuous situated wildlife.** BIO01A–D, BIO02A herbivores, BIO02B native carcasses and trophic custody qualified. |
 | [Hydrology and water presentation](HYDROLOGY.md) · [Hydrology lane frontier](HYDROLOGY-FRONTIER.json) | **HYD03 independently ready.** Actual water continuity, runoff, connected bodies, volume-constrained free surface, then local flows and visual hydrology. |
 | [Physical accounting](PHYSICAL-ACCOUNTING.md) · [PA lane frontier](PHYSICAL-ACCOUNTING-FRONTIER.json) | Finite material/phase/energy and conservative atmospheric exchange across micro, meso, macro, synoptic, global scales. PA01 ready independently. |
@@ -210,3 +210,6 @@ HYD02 long-horizon control establishes that substantial stock and internal steps
 
 
 [BIO02B trophic custody contract](TROPHIC-CUSTODY-CONTRACT.md) · [Trophic capability registry](TROPHIC-REGISTRY.json) · [actual trophic world](https://bonoj.github.io/jit/arbitraria-integration/living-trophic.html?origin=historical&experiment=rich-trophic&v=1e281c820bcf411cda2bb387e8c80aac034130b3) qualifies persistent local carcass authority, material-dependent founding, actual finite claims/abstract prey encounter and decay. Both local trophic populations ultimately extinct; no-trophic controls also decline, preserving genuine scarcity. Next BIO02C causal route timing and continuous body/motion legibility using actual existing time and locomotion machinery; BIO03 addresses connected habitat and sustainable food-web dynamics without inventing abundance. HYD03/PA01/VM01 independent unchanged, visual/shadow work parked.
+
+
+[BIO02C situated wildlife contract](SITUATED-WILDLIFE-CONTRACT.md) · [causal wildlife capability registry](SITUATED-WILDLIFE-REGISTRY.json) · [actual running wild world](https://bonoj.github.io/jit/arbitraria-integration/living-situated.html?origin=historical&experiment=rich-trophic&v=1f092cfc0ef63c823dae299ce511ae17948ef3d2): one L01 world clock, continuous native route sample with valid arrival and actual workface food/encounter/decay completion, grounded ACT joint pose, exact prior noon states. BIO03A qualifies broader within-region habitat graph and persistent multi-day resource seeking, then explicit regional exchange/migration only after seam qualifications. Current local extinction remains real. Independent HYD03/PA01/VM01 unchanged; RV01–05/GEO-LIGHT-01 deferred.
