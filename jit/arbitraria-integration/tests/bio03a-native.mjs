@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {openHabitatWorld} from '../present-habitat-owner-v1.mjs';
+import {openHabitatWorld} from '../present-habitat-search-owner-v1.mjs';
 import {recoverPresentTransport,digest} from '../present-source-transport-v1.mjs';
 import {createHabitatGrid} from '../capsule/environment/habitat-response-v1.mjs';
 import {createPropagationLayout} from '../capsule/environment/propagation-v1.mjs';

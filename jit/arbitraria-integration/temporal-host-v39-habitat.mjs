@@ -31,7 +31,7 @@ import {createCarcassProjection} from './carcass-projection-v1.mjs';
 
 
 import {createPresentPlants} from './present-community-projection-v1.mjs';
-import {loadPresentRegion,advancePresent,nativePresentQuery,nativePresentWorldQuery,nativePresentPosition,presentCheckpoint} from './present-habitat-loader-v1.mjs';
+import {loadPresentRegion,advancePresent,nativePresentQuery,nativePresentWorldQuery,nativePresentPosition,presentCheckpoint} from './present-habitat-search-loader-v1.mjs';
 const deepTime=document.body.dataset.specimen==='present';
 const geoParams=new URLSearchParams(location.search),geoMode=geoParams.get('origin')??'historical',geoExperiment=geoMode==='historical'?(geoParams.get('experiment')??'rich-trophic') :'rich-carcass';if(!['rich-carcass','rich-trophic','depleted-carcass','depleted-trophic'].includes(geoExperiment))throw Error('Unknown trophic experiment');const deepInput=await loadPresentRegion(geoMode,geoExperiment);
 document.body.dataset.presentBoot='Preparing native terrain';document.getElementById('tm-status').textContent='Preparing native terrain…';
