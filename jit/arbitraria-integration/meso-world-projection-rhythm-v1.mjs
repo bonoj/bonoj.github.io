@@ -134,7 +134,7 @@ export function createMesoProjection(T,{root,groundMaterial,waterMaterial,vertex
   const cover=nextFrame.cover.map(a=>a.reduce((u,v)=>u+v,0)),n=frame.size,s=frame.spacing,h=surface.half;let vertices=0,maxCoverError=0,maxWetError=0;const witnesses=[];
   for(const e of chunks.values()){const g=e.g.geometry,p=g.attributes.position,norm=g.attributes.normal,m=g.attributes.materialExposure,c=g.attributes.color,pal=g.attributes.terrainPalette,env=g.attributes.terrainEnv;
    for(let i=0;i<p.count;i++){if((i&127)===0){const y=breathe();if(y)await y;}const x=p.getX(i),y=p.getY(i),z=p.getZ(i),v=field(cover,x,z,nextFrame),wet=field(nextFrame.depth,x,z,nextFrame),slope=env.getY(i),mw=[m.getX(i),m.getY(i),m.getZ(i),m.getW(i)],style=vertexStyle({x,y,z,wet,slope,cover:v,size:n,spacing:s,half:h,materialWeights:mw,worldX:x+sourceOrigin[0],worldZ:z+sourceOrigin[1]});c.setXYZ(i,...style.color);pal.setXYZ(i,...style.palette);env.setXYZ(i,...style.env);maxCoverError=Math.max(maxCoverError,Math.abs(env.getX(i)-v));maxWetError=Math.max(maxWetError,Math.abs(env.getZ(i)-wet));vertices++;if(i===0)witnesses.push([x,y,z,env.getX(i),env.getZ(i)]);}
-   c.needsUpdate=pal.needsUpdate=env.needsUpdate=true;const pause=breathe();if(pause)await pause;
+   c.needsUpdate=pal.needsUpdate=env.needsUpdate=true;const pause=breathe(true);if(pause)await pause;
   }
   frame=nextFrame;return {vertices,maxCoverError,maxWetError,geometryGeneration,witnesses,qualification:'existing native geometry buffers retained; only actual cover and finite depth appearance attributes updated'};
  }
