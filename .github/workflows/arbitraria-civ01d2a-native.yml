@@ -1,0 +1,25 @@
+name: Arbitraria CIV01D2A native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/civ01d2a-native-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {mode: open, experiment: carcass-funded-open, fabric: open}
+          - {mode: off, experiment: carcass-funded-open, fabric: open}
+          - {mode: open, experiment: carcass-shared-open, fabric: open}
+          - {mode: open, experiment: carcass-funded-open, fabric: sealed}
+          - {mode: open, experiment: carcass-funded-open, fabric: off}
+          - {mode: open, experiment: carcass-shared-open, fabric: late}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/civ01d2a-native.mjs ${{ matrix.mode }} ${{ matrix.experiment }} ${{ matrix.fabric }}
