@@ -10,7 +10,7 @@ for(const mode of ['impact-small','impact-large','impact-later','later-control']
  assert.equal(r.geology.canonical(),repeat.geology.canonical());assert.ok(r.geology.verify());
  const features=r.features.filter(f=>f.naturalImpact),f=features[0],c=f?.naturalImpact;
  const residual=r.water.input-r.water.exported-r.water.evaporated-r.water.storage;assert.ok(Math.abs(residual)<1e-6);
- if(mode==='later-control')assert.equal(features.length,0);else{
+ if(mode==='later-control'){assert.equal(features.length,0);proof[mode]={epoch:r.epoch,canonicalSHA:sha(r.geology.canonical()),heightSHA:sha(r.frame.heights),waterResidual:residual,featureKinds:r.features.map(f=>f.kind)};}else{
   assert.equal(features.length,1);assert.equal(c.previousFeature,'plate:contact:one:30000');assert.equal(c.externalMaterial,'unmodeled; no imported or exported modeled volume');
   assert.equal(c.cutQuanta,c.fillQuanta);assert.equal(c.rimQuanta+c.apronQuanta,c.fillQuanta);assert.equal(c.netQuanta,0);
   const ev=state.events.find(e=>e.id===c.eventId);assert.ok(ev.causes.includes('epoch:plate:contact:one:30000'));assert.equal(state.links['feature:'+f.id].to,r.region);
@@ -31,7 +31,7 @@ for(const mode of ['impact-small','impact-large','impact-later','later-control']
   const radius=c.supportRadiusM/1.65;
   const changed=r.frame.heights.filter((h,i)=>h!==baseH[i]).length;
   proof[mode]={epoch:r.epoch,canonicalSHA:sha(r.geology.canonical()),heightSHA:sha(r.frame.heights),feature:f.id,prior:c.previousFeature,radius,depth:c.depthProxyM,cutQuanta:c.cutQuanta,fillQuanta:c.fillQuanta,cutM3:c.cutM3,fillM3:c.fillM3,netQuanta:c.netQuanta,cutNodes:c.cutNodes,rimNodes:c.rimNodes,apronNodes:c.apronNodes,minDelta:c.minimumDeltaM,maxDelta:c.maximumDeltaM,centreHeight:r.frame.heights[centre],centrePrior:baseH[centre],centreWater:r.water.depth[centre],centreOcean:r.water.ocean[centre],centreCatchment:r.water.catchment[centre],waterResidual:residual,changed,featureKinds:r.features.map(f=>f.kind)};
- }else proof[mode]={epoch:r.epoch,canonicalSHA:sha(r.geology.canonical()),heightSHA:sha(r.frame.heights),waterResidual:residual,featureKinds:r.features.map(f=>f.kind)};
+ }
 }
 assert.ok(proof['impact-large'].cutM3>proof['impact-small'].cutM3);
 assert.ok(proof['impact-large'].minDelta<proof['impact-small'].minDelta);
