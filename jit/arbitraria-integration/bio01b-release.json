@@ -1,0 +1,2056 @@
+{
+  "id": "BIO01B-establishment-competition-disturbance-succession",
+  "source": "d20ce1f16d18e0adad48cbd0899765098b2caf71",
+  "priorMaster": "4407a9a91ec13619385166c619af5cb44b516d0c",
+  "nativeSource": "c1f1761c0b2f2a639787a844903379e19c6b243d",
+  "nativeRun": 53114110697,
+  "browserRun": 53114481908,
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+      "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v5.mjs",
+      "sha": "31cb9d876dac4385533cf4d5a2ccf1a04b23b551"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-owner-v1.mjs",
+      "sha": "086e4a74638b6cc7029a5e45439ff9d6ce228a7d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-worker-v1.mjs",
+      "sha": "47897945faec0534bd47d625c761fa60279df842"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-loader-v1.mjs",
+      "sha": "fa688b3ece32f6d4c9427928297909a2d61801bc"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v33-succession.mjs",
+      "sha": "bb3c03e25c35d2a57a32e6e1b00246c234658180"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-main-v1.mjs",
+      "sha": "52293fa793861ec2c7ec409b8f124ff594c6987e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-succession-entry-v1.mjs",
+      "sha": "e4f204749123236b47894ad2da0954f434d9f236"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-succession.html",
+      "sha": "6b0da6220e9b4262fc6d8720e1881f470acbc943"
+    },
+    {
+      "path": "jit/arbitraria-integration/bio01b-comparison-v1.json",
+      "sha": "205379aee35cc862dc753e4d9d97ddd280b44652"
+    }
+  ],
+  "existingDependencies": [
+    {
+      "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+      "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+      "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+      "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+      "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+      "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v4.mjs",
+      "sha": "b971b9a93f1adb6ce1b3b6a9acb993274f32f2aa"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+      "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+      "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+      "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+      "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+      "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+      "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+      "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+      "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+      "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+      "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+    },
+    {
+      "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+      "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+      "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+      "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-present-v2.mjs",
+      "sha": "fb036b91b1a92c562528bb89d4f0c952b8f5cd0e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+      "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-entry-v2.mjs",
+      "sha": "6c84dfe8b1e6fcfebe8002ea052c414180f62c80"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-loader-v2.mjs",
+      "sha": "8c88de4d2cb09c653b24fce031f3dde999e2e502"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-main-v2.mjs",
+      "sha": "d1c7c76497be83d6b6391ea29a3f1b12a5932f9e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-owner-v1.mjs",
+      "sha": "0dd57dd2b79ae80549bc8b40d9bb4fafee92f66c"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-habitat-worker-v1.mjs",
+      "sha": "ce3b508e8c3f96434b56fe6ef7259f560f85ebf0"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-projection-v1.mjs",
+      "sha": "aaccc62e4e2468a887b5bcd0e084fc1e851cf944"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-sampling-v1.mjs",
+      "sha": "eb6f66c95bfb92e8d747f0ff770a12dc246d2366"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+      "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+      "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+    },
+    {
+      "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+      "sha": "611104197dbc7eaf024067689540af5763138f7a"
+    },
+    {
+      "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+      "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+    },
+    {
+      "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+      "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+    }
+  ],
+  "comparison": {
+    "schema": 1,
+    "day": 120,
+    "source": "c1f1761c0b2f2a639787a844903379e19c6b243d",
+    "nativeRun": 53114110697,
+    "rows": [
+      {
+        "mode": "historical",
+        "experiment": "succession",
+        "initialDonorCells": 964,
+        "seedUnits": 5964276,
+        "establishedCells": 2292,
+        "establishedOutside": 1328,
+        "maxDistanceM": 12,
+        "cover": 294.9949584442532,
+        "outsideCover": 30.906824847,
+        "patchCover": 16.712933527,
+        "plants": 798,
+        "waterM3": 26577.66228430384,
+        "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+        "affordanceSHA": "20184b0b1c57bf35de241557f4bc1f9b3af462b9f6a0f3799008fda2c03d21c6",
+        "checkpointSHA": "b2440926d9a36872dfbda79a64eb725c310fe46aaa0d29dad80cbb6441938924"
+      },
+      {
+        "mode": "historical",
+        "experiment": "disturbance",
+        "initialDonorCells": 964,
+        "seedUnits": 5689120,
+        "establishedCells": 2272,
+        "establishedOutside": 1308,
+        "maxDistanceM": 12,
+        "cover": 281.10800883403516,
+        "outsideCover": 29.700855259,
+        "patchCover": 3.060886391,
+        "plants": 760,
+        "waterM3": 26577.66228430384,
+        "frameSHA": "2b688797b86eba6a277ed4fddceba47f924209705ce26abc9d5d60387e79f0e2",
+        "affordanceSHA": "df140561e3a0a157f951dfe6f9baad3cc9ef1b55d6d7309f7cafffea8c7a5936",
+        "checkpointSHA": "352b9decb052e1d5a397473bad29ed414c9bd3f4f7d052560b983281ef88fda9"
+      },
+      {
+        "mode": "historical-east",
+        "experiment": "succession",
+        "initialDonorCells": 980,
+        "seedUnits": 6678286,
+        "establishedCells": 2479,
+        "establishedOutside": 1499,
+        "maxDistanceM": 12,
+        "cover": 328.6556457179171,
+        "outsideCover": 35.575991089,
+        "patchCover": 10.452907311,
+        "plants": 909,
+        "waterM3": 17460.843491279888,
+        "frameSHA": "0177d4eda1810124aae06d5c3b56a6f2e8ef709bdd93cab2c9521b6ca2c2945e",
+        "affordanceSHA": "c65c985fee3c0140b235be36a1e1dfecbae6cfc72dce659be85147c959a5439d",
+        "checkpointSHA": "0bf954b2b94a9a7f09c88f30a981cce562176cd7cff5ba099eacf5a061117c35"
+      },
+      {
+        "mode": "historical-north",
+        "experiment": "succession",
+        "initialDonorCells": 980,
+        "seedUnits": 6978598,
+        "establishedCells": 2513,
+        "establishedOutside": 1533,
+        "maxDistanceM": 12,
+        "cover": 342.3393491909259,
+        "outsideCover": 36.626810322,
+        "patchCover": 16.690791794,
+        "plants": 953,
+        "waterM3": 20386.33234473253,
+        "frameSHA": "31a8f1fa2be4be95b72b7e2c804f05a8324b32dcda6fe674169dd371f009813a",
+        "affordanceSHA": "cb63c37b40f7da6e91638330a5e270cffedfd10c574e705f4de276f2567a7c73",
+        "checkpointSHA": "1cdc57c70044d5a90ab2b2a60d603023044cdf10dbeb32c09915843e67440de2"
+      },
+      {
+        "mode": "historical-northeast",
+        "experiment": "succession",
+        "initialDonorCells": 980,
+        "seedUnits": 7007521,
+        "establishedCells": 2534,
+        "establishedOutside": 1554,
+        "maxDistanceM": 12,
+        "cover": 344.1101827240436,
+        "outsideCover": 37.314956698,
+        "patchCover": 16.421095141,
+        "plants": 961,
+        "waterM3": 13595.082559572766,
+        "frameSHA": "3d620e02cfa68f2632bfe90a4c00e47adca972ff604d64a1bacd0299f080117a",
+        "affordanceSHA": "40abca19839fb40ff99bca6be8f859e6ee59a03aae468031f72134d9708e7659",
+        "checkpointSHA": "88ff161f4cb7d3f14e1be976005bb8c3dd87517cabe314a866abcfcca3b6b40a"
+      },
+      {
+        "mode": "authored-control",
+        "experiment": "succession",
+        "initialDonorCells": 964,
+        "seedUnits": 5964276,
+        "establishedCells": 2292,
+        "establishedOutside": 1328,
+        "maxDistanceM": 12,
+        "cover": 294.9949584442532,
+        "outsideCover": 30.906824847,
+        "patchCover": 16.712933527,
+        "plants": 798,
+        "waterM3": 26577.66228430384,
+        "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+        "affordanceSHA": "2fb3fc2b7e2ddb67ed8949236f6cf17b04c591bed27866a55e1bea8e5a7d5e7c",
+        "checkpointSHA": "544d4a9c83cfd54c77003ccb16e0c36c2e65681134f844177ea4191c3549da37"
+      }
+    ],
+    "qualification": "actual same source/forcing, sparse finite equivalent genesis, explicit day42 patch disturbance only. Distance from declared initial seed footprint, not individual seed path; cover threshold .005; no calibrated species masses or ages."
+  },
+  "native": [
+    {
+      "mode": "authored-control",
+      "experiment": "succession",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-succession",
+        "worldId": "control:supplied:basin:dt005a:bio01b:succession",
+        "region": "control:authored-basin",
+        "localRegionAlias": "region",
+        "body": null,
+        "epoch": 0,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "authored-control",
+          "revision": "supplied",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "unknown",
+          "atlasSHA": null,
+          "anchorSHA": null,
+          "featureIds": [],
+          "historyAuthority": "matched supplied heightfield control; no geological ancestry claim"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01B",
+          "parentDescriptorSHA": "797ef49b75f7c345ce1a29d70328849608e8c4e56d05ca72cf3b095a7c1e5550",
+          "response": "succession",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              2307,
+              1611,
+              5478,
+              5303,
+              3243,
+              4180,
+              7609,
+              11946,
+              12899,
+              15103,
+              13510,
+              1259,
+              10114,
+              10818,
+              4993,
+              13111,
+              3688,
+              13062,
+              7024
+            ],
+            "initialCells": 964,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance only in disturbance case"
+        }
+      },
+      "descriptorSHA": "2d94841f3882750ff43d8b4e814a915c746a5957d9fe47e323e01caf2b16332f",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "544d4a9c83cfd54c77003ccb16e0c36c2e65681134f844177ea4191c3549da37",
+      "layout": {
+        "policy": "finite-propagules-v1",
+        "centers": [
+          8785,
+          2307,
+          1611,
+          5478,
+          5303,
+          3243,
+          4180,
+          7609,
+          11946,
+          12899,
+          15103,
+          13510,
+          1259,
+          10114,
+          10818,
+          4993,
+          13111,
+          3688,
+          13062,
+          7024
+        ],
+        "initialCells": 964,
+        "disturbanceCenter": 8785,
+        "disturbanceCells": 81,
+        "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+        "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+      },
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "environmentDigest": "55d46a4353435c097d4ab68e6b5199aecd8e09123c93db2cd75df80a394b8cab",
+          "affordanceSHA": "19e48a30c9e0604608027e9d7475222879767067860c8d0fba78a255335892b6",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "a81fcdde16fd381b50c2c4dee204b8943348e5b7c278365a52f05b0695a10cd3",
+            "count": 806,
+            "chunks": 53
+          },
+          "establishedOutside": 0,
+          "patchCover": 14.7
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "environmentDigest": "594cd8fdf63bfe8eb1ca8e1e7a2141d39bb2e639fecbafb41c0f0c1dc7aa2542",
+          "affordanceSHA": "b556d2475bd7fbb304c383d1bd2c520bb32fffd529ce32808d1d4d08f68519d3",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "14e8ca461a3e9c3f094138fa6dc0eb7f55712445c166982aa155a4aa4c75fd25",
+            "count": 852,
+            "chunks": 56
+          },
+          "establishedOutside": 903,
+          "patchCover": 15.641787193
+        },
+        {
+          "day": 41,
+          "frameSHA": "55631c5fa55c24f044f926425948704c43f0567e0789a9a857fe083a3ad1c5b9",
+          "environmentDigest": "862f0c270d1ae4ae40d1559f684e550d5c9fda51c8e2140cb941a1872f7d8072",
+          "affordanceSHA": "1cc62bbf4a9ab3a4021605dc3c697850c8b2e7521b14d6cefe28a05501e9c03b",
+          "coverSHA": "98237c6ec775bd81dd5dd3759f5be1b088992b6ab98d7a1a40b33775c167c527",
+          "depthSHA": "c5666ea9e19982f7f55737ea43b0968a49c2908cb795371dc3cbb1bd095f92ee",
+          "plants": {
+            "sha": "02a7d3dd78eeedeef011a44859238402b57a6b5b853f488a527e24babe18a067",
+            "count": 821,
+            "chunks": 57
+          },
+          "establishedOutside": 919,
+          "patchCover": 15.764256652
+        },
+        {
+          "day": 42,
+          "frameSHA": "320d9bfdd6d9d266009cc7b3f15e8e38e141155a8bb3edbd8934d2d21537ddcf",
+          "environmentDigest": "5535e199946c496b490fbe648e88d9f68d0b0e252de7055aaaa9bf59a4eb28a4",
+          "affordanceSHA": "9888eaaa487fbebbbde9e411d3cf7861bac1190d5d0ae05a285fdbd324541607",
+          "coverSHA": "3c0603bd4aa1c9d25e437fc9ed4b578100600ecc47384c98671336863ae09d45",
+          "depthSHA": "9e9b99fb3b178176f9cac6f44d77b2fff34d7473c0d94360683e094312669a97",
+          "plants": {
+            "sha": "a433a073e54ee9d672d30a78b09f40520f902e9d59952de42d23acce4cbf2a72",
+            "count": 821,
+            "chunks": 57
+          },
+          "establishedOutside": 921,
+          "patchCover": 15.765158459
+        },
+        {
+          "day": 60,
+          "frameSHA": "e257b0e8debd4d61bf29c88c51306c1db19749273355eb8ffe77e099f9f88f1b",
+          "environmentDigest": "e4c4f47696fc2a4f978acb79f130a0abdfebdc15d5ededca6fa2695d142074b3",
+          "affordanceSHA": "349138f6a704fa017cc977915af55804990807860423e6dfa0bf0028c90cfb7e",
+          "coverSHA": "bb39d1b9699d5d0e977d22cc26659292daaddc92ce2ec90cba7725a91d0e8b21",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "5e82723ad8908bba6c7ccf6955adfe2f34a8d3512e43c0f9388f01b679ae1ac5",
+            "count": 824,
+            "chunks": 56
+          },
+          "establishedOutside": 1005,
+          "patchCover": 15.90111351
+        },
+        {
+          "day": 90,
+          "frameSHA": "e889413413679c13c2b71669191d807fab77e86b2e3502167af82bc022cef712",
+          "environmentDigest": "3017d0489d98b70b5da2845992c0f6b37c18a7c52598f90870395a21ce90c60c",
+          "affordanceSHA": "262c7806cc62559cadc14f1739cb8943a7bacf53c1a3b0b64dd8a01acd4500a8",
+          "coverSHA": "1b3364806e6cd4cf065f202cce189c3a965bc62c4d5b485f9b938c89301eb990",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "plants": {
+            "sha": "ccf60b8b9fbb12e2a356792d199cec9622d2dd4df4a84b498a7d0367fa04839b",
+            "count": 794,
+            "chunks": 54
+          },
+          "establishedOutside": 1276,
+          "patchCover": 16.248688326
+        },
+        {
+          "day": 120,
+          "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+          "environmentDigest": "29a3fb38fbc26ae3564b03030affc05e2dc0d1535e5c5e9414f97ae57f7ba57e",
+          "affordanceSHA": "2fb3fc2b7e2ddb67ed8949236f6cf17b04c591bed27866a55e1bea8e5a7d5e7c",
+          "coverSHA": "e3e5389af2545e13120c71074ea1a6db53eb999617a155d24530ecfb3682266e",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "plants": {
+            "sha": "f7f2a743a10b697466e3ac5bef218e65f9a0ca9487742c01bf9db691f21ae562",
+            "count": 798,
+            "chunks": 54
+          },
+          "establishedOutside": 1328,
+          "patchCover": 16.712933527
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical",
+      "experiment": "disturbance",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-succession",
+        "worldId": "living:body-one:basin:dt005a:bio01b:disturbance",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01B",
+          "parentDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "response": "disturbance",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              2307,
+              1611,
+              5478,
+              5303,
+              3243,
+              4180,
+              7609,
+              11946,
+              12899,
+              15103,
+              13510,
+              1259,
+              10114,
+              10818,
+              4993,
+              13111,
+              3688,
+              13062,
+              7024
+            ],
+            "initialCells": 964,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance only in disturbance case"
+        }
+      },
+      "descriptorSHA": "d340c1a3cb49f93bcc0c4908678df9d147ab24037558111a8fd796fdef2b3f4a",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "352b9decb052e1d5a397473bad29ed414c9bd3f4f7d052560b983281ef88fda9",
+      "layout": {
+        "policy": "finite-propagules-v1",
+        "centers": [
+          8785,
+          2307,
+          1611,
+          5478,
+          5303,
+          3243,
+          4180,
+          7609,
+          11946,
+          12899,
+          15103,
+          13510,
+          1259,
+          10114,
+          10818,
+          4993,
+          13111,
+          3688,
+          13062,
+          7024
+        ],
+        "initialCells": 964,
+        "disturbanceCenter": 8785,
+        "disturbanceCells": 81,
+        "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+        "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+      },
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "environmentDigest": "f1b19f1a232e0495a1e608fc596e26868256e23156e679d1fb5f87d9545cf127",
+          "affordanceSHA": "2265ba716a2e3af595a983f1cef5b012d5f9f9bf47e12889e2341c1fe4b2a1af",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "a81fcdde16fd381b50c2c4dee204b8943348e5b7c278365a52f05b0695a10cd3",
+            "count": 806,
+            "chunks": 53
+          },
+          "establishedOutside": 0,
+          "patchCover": 14.7
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "environmentDigest": "ca097bf714f768c86125ddd6da8d6172bb010c26276c665d5366a0802b4c6242",
+          "affordanceSHA": "44768b3b63649b52214a736ca374d91f1342b1b78a6be653f1487e1a8eeb15fb",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "14e8ca461a3e9c3f094138fa6dc0eb7f55712445c166982aa155a4aa4c75fd25",
+            "count": 852,
+            "chunks": 56
+          },
+          "establishedOutside": 903,
+          "patchCover": 15.641787193
+        },
+        {
+          "day": 41,
+          "frameSHA": "55631c5fa55c24f044f926425948704c43f0567e0789a9a857fe083a3ad1c5b9",
+          "environmentDigest": "dfeb61a265c09b2a6f7d1fdf1144b13a79135294c4b7d47dd504cdd6a95aa283",
+          "affordanceSHA": "7831a3521a58a98eaa319b023b027d5aa69c7d4713b54b3e0af4004702c4d569",
+          "coverSHA": "98237c6ec775bd81dd5dd3759f5be1b088992b6ab98d7a1a40b33775c167c527",
+          "depthSHA": "c5666ea9e19982f7f55737ea43b0968a49c2908cb795371dc3cbb1bd095f92ee",
+          "plants": {
+            "sha": "02a7d3dd78eeedeef011a44859238402b57a6b5b853f488a527e24babe18a067",
+            "count": 821,
+            "chunks": 57
+          },
+          "establishedOutside": 919,
+          "patchCover": 15.764256652
+        },
+        {
+          "day": 42,
+          "frameSHA": "16b4d1c64caa13a04515f3c6f32f5d6e922423e3b0d15bdf6bcb020e97cc2edb",
+          "environmentDigest": "ad508e1e3876da781b574fbff6aaf3a558d0b22b79dda44e3010e20779c3b02d",
+          "affordanceSHA": "592c27025c74316a893f2718cfb968c254a4b43c03dfadb8e62991f93d3861a7",
+          "coverSHA": "addc4709294e4eb9ee392585d81497695cb0e0a530d64f0f105c26e7b4b7bef5",
+          "depthSHA": "9e9b99fb3b178176f9cac6f44d77b2fff34d7473c0d94360683e094312669a97",
+          "plants": {
+            "sha": "8dae13b8e1fa96d9ebab9738f09e2c578105e0903ee3ef9c67fd0026713cddae",
+            "count": 784,
+            "chunks": 56
+          },
+          "establishedOutside": 889,
+          "patchCover": 2.379324371
+        },
+        {
+          "day": 60,
+          "frameSHA": "8e51bc0caf6dd5923bb4c00fcc93f0518768d739b0d5ad369ef175cde9054ad8",
+          "environmentDigest": "20cd79094572147be2d8ddf11afe79cae4d63d4e8498cd203f89956f01563842",
+          "affordanceSHA": "7d8449e3ce291558c140dedae28fc0815f6262341b3f50c7f7440e31d1b178b4",
+          "coverSHA": "17d3c5da05f99749dcc38fd81bb9108f8a02a563fa4bedf36be0e5f25e899bde",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "faefc404c55e7578e80bacb50295494467d51726e74d0c0ec8c1cd88628f7965",
+            "count": 787,
+            "chunks": 55
+          },
+          "establishedOutside": 978,
+          "patchCover": 2.54784868
+        },
+        {
+          "day": 90,
+          "frameSHA": "01ecd206062d1b4d22106062350bd44e10841222facdc97ddf9b944e4966ec4c",
+          "environmentDigest": "916a748e8c38ac8957bd4bb569e5e58d1334f16efead2b10aea8de7dc919feab",
+          "affordanceSHA": "26ff2841b12f3acac1c6f0b7b531776bc5809e3faa30d112bb39738f87526795",
+          "coverSHA": "9054fb0d3b0eb6d1db3e0bed445102d8ade745719d0aa21728c41e24cba08981",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "plants": {
+            "sha": "5ba637525efba1085fba69570d5d27b907fc6a56e78c028e4f2a372f95021107",
+            "count": 756,
+            "chunks": 53
+          },
+          "establishedOutside": 1247,
+          "patchCover": 2.784807941
+        },
+        {
+          "day": 120,
+          "frameSHA": "2b688797b86eba6a277ed4fddceba47f924209705ce26abc9d5d60387e79f0e2",
+          "environmentDigest": "e5f5610063ecfd18aabd0e5d826b2c20f2327087ff708c70c038178a1acf7f75",
+          "affordanceSHA": "df140561e3a0a157f951dfe6f9baad3cc9ef1b55d6d7309f7cafffea8c7a5936",
+          "coverSHA": "aea32de3f11fbea44418c3bf95d130c13abf326b5131097835a1862bdaa2c5cc",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "plants": {
+            "sha": "477b4164abda9db4fccd03fed94c04fb20c4d3aafecc4dff7aa2b7c906f3aa82",
+            "count": 760,
+            "chunks": 53
+          },
+          "establishedOutside": 1308,
+          "patchCover": 3.060886391
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical-east",
+      "experiment": "succession",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-succession",
+        "worldId": "living:body-one:east:dt005b:bio01b:succession",
+        "region": "world:east",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-east",
+          "revision": "final",
+          "heightSHA": "ab5f57ba9356aea2999f1e8d34f5aea8fb501bb1034d9c2453a19798a15bffc1",
+          "collarSHA": "e1527b2d42390abb19984f5ede12e89aa6b5e2fff6269af148cffd2429cad5e4",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            0
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": 15.282679000000002,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01B",
+          "parentDescriptorSHA": "78f593976dd941c7ede8462cdd66ba612afb99e1694e3101e87098c6af8a4f3d",
+          "response": "succession",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "layoutSHA": "630f5b92b9bbd7dfe83dfaefe11b3becf2de2b9dba8c54ecef1ea09e2b66cc89",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              5566,
+              10470,
+              7827,
+              2307,
+              1611,
+              5478,
+              2719,
+              14183,
+              7915,
+              12268,
+              3243,
+              9244,
+              12037,
+              10956,
+              7609,
+              12965,
+              15103,
+              10111,
+              13510
+            ],
+            "initialCells": 980,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance only in disturbance case"
+        }
+      },
+      "descriptorSHA": "b235c912728ea58433fafd495e65f1205fa8b24646a32fdf56e618916a2cd2cb",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "d953c2720c67a78ba62660be7aaa67f6b39166be1c771f4de253e6b480bf25e6"
+      },
+      "checkpointSHA": "0bf954b2b94a9a7f09c88f30a981cce562176cd7cff5ba099eacf5a061117c35",
+      "layout": {
+        "policy": "finite-propagules-v1",
+        "centers": [
+          8785,
+          5566,
+          10470,
+          7827,
+          2307,
+          1611,
+          5478,
+          2719,
+          14183,
+          7915,
+          12268,
+          3243,
+          9244,
+          12037,
+          10956,
+          7609,
+          12965,
+          15103,
+          10111,
+          13510
+        ],
+        "initialCells": 980,
+        "disturbanceCenter": 8785,
+        "disturbanceCells": 81,
+        "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+        "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+      },
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "3793abfdde3454f5b93731664b36ee5afc6eb3328237bef273815894adc09c94",
+          "environmentDigest": "1fcc4f7e7606ab6a9b304d7ccb99fa16b43b606321e749d2b24666ccb717e2ea",
+          "affordanceSHA": "8bcd2c97f58c5c14858eb87610f340422a00bc8ae0289cfdaf16c8abd1f1435c",
+          "coverSHA": "97f24ba8bb80b308e90c042c7cddb2476abba224e5c55ca47ce82c7a01b4d41f",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "6f9b4ca480eb136695f8db4d77ecc37d095232098418afd53bf222d6fe325296",
+            "count": 832,
+            "chunks": 58
+          },
+          "establishedOutside": 0,
+          "patchCover": 14.7
+        },
+        {
+          "day": 30,
+          "frameSHA": "f186634b0824c35672989431d37c37a39df24b4dd03aa7ec8aec14a0f7d8c551",
+          "environmentDigest": "a2509e531f599b0c60e9ec935b751097bb6f1ee3440e45891339f63f2b12e04a",
+          "affordanceSHA": "0d956e3b3048d6565a934c95cd5616a555d472a95f9bd203da531a409c0f18e1",
+          "coverSHA": "5503e96eccd9d4066223ac82b23823ae721491b4a4caed7efb07106176f239ee",
+          "depthSHA": "8887adc6424473181f022ba78cbbda39d4042f7739f74222302a67cdb5f24cac",
+          "plants": {
+            "sha": "43b538777ddb59439ae533ed643c3da59936cd7296f826143ebf8c6e049c2698",
+            "count": 886,
+            "chunks": 64
+          },
+          "establishedOutside": 947,
+          "patchCover": 12.810322007
+        },
+        {
+          "day": 41,
+          "frameSHA": "f8a14b6bbeedad0ece66115a88d6b8ac5e8085fa6ac69c206c3d7d5db724fb60",
+          "environmentDigest": "f67c67515d7494a6b0db69557f5a117719c947f4827246808995d3520943739a",
+          "affordanceSHA": "bd9db10cc336fab716b3d33ff531330c294ace613d827a0236c9a057dc8a8b01",
+          "coverSHA": "40244368897c835b5eb66ddc7f31080b5527ed48bcb5bd8b3ca9213815e3bd75",
+          "depthSHA": "15e767d19dcf0f9bff3e9a5eb0d3feb34e383a24f16e90eea7ee862c06346988",
+          "plants": {
+            "sha": "77ff5bd97b808994d435b9a0af290542aeb4bd88273c29535b01b92d5be19516",
+            "count": 879,
+            "chunks": 65
+          },
+          "establishedOutside": 955,
+          "patchCover": 12.663887989
+        },
+        {
+          "day": 42,
+          "frameSHA": "631e13aebcb559bfc9cf84a0093f3e9b0a864148455d1163f1a260182bb59ead",
+          "environmentDigest": "a44e5b3821a0027ec478504d33ee43f9c5743c14b844c12e4670faa8f416fc59",
+          "affordanceSHA": "56c60d9ec1c467f993be482b0f495459df185a7fa27a3f9a123b1a1651f40075",
+          "coverSHA": "c73801bb89e257f490004ae552f204e28ea3c8a5a45e21ac58a8760b8bffac21",
+          "depthSHA": "3f9d863a46e8c58e63c8151a337156ec3da3a2c7a0a57550150d602a4b721249",
+          "plants": {
+            "sha": "5479d59346113056a793a0a155340566870485714b64a255391c7d9fee04c44e",
+            "count": 879,
+            "chunks": 65
+          },
+          "establishedOutside": 955,
+          "patchCover": 12.642742861
+        },
+        {
+          "day": 60,
+          "frameSHA": "3a03f8f0fc3c13958fe36e05e152659a82c44fb9c740fb6d0e0e3ae4977b2427",
+          "environmentDigest": "ab2ed2fcfe9359b89756a57d89ace308e5983d1ee0bc1347ca9e1552aa23fe5c",
+          "affordanceSHA": "7f2c0f3be8e5ef3c6355e6bdd8036740ca01446355fd0e0fd082542d46955261",
+          "coverSHA": "acd3e1860bba48ee09e207a3076a61cf61aa33c228b60124043fc9ec8841f56c",
+          "depthSHA": "57775fc29f0583b29f469f3bab3e3f686decbb516b89517bae8074c6b16c68ca",
+          "plants": {
+            "sha": "fdc3be98b98e9ce3f92512985633bda963ede18be3f206fba4ffb50704fe8ff0",
+            "count": 895,
+            "chunks": 65
+          },
+          "establishedOutside": 1058,
+          "patchCover": 11.733731003
+        },
+        {
+          "day": 90,
+          "frameSHA": "5c86ed0d49a11b9041cfac54a5607bb8c17da9b389ccc94e91619a8545019132",
+          "environmentDigest": "babcf10c1d6d955cb4cfdd6b4e55fe1863a466ddc915dd728762930d442e2650",
+          "affordanceSHA": "7078896d3e35559e63dfaab6fdaffe60ded6faad619b47a0e6a7e64545addc63",
+          "coverSHA": "05cecfeb7928a47a3189f0cc897a34ee491211d7e0ea063d3baab6bda72529a3",
+          "depthSHA": "694e3fac246d61b7122430516407e2d98f938b7d7905fa4e6fbdb26509bf92b7",
+          "plants": {
+            "sha": "672ae1ba62d22d531e99e6bdcbfa74eb5841cbb579aab62df2810402b1703c22",
+            "count": 898,
+            "chunks": 66
+          },
+          "establishedOutside": 1397,
+          "patchCover": 10.970100654
+        },
+        {
+          "day": 120,
+          "frameSHA": "0177d4eda1810124aae06d5c3b56a6f2e8ef709bdd93cab2c9521b6ca2c2945e",
+          "environmentDigest": "936f848409e3789a1ee025882b401b20c55abd9f7dcb80a3910f6398cc039951",
+          "affordanceSHA": "c65c985fee3c0140b235be36a1e1dfecbae6cfc72dce659be85147c959a5439d",
+          "coverSHA": "16f5b80b1ddd67231b2387194f5fdb19890aeccbe7f0014d2f8040d4600f67b0",
+          "depthSHA": "48d2f4e6de9f78395ff4fb7be77922d852c1859b46f3526fbf2c1f855717f792",
+          "plants": {
+            "sha": "d89b66628287fcc2100300a8c5606e0f5b5bca7a9f130791b7142a58a747612c",
+            "count": 909,
+            "chunks": 64
+          },
+          "establishedOutside": 1499,
+          "patchCover": 10.452907311
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical-north",
+      "experiment": "succession",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-succession",
+        "worldId": "living:body-one:north:dt005b:bio01b:succession",
+        "region": "world:north",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-north",
+          "revision": "final",
+          "heightSHA": "69dcd36a2cfdbd3a54873be40666d00a556f03330837eb591377df59a11d131c",
+          "collarSHA": "ee610dfb615649864e0b42e91c4388f213436b0db6e55d54f6ac641a546f9668",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:north-rift:80013"
+          ],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            504
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -42.016658,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01B",
+          "parentDescriptorSHA": "1126fe4f54a97aefe4ba2913acb9bb9c6656eb587c25bb773416b8ef281d6aa0",
+          "response": "succession",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "layoutSHA": "d8566496cfa2b8049861f1cd6da1da31a402df03fc717b107d10810b14714aeb",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              5566,
+              10470,
+              7827,
+              2307,
+              1611,
+              5478,
+              2719,
+              14183,
+              12268,
+              9244,
+              12037,
+              10956,
+              7609,
+              11946,
+              15103,
+              10111,
+              13510,
+              1259,
+              4767
+            ],
+            "initialCells": 980,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance only in disturbance case"
+        }
+      },
+      "descriptorSHA": "fb0987153e82690f40fb40f6f4c26a6a55346dbd7381f4e3b02bb82428e13365",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "2a6f43601d0112046fa9892daa3b1dd3971dc36d3177807a61ee26f3f44818ba"
+      },
+      "checkpointSHA": "1cdc57c70044d5a90ab2b2a60d603023044cdf10dbeb32c09915843e67440de2",
+      "layout": {
+        "policy": "finite-propagules-v1",
+        "centers": [
+          8785,
+          5566,
+          10470,
+          7827,
+          2307,
+          1611,
+          5478,
+          2719,
+          14183,
+          12268,
+          9244,
+          12037,
+          10956,
+          7609,
+          11946,
+          15103,
+          10111,
+          13510,
+          1259,
+          4767
+        ],
+        "initialCells": 980,
+        "disturbanceCenter": 8785,
+        "disturbanceCells": 81,
+        "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+        "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+      },
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "63e623e14805df6a67cbcab2f9fe7748d8fc89484fbbef02a340e8f7183f3896",
+          "environmentDigest": "623c8af25386c7571e334af34a48c45522dbd0841c37f095ea3886ef134aec19",
+          "affordanceSHA": "ac0a80fca4e84cee3a8d42a3da5bf2c3cbc2ca8e4e7a9652fa132aa150acf70a",
+          "coverSHA": "bd546277f6632fe2989ddb5484ad9803e6a4bbe2cbde2d50f0d0c9702f295f0c",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "2e722b9f3d409463c566b497f5775945a5f00cccb8d84b9eb27d998f2fccf308",
+            "count": 833,
+            "chunks": 56
+          },
+          "establishedOutside": 0,
+          "patchCover": 14.7
+        },
+        {
+          "day": 30,
+          "frameSHA": "46526f5812f75031a03e5125ac69c4946d59b98f294ed3d58a341ecb560a46c5",
+          "environmentDigest": "f389b7b74b30405adf9c557f8e541036074585be50ed6eddef4dc1c5d40a1875",
+          "affordanceSHA": "3648b0eac5b3557f865b31d8fd3731f5c3d60ac4fe71a9180353a704c8a20c06",
+          "coverSHA": "8985f1617a0b520e5bf7af4adfea4d2709f92bdf6cbb9ebc2bb61ca9586275dd",
+          "depthSHA": "5775b23afcb2fd9d42c995dd2c7559e44af1ae857a30dceaf42fe04225b649ec",
+          "plants": {
+            "sha": "57d62b85e9a8d9818e0fb9a0baf3402596e15aea97b285eb1e57bdbd2b2bdb94",
+            "count": 894,
+            "chunks": 62
+          },
+          "establishedOutside": 947,
+          "patchCover": 15.733713576
+        },
+        {
+          "day": 41,
+          "frameSHA": "49acd9c63433971dd5d70b8bdc7b0038da2a0d7898da95398e2cbfdae15cc1fc",
+          "environmentDigest": "ba6d9a1c9fc37aead5b7f367fbd61fd5144cbfe073e310a756a4ab0976d73067",
+          "affordanceSHA": "05bbbbbc9a95263cea4cfb3a8494020a4ca39e283e358cf26f4689c6a4b82771",
+          "coverSHA": "ec8aec625e91419d98d89f34a0c1bbf11038ad2356fbcd735ccfbf3b613261c6",
+          "depthSHA": "fba56aaf3e7331c845f68d97cf2c78c1b7f997ded4e77415d02b0245e1413e48",
+          "plants": {
+            "sha": "90706d4ab245a07eb1e02beac128cbe766aee1a45f3ba2785af1efc9df7d7dc5",
+            "count": 904,
+            "chunks": 64
+          },
+          "establishedOutside": 956,
+          "patchCover": 15.829563344
+        },
+        {
+          "day": 42,
+          "frameSHA": "ccb235322aef9b8fa1881e927eb5882c1b2c4a1908ec859b246186145075dc7c",
+          "environmentDigest": "071afaf4d0bce539a88590025b197003fcb11c1d9c534466ea2513edf0689ab2",
+          "affordanceSHA": "de87759fd8c51cbd8d61085b92ff39c25037b8bcfa749adf5221fe1076c41132",
+          "coverSHA": "c37e7a2c6cd1e5e1fcecca563504022b0e2e7fab95bde9f56928179b1d22225d",
+          "depthSHA": "2470a5bc46f8b256032aa8af100f98a35ee5fa98ff9ce97cb516a1afe737943b",
+          "plants": {
+            "sha": "ab6952661f8b3c0fd6de46fbdf6582217a42393f2100ea6d8943e3b2f89e69ed",
+            "count": 902,
+            "chunks": 64
+          },
+          "establishedOutside": 956,
+          "patchCover": 15.826279731
+        },
+        {
+          "day": 60,
+          "frameSHA": "b65a0ecb217a285100a684798d60642ea2a63df04a263effae603b3280cd367a",
+          "environmentDigest": "e71619a374c85232a9f96bf673ca3218abda58f850142c4f32df57389628bbe0",
+          "affordanceSHA": "2aa9ded76effd2cadcdf52158e25178a67a582ef356cb243562ba7425512a711",
+          "coverSHA": "2e7dcca89fdf4277bae4420530c1cbce7746cb260cf8442d593620649203165b",
+          "depthSHA": "6fbe861382dbde12c2e8d6d0e1bab52deef0c6052f3b3f657f0f1834c6beae17",
+          "plants": {
+            "sha": "661da72ca0a03d5ff4cf78be25c2fd85c9bd150cb2de42b63e757511cff3cdc3",
+            "count": 906,
+            "chunks": 64
+          },
+          "establishedOutside": 1055,
+          "patchCover": 15.946224806
+        },
+        {
+          "day": 90,
+          "frameSHA": "72f4b25d6257877225ff8635ccdca36d30a3a4016ac61b53c13cac99bb504b1d",
+          "environmentDigest": "25dc01d07ae0a11c6490a6a98bef95f1f50d9b0ca9769b3ba660094cc91cbe56",
+          "affordanceSHA": "05955149262ac25864a0dd1431d8f21330ef360766dcd21ea611bde6d6fb7c7d",
+          "coverSHA": "4e175c6bf2b84a3733959b5ad3689d2f07e04f2faaa9cd79b3978cde1081eeb9",
+          "depthSHA": "23c50fbecad1373486894aa6c2449d0a01e630a91846d81501b4672c296ccc94",
+          "plants": {
+            "sha": "5f3681df5a185f31ba3091b5e725f1ca8ddc9ed402b3050fd64c5f13054b8b0a",
+            "count": 926,
+            "chunks": 64
+          },
+          "establishedOutside": 1417,
+          "patchCover": 16.256754471
+        },
+        {
+          "day": 120,
+          "frameSHA": "31a8f1fa2be4be95b72b7e2c804f05a8324b32dcda6fe674169dd371f009813a",
+          "environmentDigest": "0f4bf605b8834b8a3594a7c319ffb63f3596b7a6bb8ef144de90a4642a77c06a",
+          "affordanceSHA": "cb63c37b40f7da6e91638330a5e270cffedfd10c574e705f4de276f2567a7c73",
+          "coverSHA": "c91bec18101e091120d90ec950410be5bba1f149cc2566333a3e978c77c0a9cd",
+          "depthSHA": "71d09dfa2c15c72e1f7214c57b3fdc88f24a5336b6a1edf2e9f526306788a127",
+          "plants": {
+            "sha": "3da946330557ab991c77cb1cd90db8234d2d75b1538bdbd17aefa4ac92adc79c",
+            "count": 953,
+            "chunks": 64
+          },
+          "establishedOutside": 1533,
+          "patchCover": 16.690791794
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical-northeast",
+      "experiment": "succession",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-succession",
+        "worldId": "living:body-one:northeast:dt005b:bio01b:succession",
+        "region": "world:northeast",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical-northeast",
+          "revision": "final",
+          "heightSHA": "dd517c0423a8fb35fa48f53158f26678060e300cfa4c5f26a94f86d46c0a06c5",
+          "collarSHA": "a5be0937a4cc0bc9f91868b17739123359eac4960a7e0a1ca544477a3b41aa6c",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [],
+          "historyAuthority": "exact registered global analytic prior and shared atlas macro event ledger; local present genesis references immutable source"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            504,
+            504
+          ],
+          "bounds": {
+            "minX": 252,
+            "maxX": 756,
+            "minZ": 252,
+            "maxZ": 756
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": null,
+          "referenceOwner": null,
+          "referenceSHA": null,
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; no recorded material lot or chemistry admitted"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": 13.861552,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01B",
+          "parentDescriptorSHA": "10a4344affa118e7770d1442c691a58a0e33d8a6aa2658fd32b7aa980254a800",
+          "response": "succession",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "layoutSHA": "c007309f67b6aabd199dd7d3583ccfa945e072cbaa992fe0437f53af5198e2ed",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              5566,
+              10470,
+              7827,
+              2307,
+              1611,
+              5478,
+              2719,
+              14183,
+              7915,
+              12268,
+              3243,
+              9244,
+              12037,
+              10956,
+              7609,
+              11946,
+              15103,
+              10111,
+              13510
+            ],
+            "initialCells": 980,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance only in disturbance case"
+        }
+      },
+      "descriptorSHA": "41b32279d2a07854a409563c2117487660d510df95505c3e3fe5e7bc24e81478",
+      "geometry": {
+        "nativeTriangles": 31752,
+        "witnessSHA": "5c42af472ea02082498e87146e65a3f603ecb8a8713079a4ff8c335e9622df11"
+      },
+      "checkpointSHA": "88ff161f4cb7d3f14e1be976005bb8c3dd87517cabe314a866abcfcca3b6b40a",
+      "layout": {
+        "policy": "finite-propagules-v1",
+        "centers": [
+          8785,
+          5566,
+          10470,
+          7827,
+          2307,
+          1611,
+          5478,
+          2719,
+          14183,
+          7915,
+          12268,
+          3243,
+          9244,
+          12037,
+          10956,
+          7609,
+          11946,
+          15103,
+          10111,
+          13510
+        ],
+        "initialCells": 980,
+        "disturbanceCenter": 8785,
+        "disturbanceCells": 81,
+        "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+        "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+      },
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "963a70b0281b1a595d97d6171914fb21112fb2b87245f4c339b1f01f2dae4e21",
+          "environmentDigest": "0286743bd375a4505513d2a9ba42d529c681ad6a896ac7a8754303dd4969a4cb",
+          "affordanceSHA": "7e69ab6db3e94514eff844e7fd67d3b99d25184f9b93857a9eec6ff6640b6abd",
+          "coverSHA": "4aec5b48bcda06be3ea07a9cfed979aec352c78db5d9e93fb84408bece7eb5cd",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "388ba19335e01f9d792b05300c66496eac4ff19d5639b6130b2f74add2b10b0f",
+            "count": 826,
+            "chunks": 56
+          },
+          "establishedOutside": 0,
+          "patchCover": 14.7
+        },
+        {
+          "day": 30,
+          "frameSHA": "60e2a7548ef01e0c75f55a7f2ed4f0f480db0cd296aa98df9ffdd946ca000133",
+          "environmentDigest": "67bea9a41cb91db61341cca8ec13e18f68fa274b38d9bec3ce15074a209ce162",
+          "affordanceSHA": "6f5b545e366d6f23dd28832f12429f206ee4f114b9c008b234b802b334c06d0c",
+          "coverSHA": "f39d79ca03a3c75e3bcef4ef04c0eafb41a6e5a7c9d9b3454e64a3b41a846087",
+          "depthSHA": "cf392d649f37373b3ed7fe64ed4078a1f09de6c43190ac38c5707fd64172278b",
+          "plants": {
+            "sha": "77c4f9e782a770c9bd2b8c6f4beb1a843705f27a5e565e1a4a21694214219ecf",
+            "count": 892,
+            "chunks": 62
+          },
+          "establishedOutside": 960,
+          "patchCover": 15.734208589
+        },
+        {
+          "day": 41,
+          "frameSHA": "8b9db228098801145642e940b574b1f4587c6a5e8449ec6e545443780cf1a739",
+          "environmentDigest": "9514e1e8a9a7e019aea93fa1a1a9e8348c88ceb4568d8a7101afaf3f33a23c87",
+          "affordanceSHA": "559d499bbda8faa5e1f7600187e50ecf2794a91be802912edb865e21f244bffc",
+          "coverSHA": "35396de0d2438df7668ad99c74f2d718424b68815a4faaec4c6af802ac484bba",
+          "depthSHA": "cc2d2cbd857774860f4139be4125c18459c0604eeb57d0fb1c654560265c21d1",
+          "plants": {
+            "sha": "25cb183782ac9f5b04f8dbaf1db6928aadfccde3cdd07b3314072a2fbafaf929",
+            "count": 900,
+            "chunks": 63
+          },
+          "establishedOutside": 960,
+          "patchCover": 15.822300678
+        },
+        {
+          "day": 42,
+          "frameSHA": "820d1a81399317ce5ee99f50f201a1932503eb95e9180eb48e79bd86abe1b379",
+          "environmentDigest": "67efbc4bb271f46b01d594aacaaec9fc936ac72ec4cc706b6b9b0d07b748ebf0",
+          "affordanceSHA": "e9d5e9b3718315209580f8497f3c9f66dc0e7299fc27ab8d03feaac8f8811818",
+          "coverSHA": "827c16ddfa47c2037c15d59d36f7956dda6ff01cf32c864dacf2eae46e5b10cc",
+          "depthSHA": "b4cafa8e51013c712fa58089291186f39bfbd3563c81d12f07391490851ee010",
+          "plants": {
+            "sha": "b50bc384576c0689dbf792da8bb807eba5d084c48702895498fdc602fc3bb8cc",
+            "count": 901,
+            "chunks": 63
+          },
+          "establishedOutside": 960,
+          "patchCover": 15.815864488
+        },
+        {
+          "day": 60,
+          "frameSHA": "99e629d98c1f80999672d937df07639f0c32da0664bd4384ab51a682b80162e7",
+          "environmentDigest": "d698fb070a2822948f51cd60cea4ceb6f1b6c0aa1320b026df46e5cb40f578a1",
+          "affordanceSHA": "c686e4e52ecbb52a775eaebea4750bc2bbb5f12c7eb6ebfd7714ae28411fbe5b",
+          "coverSHA": "4ec6042d7f212ca3f53d06fdd5420874106f1515b4baefbad9b5222673ed160b",
+          "depthSHA": "41140f7d8acb5e467d576e698655eb4cedf87a6c200882ae00878aef8baa74ff",
+          "plants": {
+            "sha": "1da3315502c5cb67348801c18d5a73b447b2eec5cd4415ad9466c50a748c1b16",
+            "count": 911,
+            "chunks": 63
+          },
+          "establishedOutside": 1060,
+          "patchCover": 15.930755561
+        },
+        {
+          "day": 90,
+          "frameSHA": "589da84a916d01bf420c9d8058cefb8b5651ac91aa9ea2529424493ab8d88654",
+          "environmentDigest": "911e3b86ce64839943b03b34e3a3f44a4d6de0d91e4d3d25a80e9dc8ae1d62c4",
+          "affordanceSHA": "4199bfcdb3b335e1fbfe61fd1ceaa6bc1a7c4fe64da624a7ec147e789989a462",
+          "coverSHA": "ce233c31db847430fcb06bd93168dd777981d1861d8964e368681781027b742a",
+          "depthSHA": "d8d915e11733df8a1e479b412158113f91e83d5d6fe917a782afbd4970a8d7f9",
+          "plants": {
+            "sha": "3d9b76a6a9847d56fa943b7e614fe33141ba4e7d40519da5405f4326148752ff",
+            "count": 933,
+            "chunks": 63
+          },
+          "establishedOutside": 1439,
+          "patchCover": 16.15301972
+        },
+        {
+          "day": 120,
+          "frameSHA": "3d620e02cfa68f2632bfe90a4c00e47adca972ff604d64a1bacd0299f080117a",
+          "environmentDigest": "697bbff6914d002bcc8c0d1f4d95a00aa2656cdbfd6391d043d0d26a6cd6723e",
+          "affordanceSHA": "40abca19839fb40ff99bca6be8f859e6ee59a03aae468031f72134d9708e7659",
+          "coverSHA": "6d7e03b8781780a6172bad20586de0384b9ec807799c34331f3e71bd6d89ada2",
+          "depthSHA": "b8fe0ec116494273408e4be20171e461112cfe0e8bd4d4d35ffce3c0ddb9e61f",
+          "plants": {
+            "sha": "113b1697179bee3f62d5044ed46f53f954e095564c7264947a8cde477af885d2",
+            "count": 961,
+            "chunks": 64
+          },
+          "establishedOutside": 1554,
+          "patchCover": 16.421095141
+        }
+      ],
+      "controls": null
+    },
+    {
+      "mode": "historical",
+      "experiment": "succession",
+      "descriptor": {
+        "schema": 1,
+        "entry": "fresh-present-succession",
+        "worldId": "living:body-one:basin:dt005a:bio01b:succession",
+        "region": "world:basin",
+        "localRegionAlias": "region",
+        "body": "body:one",
+        "epoch": 80013,
+        "epochUnit": "historical years, never civic time",
+        "source": {
+          "mode": "historical",
+          "revision": "final",
+          "heightSHA": "f36c47c17a667d2ae383c6981b6b159fca2a4f569919e7c51d4ad74f76e1bc49",
+          "collarSHA": "19eb6ec9ddf474f11662e6f1b247de9a47255dcf1cc1360f4180c4081b31caa5",
+          "ancestry": "generated",
+          "atlasSHA": "dc1ded15e3f30cdf3c1863973a8a4fa96b4c7f3faadb8edac2744c2b4c2f0b7d",
+          "anchorSHA": "6928b6af1bd52871c7c22c7793263375c637f017d4d049d3525800b0362ab56a",
+          "featureIds": [
+            "plate:atlas:seam-ridge:70013"
+          ],
+          "historyAuthority": "immutable exact atlas and inherited geological ledger; local present genesis references rather than replaying geology"
+        },
+        "frame": {
+          "size": 127,
+          "spacing": 4,
+          "origin": [
+            0,
+            0
+          ],
+          "bounds": {
+            "minX": -252,
+            "maxX": 252,
+            "minZ": -252,
+            "maxZ": 252
+          },
+          "datum": "native regional metre datum",
+          "physicalSurface": "TS03A/DT004C collared PL heightfield"
+        },
+        "capabilities": {
+          "surface": true,
+          "multiValued": false,
+          "signedPatch": "not admitted; declared DT004R1 patch preserved separately",
+          "materialExtraction": false,
+          "materialStrength": false,
+          "crossRegionHydrology": false,
+          "localWater": "existing finite cell-centred proxy; no ocean boundary, no imported water; not qualified coherent free-surface rendering",
+          "ecology": "actual shared livingLandscape guild/nutrient owner",
+          "civic": "uninhabited; proposals only; no population, construction, labor or inventory"
+        },
+        "material": {
+          "knownReferenceM3": 56000,
+          "referenceOwner": "world:basin",
+          "referenceSHA": "71bc89dd113b3084a192bf2c9e6a05d05249dfc7e75ed971efa309c8820c292b",
+          "ownedExtractableM3": 0,
+          "underlying": "unknown; read-only origin provenance, not a second stock owner"
+        },
+        "water": {
+          "initialFiniteM3": 0,
+          "seaLevelSentinelM": -13.858988,
+          "policy": "declared new closed finite freshwater experiment, below-all-land sentinel only disables external ocean; does not assert the historical atlas was dry"
+        },
+        "clock": {
+          "daySeconds": 600,
+          "startDay": 0,
+          "startMinute": 0,
+          "horizonDays": 120,
+          "weather": "existing seasonal wet-prefix/shoulder forcing; uncalibrated local proxy"
+        },
+        "experiment": {
+          "id": "BIO01B",
+          "parentDescriptorSHA": "ae053cbfa177eae541fe5a18da85a632c45e286bf84d02f0c67ee70b6611c9a6",
+          "response": "succession",
+          "climate": "matched",
+          "habitatPolicy": "habitat-response-v1",
+          "propagationPolicy": "finite-propagules-v1",
+          "layoutSHA": "e3ea97f32b8fc296df579260e7e242f850cf5e173e7d35400f3685f7af2eab7d",
+          "layout": {
+            "policy": "finite-propagules-v1",
+            "centers": [
+              8785,
+              2307,
+              1611,
+              5478,
+              5303,
+              3243,
+              4180,
+              7609,
+              11946,
+              12899,
+              15103,
+              13510,
+              1259,
+              10114,
+              10818,
+              4993,
+              13111,
+              3688,
+              13062,
+              7024
+            ],
+            "initialCells": 964,
+            "disturbanceCenter": 8785,
+            "disturbanceCells": 81,
+            "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+            "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+          },
+          "terminalMinute": 720,
+          "forcing": "four repetitions of existing 30-interval seasonal calendar; declared same water/weather, no calibrated climate; bounded day42 disturbance only in disturbance case"
+        }
+      },
+      "descriptorSHA": "8e5f780796a87786b68badddd08ad41f84cf8d7771033ab97aa240c103c904e5",
+      "geometry": {
+        "nativeTriangles": 101958,
+        "witnessSHA": "aa2de56a4a9187d279fd4d45407e8e31815e7d1e218aea3fef8fb83eaf8c712b"
+      },
+      "checkpointSHA": "b2440926d9a36872dfbda79a64eb725c310fe46aaa0d29dad80cbb6441938924",
+      "layout": {
+        "policy": "finite-propagules-v1",
+        "centers": [
+          8785,
+          2307,
+          1611,
+          5478,
+          5303,
+          3243,
+          4180,
+          7609,
+          11946,
+          12899,
+          15103,
+          13510,
+          1259,
+          10114,
+          10818,
+          4993,
+          13111,
+          3688,
+          13062,
+          7024
+        ],
+        "initialCells": 964,
+        "disturbanceCenter": 8785,
+        "disturbanceCells": 81,
+        "initialPatchEquivalent": "declared finite allocation from same 1.25 equivalents per native plot; no supplied plant population",
+        "distanceMetric": "cardinal grid distance to initial donor footprint, not traveled trajectory"
+      },
+      "proof": [
+        {
+          "day": 0,
+          "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+          "environmentDigest": "f1b19f1a232e0495a1e608fc596e26868256e23156e679d1fb5f87d9545cf127",
+          "affordanceSHA": "2a06273f8aa76064235ab3326ea199f57ebe1a8127c71551c8eb85ed3321aa53",
+          "coverSHA": "2f8e6dba07ab7cdf71cecec1e7da64ceb8ad6191085539095e4eedd01b65229b",
+          "depthSHA": "71b48fa423fa69a4af44f2c2d1ff0b41d0f6babec6621162356d33ef3c8949ec",
+          "plants": {
+            "sha": "a81fcdde16fd381b50c2c4dee204b8943348e5b7c278365a52f05b0695a10cd3",
+            "count": 806,
+            "chunks": 53
+          },
+          "establishedOutside": 0,
+          "patchCover": 14.7
+        },
+        {
+          "day": 30,
+          "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+          "environmentDigest": "ca097bf714f768c86125ddd6da8d6172bb010c26276c665d5366a0802b4c6242",
+          "affordanceSHA": "db7c3d1e01d79e44366d1a61223496b603c1016457895c2dbd08b0edcde52714",
+          "coverSHA": "de58bbaee22aa3aff24edb759714cb2ec477bca74054f095896443efd781d8d3",
+          "depthSHA": "452c6b8a1b8a7dcb7faa8316f65b807b0139dc3c4ec7ca11c71242397ce47f72",
+          "plants": {
+            "sha": "14e8ca461a3e9c3f094138fa6dc0eb7f55712445c166982aa155a4aa4c75fd25",
+            "count": 852,
+            "chunks": 56
+          },
+          "establishedOutside": 903,
+          "patchCover": 15.641787193
+        },
+        {
+          "day": 41,
+          "frameSHA": "55631c5fa55c24f044f926425948704c43f0567e0789a9a857fe083a3ad1c5b9",
+          "environmentDigest": "dfeb61a265c09b2a6f7d1fdf1144b13a79135294c4b7d47dd504cdd6a95aa283",
+          "affordanceSHA": "8b6b64cb9293e9e4f729569c0f198dc5e8ec49cd85a22e7436a395c9bb964499",
+          "coverSHA": "98237c6ec775bd81dd5dd3759f5be1b088992b6ab98d7a1a40b33775c167c527",
+          "depthSHA": "c5666ea9e19982f7f55737ea43b0968a49c2908cb795371dc3cbb1bd095f92ee",
+          "plants": {
+            "sha": "02a7d3dd78eeedeef011a44859238402b57a6b5b853f488a527e24babe18a067",
+            "count": 821,
+            "chunks": 57
+          },
+          "establishedOutside": 919,
+          "patchCover": 15.764256652
+        },
+        {
+          "day": 42,
+          "frameSHA": "320d9bfdd6d9d266009cc7b3f15e8e38e141155a8bb3edbd8934d2d21537ddcf",
+          "environmentDigest": "2a1e4335b30a06f43bc10f6cb5a1faddffcb47be6f1404d110feae596566024c",
+          "affordanceSHA": "e9038f4f33ac51aea4682f3c99816927391797d5c11858d8f3545d4bf5d2407d",
+          "coverSHA": "3c0603bd4aa1c9d25e437fc9ed4b578100600ecc47384c98671336863ae09d45",
+          "depthSHA": "9e9b99fb3b178176f9cac6f44d77b2fff34d7473c0d94360683e094312669a97",
+          "plants": {
+            "sha": "a433a073e54ee9d672d30a78b09f40520f902e9d59952de42d23acce4cbf2a72",
+            "count": 821,
+            "chunks": 57
+          },
+          "establishedOutside": 921,
+          "patchCover": 15.765158459
+        },
+        {
+          "day": 60,
+          "frameSHA": "e257b0e8debd4d61bf29c88c51306c1db19749273355eb8ffe77e099f9f88f1b",
+          "environmentDigest": "cb58d84562c27de8a42d72311dfb01252af7d61526e17d9c975e359fbe0f0804",
+          "affordanceSHA": "1f6e4d0b69417b9bba32c996029c1ddea2ef87b4c43dc69e6c8c4157edcd56e3",
+          "coverSHA": "bb39d1b9699d5d0e977d22cc26659292daaddc92ce2ec90cba7725a91d0e8b21",
+          "depthSHA": "aed2ad30295c67825b878c5369088b59d5de10ebfc751e7be0f5d0d989c53306",
+          "plants": {
+            "sha": "5e82723ad8908bba6c7ccf6955adfe2f34a8d3512e43c0f9388f01b679ae1ac5",
+            "count": 824,
+            "chunks": 56
+          },
+          "establishedOutside": 1005,
+          "patchCover": 15.90111351
+        },
+        {
+          "day": 90,
+          "frameSHA": "e889413413679c13c2b71669191d807fab77e86b2e3502167af82bc022cef712",
+          "environmentDigest": "659a56916f5d34a21613badf73b227efee21926e3d1810852662d2d1b3dfb3ff",
+          "affordanceSHA": "cbb6c358f36b97459d70c0735ce5c8e6b34ff2e64c671cc2a4266b8f632792e8",
+          "coverSHA": "1b3364806e6cd4cf065f202cce189c3a965bc62c4d5b485f9b938c89301eb990",
+          "depthSHA": "80fcffd61f18b8029332a7f123bd050f8dc9b27760ba14e9ed0df81f5fb32257",
+          "plants": {
+            "sha": "ccf60b8b9fbb12e2a356792d199cec9622d2dd4df4a84b498a7d0367fa04839b",
+            "count": 794,
+            "chunks": 54
+          },
+          "establishedOutside": 1276,
+          "patchCover": 16.248688326
+        },
+        {
+          "day": 120,
+          "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+          "environmentDigest": "15a7d13607a3dda6b3642cc648b8115d1420ee4a46b60ca0587542e2922dd8e7",
+          "affordanceSHA": "20184b0b1c57bf35de241557f4bc1f9b3af462b9f6a0f3799008fda2c03d21c6",
+          "coverSHA": "e3e5389af2545e13120c71074ea1a6db53eb999617a155d24530ecfb3682266e",
+          "depthSHA": "4e6c48ae7a23d15b1f672e213300b29f8063d52e90bfd7fe06bfa5c8c781cf4e",
+          "plants": {
+            "sha": "f7f2a743a10b697466e3ac5bef218e65f9a0ca9487742c01bf9db691f21ae562",
+            "count": 798,
+            "chunks": 54
+          },
+          "establishedOutside": 1328,
+          "patchCover": 16.712933527
+        }
+      ],
+      "controls": {
+        "noDonorZero": true,
+        "beginningBankSingleHop": true,
+        "duplicateDenied": true,
+        "wrongSourceDenied": true,
+        "staleDenied": true,
+        "blockedTransfer": true,
+        "newReproductionNextDayOnly": true,
+        "restoredDay60Exact": true,
+        "wrongVariantCheckpointDenied": true,
+        "legacyBIO01AExact": "99704f66edbea9ce2fede972279630faa79a3c85b9a092deffe32c1d45728e75",
+        "deterministic": true
+      }
+    }
+  ],
+  "browser": {
+    "boots": [
+      {
+        "mode": "historical",
+        "experiment": "succession",
+        "ms": 8944,
+        "throttle": 4
+      },
+      {
+        "mode": "historical",
+        "experiment": "disturbance",
+        "ms": 2749,
+        "throttle": 1
+      },
+      {
+        "mode": "historical-northeast",
+        "experiment": "succession",
+        "ms": 2239,
+        "throttle": 1
+      }
+    ],
+    "results": [
+      {
+        "mode": "historical",
+        "experiment": "succession",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "affordanceSHA": "2a06273f8aa76064235ab3326ea199f57ebe1a8127c71551c8eb85ed3321aa53",
+        "environmentDigest": "f1b19f1a232e0495a1e608fc596e26868256e23156e679d1fb5f87d9545cf127",
+        "plants": 806,
+        "plantSHA": "a81fcdde16fd381b50c2c4dee204b8943348e5b7c278365a52f05b0695a10cd3",
+        "rebuild": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "establishedOutside": 0,
+        "patchCover": 14.7,
+        "seedUnits": 48200000
+      },
+      {
+        "mode": "historical",
+        "experiment": "succession",
+        "day": 30,
+        "frameSHA": "90a9f1d4772c0579dc2e6ab9a08a707bf3450f8dce7daf2aeccdd52e528efd37",
+        "affordanceSHA": "db7c3d1e01d79e44366d1a61223496b603c1016457895c2dbd08b0edcde52714",
+        "environmentDigest": "ca097bf714f768c86125ddd6da8d6172bb010c26276c665d5366a0802b4c6242",
+        "plants": 852,
+        "plantSHA": "14e8ca461a3e9c3f094138fa6dc0eb7f55712445c166982aa155a4aa4c75fd25",
+        "rebuild": 38,
+        "retained": 18,
+        "geometry": 101958,
+        "establishedOutside": 903,
+        "patchCover": 15.641787193,
+        "seedUnits": 7834983
+      },
+      {
+        "mode": "historical",
+        "experiment": "succession",
+        "day": 120,
+        "frameSHA": "0748164f220ef5a18644eda4959ae633327525652169677adc64ae8f810abda5",
+        "affordanceSHA": "20184b0b1c57bf35de241557f4bc1f9b3af462b9f6a0f3799008fda2c03d21c6",
+        "environmentDigest": "15a7d13607a3dda6b3642cc648b8115d1420ee4a46b60ca0587542e2922dd8e7",
+        "plants": 798,
+        "plantSHA": "f7f2a743a10b697466e3ac5bef218e65f9a0ca9487742c01bf9db691f21ae562",
+        "rebuild": 50,
+        "retained": 4,
+        "geometry": 101958,
+        "establishedOutside": 1328,
+        "patchCover": 16.712933527,
+        "seedUnits": 5964276
+      },
+      {
+        "mode": "historical",
+        "experiment": "disturbance",
+        "day": 0,
+        "frameSHA": "02b6d5631f651bccce1ffc5ed9bc74c6ecaedb70e4d1d923636a2f69cfcc0153",
+        "affordanceSHA": "2265ba716a2e3af595a983f1cef5b012d5f9f9bf47e12889e2341c1fe4b2a1af",
+        "environmentDigest": "f1b19f1a232e0495a1e608fc596e26868256e23156e679d1fb5f87d9545cf127",
+        "plants": 806,
+        "plantSHA": "a81fcdde16fd381b50c2c4dee204b8943348e5b7c278365a52f05b0695a10cd3",
+        "rebuild": 53,
+        "retained": 0,
+        "geometry": 101958,
+        "establishedOutside": 0,
+        "patchCover": 14.7,
+        "seedUnits": 48200000
+      },
+      {
+        "mode": "historical",
+        "experiment": "disturbance",
+        "day": 41,
+        "frameSHA": "55631c5fa55c24f044f926425948704c43f0567e0789a9a857fe083a3ad1c5b9",
+        "affordanceSHA": "7831a3521a58a98eaa319b023b027d5aa69c7d4713b54b3e0af4004702c4d569",
+        "environmentDigest": "dfeb61a265c09b2a6f7d1fdf1144b13a79135294c4b7d47dd504cdd6a95aa283",
+        "plants": 821,
+        "plantSHA": "02a7d3dd78eeedeef011a44859238402b57a6b5b853f488a527e24babe18a067",
+        "rebuild": 43,
+        "retained": 14,
+        "geometry": 101958,
+        "establishedOutside": 919,
+        "patchCover": 15.764256652,
+        "seedUnits": 6742368
+      },
+      {
+        "mode": "historical",
+        "experiment": "disturbance",
+        "day": 42,
+        "frameSHA": "16b4d1c64caa13a04515f3c6f32f5d6e922423e3b0d15bdf6bcb020e97cc2edb",
+        "affordanceSHA": "592c27025c74316a893f2718cfb968c254a4b43c03dfadb8e62991f93d3861a7",
+        "environmentDigest": "ad508e1e3876da781b574fbff6aaf3a558d0b22b79dda44e3010e20779c3b02d",
+        "plants": 784,
+        "plantSHA": "8dae13b8e1fa96d9ebab9738f09e2c578105e0903ee3ef9c67fd0026713cddae",
+        "rebuild": 7,
+        "retained": 49,
+        "geometry": 101958,
+        "establishedOutside": 889,
+        "patchCover": 2.379324371,
+        "seedUnits": 6491237
+      },
+      {
+        "mode": "historical",
+        "experiment": "disturbance",
+        "day": 120,
+        "frameSHA": "2b688797b86eba6a277ed4fddceba47f924209705ce26abc9d5d60387e79f0e2",
+        "affordanceSHA": "df140561e3a0a157f951dfe6f9baad3cc9ef1b55d6d7309f7cafffea8c7a5936",
+        "environmentDigest": "e5f5610063ecfd18aabd0e5d826b2c20f2327087ff708c70c038178a1acf7f75",
+        "plants": 760,
+        "plantSHA": "477b4164abda9db4fccd03fed94c04fb20c4d3aafecc4dff7aa2b7c906f3aa82",
+        "rebuild": 47,
+        "retained": 6,
+        "geometry": 101958,
+        "establishedOutside": 1308,
+        "patchCover": 3.060886391,
+        "seedUnits": 5689120
+      },
+      {
+        "mode": "historical-northeast",
+        "experiment": "succession",
+        "day": 0,
+        "frameSHA": "963a70b0281b1a595d97d6171914fb21112fb2b87245f4c339b1f01f2dae4e21",
+        "affordanceSHA": "7e69ab6db3e94514eff844e7fd67d3b99d25184f9b93857a9eec6ff6640b6abd",
+        "environmentDigest": "0286743bd375a4505513d2a9ba42d529c681ad6a896ac7a8754303dd4969a4cb",
+        "plants": 826,
+        "plantSHA": "388ba19335e01f9d792b05300c66496eac4ff19d5639b6130b2f74add2b10b0f",
+        "rebuild": 56,
+        "retained": 0,
+        "geometry": 31752,
+        "establishedOutside": 0,
+        "patchCover": 14.7,
+        "seedUnits": 49000000
+      },
+      {
+        "mode": "historical-northeast",
+        "experiment": "succession",
+        "day": 120,
+        "frameSHA": "3d620e02cfa68f2632bfe90a4c00e47adca972ff604d64a1bacd0299f080117a",
+        "affordanceSHA": "40abca19839fb40ff99bca6be8f859e6ee59a03aae468031f72134d9708e7659",
+        "environmentDigest": "697bbff6914d002bcc8c0d1f4d95a00aa2656cdbfd6391d043d0d26a6cd6723e",
+        "plants": 961,
+        "plantSHA": "113b1697179bee3f62d5044ed46f53f954e095564c7264947a8cde477af885d2",
+        "rebuild": 62,
+        "retained": 2,
+        "geometry": 31752,
+        "establishedOutside": 1554,
+        "patchCover": 16.421095141,
+        "seedUnits": 7007521
+      }
+    ],
+    "mapControls": [
+      {
+        "day": 30,
+        "original": {
+          "hash": "7efae126",
+          "count": 1521
+        },
+        "tint": {
+          "hash": "52476d87",
+          "count": 1521
+        },
+        "restored": {
+          "hash": "7efae126",
+          "count": 1521
+        }
+      },
+      {
+        "day": 120,
+        "original": {
+          "hash": "f026163b",
+          "count": 1521
+        },
+        "tint": {
+          "hash": "2c778c5d",
+          "count": 1521
+        },
+        "restored": {
+          "hash": "f026163b",
+          "count": 1521
+        }
+      }
+    ],
+    "geometryRetained": true,
+    "exact": true
+  },
+  "qualification": "Actual opt-in finite propagules and same native habitat/water/source; sparse declared allocation, one-edge staged local transfer, seed reproduction after germination, conservation and matched explicit day42 disturbance and partial recovery. Source/geometry/time exact, no arbitrary plant placement, seed mass or calibrated species, no new occupation or private compute. Existing source and runtime unchanged."
+}
