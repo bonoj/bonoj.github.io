@@ -1,0 +1,5 @@
+// Same cover representatives and stable IDs; sample the accepted aggregate stage partition for display size.
+import {presentPlantSamples,plantHash} from './present-plant-sampling-v1.mjs';
+export const STAGE_SCALE=[.38,.70,1];
+export function communityPlantSamples(frame,surface,structure){if(structure?.schema!==1||!Array.isArray(structure.entries))throw Error('actual community structure missing');const base=presentPlantSamples(frame,surface),map=new Map(structure.entries.map(([i,j,a,b,c])=>[i*5+j,[a,b,c]])),stages=[0,0,0];for(const p of base.all){const v=map.get(p.cell*5+p.guild);if(!v||Math.abs(v.reduce((x,y)=>x+y,0)-frame.cover[p.cell][p.guild])>1e-9)throw Error('representative partition mismatch');const total=v.reduce((x,y)=>x+y,0),slot=Number(p.id.split(':').at(-1)),u=plantHash(p.cell,p.guild*71+slot+1000)*total;const stage=u<v[0]?0:u<v[0]+v[1]?1:2;p.stage=stage;p.stageScale=STAGE_SCALE[stage];stages[stage]++;}
+ return {...base,stages,proof:base.all.map(p=>[p.id,Math.round(p.x*1e6),Math.round(p.y*1e6),Math.round(p.z*1e6),p.stage])};}
