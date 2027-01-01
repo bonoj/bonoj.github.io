@@ -1,4 +1,4 @@
-// BIO03C1 one canonical native ecology owner; four independent water proxies, no animal migration.
+// BIO03C2 one canonical native ecology and paid mobile owner; four independent water proxies.
 import {evolveLandscape} from './landscape-site.mjs';
 import {advancePropagules,propagationGenesis,createPropagationResponse,planPropaguleTransfers,applyPropaguleTransfers,localNeighbors,PROPAGATION_POLICY as P} from './propagation-atlas-v1.mjs';
 import {createCommunityPartition,resourceAt,makeResourcePlan,RESOURCE_POLICY as R} from './community-resources-v1.mjs';
