@@ -1,0 +1,904 @@
+{
+  "schema": 1,
+  "id": "DT003A-natural-impact-and-crater-history",
+  "status": "complete",
+  "at": "2027-01-01T03:27:05.325Z",
+  "source": "22b2b1814c2ceba0dd612fc62e2ab2f5ee76e511",
+  "nativeRun": 53081957579,
+  "browserRun": 53081957557,
+  "published": "2a6a054653a2f70380adb8844cdbcbda60ea9773",
+  "publisher": 53082061978,
+  "observer": 53082075612,
+  "evidence": "evidence/DT003A-natural-crater-history.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=2a6a054653a2f70380adb8844cdbcbda60ea9773",
+  "priorWitness": "https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?v=26e3ab2e1d3cf2071e505b309f0d34d37898bb20",
+  "proof": {
+    "priorSHA": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+    "proof": {
+      "impact-small": {
+        "epoch": 40000,
+        "canonicalSHA": "c9ea0f13bb90ce7e79593cc07d7f980ac73353abac58771556a32abd08327389",
+        "heightSHA": "308641c092fdaafe72a688155e47ad133ff86a4ea755ae330c5331b6526716c4",
+        "feature": "crater:natural:basin-small",
+        "prior": "plate:contact:one:30000",
+        "radius": 26,
+        "depth": 9,
+        "cutQuanta": 398081324,
+        "fillQuanta": 398081324,
+        "cutM3": 6369.301184,
+        "fillM3": 6369.301184,
+        "netQuanta": 0,
+        "cutNodes": 137,
+        "rimNodes": 84,
+        "apronNodes": 136,
+        "minDelta": -9,
+        "maxDelta": 6.55317,
+        "centreHeight": 0.499876,
+        "centrePrior": 9.499876,
+        "centreWater": 0.14864701699565755,
+        "centreOcean": false,
+        "centreCatchment": "basin:10114",
+        "waterResidual": 5.784386303275824e-10,
+        "changed": 357,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater"
+        ]
+      },
+      "impact-large": {
+        "epoch": 40000,
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "feature": "crater:natural:basin-large",
+        "prior": "plate:contact:one:30000",
+        "radius": 52,
+        "depth": 19,
+        "cutQuanta": 3362608816,
+        "fillQuanta": 3362608816,
+        "cutM3": 53801.741056,
+        "fillM3": 53801.741056,
+        "netQuanta": 0,
+        "cutNodes": 517,
+        "rimNodes": 356,
+        "apronNodes": 564,
+        "minDelta": -19,
+        "maxDelta": 14.002953,
+        "centreHeight": -9.500124,
+        "centrePrior": 9.499876,
+        "centreWater": 0.06905833926742187,
+        "centreOcean": false,
+        "centreCatchment": "basin:10114",
+        "waterResidual": 5.939000402577221e-10,
+        "changed": 1437,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater"
+        ]
+      },
+      "impact-later": {
+        "epoch": 50000,
+        "canonicalSHA": "f257d69013e1b94db6a631939bfbd862f89697af60a2a9921d91c029642779b6",
+        "heightSHA": "ecc9188bc797450340dbd628eb2610a31509667c2dcf9ba75cd67a611fe8f931",
+        "feature": "crater:natural:basin-large",
+        "prior": "plate:contact:one:30000",
+        "radius": 52,
+        "depth": 19,
+        "cutQuanta": 3362608816,
+        "fillQuanta": 3362608816,
+        "cutM3": 53801.741056,
+        "fillM3": 53801.741056,
+        "netQuanta": 0,
+        "cutNodes": 517,
+        "rimNodes": 356,
+        "apronNodes": 564,
+        "minDelta": -19,
+        "maxDelta": 14.002953,
+        "centreHeight": 6.899876,
+        "centrePrior": 9.499876,
+        "centreWater": 0.03856002112749886,
+        "centreOcean": false,
+        "centreCatchment": "basin:10113",
+        "waterResidual": 5.666151992045343e-10,
+        "changed": 3839,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater",
+          "uplift-fold"
+        ]
+      },
+      "later-control": {
+        "epoch": 50000,
+        "canonicalSHA": "760f46aceb6d84c06ef2f244e8752d23b7c790c55c9e3a39b591cf8ed2156fb4",
+        "heightSHA": "d7ca31dc1a8a8c7dc263fbce70f332b80a4e25201c6bbfc8ca7f223ca8038969",
+        "waterResidual": 5.70253178011626e-10,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "observation",
+          "uplift-fold"
+        ]
+      }
+    },
+    "negative": [
+      "stale",
+      "nonmonotonic",
+      "unsupported edge support",
+      "underresolved",
+      "invalid depth",
+      "foreign region",
+      "foreign body",
+      "unmodeled external material",
+      "wrong declared origin",
+      "invalid source seed",
+      "duplicate source at later epoch"
+    ],
+    "authoredFlatCentre": 6,
+    "triangleLedger": "exact signed interior-node integral"
+  },
+  "knownIssue": "Fictional regional landform volume proxy: explicit radius/depth, exact modeled signed volume from existing local substrate to rim/apron. External arriving material, density, compaction, shock, strata and material chemistry unmodeled. No inhabited ecology or canonical adoption.",
+  "actualNative": {
+    "priorSHA": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+    "proof": {
+      "impact-small": {
+        "epoch": 40000,
+        "canonicalSHA": "c9ea0f13bb90ce7e79593cc07d7f980ac73353abac58771556a32abd08327389",
+        "heightSHA": "308641c092fdaafe72a688155e47ad133ff86a4ea755ae330c5331b6526716c4",
+        "feature": "crater:natural:basin-small",
+        "prior": "plate:contact:one:30000",
+        "radius": 26,
+        "depth": 9,
+        "cutQuanta": 398081324,
+        "fillQuanta": 398081324,
+        "cutM3": 6369.301184,
+        "fillM3": 6369.301184,
+        "netQuanta": 0,
+        "cutNodes": 137,
+        "rimNodes": 84,
+        "apronNodes": 136,
+        "minDelta": -9,
+        "maxDelta": 6.55317,
+        "centreHeight": 0.499876,
+        "centrePrior": 9.499876,
+        "centreWater": 0.14864701699565755,
+        "centreOcean": false,
+        "centreCatchment": "basin:10114",
+        "waterResidual": 5.784386303275824e-10,
+        "changed": 357,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater"
+        ]
+      },
+      "impact-large": {
+        "epoch": 40000,
+        "canonicalSHA": "16163f5e06aa234be3c47e956a7c8476a6cb78e4d61aa6253e64a20f466ad235",
+        "heightSHA": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "feature": "crater:natural:basin-large",
+        "prior": "plate:contact:one:30000",
+        "radius": 52,
+        "depth": 19,
+        "cutQuanta": 3362608816,
+        "fillQuanta": 3362608816,
+        "cutM3": 53801.741056,
+        "fillM3": 53801.741056,
+        "netQuanta": 0,
+        "cutNodes": 517,
+        "rimNodes": 356,
+        "apronNodes": 564,
+        "minDelta": -19,
+        "maxDelta": 14.002953,
+        "centreHeight": -9.500124,
+        "centrePrior": 9.499876,
+        "centreWater": 0.06905833926742187,
+        "centreOcean": false,
+        "centreCatchment": "basin:10114",
+        "waterResidual": 5.939000402577221e-10,
+        "changed": 1437,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater"
+        ]
+      },
+      "impact-later": {
+        "epoch": 50000,
+        "canonicalSHA": "f257d69013e1b94db6a631939bfbd862f89697af60a2a9921d91c029642779b6",
+        "heightSHA": "ecc9188bc797450340dbd628eb2610a31509667c2dcf9ba75cd67a611fe8f931",
+        "feature": "crater:natural:basin-large",
+        "prior": "plate:contact:one:30000",
+        "radius": 52,
+        "depth": 19,
+        "cutQuanta": 3362608816,
+        "fillQuanta": 3362608816,
+        "cutM3": 53801.741056,
+        "fillM3": 53801.741056,
+        "netQuanta": 0,
+        "cutNodes": 517,
+        "rimNodes": 356,
+        "apronNodes": 564,
+        "minDelta": -19,
+        "maxDelta": 14.002953,
+        "centreHeight": 6.899876,
+        "centrePrior": 9.499876,
+        "centreWater": 0.03856002112749886,
+        "centreOcean": false,
+        "centreCatchment": "basin:10113",
+        "waterResidual": 5.666151992045343e-10,
+        "changed": 3839,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "natural-crater",
+          "uplift-fold"
+        ]
+      },
+      "later-control": {
+        "epoch": 50000,
+        "canonicalSHA": "760f46aceb6d84c06ef2f244e8752d23b7c790c55c9e3a39b591cf8ed2156fb4",
+        "heightSHA": "d7ca31dc1a8a8c7dc263fbce70f332b80a4e25201c6bbfc8ca7f223ca8038969",
+        "waterResidual": 5.70253178011626e-10,
+        "featureKinds": [
+          "uplift-fold",
+          "shear",
+          "observation",
+          "observation",
+          "uplift-fold"
+        ]
+      }
+    },
+    "negative": [
+      "stale",
+      "nonmonotonic",
+      "unsupported edge support",
+      "underresolved",
+      "invalid depth",
+      "foreign region",
+      "foreign body",
+      "unmodeled external material",
+      "wrong declared origin",
+      "invalid source seed",
+      "duplicate source at later epoch"
+    ],
+    "authoredFlatCentre": 6,
+    "triangleLedger": "exact signed interior-node integral"
+  },
+  "priorDT002A": {
+    "schema": 1,
+    "sourcePriorSHA": "db5c2109af960fafc3cdee3e86a8e43061aa0e4f1b4cbf42e04a35290439bebb",
+    "region": "world:basin",
+    "body": "body:one",
+    "size": 127,
+    "spacing": 4,
+    "changes": [
+      {
+        "tick": 10000,
+        "classification": "convergence",
+        "changed": 1892,
+        "maxDeltaM": 17.7273052494369,
+        "amplitudeM": 20,
+        "previousFeature": null
+      },
+      {
+        "tick": 20000,
+        "classification": "convergence",
+        "changed": 1892,
+        "maxDeltaM": 26.590957874155343,
+        "amplitudeM": 30,
+        "previousFeature": "plate:contact:one:10000"
+      },
+      {
+        "tick": 30000,
+        "classification": "stationary",
+        "changed": 0,
+        "maxDeltaM": 0,
+        "amplitudeM": 0,
+        "previousFeature": "plate:contact:one:20000"
+      }
+    ],
+    "replaySHA": "9244d4a9c28ea0721ba2e086a419acea4aa15a37a55e93d4c6d8ac12a44e3ad3",
+    "stationarySHA": "a83d27bb63bb85b80d933454b8967ef6feb9e86645fd179c7d2d5d5077ec2175",
+    "stationaryHeightsSHA": "db5c2109af960fafc3cdee3e86a8e43061aa0e4f1b4cbf42e04a35290439bebb",
+    "legacyExact": true,
+    "legacyDefaultExact": true,
+    "authoredAncestry": "unknown",
+    "negativeControls": [
+      "duplicate",
+      "stale",
+      "nonmonotonic",
+      "duration overlap",
+      "wrong body",
+      "wrong region",
+      "invalid orientation",
+      "bounds",
+      "identity drift",
+      "raw observation"
+    ],
+    "modes": {
+      "divergence": {
+        "heightSHA": "99c7904c750328affe18721914911fab52342a723a56878939f7fe9ab45163e4",
+        "classification": "divergence",
+        "operator": "fault"
+      },
+      "transform": {
+        "heightSHA": "99c7904c750328affe18721914911fab52342a723a56878939f7fe9ab45163e4",
+        "classification": "transform",
+        "operator": "fault"
+      }
+    },
+    "hydrologyResidual": 1.1823431123048067e-10,
+    "featureCount": 3
+  },
+  "priorDT002B": {
+    "proof": {
+      "prior": {
+        "epoch": 0,
+        "heightSHA": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "canonicalSHA": "caf379b194fc986e9abde4d2cabe737e1cde35d300c9d06077641a0064da0fc2",
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "changed": 0,
+        "features": [],
+        "waterResidual": 5.793481250293553e-10
+      },
+      "convergence": {
+        "epoch": 10000,
+        "heightSHA": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+        "canonicalSHA": "7138c6ba98f5a83b45589e7927d25eacb46e1f920d3802fd4f557293b7fd1bd3",
+        "min": -3.2831159999999997,
+        "max": 45.854045000000006,
+        "mean": 1.7131688263996563,
+        "changed": 3839,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "previous": null,
+            "changed": 3839,
+            "min": -3.2831159999999997,
+            "max": 45.854045000000006,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.811671144329011e-10
+      },
+      "divergence": {
+        "epoch": 10000,
+        "heightSHA": "675fe15c30cee163b633524682cfa5dc08370edd44bb67d4b6f8d4fb30d5f449",
+        "canonicalSHA": "bdc82232fb05b0617e788d3da4df8922c6043255909ecc27c25aa4d7c72dbf89",
+        "min": -48.999274,
+        "max": 3.1729369999999997,
+        "mean": -1.198340641949286,
+        "changed": 3375,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "rift",
+            "previous": null,
+            "changed": 3375,
+            "min": -48.999274,
+            "max": 3.1729369999999997,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.820766091346741e-10
+      },
+      "transform": {
+        "epoch": 10000,
+        "heightSHA": "a13b1464d27cec031540a9da85aca4f3a475a17c08ab0f6f554f8499a370900f",
+        "canonicalSHA": "9037d39ff51b453c4abd84b7ee534f717253209f6d4f35949b73dd7906354a72",
+        "min": -3.15242,
+        "max": 5.343492000000001,
+        "mean": 0.10310856314712631,
+        "changed": 3771,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "shear",
+            "previous": null,
+            "changed": 3771,
+            "min": -3.15242,
+            "max": 5.343492000000001,
+            "horizontal": 3772,
+            "maxSlip": 21.052727474784735
+          }
+        ],
+        "waterResidual": 5.884430720470846e-10
+      },
+      "crosscut": {
+        "epoch": 30000,
+        "heightSHA": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "canonicalSHA": "1d89de8979ecaf6bcf18d3dfab6d8a143016cb9567365c46c0ba7c8ea68ed290",
+        "min": -4.5374919999999985,
+        "max": 43.987981000000005,
+        "mean": 1.7328083464566921,
+        "changed": 4183,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "uplift-fold",
+            "previous": null,
+            "changed": 3839,
+            "min": -3.2831159999999997,
+            "max": 45.854045000000006,
+            "horizontal": 0,
+            "maxSlip": 0
+          },
+          {
+            "id": "plate:contact:cross:20000",
+            "kind": "shear",
+            "previous": null,
+            "changed": 3769,
+            "min": -23.439449000000003,
+            "max": 19.348467,
+            "horizontal": 3772,
+            "maxSlip": 21.052727474784735
+          },
+          {
+            "id": "plate:contact:one:30000",
+            "kind": "observation",
+            "previous": "plate:contact:one:10000",
+            "changed": 0,
+            "min": 0,
+            "max": 0,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.775291356258094e-10
+      },
+      "stationary": {
+        "epoch": 10000,
+        "heightSHA": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "canonicalSHA": "76d81ba1163091d07b014987ed74a7af11ce0b90ab63126bc2f05bfd6cea3b39",
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "changed": 0,
+        "features": [
+          {
+            "id": "plate:contact:one:10000",
+            "kind": "observation",
+            "previous": null,
+            "changed": 0,
+            "min": 0,
+            "max": 0,
+            "horizontal": 0,
+            "maxSlip": 0
+          }
+        ],
+        "waterResidual": 5.793481250293553e-10
+      }
+    },
+    "flatShearMaxError": 0,
+    "negativeControls": 3
+  },
+  "browser": {
+    "live": false,
+    "results": [
+      {
+        "mode": "impact-large",
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "maxError": 0.0000019042968730786924,
+        "local": {
+          "dirtyChunks": 0,
+          "totalChunks": 169,
+          "positionVertices": 0,
+          "waterTopologyChanged": false
+        },
+        "triangles": 50590,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-large",
+            "cutM3": 53801.741056,
+            "fillM3": 53801.741056,
+            "netQuanta": 0,
+            "radiusM": 52,
+            "cutNodes": 517,
+            "rimNodes": 356,
+            "apronNodes": 564
+          }
+        ]
+      },
+      {
+        "mode": "impact-small",
+        "sha": "308641c092fdaafe72a688155e47ad133ff86a4ea755ae330c5331b6526716c4",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 34,
+          "totalChunks": 169,
+          "positionVertices": 1437,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50350,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-small",
+            "cutM3": 6369.301184,
+            "fillM3": 6369.301184,
+            "netQuanta": 0,
+            "radiusM": 26,
+            "cutNodes": 137,
+            "rimNodes": 84,
+            "apronNodes": 136
+          }
+        ]
+      },
+      {
+        "mode": "impact-later",
+        "sha": "ecc9188bc797450340dbd628eb2610a31509667c2dcf9ba75cd67a611fe8f931",
+        "maxError": 0.0000019069824190864892,
+        "local": {
+          "dirtyChunks": 72,
+          "totalChunks": 169,
+          "positionVertices": 3838,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50590,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-large",
+            "cutM3": 53801.741056,
+            "fillM3": 53801.741056,
+            "netQuanta": 0,
+            "radiusM": 52,
+            "cutNodes": 517,
+            "rimNodes": 356,
+            "apronNodes": 564
+          }
+        ]
+      },
+      {
+        "mode": "later-control",
+        "sha": "d7ca31dc1a8a8c7dc263fbce70f332b80a4e25201c6bbfc8ca7f223ca8038969",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 34,
+          "totalChunks": 169,
+          "positionVertices": 1437,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50290,
+        "shadow": "off",
+        "craters": []
+      },
+      {
+        "mode": "crosscut",
+        "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+        "maxError": 0.0000019030761748695113,
+        "local": {
+          "dirtyChunks": 72,
+          "totalChunks": 169,
+          "positionVertices": 3838,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50278,
+        "shadow": "off",
+        "craters": []
+      },
+      {
+        "mode": "convergence",
+        "sha": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+        "maxError": 0.0000019013671845868885,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3769,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50310,
+        "shadow": "off",
+        "craters": []
+      },
+      {
+        "mode": "prior",
+        "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+        "maxError": 0.0000018981933607165047,
+        "local": {
+          "dirtyChunks": 71,
+          "totalChunks": 169,
+          "positionVertices": 3839,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50286,
+        "shadow": "off",
+        "craters": []
+      },
+      {
+        "mode": "impact-large",
+        "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+        "maxError": 0.0000019042968730786924,
+        "local": {
+          "dirtyChunks": 74,
+          "totalChunks": 169,
+          "positionVertices": 4455,
+          "waterTopologyChanged": true
+        },
+        "triangles": 50590,
+        "shadow": "off",
+        "craters": [
+          {
+            "id": "crater:natural:basin-large",
+            "cutM3": 53801.741056,
+            "fillM3": 53801.741056,
+            "netQuanta": 0,
+            "radiusM": 52,
+            "cutNodes": 517,
+            "rimNodes": 356,
+            "apronNodes": 564
+          }
+        ]
+      }
+    ],
+    "viewport": [
+      430,
+      740
+    ],
+    "errors": []
+  },
+  "live": {
+    "bytes": {
+      "commit": "2a6a054653a2f70380adb8844cdbcbda60ea9773",
+      "files": 7,
+      "attempt": 1
+    },
+    "projection": {
+      "live": true,
+      "results": [
+        {
+          "mode": "impact-large",
+          "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "maxError": 0.0000019042968730786924,
+          "local": {
+            "dirtyChunks": 0,
+            "totalChunks": 169,
+            "positionVertices": 0,
+            "waterTopologyChanged": false
+          },
+          "triangles": 50590,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-large",
+              "cutM3": 53801.741056,
+              "fillM3": 53801.741056,
+              "netQuanta": 0,
+              "radiusM": 52,
+              "cutNodes": 517,
+              "rimNodes": 356,
+              "apronNodes": 564
+            }
+          ]
+        },
+        {
+          "mode": "impact-small",
+          "sha": "308641c092fdaafe72a688155e47ad133ff86a4ea755ae330c5331b6526716c4",
+          "maxError": 0.0000019030761748695113,
+          "local": {
+            "dirtyChunks": 34,
+            "totalChunks": 169,
+            "positionVertices": 1437,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50350,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-small",
+              "cutM3": 6369.301184,
+              "fillM3": 6369.301184,
+              "netQuanta": 0,
+              "radiusM": 26,
+              "cutNodes": 137,
+              "rimNodes": 84,
+              "apronNodes": 136
+            }
+          ]
+        },
+        {
+          "mode": "impact-later",
+          "sha": "ecc9188bc797450340dbd628eb2610a31509667c2dcf9ba75cd67a611fe8f931",
+          "maxError": 0.0000019069824190864892,
+          "local": {
+            "dirtyChunks": 72,
+            "totalChunks": 169,
+            "positionVertices": 3838,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50590,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-large",
+              "cutM3": 53801.741056,
+              "fillM3": 53801.741056,
+              "netQuanta": 0,
+              "radiusM": 52,
+              "cutNodes": 517,
+              "rimNodes": 356,
+              "apronNodes": 564
+            }
+          ]
+        },
+        {
+          "mode": "later-control",
+          "sha": "d7ca31dc1a8a8c7dc263fbce70f332b80a4e25201c6bbfc8ca7f223ca8038969",
+          "maxError": 0.0000018981933607165047,
+          "local": {
+            "dirtyChunks": 34,
+            "totalChunks": 169,
+            "positionVertices": 1437,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50290,
+          "shadow": "off",
+          "craters": []
+        },
+        {
+          "mode": "crosscut",
+          "sha": "3eb7bdf13f6ed207b7e005aacad808db9612661c5aa84d68967bac91aedef96f",
+          "maxError": 0.0000019030761748695113,
+          "local": {
+            "dirtyChunks": 72,
+            "totalChunks": 169,
+            "positionVertices": 3838,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50278,
+          "shadow": "off",
+          "craters": []
+        },
+        {
+          "mode": "convergence",
+          "sha": "8c8635cfb3ef5ca972cf5700c831c663c02e5ed7c2e73e560b6ba0dd2cc2007c",
+          "maxError": 0.0000019013671845868885,
+          "local": {
+            "dirtyChunks": 71,
+            "totalChunks": 169,
+            "positionVertices": 3769,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50310,
+          "shadow": "off",
+          "craters": []
+        },
+        {
+          "mode": "prior",
+          "sha": "5a2c3bef89cd4d761bcc150be744b2044688ddf39f0d04d7df009b1747584469",
+          "maxError": 0.0000018981933607165047,
+          "local": {
+            "dirtyChunks": 71,
+            "totalChunks": 169,
+            "positionVertices": 3839,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50286,
+          "shadow": "off",
+          "craters": []
+        },
+        {
+          "mode": "impact-large",
+          "sha": "04efe080d4c5cdcbc6b9295c094b5238b88efea5ab71d2029dc19d2aa3fdfc85",
+          "maxError": 0.0000019042968730786924,
+          "local": {
+            "dirtyChunks": 74,
+            "totalChunks": 169,
+            "positionVertices": 4455,
+            "waterTopologyChanged": true
+          },
+          "triangles": 50590,
+          "shadow": "off",
+          "craters": [
+            {
+              "id": "crater:natural:basin-large",
+              "cutM3": 53801.741056,
+              "fillM3": 53801.741056,
+              "netQuanta": 0,
+              "radiusM": 52,
+              "cutNodes": 517,
+              "rimNodes": 356,
+              "apronNodes": 564
+            }
+          ]
+        }
+      ],
+      "viewport": [
+        430,
+        740
+      ],
+      "errors": []
+    },
+    "warm": {
+      "day": 87,
+      "time": 24308,
+      "errors": []
+    },
+    "job": 164373939380
+  },
+  "publicRelay": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+      "sha": "451416093da972729edbeb25094d35b180d7be56",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+      "sha": "6e2d1b5e0129eed3ce11e311499480e85fc48ec1",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-region-input.mjs",
+      "sha": "81989680ebc91113f51de46c055803c691d642b2",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v20.mjs",
+      "sha": "6e78f40a7c6d5184f66d10502d66b832a18d6019",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-main-v2.mjs",
+      "sha": "9234cf597cb59405ae831a6277e769f891fccb33",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/geological-region.html",
+      "sha": "0d44b2e58ec7bd0dc26dd81a286f5202927b1039",
+      "type": "blob",
+      "mode": "100644"
+    },
+    {
+      "path": "jit/arbitraria-integration/dt003a-release.json",
+      "sha": "0425ca74fcfb76c0683d2f137c331d95fc58c831",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "attempts": [
+    {
+      "native": 53081874351,
+      "browser": 53081874329,
+      "result": "browser passed, native test harness later-control receipt syntax corrected without runtime change"
+    },
+    {
+      "native": 53081957579,
+      "browser": 53081957557,
+      "result": "native and browser passed exact, previous DT002A/B passed"
+    },
+    {
+      "publisher": 53082061978,
+      "observer": 53082075612,
+      "result": "7 exact live files, 8 mode presentations and living day87 boot verified"
+    }
+  ],
+  "constraints": {
+    "publicOnly": true,
+    "privateWrites": false,
+    "canonicalAdoption": false,
+    "soilAndCivicAdmission": false,
+    "shadows": "off",
+    "physicalCollisionDynamics": "not modeled",
+    "materialConservation": "modeled signed geometric volume only; explicit unknown composition and external arrival mass"
+  }
+}

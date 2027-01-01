@@ -1,6 +1,6 @@
 # Deep geological time — autonomous advancement program
 
-**Selected:** 2026-12-31 Eastern, following mechanical completion of AGR01–06. This is the detailed active plan referenced by [ROADMAP.md](ROADMAP.md) and [FRONTIER.json](FRONTIER.json). The human asked for mountains, craters, forests with game and a wider world whose geography gives settlements reasons to specialize, build, expand, ally and conflict. Geological history comes first. DT002A and DT002B are qualified; DT003A is ready.
+**Selected:** 2026-12-31 Eastern, following mechanical completion of AGR01–06. This is the detailed active plan referenced by [ROADMAP.md](ROADMAP.md) and [FRONTIER.json](FRONTIER.json). The human asked for mountains, craters, forests with game and a wider world whose geography gives settlements reasons to specialize, build, expand, ally and conflict. Geological history comes first. DT002A, DT002B and DT003A are qualified; DT003B is ready.
 
 ## 1. Recover the actual starting frontier
 
@@ -87,7 +87,7 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Actual DT002B receipt:** [native/browser/live evidence](evidence/DT002B-distinct-tectonics.json) · [integrated geological region](https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?v=26e3ab2e1d3cf2071e505b309f0d34d37898bb20) · [native](https://github.com/bonoj/bonoj.github.io/actions/runs/53080930161) · [browser](https://github.com/bonoj/bonoj.github.io/actions/runs/53080930163). Same actual 504m region's analytic initial prior: compressive fold/upward ridge +45.854 m max, divergent trench −48.999 m min, horizontal transform displacement 21.053 m max with actual remap of inherited relief, flat terrain under pure shear exactly unchanged. Later cross-cutting transform of earlier ridge changes 3,769 nodes, then stationary observation changes none; actual feature causes retained. Fixed one-micrometre height lattice resolves native-browser transcendental roundoff without changing legacy DT002A canonical result. Six histories, exact native repeats; identical browser height SHA, full native 16,129 vertices, max GPU-buffer height error under 2µm, in-place Strand updates (up to 72 of 169 chunks, no ground rebuild), reclip actual water on shoreline changes, same renderer/camera/ground materials. No plants, actors or buildings fabricated before ecological/civic admission. Existing warm entry separately smoke-qualified at day87. New world input is a native regional geological comparator, not yet the full DT005 coupled living region. Shadows remain off. Distinct response is an explicit bounded regional approximation, not conservation of crust, mantle physics, or volumetric rock. Cache-keyed owner module qualifies after prior live rollout.
 
-### DT003A — Natural impact events and crater/basin history (next)
+### DT003A — Natural impact events and crater/basin history (complete)
 
 **Question:** Can a dated bounded natural impact create an actual crater/basin and material history in existing land, rather than a decorative crater stamp?
 
@@ -98,7 +98,9 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Gate:** genuine terrain cut/deposit and dated crater lineage, untouched outside support, exact declared budget, later event preservation. No named-world templates or compulsory lake.
 
-### DT003B — Sourced volcanism and optional cryovolcanism
+**Actual DT003A receipt:** [native/browser/live evidence](evidence/DT003A-natural-crater-history.json) · [integrated world crater](https://bonoj.github.io/jit/arbitraria-integration/geological-region.html?case=impact-large&v=2a6a054653a2f70380adb8844cdbcbda60ea9773) · [native](https://github.com/bonoj/bonoj.github.io/actions/runs/53081957579) · [browser](https://github.com/bonoj/bonoj.github.io/actions/runs/53081957557). One actual existing opt-in geological owner, new natural-history event from explicit fictional shape inputs, fixed micrometre lattice and interior-node basis. Same DT002B cross-cut terrain, two different bounded craters: 26m and 52m radius with 9m and 19m cut at centre. Exactly 398,081,324 / 3,362,608,816 signed height quanta removed and returned to rim/apron (6,369.301184 / 53,801.741056m³), zero net; actual signed triangle integral zero, no change outside collar. High rim increments +6.55317 / +14.002953m. Natural source ID, body/region, seed, epoch, previous tectonic observation, sparse actual transfers and material-unknown receipt persist atomically. Eleven invalid, stale, duplicate, unsupported external-material controls denied; authored flat surface control centre 15→6m. Large crater centre 9.5→−9.5m and actual native stored water ~6.9cm after four matched rain steps, not ocean or forced lake. Later uplift modifies that exact terrain and preserves original crater ledger, centre rises to 6.9m, distinct matched later-no-crater result. Native deterministic replay, legacy DT002A/DT002B requalified. Existing world renderer v20 uses identical terrain and Strand local projection: same 16,129 vertices, all hashes exact, <2µm float buffer error, 34 of 169 chunks changed switching between crater sizes, no ground rebuild. No geology-specific visual meshes or fabricated flora/buildings. Shadows off. No predictive impact dynamics, projectile/energy parameters, arriving material mass, density, compression or chemistry modeled. This is fictional, local, accounted geometry rather than physical collision simulation.
+
+### DT003B — Sourced volcanism and optional cryovolcanism (next)
 
 **Question:** Can thermal/material/volatile conditions permit or deny real depositional and landform changes?
 
@@ -181,4 +183,4 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Cold entry:** read [ROADMAP.md](ROADMAP.md), [FRONTIER.json](FRONTIER.json), this active plan, [DONORS.json](DONORS.json) and current [CHRONICLE.md](CHRONICLE.md) entry; inspect relevant code and exact prior evidence. Original private deep-time frontier/chronicle are evidence to reconcile, not a competing active frontier. Public continuation machinery remains the normal engineering workflow.
 
-**Ready:** DT003A is the next arrow-authorized increment. DT002B now has a native geological region input and actual world renderer; living woodland remains independently available. Proceed after human direction.
+**Ready:** DT003B is the next arrow-authorized increment. DT003A native crater history is qualified through the existing geological region input and renderer; living woodland remains independently available. Proceed after human direction.
