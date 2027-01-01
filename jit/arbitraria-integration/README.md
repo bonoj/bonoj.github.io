@@ -1,8 +1,10 @@
 # Arbitraria · integrated world development
 
-One persistent world engine, with the public execution branch as the active development workspace. Our inhabited woodland settlement and original cultivation program are mechanically delivered; the bounded causal geology handoff is now complete; wild ecology is the selected next program.
+One persistent world engine, with the public execution branch as the active development workspace. Our inhabited woodland settlement and original cultivation program are mechanically delivered; the bounded causal geology handoff is now complete; land ecology is qualified and parked; favorable civilization capability advancement is selected.
 
 ## Start here
+
+- **[Active civilization capability program](CIVILIZATION-CAPABILITIES.md) · [frontier](CIVILIZATION-CAPABILITY-FRONTIER.json) · [development profiles](CIVILIZATION-DEVELOPMENT-PROFILES.json)** — favorable finite prehistoric camp through towns, polities and fictional siege episodes; no long natural simulation replay required for engineering. [Natural emergence](CIVIC-EMERGENCE.md) parked at the [actual fitted rack](https://bonoj.github.io/jit/arbitraria-integration/living-civic-rack.html?pair=basin-north&experiment=carcass-funded-open&care=open&founding=open&place=open&material=open&fabric=open&rack=open&at=12721390&v=21d88e21359fe09c097c76fadb692d8c66acf457&focus=rack).
 
 - **[Master world roadmap](ROADMAP.md)** — all 67 systems, ownership, scale, five cooperating world-development layers, and priorities.
 - **[Wild ecology](BIOLOGY.md)** · [BIO frontier](BIOLOGY-FRONTIER.json) — BIO01A–D, BIO02A–C, BIO03A–B and BIO03C1 qualified: one canonical ecological atlas owner and real conservative regional seed coupling. **BIO03C2B actual controlled cross-owner arrival and matched sealed denial qualified; natural migration still unproven. BIO04A paid native civic subsistence qualified; BIO04B actual paid carcass subsistence qualified; [BIO04B2 abstract civic prey encounter](SUBSISTENCE.md) selected.**

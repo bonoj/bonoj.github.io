@@ -1,0 +1,221 @@
+# CIVDEV — Civilization capability development, prehistoric camp to fortified polity
+
+**Selected by the human, 2027-01-01 Eastern.** The recent native history earned an actual fitted portable rack after 176 simulated days. We learned that the causal pipeline is possible; spending every engineering turn waiting for that history to manufacture another prerequisite is the wrong development harness. The human specifically wants favorable conditions first so that we can build the complete repertoire, and later watch it emerge.
+
+[Master roadmap](ROADMAP.md) · [Active capability frontier](CIVILIZATION-CAPABILITY-FRONTIER.json) · [Finite scenario profiles](CIVILIZATION-DEVELOPMENT-PROFILES.json) · [Native emergence preserved](CIVIC-EMERGENCE.md) · [Warm world donors](PROGRAM.md).
+
+## Two cooperating tracks, one engine
+
+**CIVDEV (active): capability engineering.** Begin at explicitly supplied, favorable finite initial conditions appropriate to each capability, in the already integrated world. Use declared preconditions and direct named needs, not centuries of uninteresting waiting or speculative events. We can start a mobile camp with food and materials, a village with seed and completed prior equipment, an industrial town with fuel and crews, and a fictional polity with an actual stated dispute. Each is an independent, versioned scenario in the same engine. The scenario is a control, not natural ancestry. A later capability may be tested immediately without waiting for earlier capability to emerge.
+
+**CIVEM (parked now): natural historical emergence.** The existing exact natural history through the paid fitted rack remains immutable. Resume its uncompleted operational storage question via the generalized depot contract after the capability family is available. Later start multiple actual worlds with realistic constraints and different ecologies, allow groups to remain mobile or become permanent, specialize, trade, form alliances, stagnate, regress or conflict. Do not force an age ladder or a successful town. The simulation's history is the discovery experiment, not the engineering dependency.
+
+### Favorable is not fake or infinite
+
+- The developer profile explicitly admits finite group identity, seed/food, material lots, usable tools, energy/fuel, skills/available work and accessible actual local terrain. Choose a feasible geographic starting location rather than waiting for an endogenous shortage or funded founding. Keep initial supply typed and source-declared; if externally supplied at T0, the record says opening scenario stock, not ecology harvest or natural ancestry. Exact totals/capacities must close against one native authoritative owner. No hidden stock mint or free construction after entry.
+- Beginner supply covers actual compiled bills and operating reserves with a declared finite contingency; test removal of one indispensable input or closure of a workface. No deliberate resource austerity in the favorable baseline. Unknown actual bearing does not magically become known; where a fixture supplies qualified modeled ground conditions, label them. Native wetness, terrain, work, access and finite stocks still matter after entry.
+- One causal clock, real start/end events, real geometry/ration/production state. “Without waiting for simulation ticks” means do not demand a long prerequisite history and do not sit watching repeated daily ticks in development. Batch advance to the next useful event offscreen, save exact materialized checkpoints, and launch at the relevant actual event or pre-work state. The actual paid construction/motion still has causal durations; no instant post-start fake output. Expose scenario selection, event seek and continuous play in one existing integrated world, not a collection of disposable witness websites.
+- The previous warm A007 world already has buildings, depots, economic roles, roads, agriculture, materials and machines. Prefer adoption over a new registry. The native rack proves that exact ecological stock/individual motion can pay actual fitted construction; it does not require us to redevelop all features one by one. Generalize existing mechanisms, bridge ownership once, then exercise a family of consumers in coherent vertical increments.
+- Use public execution branch and targeted native/browser/live verification; public scoped runtime only, no private compute/writes or canonical adoption. Preserve prior state and old public witnesses. Keep the world first; no shadow or material-polish detours, no broad regression on each build. Each arrow should deliver a meaningful usable increment, with a clear next step and actual observation link.
+
+## Historical repertoire, not fixed ages
+
+Camp → recurrent habitation → village → town → polities is a development ordering, not a rule of history. Temporary shelters, campfires, caches, protective stakes/fences (fictional visual barrier), seasonal migration and hunting can coexist beside durable agriculture and cities. Early camp site choice is bounded, inexpensive and reversible: haphazard use of available space is valid. Let ordinary requirements of sleep, warmth, food, safety, mobility and cooperation drive temporary work; permanent large investment is only one possible later response. Groups do not universally progress toward castles.
+
+## Donor boundaries
+
+### geographic/ecological physical owner
+- `PRESENT-GEOGRAPHY.json`
+- `present-canonical-civic-rack-owner-v1.mjs`
+- `capsule/environment/canonical-atlas-ecology-rack-v1.mjs`
+- `capsule/environment/community-custody-rack-v1.mjs`
+- `capsule/civilization/canonical-route-field-v1.mjs`
+
+Actual registered geography plus explicit scenario admission; no second ecology or world owner.
+
+### depot, economy, capacity and logistics
+- `capsule/civilization/depot-ledger.mjs`
+- `capsule/civilization/regional-economy.mjs`
+- `capsule/civilization/regional-network.mjs`
+- `capsule/metabolism/custody.mjs`
+- `capsule/metabolism/regional-custody.mjs`
+- `capsule/metabolism/cargo-construction.mjs`
+
+Reuse A003 capacity/reservation/transfer semantics and MET typed custody. Depot ledger currently owns aggregate site stock: choose one authority in the integrated scenario. Do not credit both aggregate and native typed lot balance. Storage rack/cache/warehouse are consumers of a generalized capacity interface, not new depots authored separately.
+
+### real civic labor, movement and needs
+- `daily-civic-v5.mjs`
+- `capsule/civilization/regional-labor.mjs`
+- `capsule/civilization/functional-roles.mjs`
+- `capsule/civilization/native-civic-material-member-v1.mjs`
+- `capsule/civilization/native-paid-regional-material-founding-v1.mjs`
+
+One population and one clock; explicit initial stable people with work capacity. Adapt rather than preserving the two-founder ceiling or copying warm population.
+
+### construction, contact and morphogenesis
+- `construction-intent-v6.mjs`
+- `generic-project-v6.mjs`
+- `kernel/earthwork-v6.mjs`
+- `capsule/architecture/component-grammar.mjs`
+- `capsule/architecture/construction-lifecycle.mjs`
+- `capsule/architecture/occupation.mjs`
+- `capsule/construction/components.mjs`
+- `capsule/construction/terrain-fitted-support-v1.mjs`
+
+IV/LND paid general roles and reusable native component geometry. Temporary shelter and camp equipment are first-class consumable fabric, not permanent building footprints. Unknown structural bearing remains unknown; declared fixture conditions separate from natural history.
+
+### agriculture, flora, game, animals
+- `CULTIVATION.md`
+- `BIOLOGY.md`
+- `HERDING.md`
+- `soil-work-v1.mjs`
+- `physical-tilth-v2.mjs`
+- `capsule/civilization/cultivation.mjs`
+- `capsule/civilization/regional-farmland.mjs`
+- `capsule/environment/wildlife-managed-care-v1.mjs`
+- `capsule/civilization/native-management-registry-v1.mjs`
+
+Reuse qualified soil, lifecycle, wildlife and management; optional aquatic biology waits HYD03+.
+
+### manual and mechanical metabolism
+- `capsule/metabolism/mill.mjs`
+- `capsule/metabolism/construction.mjs`
+- `../arbitraria-machinery/portable/v1/index.mjs`
+- `../arbitraria-machinery/portable/v1/arbitraria-machinery/process.mjs`
+- `../arbitraria-machinery/portable/v1/arbitraria-machinery/power.mjs`
+
+MET/MCH owner accepts actual finite inputs, work/energy and delivers typed outputs. Mechanical motion derived from physical state.
+
+### continuous visual entry
+- `time-kernel-v4.mjs`
+- `TEMPORAL-ARCHITECTURE.md`
+- `WORLD-FIRST-HUD.md`
+- `temporal-host-v59-civic-rack.mjs`
+- `../arbitraria-visual/portable/v2/index.mjs`
+- `../arbitraria-visual/portable/v2/visual-emitters.mjs`
+
+One integrated scene, same terrain and actor projection; fire, shelter and storage use actual state, render no pre-commissioned ghost.
+
+## Autonomous advancement program
+
+### CIVDEV01 — Favorable integrated encampment and capability entry
+
+**Event-ready input:** Existing native geographic region and actual local access; 8–16 (initial target 12) stable adult actor identities, explicitly supplied finite food/tool/portable-material lots, dry workable site, mild initial weather, actual reachable water/wood/forage; no pre-existing town.
+
+**Reuse:** Native ecology/custody/actor navigation and clock; ACT02–06, Stratum/IV geometry, MCH tool/port interface, existing fire/weather visuals; donor depot/typed custody, not duplicate stock.
+
+**Advance:** One integrated world entry and explicit scenario manifest with exact source and opening balances. Admit an initial group directly at T0 (declared scenario condition, not emergent birth). Actual campsite: finite portable stores and packs, bedding, lean-to/tent or other minimal shelter, hearth with finite fuel, simple reusable protective enclosure as abstract game geometry, actors cooking/gathering/resting/building. Use typed finite construction stages and one ground/use authority; modest temporary ground footprint, not optimal permanent-site search. At least two overlapping activities, actual movement and day/night.
+
+**Exit evidence:** Playable camp shortly after start; one button/URL to open pre-work and actual completed state. Paid structure/fuel/source custody, sleep/food demand and finite reserves; no prehistory wait or new isolated scene. Negative missing materials or wet camp removes/blocks relevant action without invalidating whole fixture.
+
+### CIVDEV02 — Portable life, mobility and recurring camps
+
+**Event-ready input:** Declared seasonal route and favorable food/game patches, group already capable of portable camp and food preparation; same actual world.
+
+**Reuse:** BIO local routes, cohort food/wildlife encounters, regional migration, native portable rack and depot, household/occupation grammar.
+
+**Advance:** Portable equipment, carried stock and camp dismantle/reuse, multiple stops, campfire cooking and rest, shelter capacity/repair, caches and group movement. Mobility and recurrent site use are ordinary alternatives to permanence.
+
+**Exit evidence:** Actual camp moves with finite transport, recoverable components and retained caches; no teleport/deleted inventory. Compare stay, leave, return, failed access; evidence from actual state changes and game world.
+
+### CIVDEV03 — Food surplus, cultivation, husbandry and early habitation
+
+**Event-ready input:** Stage-specific explicitly stocked seed/tools/animals and adequate terrain, foraging and finite initial rations. Prior camp outputs not required; starting stock and abilities declared.
+
+**Reuse:** AGR01–06 actual crop stages/seed propagation/soil work, BIO04C1 management and legal paid animal relation, regional-farmland/cultivation, depot-ledger.
+
+**Advance:** Native cultivation and crop processing, seasonal shelters/becoming semi-permanent huts, finite seed/food stock, managed livestock where already supported, actual actors sharing resources. Directly adopt depot capacity and reservation logic; adapt typed native lots and commissioned rack, caches and warehouses as consumers. No duplicate food ledger.
+
+**Exit evidence:** Show simultaneous gather/cultivate/repair, true capacity deposit/withdrawal, harvest/food use and finite seed; reusable crop/animal role family. Compare managed/open vs no access to key resource; no need to wait for an emergent population or naturally timed growing season to begin.
+
+### CIVDEV04 — Village morphology and general building lifecycle
+
+**Event-ready input:** Qualified favorable village land (actual dry access, explicit modeled support where appropriate), declared household/group needs, sufficient finite raw/finished stock for chosen bills and available workers.
+
+**Reuse:** IV001–06 generic construction, LND support and earthwork, fitted contact operator, A007 eleven family grammars and four roles, functional-roles and regional-labor.
+
+**Advance:** Build residences, communal shelter/storage, workshop, market and paths with shared pipeline; diverse local footprints, optional clustering and haphazard overlap avoidance, extension/reuse/abandonment/demolition. Named scenario demands can trigger work immediately; no optimizing every site into a perfect grid.
+
+**Exit evidence:** Several real paid, usable building families in one integrated world, occupied and used after actual commissioning; actual order rejected if finite stock/access removed. No new architectural stack per role.
+
+### CIVDEV05 — Craft, production, machines and division of labor
+
+**Event-ready input:** Opening available skilled labor, existing actual workshop and stock/energy sources, direct explicit jobs at T0 or a verified checkpoint.
+
+**Reuse:** MET001–005 stock/recipes/logistics, MCH01–08 finite power/ports/gears/transmission/processing/wear, ACT working bodies, IV recurrent roles.
+
+**Advance:** Hand tools, kilns/ovens, mills, sawmills and other ancient/medieval craft equipment as modeled abstract operations; material-specific recipe chains, power limits, actual workface labor, repairs and reusable output; no recoding old gears as new mesh. Seasonal interruption remains real.
+
+**Exit evidence:** At least two interdependent existing machinery recipes operate concurrently with ordinary residential/cultivation activity; remove source/power/labor and causal stoppage propagates; outputs paid from inputs. No pre-scripted looping display.
+
+### CIVDEV06 — Trade, transport networks and multiple settlements
+
+**Event-ready input:** Two or more explicit settlements with finite distinct resource baskets and useful needs, connected qualified road/route candidates and portable units.
+
+**Reuse:** A003 depot ledger, regional-network/economy/migration/resources, canonical route field, MET cargo and reservations, IV general roads/access.
+
+**Advance:** Actual carrier loads, cargo transfers, market exchanges, storage reservation, transport body/world routes, supply interruptions and alternative paths; settlements have different specialization and demand. Maintain finite balances and visible arrival. Extend existing geographical atlas rather than authored neighboring map.
+
+**Exit evidence:** At least one visible two-way exchange with finite custody and transport time, one failed/disrupted route, capacity/stock constraints and alternate feasible supplies.
+
+### CIVDEV07 — Social organization, household and public works
+
+**Event-ready input:** Explicit plural groups, actual person identities, varied role needs and starting relations in a favorable town network.
+
+**Reuse:** Mythogenesis relation/institution/epistemic interfaces where already public and available, native actor/group identity, existing civic need and allocation machinery.
+
+**Advance:** Households, kinship or chosen association, commons, leadership/cooperation, shared stores and public work, knowledge & skill availability, institutional obligations, disagreements and maintenance. Decisions may be provided as named controls during development; later emerge under Mythogenesis.
+
+**Exit evidence:** Actual group membership/authorized allocation and collective action change physical outcomes; membership loss, shortage, refusal and alternative plans remain valid. No second population sim.
+
+### CIVDEV08 — Larger towns, masonry and major communal structures
+
+**Event-ready input:** Declared favorable quarry/resource custody and sufficient finite skilled crafts, transport and labor, modeled ground/support prerequisites.
+
+**Reuse:** A007/IV reusable family morphology, generic fitted support, LND geological authority, MET finite stone/wood and cargo, machine/water interfaces where qualified.
+
+**Advance:** Dense varied town fabric; multi-stage civic buildings, bridges, storage complexes, simple walls/gates and fortified settlements as fictional game architecture. Extend typed component grammar rather than individual authored buildings; actual construction can expand/adapt to terrain and supplied material.
+
+**Exit evidence:** Real multiple active builds over a larger connected world and material supply chains; structural/support unknowns remain explicit, use declared fixture control for capability tests. Real occupied structures and playable traversal; no claims of physical engineering certification.
+
+### CIVDEV09 — Polities, diplomacy, defensive architecture and fictional siege episodes
+
+**Event-ready input:** Two explicitly seeded polity/settlement scenarios, bounded resource and population accounts, real declared conflict/negotiation premise. No need to wait centuries for hostility.
+
+**Reuse:** Mythogenesis relations/institutional control/readable history, civic depot/production/transport/public works, actual architecture and population, abstract campaign/game systems.
+
+**Advance:** Strategic game-level relations, diplomacy, alliances, trade, disputes, defensive settlements/castles, abstract fictional siege state based on finite supplies, morale, repair and occupancy. Encode consequences for people, structures, goods, migration, diplomacy and recovery. No realistic weapon design, targeting details or tactical instructions.
+
+**Exit evidence:** Different legitimate outcomes (agreement/withdrawal, endurance/depletion, surrender or abstract conflict resolution) from actual resource/institution state. Show constructed city/castle and consequences in integrated world without simulating real-world weapon operation.
+
+### CIVDEV10 — Whole program assembly, fast development entry and independent replay
+
+**Event-ready input:** All prior capability gates or explicitly documented gaps, exact supported scenario versions.
+
+**Reuse:** Existing scenario and donor registry, one world clock and native checkpoint/readback.
+
+**Advance:** A single integrated world entry with capability scenario selector from mobile camp to developed/fortified polity, start/pre-work and actual event-ready checkpoints; shared engine/runtime, no pile of isolated websites. Scenario cards show supplied initial assets, declared intentions and exact native outcomes.
+
+**Exit evidence:** One control/variation per affected system, representative combined scenario and prior warm/natural entry intact. Each view boots at relevant tick without replaying unrelated history.
+
+### CIVEM01 — Natural emergence campaign (later, separate)
+
+**Event-ready input:** Preserved natural world at original exact rack frontier, alternative untouched regional ecological histories and capability owner released.
+
+**Reuse:** All admitted capabilities from CIVDEV, actual ecology/hydrology/geology, native Mythogenesis decision policies.
+
+**Advance:** Remove favorable supplies/explicit demands where desired and choose real initial habitats/people under declared natural genesis; watch actual camps, migration, cultivation, cities, alliances, decline and conflict emerge from needs, knowledge, access and finite resources. Record multiple histories and failed/partial paths; no scripted age progression.
+
+**Exit evidence:** Actual disparate histories with causal provenance, no hidden optimal fixture stock or forced successful outcomes. Capability availability not guarantee of history. Long horizon replay is valuable here, not a prerequisite to coding every mechanic.
+
+## First selected increment
+
+CIVDEV01: start a real integrated favorable camp, not a plan-only checkpoint. Recover actual donors in CIVILIZATION-CAPABILITIES.md and CIVILIZATION-DEVELOPMENT-PROFILES.json. Admit explicit initial finite group (target 12 stable actual people, opening food 5,040 native quanta in declared opening lots, finite tools, fuel and components derived from actual reusable bills) at a reachable dry actual geographic location, no need to wait for ecological succession or naturally funded founding. Use the existing native world/actor/clock and depot capacity + typed custody authority; do not start a second aggregate ledger or reimplement depot. Commission minimal finite hearth, portable shelter/lean-to or tent and camp storage through actual paid work, make ordinary gathering/cooking/rest and construction concurrent; no permanent settlement algorithm prerequisite. Use existing Stratum/IV component/ACT/visual code and explicit camp recipes only where missing. A named favorable scenario may specify available inputs and immediate survival demands, not predeclare its completed outcomes. Open the actual initial and first functioning camp state in the same integrated entry with direct checkpoint/event controls; no 145/180-day simulation preamble. Test accounting, actual arrival/paid fabric, one removed input or blocked workface, mobile visible activity and exact scoped public release. One substantial arrow, not a long series of tiny integration proof turns. If general group scheduling or opening-source admission is the gating work, build it plus real camp outcome where possible; report real blockers not invented success. Preserve parked natural CIV01D3A; operational depot adoption belongs to this capability program.
+
+## Parked actual history
+
+[First actual fitted rack](https://bonoj.github.io/jit/arbitraria-integration/living-civic-rack.html?pair=basin-north&experiment=carcass-funded-open&care=open&founding=open&place=open&material=open&fabric=open&rack=open&at=12721390&v=21d88e21359fe09c097c76fadb692d8c66acf457&focus=rack) at day176; final source and evidence retained in the civic history. The prior exact D3A question is preserved in both frontiers, not marked completed. Storage capacity and actual food transfer are still open in that history. We deliberately adopt the existing depot machinery in CIVDEV rather than construct an alternate system for this rack.
+
+## Acceptance discipline
+
+A favorable scenario can create a need by explicit specification or give the group finite opening stock. It cannot authorize a renderer to fabricate fulfillment. Each deployed feature must be a real state transition owned by the engine: actual material origin, workers, occupancy and finite capacity; real conditions and paid work; continuous legibility of state. Contrasting declared controls should be inexpensive. If a capability already passes in warm A007/IV/AGR/MCH, the next work is the smallest adapter making it usable in the whole world, not recreating its tests or waiting for identical history to happen. Use one exact capability registry and a small number of integrated event-ready saves; do not run a full multi-century replay continuously. The final emerging simulation becomes the richer experiment once we genuinely have many possible things for its inhabitants to do.

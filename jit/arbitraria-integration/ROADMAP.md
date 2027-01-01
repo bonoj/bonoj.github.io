@@ -10,7 +10,7 @@
 
 [Regional ecological handoff](ECOLOGICAL-HANDOFF.md) — [BIO05A census](REGIONAL-ECOLOGICAL-CENSUS-CONTRACT.md) and [BIO05B native site/resupply](SITE-RESUPPLY-CONTRACT.md) qualified.
 
-[Native civic emergence](CIVIC-EMERGENCE.md) · [Civic frontier](CIVIC-FRONTIER.json) — CIV01A selected, actual unmet need and place intent before paid survey/founding/fabric.
+**[CIVDEV civilization capabilities](CIVILIZATION-CAPABILITIES.md) · [capability frontier](CIVILIZATION-CAPABILITY-FRONTIER.json) · [development profiles](CIVILIZATION-DEVELOPMENT-PROFILES.json) — active.** Favorable finite initial scenarios from prehistoric camp through fortified polities. [Native civic emergence](CIVIC-EMERGENCE.md) · [Civic frontier](CIVIC-FRONTIER.json) — actual commissioned fitted rack, natural D3A parked; return later to independent historical emergence.
 
 [Observation checkpoints and reusable causal anchors](OBSERVATION-CHECKPOINT.md): use an exact accepted prefix for affected-scope tests rather than replaying deep history for each build.
 
@@ -18,12 +18,13 @@
 |---|---|
 | [Active frontier](FRONTIER.json) | Exact next authorized increment, source, status and latest receipt. One arrow advances one substantial increment. |
 | [Deep geological time](DEEP-TIME.md) | **DT001–DT005C qualified and parked**; immutable geological present admission and native regions. |
-| [Wild ecology](BIOLOGY.md) · [BIO cursor](BIOLOGY-FRONTIER.json) · [wild registry](WILD-ECOLOGY-REGISTRY.json) | **BIO01–05B land ecology qualified and parked**; BIO04C2 aquatic conditional. CIV01A selected in civic frontier. |
+| [Wild ecology](BIOLOGY.md) · [BIO cursor](BIOLOGY-FRONTIER.json) · [wild registry](WILD-ECOLOGY-REGISTRY.json) | **BIO01–05B land ecology qualified and parked**; BIO04C2 aquatic conditional. CIVDEV capability-first selected; natural civic emergence parked. |
 | [Hydrology and water presentation](HYDROLOGY.md) · [Hydrology lane frontier](HYDROLOGY-FRONTIER.json) | **HYD03 independently ready.** Actual water continuity, runoff, connected bodies, volume-constrained free surface, then local flows and visual hydrology. |
 | [Physical accounting](PHYSICAL-ACCOUNTING.md) · [PA lane frontier](PHYSICAL-ACCOUNTING-FRONTIER.json) | Finite material/phase/energy and conservative atmospheric exchange across micro, meso, macro, synoptic, global scales. PA01 ready independently. |
 | [Visual meteorology](METEOROLOGY.md) · [VM lane frontier](METEOROLOGY-FRONTIER.json) | Same atmospheric state made legible at all five scales; world-anchored fog, clouds, rain, snow, material response and integrated optical depth. VM01 ready independently. |
 | [Multiscale geological terrain](TERRAIN-SCALES.md) | Detailed macro/meso/micro execution plan, sharp features, conservative refinement, signed-field patches, seams, LOD and DT004 qualification gates. |
-| [Integrated settlement / civilization](PROGRAM.md) | IV001–06, real need→site→paid construction→occupation→production. Retained after agriculture, not abandoned. |
+| [Civilization capability advancement](CIVILIZATION-CAPABILITIES.md) · [profiles](CIVILIZATION-DEVELOPMENT-PROFILES.json) | Active: favorable finite scenarios, existing machinery adoption and new survival-to-polity capabilities. |
+| [Integrated settlement / civilization](PROGRAM.md) | IV001–06, real need→site→paid construction→occupation→production. Qualified donor machinery for CIVDEV, not restarted. |
 | [Cultivation](CULTIVATION.md) | AGR01–06 mechanically delivered; long-horizon evidence and known limitations. |
 | [Temporal architecture](TEMPORAL-ARCHITECTURE.md) · [legibility](LEGIBILITY.md) | One causal local clock; actual worker/route/job/plant/geometry projection. |
 | [Visual revisit](VISUAL-REVISIT.md) | Deferred RV01–05: HDR/tone mapping, color grading, higher-poly PBR, volumetrics, Crucible shallow-water optics. |
