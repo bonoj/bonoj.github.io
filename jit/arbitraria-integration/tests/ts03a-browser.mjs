@@ -12,7 +12,7 @@ if(!live)await page.route('https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.8.3/bui
 const sha=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 try{
  assert.equal((await page.goto(url,{waitUntil:'domcontentloaded',timeout:90000})).status(),200);
- await page.waitForFunction(()=>document.body.dataset.geologicalProjection,{},{timeout:120000});
+ await Promise.race([page.waitForFunction(()=>document.body.dataset.geologicalProjection,{},{timeout:90000}),new Promise((_,reject)=>{if(errors.length)reject(new Error(errors.join('; ')));else page.once('pageerror',reject);})]);
  const results=[];let previous=null;
  for(const mode of ['volcano-repeat','impact-large','impact-small','convergence','prior','volcano-repeat']){
   const r=await page.evaluate(async mode=>window.geologicalProjection(mode),mode);
