@@ -1,0 +1,54 @@
+name: Arbitraria checkpoint cache
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/native-checkpoint-cache-request.json]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [carcass-funded-open, carcass-funded-sealed, carcass-shared-open]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/generate-native-checkpoints-v1.mjs ${{ matrix.experiment }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cache-${{ matrix.experiment }}
+          path: jit/arbitraria-integration/native-checkpoints-v1/
+          compression-level: 0
+  relay:
+    needs: capture
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cache-*
+          merge-multiple: true
+          path: jit/arbitraria-integration/native-checkpoints-v1/
+      - run: |
+          python - <<'PY'
+          import json, pathlib, hashlib
+          base=pathlib.Path('jit/arbitraria-integration')
+          rows=[json.loads(p.read_text()) for p in sorted((base/'native-checkpoints-v1').glob('*.index.json'))]
+          assert len(rows)==3
+          for row in rows:
+            b=(base/row['path']).read_bytes()
+            assert hashlib.sha256(b).hexdigest()==row['sha256'] and len(b)==row['bytes']
+          (base/'native-checkpoint-index-v1.json').write_text(json.dumps({'schema':1,'source':'${{ github.sha }}','rows':rows},indent=2)+'\n')
+          PY
+          git add jit/arbitraria-integration/native-checkpoints-v1/*.json.gz jit/arbitraria-integration/native-checkpoint-index-v1.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Persist exact deterministic observation checkpoint cache'
+          git push origin HEAD:refs/heads/execution/arbitraria-integration
