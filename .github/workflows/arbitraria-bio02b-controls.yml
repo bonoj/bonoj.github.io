@@ -1,0 +1,19 @@
+name: Arbitraria BIO02B targeted wet carcass controls
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: ['jit/arbitraria-integration/bio02b-controls-request.json']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: node --max-old-space-size=6144 jit/arbitraria-integration/tests/bio02b-carcass-controls.mjs
