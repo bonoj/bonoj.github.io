@@ -12,7 +12,7 @@ import {createShadowTopology} from '../arbitraria-visual/visual-shadow-topology.
 import {createPlantSpatialPartition} from '../arbitraria-visual/visual-spatial.mjs?v=visual-l04';
 import {WORLD_PROFILE,presentationMatches,presentationChanges} from '../arbitraria-visual/visual-profile.mjs?v=visual-v07';
 import {createInkStyle} from '../arbitraria-visual/visual-ink.mjs?v=visual-v08';
-import {installTerrainFinish,terrainGeometryReceipt} from '../arbitraria-visual/visual-terrain.mjs?v=visual-l01d';
+import {installTerrainFinish,terrainGeometryReceipt} from './visual-terrain-world-v1.mjs';
 import {createSolarVolume} from './solar-volume-viewport-v1.mjs';
 import {createViewportSunRefinement} from './viewport-sun-choice-v1.mjs';
 import {createAmbientContact} from '../arbitraria-visual/visual-ambient.mjs?v=act06';
@@ -441,7 +441,7 @@ export function crossScaleView(view='atlas'){
  if(view==='region'){setView({target:[0,10,0],distance:690,angle:-.72,tilt:1.12},{name:'native central region',duration:0});return cameraPose();}
  if(view==='ridge'){setView({target:[264,elevation(264,0),0],distance:75,angle:-.7,tilt:.55},{name:'cross-boundary ridge',duration:0});return cameraPose();}
  if(view==='north'){setView({target:[-90,elevation(-90,504),504],distance:95,angle:.7,tilt:.7},{name:'north rift',duration:0});return cameraPose();}
- if(view==='atlas'){setView({target:[252,10,252],distance:1530,angle:-.72,tilt:1.24},{name:'connected atlas',duration:0});return cameraPose();}
+ if(view==='atlas'){setView({target:[252,10,252],distance:1700,angle:0,tilt:1.40},{name:'connected atlas',duration:0});return cameraPose();}
  const {x,z,distance:dist,angle:a,tilt:t}=view;if(![x,z,dist,a,t].every(Number.isFinite)||x<-252||x>756||z<-252||z>756||dist<7||dist>1740||t<.1||t>1.45)throw Error('invalid atlas camera view');setView({target:[x,elevation(x,z)+1,z],distance:dist,angle:a,tilt:t},{name:'atlas survey',duration:0});return cameraPose();
 }
 export function crossScaleLOD(mode='auto'){if(!['auto','fine'].includes(mode))throw Error('LOD mode');crossLODMode=mode;dirty=true;return mode;}
@@ -451,6 +451,6 @@ export async function crossScaleProbe(){
  for(const [key,t] of atlasTiles){const p=t.projection.lodProof(),r=t.update.report;const witnesses=[];for(let z=-240;z<=240;z+=16)for(let x=-240;x<=240;x+=16)witnesses.push(Math.round(t.update.elevation(x+.125,z+.125)*1e6));let actualTriangles=0,waterTriangles=0;for(const o of t.projection.root.children){if(o.name.startsWith('meso-ground:'))actualTriangles+=o.geometry.index.count/3;else if(o.name.startsWith('meso-water:')&&o.visible)waterTriangles+=o.geometry.attributes.position.count/3;}
   tiles.push({key,region:t.packet.region,origin:t.packet.atlasWindow.origin,source:t.packet.projectionSource,ownedStock:t.packet.materialView.summary.ownedKnownVolumeM3,report:p.report,witnessSHA:await digest(witnesses),blocksSHA:await digest(p.blocks),geometryIds:p.nativeGeometryIds,microIds:p.microGeometryIds,actualTriangles,waterTriangles,rootPosition:t.projection.root.position.toArray(),maxFloatErrorM:r.maxVertexErrorM});
  }
- const seams=[];for(const [a,b,axis] of [['centre','east','x'],['centre','north','z'],['north','northeast','x'],['east','northeast','z']]){const A=atlasTiles.get(a).projection.boundaryEdges(axis,1),B=atlasTiles.get(b).projection.boundaryEdges(axis,-1),matches=A.length===B.length&&A.every((v,i)=>v===B[i]);seams.push({a,b,axis,edges:A.length,other:B.length,matches,sha:await digest(A)});}
- return {mode:deepInput.mode,atlasSHA:deepInput.projectionSource.atlasCanonicalSHA,anchorSHA:deepInput.projectionSource.anchorCanonicalSHA,tiles,seams,draw:crossDraw,solid:solidProjectionProbe(),waterAuthority:deepInput.waterAuthority,qualification:'actual one-frame four-tile geometry; native queries independent of LOD and camera'};
+ const corners=[[-252,-252],[-252,756],[756,-252],[756,756]].map(([x,z])=>{const p=new THREE.Vector3(x,elevation(x,z),z).project(cam);return {x,z,ndc:p.toArray(),visible:Math.abs(p.x)<.985&&Math.abs(p.y)<.985&&Math.abs(p.z)<=1};});const seams=[];for(const [a,b,axis] of [['centre','east','x'],['centre','north','z'],['north','northeast','x'],['east','northeast','z']]){const A=atlasTiles.get(a).projection.boundaryEdges(axis,1),B=atlasTiles.get(b).projection.boundaryEdges(axis,-1),matches=A.length===B.length&&A.every((v,i)=>v===B[i]);seams.push({a,b,axis,edges:A.length,other:B.length,matches,sha:await digest(A),...atlasTiles.get(a).projection.compareBoundaryAttributes(axis,1,atlasTiles.get(b).projection,-1)});}
+ return {mode:deepInput.mode,atlasSHA:deepInput.projectionSource.atlasCanonicalSHA,anchorSHA:deepInput.projectionSource.anchorCanonicalSHA,tiles,seams,corners,draw:crossDraw,solid:solidProjectionProbe(),waterAuthority:deepInput.waterAuthority,qualification:'actual one-frame four-tile geometry; native queries independent of LOD and camera'};
 }
