@@ -249,3 +249,5 @@ HYD01 complete as diagnostic-only (see [actual evidence](evidence/HYD01-water-gr
 
 
 HYD02 complete diagnostic: [evidence](evidence/HYD02-runoff-and-settling.json). Original fixed actual hydraulic operator remains instrument; both long retention and unresolved moving heads documented, no candidate adoption or new deployment. Human aligned HYD01→HYD02→reassess. DT004B resumes now: matched actual native material/strata/erosion comparisons can proceed with original physical source under proxy limits; avoid visual water promotion and shared hydrology rewrites. HYD03 body capacity/spill and HYD04 reconstruction remain independently planned.
+
+**DT005B boot repair:** [receipt](evidence/DT005B-boot-repair.json); [active geographic viewer](https://bonoj.github.io/jit/arbitraria-integration/geographic-affordances.html?origin=historical&v=8d8f4234021f556facbae3b22aeea4d2cdb2641c). Immutable qualified source packets avoid rerunning deep time at present-world startup; physics and all prior native checkpoints unchanged. DT005C remains selected.
