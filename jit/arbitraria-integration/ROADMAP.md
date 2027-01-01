@@ -157,7 +157,7 @@ These programs cross all prior layers; do not wait until the whole world is "fin
 
 ## Current selection and future pivots
 
-**Selected next:** [DT002A](DEEP-TIME.md) — reconcile the existing authored/generated and plate deformation proof with the current integrated public world; establish a source-qualified multi-epoch geological state with explicit plate provenance and distinct kinematic deformation. Continue DT002–05 as detailed in that plan, not a wholesale restart of the old track. First goal is richer causal geography in regions that the world engine can inhabit, not calibrated planetary physics.
+**Selected next:** [DT002B](DEEP-TIME.md) — [DT002A](evidence/DT002A-geological-provenance.json) qualified dated plate provenance, exact replays and stationary controls without changing legacy geometry; now distinguish convergence, divergence and transform as actual geographic operators. Continue DT002–05 as detailed in that plan, not a wholesale restart of the old track. First goal is richer causal geography in regions that the world engine can inhabit, not calibrated planetary physics.
 
 Retained: IV006 generalization / recurrent metabolism and MET006 specialization, completed agriculture and physical soil work, original A007/K010/woodland witnesses, wild ecology roadmap, Mythogenesis integration, visual revisit and private adoption decision. When geological handoff proves useful, reassess next best frontier with the human. No automatic project explosion, no new unrelated shadow program.
 

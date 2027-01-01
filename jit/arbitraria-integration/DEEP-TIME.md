@@ -1,6 +1,6 @@
 # Deep geological time — autonomous advancement program
 
-**Selected:** 2026-12-31 Eastern, following mechanical completion of AGR01–06. This is the detailed active plan referenced by [ROADMAP.md](ROADMAP.md) and [FRONTIER.json](FRONTIER.json). The human asked for mountains, craters, forests with game and a wider world whose geography gives settlements reasons to specialize, build, expand, ally and conflict. Geological history comes first. DT002A is ready, not executed.
+**Selected:** 2026-12-31 Eastern, following mechanical completion of AGR01–06. This is the detailed active plan referenced by [ROADMAP.md](ROADMAP.md) and [FRONTIER.json](FRONTIER.json). The human asked for mountains, craters, forests with game and a wider world whose geography gives settlements reasons to specialize, build, expand, ally and conflict. Geological history comes first. DT002A is qualified natively; DT002B is ready.
 
 ## 1. Recover the actual starting frontier
 
@@ -59,7 +59,7 @@ Separate body/macroscopic, regional/mesoscopic and local/situated coordinates. M
 
 Each item is one substantial scientific increment or can be divided/combined if evidence warrants. Not all stages simultaneously. Select from actual frontier, recover source, implement and qualify actual behavior, test controls and publish integrated world changes only where visible. If a hypothesis fails, persist negative result and a concrete revised next step rather than manufacture success. No arrow babysitting inside an increment.
 
-### DT002A — Reconcile, qualify and extend geological provenance (next)
+### DT002A — Reconcile, qualify and extend geological provenance (native complete)
 
 **Question:** Can existing dated plate deformation acquire durable causal provenance, shared authored/generated state and replay of actual successive events without unrelated field changes?
 
@@ -71,7 +71,9 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Gate:** stable IDs, actual plate provenance in geological feature history, deterministic successive-event replay, stationary no inappropriate terrain displacement, unrelated fields preserved and explicit bound/approximation. Only then proceed to distinct kinematic deformation.
 
-### DT002B — Distinguish plate interactions; mountains, rifts and shear
+**Actual DT002A receipt (2027-01-01T03:08:00.095Z):** [evidence](evidence/DT002A-geological-provenance.json) · [native run](https://github.com/bonoj/bonoj.github.io/actions/runs/53079998183) · source `be85db74282c6f79fde42db1083e8b227e5ebb5f`. Added optional versioned stable body/region genesis facts and native owner plate-boundary admission, chronological feature and region linkage, actual velocity/normal/tangent, durations, bounded displacement, explicit previous-feature lineage and stationary observation. Matched existing analytic 127², 4 m regional prior: two 10,000-year convergence intervals changed 1,892 nodes each, peak incremental displacement 17.7273 m and 26.5910 m; stationary interval changed zero, full stationary control identical to source. Independent replay exact; old fold heights exact and default legacy canonical genesis/fault exact against pinned public owner. Ten admission negative controls rejected atomically plus three invalid genesis controls. Hydrology consumes resulting actual heights, residual 1.18e-10 m³. Divergence/transform distinct provenance but identical fault height hash, intentionally pending DT002B. No new art, browser build, private write or canonical adoption. This is provenance qualification of already-existing operators; actual world integration remains DT005 with visible new geography through existing regional seam.
+
+### DT002B — Distinguish plate interactions; mountains, rifts and shear (next)
 
 **Question:** Can one evolving geological owner distinguish convergence, divergence and transform rather than classify them but use the same visual fault operation?
 
@@ -177,4 +179,4 @@ Each item is one substantial scientific increment or can be divided/combined if 
 
 **Cold entry:** read [ROADMAP.md](ROADMAP.md), [FRONTIER.json](FRONTIER.json), this active plan, [DONORS.json](DONORS.json) and current [CHRONICLE.md](CHRONICLE.md) entry; inspect relevant code and exact prior evidence. Original private deep-time frontier/chronicle are evidence to reconcile, not a competing active frontier. Public continuation machinery remains the normal engineering workflow.
 
-**Ready:** DT002A is the next arrow-authorized increment. Nothing in this plan claims new geological runtime execution or starts a deployment; proceed after human direction.
+**Ready:** DT002B is the next arrow-authorized increment. DT002A is natively qualified; live woodland remains unchanged. Proceed after human direction.

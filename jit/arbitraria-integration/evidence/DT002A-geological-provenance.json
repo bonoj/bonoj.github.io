@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "id": "DT002A-geological-provenance-reconciliation",
+  "status": "complete-native",
+  "at": "2027-01-01T03:08:00.095Z",
+  "source": "be85db74282c6f79fde42db1083e8b227e5ebb5f",
+  "nativeRun": 53079998183,
+  "evidence": "evidence/DT002A-geological-provenance.json",
+  "proof": {
+    "schema": 1,
+    "sourcePriorSHA": "db5c2109af960fafc3cdee3e86a8e43061aa0e4f1b4cbf42e04a35290439bebb",
+    "region": "world:basin",
+    "body": "body:one",
+    "size": 127,
+    "spacing": 4,
+    "changes": [
+      {
+        "tick": 10000,
+        "classification": "convergence",
+        "changed": 1892,
+        "maxDeltaM": 17.7273052494369,
+        "amplitudeM": 20,
+        "previousFeature": null
+      },
+      {
+        "tick": 20000,
+        "classification": "convergence",
+        "changed": 1892,
+        "maxDeltaM": 26.590957874155343,
+        "amplitudeM": 30,
+        "previousFeature": "plate:contact:one:10000"
+      },
+      {
+        "tick": 30000,
+        "classification": "stationary",
+        "changed": 0,
+        "maxDeltaM": 0,
+        "amplitudeM": 0,
+        "previousFeature": "plate:contact:one:20000"
+      }
+    ],
+    "replaySHA": "9244d4a9c28ea0721ba2e086a419acea4aa15a37a55e93d4c6d8ac12a44e3ad3",
+    "stationarySHA": "a83d27bb63bb85b80d933454b8967ef6feb9e86645fd179c7d2d5d5077ec2175",
+    "stationaryHeightsSHA": "db5c2109af960fafc3cdee3e86a8e43061aa0e4f1b4cbf42e04a35290439bebb",
+    "legacyExact": true,
+    "legacyDefaultExact": true,
+    "authoredAncestry": "unknown",
+    "negativeControls": [
+      "duplicate",
+      "stale",
+      "nonmonotonic",
+      "duration overlap",
+      "wrong body",
+      "wrong region",
+      "invalid orientation",
+      "bounds",
+      "identity drift",
+      "raw observation"
+    ],
+    "modes": {
+      "divergence": {
+        "heightSHA": "99c7904c750328affe18721914911fab52342a723a56878939f7fe9ab45163e4",
+        "classification": "divergence",
+        "operator": "fault"
+      },
+      "transform": {
+        "heightSHA": "99c7904c750328affe18721914911fab52342a723a56878939f7fe9ab45163e4",
+        "classification": "transform",
+        "operator": "fault"
+      }
+    },
+    "hydrologyResidual": 1.1823431123048067e-10,
+    "featureCount": 3
+  },
+  "publication": null,
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/settlement-soilwork.html?v=a10067142eb9e378a936e803d970353a23e122aa",
+  "knownIssue": "Historical terrain operator remains the exact legacy fold/fault proxy. Divergence and transform classify distinctly but still produce identical fault geometry; no new inhabited regional runtime or rendered geometry admitted yet.",
+  "sourceFiles": [
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c08e02f5a184dfad0735bde2d67faa1c6bd17b2"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c33dfcb6cbac68c736057429f9aa5be9c5c9b406"
+    },
+    {
+      "path": "jit/arbitraria-integration/tests/dt002a-native.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46237f714244729ae9bd5bf106bc0c2eceb1b40d"
+    },
+    {
+      "path": ".github/workflows/arbitraria-dt002a-native.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4e1e1bf5613b959665c83d03896e7459673339e"
+    },
+    {
+      "path": "jit/arbitraria-integration/dt002a-native-qualification.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "deb06ede7bd6f0d5385665d0ea3a8a10ac906432"
+    }
+  ],
+  "priorCanonical": {
+    "source": "fc9c9103339dffe062a4f581c5eaba1657131d2c",
+    "runs": [
+      {
+        "id": 52560678367,
+        "conclusion": "success",
+        "head": "fc9c9103339dffe062a4f581c5eaba1657131d2c",
+        "name": "Continuity verification"
+      },
+      {
+        "id": 52560678451,
+        "conclusion": "success",
+        "head": "fc9c9103339dffe062a4f581c5eaba1657131d2c",
+        "name": "Ecology verification"
+      },
+      {
+        "id": 52560678343,
+        "conclusion": "success",
+        "head": "fc9c9103339dffe062a4f581c5eaba1657131d2c",
+        "name": "Geological state verification"
+      },
+      {
+        "id": 52560678436,
+        "conclusion": "success",
+        "head": "fc9c9103339dffe062a4f581c5eaba1657131d2c",
+        "name": "Landscape verification"
+      },
+      {
+        "id": 52560678396,
+        "conclusion": "success",
+        "head": "fc9c9103339dffe062a4f581c5eaba1657131d2c",
+        "name": "Regional water verification"
+      }
+    ],
+    "observed": "genesis body metadata, original plate events and geometric mapping inspected; geological feature record omitted plate cause; private sources read only"
+  },
+  "publicDonors": {
+    "prior": "b92a9c39b31bcd643c6653def959ff5b4cbb542d",
+    "paths": [
+      "capsule/environment/geology-site.mjs",
+      "capsule/qualification/beyond/geological-history.mjs",
+      "capsule/environment/region-genesis-site.mjs",
+      "capsule/environment/landscape-site.mjs",
+      "capsule/environment/hydrology.mjs",
+      "capsule/substrate/world.mjs",
+      "../arbitraria-land/strand-local-surface.mjs"
+    ],
+    "visibility": "Public existing geological owner and unchanged fold/fault operators; new independent opt-in contract from the public roadmap, no private source relay."
+  },
+  "qualification": {
+    "job": 164367225596,
+    "conclusion": "success",
+    "log": "DT002A_PROOF",
+    "source": "be85db74282c6f79fde42db1083e8b227e5ebb5f",
+    "oldOwnerComparedAt": "b92a9c39b31bcd643c6653def959ff5b4cbb542d",
+    "legacyWorldUnchanged": "Default genesis and fault event canonical byte equality against pinned prior public owner; public master and prior warm release unchanged, not claiming a new whole-world browser run."
+  },
+  "limitations": [
+    "Fixed boundary geometry per identity, variable velocity across intervals",
+    "Regional initial prior is analytic, with supplied body fields explicitly labeled; no physical accretion or calibrated mantle model",
+    "Proxy geological heights; no material conservation claimed for folds/faults",
+    "No rendered deployment; no new warm state or new regional admission",
+    "Geological epoch years separate from local civic timeline; legacy site revisions do not establish elapsed geological time"
+  ]
+}
