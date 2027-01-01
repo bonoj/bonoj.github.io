@@ -1,0 +1,16 @@
+import {connectedAtlas} from './connected-atlas-v1.mjs';
+import {createSituatedSolidPatch} from './situated-solid-patch-v1.mjs';
+const digest=async a=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(typeof a==='string'?a:JSON.stringify(a)))),v=>v.toString(16).padStart(2,'0')).join('');
+let atlas=null,patch=null,common=null;const snapshots=new Map();
+async function init(){
+ const start=performance.now();atlas=connectedAtlas();patch=createSituatedSolidPatch(atlas);const p=patch.parent,frame=p.frame,descriptor=atlas.describe(),site=patch.site;
+ const materialView={schema:1,region:p.spec.region,epoch:p.epoch,classes:p.material.classes,legend:p.material.legend,summary:{owner:p.material.owner,ownedKnownVolumeM3:p.material.ownedKnownVolumeM3,atlasLedgerOwner:p.material.atlasLedgerOwner,atlasKnownVolumeM3:p.material.atlasKnownVolumeM3,qualification:p.material.qualification}};
+ common={region:p.spec.region,body:descriptor.body,epoch:p.epoch,frame,collarFrame:p.collarFrame,features:descriptor.features.filter(f=>p.windowFeatures.includes(f.id)).map(f=>({id:f.id,kind:f.kind})),sources:[],materialView,world:{frame,buildings:[],sites:[],history:[],infrastructure:[],population:0},atlasWindow:p.spec,atlasDescriptor:descriptor,waterAuthority:p.waterAuthority,solidSite:{...site,core:patch.core},projectionSource:{schema:1,owner:'native-situated-solid-worker',atlas:descriptor.id,revision:p.revision,atlasCanonicalSHA:await digest(atlas.atlasCanonical()),anchorCanonicalSHA:await digest(atlas.anchorCanonical),meshFingerprint:p.meshFingerprint,heightSHA:await digest(frame.heights),collarSHA:await digest(p.collarFrame.heights),materialSHA:await digest(p.material.classes),compileMs:performance.now()-start}};
+ snapshots.set('solid-parent',{...common,mode:'solid-parent',signedPatch:null});await capture('solid-collar');
+}
+async function capture(mode){const q=patch.packet(),chunkSHAs={};for(const c of q.chunks)chunkSHAs[c.id]=await digest(c.positions);const packet={...common,mode,signedPatch:q,projectionSource:{...common.projectionSource,patchSHA:await digest(q),fieldSHA:await digest(Array.from(patch.solid.field)),geometrySHA:await digest(q.chunks.map(c=>c.positions)),parentReplacementsSHA:await digest(q.parentReplacements),chunkSHAs},column:patch.column(patch.site.cx+.17,patch.site.cz-3.1)};snapshots.set(mode,packet);}
+self.onmessage=async e=>{const request=e.data?.request;try{const mode=e.data?.mode;if(!['solid-parent','solid-collar','solid-cliff','solid-undercut'].includes(mode))throw Error('unknown situated solid case');const start=performance.now();if(!atlas)await init();
+ if(!snapshots.has(mode)&&!snapshots.has('solid-cliff')){patch.advance('scarp-notch',{expectedRevision:0,expectedSource:patch.source});await capture('solid-cliff');}
+ if(!snapshots.has(mode)&&!snapshots.has('solid-undercut')){patch.advance('arched-undercut',{expectedRevision:1,expectedSource:patch.source});await capture('solid-undercut');}
+ const packet=snapshots.get(mode);self.postMessage({ok:true,request,packet:{...packet,projectionSource:{...packet.projectionSource,requestMs:performance.now()-start}}});
+}catch(e){self.postMessage({ok:false,request,error:e.message??String(e)});}};
