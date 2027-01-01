@@ -69,3 +69,10 @@ First execution is L01A; do not attempt all domains at once, nor deliver a stand
 ## BIO02C wild ecology causal route qualification
 
 [Situated wildlife contract](SITUATED-WILDLIFE-CONTRACT.md) · [Evidence](evidence/BIO02C-continuous-situated-wildlife.json) · [Live running world](https://bonoj.github.io/jit/arbitraria-integration/living-situated.html?origin=historical&experiment=rich-trophic&v=1f092cfc0ef63c823dae299ce511ae17948ef3d2). The original L01 causal integer quanta/scheduler and ACT06 pose/route donors now drive native animal departure, route, actual arrival and workface completion rather than render-only interpolation. Macro physical ecology once per modeled day, staggered meso work slots and actual analytic micro path/pose samples on same T. Source account remains at origin in transit; relocation after a valid actual arrival; intake/encounter effects only at eligible causal work completion, retained carcass decay later. Four previous noon runs exact, midroute checkpoint restore through all events exact, browser pause/rate/seek. Daylight shortcut seeks actual morning route, no lighting override, no independent time. Extend persistence of native route intent and resource exploration in BIO03A.
+
+
+## BIO03A multi-day native intent
+
+[Habitat search contract](HABITAT-SEARCH-CONTRACT.md) · [Registry](HABITAT-SEARCH-REGISTRY.json) · [Evidence](evidence/BIO03A-native-habitat-connectivity-and-resource-seeking.json) · [Running world](https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=rich-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83) · [Depleted](https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=depleted-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83)
+
+Resource-search intent persists across macro barriers, each meso leg remains a prior causal workface action; no independently advanced rendering clock. Midjourney checkpoints restore exact existing route and durable goal, then converge to the exact native terminal state.

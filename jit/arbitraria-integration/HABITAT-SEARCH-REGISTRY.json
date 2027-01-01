@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "native-habitat-search-v1",
+  "qualified": "BIO03A",
+  "version": "1",
+  "runtime": {
+    "owner": "present-habitat-search-owner-v1.mjs",
+    "land": "capsule/environment/ecology-site-v11.mjs",
+    "wildlife": "capsule/environment/wildlife-v4.mjs",
+    "planner": "capsule/environment/habitat-search-v1.mjs",
+    "custody": "capsule/environment/community-custody-v3.mjs",
+    "trophic": "capsule/environment/trophic-v2.mjs",
+    "motion": "situated-wild-motion-v1.mjs",
+    "host": "temporal-host-v39-habitat.mjs",
+    "viewer": "living-habitat-search.html"
+  },
+  "policy": {
+    "observeWorkfaceEdges": 3,
+    "adjacentResourceReach": 1,
+    "journeyEdges": 8,
+    "dailyLegEdges": 2,
+    "memoryDays": 12,
+    "maxDepthM": 0.1,
+    "maxGrade": 0.2
+  },
+  "registeredGeography": "PRESENT-GEOGRAPHY.json",
+  "sourceRegistryBlob": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db",
+  "release": "bio03a-release.json",
+  "published": "527fa72ea7881f847783f4c91f5fc70caa3c3e83",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=rich-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83",
+  "sourceEvidence": "evidence/BIO03A-native-habitat-connectivity-and-resource-seeking.json",
+  "priorExact": "bio02c-release.json",
+  "qualification": "Actual bounded local perception, remembered finite native stock and persistent multi-day route intent. Daily leg uses exact prior causal departure/arrival/work custody; native food/body/reserve, death and trophic/organic return remain conserved. No guaranteed carrying capacity, physical mass/calories, cross-region movement, canonical changes, private writes/compute or visual polish. Earlier public files and old source names unchanged.",
+  "next": "BIO03B-seasonal-habitat-and-regional-portal-admission"
+}

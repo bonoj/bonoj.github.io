@@ -39,3 +39,10 @@ Same actual integrated terrain, stage-sampled plants, clock and shadows-off base
 ## BIO02C successor (qualified)
 
 [Situated wildlife contract](SITUATED-WILDLIFE-CONTRACT.md) · [Registry](SITUATED-WILDLIFE-REGISTRY.json) · [Actual continuous world](https://bonoj.github.io/jit/arbitraria-integration/living-situated.html?origin=historical&experiment=rich-trophic&v=1f092cfc0ef63c823dae299ce511ae17948ef3d2). Same actual paid body/death/claim/decay operations now separated into causal departure/arrival/workface completion and later daily decay. Source accounts remain in transit at origin until valid arrival. Underlying four earlier noon histories exact; visual gait sampled from the actual one world clock, not a decorative loop. BIO03A selected for wider native habitat and resource-seeking; no artificial food improvement or cross-region stock.
+
+
+## BIO03A extension
+
+[Habitat search contract](HABITAT-SEARCH-CONTRACT.md) · [Registry](HABITAT-SEARCH-REGISTRY.json) · [Evidence](evidence/BIO03A-native-habitat-connectivity-and-resource-seeking.json) · [Running world](https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=rich-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83) · [Depleted](https://bonoj.github.io/jit/arbitraria-integration/living-habitat-search.html?origin=historical&experiment=depleted-trophic&v=527fa72ea7881f847783f4c91f5fc70caa3c3e83)
+
+The same body/reserve/carcass transactions support actual movement to new donor patches. Both terminal trophic populations extinct; no new stock. No regional transfer without separate finite portal ownership.
