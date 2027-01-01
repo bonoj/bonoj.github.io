@@ -1,5 +1,5 @@
 import {clipFlatWaterTriangle} from './meso-water-projection-v1.mjs';
-import {createGeologicalMeso} from './meso-surface-v1.mjs';
+import {createGeologicalMeso} from './meso-surface-v1.mjs?v=ts04';
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 // Same existing scene, terrain materials, source water and camera. Only ground
 // and source water projection switch to the proven conforming physical surface.
