@@ -3,15 +3,15 @@
   "track": "civilization",
   "plan": "CIVILIZATION-CAPABILITIES.md",
   "frontier": "CIVIC-FRONTIER.json",
-  "milestone": "CIVDEV03-food-surplus-cultivation-husbandry-and-early-habitation",
-  "status": "qualification-in-progress",
-  "question": "Can a favorable inhabited settlement use existing finite agriculture, husbandry and native storage in one integrated scene, without a second food ledger?",
-  "comparator": "matched finite seed or managed-access denial at same actual favorable physical site; no hidden supply",
-  "next": "CIVDEV03: Food surplus, cultivation, husbandry and early habitation. Use a declared favorable stage-specific profile with actual suitable terrain, finite seed/tools/food and admitted managed animals (existing BIO04C1 relation), not wait for a rare natural crop or population event. Adopt AGR01–06 native crop growth, seed custody, soil work, harvest, crop processing, fertility and actual farm labor; use existing depot capacities/reservations and actual typed custody rather than reconstruct any of these engines. Show overlapping gather/cultivate/repair, finite seed and food, actual storage deposit/withdraw and food use with controlled denied dependency. Extend ANIM02 hand/tool contacts only where real new work requires them; ANIM01 contact-v2 and portable handoff, shared one native clock, idle motion, continued wildlife, real material provenance and actual rendered stance/hand regression are baseline. Direct event-ready observations, affected-scope tests and public computation only; no isolated lab or entire deep-history replay. Parked natural civic D3A remains untouched.",
-  "lastActual": "CIVDEV02-portable-life-and-recurring-camps",
-  "evidence": "evidence/CIVDEV02-portable-life-and-recurring-camps.json",
-  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-portable-camps.html?pair=north-northeast&experiment=camp-portable&at=93001&v=cfe9bf8cf6d43571c79f046a5f4e869889ed45c6&prop=tentA&play=1",
-  "at": "2027-01-02T05:19:23.000Z",
+  "milestone": "CIVDEV03B-managed-herd-and-finite-care",
+  "status": "ready-selected",
+  "question": "Can the existing cultivated camp establish an actual paid managed-herbivore relation and recurring finite care without a second wildlife/food ledger?",
+  "comparator": "matched same living cohort and actual workface with sealed association/care authority",
+  "next": "CIVDEV03B: actual managed herd and finite care in the newly cultivated favorable world. Reuse BIO04C1A native management registry, C1B care authority, existing wildlife/trophic and canonical custody; one living paid herbivore cohort and one existing person identity with finite own ration, actual reachable/co-present workface and exclusive native work slot. Declared favorable access or supplied initial cohort is permitted, no natural emergence wait or parallel population. Test accepted managed relation, recurring finite real care, matched sealed denial and co-present native movement without invented body/reserve stock. Hook into the same integrated crop/storage scene (crop food/fodder transfer only under a separately qualified actual owner receipt, not assumption). Retain crop A tool/stance and contact-v2 animal gait, use registered semantic action for actual care, visible activity and event-ready observation. Then CIVDEV03C early habitation, remaining crop seed/soil work and generic paid morphology before CIVDEV04. Affected-scope tests/public compute only.",
+  "lastActual": "CIVDEV03A-canonical-cultivation-and-food-custody",
+  "evidence": "evidence/CIVDEV03A-canonical-cultivation-and-food-custody.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=27001&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=A&play=1",
+  "at": "2027-01-02T05:41:14.536Z",
   "sourceContracts": [
     "SITE-RESUPPLY-CONTRACT.md",
     "REGIONAL-ECOLOGICAL-CENSUS-CONTRACT.md",
@@ -29,9 +29,10 @@
     "CIVIC-PORTABLE-RACK-CONTRACT.md",
     "CIVDEV01-CAMP-CONTRACT.md",
     "CIVDEV01B-RHYTHM-CONTRACT.md",
-    "PORTABLE-CAMP-CONTRACT.md"
+    "PORTABLE-CAMP-CONTRACT.md",
+    "CIVDEV03-AGRICULTURE-ADOPTION.md"
   ],
-  "sourceEvidence": "evidence/CIVDEV02-portable-life-and-recurring-camps.json",
+  "sourceEvidence": "evidence/CIVDEV03A-canonical-cultivation-and-food-custody.json",
   "preservedWarm": "https://bonoj.github.io/jit/arbitraria-integration/settlement-soilwork.html?v=a10067142eb9e378a936e803d970353a23e122aa",
   "independentLanes": [
     "HYDROLOGY-FRONTIER.json",
@@ -478,7 +479,8 @@
       "next": "CIVDEV02-portable-life-and-recurring-camps"
     },
     "ANIM01-contact-pipeline-and-camp-recovery",
-    "CIVDEV02-portable-life-and-recurring-camps"
+    "CIVDEV02-portable-life-and-recurring-camps",
+    "CIVDEV03A-canonical-cultivation-and-food-custody"
   ],
   "parkedEmergence": {
     "milestone": "CIV01D3A-native-commissioned-ration-storage-and-paid-transfer",
@@ -501,18 +503,21 @@
     "milestone": "ANIM01-contact-pipeline-and-camp-recovery",
     "plan": "ANIMATION.md",
     "registry": "ANIMATION-REGISTRY.json",
-    "status": "qualified-ANIM02-narrow-and-ANIM01-turn",
+    "status": "qualified-ANIM01-turn-ANIM02-handoff-and-farm-tool",
     "source": "c015ccb89a781c1fe21599c9cbf4421fe3c9ab8d",
     "evidence": "evidence/ANIM01-contact-pipeline-and-camp-recovery.json",
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-portable-camps.html?pair=north-northeast&experiment=camp-portable&at=93001&v=cfe9bf8cf6d43571c79f046a5f4e869889ed45c6&prop=tentA&play=1",
     "admissionRun": 53252831645,
     "nextExtensions": "ANIM02–05 reopen as real action and morphology requirements arise",
-    "observer": 53253236981,
+    "observer": 53255374832,
     "published": "8bdd235683ab21e8f3c7999a864fb3398a326b6e",
     "core": "animation-contact-v2.mjs",
     "portableHandoff": "animation-prop-contact-v1.mjs",
     "portableEvidence": "evidence/CIVDEV02-portable-life-and-recurring-camps.json",
-    "publication": "cfe9bf8cf6d43571c79f046a5f4e869889ed45c6"
+    "publication": "cfe9bf8cf6d43571c79f046a5f4e869889ed45c6",
+    "farmToolAdoption": "evidence/CIVDEV03A-canonical-cultivation-and-food-custody.json",
+    "currentConsumer": "ANIMATION-REGISTRY.json",
+    "farmPublication": "09a5471eddd0fd34dfbf083ae9df4e65728b7037"
   },
   "portableCamp": {
     "id": "CIVDEV02-portable-life-and-recurring-camps",
@@ -525,11 +530,12 @@
   },
   "cultivationAdoption": {
     "id": "CIVDEV03A-canonical-cultivation-and-food-custody",
-    "status": "qualifying",
-    "nativeSource": "81b21eb777cb569402092b7a5298632e78a4e9fb",
-    "nativeRun": 53254738378,
-    "browserSource": "63999163b7ddf0d2b39b88f3c31df44fe88b026e",
-    "browserRun": 53255061460,
-    "contract": "CIVDEV03-AGRICULTURE-ADOPTION.md"
+    "status": "qualified",
+    "contract": "CIVDEV03-AGRICULTURE-ADOPTION.md",
+    "evidence": "evidence/CIVDEV03A-canonical-cultivation-and-food-custody.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=27001&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=A&play=1",
+    "next": "CIVDEV03B-managed-herd-and-finite-care",
+    "publication": "09a5471eddd0fd34dfbf083ae9df4e65728b7037",
+    "observer": 53255374832
   }
 }

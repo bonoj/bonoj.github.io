@@ -4,6 +4,8 @@ One persistent world engine, with the public execution branch as the active deve
 
 ## Start here
 
+- **[CIVDEV03 cultivation, care and habitation adoption](CIVDEV03-AGRICULTURE-ADOPTION.md)** — canonical crop/seed/food bridge qualified; [live harvest](https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=27001&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=A&play=1) · [planting](https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=104586&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=C&play=1) · [current frontier](CIVILIZATION-CAPABILITY-FRONTIER.json).
+
 - **[CIVDEV02 recurring camp contract](PORTABLE-CAMP-CONTRACT.md)** — actual packed shelters, same-day transport, set-down, re-pitch and return; [live camp](https://bonoj.github.io/jit/arbitraria-integration/living-portable-camps.html?pair=north-northeast&experiment=camp-portable&at=93001&v=cfe9bf8cf6d43571c79f046a5f4e869889ed45c6&prop=tentA&play=1) · [current cultivation/husbandry frontier](CIVILIZATION-CAPABILITY-FRONTIER.json).
 
 - **[Animation pipeline and roadmap](ANIMATION.md) · [admission registry](ANIMATION-REGISTRY.json)** — required shared contact planner, ACT rigs, semantic actions and temporal matrix regression gates for active situated actors.

@@ -120,3 +120,8 @@ One L01 daily ecological barrier across all four registered source tiles; beginn
 ## CIVDEV02 support-to-hand contact and native pivot
 
 [Portable camp contract](PORTABLE-CAMP-CONTRACT.md) · [Evidence](evidence/CIVDEV02-portable-life-and-recurring-camps.json). Native actual work transfers one finite paid prop identity; the shared semantic layer follows the actual support, engaged hand, carried route, set-down and repitch without a substitute crate. Same-day itinerary and supported overnight rest, no phase-specific clock. Actual wildlife direction changes use explicit in-place pivot time before each moving leg; contact-v2 measures translation plus rotational arc, so foot gait does not demand a jump at the first turn. Continuity checks measure actual scene joints and full-duration contacts; midnight remains buffered. Old ANIM01 witness unchanged, new runtime registered.
+
+
+## CIVDEV03A — crop owner on the shared canonical clock
+
+[Contract](CIVDEV03-AGRICULTURE-ADOPTION.md) · [Evidence](evidence/CIVDEV03A-canonical-cultivation-and-food-custody.json). Exact native crop maturity events and actual planting/harvest leases share the existing camp scheduler. Close AGR soil uptake at the same day boundary just before native ecology advances; actual held stock is reconciled before the physical step. Next field rate samples actual updated native soil, no second clock or food inventory. Existing ACT/AGR tool projection uses the native work interval and actual row; crop geometry continuously samples the accepted state, debit/residue only on native completion. Direct late-entry and no boundary hold or starvation verified; no absolute device frame rate promise.
