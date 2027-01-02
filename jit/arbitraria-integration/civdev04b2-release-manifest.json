@@ -1,0 +1,825 @@
+{
+  "id": "CIVDEV04B2-native-paid-market-and-communal-role",
+  "source": "6305fcd466963930dc526d2bb0cfcea53cec8f2a",
+  "nativeSource": "2492cf80805bbc85916bf4975323d2de73fee10f",
+  "nativeRun": 53279290100,
+  "browserRun": 53279633763,
+  "admissionRun": 53279633640,
+  "previousMaster": "c95ed3a12d0177fcd491b3420e3a6ab019e720f9",
+  "files": [
+    {
+      "path": "jit/arbitraria-integration/animation-contact-v1.mjs",
+      "sha": "94732d732de6163a982ad10cbc16538c76de3485"
+    },
+    {
+      "path": "jit/arbitraria-integration/animation-contact-v2.mjs",
+      "sha": "6c2d24f8163b042579b134c413fdcd37d9a69a2f"
+    },
+    {
+      "path": "jit/arbitraria-integration/animation-herd-behavior-v1.mjs",
+      "sha": "a19f5c118234b9f3e9e4450e47be56584db699ff"
+    },
+    {
+      "path": "jit/arbitraria-integration/animation-herd-contact-v1.mjs",
+      "sha": "8606ed35fa3bac487f61d38212fb2dd3be8cb58f"
+    },
+    {
+      "path": "jit/arbitraria-integration/animation-prop-contact-v1.mjs",
+      "sha": "bf52b723b780bdcd441bc49dbcff74981e5af185"
+    },
+    {
+      "path": "jit/arbitraria-integration/atlas-meso-surface-v1.mjs",
+      "sha": "14c6c1eaf5720bc977eca90a613fd40af5cee019"
+    },
+    {
+      "path": "jit/arbitraria-integration/atlas-soil-refinement-v1.mjs",
+      "sha": "f7462bb9fae97088c37489fca63fe60aeccb78e8"
+    },
+    {
+      "path": "jit/arbitraria-integration/canonical-ecology-address-v1.mjs",
+      "sha": "78bbc0842594164b00de30dde4a872a6eb6310cc"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/architecture/component-grammar.mjs",
+      "sha": "07173734c8f56091f6e910e2a557963004490a2a"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/architecture/construction-lifecycle.mjs",
+      "sha": "6814f8482a25cb99faa3ece659898c9ce6076280"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/architecture/family-grammar.mjs",
+      "sha": "76ba38ca3ec54e71eefcbc3ce31f9d9371003c86"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/architecture/occupation.mjs",
+      "sha": "7226eeec314664321f7f1e0358438795cbd7e682"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/architecture/relational-footprint.mjs",
+      "sha": "022c0a68ddb43360c969c56908c2549d72849fc2"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/architecture/route-blocker.mjs",
+      "sha": "4cf447943d46932ca5e99cb8cdd013401895e682"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/architecture/stratum/operators.mjs",
+      "sha": "ab9a7210fdda1a53c31ca49513225afb43f03ea1"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/canonical-climb-platform-v1.mjs",
+      "sha": "7022ba31e9dce31bfcfc9bcca44d2036265696fc"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/canonical-farm-husbandry-v1.mjs",
+      "sha": "b47ece9bc1ba577e7b372f919a9b3505646c2b13"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/canonical-habitation-traversal-v7.mjs",
+      "sha": "cfc52b1e0faf15caaaf57d3c92cd872bcb93a4ee"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/canonical-habitation-traversal-v8.mjs",
+      "sha": "e446b5a27083f984736639b40e4eadb0f2a397f1"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/canonical-herd-adoption-v1.mjs",
+      "sha": "2e47472bbc0bf92da9b50e75930dceb8196b641e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/canonical-route-field-v1.mjs",
+      "sha": "ac8384846ecf2588423f775a6ce42723bcae908a"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/civic-ecological-pressure-v1.mjs",
+      "sha": "cbebe95f5429c1b014146678d217b0c738186abd"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/depot-ledger.mjs",
+      "sha": "1235f3b7fd0bd3b2c82e517648e950048fc90e44"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/fabric-traversal-registry-v3.mjs",
+      "sha": "cac7cd179de11a5de7403009211c91df4bf89e11"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/fabric-traversal-registry-v4.mjs",
+      "sha": "44995e1ce435773ce01d7503839faeda14ca7b7d"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-atlas-soil-care-v1.mjs",
+      "sha": "da4ddfa8db9cc68b6085c0c8ba47dce238d4a969"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-camp-habitation-traversal-v10.mjs",
+      "sha": "95ddc36a0dc8e2340617642cd590e2eaa2e67750"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-civic-care-v1.mjs",
+      "sha": "32aafd348bf517777e9cb4d5a2046b74e7b82875"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-civic-intent-v1.mjs",
+      "sha": "7ac1753c63466ec28e5fb20e35c5a622e9beb141"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-civic-local-search-v1.mjs",
+      "sha": "bea5ff704615e12c660b63cc39fe18d3f0645d9d"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-civic-material-member-v1.mjs",
+      "sha": "ea623d495213b0048fb541963783c5cb902f12e0"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-civic-plural-member-v1.mjs",
+      "sha": "494f59a6a52c566655428d0830ace56cdda7fa55"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-management-registry-favorable-v1.mjs",
+      "sha": "833bc1ba855ad05597c318eb551742229ba1a79b"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-management-registry-v1.mjs",
+      "sha": "2b15892c26f097242e5169cd2cafcb0b9f42d7bc"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-market-exchange-v1.mjs",
+      "sha": "44f8d6b880e1c7f571f704995c9e5523644825d3"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-paid-regional-material-founding-v1.mjs",
+      "sha": "c7b35e61603c59ca467379d906c660fa111ee0c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-portable-rack-v1.mjs",
+      "sha": "da9ee498d815dd6b8dcfe4723bc2df89fe034618"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-shared-place-v1.mjs",
+      "sha": "53f810318fc82b4c2c83eb130367d5f0dff052f4"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-storage-fabric-v1.mjs",
+      "sha": "d4230f104642ab233a8637354c3ed711bdb0a6a8"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/native-storage-material-v1.mjs",
+      "sha": "8fe473aaad085bdac79b94ea2a2112530b673931"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-ecological-census-rack-v1.mjs",
+      "sha": "766c1508632d2317b5a53c9914529d713aaaa098"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-farmland.mjs",
+      "sha": "c3ea2ba149cd93695a2b762557ba9c2c08b21b7e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-network.mjs",
+      "sha": "1a0c11fb4c53d444ede92302494c6d569923ebc0"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/regional-sites.mjs",
+      "sha": "4a80309a1fa64949be7e2988d75f400676b661ba"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/site-resupply-feasibility-v1.mjs",
+      "sha": "dca4607bf07e01d471755a603721d9ca1953d3cd"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/civilization/village-depot-v1.mjs",
+      "sha": "ee06733286bec4199c1e364c8112a46a43865a25"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/construction/climb-platform-v1.mjs",
+      "sha": "6fd9fd655b7fbe65879e25fdc3f01b0f6478e861"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/construction/components.mjs",
+      "sha": "f5e94eb518c4a7c7478ec966377383ff85b9dedb"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/construction/span.mjs",
+      "sha": "40d42cd776e2acb129b16c6600065af2ba2c85be"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/construction/terrain-fitted-support-access-v4.mjs",
+      "sha": "de83f32b2e0536c3a2260fdf5cb8ca60dd208af8"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/construction/terrain-fitted-support-v1.mjs",
+      "sha": "5c215a0d3cf58b176855e7e41d584fe1d7cdfaf3"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/canonical-atlas-ecology-husbandry-v1.mjs",
+      "sha": "0e582d3683d8af213442c338f69681ae2912252e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/canonical-portal-intent-v1.mjs",
+      "sha": "b56a13a7f9f07161762f2de0b5a02817689f4128"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/community-custody-cultivation-v1.mjs",
+      "sha": "e0e32954a5ba65e7282b4122250b830a0ce9f545"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/community-resources-checkpoint-v1.mjs",
+      "sha": "ad69b930400eac0a847093cf8a19819bc9de7720"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/community-resources-v1.mjs",
+      "sha": "271453dd8b835d52cdf00926d9e3770d65509f21"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology-site-v3.mjs",
+      "sha": "d54e6b11b5da3570ce7a62ebae4abc9c0b2b0553"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/ecology.mjs",
+      "sha": "6afd3ee32796a670659b9ae9c359d0336d8a6b33"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geological-feature-query.mjs",
+      "sha": "ed390ab1a72ddd52f30eb0ee311efb9204a535fd"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geological-provenance.mjs",
+      "sha": "d6befc39b21b2fbacd1f6ca8e902b4eb7e22e6c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geology-site.mjs",
+      "sha": "68db0b3b3c4fa3f55731357e5610e3d48449b293"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/geology.mjs",
+      "sha": "b920d8b1875712d6212bc3321e1a9d11a91bc5b4"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/habitat-response-v1.mjs",
+      "sha": "501483bdefbce5c16bc25de19bf423751fb020d5"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/habitat-search-canonical-v1.mjs",
+      "sha": "3913da78268545e868540bc0329418d5fbeb8440"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/habitat-search-v1.mjs",
+      "sha": "e79a5ca60a43f209c96d27240bc64b436e152a2f"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/hydrology-checkpoint-v1.mjs",
+      "sha": "8c0e16e111c4fbe1bfa7c6ee694c6989998475eb"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/hydrology.mjs",
+      "sha": "506cefcb592ab4326ccf376fc70aba55ce6e5e92"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/landscape-checkpoint-v1.mjs",
+      "sha": "07c6f27ab2ca13ea62702d7b9b24e789d84a2446"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/landscape-site.mjs",
+      "sha": "809654db83b4ef5d9e0a4e9a4de9d8e4a928b075"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/landscape.mjs",
+      "sha": "d71ca1067122394b7d430f21ecee41ee8b2b368e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/meso-sediment-v1.mjs",
+      "sha": "7aa2f5fd1262f85141a1f63f1335c6479d65c1c9"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/natural-crater-v1.mjs",
+      "sha": "9771f1a2828a189e8d962e0953fb9cd9ce536905"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-atlas-v1.mjs",
+      "sha": "8dc546051c5310cb0d5b740dc316c720934bce8b"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-v1.mjs",
+      "sha": "2c76d8677dbd7ddd809161250cee6691a80b2965"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/propagation-v2.mjs",
+      "sha": "cacbf28b677afe9837c24a6c2d0bd9da003c923b"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/region-genesis.mjs",
+      "sha": "6d1996593d9bcdbc24ce9ad6b91560f2257df664"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/regional-analytic-prior.mjs",
+      "sha": "3f632b346e9f6c01459b0c2b59f9c7f8037929e4"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/tectonic-response-v2.mjs",
+      "sha": "db21435439e9a89183a1439f498400bfefb5c8af"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/trophic-civic-encounter-v1.mjs",
+      "sha": "4f443e3346d1f03132baff901eaca7d7fb7c6371"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/volcanic-source-v1.mjs",
+      "sha": "9eb658bf6e0fa513d4d83efbf5197313b593adbc"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/volume-distribution.mjs",
+      "sha": "4d7d1c1f80fff79abe7490f0a488217068b3e2f7"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/wildlife-civic-encounter-v1.mjs",
+      "sha": "2fb5361be60af875626350e3e3717cad499137ff"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/wildlife-husbandry-v1.mjs",
+      "sha": "a7ce797cabda0ae40535daf420bb34d7893f9001"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/environment/wildlife-managed-care-v1.mjs",
+      "sha": "f75e6793dd82fd54f0020931dde52c79d001b190"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/construction.mjs",
+      "sha": "b64f58cf5b43e07bf3d848a788c5cedcc4b78555"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/custody.mjs",
+      "sha": "60508726cf3ceee07c9799d3e3da9a0002a30565"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/mill.mjs",
+      "sha": "310840809625b3c7d3596fc42472e248583c6505"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/regional-custody.mjs",
+      "sha": "0e060865d26dbbed51e29606dbc382fc7120e38e"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/metabolism/season.mjs",
+      "sha": "fac5d96c8ae5bbb3cf06006583c0c6f8b8602973"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/beyond/geological-history.mjs",
+      "sha": "d771f173bf5f119a379c5688189b0c2ff1773103"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/ecology.mjs",
+      "sha": "976b25fc986e5a793bffa9bee528f4e565d65e2c"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/qualification/sylva/hydrology.mjs",
+      "sha": "4e96539822d23060762cc8e5a0e7f39ee5dcef31"
+    },
+    {
+      "path": "jit/arbitraria-integration/capsule/substrate/world.mjs",
+      "sha": "30ade8ebc40b51eaa43a9d376879f290eb7b8676"
+    },
+    {
+      "path": "jit/arbitraria-integration/carcass-projection-v1.mjs",
+      "sha": "462fa30265b71451b88fd3db2cc4532bbfd51c10"
+    },
+    {
+      "path": "jit/arbitraria-integration/climb-contact-motion-v1.mjs",
+      "sha": "4b75809439a0a32d775a6f914da40aa9b30d7832"
+    },
+    {
+      "path": "jit/arbitraria-integration/climb-support-registry-v3.mjs",
+      "sha": "4af33f48377428d4b67c115a12c13a5140e84b8e"
+    },
+    {
+      "path": "jit/arbitraria-integration/construction-intent-v6.mjs",
+      "sha": "a5c8507bbe9c1c4b7f8d7073cf816bfeef309747"
+    },
+    {
+      "path": "jit/arbitraria-integration/crop-projection-v5.mjs",
+      "sha": "9c821ee07d822eb7201eeade36fca8d2c0a7b45d"
+    },
+    {
+      "path": "jit/arbitraria-integration/cultivation-field-atlas-v1.mjs",
+      "sha": "ffd0631836b42289432cc3b030fda6fab820eb8c"
+    },
+    {
+      "path": "jit/arbitraria-integration/cultivation-work-v1.mjs",
+      "sha": "6b5d825d9bc198b39393d1c249c3cdffd3d451e8"
+    },
+    {
+      "path": "jit/arbitraria-integration/cultivation-work-v5.mjs",
+      "sha": "7fb0ab5883e092a8d3c59962ded837f6bf6f19f0"
+    },
+    {
+      "path": "jit/arbitraria-integration/depot-contact-v2.mjs",
+      "sha": "b69b1379a8d87c7e84e91b0d8a910a55acee94da"
+    },
+    {
+      "path": "jit/arbitraria-integration/farm-tools-atlas-v2.mjs",
+      "sha": "b02571a723d60a9bafd4ef7d4f2bf5638a82d336"
+    },
+    {
+      "path": "jit/arbitraria-integration/feed-parcel-projection-v1.mjs",
+      "sha": "d1b6e7c08c20b3b023e6d09850cf7e2e5a3c1410"
+    },
+    {
+      "path": "jit/arbitraria-integration/field-soil-v1.mjs",
+      "sha": "409bc22dd8c76b7938e4680d0aa81092afdc352d"
+    },
+    {
+      "path": "jit/arbitraria-integration/generic-project-v6.mjs",
+      "sha": "8a615d230785aecbe5f76b85814deb76701d7e44"
+    },
+    {
+      "path": "jit/arbitraria-integration/habitation-flat-destination-v1.mjs",
+      "sha": "173598706bd4e29627f2d42b0fe087e11f67dddc"
+    },
+    {
+      "path": "jit/arbitraria-integration/habitation-flat-destination-v2.mjs",
+      "sha": "05594f64b08ffa461c11e59b8a51e3aa899d8782"
+    },
+    {
+      "path": "jit/arbitraria-integration/habitation-projection-traversal-v8.mjs",
+      "sha": "4909d6754cf542765ee4b77b983191652edde58f"
+    },
+    {
+      "path": "jit/arbitraria-integration/habitation-traversal-motion-v3.mjs",
+      "sha": "2c1d4ec428cb1501012123e7aa21c4ea02b6abe4"
+    },
+    {
+      "path": "jit/arbitraria-integration/habitation-traversal-motion-v4.mjs",
+      "sha": "addae97fd709c98da5aa674a13d055f4fffc9f14"
+    },
+    {
+      "path": "jit/arbitraria-integration/habitation-traversal-motion-v5.mjs",
+      "sha": "951d8b3759b9be785dc1c2de1c1e0649121ce494"
+    },
+    {
+      "path": "jit/arbitraria-integration/habitation-traversal-motion-v6.mjs",
+      "sha": "fc262718d8a0db476f866536d7403052b48e2b80"
+    },
+    {
+      "path": "jit/arbitraria-integration/habitation-traversal-motion-v7.mjs",
+      "sha": "ecac2ca7d026d6cc050f60d5dba35994a72bd114"
+    },
+    {
+      "path": "jit/arbitraria-integration/kernel/earthwork-v6.mjs",
+      "sha": "83449b49a382ef20b086546454daeea747fbf0dc"
+    },
+    {
+      "path": "jit/arbitraria-integration/kernel/identity.mjs",
+      "sha": "430dce5ae1e7bf6ce213064ab1b8ba1a4b57e99e"
+    },
+    {
+      "path": "jit/arbitraria-integration/kernel/support.mjs",
+      "sha": "112d8a8b2973e59d0f23436c158de62769175542"
+    },
+    {
+      "path": "jit/arbitraria-integration/kernel/survey.mjs",
+      "sha": "2264cbff79f6aefdd972ccdab549319af25e2270"
+    },
+    {
+      "path": "jit/arbitraria-integration/l01-anchor.json",
+      "sha": "f09f37c06c1295befe19464d6a663805f5c59a5a"
+    },
+    {
+      "path": "jit/arbitraria-integration/land-management-v1.mjs",
+      "sha": "5f1c54e3db9128df0a92245f8fd183789120d399"
+    },
+    {
+      "path": "jit/arbitraria-integration/living-village-market.html",
+      "sha": "03b167c0adf6fc8257d5f332a61908fd8567a955"
+    },
+    {
+      "path": "jit/arbitraria-integration/local-sun-refinement-v1.mjs",
+      "sha": "a249d759f5318f0064a1e911f1fc489101e65af8"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-surface-v1.mjs",
+      "sha": "7b7a0c25fe2cb13214a45be77605530e70b5f967"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-water-projection-v1.mjs",
+      "sha": "9d3c9ef30159a15bca29d0c877fbb8e829842899"
+    },
+    {
+      "path": "jit/arbitraria-integration/meso-world-projection-soil-v2.mjs",
+      "sha": "7bbd115d7ca26b3d81c3a62d947088fdcd1f3ba4"
+    },
+    {
+      "path": "jit/arbitraria-integration/physical-tilth-v2.mjs",
+      "sha": "dd179f1bfdd298e30906690f0490ddddd16461be"
+    },
+    {
+      "path": "jit/arbitraria-integration/portable-shelter-projection-v1.mjs",
+      "sha": "19ba7653497385067956a914fa08e9eda1128650"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-affordance-v1.mjs",
+      "sha": "de3b9f6248cbc78be098d5cda4f8802dd5603620"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-camp-habitation-traversal-entry-v10.mjs",
+      "sha": "4c8e6a2bc0b30c9de7ba3c13a3b5ed421feead25"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-camp-habitation-traversal-loader-v10.mjs",
+      "sha": "9e26fb9e6f67667205ed12f75b71505ee4d5691d"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-camp-habitation-traversal-main-v10.mjs",
+      "sha": "269bd7ec47b29a62e6ced4b280efa246c6650ba3"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-camp-habitation-traversal-owner-v10.mjs",
+      "sha": "56af5eebc5c7367a667f565558932ec5367dc332"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-canonical-camp-habitation-traversal-worker-v10.mjs",
+      "sha": "04d559672e2f5a1987414755c010f35969df7f43"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-projection-rhythm-v1.mjs",
+      "sha": "9b65b422b4744b3498f64c57070644a893327218"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-community-sampling-rhythm-v1.mjs",
+      "sha": "0925f5a1e08fdbe4c7748e226f59316cf426a911"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-geography-registry-v1.mjs",
+      "sha": "2718385b053a0b5c5fb51b80162dedd6b21a743a"
+    },
+    {
+      "path": "jit/arbitraria-integration/PRESENT-GEOGRAPHY.json",
+      "sha": "dd62f5e12380584b53b1e2d0dda145cb2a58a0db"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-plant-sampling-rhythm-v1.mjs",
+      "sha": "be914af216d41a51806d1a0d2bd9dd0d36a2b2be"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-east-v1.json",
+      "sha": "489ffb5365daf498ce93dfcf0d3360c374e2cc68"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-north-v1.json",
+      "sha": "20ecc588df458fd3558b113edba58d5b226d54c8"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-northeast-v1.json",
+      "sha": "b368b47eab97d18da739a5dcf31f48af8b1d5535"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-dt005b-historical-v1.json",
+      "sha": "bbdc4cfa09d91a6b393e1071e24de9b31a99444e"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-source-transport-v1.mjs",
+      "sha": "421b8edd6359677bde719bf970b7c5270ad57263"
+    },
+    {
+      "path": "jit/arbitraria-integration/present-world-owner-v3.mjs",
+      "sha": "57fe8891f4f4e4e60c0199c4bc4dd5c07c23b5ae"
+    },
+    {
+      "path": "jit/arbitraria-integration/regional-address-audit-v1.mjs",
+      "sha": "f0c82fda86d09e478f8599393d86d5862bbbddff"
+    },
+    {
+      "path": "jit/arbitraria-integration/regional-habitat-seam-v1.mjs",
+      "sha": "df5b3497ba71d83d4e810cbe22372ef3af57a280"
+    },
+    {
+      "path": "jit/arbitraria-integration/settlement-camera.mjs",
+      "sha": "e802246d0ddefd77ddc1a45dd795ded579f8a20e"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-animal-pose-turn-v2.mjs",
+      "sha": "72ddef1815a2d9e352384e329e60a8ab6614e0be"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-animal-projection-herd-v3.mjs",
+      "sha": "2ea71ac52a7ce4604ac72c286447c1fd2ac450b8"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-civic-motion-local-search-v1.mjs",
+      "sha": "dfa9b7e470116f21084d80a16c838fd77cbcf709"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-civic-projection-habitation-traversal-v9.mjs",
+      "sha": "705d3f37e67d8ec873c2f0e972530e27db34b2ab"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-contact-motion-turn-v2.mjs",
+      "sha": "a7cd751ebad6a89bc3c3b2ed6edab32269dea0a3"
+    },
+    {
+      "path": "jit/arbitraria-integration/situated-contact-motion-v1.mjs",
+      "sha": "9c755329a4d9b5ce4e48309b04406c70377e3b1f"
+    },
+    {
+      "path": "jit/arbitraria-integration/soil-work-atlas-v2.mjs",
+      "sha": "ea55c0c84a8e866a494bd5692fac264dce551ecf"
+    },
+    {
+      "path": "jit/arbitraria-integration/soil-work-v1.mjs",
+      "sha": "01e8cf994b379fa1b0ad22e800aa0741a23f8ab7"
+    },
+    {
+      "path": "jit/arbitraria-integration/solar-volume-viewport-v1.mjs",
+      "sha": "85cd508d69b2cfe418f865bf732e5d5c662a02ce"
+    },
+    {
+      "path": "jit/arbitraria-integration/stepped-contact-motion-v1.mjs",
+      "sha": "d5798baaa4c1a18608f48f643a302af5de72bab6"
+    },
+    {
+      "path": "jit/arbitraria-integration/stepped-contact-motion-v2.mjs",
+      "sha": "ecfc9f3ddffcf61b1a9adf3080925334b9ef8d54"
+    },
+    {
+      "path": "jit/arbitraria-integration/stepped-support-registry-v2.mjs",
+      "sha": "7606f01a6d3802521d3237f24abdba0f29290306"
+    },
+    {
+      "path": "jit/arbitraria-integration/support-route-graph-v1.mjs",
+      "sha": "bc0f438e67d93ffba560ee511bc36d2ac7e70a1c"
+    },
+    {
+      "path": "jit/arbitraria-integration/support-route-graph-v2.mjs",
+      "sha": "222ce239b22c66f2bc229de4955e4c171d9c70be"
+    },
+    {
+      "path": "jit/arbitraria-integration/support-route-graph-v3.mjs",
+      "sha": "18953ca749992a95bb956d249d3c53dd0ca4d023"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-actor-depot-v2.mjs",
+      "sha": "b9f4f4b639d4f6eb5e76ab7a946c5e78948b1991"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-data.mjs",
+      "sha": "9079650df664acdb8d7f3c94663d6b324ef2afb3"
+    },
+    {
+      "path": "jit/arbitraria-integration/temporal-host-v75-village-market.mjs",
+      "sha": "06e5cd90f6d637be8ef2acd16d3b0efcdd4ccc97"
+    },
+    {
+      "path": "jit/arbitraria-integration/terrain-lod-v1.mjs",
+      "sha": "51e565d2447614a5563c8f19cc4b3e20298064f0"
+    },
+    {
+      "path": "jit/arbitraria-integration/time-kernel-v4.mjs",
+      "sha": "611104197dbc7eaf024067689540af5763138f7a"
+    },
+    {
+      "path": "jit/arbitraria-integration/traversal-support-registry-v1.mjs",
+      "sha": "9d398e41649000f5445e854f27d8cabbbcfbd9cb"
+    },
+    {
+      "path": "jit/arbitraria-integration/trophic-placement-v1.mjs",
+      "sha": "3d87233cf34db37dac07c9eb058a49fe24b1ea36"
+    },
+    {
+      "path": "jit/arbitraria-integration/viewport-receiver-v1.mjs",
+      "sha": "ec682a3fdd2d24aca3896e605f8480702dc82e50"
+    },
+    {
+      "path": "jit/arbitraria-integration/viewport-sun-choice-v1.mjs",
+      "sha": "8cd96b0e04ac293448a247b9397d37d079a9d223"
+    },
+    {
+      "path": "jit/arbitraria-integration/visibility-world-choice-v1.mjs",
+      "sha": "d52ea124c03f6d188a36d98ecb9c3f9e3692e03d"
+    },
+    {
+      "path": "jit/arbitraria-integration/visual-terrain-region-v2.mjs",
+      "sha": "7ef35ac8b6ec6f3f4d220fc360e62690419e07f0"
+    },
+    {
+      "path": "jit/arbitraria-integration/world-first-hud-v1.css",
+      "sha": "c2149f92bb3145223d2c89d59cf14267740409dc"
+    },
+    {
+      "path": "jit/arbitraria-integration/world-first-hud-v1.mjs",
+      "sha": "50459c54836c5139a2c174fa0a0d3b130a9cf5e0"
+    },
+    {
+      "path": "jit/arbitraria-land/strand-dirty.mjs",
+      "sha": "737128af6e0a6d0b7fa03587d52f3d588dacfb57"
+    },
+    {
+      "path": "jit/arbitraria-land/strand-local-surface-v2.mjs",
+      "sha": "9fe219371f6767b2ce0f3d8f65219dbce37bb1d0"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/host-actor.mjs",
+      "sha": "88eec1ab2a382d3727471748f8835732577f36cc"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-actions.mjs",
+      "sha": "9458f2d5ec167463069e93ec9b17dc29bdf5c927"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-actor.mjs",
+      "sha": "b83727b1bc9e4080dbd602716be610e4ea9ac5bf"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-ambient.mjs",
+      "sha": "04d0b7a6102cf0c7f176099f0e8d1a11f55eb3e2"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-cohort.mjs",
+      "sha": "cc3c056ec5beef340d97202ec6b5c888ac94ba61"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-emitters.mjs",
+      "sha": "39ada4f33729560b61fb4277f941b354b3e6fe9f"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-lighting.mjs",
+      "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-roles.mjs",
+      "sha": "d7449708affe73c45a0610d0c8053a7b317b1eef"
+    },
+    {
+      "path": "jit/arbitraria-visual/portable/v2/visual-route-motion.mjs",
+      "sha": "ae75b2e97d22005c32c3470dfe356069c9074e8d"
+    },
+    {
+      "path": "jit/arbitraria-visual/stratum-pack.mjs",
+      "sha": "dfddb76da34ef9e684487804cfeee99d2b3b5871"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-ambient.mjs",
+      "sha": "00fc89721fe7145ac7a145543f23ea0b12c603c2"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-atmosphere.mjs",
+      "sha": "0606806e76d3455fec982897a2079a7eaa72f36c"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-cohort.mjs",
+      "sha": "c29690903aa1239079d72d46fe4da21ff4d2e5c8"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-contact.mjs",
+      "sha": "770d50ba247334b229f2aa5f12b0b8739a500a14"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-emitters.mjs",
+      "sha": "12f06616fc8599d3136cbf065a0e313087a88b34"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-ink.mjs",
+      "sha": "40ccb859f21a66ccb008f573ba7b53b5221d4d5a"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-lighting.mjs",
+      "sha": "af26f40c2170de395bd390ba68740a7345a3acec"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-materials.mjs",
+      "sha": "cc6e432738146b359d405e4536b07a7de02b5ecf"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-profile.mjs",
+      "sha": "11bf620bfc88c0896b6393244c67f7f313517853"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-roles.mjs",
+      "sha": "37da71120548d2e43f70037054bc752633735d1f"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-shadow-topology.mjs",
+      "sha": "8c1a53db9ae6ab20b705cb1f2a0cb1d097800b24"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-spatial.mjs",
+      "sha": "3bd8722e13ed7e105636f12453dacb39149015af"
+    },
+    {
+      "path": "jit/arbitraria-visual/visual-vegetation.mjs",
+      "sha": "c1b72c4767f3db245803445053784bba1cee87ef"
+    },
+    {
+      "path": "jit/arbitraria/component-grammar.mjs",
+      "sha": "b6e1f26ac850576f6514db01b6e7d15468baf128"
+    },
+    {
+      "path": "jit/arbitraria/component-operators.mjs",
+      "sha": "ab9a7210fdda1a53c31ca49513225afb43f03ea1"
+    },
+    {
+      "path": "jit/arbitraria/family-grammar.mjs",
+      "sha": "64b97d88a951249363d50f19d208dcb3cbbef76d"
+    }
+  ],
+  "privateCompute": 0,
+  "privateWrites": 0
+}
