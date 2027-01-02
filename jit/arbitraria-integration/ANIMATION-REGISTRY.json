@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "ANIM01-contact-pipeline-v1",
-  "status": "qualified",
+  "status": "qualifying-ANIM02-handoff",
   "authority": "Shared engine contact contract for new integrated actors; prior published witnesses are immutable historical evidence.",
   "core": "animation-contact-v1.mjs",
   "nativeMotion": "situated-contact-motion-v1.mjs",
@@ -22,14 +22,28 @@
     "situated-animal-projection-contact-v1.mjs": [
       "animation-contact-v1.mjs",
       "situated-animal-pose-contact-v1.mjs"
+    ],
+    "temporal-actor-portable-v1.mjs": [
+      "animation-prop-contact-v1.mjs",
+      "animation-contact-v1.mjs",
+      "visual-actor.mjs",
+      "visual-route-motion.mjs"
+    ],
+    "situated-civic-projection-portable-v1.mjs": [
+      "animation-prop-contact-v1.mjs",
+      "temporal-actor-portable-v1.mjs",
+      "situated-contact-motion-v1.mjs"
+    ],
+    "portable-shelter-projection-v1.mjs": [
+      "animation-prop-contact-v1.mjs"
     ]
   },
-  "consumer": "temporal-host-v62-camp-contact.mjs",
+  "consumer": "temporal-host-v63-camp-portable.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-contact-v1.mjs",
-    "situated-civic-projection-contact-v1.mjs"
+    "situated-civic-projection-portable-v1.mjs"
   ],
-  "witness": "living-camp-contact.html",
+  "witness": "living-portable-camps.html",
   "gates": {
     "unit": "tests/animation-contact-v1.mjs",
     "native": "tests/anim01-native.mjs",
@@ -117,5 +131,36 @@
     "admission": 53190877888,
     "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-camp-contact.html?pair=north-northeast&experiment=camp-favorable&at=24000&v=8bdd235683ab21e8f3c7999a864fb3398a326b6e&play=1",
     "evidence": "evidence/ANIM01-contact-pipeline-and-camp-recovery.json"
+  },
+  "adaptorsHistory": [
+    {
+      "consumer": "temporal-host-v62-camp-contact.mjs",
+      "requiredProjectionImports": [
+        "situated-animal-projection-contact-v1.mjs",
+        "situated-civic-projection-contact-v1.mjs"
+      ],
+      "witness": "living-camp-contact.html",
+      "release": {
+        "source": "159b43cb49929d03dc9e3765aa12511f508bb04a",
+        "publication": "8bdd235683ab21e8f3c7999a864fb3398a326b6e",
+        "native": 53190087217,
+        "browser": 53190877990,
+        "live": 53191145378,
+        "admission": 53190877888,
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-camp-contact.html?pair=north-northeast&experiment=camp-favorable&at=24000&v=8bdd235683ab21e8f3c7999a864fb3398a326b6e&play=1",
+        "evidence": "evidence/ANIM01-contact-pipeline-and-camp-recovery.json"
+      }
+    }
+  ],
+  "extensions": {
+    "ANIM02-portable-prop-contact": {
+      "module": "animation-prop-contact-v1.mjs",
+      "projection": "portable-shelter-projection-v1.mjs",
+      "browser": "tests/civdev02-browser.mjs",
+      "sameIdentity": true,
+      "gripToleranceM": 0.025,
+      "boundaryJumpToleranceM": 0.025,
+      "negativeRequired": true
+    }
   }
 }
