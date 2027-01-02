@@ -155,12 +155,31 @@
     ],
     "farm-tools-atlas-v2.mjs": [
       "visual-actor.mjs"
+    ],
+    "depot-contact-v1.mjs": [
+      "animation-prop-contact-v1.mjs"
+    ],
+    "temporal-actor-depot-v1.mjs": [
+      "climb-contact-motion-v1.mjs",
+      "stepped-contact-motion-v1.mjs",
+      "animation-contact-v2.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-prop-contact-v1.mjs",
+      "farm-tools-atlas-v2.mjs",
+      "depot-contact-v1.mjs"
+    ],
+    "situated-civic-projection-habitation-traversal-v8.mjs": [
+      "temporal-actor-depot-v1.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v2.mjs",
+      "habitation-traversal-motion-v5.mjs"
     ]
   },
-  "consumer": "temporal-host-v72-camp-soil-work.mjs",
+  "consumer": "temporal-host-v73-village-depot.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-habitation-traversal-v7.mjs"
+    "situated-civic-projection-habitation-traversal-v8.mjs"
   ],
   "witness": "living-atlas-soil-work.html",
   "gates": {
@@ -562,5 +581,15 @@
     "observer": 53273451013,
     "next": "CIVDEV04A-native-village-depot-adoption",
     "live": 53273451013
+  },
+  "depotContact": {
+    "status": "qualification-pending",
+    "native": "capsule/civilization/village-depot-v1.mjs",
+    "module": "depot-contact-v1.mjs",
+    "actor": "temporal-actor-depot-v1.mjs",
+    "projection": "situated-civic-projection-habitation-traversal-v8.mjs",
+    "browser": "tests/civdev04a-browser.mjs",
+    "unit": "tests/animation-depot-contact-v1.mjs",
+    "gate": "native paid rack target, actual carried origin shares and actual hand/cargo matrix contact, no pre-receipt inventory, full and sealed control"
   }
 }
