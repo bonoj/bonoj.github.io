@@ -2,7 +2,7 @@
 // All angles/effort/feed derive from the actual native interval schedule, not frame time.
 import {createMachineProjection} from '../arbitraria-machinery/portable/v1/projection.mjs';
 import {evaluateCoordinates} from '../arbitraria-machinery/portable/v1/arbitraria-machinery/mechanism.mjs';
-import {villageSawBlueprint,sampleVillageSaw} from './capsule/civilization/native-village-saw-v1.mjs';
+import {villageSawBlueprint,sampleVillageSaw} from './capsule/civilization/native-village-saw-v2.mjs';
 export function createVillageSawProjection(T,scene,style,localWorld){
  const bp=villageSawBlueprint(),root=new T.Group();root.name='native paid floor portable saw';root.userData.projectionRole='physical';scene.add(root);
  const machine=createMachineProjection(T,bp.assembly,{inkStyle:style});root.add(machine.root);const ink=style.create(),metal=new T.MeshLambertMaterial({color:0x929a9e,flatShading:true}),dark=new T.MeshLambertMaterial({color:0x4c5049,flatShading:true}),wood=new T.MeshLambertMaterial({color:0x967349,flatShading:true}),warm=new T.MeshLambertMaterial({color:0xd3ac76,flatShading:true}),rawMat=new T.MeshLambertMaterial({color:0x9b7246,flatShading:true}),amber=new T.MeshLambertMaterial({color:0xbb955a,flatShading:true});
