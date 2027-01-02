@@ -52,3 +52,6 @@ Use bonoj/bonoj.github.io:execution/arbitraria-integration, under jit/arbitraria
 
 
 **Current capability witness:** [Managed herd and cultivation](https://bonoj.github.io/jit/arbitraria-integration/living-managed-husbandry.html?pair=north-northeast&experiment=camp-herd-open&at=25201&herd=1&play=1&v=d635686c140fcfb133d02338f06ad39dd2e4e507) · [Paid crop-fodder carriage](https://bonoj.github.io/jit/arbitraria-integration/living-managed-husbandry.html?pair=north-northeast&experiment=camp-herd-open&at=262900&actor=6&play=1&v=d635686c140fcfb133d02338f06ad39dd2e4e507). [Next active frontier](FRONTIER.json): CIVDEV03C.
+
+
+**Current civilization capability:** [Native paid early habitation](https://bonoj.github.io/jit/arbitraria-integration/living-early-habitation.html?pair=north-northeast&experiment=camp-herd-habitation-open&at=93000&hut=1&play=1&v=ea7295133a4b89c59f09202549e9429f4752fb70) · [Furnished home](https://bonoj.github.io/jit/arbitraria-integration/living-early-habitation.html?pair=north-northeast&experiment=camp-herd-habitation-open&at=242761&hut=1&play=1&v=ea7295133a4b89c59f09202549e9429f4752fb70) · [Habitation contract](HABITATION-CONTRACT.md). C2 interior and field work selected.

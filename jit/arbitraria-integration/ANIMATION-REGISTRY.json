@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "ANIM01-contact-pipeline-v1",
-  "status": "qualifying-habitation",
+  "status": "qualified",
   "authority": "Shared engine contact contract for new integrated actors; prior published witnesses are immutable historical evidence.",
   "core": "animation-contact-v2.mjs",
   "nativeMotion": "situated-contact-motion-v1.mjs",
@@ -174,14 +174,14 @@
     "No all-system requalification for non-animation changes; minimal gate for relevant source edits."
   ],
   "release": {
-    "source": "689a42dc4c74cf751345993de97efff5600b62fa",
-    "publication": "d635686c140fcfb133d02338f06ad39dd2e4e507",
-    "native": 53258534640,
-    "admission": 53258534410,
-    "browser": 53258534276,
-    "live": 53258873681,
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-managed-husbandry.html?pair=north-northeast&experiment=camp-herd-open&at=25201&herd=1&play=1&v=d635686c140fcfb133d02338f06ad39dd2e4e507",
-    "evidence": "evidence/CIVDEV03B-managed-herd-and-finite-care.json"
+    "source": "304763fce1e2de23699fab2ba669e09899ca696c",
+    "publication": "ea7295133a4b89c59f09202549e9429f4752fb70",
+    "native": 53260153933,
+    "admission": 53259939687,
+    "browser": 53260347000,
+    "live": 53260812433,
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-early-habitation.html?pair=north-northeast&experiment=camp-herd-habitation-open&at=93000&hut=1&play=1&v=ea7295133a4b89c59f09202549e9429f4752fb70",
+    "evidence": "evidence/CIVDEV03C1-paid-early-habitation.json"
   },
   "adaptorsHistory": [
     {
@@ -299,9 +299,10 @@
     "status": "qualified"
   },
   "habitation": {
-    "status": "qualifying",
+    "status": "qualified",
     "projection": "habitation-projection-v1.mjs",
     "actor": "situated-civic-projection-habitation-v1.mjs",
-    "gate": "arrived native work slot selects existing ACT work/haul/look semantic; phase parts only after actual paid receipt; existing stance/food/crop contact tests"
+    "gate": "arrived native work slot selects existing ACT work/haul/look semantic; phase parts only after actual paid receipt; existing stance/food/crop contact tests",
+    "browser": "tests/civdev03c1-browser.mjs"
   }
 }
