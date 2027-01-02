@@ -1,0 +1,19 @@
+name: Arbitraria C2B native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/c2b-native-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [camp-herd-habitation-nav4-soil-village, camp-herd-habitation-nav4-soil-sealed-village]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/c2b-native.mjs ${{ matrix.experiment }}
