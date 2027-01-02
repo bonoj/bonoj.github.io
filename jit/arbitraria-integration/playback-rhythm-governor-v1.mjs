@@ -1,0 +1,10 @@
+// Wall-time presentation controller. Requested rate is a ceiling, not time debt.
+// Estimate sustainable producer throughput; keep enough reserve to bridge bursts.
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+export function createRhythmGovernor({wall=0,world=0,rate=8,horizon=Infinity}={}){let last=wall,q=world,requested=rate,effective=rate,estimate=null,discardedWall=0,starved=0,productionSamples=0;
+ return {reset(t,w,r=requested){q=t;last=w;requested=r;effective=r<48||estimate===null?r:Math.min(r,Math.max(r*.10,estimate));},setRate(r){requested=clamp(r,1,64);effective=Math.min(effective,requested);},noteProduction(ticks,ms){if(!(ticks>0&&ms>=25))return;const sample=clamp(ticks/(120*ms/1000),.25,256),weight=clamp(ms/5000,.08,.50);estimate=estimate===null?sample:estimate+(sample-estimate)*weight;productionSamples++;},step(w,covered){const raw=Math.max(0,(w-last)/1000),dt=Math.min(raw,.25);last=w;discardedWall+=Math.max(0,raw-dt);const available=Math.max(0,covered-q),leadSec=available/(120*requested),safe=covered>=horizon?requested:Math.min(requested,available/(120*.55));let goal=requested;
+  // Low-rate efficient worlds keep requested speed. Under sustained overload,
+  // trade excess speed for a stable buffer rather than stop/burst catch-up.
+  if(covered<horizon&&estimate!==null&&leadSec<5)goal=clamp(estimate*.96+(leadSec-2.6)*requested/8,requested*.10,requested);
+  if(leadSec<1.4&&covered<horizon)goal=Math.min(goal,requested*(leadSec/1.4));
+  if(requested<48){const lowSafe=covered>=horizon?requested:Math.min(requested,available/(120*.80));effective=Math.min(lowSafe,effective+(requested-effective)*Math.min(1,dt*2.2));}else{const alpha=1-Math.exp(-dt/(goal<effective?1.15:2.8));effective=Math.min(safe,Math.max(0,effective+(goal-effective)*alpha));}const delta=Math.min(available,effective*120*dt);q=Math.min(horizon,q+delta);if(delta<=1e-7&&covered<horizon&&dt>0)starved++;return {tick:Math.floor(q+1e-8),effective,requested,estimate,lead:Math.max(0,covered-q),discardedWall,starved};},inspect(){return {effective,requested,world:q,estimate,productionSamples,discardedWall,starved}}};}
