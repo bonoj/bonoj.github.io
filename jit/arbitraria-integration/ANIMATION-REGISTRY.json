@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "ANIM01-contact-pipeline-v1",
-  "status": "qualified",
+  "status": "qualifying-habitation",
   "authority": "Shared engine contact contract for new integrated actors; prior published witnesses are immutable historical evidence.",
   "core": "animation-contact-v2.mjs",
   "nativeMotion": "situated-contact-motion-v1.mjs",
@@ -81,14 +81,20 @@
     "feed-parcel-projection-v1.mjs": [
       "animation-herd-contact-v1.mjs",
       "animation-prop-contact-v1.mjs"
+    ],
+    "situated-civic-projection-habitation-v1.mjs": [
+      "temporal-actor-husbandry-v1.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v1.mjs"
     ]
   },
-  "consumer": "temporal-host-v65-camp-husbandry.mjs",
+  "consumer": "temporal-host-v66-camp-habitation.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-husbandry-v1.mjs"
+    "situated-civic-projection-habitation-v1.mjs"
   ],
-  "witness": "living-managed-husbandry.html",
+  "witness": "living-early-habitation.html",
   "gates": {
     "unit": "tests/animation-contact-v1.mjs",
     "native": "tests/anim01-native.mjs",
@@ -231,6 +237,24 @@
         "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=27001&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=A&play=1",
         "evidence": "evidence/CIVDEV03A-canonical-cultivation-and-food-custody.json"
       }
+    },
+    {
+      "consumer": "temporal-host-v65-camp-husbandry.mjs",
+      "requiredProjectionImports": [
+        "situated-animal-projection-herd-v3.mjs",
+        "situated-civic-projection-husbandry-v1.mjs"
+      ],
+      "witness": "living-managed-husbandry.html",
+      "release": {
+        "source": "689a42dc4c74cf751345993de97efff5600b62fa",
+        "publication": "d635686c140fcfb133d02338f06ad39dd2e4e507",
+        "native": 53258534640,
+        "admission": 53258534410,
+        "browser": 53258534276,
+        "live": 53258873681,
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-managed-husbandry.html?pair=north-northeast&experiment=camp-herd-open&at=25201&herd=1&play=1&v=d635686c140fcfb133d02338f06ad39dd2e4e507",
+        "evidence": "evidence/CIVDEV03B-managed-herd-and-finite-care.json"
+      }
     }
   ],
   "extensions": {
@@ -273,5 +297,11 @@
     "unit": "tests/animation-herd-contact-v1.mjs",
     "gate": "actual feed packet grip and identity, receipt-driven herd response, sealed retaining correct shares; no fictitious mouth transfer",
     "status": "qualified"
+  },
+  "habitation": {
+    "status": "qualifying",
+    "projection": "habitation-projection-v1.mjs",
+    "actor": "situated-civic-projection-habitation-v1.mjs",
+    "gate": "arrived native work slot selects existing ACT work/haul/look semantic; phase parts only after actual paid receipt; existing stance/food/crop contact tests"
   }
 }
