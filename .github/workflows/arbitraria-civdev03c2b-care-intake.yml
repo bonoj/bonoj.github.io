@@ -1,0 +1,15 @@
+name: Arbitraria CIVDEV03C2B care intake
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/civdev03c2b-care-intake-request.json]
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/civdev03c2b-care-intake.mjs
