@@ -234,12 +234,19 @@
       "animation-herd-behavior-v1.mjs",
       "farm-tools-atlas-v2.mjs",
       "habitation-traversal-motion-v5.mjs"
+    ],
+    "situated-civic-projection-habitation-traversal-v12.mjs": [
+      "temporal-actor-depot-v4.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v2.mjs",
+      "habitation-traversal-motion-v5.mjs"
     ]
   },
-  "consumer": "temporal-host-v77-workshop-mill.mjs",
+  "consumer": "temporal-host-v78-workshop-rhythm.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-habitation-traversal-v11.mjs"
+    "situated-civic-projection-habitation-traversal-v12.mjs"
   ],
   "witness": "living-atlas-soil-work.html",
   "gates": {
@@ -762,5 +769,15 @@
     "observer": 53286924422,
     "next": "CIVDEV05C1-interdependent-craft-recipe-and-transport",
     "live": 53286924422
+  },
+  "rhythmPresentation": {
+    "status": "qualification-pending",
+    "owner": "present-canonical-camp-habitation-traversal-owner-v13.mjs",
+    "consumer": "temporal-host-v78-workshop-rhythm.mjs",
+    "adapter": "situated-civic-projection-habitation-traversal-v12.mjs",
+    "profile": "tests/rhythm-rate-profile-v2.mjs",
+    "exact": "tests/rhythm-exact-browser-v1.mjs",
+    "native": "tests/rhythm-native-v2.mjs",
+    "gate": "exact native checkpoint/digest continuity; compact current projection only; same actual crank/feet/stock and no wall-time debt"
   }
 }
