@@ -16,3 +16,8 @@ Native 53275281579; animation admission 53275014520; browser 53275445730; live 5
 ## Workshop coexistence
 
 CIVDEV04B1 new favorable explicitly supplied construction bill does not modify operational depot quantity (60) or prior actual physical visits. Later revision-derived origin IDs differ in this changed genesis, but each history preserves its own original lot custody. [Witness](https://bonoj.github.io/jit/arbitraria-integration/living-village-workshop.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-village&at=687001&fabricRole=workshop&inside=1&play=1&v=c95ed3a12d0177fcd491b3420e3a6ab019e720f9) · [Contract](VILLAGE-WORKSHOP-CONTRACT.md).
+
+
+## Subsequent actual communal allocation
+
+CIVDEV04B2 retrieves the stored60 from the actual first paid rack, transports and hands it off through the same origin-lot ledger, then consumes it. The final warehouse does not hold60 anymore in the market scenario; previous CIVDEV04A/B1 remain immutable comparator histories. See [Market contract](VILLAGE-MARKET-CONTRACT.md).
