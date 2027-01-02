@@ -1,0 +1,9 @@
+// Generic new climb contact mode; NAV03 stair and NAV02 ramp modes remain unchanged.
+import {sampleHabitationEntity as prior,habitationSupport as priorSupport,habitationElevation as priorElevation} from './habitation-traversal-motion-v4.mjs';
+import {sampleClimbVisit,realizeClimbSample} from './climb-contact-motion-v1.mjs';
+import {resolveSupport,stationaryContactContext,validateTraversalLease} from './climb-support-registry-v3.mjs';
+import {sampleRhythmEntity} from './situated-contact-motion-v1.mjs';
+const req=(x,m)=>{if(!x)throw Error(m)},read=ground=>(x,z)=>ground(x-252,z-252);
+export function sampleHabitationEntity(m,entity,cell,tick,n,s,heights,behavior,ground,intent){if(!intent?.climbPlatform)return prior(m,entity,cell,tick,n,s,heights,behavior,ground,intent);const {registry,keys}=intent.traversal,v=intent.visit,q=sampleRhythmEntity(m,entity,cell,tick,n,s,heights,cell===intent.cell?null:behavior,ground);if(v&&tick>=v.start&&tick<=v.exited){const a=sampleClimbVisit(v,tick);req(validateTraversalLease(registry,a.lease),'stale active climb');return {...q,...realizeClimbSample(a),climbBoxes:intent.collisionBoxes,route:null,routeId:a.event??v.id+':dwell',habitationVisit:v.id,nativeCell:cell,cell};}const support=resolveSupport(registry,keys.groundId,q.position[0]+252,q.position[2]+252,read(ground));req(support,'actual platform ground stance absent');return {...q,position:[support.worldPoint[0]-252,support.y,support.worldPoint[2]-252],supportId:support.id,supportKind:support.kind,supportLocal:support.localPoint,supportRevision:support.revision,traversalContact:stationaryContactContext(registry,support.id,{terrain:read(ground)})};}
+export const habitationSupport=(intent,x,z,ground,id,lease)=>priorSupport(intent,x,z,ground,id,lease);
+export const habitationElevation=(intent,ground,q)=>q?.climbContacts?ground:priorElevation(intent,ground,q);
