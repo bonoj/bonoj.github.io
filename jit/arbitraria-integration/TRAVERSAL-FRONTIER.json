@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "track": "civilization/traversal",
+  "status": "ready-selected",
+  "milestone": "NAV01-native-support-surfaces-and-portals",
+  "at": "2027-01-02T07:02:58.314Z",
+  "question": "Can paid terrain and constructed support faces become reusable native traversal affordances without a global heightfield or per-building authored path?",
+  "next": "NAV01: extract C2A paid ramp/floor/doorway and actual terrain into a generic stable support and portal registry with explicit surface identity, capability envelope and assembly revision. No new decorative geometry. Preserve the same actual home visit and sealed-frame/ramp controls. Prove stacked supports at identical x,z are distinct, wrong layer/clearance/unpaid denial and same native work-slot arrival/return and ACT stance. Then NAV02 reusable multi-role interior graph, NAV03 stairs, NAV04 ladders. Restore C2B conserved terrain deformation as shared support-invalidation proof before NAV05 moving supports and NAV06 congestion/replanning as relevant. See TRAVERSAL.md. No private compute, no isolated projects, no broad visual regression; preserve natural history and actual soil intake.",
+  "plan": "TRAVERSAL.md",
+  "stages": [
+    {
+      "id": "NAV01",
+      "title": "Native support surfaces and portals",
+      "status": "ready-selected",
+      "output": "Generic admitted support faces, explicit surface-local coordinates and transition records; C2A native visit consumes registry.",
+      "gate": "Same paid house/ramp and three controls, stacked overlap identity, wrong layer/clearance/unpaid denial, unchanged stance."
+    },
+    {
+      "id": "NAV02",
+      "title": "General interior and exterior route graph",
+      "status": "planned",
+      "output": "Component-derived doors, passages, floors, workfaces and occupation destinations for home/workshop/warehouse; deterministic native graph search.",
+      "gate": "Differently rotated/layouted actual paid fabrics, no per-building route; actual destination, wall/furniture clearance and same native account/ACT support."
+    },
+    {
+      "id": "NAV03",
+      "title": "Stepped support and stair transitions",
+      "status": "planned",
+      "output": "Reusable stepped support operator, actual treads and floor transitions, native ascent/descent and per-contact tread identity.",
+      "gate": "Actual paid steps, varying direction/rise profiles, partial flight/blocked landing denial; no snapping, sliding, penetration or wrong floor."
+    },
+    {
+      "id": "NAV04",
+      "title": "Vertical climb affordances",
+      "status": "planned",
+      "output": "Generic climb connector, approach/engage/ascend/descend/transfer/release using actual modeled hand and foot supports.",
+      "gate": "Paid fixed generic ladder in the integrated world, actual rung identities and alternating contacts; partial/blocked/capability denial; no invented support."
+    },
+    {
+      "id": "CIVDEV03C2B",
+      "title": "Conserved physical atlas soil and support invalidation",
+      "status": "parked-ready-after-NAV04",
+      "output": "Resume actual field C hoe care and signed cut/fill, route-support revision invalidates only affected edges.",
+      "gate": "Exact local mesh/refinement, crops/ACT/water actual, paid house/ramp disjoint, stale/valid routes distinguished."
+    },
+    {
+      "id": "NAV05",
+      "title": "Moving support frames and transfers",
+      "status": "planned-post-soil-or-natural-demand",
+      "output": "Time-varying rigid support frame, actual alignment for boarding/alighting and relative contact on moving platform/deck; existing native machinery clock.",
+      "gate": "Generic moving platform in actual world; local contact stable despite world movement; deny misaligned transfer."
+    },
+    {
+      "id": "NAV06",
+      "title": "Shared occupancy, closure and replanning",
+      "status": "planned",
+      "output": "Capacity/leases, conflicting use, support revision, blocked/withdrawn route and ordinary replanning; macro/meso graph connected to micro affordances.",
+      "gate": "Multiple actual actors, blocked route resolves without phantom traversal, hanging clock or leaked native custody."
+    },
+    {
+      "id": "NAV07",
+      "title": "Consolidation and village adoption",
+      "status": "planned",
+      "output": "One reusable traversal contract for actual buildings and terrain; CIVDEV04 consumes qualified capability.",
+      "gate": "Native/browser/live cross-use, exact recovery and immutable prior witnesses."
+    }
+  ],
+  "parkedSoil": {
+    "milestone": "CIVDEV03C2B-conserved-atlas-field-soil-work",
+    "next": "CIVDEV03C2B — conserved physical field work on the actual canonical atlas. Preserve C2A paid house/ramp, real doorway visits, crop/food and herd owners unchanged. Reuse AGR06B soil-work-v1.mjs createSoilWork/soilWorkOffer/commitSoilCare/verifySoilWork and the real farmWorkLease in farm-tools-atlas-v1.mjs. First recover actual growing-crop hoe job with exact native actor/cell/epoch, paid kit, arrived interval and actual cardinal rowWorld target; extract shared pure lease from the existing native farmIntent/registered visual adapter, transform global native x,z to actual NE owner-local x,z (subtract 252 on both). Narrowly extend donor offer for x or z oriented rowWorld and actual resolved native meso terrain sampling (not coarse bilinear height or renderer-generated row). Preserve signed micrometre lattice, bounds/grade/dry checks, ±8mm finite stroke, exact equal cut/fill and no nutrient/mass issuance. Use actual 127² NE owner heights/water, four adjacent dry nodes, real growing epoch; sealed control preserves zero offsets while crop care proceeds. Native owner checkpoint stores exact soil state and one receipt per accepted lease. The AGR06B physical-tilth-v2.mjs donor used 124 coarse cells×16 at 504m (1984 intervals), but atlas-meso-surface-v1.mjs has 126 actual 4m cells: do NOT call original tilth mesh with mismatched lattice or replace atlas. Keep existing micro lattice and make a local exact common refinement of native meso triangular faces and affected signed hat support triangles (clip as terrain-fitted-support-v1 / existing parent replacement operator), add delta once; preserve original native triangles outside affected cells, exact zero net integral. Compose surface.sample = original meso sample + sampleMicro in both native and projection; dirty only intersected existing chunks plus normals halo, use meso-world-projection-rhythm-v1 existing chunk cache/parent replacements and LOD, no overlay/z-fight, no atlas/full mesh regeneration. Update only affected crop root matrices via crop-projection-v5 updateGround and same ACT feet/hoe tip via shared globalSurface. Preserve water owner/level/custody and reject wet work; local geometry may affect visual water clipping only if actually necessary, uncalibrated subcell hydrology not claimed. Explicitly prove crop edit support disjoint from fitted home/ramp and prior paid geometric contacts unchanged. Actual native receipt + exact checkpoint replay, open vs sealed and wet/steep/no-lease controls, actual rendered micro vertex/delta/volume and world contact verification, stable untouched chunks/actor IDs, concurrent world activity and no midnight holds. Event-ready integrated witness and exact scoped public deployment; then CIVDEV04 village morphology/paid storage. No private compute, no isolated project or texture/shadow detour. Keep the honest millimetre-scale relief in the normal camera; if visual confirmation needs help, a toggle may show measured cut/fill nodes or a small actual before/after probe, never exaggerate the canonical height change or author decorative stock. The read-only first candidate's hat support sits at least 16.61m from the actual paid footing or ramp; revalidate that separation against the actual accepted offer. Read-only native intake evidence/CIVDEV03C2B-care-intake.json is already qualified as discovery: nine actual accepted care jobs over days 1–5. First p9 field C, local cell2434/global36832, epoch1, coverage0.65, actual paid hoe kit, arrived111001 and completes116401, heading0; actual NE station [-168,19.48136,-176], row [-168,-175.505514858], dry, base row height19.484011182. Unmodified AGR06B offer identifies cut597816/fill599801 ±8000µm, slope .110236 and exact candidate net0 (0.516L each), not yet committed or rendered. Use this first, then actual east/west care at120001/184001 for rotated-row contract.",
+    "question": "Can actual arrived hoe work move finite signed local soil on the same canonical atlas without losing exact native surface/crop/contact ownership?",
+    "comparator": "actual arrived paid hoe care and exact signed physical cut/fill vs sealed or wet/invalid work",
+    "status": "ready-parked-for-traversal",
+    "plan": "SOIL-WORK-ATLAS-CONTRACT.md",
+    "intake": "evidence/CIVDEV03C2B-care-intake.json",
+    "lastActual": "CIVDEV03C2A-paid-habitation-access-and-interior-visits",
+    "evidence": "evidence/CIVDEV03C2A-paid-habitation-access-and-interior-visits.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-home-access.html?pair=north-northeast&experiment=camp-herd-habitation-access-open&at=309121&hut=1&inside=1&play=1&v=abd54d7f69c91abd510e208742ed32a55866a9c7",
+    "reason": "Human observed qualified ramp entry and selected general support/locomotion before broader terrain work; preserve actual care intake and resume after traversal foundation."
+  },
+  "existingAuthority": {
+    "lastActual": "CIVDEV03C2A-paid-habitation-access-and-interior-visits",
+    "evidence": "evidence/CIVDEV03C2A-paid-habitation-access-and-interior-visits.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-home-access.html?pair=north-northeast&experiment=camp-herd-habitation-access-open&at=309121&hut=1&inside=1&play=1&v=abd54d7f69c91abd510e208742ed32a55866a9c7",
+    "source": "habitation-access-motion-v1.mjs",
+    "construction": "capsule/construction/terrain-fitted-support-access-v3.mjs",
+    "nativeRoute": "situated-contact-motion-turn-v2.mjs",
+    "contact": "animation-contact-v2.mjs",
+    "geography": "capsule/civilization/canonical-route-field-v1.mjs",
+    "support": "kernel/support.mjs",
+    "architecture": "capsule/architecture/family-grammar.mjs"
+  },
+  "policy": {
+    "privateCompute": false,
+    "privateWrites": false,
+    "canonicalAdoption": false,
+    "scope": "same integrated world, finite native custody, exact scoped public qualification"
+  }
+}

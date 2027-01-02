@@ -13,3 +13,15 @@ CIVDEV03C2B — conserved physical field work on the actual canonical atlas. Pre
 - [Signed lattice and offer/commit](soil-work-v1.mjs), [old refined-lattice mesh](physical-tilth-v2.mjs), [actual care lease](farm-tools-atlas-v1.mjs), [native farm](capsule/civilization/canonical-farm-husbandry-v1.mjs).
 - [Canonical source mesh](atlas-meso-surface-v1.mjs), [actual chunk projection](meso-world-projection-rhythm-v1.mjs), [crop root updates](crop-projection-v5.mjs), [clipped meso fitting](capsule/construction/terrain-fitted-support-access-v3.mjs).
 - [Qualified AGR06B evidence](evidence/AGR06B-conserved-local-soil-work.json). Preserve source asset and all older witnesses; new exact scenario only.
+
+
+## Earthworks beyond superficial hoe care — durable extension
+
+Human explicitly confirmed future trenches, pits and embankments. The bounded ±8mm C2B crop-care profile is not a limit on the terrain machinery. Inherit conserved cut/fill rather than reauthoring terrain.
+
+- **EW01 local signed field work:** C2B exact native care lease, sparse micrometre lattice, no invented soil mass, atlas local geometry and affected support revisions.
+- **EW02 general cut/fill volume:** actual survey/need, finite paid work and typed material removal/transport/staging/deposit. Adopt existing IV/LND local earthwork `kernel/earthwork-v6.mjs` and AGR `soil-work-v1.mjs` with scale-aware material/volume accounting. Trenches, pits and banks must come from actual dated source, not unlimited height brush or extraction from unknown substrate. No physical engineering rating.
+- **EW03 deep signed-solid excavation:** where a column has multiple surfaces or overhang/undercut, reuse DT004R1 signed-solid patch and exact atlas interface. Preserve seams, actual material layers and water/erosion conditions, localized edits and explicit unsupported queries. Do not infer a traversable cavity from a heightfield.
+- **EW04 integrated earthworks:** native need, actual labor, spoil custody and changed support faces. Traversal registry invalidates/requalifies affected edges only. A new bank may admit a route; a removed surface may deny one until an actual connector is built. No renderer-issued routes or stock.
+
+[Traversal program](TRAVERSAL.md) supplies support IDs, portals and contact interfaces. C2B stays ready with actual field C event intake while traversal foundation advances.

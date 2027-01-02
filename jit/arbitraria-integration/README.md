@@ -58,3 +58,6 @@ Use bonoj/bonoj.github.io:execution/arbitraria-integration, under jit/arbitraria
 
 
 **Current civilization capability:** [Actual home entry and exit](https://bonoj.github.io/jit/arbitraria-integration/living-home-access.html?pair=north-northeast&experiment=camp-herd-habitation-access-open&at=309121&hut=1&inside=1&play=1&v=abd54d7f69c91abd510e208742ed32a55866a9c7) · [Interior](https://bonoj.github.io/jit/arbitraria-integration/living-home-access.html?pair=north-northeast&experiment=camp-herd-habitation-access-open&at=310832&hut=1&inside=1&play=1&v=abd54d7f69c91abd510e208742ed32a55866a9c7) · [Next atlas soil-work contract](SOIL-WORK-ATLAS-CONTRACT.md).
+
+
+**[Situated traversal](TRAVERSAL.md) · [active traversal frontier](TRAVERSAL-FRONTIER.json)** — reusable supports, portals, stairs/climbing and moving supports; [conserved soil and earthworks](SOIL-WORK-ATLAS-CONTRACT.md) preserved.
