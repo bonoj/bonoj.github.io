@@ -27,3 +27,21 @@ One fed worker exported 1,200 native timber nutrient-equivalent quanta from matu
 ## CIVDEV05B — independent exact mill scope
 
 The manually operated world and powered favorable variant are different experiment scopes. Native replay to day 15: 17310ms; verified restore 3784ms. A new 5039740 byte gzip is exact to the powered source; owner hash, source, scope, state hash and scheduler time checked. Local browser direct entry 21697ms, live 16147ms, including remaining native advance and rendering; no physical-device timing claim. Mid-batch native replay equality and four real power events preserve history. [Index](mill-checkpoint-index-v1.json) · [evidence](evidence/CIVDEV05B-driven-sawmill-and-finite-power.json). No old anchor overwritten.
+
+
+## 2027-01-02T11:19:44.143Z — RHYTHM07A sustained observation and rate pacing
+
+The human noticed progressive recurring chop at 8×, worse at 16/32/64×. Matched day-16 baseline transmitted 29,854,010.7 bytes of causal observation per event, vs 407,875 early. Forty exact refreshed observations took 38.2077s vs 2.3856s direct native scheduler advance with identical exact digest. Late bounded delta mean 148,721.85 bytes (~201× smaller, excludes independent appearance buffers); compact current mean 2,131,851.5, fast native test 6.4116s including delta roundtrip assertions. Native early/late exact state SHA and full mill output/energy history match original owner. Every native event executes; no history removal. Exact audit at native day boundary, read-only appearance individually cadence-bounded, compact live packets explicitly distinguish last audit and current projection. Explicit native exact seek after fast playback uses deterministic direct entry; pause/resume retains prepared state. Rate controller never accumulates unavailable wall-time debt; high overload is regulated and actual rate shown. No geometry or actor fidelity downgrade, no new simulation clock.
+
+| Requested | Baseline actual | Final actual | Hard starvation frames | Preparing seconds |
+|---|---:|---:|---:|---:|
+| 8× | 7.36× | 7.82× | 40 → 0 | 5.20 → 0.12 |
+| 16× | 7.44× | 15.67× | 123 → 0 | 6.14 → 0.12 |
+| 32× | 10.25× | 30.65× | 180 → 0 | 48.83 → 0.12 |
+| 64× | 25.31× | 55.32× | 162 → 0 | 195.89 → 3.73 |
+
+Matched Pixel 7 viewport on runner/SwiftShader, ~33-second intervals, not a physical phone or absolute FPS benchmark. At 64× regulated effective samples ranged 44.1–64.0× instead of the interim 3–64× stop/burst behavior. Final live 8× achieved 7.84×, live 64× 38.72×; hard starvation 0/0. Actual GPU frame pacing remains device-dependent.
+
+[Contract](SUSTAINED-RHYTHM-CONTRACT.md) · [Evidence](evidence/RHYTHM07A-sustained-rhythm-qualification.json) · [Sustained world](https://bonoj.github.io/jit/arbitraria-integration/living-workshop-rhythm.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-mill-village&at=1140000&fabricRole=workshop&inside=1&play=1&v=772e603c22292e1409b351a8f967458957003101) · [Mill at work](https://bonoj.github.io/jit/arbitraria-integration/living-workshop-rhythm.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-mill-village&at=1250652&fabricRole=workshop&inside=1&play=1&v=772e603c22292e1409b351a8f967458957003101) · [Exact inspection](https://bonoj.github.io/jit/arbitraria-integration/living-workshop-rhythm.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-mill-village&at=1250712&fabricRole=workshop&inside=1&observe=exact&v=772e603c22292e1409b351a8f967458957003101).
+
+Inherit the qualified v13 camp/owner/worker/loader and v78 host: compact current frames, lossless deltas, independent read-only appearance paint and measured sustainable-rate governor; preserve full-native ledger/checkpoint and exact mode. Repeat sustained rate profiling only when time, observation, animation/cost or visual projection changes could materially affect it; otherwise affected-system gates only. The mill checkpoint remains admitted only after pinned original source/bytes/state verification and exact new-owner restore.
