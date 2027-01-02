@@ -224,15 +224,15 @@
     "No all-system requalification for non-animation changes; minimal gate for relevant source edits."
   ],
   "release": {
-    "source": "efa80a430563d3834f271a4a59ae755520a26f65",
-    "publication": "07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
-    "native": 53268762061,
-    "admission": 53268797130,
-    "browser": 53268797150,
-    "live": 53268967061,
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-village&at=310121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
-    "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-warehouse&at=309121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
-    "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json"
+    "source": "396ee3b0a2b087e7943bb0753de3b6f39991e259",
+    "publication": "0173849cdeff29ca4e01dcf8595f15e5cad7d133",
+    "native": 53270810143,
+    "admission": 53270647627,
+    "browser": 53270912483,
+    "live": 53271137810,
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-climb-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-village&at=311121&hut=1&fabricRole=platform&play=1&v=0173849cdeff29ca4e01dcf8595f15e5cad7d133",
+    "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-climb-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-rotated-village&at=311121&hut=1&fabricRole=platform&play=1&v=0173849cdeff29ca4e01dcf8595f15e5cad7d133",
+    "evidence": "evidence/NAV04-vertical-climb-affordances.json"
   },
   "adaptorsHistory": [
     {
@@ -495,13 +495,15 @@
     "live": 53268967061
   },
   "fixedClimb": {
-    "status": "qualification-pending",
+    "status": "qualified",
     "registry": "climb-support-registry-v3.mjs",
     "graph": "support-route-graph-v3.mjs",
     "motion": "climb-contact-motion-v1.mjs",
     "actor": "temporal-actor-climb-v1.mjs",
     "projection": "situated-civic-projection-habitation-traversal-v6.mjs",
     "browser": "tests/nav04-browser.mjs",
-    "gate": "actual paid rung and upper rail surfaces, native coordinated four-limb release and engagement, actual joint matrices, stable grips and stance, partial chain denied, prior steps and ramps retained"
+    "gate": "actual paid rung and upper rail surfaces, native coordinated four-limb release and engagement, actual joint matrices, stable grips and stance, partial chain denied, prior steps and ramps retained",
+    "evidence": "evidence/NAV04-vertical-climb-affordances.json",
+    "live": 53271137810
   }
 }
