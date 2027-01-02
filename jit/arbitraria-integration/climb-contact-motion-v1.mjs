@@ -25,6 +25,7 @@ function makeTimeline({registry,connector,heading,depart,id,terrain,boxes}){
  for(let i=0;i<F.length;i++){for(const side of names){const opposite=side==='left'?'right':'left';event({foot:{side,target:rungFoot(side,i)},handMove:{side:opposite,target:hand(opposite,i+gripOffset+1)},kind:'rung',dt:144});}}
  // On the final paid rung, transfer onto actual deck. Upper grips are on
  // separate paid rails, leaving the center opening unobstructed.
+ event({handMove:{side:'right',target:hand('right',F.length+rails.find(r=>r.source.side==='right').source.grips.length-1)},kind:'engage-upper-transfer',dt:132});
  event({foot:{side:'left',target:flat('left',landing,p.to,H)},kind:'transfer',dt:210});
  event({foot:{side:'right',target:flat('right',landing,p.to,H)},handMove:{side:'left',target:null},kind:'transfer',dt:210});
  event({handMove:{side:'right',target:null},kind:'release',dt:132});req(dist(root,landing)<1e-7,'climb transfer did not complete');return {id,depart,arrival:t,duration:t-depart,opening,closing:{feet:cp(feet),hands:cp(hands),root:root.slice(),heading:h},events,points:[native(ground),native(landing)],length:events.reduce((n,e)=>n+dist(e.rootFrom,e.rootTo),0),finalHeading:h};
