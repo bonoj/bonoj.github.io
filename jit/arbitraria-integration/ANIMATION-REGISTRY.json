@@ -193,12 +193,32 @@
       "animation-herd-behavior-v1.mjs",
       "farm-tools-atlas-v2.mjs",
       "habitation-traversal-motion-v5.mjs"
+    ],
+    "craft-contact-v1.mjs": [
+      "animation-prop-contact-v1.mjs"
+    ],
+    "temporal-actor-depot-v3.mjs": [
+      "climb-contact-motion-v1.mjs",
+      "stepped-contact-motion-v1.mjs",
+      "animation-contact-v2.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-prop-contact-v1.mjs",
+      "farm-tools-atlas-v2.mjs",
+      "depot-contact-v2.mjs",
+      "craft-contact-v1.mjs"
+    ],
+    "situated-civic-projection-habitation-traversal-v10.mjs": [
+      "temporal-actor-depot-v3.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v2.mjs",
+      "habitation-traversal-motion-v5.mjs"
     ]
   },
-  "consumer": "temporal-host-v75-village-market.mjs",
+  "consumer": "temporal-host-v76-workshop-craft.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-habitation-traversal-v9.mjs"
+    "situated-civic-projection-habitation-traversal-v10.mjs"
   ],
   "witness": "living-atlas-soil-work.html",
   "gates": {
@@ -677,5 +697,14 @@
     "observer": 53280840589,
     "next": "CIVDEV05A-native-workshop-craft-and-material-throughput",
     "live": 53280840589
+  },
+  "workshopCraft": {
+    "status": "qualification-pending",
+    "native": "capsule/civilization/native-workshop-craft-v1.mjs",
+    "contact": "craft-contact-v1.mjs",
+    "actor": "temporal-actor-depot-v3.mjs",
+    "projection": "situated-civic-projection-habitation-traversal-v10.mjs",
+    "browser": "tests/civdev05a-browser.mjs",
+    "gate": "actual arrived work/tool/raw, timed hand contact, finished/residue only at receipt, short and sealed, checkpoint exact"
   }
 }
