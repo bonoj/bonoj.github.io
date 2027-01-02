@@ -213,12 +213,33 @@
       "animation-herd-behavior-v1.mjs",
       "farm-tools-atlas-v2.mjs",
       "habitation-traversal-motion-v5.mjs"
+    ],
+    "saw-crank-contact-v1.mjs": [
+      "animation-prop-contact-v1.mjs"
+    ],
+    "temporal-actor-depot-v4.mjs": [
+      "climb-contact-motion-v1.mjs",
+      "stepped-contact-motion-v1.mjs",
+      "animation-contact-v2.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-prop-contact-v1.mjs",
+      "farm-tools-atlas-v2.mjs",
+      "depot-contact-v2.mjs",
+      "craft-contact-v1.mjs",
+      "saw-crank-contact-v1.mjs"
+    ],
+    "situated-civic-projection-habitation-traversal-v11.mjs": [
+      "temporal-actor-depot-v4.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v2.mjs",
+      "habitation-traversal-motion-v5.mjs"
     ]
   },
-  "consumer": "temporal-host-v76-workshop-craft.mjs",
+  "consumer": "temporal-host-v77-workshop-mill.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-habitation-traversal-v10.mjs"
+    "situated-civic-projection-habitation-traversal-v11.mjs"
   ],
   "witness": "living-atlas-soil-work.html",
   "gates": {
@@ -718,5 +739,15 @@
     "observer": 53283948399,
     "next": "CIVDEV05B-driven-sawmill-and-finite-power",
     "live": 53283948399
+  },
+  "poweredWorkshop": {
+    "status": "qualification-pending",
+    "native": "capsule/civilization/native-village-saw-v1.mjs",
+    "contact": "saw-crank-contact-v1.mjs",
+    "actor": "temporal-actor-depot-v4.mjs",
+    "projection": "situated-civic-projection-habitation-traversal-v11.mjs",
+    "machine": "village-saw-projection-v1.mjs",
+    "browser": "tests/civdev05b-browser.mjs",
+    "gate": "actual floor mount and route, real crank hand targets, MCH ratio and finite power intervals, native feed and output receipt, depleted/short/sealed"
   }
 }
