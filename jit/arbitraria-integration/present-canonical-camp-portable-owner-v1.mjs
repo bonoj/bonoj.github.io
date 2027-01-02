@@ -22,7 +22,7 @@ import {regionalSites} from './capsule/civilization/regional-sites.mjs';
 import {surveyAffordances} from './present-affordance-v1.mjs';
 import {weatherCalendar,intervalWeather} from './capsule/metabolism/season.mjs';
 import {createScheduler,makeCalendar,calendarAt,seconds} from './time-kernel-v4.mjs';
-import {createWildMotion,daySlots,sampleSituatedEntity,sampleRhythmEntity} from './situated-contact-motion-v1.mjs';
+import {createWildMotion,daySlots,sampleSituatedEntity,sampleRhythmEntity} from './situated-contact-motion-turn-v2.mjs';
 import {createWildlife} from './capsule/environment/wildlife-rhythm-v1.mjs';
 import {createTrophic} from './capsule/environment/trophic-civic-encounter-v1.mjs';
 import {GUILDS} from './capsule/qualification/sylva/ecology.mjs';

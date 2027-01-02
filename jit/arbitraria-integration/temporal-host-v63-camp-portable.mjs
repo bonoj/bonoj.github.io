@@ -1,6 +1,6 @@
 import {portableBehavior} from './animation-prop-contact-v1.mjs';
 import {createPortableShelter} from './portable-shelter-projection-v1.mjs';
-import {sampleRhythmEntity,sampleSituatedEntity} from './situated-contact-motion-v1.mjs';
+import {sampleRhythmEntity,sampleSituatedEntity} from './situated-contact-motion-turn-v2.mjs';
 import {createCropProjection} from './crop-projection-v5.mjs';
 import {createPhysicalTilth,installTilthTexture} from './physical-tilth-v2.mjs';
 import {createWorldVisibility} from './visibility-world-choice-v1.mjs';
@@ -29,7 +29,7 @@ import {foundationFootprint,createContactField,installContactFinish} from '../ar
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 import {createMesoProjection} from './meso-world-projection-rhythm-v1.mjs';
 import {createAtlasMesoSurface} from './atlas-meso-surface-v1.mjs';
-import {createSituatedAnimals} from './situated-animal-projection-contact-v1.mjs';
+import {createSituatedAnimals} from './situated-animal-projection-turn-v2.mjs';
 import {createSituatedCivic} from './situated-civic-projection-portable-v1.mjs';
 import {createCarcassProjection} from './carcass-projection-v1.mjs';
 

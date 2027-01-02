@@ -3,7 +3,7 @@
   "id": "ANIM01-contact-pipeline-v1",
   "status": "qualifying-ANIM02-handoff",
   "authority": "Shared engine contact contract for new integrated actors; prior published witnesses are immutable historical evidence.",
-  "core": "animation-contact-v1.mjs",
+  "core": "animation-contact-v2.mjs",
   "nativeMotion": "situated-contact-motion-v1.mjs",
   "adapters": {
     "temporal-actor-contact-v1.mjs": [
@@ -25,7 +25,7 @@
     ],
     "temporal-actor-portable-v1.mjs": [
       "animation-prop-contact-v1.mjs",
-      "animation-contact-v1.mjs",
+      "animation-contact-v2.mjs",
       "visual-actor.mjs",
       "visual-route-motion.mjs"
     ],
@@ -36,11 +36,20 @@
     ],
     "portable-shelter-projection-v1.mjs": [
       "animation-prop-contact-v1.mjs"
+    ],
+    "situated-animal-pose-turn-v2.mjs": [
+      "animation-contact-v2.mjs",
+      "visual-actor.mjs"
+    ],
+    "situated-animal-projection-turn-v2.mjs": [
+      "animation-contact-v2.mjs",
+      "situated-animal-pose-turn-v2.mjs",
+      "situated-contact-motion-turn-v2.mjs"
     ]
   },
   "consumer": "temporal-host-v63-camp-portable.mjs",
   "requiredProjectionImports": [
-    "situated-animal-projection-contact-v1.mjs",
+    "situated-animal-projection-turn-v2.mjs",
     "situated-civic-projection-portable-v1.mjs"
   ],
   "witness": "living-portable-camps.html",
@@ -162,6 +171,15 @@
       "boundaryJumpToleranceM": 0.025,
       "negativeRequired": true,
       "unit": "tests/animation-prop-contact-v1.mjs"
+    },
+    "ANIM01-turn-contact-qualification": {
+      "module": "animation-contact-v2.mjs",
+      "native": "situated-contact-motion-turn-v2.mjs",
+      "browser": "tests/civdev02-browser.mjs",
+      "unit": "tests/animation-turn-contact-v2.mjs",
+      "sameIdentity": true,
+      "initialHeadingRange": "0 to 180 degrees; actual rotation segment followed by translation",
+      "gates": "unchanged contact, excursion, swing and root displacement tolerances"
     }
   }
 }

@@ -1,7 +1,7 @@
 // ANIM01 contact realization adapter: ACT06 body and IK, shared world contacts,
 // semantic hands/attachments. Native root authority unchanged.
 import {portableSemantic,applyPortableSemantic} from './animation-prop-contact-v1.mjs';
-import {ANIMATION_PROFILES,contactPath,planContacts,humanFootGoals} from './animation-contact-v1.mjs';
+import {ANIMATION_PROFILES,contactPath,planContacts,humanFootGoals} from './animation-contact-v2.mjs';
 import {createFarmTools,solveFarmTool} from './farm-tools-v1.mjs';
 import {createHostActor} from '../arbitraria-visual/portable/v2/host-actor.mjs';
 import {HUMAN_RIG,evaluateActorPose,twoBone} from '../arbitraria-visual/portable/v2/visual-actor.mjs';
@@ -11,7 +11,7 @@ const R=HUMAN_RIG,clamp=x=>Math.max(0,Math.min(1,x)),mix=(a,b,w)=>a.map((v,i)=>v
 export function createTemporalActor(T,options){
  const actor=createHostActor(T,options),farmTools=options.farm?createFarmTools(T,actor.root,options.inkStyle):null;
  function project({nativeMotion,portableIntent=null,sampleTick=0,role,action,elevation,showCargo=false,showTool=false,farmTool=null,idleTick=null,idleSeed=0}){
-  const q=nativeMotion,path=contactPath(q),frame=planContacts({path,profile:ANIMATION_PROFILES.human,feet:[{id:'left',group:0,side:-R.hipX,fore:0},{id:'right',group:1,side:R.hipX,fore:0}]}),heading=q.heading,rootPoint=[q.position[0],elevation(q.position[0],q.position[2]),q.position[2]],feet=humanFootGoals(frame,rootPoint,heading,elevation,R),w=frame.moving?1:0,cycle=frame.phase*2,ground={root:rootPoint,heading,feet},base=evaluateActorPose({routeLength:R.preferredStride/2,cycle,motion:frame.moving?'gait':'idle',footGoals:feet});let pose=base;
+  const q=nativeMotion,path=contactPath(q,{tick:sampleTick}),frame=planContacts({path,profile:ANIMATION_PROFILES.human,feet:[{id:'left',group:0,side:-R.hipX,fore:0},{id:'right',group:1,side:R.hipX,fore:0}]}),heading=q.heading,rootPoint=[q.position[0],elevation(q.position[0],q.position[2]),q.position[2]],feet=humanFootGoals(frame,rootPoint,heading,elevation,R),w=frame.moving?1:0,cycle=frame.phase*2,ground={root:rootPoint,heading,feet},base=evaluateActorPose({routeLength:R.preferredStride/2,cycle,motion:frame.moving?'gait':'idle',footGoals:feet});let pose=base;
   // No lantern fixture or imaginary tool. Keep the existing non-lantern hand.
   const right=pose.arms.right,goal=[.27,pose.pelvisY-.055,.045-.20*Math.sin(2*Math.PI*pose.phase)*w];pose={...pose,arms:{...pose.arms,right:twoBone(right.origin,goal,right.upper,right.lower,[.25,-1,-.45])}};pose=composeActorAction(pose,actionState(action?.kind??'look',action?.phase??0,action?.target??null));let idleReceipt=null;if(idleTick!==null&&w===0){const phase=idleTick/120*.95+idleSeed,breath=Math.sin(phase*1.43),sway=Math.sin(phase*.61),pelvisY=pose.pelvisY+.007*breath,legs={},arms={};for(const [side,d] of [['left',-1],['right',1]]){legs[side]={...twoBone([d*R.hipX,pelvisY,0],feet[side].target,R.thigh,R.shin,[0,0,1]),...feet[side]};const a=pose.arms[side],goal=[a.end[0]+d*.012*sway,a.end[1]+.012*breath,a.end[2]+.025*Math.sin(phase*.83+d)];arms[side]=twoBone([d*R.shoulderX,pelvisY+R.shoulderY,0],goal,R.upperArm,R.forearm,[d*.25,-1,-.45]);}const yaw=.27*Math.sin(phase*.39)+.09*Math.sin(phase*.93),pitch=.055*Math.cos(phase*.73);pose={...pose,pelvisY,legs,arms,action:{...pose.action,head:{yaw,pitch}}};idleReceipt={phase,breath,sway,yaw,pitch,pelvisY};}
   const portable=portableSemantic(portableIntent,q,sampleTick,ground.root,pose.pelvisY);pose=applyPortableSemantic(pose,feet,portable);
