@@ -18,4 +18,4 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock three@0.160.0 three-mesh-bvh@0.8.3 playwright@1.51.1
       - run: npx playwright install chromium
-      - run: node jit/arbitraria-integration/tests/civdev04b2-browser.mjs ${{ matrix.mode }} --live
+      - run: node jit/arbitraria-integration/tests/civdev04b2-live.mjs ${{ matrix.mode }} --live
