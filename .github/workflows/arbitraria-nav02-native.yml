@@ -1,0 +1,38 @@
+name: Arbitraria NAV02 native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/nav02-native-request.json]
+jobs:
+  support-unit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/nav01-support-registry-unit.mjs
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [camp-herd-habitation-nav2-open, camp-herd-habitation-nav2-sealed, camp-herd-habitation-nav2-no-ramp]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/nav02-native.mjs ${{ matrix.experiment }}
+
+  warehouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/nav02-warehouse.mjs
