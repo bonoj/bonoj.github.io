@@ -261,15 +261,16 @@
     "No all-system requalification for non-animation changes; minimal gate for relevant source edits."
   ],
   "release": {
-    "source": "50e8fac93510f97252852d510766fba7162cad31",
-    "publication": "5d79e793069ea8edbb6b899068244f2307fa7385",
-    "native": 53272912316,
-    "admission": 53272912393,
-    "browser": 53273220373,
-    "live": 53273451013,
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-atlas-soil-work.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-village&at=111001&farm=C&play=1&v=5d79e793069ea8edbb6b899068244f2307fa7385",
-    "soilWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-atlas-soil-work.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-village&at=116401&farm=C&soil=1&v=5d79e793069ea8edbb6b899068244f2307fa7385",
-    "evidence": "evidence/CIVDEV03C2B-conserved-atlas-field-soil-work.json"
+    "source": "f81c0522b310eb77954d54ad4678ca802d4a2bc7",
+    "publication": "aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "native": 53275281579,
+    "admission": 53275014520,
+    "browser": 53275445730,
+    "live": 53275933069,
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-village&at=462000&actor=11&play=1&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "depositWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-village&at=464588&depot=1&fabricRole=warehouse&play=1&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "withdrawWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-village&at=516001&depot=1&fabricRole=warehouse&play=1&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "evidence": "evidence/CIVDEV04A-native-village-depot-adoption.json"
   },
   "adaptorsHistory": [
     {
@@ -583,13 +584,26 @@
     "live": 53273451013
   },
   "depotContact": {
-    "status": "qualification-pending",
+    "status": "qualified",
     "native": "capsule/civilization/village-depot-v1.mjs",
     "module": "depot-contact-v1.mjs",
     "actor": "temporal-actor-depot-v1.mjs",
     "projection": "situated-civic-projection-habitation-traversal-v8.mjs",
     "browser": "tests/civdev04a-browser.mjs",
     "unit": "tests/animation-depot-contact-v1.mjs",
-    "gate": "native paid rack target, actual carried origin shares and actual hand/cargo matrix contact, no pre-receipt inventory, full and sealed control"
+    "gate": "native paid rack target, actual carried origin shares and actual hand/cargo matrix contact, no pre-receipt inventory, full and sealed control",
+    "id": "CIVDEV04A-native-village-depot-adoption",
+    "contract": "VILLAGE-DEPOT-CONTRACT.md",
+    "evidence": "evidence/CIVDEV04A-native-village-depot-adoption.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-village&at=462000&actor=11&play=1&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "depositWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-village&at=464588&depot=1&fabricRole=warehouse&play=1&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "stockWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-village&at=466899&depot=1&fabricRole=warehouse&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "withdrawWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-village&at=516001&depot=1&fabricRole=warehouse&play=1&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "sealedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-sealed-village&at=466899&depot=1&fabricRole=warehouse&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "endWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-depot.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-village&at=575999&depot=1&fabricRole=warehouse&v=aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "publication": "aa6e4c50f1336984e3c2c9f0a16be0a1fc4f967c",
+    "observer": 53275933069,
+    "next": "CIVDEV04B1-native-paid-workshop-and-generic-occupation",
+    "live": 53275933069
   }
 }
