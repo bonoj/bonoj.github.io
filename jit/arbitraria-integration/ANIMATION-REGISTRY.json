@@ -300,16 +300,14 @@
     "No all-system requalification for non-animation changes; minimal gate for relevant source edits."
   ],
   "release": {
-    "source": "6305fcd466963930dc526d2bb0cfcea53cec8f2a",
-    "publication": "5cb5c1f26262ea3e4052e432debaba3627a86408",
-    "native": 53279290100,
-    "admission": 53279633640,
-    "browser": 53279633763,
-    "live": 53280840589,
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-market.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-village&at=735000&fabricRole=market&play=1&v=5cb5c1f26262ea3e4052e432debaba3627a86408",
-    "depositWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-market.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-village&at=906295&fabricRole=market&inside=1&play=1&v=5cb5c1f26262ea3e4052e432debaba3627a86408",
-    "recipientWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-village-market.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-village&at=951001&fabricRole=market&inside=1&play=1&v=5cb5c1f26262ea3e4052e432debaba3627a86408",
-    "evidence": "evidence/CIVDEV04B2-native-paid-market-and-communal-role.json"
+    "source": "27af0eb8f2d4308b8ddc452534ba9019bc509d18",
+    "publication": "ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "native": 53282229778,
+    "admission": 53282998535,
+    "browser": 53282998723,
+    "live": 53283948399,
+    "evidence": "evidence/CIVDEV05A-native-workshop-craft-and-material-throughput.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-workshop-craft.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-village&at=1250724&fabricRole=workshop&inside=1&play=1&v=ee0d078914a3afa9eeb693a9dc37219f246725d4"
   },
   "adaptorsHistory": [
     {
@@ -699,12 +697,26 @@
     "live": 53280840589
   },
   "workshopCraft": {
-    "status": "qualification-pending",
+    "status": "qualified",
     "native": "capsule/civilization/native-workshop-craft-v1.mjs",
     "contact": "craft-contact-v1.mjs",
     "actor": "temporal-actor-depot-v3.mjs",
     "projection": "situated-civic-projection-habitation-traversal-v10.mjs",
     "browser": "tests/civdev05a-browser.mjs",
-    "gate": "actual arrived work/tool/raw, timed hand contact, finished/residue only at receipt, short and sealed, checkpoint exact"
+    "gate": "actual arrived work/tool/raw, timed hand contact, finished/residue only at receipt, short and sealed, checkpoint exact",
+    "id": "CIVDEV05A-native-workshop-craft-and-material-throughput",
+    "contract": "WORKSHOP-CRAFT-CONTRACT.md",
+    "evidence": "evidence/CIVDEV05A-native-workshop-craft-and-material-throughput.json",
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-workshop-craft.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-village&at=1250724&fabricRole=workshop&inside=1&play=1&v=ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "harvestWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-workshop-craft.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-village&at=1164588&fabricRole=workshop&actor=5&play=1&v=ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "transitWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-workshop-craft.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-village&at=1177000&fabricRole=workshop&actor=5&play=1&v=ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "depositWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-workshop-craft.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-village&at=1236586&fabricRole=workshop&inside=1&play=1&v=ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "endWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-workshop-craft.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-village&at=1252886&fabricRole=workshop&inside=1&v=ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "sealedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-workshop-craft.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-sealed-village&at=1250724&fabricRole=workshop&inside=1&play=1&v=ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "shortWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-workshop-craft.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-soil-depot-workshop-market-craft-short-village&at=1195724&fabricRole=workshop&inside=1&play=1&v=ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "publication": "ee0d078914a3afa9eeb693a9dc37219f246725d4",
+    "observer": 53283948399,
+    "next": "CIVDEV05B-driven-sawmill-and-finite-power",
+    "live": 53283948399
   }
 }
