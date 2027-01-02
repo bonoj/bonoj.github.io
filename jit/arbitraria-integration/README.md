@@ -61,3 +61,6 @@ Use bonoj/bonoj.github.io:execution/arbitraria-integration, under jit/arbitraria
 
 
 **[Situated traversal](TRAVERSAL.md) · [active traversal frontier](TRAVERSAL-FRONTIER.json)** — reusable supports, portals, stairs/climbing and moving supports; [conserved soil and earthworks](SOIL-WORK-ATLAS-CONTRACT.md) preserved.
+
+
+**Current traversal capability:** [Addressable native supports](https://bonoj.github.io/jit/arbitraria-integration/living-native-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav-open&at=309121&hut=1&inside=1&play=1&v=f852a302b630cbedfc5308479ad7af4d5eb15356) · [Support contract](TRAVERSAL-SUPPORT-CONTRACT.md) · [Next traversal frontier](TRAVERSAL-FRONTIER.json).

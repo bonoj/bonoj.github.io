@@ -2,25 +2,29 @@
   "schema": 1,
   "track": "civilization/traversal",
   "status": "ready-selected",
-  "milestone": "NAV01-native-support-surfaces-and-portals",
-  "at": "2027-01-02T07:02:58.314Z",
-  "question": "Can paid terrain and constructed support faces become reusable native traversal affordances without a global heightfield or per-building authored path?",
-  "next": "NAV01: extract C2A paid ramp/floor/doorway and actual terrain into a generic stable support and portal registry with explicit surface identity, capability envelope and assembly revision. No new decorative geometry. Preserve the same actual home visit and sealed-frame/ramp controls. Prove stacked supports at identical x,z are distinct, wrong layer/clearance/unpaid denial and same native work-slot arrival/return and ACT stance. Then NAV02 reusable multi-role interior graph, NAV03 stairs, NAV04 ladders. Restore C2B conserved terrain deformation as shared support-invalidation proof before NAV05 moving supports and NAV06 congestion/replanning as relevant. See TRAVERSAL.md. No private compute, no isolated projects, no broad visual regression; preserve natural history and actual soil intake.",
+  "milestone": "NAV02-general-interior-exterior-route-graph",
+  "at": "2027-01-02T07:23:04.417Z",
+  "question": "Can actual differently laid-out paid home/workshop/storage fabrics offer component-derived portals and destinations to the same deterministic support-local path graph?",
+  "next": "NAV02 — general interior/exterior route graph and actual occupation destinations. Keep NAV01's explicit source/revision support IDs, world↔local transforms, paid portal leases and portal-local contact resolution; do not introduce max-height queries or per-building route scripts. Extract a reusable fabric-admission adapter from the C2A home adapter using actually paid family/component/fitted support data. Opening interfaces are explicit actual component apertures/boundaries (derive width, height, frame/rotation from paid wall/lintel parts, not role or an assumed center); permit flexible support shapes and overlapping floors. Derive deterministic candidate approach/destination stations around real occupation components (home bed/chest, warehouse racks, workshop bench/tool-store) using actual clearance/body envelope and support identity; operation eligibility is separate from destination, no free access or fictitious transfer. Build a local layered graph with stable support-local node identities, qualified within-support corridor edges and explicit portal transition edges; choose deterministic shortest feasible path using existing route-field/heap principles, validate swept actual body envelope against paid walls, furniture, support bounds and connecting joins (including head clearance), no diagonal wall bypass. Native coarse route arrives at actual external workface, then admitted subcell route uses existing work slot and contact sampler. Integrate at least two actual differently rotated or laid-out paid fabric roles in same cultivated/herd settlement (favorable finite bills, existing people, no duplicate population; adopt existing construction lifecycle, family and occupancy parts, not reauthor), direct event-ready observations instead of waiting for random demand. Verify routes use actual geometry/destinations and not hardcoded world coordinates, keep exact C2A home route comparator or explain legitimate graph-selected alternative. Match blocked/narrow aperture, sealed/unpaid portal, wrong layer, hidden obstacle, unavailable destination and stale affected revision negatives. Measured actual root/stance support identities and no arbitrary fallback, continuous global time, preserved crops/herd, exact native checkpoint, affected browser and live scoped release. Then NAV03 actual stepped support, NAV04 actual climb; resume parked C2B soil work with exact care intake. No private compute, no full-world rerun or isolated developer scene. The region terrain support identity is not an admitted ground route: measure actual local slope/water and collision along each candidate ground segment, never treat its registry grade placeholder as a traversability permit.",
   "plan": "TRAVERSAL.md",
   "stages": [
     {
       "id": "NAV01",
       "title": "Native support surfaces and portals",
-      "status": "ready-selected",
+      "status": "qualified",
       "output": "Generic admitted support faces, explicit surface-local coordinates and transition records; C2A native visit consumes registry.",
-      "gate": "Same paid house/ramp and three controls, stacked overlap identity, wrong layer/clearance/unpaid denial, unchanged stance."
+      "gate": "Same paid house/ramp and three controls, stacked overlap identity, wrong layer/clearance/unpaid denial, unchanged stance.",
+      "evidence": "evidence/NAV01-native-support-surfaces-and-portals.json",
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-native-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav-open&at=309121&hut=1&inside=1&play=1&v=f852a302b630cbedfc5308479ad7af4d5eb15356",
+      "contract": "TRAVERSAL-SUPPORT-CONTRACT.md"
     },
     {
       "id": "NAV02",
       "title": "General interior and exterior route graph",
-      "status": "planned",
+      "status": "ready-selected",
       "output": "Component-derived doors, passages, floors, workfaces and occupation destinations for home/workshop/warehouse; deterministic native graph search.",
-      "gate": "Differently rotated/layouted actual paid fabrics, no per-building route; actual destination, wall/furniture clearance and same native account/ACT support."
+      "gate": "Differently rotated/layouted actual paid fabrics, no per-building route; actual destination, wall/furniture clearance and same native account/ACT support.",
+      "plan": "TRAVERSAL.md"
     },
     {
       "id": "NAV03",
@@ -95,5 +99,9 @@
     "privateWrites": false,
     "canonicalAdoption": false,
     "scope": "same integrated world, finite native custody, exact scoped public qualification"
-  }
+  },
+  "lastActual": "NAV01-native-support-surfaces-and-portals",
+  "evidence": "evidence/NAV01-native-support-surfaces-and-portals.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-native-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav-open&at=309121&hut=1&inside=1&play=1&v=f852a302b630cbedfc5308479ad7af4d5eb15356",
+  "contract": "TRAVERSAL-SUPPORT-CONTRACT.md"
 }
