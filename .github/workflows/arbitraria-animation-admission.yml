@@ -33,5 +33,6 @@ jobs:
           if [ -n "$ANIM_BEFORE" ] && ! git cat-file -e "$ANIM_BEFORE^{commit}" 2>/dev/null; then git fetch --depth=1 origin "$ANIM_BEFORE"; fi
           node jit/arbitraria-integration/tests/animation-admission-v1.mjs
           node jit/arbitraria-integration/tests/animation-contact-v1.mjs
+          node jit/arbitraria-integration/tests/animation-prop-contact-v1.mjs
         env:
           ANIM_BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}
