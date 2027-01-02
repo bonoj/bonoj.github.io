@@ -1,0 +1,19 @@
+name: Arbitraria CIVDEV03C2A native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/civdev03c2a-native-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [camp-herd-habitation-access-open, camp-herd-habitation-access-sealed, camp-herd-habitation-access-no-ramp]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/civdev03c2a-native.mjs ${{ matrix.experiment }}
