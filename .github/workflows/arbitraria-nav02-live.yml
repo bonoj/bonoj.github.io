@@ -1,0 +1,37 @@
+name: Arbitraria NAV02 live
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/nav02-live-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [camp-herd-habitation-nav2-open, camp-herd-habitation-nav2-sealed, camp-herd-habitation-nav2-no-ramp]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock three@0.160.0 three-mesh-bvh@0.8.3 playwright@1.51.1
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/nav02-browser.mjs ${{ matrix.experiment }} --live
+
+  village:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        role: [home, warehouse]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock three@0.160.0 three-mesh-bvh@0.8.3 playwright@1.51.1
+      - run: npx playwright install chromium
+      - run: node jit/arbitraria-integration/tests/nav02-village-browser.mjs ${{ matrix.role }} --live

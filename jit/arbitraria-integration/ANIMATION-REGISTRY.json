@@ -101,14 +101,21 @@
       "animation-herd-behavior-v1.mjs",
       "farm-tools-atlas-v1.mjs",
       "habitation-traversal-motion-v2.mjs"
+    ],
+    "situated-civic-projection-habitation-traversal-v4.mjs": [
+      "temporal-actor-husbandry-v1.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v1.mjs",
+      "habitation-traversal-motion-v3.mjs"
     ]
   },
-  "consumer": "temporal-host-v68-camp-habitation-traversal.mjs",
+  "consumer": "temporal-host-v69-camp-habitation-traversal.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-habitation-traversal-v3.mjs"
+    "situated-civic-projection-habitation-traversal-v4.mjs"
   ],
-  "witness": "living-native-traversal.html",
+  "witness": "living-fabric-traversal.html",
   "gates": {
     "unit": "tests/animation-contact-v1.mjs",
     "native": "tests/anim01-native.mjs",
@@ -305,6 +312,24 @@
         "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-home-access.html?pair=north-northeast&experiment=camp-herd-habitation-access-open&at=309121&hut=1&inside=1&play=1&v=abd54d7f69c91abd510e208742ed32a55866a9c7",
         "evidence": "evidence/CIVDEV03C2A-paid-habitation-access-and-interior-visits.json"
       }
+    },
+    {
+      "consumer": "temporal-host-v68-camp-habitation-traversal.mjs",
+      "requiredProjectionImports": [
+        "situated-animal-projection-herd-v3.mjs",
+        "situated-civic-projection-habitation-traversal-v3.mjs"
+      ],
+      "witness": "living-native-traversal.html",
+      "release": {
+        "source": "d136fcb8879c1436a55c77a893e4bb26654bb3ab",
+        "publication": "f852a302b630cbedfc5308479ad7af4d5eb15356",
+        "native": 53265129201,
+        "admission": 53265024371,
+        "browser": 53265251793,
+        "live": 53265508881,
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-native-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav-open&at=309121&hut=1&inside=1&play=1&v=f852a302b630cbedfc5308479ad7af4d5eb15356",
+        "evidence": "evidence/NAV01-native-support-surfaces-and-portals.json"
+      }
     }
   ],
   "extensions": {
@@ -372,5 +397,15 @@
     "browser": "tests/nav01-browser.mjs",
     "unit": "tests/nav01-support-registry-unit.mjs",
     "projection": "habitation-projection-traversal-v3.mjs"
+  },
+  "fabricGraph": {
+    "status": "qualification-pending",
+    "module": "support-route-graph-v1.mjs",
+    "motion": "habitation-traversal-motion-v3.mjs",
+    "actor": "situated-civic-projection-habitation-traversal-v4.mjs",
+    "projection": "habitation-projection-traversal-v4.mjs",
+    "native": "tests/nav02-village.mjs",
+    "browser": "tests/nav02-village-browser.mjs",
+    "gate": "two actual paid independent fabric roles in same integrated camp, native root and foot supports, no stance switching, same time and physical custody, retained home comparator and sealed controls"
   }
 }
