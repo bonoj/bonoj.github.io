@@ -1,0 +1,21 @@
+name: Arbitraria CIVDEV05C1 native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/civdev05c1-native-request.json]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [open, sealed, depleted]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/civdev05c1-native.mjs ${{ matrix.mode }}
