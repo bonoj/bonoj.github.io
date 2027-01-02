@@ -1,0 +1,2324 @@
+{
+  "mode": "sealed",
+  "experiment": "camp-herd-habitation-nav4-soil-depot-workshop-sealed-village",
+  "opening": [
+    {
+      "receiver": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+      "budgetKey": "workshopStone",
+      "kind": "stone",
+      "quantity": 400,
+      "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot"
+    },
+    {
+      "receiver": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+      "budgetKey": "workshopTimber",
+      "kind": "timber",
+      "quantity": 1600,
+      "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:89:lot"
+    },
+    {
+      "receiver": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+      "budgetKey": "workshopAccess",
+      "kind": "timber",
+      "quantity": 200,
+      "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:90:lot"
+    },
+    {
+      "receiver": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+      "budgetKey": "workshopKit",
+      "kind": "tool",
+      "quantity": 100,
+      "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:91:lot"
+    }
+  ],
+  "checkpointRecovered": false,
+  "proof": [
+    {
+      "at": 575999,
+      "label": "preserved prior village",
+      "globalSHA": "2a31d5549f74fa2c5d37b1bdf9d1de486c2169de41524df71e07f861ad30376c",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36325,
+        "material": 2300,
+        "ration": 420,
+        "position": [
+          80,
+          19.296637,
+          68
+        ],
+        "heading": 0,
+        "supportId": null,
+        "supportKind": null,
+        "phase": "idle",
+        "authority": "workface"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 480,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        }
+      ],
+      "workshop": null
+    },
+    {
+      "at": 591000,
+      "label": "departure 8:15000",
+      "globalSHA": "fd64e3f1b30c19235354b7fb985c4f0506b39d4b6bd2f9c8834dd0b9eb05aa10",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36325,
+        "material": 2300,
+        "ration": 420,
+        "position": [
+          80,
+          19.296637,
+          68
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "travel",
+        "authority": "travel"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 480,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        }
+      ],
+      "workshop": {
+        "phase": "unreserved",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 0,
+        "reservedNative": 0,
+        "accessNative": 0,
+        "paidParts": [],
+        "delivery": null
+      }
+    },
+    {
+      "at": 593586,
+      "label": "arrival hut-reserve 8:15000",
+      "globalSHA": "49e9fa4c9c269d6b60674293829c21d9b1c04e469058eb9e2d0630fcffb1878e",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 2300,
+        "ration": 420,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "arrived",
+        "authority": "work"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 480,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        }
+      ],
+      "workshop": {
+        "phase": "unreserved",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 0,
+        "reservedNative": 0,
+        "accessNative": 0,
+        "paidParts": [],
+        "delivery": null
+      }
+    },
+    {
+      "at": 599346,
+      "label": "completed hut-reserve 8:15000",
+      "globalSHA": "ea17af267fc9760a7a525fa6b7cf74d57d3ad11764abcfd7edeca9dfa7aba3f5",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "idle",
+        "authority": "workface"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 480,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        }
+      ],
+      "workshop": {
+        "phase": "reserved",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 0,
+        "reservedNative": 2000,
+        "accessNative": 0,
+        "paidParts": [],
+        "delivery": null
+      }
+    },
+    {
+      "at": 603000,
+      "label": "departure 8:27000",
+      "globalSHA": "2ac7e2494b016f89fb725b356cc488b7f404db2003764c79c28a8eabc9ed6144",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "arrived",
+        "authority": "travel"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 480,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        }
+      ],
+      "workshop": {
+        "phase": "reserved",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 0,
+        "reservedNative": 2000,
+        "accessNative": 0,
+        "paidParts": [],
+        "delivery": null
+      }
+    },
+    {
+      "at": 603001,
+      "label": "arrival hut-foundation 8:27000",
+      "globalSHA": "9ff0d3479f915bd790c666a1fcfb2cf3bca9852341c9fa1a1b17aee05f07ca4b",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "arrived",
+        "authority": "work"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 480,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        }
+      ],
+      "workshop": {
+        "phase": "reserved",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 0,
+        "reservedNative": 2000,
+        "accessNative": 0,
+        "paidParts": [],
+        "delivery": null
+      }
+    },
+    {
+      "at": 608761,
+      "label": "completed hut-foundation 8:27000",
+      "globalSHA": "5d67c242eeea7f7cb3b99b4ef911b7bab911d6a492bc7cc1752b6302c5ae87c9",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "idle",
+        "authority": "workface"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 540,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 8
+        }
+      ],
+      "workshop": {
+        "phase": "foundation",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 400,
+        "reservedNative": 1600,
+        "accessNative": 0,
+        "paidParts": [
+          "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+        ],
+        "delivery": null
+      }
+    },
+    {
+      "at": 615000,
+      "label": "departure 8:39000",
+      "globalSHA": "a8477ce6ed9a4c96734f4f6c7194bff61f5e48732bdd5c33ad470a3bee793527",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "arrived",
+        "authority": "travel"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 540,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        }
+      ],
+      "workshop": {
+        "phase": "foundation",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 400,
+        "reservedNative": 1600,
+        "accessNative": 0,
+        "paidParts": [
+          "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+        ],
+        "delivery": null
+      }
+    },
+    {
+      "at": 615001,
+      "label": "arrival hut-frame 8:39000",
+      "globalSHA": "e4480771927dbe016c7d08a5907499f36e72d40cef572f26789c1f9710064300",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "arrived",
+        "authority": "work"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 540,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        }
+      ],
+      "workshop": {
+        "phase": "foundation",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 400,
+        "reservedNative": 1600,
+        "accessNative": 0,
+        "paidParts": [
+          "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+        ],
+        "delivery": null
+      }
+    },
+    {
+      "at": 620761,
+      "label": "completed hut-frame 8:39000",
+      "globalSHA": "212f484aa5390c4dbc94bb44c82b7f3495dae755daaf02f935c9d268b913e566",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "idle",
+        "authority": "workface"
+      },
+      "crop": {
+        "stock": 3048,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 9710,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 540,
+      "soil": {
+        "revision": 10,
+        "attempts": 10,
+        "applied": 10,
+        "declined": 0,
+        "nodes": 9,
+        "movedUnits": 72000,
+        "cutM3": 0.004646331945889697,
+        "fillM3": 0.004646331945889697,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 9
+        }
+      ],
+      "workshop": {
+        "phase": "foundation",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 400,
+        "reservedNative": 1600,
+        "accessNative": 0,
+        "paidParts": [
+          "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+        ],
+        "delivery": null
+      }
+    },
+    {
+      "at": 663000,
+      "label": "departure 9:15000",
+      "globalSHA": "07e673147421da9a7c846cc45bfd91802f54fb47ea74e05daebd4bfb75196070",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "arrived",
+        "authority": "travel"
+      },
+      "crop": {
+        "stock": 1880,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 10878,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 540,
+      "soil": {
+        "revision": 12,
+        "attempts": 12,
+        "applied": 12,
+        "declined": 0,
+        "nodes": 11,
+        "movedUnits": 88000,
+        "cutM3": 0.005678850156087408,
+        "fillM3": 0.005678850156087408,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        }
+      ],
+      "workshop": {
+        "phase": "foundation",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 400,
+        "reservedNative": 1600,
+        "accessNative": 0,
+        "paidParts": [
+          "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+        ],
+        "delivery": null
+      }
+    },
+    {
+      "at": 663001,
+      "label": "arrival hut-inspect 9:15000",
+      "globalSHA": "4f5d667084698183be9660b246233d7bc205a167408c15c9338121f465c6b740",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 360,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "arrived",
+        "authority": "work"
+      },
+      "crop": {
+        "stock": 1880,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 10878,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 540,
+      "soil": {
+        "revision": 12,
+        "attempts": 12,
+        "applied": 12,
+        "declined": 0,
+        "nodes": 11,
+        "movedUnits": 88000,
+        "cutM3": 0.005678850156087408,
+        "fillM3": 0.005678850156087408,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        }
+      ],
+      "workshop": {
+        "phase": "foundation",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 400,
+        "reservedNative": 1600,
+        "accessNative": 0,
+        "paidParts": [
+          "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+        ],
+        "delivery": null
+      }
+    },
+    {
+      "at": 668761,
+      "label": "completed hut-inspect 9:15000",
+      "globalSHA": "05171be5eab55ee40c3ff9d4be81c7548e503af50ca9602bba01d8a5db4afc8e",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 300,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "idle",
+        "authority": "workface"
+      },
+      "crop": {
+        "stock": 1880,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 10878,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 540,
+      "soil": {
+        "revision": 12,
+        "attempts": 12,
+        "applied": 12,
+        "declined": 0,
+        "nodes": 11,
+        "movedUnits": 88000,
+        "cutM3": 0.005678850156087408,
+        "fillM3": 0.005678850156087408,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 10
+        }
+      ],
+      "workshop": {
+        "phase": "foundation",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 400,
+        "reservedNative": 1600,
+        "accessNative": 0,
+        "paidParts": [
+          "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+        ],
+        "delivery": null
+      }
+    },
+    {
+      "at": 719999,
+      "label": "terminal workshop village",
+      "globalSHA": "afe30eb17988f1e44cd77d41fbf86a3947eed94f64bd401a85fa102d820b6243",
+      "actor": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+        "cell": 36831,
+        "material": 300,
+        "ration": 300,
+        "position": [
+          80,
+          19.26136,
+          76
+        ],
+        "heading": 0,
+        "supportId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:support:terrain:world:northeast",
+        "supportKind": "ground",
+        "phase": "idle",
+        "authority": "workface"
+      },
+      "crop": {
+        "stock": 0,
+        "initial": 2454,
+        "grown": 10304,
+        "harvested": 12758,
+        "lost": 0,
+        "propagated": 0,
+        "residual": 0
+      },
+      "consumed": 600,
+      "soil": {
+        "revision": 13,
+        "attempts": 13,
+        "applied": 13,
+        "declined": 0,
+        "nodes": 13,
+        "movedUnits": 96000,
+        "cutM3": 0.0061951092611862634,
+        "fillM3": 0.0061951092611862634,
+        "netM3": 0,
+        "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+      },
+      "depot": {
+        "held": 60,
+        "shares": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+            "units": 60
+          }
+        ]
+      },
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 12
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 12
+        },
+        {
+          "role": "platform",
+          "bounds": [
+            323.1,
+            324.43,
+            324.9,
+            326.22999999999996
+          ],
+          "installedNative": 2000,
+          "accessNative": 200,
+          "visits": 12
+        }
+      ],
+      "workshop": {
+        "phase": "foundation",
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "installedNative": 400,
+        "reservedNative": 1600,
+        "accessNative": 0,
+        "paidParts": [
+          "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+        ],
+        "delivery": null
+      }
+    }
+  ],
+  "terminal": {
+    "workshop": {
+      "role": "workshop",
+      "phase": "foundation",
+      "offer": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3",
+        "cell": 36831,
+        "world": [
+          332,
+          19.385164,
+          330.85
+        ],
+        "bounds": [
+          330.3,
+          328.95000000000005,
+          333.7,
+          332.75
+        ],
+        "workface": [
+          332,
+          19.26136,
+          328
+        ],
+        "offer": {
+          "dry": true,
+          "exactNativeContact": 0.000001,
+          "reliefM": 0.21221,
+          "distToEntryM": 1.150000000000034,
+          "qualification": "actual existing dry accessible footprint, no soil deformation or structural rating",
+          "protectedFootprintsChecked": 18,
+          "accessBounds": [
+            331.44,
+            328,
+            332.56,
+            328.95000000000005
+          ]
+        },
+        "footing": {
+          "base": 19.385164,
+          "top": 19.605164,
+          "reliefM": 0.21221,
+          "contactErrorM": 0.000001
+        },
+        "fabric": {
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3",
+          "fabricId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric",
+          "family": "woodland",
+          "originalRole": "workshop",
+          "placement": {
+            "x": 332,
+            "z": 330.85,
+            "base": 19.385164,
+            "angle": 0
+          },
+          "extent": [
+            3.4,
+            3.7628746462856273,
+            3.8
+          ]
+        }
+      },
+      "project": {
+        "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3",
+        "fabricId": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric",
+        "born": 599346,
+        "cost": 2000,
+        "role": "workshop",
+        "originalRole": "workshop",
+        "site": 36831,
+        "stage": "foundation",
+        "charges": [
+          400,
+          600,
+          700,
+          300
+        ],
+        "spent": 400,
+        "reserved": 1600,
+        "commissioned": null,
+        "abandonedTick": null,
+        "salvagedTick": null,
+        "condition": null,
+        "stageHistory": [
+          {
+            "tick": 599346,
+            "stage": "reserved",
+            "paid": 0,
+            "spent": 0,
+            "reserved": 2000
+          },
+          {
+            "tick": 608761,
+            "stage": "foundation",
+            "paid": 400,
+            "spent": 400,
+            "reserved": 1600
+          }
+        ],
+        "conditionHistory": []
+      },
+      "paidParts": [
+        "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+      ],
+      "installedNative": 400,
+      "reservedNative": 1600,
+      "accessNative": 0,
+      "denied": true,
+      "receipts": [
+        {
+          "at": 599346,
+          "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+          "cell": 36831,
+          "kind": "reserve",
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:8:civic:3:591000",
+          "workSlot": 591000,
+          "outcome": "reserved",
+          "paid": [
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:transfer:599346:636",
+              "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+              "day": 8,
+              "revision": 636,
+              "operation": "transfer",
+              "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+              "from": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+              "to": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:stock:3",
+              "units": 400,
+              "path": [
+                36831
+              ],
+              "distanceM": 0,
+              "unit": "millionth nutrient-equivalent"
+            },
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:transfer:599346:637",
+              "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+              "day": 8,
+              "revision": 637,
+              "operation": "transfer",
+              "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:89:lot",
+              "from": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+              "to": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:stock:3",
+              "units": 1600,
+              "path": [
+                36831
+              ],
+              "distanceM": 0,
+              "unit": "millionth nutrient-equivalent"
+            }
+          ],
+          "stock": 2000,
+          "installed": 0
+        },
+        {
+          "at": 608761,
+          "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+          "cell": 36831,
+          "kind": "foundation",
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:8:civic:3:603000",
+          "workSlot": 603000,
+          "outcome": "phase-paid",
+          "event": {
+            "tick": 608761,
+            "stage": "foundation",
+            "paid": 400,
+            "spent": 400,
+            "reserved": 1600
+          },
+          "material": "stone",
+          "paid": [
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:transfer:608761:654",
+              "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+              "day": 8,
+              "revision": 654,
+              "operation": "transfer",
+              "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+              "from": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:stock:3",
+              "to": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:installed:3",
+              "units": 400,
+              "path": [
+                36831
+              ],
+              "distanceM": 0,
+              "unit": "millionth nutrient-equivalent"
+            }
+          ],
+          "stock": 1600,
+          "installed": 400,
+          "parts": [
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+          ]
+        },
+        {
+          "at": 620761,
+          "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+          "cell": 36831,
+          "kind": "frame",
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:8:civic:3:615000",
+          "workSlot": 615000,
+          "outcome": "denied-phase",
+          "stage": "foundation",
+          "reason": "no actual place material transfer authority",
+          "before": {
+            "stock": [
+              {
+                "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:89:lot",
+                "units": 1600
+              }
+            ],
+            "installed": [
+              {
+                "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+                "units": 400
+              }
+            ]
+          },
+          "after": {
+            "stock": [
+              {
+                "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:89:lot",
+                "units": 1600
+              }
+            ],
+            "installed": [
+              {
+                "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+                "units": 400
+              }
+            ]
+          }
+        },
+        {
+          "at": 632761,
+          "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+          "cell": 36831,
+          "kind": "inspect",
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:8:civic:3:627000",
+          "workSlot": 627000,
+          "outcome": "inspected-partial",
+          "stage": "foundation",
+          "stock": 1600,
+          "installed": 400
+        },
+        {
+          "at": 668761,
+          "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+          "cell": 36831,
+          "kind": "inspect",
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:9:civic:3:663000",
+          "workSlot": 663000,
+          "outcome": "inspected-partial",
+          "stage": "foundation",
+          "stock": 1600,
+          "installed": 400
+        },
+        {
+          "at": 680761,
+          "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+          "cell": 36831,
+          "kind": "inspect",
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:9:civic:3:675000",
+          "workSlot": 675000,
+          "outcome": "inspected-partial",
+          "stage": "foundation",
+          "stock": 1600,
+          "installed": 400
+        },
+        {
+          "at": 692761,
+          "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+          "cell": 36831,
+          "kind": "inspect",
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:9:civic:3:687000",
+          "workSlot": 687000,
+          "outcome": "inspected-partial",
+          "stage": "foundation",
+          "stock": 1600,
+          "installed": 400
+        },
+        {
+          "at": 704761,
+          "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+          "cell": 36831,
+          "kind": "inspect",
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:9:civic:3:699000",
+          "workSlot": 699000,
+          "outcome": "inspected-partial",
+          "stage": "foundation",
+          "stock": 1600,
+          "installed": 400
+        }
+      ],
+      "visit": null,
+      "visits": [],
+      "occupants": [],
+      "delivery": null
+    },
+    "stock": {
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:stock:3",
+      "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+      "cell": 36831,
+      "capacity": 2000,
+      "role": "camp-stock",
+      "admittedDay": 8,
+      "held": 1600,
+      "shares": [
+        {
+          "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:89:lot",
+          "units": 1600
+        }
+      ]
+    },
+    "installed": {
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:installed:3",
+      "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+      "cell": 36831,
+      "capacity": 2000,
+      "role": "camp-installed",
+      "admittedDay": 8,
+      "held": 400,
+      "shares": [
+        {
+          "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+          "units": 400
+        }
+      ]
+    },
+    "kit": null,
+    "material": {
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+      "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+      "cell": 36831,
+      "capacity": 3600,
+      "role": "civic-material",
+      "admittedDay": 0,
+      "entity": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "held": 300,
+      "shares": [
+        {
+          "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:90:lot",
+          "units": 200
+        },
+        {
+          "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:91:lot",
+          "units": 100
+        }
+      ]
+    },
+    "roles": [
+      {
+        "role": "home",
+        "bounds": [
+          322.6,
+          312.09999999999997,
+          325.4,
+          315.2
+        ],
+        "installedNative": 2000,
+        "accessNative": 200,
+        "visits": [
+          {
+            "start": 309121,
+            "entered": 310732,
+            "exited": 314006,
+            "completedAt": 314761
+          },
+          {
+            "start": 330121,
+            "entered": 331732,
+            "exited": 335006,
+            "completedAt": 335761
+          },
+          {
+            "start": 381121,
+            "entered": 382732,
+            "exited": 386006,
+            "completedAt": 386761
+          },
+          {
+            "start": 402121,
+            "entered": 403732,
+            "exited": 407006,
+            "completedAt": 407761
+          },
+          {
+            "start": 453121,
+            "entered": 454732,
+            "exited": 458006,
+            "completedAt": 458761
+          },
+          {
+            "start": 474121,
+            "entered": 475732,
+            "exited": 479006,
+            "completedAt": 479761
+          },
+          {
+            "start": 525121,
+            "entered": 526732,
+            "exited": 530006,
+            "completedAt": 530761
+          },
+          {
+            "start": 546121,
+            "entered": 547732,
+            "exited": 551006,
+            "completedAt": 551761
+          },
+          {
+            "start": 597121,
+            "entered": 598732,
+            "exited": 602006,
+            "completedAt": 602761
+          },
+          {
+            "start": 618121,
+            "entered": 619732,
+            "exited": 623006,
+            "completedAt": 623761
+          },
+          {
+            "start": 669121,
+            "entered": 670732,
+            "exited": 674006,
+            "completedAt": 674761
+          },
+          {
+            "start": 690121,
+            "entered": 691732,
+            "exited": 695006,
+            "completedAt": 695761
+          }
+        ]
+      },
+      {
+        "role": "warehouse",
+        "bounds": [
+          340.95000000000005,
+          314.3,
+          344.75,
+          317.7
+        ],
+        "installedNative": 2000,
+        "accessNative": 200,
+        "visits": [
+          {
+            "start": 310121,
+            "entered": 311652,
+            "exited": 315041,
+            "completedAt": 315761
+          },
+          {
+            "start": 330921,
+            "entered": 332452,
+            "exited": 335841,
+            "completedAt": 336561
+          },
+          {
+            "start": 382121,
+            "entered": 383652,
+            "exited": 387041,
+            "completedAt": 387761
+          },
+          {
+            "start": 402921,
+            "entered": 404452,
+            "exited": 407841,
+            "completedAt": 408561
+          },
+          {
+            "start": 454121,
+            "entered": 455652,
+            "exited": 459041,
+            "completedAt": 459761
+          },
+          {
+            "start": 474921,
+            "entered": 476452,
+            "exited": 479841,
+            "completedAt": 480561
+          },
+          {
+            "start": 526121,
+            "entered": 527652,
+            "exited": 531041,
+            "completedAt": 531761
+          },
+          {
+            "start": 546921,
+            "entered": 548452,
+            "exited": 551841,
+            "completedAt": 552561
+          },
+          {
+            "start": 598121,
+            "entered": 599652,
+            "exited": 603041,
+            "completedAt": 603761
+          },
+          {
+            "start": 618921,
+            "entered": 620452,
+            "exited": 623841,
+            "completedAt": 624561
+          },
+          {
+            "start": 670121,
+            "entered": 671652,
+            "exited": 675041,
+            "completedAt": 675761
+          },
+          {
+            "start": 690921,
+            "entered": 692452,
+            "exited": 695841,
+            "completedAt": 696561
+          }
+        ]
+      },
+      {
+        "role": "platform",
+        "bounds": [
+          323.1,
+          324.43,
+          324.9,
+          326.22999999999996
+        ],
+        "installedNative": 2000,
+        "accessNative": 200,
+        "visits": [
+          {
+            "start": 311121,
+            "entered": 314673,
+            "exited": 318945,
+            "completedAt": 321801
+          },
+          {
+            "start": 331721,
+            "entered": 335273,
+            "exited": 339545,
+            "completedAt": 342401
+          },
+          {
+            "start": 383121,
+            "entered": 386673,
+            "exited": 390945,
+            "completedAt": 393801
+          },
+          {
+            "start": 403721,
+            "entered": 407273,
+            "exited": 411545,
+            "completedAt": 414401
+          },
+          {
+            "start": 455121,
+            "entered": 458673,
+            "exited": 462945,
+            "completedAt": 465801
+          },
+          {
+            "start": 475721,
+            "entered": 479273,
+            "exited": 483545,
+            "completedAt": 486401
+          },
+          {
+            "start": 527121,
+            "entered": 530673,
+            "exited": 534945,
+            "completedAt": 537801
+          },
+          {
+            "start": 547721,
+            "entered": 551273,
+            "exited": 555545,
+            "completedAt": 558401
+          },
+          {
+            "start": 599121,
+            "entered": 602673,
+            "exited": 606945,
+            "completedAt": 609801
+          },
+          {
+            "start": 619721,
+            "entered": 623273,
+            "exited": 627545,
+            "completedAt": 630401
+          },
+          {
+            "start": 671121,
+            "entered": 674673,
+            "exited": 678945,
+            "completedAt": 681801
+          },
+          {
+            "start": 691721,
+            "entered": 695273,
+            "exited": 699545,
+            "completedAt": 702401
+          }
+        ]
+      }
+    ],
+    "soil": {
+      "revision": 13,
+      "attempts": 13,
+      "applied": 13,
+      "declined": 0,
+      "nodes": 13,
+      "movedUnits": 96000,
+      "cutM3": 0.0061951092611862634,
+      "fillM3": 0.0061951092611862634,
+      "netM3": 0,
+      "authority": "bounded superficial local redistribution; exact signed refined-lattice volume; no calibrated density or subcell water solver"
+    },
+    "crop": {
+      "stock": 0,
+      "initial": 2454,
+      "grown": 10304,
+      "harvested": 12758,
+      "lost": 0,
+      "propagated": 0,
+      "residual": 0
+    },
+    "herd": {
+      "direct": 360,
+      "fodder": 360
+    },
+    "depot": {
+      "held": 60,
+      "shares": [
+        {
+          "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:farm:uptake:144000:259:lot",
+          "units": 60
+        }
+      ]
+    },
+    "residual": 3.017475158628713e-12
+  },
+  "receipt": [
+    {
+      "at": 599346,
+      "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "cell": 36831,
+      "kind": "reserve",
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:8:civic:3:591000",
+      "workSlot": 591000,
+      "outcome": "reserved",
+      "paid": [
+        {
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:transfer:599346:636",
+          "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+          "day": 8,
+          "revision": 636,
+          "operation": "transfer",
+          "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+          "from": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+          "to": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:stock:3",
+          "units": 400,
+          "path": [
+            36831
+          ],
+          "distanceM": 0,
+          "unit": "millionth nutrient-equivalent"
+        },
+        {
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:transfer:599346:637",
+          "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+          "day": 8,
+          "revision": 637,
+          "operation": "transfer",
+          "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:89:lot",
+          "from": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:person:3:material",
+          "to": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:stock:3",
+          "units": 1600,
+          "path": [
+            36831
+          ],
+          "distanceM": 0,
+          "unit": "millionth nutrient-equivalent"
+        }
+      ],
+      "stock": 2000,
+      "installed": 0
+    },
+    {
+      "at": 608761,
+      "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "cell": 36831,
+      "kind": "foundation",
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:8:civic:3:603000",
+      "workSlot": 603000,
+      "outcome": "phase-paid",
+      "event": {
+        "tick": 608761,
+        "stage": "foundation",
+        "paid": 400,
+        "spent": 400,
+        "reserved": 1600
+      },
+      "material": "stone",
+      "paid": [
+        {
+          "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:transfer:608761:654",
+          "scope": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village",
+          "day": 8,
+          "revision": 654,
+          "operation": "transfer",
+          "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+          "from": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:stock:3",
+          "to": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:account:habitation:installed:3",
+          "units": 400,
+          "path": [
+            36831
+          ],
+          "distanceM": 0,
+          "unit": "millionth nutrient-equivalent"
+        }
+      ],
+      "stock": 1600,
+      "installed": 400,
+      "parts": [
+        "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:habitation:3:fabric:ground-slab"
+      ]
+    },
+    {
+      "at": 620761,
+      "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "cell": 36831,
+      "kind": "frame",
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:8:civic:3:615000",
+      "workSlot": 615000,
+      "outcome": "denied-phase",
+      "stage": "foundation",
+      "reason": "no actual place material transfer authority",
+      "before": {
+        "stock": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:89:lot",
+            "units": 1600
+          }
+        ],
+        "installed": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+            "units": 400
+          }
+        ]
+      },
+      "after": {
+        "stock": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:89:lot",
+            "units": 1600
+          }
+        ],
+        "installed": [
+          {
+            "lot": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:camp:opening:0:88:lot",
+            "units": 400
+          }
+        ]
+      }
+    },
+    {
+      "at": 632761,
+      "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "cell": 36831,
+      "kind": "inspect",
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:8:civic:3:627000",
+      "workSlot": 627000,
+      "outcome": "inspected-partial",
+      "stage": "foundation",
+      "stock": 1600,
+      "installed": 400
+    },
+    {
+      "at": 668761,
+      "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "cell": 36831,
+      "kind": "inspect",
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:9:civic:3:663000",
+      "workSlot": 663000,
+      "outcome": "inspected-partial",
+      "stage": "foundation",
+      "stock": 1600,
+      "installed": 400
+    },
+    {
+      "at": 680761,
+      "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "cell": 36831,
+      "kind": "inspect",
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:9:civic:3:675000",
+      "workSlot": 675000,
+      "outcome": "inspected-partial",
+      "stage": "foundation",
+      "stock": 1600,
+      "installed": 400
+    },
+    {
+      "at": 692761,
+      "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "cell": 36831,
+      "kind": "inspect",
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:9:civic:3:687000",
+      "workSlot": 687000,
+      "outcome": "inspected-partial",
+      "stage": "foundation",
+      "stock": 1600,
+      "installed": 400
+    },
+    {
+      "at": 704761,
+      "actor": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:person:3",
+      "cell": 36831,
+      "kind": "inspect",
+      "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav4-soil-village:situated:9:civic:3:699000",
+      "workSlot": 699000,
+      "outcome": "inspected-partial",
+      "stage": "foundation",
+      "stock": 1600,
+      "installed": 400
+    }
+  ]
+}
