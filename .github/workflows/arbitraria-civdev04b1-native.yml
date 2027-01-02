@@ -1,0 +1,19 @@
+name: Arbitraria CIVDEV04B1 native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/civdev04b1-native-request.json]
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [open, short, sealed]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/civdev04b1-native.mjs ${{ matrix.mode }}
