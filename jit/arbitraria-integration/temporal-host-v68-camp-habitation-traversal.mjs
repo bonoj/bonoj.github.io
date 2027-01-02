@@ -1,5 +1,6 @@
+import {supportCandidates} from './traversal-support-registry-v1.mjs';
 import {sampleHabitationEntity} from './habitation-traversal-motion-v2.mjs';
-import {createHabitationProjection} from './habitation-projection-access-v2.mjs';
+import {createHabitationProjection} from './habitation-projection-traversal-v3.mjs';
 import {cropView as nativeCropView} from './cultivation-work-v5.mjs';
 import {herdBehavior} from './animation-herd-behavior-v1.mjs';
 import {createFeedParcelProjection} from './feed-parcel-projection-v1.mjs';
@@ -599,3 +600,5 @@ export function presentHabitationView(){const o=campVisualFrame?.habitationFrame
 
 export function presentInteriorView(){const o=campVisualFrame?.habitationFrame?.offer;if(!o||!habitationView)return presentHabitationView();habitationView.setCutaway(true);const a=localCamp(o.world),b=localCamp(o.workface),ratio=Math.max(1,.85/(c.clientWidth/Math.max(c.clientHeight,1)));wildFollow=null;setView({target:[(a[0]+b[0])/2,o.footing.top+.6,(a[2]+b[2])/2],distance:6.6*ratio,angle:.14,tilt:1.18},{duration:0,name:'paid habitation interior inspection'});dirty=true;return cameraPose();}
 export function presentExteriorView(){habitationView?.setCutaway(false);return presentHabitationView();}
+
+export function presentTraversalProbe(){const h=presentHabitationProbe();if(!h)return null;const [x,,z]=h.native.offer.world,registry=h.native.traversal.registry,overlap=supportCandidates(registry,x,z,(wx,wz)=>globalSurface.sample(wx-252,wz-252));return {registry:registry.id,revision:registry.revision,worldXZ:[x,z],overlap:overlap.map(s=>({id:s.id,kind:s.kind,y:s.y})),renderedGround:globalSurface.sample(x-252,z-252),renderedFloor:h.projection.paidParts.find(q=>q.id===h.native.offer.footing.id)?.renderedTopM??null,rootSupport:h.builder.supportId};}
