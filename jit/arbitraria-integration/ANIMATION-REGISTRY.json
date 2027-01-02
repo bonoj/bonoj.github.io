@@ -122,14 +122,29 @@
       "animation-herd-behavior-v1.mjs",
       "farm-tools-atlas-v1.mjs",
       "habitation-traversal-motion-v4.mjs"
+    ],
+    "temporal-actor-climb-v1.mjs": [
+      "climb-contact-motion-v1.mjs",
+      "stepped-contact-motion-v1.mjs",
+      "animation-contact-v2.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-prop-contact-v1.mjs",
+      "farm-tools-atlas-v1.mjs"
+    ],
+    "situated-civic-projection-habitation-traversal-v6.mjs": [
+      "temporal-actor-climb-v1.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v1.mjs",
+      "habitation-traversal-motion-v5.mjs"
     ]
   },
-  "consumer": "temporal-host-v70-camp-stepped-traversal.mjs",
+  "consumer": "temporal-host-v71-camp-climb-traversal.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-habitation-traversal-v5.mjs"
+    "situated-civic-projection-habitation-traversal-v6.mjs"
   ],
-  "witness": "living-stepped-traversal.html",
+  "witness": "living-climb-traversal.html",
   "gates": {
     "unit": "tests/animation-contact-v1.mjs",
     "native": "tests/anim01-native.mjs",
@@ -367,6 +382,25 @@
         "warehouseWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=310121&hut=1&inside=1&play=1&fabricRole=warehouse&v=9982737dd93e213ebfba0b882f24c1172a793ff5",
         "evidence": "evidence/NAV02-general-interior-exterior-route-graph.json"
       }
+    },
+    {
+      "consumer": "temporal-host-v70-camp-stepped-traversal.mjs",
+      "requiredProjectionImports": [
+        "situated-animal-projection-herd-v3.mjs",
+        "situated-civic-projection-habitation-traversal-v5.mjs"
+      ],
+      "witness": "living-stepped-traversal.html",
+      "release": {
+        "source": "efa80a430563d3834f271a4a59ae755520a26f65",
+        "publication": "07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+        "native": 53268762061,
+        "admission": 53268797130,
+        "browser": 53268797150,
+        "live": 53268967061,
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-village&at=310121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+        "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-warehouse&at=309121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+        "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json"
+      }
     }
   ],
   "extensions": {
@@ -459,5 +493,15 @@
     "gate": "independently paid level treads, explicit step portals, continuous native root/actual sole contact with actual support identity, swept riser clearance, no planted switching, incomplete flight denied",
     "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json",
     "live": 53268967061
+  },
+  "fixedClimb": {
+    "status": "qualification-pending",
+    "registry": "climb-support-registry-v3.mjs",
+    "graph": "support-route-graph-v3.mjs",
+    "motion": "climb-contact-motion-v1.mjs",
+    "actor": "temporal-actor-climb-v1.mjs",
+    "projection": "situated-civic-projection-habitation-traversal-v6.mjs",
+    "browser": "tests/nav04-browser.mjs",
+    "gate": "actual paid rung and upper rail surfaces, native coordinated four-limb release and engagement, actual joint matrices, stable grips and stance, partial chain denied, prior steps and ramps retained"
   }
 }
