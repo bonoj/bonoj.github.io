@@ -1,0 +1,13 @@
+// Lossless compact presentation transport. Native state is untouched; immutable
+// current-frame references are shared by receivers instead of cloning all history.
+const own=(o,k)=>Object.hasOwn(o,k),str=v=>JSON.stringify(v);
+function without(o,...keys){const x={...o};for(const k of keys)delete x[k];return x;}
+export function createRhythmEncoder(){let seq=0,cache=new Map();
+ function record(key,value){const cur=value??{},prior=cache.get(key)??new Map(),next=new Map(),set={},remove=[];for(const [k,v] of Object.entries(cur)){const h=str(v);next.set(k,h);if(!prior.has(k)||prior.get(k)!==h)set[k]=v;}for(const k of prior.keys())if(!next.has(k))remove.push(k);cache.set(key,next);return {set,remove};}
+ function list(key,values){const prior=cache.get(key)??[],next=[],changed=[];for(const [i,v] of values.entries()){const h=str(v);next[i]=h;if(h!==prior[i])changed.push([i,v]);}cache.set(key,next);return {length:values.length,changed};}
+ function encode(p){const c=p.campFrame,f=p.founderFrame,h=c.habitationFrame,people=c.people,founders=f.entries.map(e=>({...e,civic:without(e.civic,'person')}));return {schema:1,seq:++seq,top:record('top',without(p,'campFrame','founderFrame')),camp:record('camp',without(c,'people','habitationFrame')),people:list('people',people),hab:record('hab',without(h??{},'additionalFabrics')),hasHab:!!h,hasAdditional:!!h&&own(h,'additionalFabrics'),additional:list('additional',h?.additionalFabrics??[]),founder:record('founder',without(f,'entries')),entries:list('founderEntries',founders)};}
+ return {encode,reset(){seq=0;cache=new Map();}};}
+export function createRhythmDecoder(){let seq=0,top={},camp={},hab={},people=[],additional=[],founder={},entries=[];
+ const record=(base,p)=>{const next={...base,...p.set};for(const k of p.remove)delete next[k];return next;},list=(base,p)=>{const next=base.slice(0,p.length);next.length=p.length;for(const [i,v] of p.changed)next[i]=v;return next;};
+ function decode(w){if(w.schema!==1||w.seq!==seq+1)throw Error('missing/reordered native presentation delta');seq=w.seq;top=record(top,w.top);camp=record(camp,w.camp);hab=record(hab,w.hab);people=list(people,w.people);additional=list(additional,w.additional);founder=record(founder,w.founder);entries=list(entries,w.entries);const byId=new Map(people.map(p=>[p.ordinal,p]));return {...top,campFrame:{...camp,people,habitationFrame:w.hasHab?{...hab,...(w.hasAdditional?{additionalFabrics:additional}:{})}:null},founderFrame:{...founder,entries:entries.map(e=>({...e,civic:{...e.civic,person:byId.get(e.ordinal)}}))}};}
+ return {decode,reset(){seq=0;top={};camp={};hab={};people=[];additional=[];founder={};entries=[];}};}
