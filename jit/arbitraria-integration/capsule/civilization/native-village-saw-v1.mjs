@@ -18,9 +18,9 @@ export function villageSawStation(f,manual,processing){
  req(!old.some(x=>overlap(x.envelope,envelope)),'declared saw intersects paid fabric '+old.filter(x=>overlap(x.envelope,envelope)).map(x=>x.kind+':'+x.id).join(','));
  const tr=f.traversal,k=tr.keys.floorId,registry=tr.registry,feet=[[-1,-1],[-1,1],[1,-1],[1,1]].map(([x,z])=>world([center[0]+x*(W/2-.06),floor,center[2]+z*(D/2-.06)]));
  req(feet.every(p=>{const s=resolveSupport(registry,k,p[0],p[2]);return s&&Math.abs(s.y-p[1])<1e-5}),'saw loan missing actual floor contacts');
- const inputStance=world([center[0]+W/2+.44,floor,center[2]+.356]),driveStance=world([center[0]-.12,floor,center[2]-D/2-.40]),driver=B.assembly.components.find(x=>x.id==='driver'),terminal=B.assembly.components.find(x=>x.id===B.tool.mount),guideZ=terminal.position[2]+B.tool.localCenter[2],
+ const inputStance=world([center[0]+W/2+.44,floor,center[2]+.356]),driveStance=world([center[0]-.06,floor,center[2]-D/2-.40]),driver=B.assembly.components.find(x=>x.id==='driver'),terminal=B.assembly.components.find(x=>x.id===B.tool.mount),guideZ=terminal.position[2]+B.tool.localCenter[2],
  input=toWorld([terminal.position[0]+.85,terminal.position[1]-.09,guideZ]),output=toWorld([-.65,.55,2.20]),residue=toWorld([-1.55,.53,2.20]),stance=processing?driveStance:inputStance,heading=frame.heading+(processing?0:-Math.PI/2),dest=fixture.id+(processing?':drive-stance':':feed-stance'),collision=paidFabricCollision(a,[...old,fixture]);
- req(resolveSupport(registry,k,stance[0],stance[2])&&collision(stance,stance),'saw operator stance obstructed');
+ req(resolveSupport(registry,k,stance[0],stance[2])&&collision(stance,stance),'saw operator stance obstructed '+JSON.stringify({processing,stance,collision:collision(stance,stance),obstructing:[...old,fixture].filter(p=>!paidFabricCollision(a,[p])(stance,stance)).map(x=>[x.id,x.envelope])}));
  const gripAt=angle=>toWorld([driver.position[0]+.23*Math.cos(angle),driver.position[1]+.23*Math.sin(angle),driver.position[2]+B.tool.sourceGrip[2]]);
  const reaches=Array.from({length:16},(_,i)=>gripAt(i*Math.PI/8)).map(p=>Math.hypot(p[0]-driveStance[0],p[1]-(driveStance[1]+1.02),p[2]-driveStance[2]));
  req(Math.max(...reaches)<.78&&Math.hypot(input[0]-inputStance[0],input[1]-(inputStance[1]+1.02),input[2]-inputStance[2])<.78,'operator or feed beyond admitted reach');
