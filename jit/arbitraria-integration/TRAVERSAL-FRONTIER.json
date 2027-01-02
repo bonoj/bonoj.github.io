@@ -2,10 +2,10 @@
   "schema": 1,
   "track": "civilization/traversal",
   "status": "ready-selected",
-  "milestone": "NAV03-stepped-support-and-stair-transitions",
-  "at": "2027-01-02T07:40:37.821Z",
-  "question": "Can real commissioned treads and landings form native step transitions that preserve continuous root motion and independently planted foot supports?",
-  "next": "NAV03 — explicit stepped supports and stair transitions. Preserve the NAV02 actual home and warehouse, their paid custody, graph selection, shared native clock, actors, crops and herd. Use existing Stratum/family/component geometry and construction lifecycle to admit an actual raised civilian work/occupation landing (for example a paid warehouse mezzanine or separate raised working platform) in the same integrated camp, with finite modeled stock and actual construction work. Do not replace stair treads with a smooth ramp, procedural animation-only staircase, invisible support or tallest-height query. Each commissioned tread and landing is an independently addressable paid top support; derive its actual local frame, dimensions, sequence, rise/run and head clearance from component geometry, with exact identities and revisions. Add an explicit stepped connector to the generic support/route registry: physical height discontinuity is a different transition mode from NAV01 continuous joins, not a widened join tolerance. Candidate route edges must require compatible step capability and load/body envelope, complete paid tread chain and landing clearance, correct direction and actual approach/exit. Use deterministic graph search over support-local nodes and explicit step links, with layered floors remaining distinct. Extend shared ACT/native contact semantics before renderer: continuous root progression, actual swing clears each riser, each planted foot stays fixed on that tread identity until released; stance contacts resolve only against admitted current/adjacent treads. Sample ascending and descending without snapping root or foot, freezing, sliding, teleporting, tunneling through stairs or renderer-owned time. Test actual different orientations or rise/run configurations using paid geometry, partial/unpaid flight, missing or blocked tread, narrow/head-blocked landing, wrong-layer contact and stale-used revisions against matched controls; preserve existing flat/ramp visit times and native material conservation, exact restore midflight and completion. Verify only affected native and rendered scene matrices/contact traces, actual concurrent camp actors and event-ready witness, exact scoped public release. A modeled step envelope is not structural or real-world accessibility certification. NAV04 climb remains next; C2B conserved local soil care remains parked until completion. Do not broaden to unrelated animation polish or speculative combat; generic civilian traversal only.",
+  "milestone": "NAV04-vertical-climb-affordances",
+  "at": "2027-01-02T07:57:52.103Z",
+  "question": "Can actual paid fixed rungs and landings admit native continuous ascent/descent with independent planted feet and hand grips, without a renderer-authored climb?",
+  "next": "NAV04 — generic fixed-climb affordance with actual paid geometry. Preserve NAV03's two civilian stair flights, actual village home/ramp, warehouse, native ecology/crops/herd, separate finite custody, and exact shared clock. Use the existing family/component and fitted-support operators to commission a naturally legible civilian elevated observation/storage/work platform with actual separately paid supports, landing and a fixed ladder; favorable declared finite stock and existing actor work slots, no second population, no animation-only ladder or authored waypoint teleport. Derive a climb connector from paid rung/rail/landing geometry: separate explicit root approach, engagement, grip/foot identities, climb axis/frame, rung order and spacing, top/bottom transfer, body clearance/reach/capability and direction. Each rung and landing independently addressable from actual paid part/revision; distinguish walk/step and climb admission, reject partial/unpaid rung chain, blocked landing, wrong layer or stale dependency; never turn climb into a broad permission to ignore collision. Search native layered route graph to actual approach and commissioned landing, then native timed alternating hand/foot contacts with each grip and planted foot fixed to actual rung-local anchor until release. Root and body continuously interpolate through engage/ascend/descend and top/bottom transfer; shared ACT rig solves and reports actual 3D world hand/foot joint matrices, no sliding, ladder-facing reversal snap, disconnected feet, foot clipping or renderer-owned movement. Use actual different headings or rung profiles in matched controls, exact material/identity/scope/checkpoint restore mid-climb and preserved flat/ramp/stair/contact gates, direct event-ready integrated witness. This is modeled generic civilian traversal, not engineering of real-world load-bearing ladders or any weapon. No isolated scene or unrelated graphical polish. Then resume the already-qualified exact C2B field care/soil work intake (do not forget the prior park); moving support frames and shared occupancy follow when demanded.",
   "plan": "TRAVERSAL.md",
   "stages": [
     {
@@ -33,18 +33,24 @@
     {
       "id": "NAV03",
       "title": "Stepped support and stair transitions",
-      "status": "ready-selected",
+      "status": "qualified",
       "output": "Reusable stepped support operator, actual treads and floor transitions, native ascent/descent and per-contact tread identity.",
       "gate": "Actual paid steps, varying direction/rise profiles, partial flight/blocked landing denial; no snapping, sliding, penetration or wrong floor.",
       "plan": "TRAVERSAL.md",
-      "contract": "TRAVERSAL-SUPPORT-CONTRACT.md"
+      "contract": "TRAVERSAL-SUPPORT-CONTRACT.md",
+      "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json",
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-village&at=310121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+      "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-warehouse&at=309121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+      "partialWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-partial-village&at=264561&hut=1&inside=1&fabricRole=warehouse&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7"
     },
     {
       "id": "NAV04",
       "title": "Vertical climb affordances",
-      "status": "planned",
+      "status": "ready-selected",
       "output": "Generic climb connector, approach/engage/ascend/descend/transfer/release using actual modeled hand and foot supports.",
-      "gate": "Paid fixed generic ladder in the integrated world, actual rung identities and alternating contacts; partial/blocked/capability denial; no invented support."
+      "gate": "Paid fixed generic ladder in the integrated world, actual rung identities and alternating contacts; partial/blocked/capability denial; no invented support.",
+      "plan": "TRAVERSAL.md",
+      "contract": "TRAVERSAL-SUPPORT-CONTRACT.md"
     },
     {
       "id": "CIVDEV03C2B",
@@ -106,10 +112,12 @@
     "canonicalAdoption": false,
     "scope": "same integrated world, finite native custody, exact scoped public qualification"
   },
-  "lastActual": "NAV02-general-interior-exterior-route-graph",
-  "evidence": "evidence/NAV02-general-interior-exterior-route-graph.json",
-  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=309121&hut=1&inside=1&play=1&fabricRole=home&v=9982737dd93e213ebfba0b882f24c1172a793ff5",
+  "lastActual": "NAV03-stepped-support-and-stair-transitions",
+  "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-village&at=310121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
   "contract": "TRAVERSAL-SUPPORT-CONTRACT.md",
-  "comparator": "actual finite paid stair flight and ascent/descent against missing tread, blocked landing, wrong-layer or stale access; existing ramp/flat and native world unchanged",
-  "warehouseWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=310121&hut=1&inside=1&play=1&fabricRole=warehouse&v=9982737dd93e213ebfba0b882f24c1172a793ff5"
+  "comparator": "actual paid generic climb graph and full hand/foot matrix traces vs incomplete unpaid chain, blocked landing, wrong layer or stale connector; existing flat/ramp/stair motion remains exact",
+  "warehouseWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=310121&hut=1&inside=1&play=1&fabricRole=warehouse&v=9982737dd93e213ebfba0b882f24c1172a793ff5",
+  "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-warehouse&at=309121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+  "partialWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-partial-village&at=264561&hut=1&inside=1&fabricRole=warehouse&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7"
 }

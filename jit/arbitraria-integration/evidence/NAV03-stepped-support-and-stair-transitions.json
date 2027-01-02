@@ -1,0 +1,914 @@
+{
+  "id": "NAV03-stepped-support-and-stair-transitions",
+  "status": "complete",
+  "at": "2027-01-02T07:57:52.103Z",
+  "source": "efa80a430563d3834f271a4a59ae755520a26f65",
+  "nativeSource": "82753ff9d4da0ff8fe0fa89b5260770a0f744575",
+  "nativeRun": 53268762061,
+  "admissionRun": 53268797130,
+  "browserRun": 53268797150,
+  "liveSource": "57cde704a349dc41b5032700eb62712de13491e7",
+  "observer": 53268967061,
+  "published": "07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+  "priorPublished": "9982737dd93e213ebfba0b882f24c1172a793ff5",
+  "verifiedFiles": 19,
+  "liveScopeFiles": 184,
+  "previousMasterBlobsUnchanged": 2944,
+  "contract": "TRAVERSAL-SUPPORT-CONTRACT.md",
+  "animation": "ANIMATION.md",
+  "registry": "ANIMATION-REGISTRY.json",
+  "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json",
+  "rawReceipts": [
+    "evidence/NAV03-native-camp-herd-habitation-nav3-partial-village.json",
+    "evidence/NAV03-native-camp-herd-habitation-nav3-village.json",
+    "evidence/NAV03-native-camp-herd-habitation-nav3-warehouse.json",
+    "evidence/NAV03-browser-observers.json",
+    "evidence/NAV03-live-observers.json"
+  ],
+  "next": "NAV04-vertical-climb-affordances",
+  "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-village&at=310121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+  "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-warehouse&at=309121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+  "insideWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-village&at=310420&hut=1&inside=1&fabricRole=warehouse&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+  "partialWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-partial-village&at=264561&hut=1&inside=1&fabricRole=warehouse&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+  "homeWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-village&at=309121&hut=1&inside=1&fabricRole=home&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+  "summary": "NAV03 qualifies genuine discrete stair locomotion on the actual paid warehouse in the same NAV02 cultivated/herd settlement (twelve existing people, unchanged native home ramp visits). The warehouse at cell36074, heading +π/2, rises 0.515736m over three independently paid fitted level timber treads, each modeled rise 0.171912m and run 0.27m; actual tops19.964811,20.136723,20.308635m. A rotated matched warehouse at cell36070 heading −π/2 rises0.202237m over two treads with nominal run0.405m and rise0.1011185m. Geometry reuses the native clipped terrain-bearing operator; former ramp offer only qualifies footprint, never renders or supplies an invisible incline. Each paid tread has stable part/support identity, top triangles, frame, revision and actual receipt. Terminal landing is existing paid raised warehouse floor. Step connectors explicitly resolve distinct lower/upper boundary samples, actual endpoints, tread run, clearance and modeled step capability; they are not continuous joins with a relaxed tolerance. NAV02 graph searches these typed noncoincident edges and actual door/occupation destination. Native timed foot events alternate contacts, resolve each stationary sole anchor against one admitted local support, measure its entire footprint and swing arc against paid solid geometry (collision-only maximum, never support selection); continuous root coordinates are interpolated between contact stations, with selected stance-reference support ID/local anchor rather than a falsely snapped floor height. Soles remain fixed until release and aerial targets remain explicitly airborne. Real contact check discovered landing toe overlap and planted toe penetration while pivoting near lower riser (up to0.1606m); corrected using actual support/solid clearance and deterministic bounded alternate anchors, clearance-aware swing height and duration. Both stair variants now have zero native sole penetration at all sampled ticks, four actual completed visits; village first310121–315041 (entered311652), second330921–335841; rotated first309121–313521 (entered310393), second330121–334521. Total native sample checks3112 across four visits, 3632 stance samples, every actual tread used. All exact materialized checkpoints recovered midvisit. Genuine partial control pays100 of 200 modeled units, renders only first actual paid tread, retains100 in builder account, no admitted connection/destination or visit; explicit missing tread, blocked/narrow landing, inconsistent/excess riser boundary, no step capability, wrong layer and stale connector denied. Two rendered stair traces total1942 actual limb samples,1230 stance pairs,472 moving root sample pairs; zero missing support identities and planted switches, max numerical sole penetration3.56e−15m, max stance displacement1.18e−13m, max sample limb displacement0.16625m, root displacement0.03062m. Home and partial controls also verified. Native graph and ACT projection satisfy existing contact gates; no structural/accessibility certification or generalized shin/hand collision claim. All four live cases verify exact184 requested source blobs, 2944 prior master blobs unchanged,18 new runtime files plus manifest. No private compute/writes.",
+  "native": {
+    "camp-herd-habitation-nav3-partial-village": {
+      "negative": [],
+      "terminal": {
+        "population": 12,
+        "herd": 360,
+        "fodder": 240,
+        "farm": 240,
+        "totals": {
+          "global": 80011.86174000001,
+          "regions": [
+            20161.25,
+            20002.5,
+            20002.5,
+            19845.61174
+          ],
+          "heldUnits": 1157168,
+          "globalResidual": 7.55773221783329e-12
+        },
+        "opening": {
+          "ration": 5040,
+          "wood": 3400,
+          "cloth": 1600,
+          "hutStone": 800,
+          "hutTimber": 3200,
+          "hutAccess": 400,
+          "stone": 400,
+          "tool": 100,
+          "fieldKits": 200,
+          "cropStanding": 245400,
+          "cropSeed": 200,
+          "wild": 351000
+        }
+      },
+      "checkpointRecovered": true,
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "cell": 36070,
+          "heading": 3.141592653589793,
+          "paidParts": [
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:ground-slab",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:pier-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:pier-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:pier-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:pier-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:side-pier--1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:side-pier-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:front-left",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:front-right",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:lintel",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:wall-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:wall-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:wall-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:tie-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:tie-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:tie-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:tie-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:roof-panel-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:rafter-0:-1.35",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:rafter-0:1.35",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:roof-panel-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:rafter-1:-1.35",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:rafter-1:1.35",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:bay-rafter-1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:bay-rafter-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:gable--1.35:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:gable--1.35:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:gable-1.35:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:gable-1.35:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:occupation:home:bed",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:occupation:home:chest"
+          ],
+          "access": {
+            "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:fabric:access-ramp",
+            "paid": 200,
+            "stairs": null
+          },
+          "visits": [
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:situated:4:civic:0:309000:habitation-visit",
+              "start": 309121,
+              "entered": 310732,
+              "outboundStart": 311452,
+              "exited": 314006,
+              "completedAt": 314761,
+              "length": 2.9340040980991198,
+              "points": [
+                [
+                  324,
+                  18.912902,
+                  316
+                ],
+                [
+                  324,
+                  19.289018,
+                  315.2
+                ],
+                [
+                  324,
+                  19.289018,
+                  313.15
+                ]
+              ],
+              "portalIds": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:portal:ground-ramp",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:portal:ramp-floor",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:portal:doorway"
+              ],
+              "checked": 697
+            },
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:situated:4:civic:0:330000:habitation-visit",
+              "start": 330121,
+              "entered": 331732,
+              "outboundStart": 332452,
+              "exited": 335006,
+              "completedAt": 335761,
+              "length": 2.9340040980991198,
+              "points": [
+                [
+                  324,
+                  18.912902,
+                  316
+                ],
+                [
+                  324,
+                  19.289018,
+                  315.2
+                ],
+                [
+                  324,
+                  19.289018,
+                  313.15
+                ]
+              ],
+              "portalIds": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:portal:ground-ramp",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:portal:ramp-floor",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:0:portal:doorway"
+              ],
+              "checked": 697
+            }
+          ]
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "cell": 36074,
+          "heading": 1.5707963267948966,
+          "paidParts": [
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:ground-slab",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:pier-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:pier-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:pier-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:pier-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:side-pier--1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:side-pier-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:front-left",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:front-right",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:lintel",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:wall-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:wall-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:wall-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:tie-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:tie-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:tie-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:tie-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:roof-panel-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:rafter-0:-1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:rafter-0:1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:roof-panel-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:rafter-1:-1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:rafter-1:1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:bay-rafter-1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:bay-rafter-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:gable--1.7:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:gable--1.7:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:gable-1.7:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:gable-1.7:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:occupation:warehouse:rack--1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:occupation:warehouse:rack--1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:occupation:warehouse:rack-1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:occupation:warehouse:rack-1:1"
+          ],
+          "access": {
+            "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:access-stairs",
+            "paid": 100,
+            "stairs": {
+              "rise": 0.5157360000000004,
+              "run": 0.2700000000000076,
+              "treads": [
+                {
+                  "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-partial-village:habitation:1:fabric:access-stairs:tread:0",
+                  "top": 19.964811,
+                  "area": 0.3024,
+                  "volume": 0.047149,
+                  "contactErrorM": 0
+                }
+              ]
+            }
+          },
+          "visits": []
+        }
+      ]
+    },
+    "camp-herd-habitation-nav3-village": {
+      "negative": [
+        "missing tread",
+        "blocked landing",
+        "narrow flight",
+        "excess rise",
+        "stale used connector",
+        "wrong layer",
+        "no step capability"
+      ],
+      "terminal": {
+        "population": 12,
+        "herd": 360,
+        "fodder": 240,
+        "farm": 240,
+        "totals": {
+          "global": 80011.86174000001,
+          "regions": [
+            20161.25,
+            20002.5,
+            20002.5,
+            19845.61174
+          ],
+          "heldUnits": 1157168,
+          "globalResidual": 7.55773221783329e-12
+        },
+        "opening": {
+          "ration": 5040,
+          "wood": 3400,
+          "cloth": 1600,
+          "hutStone": 800,
+          "hutTimber": 3200,
+          "hutAccess": 400,
+          "stone": 400,
+          "tool": 100,
+          "fieldKits": 200,
+          "cropStanding": 245400,
+          "cropSeed": 200,
+          "wild": 351000
+        }
+      },
+      "checkpointRecovered": true,
+      "roles": [
+        {
+          "role": "home",
+          "bounds": [
+            322.6,
+            312.09999999999997,
+            325.4,
+            315.2
+          ],
+          "cell": 36070,
+          "heading": 3.141592653589793,
+          "paidParts": [
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:ground-slab",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:pier-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:pier-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:pier-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:pier-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:side-pier--1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:side-pier-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:front-left",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:front-right",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:lintel",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:wall-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:wall-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:wall-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:tie-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:tie-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:tie-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:tie-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:roof-panel-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:rafter-0:-1.35",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:rafter-0:1.35",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:roof-panel-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:rafter-1:-1.35",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:rafter-1:1.35",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:bay-rafter-1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:bay-rafter-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:gable--1.35:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:gable--1.35:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:gable-1.35:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:gable-1.35:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:occupation:home:bed",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:occupation:home:chest"
+          ],
+          "access": {
+            "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:fabric:access-ramp",
+            "paid": 200,
+            "stairs": null
+          },
+          "visits": [
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:situated:4:civic:0:309000:habitation-visit",
+              "start": 309121,
+              "entered": 310732,
+              "outboundStart": 311452,
+              "exited": 314006,
+              "completedAt": 314761,
+              "length": 2.9340040980991198,
+              "points": [
+                [
+                  324,
+                  18.912902,
+                  316
+                ],
+                [
+                  324,
+                  19.289018,
+                  315.2
+                ],
+                [
+                  324,
+                  19.289018,
+                  313.15
+                ]
+              ],
+              "portalIds": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:portal:ground-ramp",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:portal:ramp-floor",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:portal:doorway"
+              ],
+              "checked": 697
+            },
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:situated:4:civic:0:330000:habitation-visit",
+              "start": 330121,
+              "entered": 331732,
+              "outboundStart": 332452,
+              "exited": 335006,
+              "completedAt": 335761,
+              "length": 2.9340040980991198,
+              "points": [
+                [
+                  324,
+                  18.912902,
+                  316
+                ],
+                [
+                  324,
+                  19.289018,
+                  315.2
+                ],
+                [
+                  324,
+                  19.289018,
+                  313.15
+                ]
+              ],
+              "portalIds": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:portal:ground-ramp",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:portal:ramp-floor",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:0:portal:doorway"
+              ],
+              "checked": 697
+            }
+          ]
+        },
+        {
+          "role": "warehouse",
+          "bounds": [
+            340.95000000000005,
+            314.3,
+            344.75,
+            317.7
+          ],
+          "cell": 36074,
+          "heading": 1.5707963267948966,
+          "paidParts": [
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:ground-slab",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:pier-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:pier-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:pier-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:pier-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:side-pier--1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:side-pier-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:front-left",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:front-right",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:lintel",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:wall-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:wall-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:wall-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:tie-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:tie-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:tie-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:tie-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:roof-panel-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:rafter-0:-1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:rafter-0:1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:roof-panel-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:rafter-1:-1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:rafter-1:1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:bay-rafter-1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:bay-rafter-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:gable--1.7:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:gable--1.7:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:gable-1.7:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:gable-1.7:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:occupation:warehouse:rack--1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:occupation:warehouse:rack--1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:occupation:warehouse:rack-1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:occupation:warehouse:rack-1:1"
+          ],
+          "access": {
+            "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs",
+            "paid": 200,
+            "stairs": {
+              "rise": 0.5157360000000004,
+              "run": 0.2700000000000076,
+              "treads": [
+                {
+                  "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:0",
+                  "top": 19.964811,
+                  "area": 0.3024,
+                  "volume": 0.047149,
+                  "contactErrorM": 0
+                },
+                {
+                  "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:1",
+                  "top": 20.136723,
+                  "area": 0.3024,
+                  "volume": 0.094645,
+                  "contactErrorM": 0
+                },
+                {
+                  "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:2",
+                  "top": 20.308635,
+                  "area": 0.3024,
+                  "volume": 0.14214,
+                  "contactErrorM": 0
+                }
+              ]
+            }
+          },
+          "visits": [
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:situated:4:civic:1:310000:habitation-visit",
+              "mode": "stepped",
+              "start": 310121,
+              "entered": 311652,
+              "outboundStart": 312372,
+              "exited": 315041,
+              "completedAt": 315761,
+              "length": 2.820036069797452,
+              "points": [
+                [
+                  340,
+                  19.792899,
+                  316
+                ],
+                [
+                  340.275,
+                  19.964811,
+                  316
+                ],
+                [
+                  340.545,
+                  20.136723,
+                  316
+                ],
+                [
+                  340.815,
+                  20.308635,
+                  316
+                ],
+                [
+                  341.14000000000004,
+                  20.308635,
+                  316
+                ],
+                [
+                  342.65000000000003,
+                  20.308635,
+                  316.25
+                ]
+              ],
+              "portalIds": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:step:1",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:step:2",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:step:3",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:step:4",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:doorway"
+              ],
+              "visitedTreads": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:0:support:top",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:1:support:top",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:2:support:top"
+              ],
+              "checked": 821,
+              "stanceSamples": 948,
+              "maxPenetration": 0
+            },
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:situated:4:civic:1:330800:habitation-visit",
+              "mode": "stepped",
+              "start": 330921,
+              "entered": 332452,
+              "outboundStart": 333172,
+              "exited": 335841,
+              "completedAt": 336561,
+              "length": 2.820036069797452,
+              "points": [
+                [
+                  340,
+                  19.792899,
+                  316
+                ],
+                [
+                  340.275,
+                  19.964811,
+                  316
+                ],
+                [
+                  340.545,
+                  20.136723,
+                  316
+                ],
+                [
+                  340.815,
+                  20.308635,
+                  316
+                ],
+                [
+                  341.14000000000004,
+                  20.308635,
+                  316
+                ],
+                [
+                  342.65000000000003,
+                  20.308635,
+                  316.25
+                ]
+              ],
+              "portalIds": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:step:1",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:step:2",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:step:3",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:step:4",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:portal:doorway"
+              ],
+              "visitedTreads": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:0:support:top",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:1:support:top",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-village:habitation:1:fabric:access-stairs:tread:2:support:top"
+              ],
+              "checked": 821,
+              "stanceSamples": 948,
+              "maxPenetration": 0
+            }
+          ]
+        }
+      ]
+    },
+    "camp-herd-habitation-nav3-warehouse": {
+      "negative": [
+        "missing tread",
+        "blocked landing",
+        "narrow flight",
+        "excess rise",
+        "stale used connector",
+        "wrong layer",
+        "no step capability"
+      ],
+      "terminal": {
+        "population": 12,
+        "herd": 360,
+        "fodder": 240,
+        "farm": 240,
+        "totals": {
+          "global": 80011.85954,
+          "regions": [
+            20161.25,
+            20002.5,
+            20002.5,
+            19845.60954
+          ],
+          "heldUnits": 1155448,
+          "globalResidual": 4.926725694076595e-12
+        },
+        "opening": {
+          "ration": 5040,
+          "wood": 3400,
+          "cloth": 1600,
+          "hutStone": 400,
+          "hutTimber": 1600,
+          "hutAccess": 200,
+          "stone": 400,
+          "tool": 100,
+          "fieldKits": 200,
+          "cropStanding": 245400,
+          "cropSeed": 200,
+          "wild": 351000
+        }
+      },
+      "checkpointRecovered": true,
+      "roles": [
+        {
+          "role": "warehouse",
+          "bounds": [
+            319.25,
+            314.3,
+            323.04999999999995,
+            317.7
+          ],
+          "cell": 36070,
+          "heading": -1.5707963267948966,
+          "paidParts": [
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:ground-slab",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:pier-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:pier-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:pier-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:pier-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:side-pier--1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:side-pier-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:front-left",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:front-right",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:lintel",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:wall-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:wall-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:wall-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:tie-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:tie-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:tie-2",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:tie-3",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:roof-panel-0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:rafter-0:-1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:rafter-0:1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:roof-panel-1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:rafter-1:-1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:rafter-1:1.7",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:bay-rafter-1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:bay-rafter-1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:gable--1.7:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:gable--1.7:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:gable-1.7:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:gable-1.7:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:occupation:warehouse:rack--1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:occupation:warehouse:rack--1:1",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:occupation:warehouse:rack-1:0",
+            "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:occupation:warehouse:rack-1:1"
+          ],
+          "access": {
+            "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:access-stairs",
+            "paid": 200,
+            "stairs": {
+              "rise": 0.20223700000000022,
+              "run": 0.4050000000000114,
+              "treads": [
+                {
+                  "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:access-stairs:tread:0",
+                  "top": 19.014021,
+                  "area": 0.4536,
+                  "volume": 0.054017,
+                  "contactErrorM": 0
+                },
+                {
+                  "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:access-stairs:tread:1",
+                  "top": 19.115139,
+                  "area": 0.4536,
+                  "volume": 0.109988,
+                  "contactErrorM": 0
+                }
+              ]
+            }
+          },
+          "visits": [
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:situated:4:civic:0:309000:habitation-visit",
+              "mode": "stepped",
+              "start": 309121,
+              "entered": 310393,
+              "outboundStart": 311113,
+              "exited": 313521,
+              "completedAt": 314761,
+              "length": 2.6976031547927133,
+              "points": [
+                [
+                  324,
+                  18.912902,
+                  316
+                ],
+                [
+                  323.65749999999997,
+                  19.014021,
+                  316
+                ],
+                [
+                  323.2525,
+                  19.115139,
+                  316
+                ],
+                [
+                  322.85999999999996,
+                  19.115139,
+                  316
+                ],
+                [
+                  321.34999999999997,
+                  19.115139,
+                  315.75
+                ]
+              ],
+              "portalIds": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:portal:step:1",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:portal:step:2",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:portal:step:3",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:portal:doorway"
+              ],
+              "visitedTreads": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:access-stairs:tread:0:support:top",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:access-stairs:tread:1:support:top"
+              ],
+              "checked": 735,
+              "stanceSamples": 868,
+              "maxPenetration": 0
+            },
+            {
+              "id": "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:situated:4:civic:0:330000:habitation-visit",
+              "mode": "stepped",
+              "start": 330121,
+              "entered": 331393,
+              "outboundStart": 332113,
+              "exited": 334521,
+              "completedAt": 335761,
+              "length": 2.6976031547927133,
+              "points": [
+                [
+                  324,
+                  18.912902,
+                  316
+                ],
+                [
+                  323.65749999999997,
+                  19.014021,
+                  316
+                ],
+                [
+                  323.2525,
+                  19.115139,
+                  316
+                ],
+                [
+                  322.85999999999996,
+                  19.115139,
+                  316
+                ],
+                [
+                  321.34999999999997,
+                  19.115139,
+                  315.75
+                ]
+              ],
+              "portalIds": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:portal:step:1",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:portal:step:2",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:portal:step:3",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:traversal:body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:portal:doorway"
+              ],
+              "visitedTreads": [
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:access-stairs:tread:0:support:top",
+                "body:one:canonical-ecology:80013:bio03c2:habitation-traversal-v3:camp-herd-habitation-nav3-warehouse:habitation:0:fabric:access-stairs:tread:1:support:top"
+              ],
+              "checked": 735,
+              "stanceSamples": 868,
+              "maxPenetration": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "liveBytes": {
+    "partial": {
+      "commit": "07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+      "files": 184,
+      "attempt": 2
+    },
+    "village": {
+      "commit": "07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+      "files": 184,
+      "attempt": 1
+    },
+    "warehouse": {
+      "commit": "07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+      "files": 184,
+      "attempt": 1
+    },
+    "home": {
+      "commit": "07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+      "files": 184,
+      "attempt": 2
+    }
+  },
+  "liveMetrics": {
+    "partial": {
+      "samples": 473,
+      "stancePairs": 944,
+      "movingPairs": 0,
+      "stanceSlip": 0,
+      "maxTargetError": 5.684341886080802e-14,
+      "maxStep": 0,
+      "maxRootStep": 0,
+      "missingSupportIds": 0,
+      "stanceSupportChanges": 0,
+      "maxPenetration": 0,
+      "footSupports": {
+        "ground": 946
+      }
+    },
+    "village": {
+      "samples": 486,
+      "stancePairs": 590,
+      "movingPairs": 258,
+      "stanceSlip": 1.1723955140041653e-13,
+      "maxTargetError": 6.365209823104904e-14,
+      "maxStep": 0.14486108968676703,
+      "maxRootStep": 0.030611109094619705,
+      "missingSupportIds": 0,
+      "stanceSupportChanges": 0,
+      "maxPenetration": 3.552713678800501e-15,
+      "footSupports": {
+        "ground": 308,
+        "tread": 197,
+        "floor": 467
+      }
+    },
+    "warehouse": {
+      "samples": 485,
+      "stancePairs": 640,
+      "movingPairs": 214,
+      "stanceSlip": 1.1723955140041653e-13,
+      "maxTargetError": 6.365209823104904e-14,
+      "maxStep": 0.1662427113702165,
+      "maxRootStep": 0.030611109094610425,
+      "missingSupportIds": 0,
+      "stanceSupportChanges": 0,
+      "maxPenetration": 3.552713678800501e-15,
+      "footSupports": {
+        "ground": 394,
+        "tread": 113,
+        "floor": 463
+      }
+    },
+    "home": {
+      "samples": 487,
+      "stancePairs": 594,
+      "movingPairs": 195,
+      "stanceSlip": 1.1374233532693354e-13,
+      "maxTargetError": 1.017962516548778e-13,
+      "maxStep": 0.15677749097392887,
+      "maxRootStep": 0.041979522184306006,
+      "missingSupportIds": 0,
+      "stanceSupportChanges": 0,
+      "maxPenetration": 0,
+      "footSupports": {
+        "ramp": 285,
+        "ground": 155,
+        "floor": 534
+      }
+    }
+  },
+  "nextPlan": "NAV04 — generic fixed-climb affordance with actual paid geometry. Preserve NAV03's two civilian stair flights, actual village home/ramp, warehouse, native ecology/crops/herd, separate finite custody, and exact shared clock. Use the existing family/component and fitted-support operators to commission a naturally legible civilian elevated observation/storage/work platform with actual separately paid supports, landing and a fixed ladder; favorable declared finite stock and existing actor work slots, no second population, no animation-only ladder or authored waypoint teleport. Derive a climb connector from paid rung/rail/landing geometry: separate explicit root approach, engagement, grip/foot identities, climb axis/frame, rung order and spacing, top/bottom transfer, body clearance/reach/capability and direction. Each rung and landing independently addressable from actual paid part/revision; distinguish walk/step and climb admission, reject partial/unpaid rung chain, blocked landing, wrong layer or stale dependency; never turn climb into a broad permission to ignore collision. Search native layered route graph to actual approach and commissioned landing, then native timed alternating hand/foot contacts with each grip and planted foot fixed to actual rung-local anchor until release. Root and body continuously interpolate through engage/ascend/descend and top/bottom transfer; shared ACT rig solves and reports actual 3D world hand/foot joint matrices, no sliding, ladder-facing reversal snap, disconnected feet, foot clipping or renderer-owned movement. Use actual different headings or rung profiles in matched controls, exact material/identity/scope/checkpoint restore mid-climb and preserved flat/ramp/stair/contact gates, direct event-ready integrated witness. This is modeled generic civilian traversal, not engineering of real-world load-bearing ladders or any weapon. No isolated scene or unrelated graphical polish. Then resume the already-qualified exact C2B field care/soil work intake (do not forget the prior park); moving support frames and shared occupancy follow when demanded."
+}

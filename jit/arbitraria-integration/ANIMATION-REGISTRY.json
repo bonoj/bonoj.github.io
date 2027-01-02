@@ -209,18 +209,15 @@
     "No all-system requalification for non-animation changes; minimal gate for relevant source edits."
   ],
   "release": {
-    "source": "a130b84fc688ba846efb9f95ea42cc48e3d6f12f",
-    "publication": "9982737dd93e213ebfba0b882f24c1172a793ff5",
-    "native": 53266698472,
-    "admission": 53266828272,
-    "browser": [
-      53266828456,
-      53266987973
-    ],
-    "live": 53267167037,
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=309121&hut=1&inside=1&play=1&fabricRole=home&v=9982737dd93e213ebfba0b882f24c1172a793ff5",
-    "warehouseWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=310121&hut=1&inside=1&play=1&fabricRole=warehouse&v=9982737dd93e213ebfba0b882f24c1172a793ff5",
-    "evidence": "evidence/NAV02-general-interior-exterior-route-graph.json"
+    "source": "efa80a430563d3834f271a4a59ae755520a26f65",
+    "publication": "07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+    "native": 53268762061,
+    "admission": 53268797130,
+    "browser": 53268797150,
+    "live": 53268967061,
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-village&at=310121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+    "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-warehouse&at=309121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
+    "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json"
   },
   "adaptorsHistory": [
     {
@@ -451,7 +448,7 @@
     "live": 53267167037
   },
   "steppedTraversal": {
-    "status": "qualification-pending",
+    "status": "qualified",
     "support": "stepped-support-registry-v2.mjs",
     "graph": "support-route-graph-v2.mjs",
     "native": "stepped-contact-motion-v1.mjs",
@@ -459,6 +456,8 @@
     "projection": "situated-civic-projection-habitation-traversal-v5.mjs",
     "geometry": "habitation-projection-traversal-v5.mjs",
     "browser": "tests/nav03-browser.mjs",
-    "gate": "independently paid level treads, explicit step portals, continuous native root/actual sole contact with actual support identity, swept riser clearance, no planted switching, incomplete flight denied"
+    "gate": "independently paid level treads, explicit step portals, continuous native root/actual sole contact with actual support identity, swept riser clearance, no planted switching, incomplete flight denied",
+    "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json",
+    "live": 53268967061
   }
 }
