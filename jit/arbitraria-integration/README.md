@@ -4,6 +4,8 @@ One persistent world engine, with the public execution branch as the active deve
 
 ## Start here
 
+- **[CIVDEV02 recurring camp contract](PORTABLE-CAMP-CONTRACT.md)** — actual packed shelters, same-day transport, set-down, re-pitch and return; [live camp](https://bonoj.github.io/jit/arbitraria-integration/living-portable-camps.html?pair=north-northeast&experiment=camp-portable&at=93001&v=cfe9bf8cf6d43571c79f046a5f4e869889ed45c6&prop=tentA&play=1) · [current cultivation/husbandry frontier](CIVILIZATION-CAPABILITY-FRONTIER.json).
+
 - **[Animation pipeline and roadmap](ANIMATION.md) · [admission registry](ANIMATION-REGISTRY.json)** — required shared contact planner, ACT rigs, semantic actions and temporal matrix regression gates for active situated actors.
 
 - **[Active civilization capability program](CIVILIZATION-CAPABILITIES.md) · [frontier](CIVILIZATION-CAPABILITY-FRONTIER.json) · [development profiles](CIVILIZATION-DEVELOPMENT-PROFILES.json)** — favorable finite prehistoric camp through towns, polities and fictional siege episodes; no long natural simulation replay required for engineering. [Natural emergence](CIVIC-EMERGENCE.md) parked at the [actual fitted rack](https://bonoj.github.io/jit/arbitraria-integration/living-civic-rack.html?pair=basin-north&experiment=carcass-funded-open&care=open&founding=open&place=open&material=open&fabric=open&rack=open&at=12721390&v=21d88e21359fe09c097c76fadb692d8c66acf457&focus=rack).

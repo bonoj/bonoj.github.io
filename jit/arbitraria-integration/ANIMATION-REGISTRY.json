@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "ANIM01-contact-pipeline-v1",
-  "status": "qualifying-ANIM02-handoff",
+  "status": "qualified",
   "authority": "Shared engine contact contract for new integrated actors; prior published witnesses are immutable historical evidence.",
   "core": "animation-contact-v2.mjs",
   "nativeMotion": "situated-contact-motion-v1.mjs",
@@ -132,14 +132,14 @@
     "No all-system requalification for non-animation changes; minimal gate for relevant source edits."
   ],
   "release": {
-    "source": "159b43cb49929d03dc9e3765aa12511f508bb04a",
-    "publication": "8bdd235683ab21e8f3c7999a864fb3398a326b6e",
-    "native": 53190087217,
-    "browser": 53190877990,
-    "live": 53191145378,
-    "admission": 53190877888,
-    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-camp-contact.html?pair=north-northeast&experiment=camp-favorable&at=24000&v=8bdd235683ab21e8f3c7999a864fb3398a326b6e&play=1",
-    "evidence": "evidence/ANIM01-contact-pipeline-and-camp-recovery.json"
+    "source": "c015ccb89a781c1fe21599c9cbf4421fe3c9ab8d",
+    "publication": "cfe9bf8cf6d43571c79f046a5f4e869889ed45c6",
+    "native": 53252831654,
+    "admission": 53252831645,
+    "browser": 53252954606,
+    "live": 53253236981,
+    "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-portable-camps.html?pair=north-northeast&experiment=camp-portable&at=93001&v=cfe9bf8cf6d43571c79f046a5f4e869889ed45c6&prop=tentA&play=1",
+    "evidence": "evidence/CIVDEV02-portable-life-and-recurring-camps.json"
   },
   "adaptorsHistory": [
     {
@@ -170,7 +170,8 @@
       "gripToleranceM": 0.025,
       "boundaryJumpToleranceM": 0.025,
       "negativeRequired": true,
-      "unit": "tests/animation-prop-contact-v1.mjs"
+      "unit": "tests/animation-prop-contact-v1.mjs",
+      "status": "qualified-narrow"
     },
     "ANIM01-turn-contact-qualification": {
       "module": "animation-contact-v2.mjs",
@@ -179,7 +180,8 @@
       "unit": "tests/animation-turn-contact-v2.mjs",
       "sameIdentity": true,
       "initialHeadingRange": "0 to 180 degrees; actual rotation segment followed by translation",
-      "gates": "unchanged contact, excursion, swing and root displacement tolerances"
+      "gates": "unchanged contact, excursion, swing and root displacement tolerances",
+      "status": "qualified"
     }
   }
 }

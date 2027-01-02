@@ -115,3 +115,8 @@ One L01 daily ecological barrier across all four registered source tiles; beginn
 ## ANIM01 contact-driven animation (selected baseline for new integrated actors)
 
 [Contract and roadmap](ANIMATION.md) · [Registry](ANIMATION-REGISTRY.json) · [Evidence](evidence/ANIM01-contact-pipeline-and-camp-recovery.json). One native clock; actual trajectories supply distance and root; shared deterministic contact module owns touchdown and swing, actor and animal rigs consume the same planner. Actual successive matrix readback proves fixed stance both per-frame and across the full contact. Grazing poses do not translate feet. Buffered day turnover and exact native replay retained; action grammar, gait morphology and tools extend this pipeline, never replace it per specimen. Historical witnesses retained; future integrated releases must import the registry-approved adapters and run focused contact/semantic tests if changed.
+
+
+## CIVDEV02 support-to-hand contact and native pivot
+
+[Portable camp contract](PORTABLE-CAMP-CONTRACT.md) · [Evidence](evidence/CIVDEV02-portable-life-and-recurring-camps.json). Native actual work transfers one finite paid prop identity; the shared semantic layer follows the actual support, engaged hand, carried route, set-down and repitch without a substitute crate. Same-day itinerary and supported overnight rest, no phase-specific clock. Actual wildlife direction changes use explicit in-place pivot time before each moving leg; contact-v2 measures translation plus rotational arc, so foot gait does not demand a jump at the first turn. Continuity checks measure actual scene joints and full-duration contacts; midnight remains buffered. Old ANIM01 witness unchanged, new runtime registered.

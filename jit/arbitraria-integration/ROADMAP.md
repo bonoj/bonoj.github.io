@@ -23,7 +23,7 @@
 | [Physical accounting](PHYSICAL-ACCOUNTING.md) · [PA lane frontier](PHYSICAL-ACCOUNTING-FRONTIER.json) | Finite material/phase/energy and conservative atmospheric exchange across micro, meso, macro, synoptic, global scales. PA01 ready independently. |
 | [Visual meteorology](METEOROLOGY.md) · [VM lane frontier](METEOROLOGY-FRONTIER.json) | Same atmospheric state made legible at all five scales; world-anchored fog, clouds, rain, snow, material response and integrated optical depth. VM01 ready independently. |
 | [Multiscale geological terrain](TERRAIN-SCALES.md) | Detailed macro/meso/micro execution plan, sharp features, conservative refinement, signed-field patches, seams, LOD and DT004 qualification gates. |
-| [Civilization capability advancement](CIVILIZATION-CAPABILITIES.md) · [profiles](CIVILIZATION-DEVELOPMENT-PROFILES.json) | Active: favorable finite scenarios, existing machinery adoption and new survival-to-polity capabilities. |
+| [Civilization capability advancement](CIVILIZATION-CAPABILITIES.md) · [portable camps](PORTABLE-CAMP-CONTRACT.md) · [profiles](CIVILIZATION-DEVELOPMENT-PROFILES.json) | Active: favorable finite scenarios, existing machinery adoption and new survival-to-polity capabilities. |
 | [Integrated settlement / civilization](PROGRAM.md) | IV001–06, real need→site→paid construction→occupation→production. Qualified donor machinery for CIVDEV, not restarted. |
 | [Cultivation](CULTIVATION.md) | AGR01–06 mechanically delivered; long-horizon evidence and known limitations. |
 | [Animation pipeline](ANIMATION.md) · [registry](ANIMATION-REGISTRY.json) | ANIM01–05: shared contact planner, ACT geometry, semantic actions, actual matrix traces and admission. |
