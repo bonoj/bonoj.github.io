@@ -35,5 +35,6 @@ jobs:
           node jit/arbitraria-integration/tests/animation-contact-v1.mjs
           node jit/arbitraria-integration/tests/animation-prop-contact-v1.mjs
           node jit/arbitraria-integration/tests/animation-turn-contact-v2.mjs
+          node jit/arbitraria-integration/tests/animation-herd-contact-v1.mjs
         env:
           ANIM_BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}

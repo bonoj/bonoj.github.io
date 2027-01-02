@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "ANIM01-contact-pipeline-v1",
-  "status": "qualified",
+  "status": "qualifying-herd-feed",
   "authority": "Shared engine contact contract for new integrated actors; prior published witnesses are immutable historical evidence.",
   "core": "animation-contact-v2.mjs",
   "nativeMotion": "situated-contact-motion-v1.mjs",
@@ -60,14 +60,35 @@
       "temporal-actor-cultivator-v1.mjs",
       "animation-prop-contact-v1.mjs",
       "situated-contact-motion-v1.mjs"
+    ],
+    "temporal-actor-husbandry-v1.mjs": [
+      "animation-herd-contact-v1.mjs",
+      "animation-contact-v2.mjs",
+      "animation-prop-contact-v1.mjs",
+      "farm-tools-atlas-v1.mjs"
+    ],
+    "situated-civic-projection-husbandry-v1.mjs": [
+      "temporal-actor-husbandry-v1.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v1.mjs"
+    ],
+    "situated-animal-projection-herd-v3.mjs": [
+      "situated-animal-pose-turn-v2.mjs",
+      "animation-contact-v2.mjs",
+      "situated-contact-motion-turn-v2.mjs"
+    ],
+    "feed-parcel-projection-v1.mjs": [
+      "animation-herd-contact-v1.mjs",
+      "animation-prop-contact-v1.mjs"
     ]
   },
-  "consumer": "temporal-host-v64-camp-cultivation.mjs",
+  "consumer": "temporal-host-v65-camp-husbandry.mjs",
   "requiredProjectionImports": [
-    "situated-animal-projection-turn-v2.mjs",
-    "situated-civic-projection-cultivator-v1.mjs"
+    "situated-animal-projection-herd-v3.mjs",
+    "situated-civic-projection-husbandry-v1.mjs"
   ],
-  "witness": "living-cultivated-habitation.html",
+  "witness": "living-managed-husbandry.html",
   "gates": {
     "unit": "tests/animation-contact-v1.mjs",
     "native": "tests/anim01-native.mjs",
@@ -192,6 +213,24 @@
         "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-portable-camps.html?pair=north-northeast&experiment=camp-portable&at=93001&v=cfe9bf8cf6d43571c79f046a5f4e869889ed45c6&prop=tentA&play=1",
         "evidence": "evidence/CIVDEV02-portable-life-and-recurring-camps.json"
       }
+    },
+    {
+      "consumer": "temporal-host-v64-camp-cultivation.mjs",
+      "requiredProjectionImports": [
+        "situated-animal-projection-turn-v2.mjs",
+        "situated-civic-projection-cultivator-v1.mjs"
+      ],
+      "witness": "living-cultivated-habitation.html",
+      "release": {
+        "source": "63999163b7ddf0d2b39b88f3c31df44fe88b026e",
+        "publication": "09a5471eddd0fd34dfbf083ae9df4e65728b7037",
+        "native": 53254738378,
+        "admission": 53255061323,
+        "browser": 53255061460,
+        "live": 53255374832,
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=27001&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=A&play=1",
+        "evidence": "evidence/CIVDEV03A-canonical-cultivation-and-food-custody.json"
+      }
     }
   ],
   "extensions": {
@@ -226,5 +265,12 @@
     "tipToleranceM": 0.06,
     "scope": "actual native crop work lease and inherited tool kit",
     "status": "qualified"
+  },
+  "herdCare": {
+    "semantic": "animation-herd-contact-v1.mjs",
+    "projection": "feed-parcel-projection-v1.mjs",
+    "browser": "tests/civdev03b-browser.mjs",
+    "unit": "tests/animation-herd-contact-v1.mjs",
+    "gate": "actual feed packet grip and identity, receipt-driven herd response, sealed retaining correct shares; no fictitious mouth transfer"
   }
 }
