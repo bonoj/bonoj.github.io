@@ -55,3 +55,6 @@ Use bonoj/bonoj.github.io:execution/arbitraria-integration, under jit/arbitraria
 
 
 **Current civilization capability:** [Native paid early habitation](https://bonoj.github.io/jit/arbitraria-integration/living-early-habitation.html?pair=north-northeast&experiment=camp-herd-habitation-open&at=93000&hut=1&play=1&v=ea7295133a4b89c59f09202549e9429f4752fb70) · [Furnished home](https://bonoj.github.io/jit/arbitraria-integration/living-early-habitation.html?pair=north-northeast&experiment=camp-herd-habitation-open&at=242761&hut=1&play=1&v=ea7295133a4b89c59f09202549e9429f4752fb70) · [Habitation contract](HABITATION-CONTRACT.md). C2 interior and field work selected.
+
+
+**Current civilization capability:** [Actual home entry and exit](https://bonoj.github.io/jit/arbitraria-integration/living-home-access.html?pair=north-northeast&experiment=camp-herd-habitation-access-open&at=309121&hut=1&inside=1&play=1&v=abd54d7f69c91abd510e208742ed32a55866a9c7) · [Interior](https://bonoj.github.io/jit/arbitraria-integration/living-home-access.html?pair=north-northeast&experiment=camp-herd-habitation-access-open&at=310832&hut=1&inside=1&play=1&v=abd54d7f69c91abd510e208742ed32a55866a9c7) · [Next atlas soil-work contract](SOIL-WORK-ATLAS-CONTRACT.md).
