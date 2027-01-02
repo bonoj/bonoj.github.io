@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "ANIM01-contact-pipeline-v1",
-  "status": "qualified",
+  "status": "qualifying-habitation-access",
   "authority": "Shared engine contact contract for new integrated actors; prior published witnesses are immutable historical evidence.",
   "core": "animation-contact-v2.mjs",
   "nativeMotion": "situated-contact-motion-v1.mjs",
@@ -87,14 +87,21 @@
       "animation-herd-contact-v1.mjs",
       "animation-herd-behavior-v1.mjs",
       "farm-tools-atlas-v1.mjs"
+    ],
+    "situated-civic-projection-habitation-access-v2.mjs": [
+      "temporal-actor-husbandry-v1.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v1.mjs",
+      "habitation-access-motion-v1.mjs"
     ]
   },
-  "consumer": "temporal-host-v66-camp-habitation.mjs",
+  "consumer": "temporal-host-v67-camp-habitation-access.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-habitation-v1.mjs"
+    "situated-civic-projection-habitation-access-v2.mjs"
   ],
-  "witness": "living-early-habitation.html",
+  "witness": "living-home-access.html",
   "gates": {
     "unit": "tests/animation-contact-v1.mjs",
     "native": "tests/anim01-native.mjs",
@@ -255,6 +262,24 @@
         "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-managed-husbandry.html?pair=north-northeast&experiment=camp-herd-open&at=25201&herd=1&play=1&v=d635686c140fcfb133d02338f06ad39dd2e4e507",
         "evidence": "evidence/CIVDEV03B-managed-herd-and-finite-care.json"
       }
+    },
+    {
+      "consumer": "temporal-host-v66-camp-habitation.mjs",
+      "requiredProjectionImports": [
+        "situated-animal-projection-herd-v3.mjs",
+        "situated-civic-projection-habitation-v1.mjs"
+      ],
+      "witness": "living-early-habitation.html",
+      "release": {
+        "source": "304763fce1e2de23699fab2ba669e09899ca696c",
+        "publication": "ea7295133a4b89c59f09202549e9429f4752fb70",
+        "native": 53260153933,
+        "admission": 53259939687,
+        "browser": 53260347000,
+        "live": 53260812433,
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-early-habitation.html?pair=north-northeast&experiment=camp-herd-habitation-open&at=93000&hut=1&play=1&v=ea7295133a4b89c59f09202549e9429f4752fb70",
+        "evidence": "evidence/CIVDEV03C1-paid-early-habitation.json"
+      }
     }
   ],
   "extensions": {
@@ -304,5 +329,13 @@
     "actor": "situated-civic-projection-habitation-v1.mjs",
     "gate": "arrived native work slot selects existing ACT work/haul/look semantic; phase parts only after actual paid receipt; existing stance/food/crop contact tests",
     "browser": "tests/civdev03c1-browser.mjs"
+  },
+  "habitationAccess": {
+    "status": "qualifying",
+    "module": "habitation-access-motion-v1.mjs",
+    "projection": "habitation-projection-access-v2.mjs",
+    "actor": "situated-civic-projection-habitation-access-v2.mjs",
+    "gate": "actual paid fitted ramp and floor support for native entered-dwelled-exited route within work slot, shared ACT contacts, sealed frame/ramp denied, no teleport",
+    "browser": "tests/civdev03c2a-browser.mjs"
   }
 }
