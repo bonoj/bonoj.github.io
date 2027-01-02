@@ -4,6 +4,8 @@ One persistent world engine, with the public execution branch as the active deve
 
 ## Start here
 
+- **[Current traversal: native fabric graph](TRAVERSAL-SUPPORT-CONTRACT.md)** — [Home](https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=309121&hut=1&inside=1&play=1&fabricRole=home&v=9982737dd93e213ebfba0b882f24c1172a793ff5) · [Warehouse in the same camp](https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=310121&hut=1&inside=1&play=1&fabricRole=warehouse&v=9982737dd93e213ebfba0b882f24c1172a793ff5) · [NAV03 frontier](TRAVERSAL-FRONTIER.json).
+
 - **[CIVDEV03 cultivation, care and habitation adoption](CIVDEV03-AGRICULTURE-ADOPTION.md)** — canonical crop/seed/food bridge qualified; [live harvest](https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=27001&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=A&play=1) · [planting](https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=104586&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=C&play=1) · [current frontier](CIVILIZATION-CAPABILITY-FRONTIER.json).
 
 - **[CIVDEV02 recurring camp contract](PORTABLE-CAMP-CONTRACT.md)** — actual packed shelters, same-day transport, set-down, re-pitch and return; [live camp](https://bonoj.github.io/jit/arbitraria-integration/living-portable-camps.html?pair=north-northeast&experiment=camp-portable&at=93001&v=cfe9bf8cf6d43571c79f046a5f4e869889ed45c6&prop=tentA&play=1) · [current cultivation/husbandry frontier](CIVILIZATION-CAPABILITY-FRONTIER.json).
@@ -64,3 +66,6 @@ Use bonoj/bonoj.github.io:execution/arbitraria-integration, under jit/arbitraria
 
 
 **Current traversal capability:** [Addressable native supports](https://bonoj.github.io/jit/arbitraria-integration/living-native-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav-open&at=309121&hut=1&inside=1&play=1&v=f852a302b630cbedfc5308479ad7af4d5eb15356) · [Support contract](TRAVERSAL-SUPPORT-CONTRACT.md) · [Next traversal frontier](TRAVERSAL-FRONTIER.json).
+
+
+**Current traversal capability:** [Home](https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=309121&hut=1&inside=1&play=1&fabricRole=home&v=9982737dd93e213ebfba0b882f24c1172a793ff5) · [Warehouse in same camp](https://bonoj.github.io/jit/arbitraria-integration/living-fabric-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav2-village&at=310121&hut=1&inside=1&play=1&fabricRole=warehouse&v=9982737dd93e213ebfba0b882f24c1172a793ff5) · [Evidence](evidence/NAV02-general-interior-exterior-route-graph.json) · next NAV03.
