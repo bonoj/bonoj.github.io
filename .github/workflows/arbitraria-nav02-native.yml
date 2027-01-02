@@ -13,6 +13,7 @@ jobs:
         with:
           node-version: '22'
       - run: node jit/arbitraria-integration/tests/nav01-support-registry-unit.mjs
+      - run: node jit/arbitraria-integration/tests/nav02-graph-unit.mjs
   qualify:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -36,3 +37,13 @@ jobs:
         with:
           node-version: '22'
       - run: node jit/arbitraria-integration/tests/nav02-warehouse.mjs
+
+  village:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/nav02-village.mjs
