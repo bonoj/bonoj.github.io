@@ -98,12 +98,20 @@
       "id": "cultivator-favorable-v1",
       "stage": "CIVDEV03",
       "inputs": "actual suitable field, explicit finite seeds/tools, initial food and managed animals if their native relation qualifies; no waiting for natural succession",
-      "status": "qualified-A-pending-B-C",
+      "status": "qualified-A-B-pending-C",
       "scenario": "camp-cultivator",
       "sealed": "camp-cultivator-sealed",
       "contract": "CIVDEV03-AGRICULTURE-ADOPTION.md",
       "evidence": "evidence/CIVDEV03A-canonical-cultivation-and-food-custody.json",
-      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=27001&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=A&play=1"
+      "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-cultivated-habitation.html?pair=north-northeast&experiment=camp-cultivator&at=27001&v=09a5471eddd0fd34dfbf083ae9df4e65728b7037&farm=A&play=1",
+      "husbandry": {
+        "status": "qualified",
+        "scenario": "camp-herd-open",
+        "sealed": "camp-herd-sealed",
+        "noRelation": "camp-herd-no-relation",
+        "evidence": "evidence/CIVDEV03B-managed-herd-and-finite-care.json",
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-managed-husbandry.html?pair=north-northeast&experiment=camp-herd-open&at=25201&herd=1&play=1&v=d635686c140fcfb133d02338f06ad39dd2e4e507"
+      }
     },
     {
       "id": "village-favorable-v1",
