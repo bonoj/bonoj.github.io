@@ -1,0 +1,56 @@
+name: Arbitraria CIVDEV05A native and checkpoint
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/civdev05a-native-request.json]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [open, short, sealed]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --max-old-space-size=8192 jit/arbitraria-integration/tests/civdev05a-native.mjs ${{ matrix.mode }}
+        env:
+          CAPTURE_CRAFT_CHECKPOINT: '1'
+      - uses: actions/upload-artifact@v4
+        if: matrix.mode == 'open'
+        with:
+          name: craft-cache
+          path: jit/arbitraria-integration/craft-checkpoints-v1/
+          compression-level: 0
+  relay:
+    needs: native
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: craft-cache
+          path: jit/arbitraria-integration/craft-checkpoints-v1/
+      - run: |
+          python - <<'PY'
+          import json,pathlib,hashlib
+          base=pathlib.Path('jit/arbitraria-integration')
+          row=json.loads((base/'craft-checkpoints-v1/civdev05a-open-day15.index.json').read_text())
+          b=(base/row['path']).read_bytes()
+          assert row['source']=='${{ github.sha }}'
+          assert len(b)==row['bytes'] and hashlib.sha256(b).hexdigest()==row['sha256']
+          assert hashlib.sha256((base/row['owner']).read_bytes()).hexdigest()==row['ownerSHA256']
+          (base/'craft-checkpoint-index-v1.json').write_text(json.dumps({'schema':1,'source':row['source'],'rows':[row]},indent=2)+'\n')
+          PY
+          git add jit/arbitraria-integration/craft-checkpoints-v1/*.json.gz jit/arbitraria-integration/craft-checkpoint-index-v1.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Persist exact qualified craft day-15 observation checkpoint'
+          git push origin HEAD:refs/heads/execution/arbitraria-integration
