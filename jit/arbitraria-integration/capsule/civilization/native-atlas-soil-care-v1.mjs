@@ -1,7 +1,7 @@
 // Reuse actual accepted AGR care and ACT tool workface; no new crop or mass issuance.
 import {createSoilWork,verifySoilWork,commitSoilCare,MICRO,coords,world as microWorld} from '../../soil-work-atlas-v2.mjs';
 import {createAtlasMicroSurface,localSoilDependency} from '../../atlas-soil-refinement-v1.mjs';
-import {farmWorkLease} from '../../farm-tools-atlas-v1.mjs';
+import {farmWorkLease} from '../../farm-tools-atlas-v2.mjs';
 const req=(x,m)=>{if(!x)throw Error(m)},cp=x=>structuredClone(x);
 export {createSoilWork,verifySoilWork};
 const boundsOf=(o)=>[o.bounds,[Math.min(o.workface[0],o.entry[0])-.7,Math.min(o.workface[2],o.entry[1])-.7,Math.max(o.workface[0],o.entry[0])+.7,Math.max(o.workface[2],o.entry[1])+.7]];

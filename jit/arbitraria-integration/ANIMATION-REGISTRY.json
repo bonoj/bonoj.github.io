@@ -137,14 +137,32 @@
       "animation-herd-behavior-v1.mjs",
       "farm-tools-atlas-v1.mjs",
       "habitation-traversal-motion-v5.mjs"
+    ],
+    "temporal-actor-climb-v2.mjs": [
+      "climb-contact-motion-v1.mjs",
+      "stepped-contact-motion-v1.mjs",
+      "animation-contact-v2.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-prop-contact-v1.mjs",
+      "farm-tools-atlas-v2.mjs"
+    ],
+    "situated-civic-projection-habitation-traversal-v7.mjs": [
+      "temporal-actor-climb-v2.mjs",
+      "animation-herd-contact-v1.mjs",
+      "animation-herd-behavior-v1.mjs",
+      "farm-tools-atlas-v2.mjs",
+      "habitation-traversal-motion-v5.mjs"
+    ],
+    "farm-tools-atlas-v2.mjs": [
+      "visual-actor.mjs"
     ]
   },
-  "consumer": "temporal-host-v71-camp-climb-traversal.mjs",
+  "consumer": "temporal-host-v72-camp-soil-work.mjs",
   "requiredProjectionImports": [
     "situated-animal-projection-herd-v3.mjs",
-    "situated-civic-projection-habitation-traversal-v6.mjs"
+    "situated-civic-projection-habitation-traversal-v7.mjs"
   ],
-  "witness": "living-climb-traversal.html",
+  "witness": "living-atlas-soil-work.html",
   "gates": {
     "unit": "tests/animation-contact-v1.mjs",
     "native": "tests/anim01-native.mjs",
@@ -401,6 +419,25 @@
         "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-stepped-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav3-warehouse&at=309121&hut=1&fabricRole=warehouse&play=1&v=07a40d548ed288de92bd493a00e1ba45e9a5d8e7",
         "evidence": "evidence/NAV03-stepped-support-and-stair-transitions.json"
       }
+    },
+    {
+      "consumer": "temporal-host-v71-camp-climb-traversal.mjs",
+      "requiredProjectionImports": [
+        "situated-animal-projection-herd-v3.mjs",
+        "situated-civic-projection-habitation-traversal-v6.mjs"
+      ],
+      "witness": "living-climb-traversal.html",
+      "release": {
+        "source": "396ee3b0a2b087e7943bb0753de3b6f39991e259",
+        "publication": "0173849cdeff29ca4e01dcf8595f15e5cad7d133",
+        "native": 53270810143,
+        "admission": 53270647627,
+        "browser": 53270912483,
+        "live": 53271137810,
+        "witness": "https://bonoj.github.io/jit/arbitraria-integration/living-climb-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-village&at=311121&hut=1&fabricRole=platform&play=1&v=0173849cdeff29ca4e01dcf8595f15e5cad7d133",
+        "rotatedWitness": "https://bonoj.github.io/jit/arbitraria-integration/living-climb-traversal.html?pair=north-northeast&experiment=camp-herd-habitation-nav4-rotated-village&at=311121&hut=1&fabricRole=platform&play=1&v=0173849cdeff29ca4e01dcf8595f15e5cad7d133",
+        "evidence": "evidence/NAV04-vertical-climb-affordances.json"
+      }
     }
   ],
   "extensions": {
@@ -505,5 +542,14 @@
     "gate": "actual paid rung and upper rail surfaces, native coordinated four-limb release and engagement, actual joint matrices, stable grips and stance, partial chain denied, prior steps and ramps retained",
     "evidence": "evidence/NAV04-vertical-climb-affordances.json",
     "live": 53271137810
+  },
+  "soilCare": {
+    "status": "qualification-pending",
+    "native": "capsule/civilization/native-atlas-soil-care-v1.mjs",
+    "surface": "atlas-soil-refinement-v1.mjs",
+    "projection": "meso-world-projection-soil-v2.mjs",
+    "tool": "farm-tools-atlas-v2.mjs",
+    "browser": "tests/c2b-browser.mjs",
+    "gate": "canonical actual paid hoe receipt, cardinal shared tool workface, conserved micro soil, exact sparse terrain replacement, existing crop root and ACT contacts, sealed denial"
   }
 }
