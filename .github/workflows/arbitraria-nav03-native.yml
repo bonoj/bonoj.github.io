@@ -1,0 +1,20 @@
+
+name: Arbitraria NAV03 native
+on:
+  push:
+    branches: [execution/arbitraria-integration]
+    paths: [jit/arbitraria-integration/nav03-native-request.json]
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [camp-herd-habitation-nav3-village, camp-herd-habitation-nav3-partial-village, camp-herd-habitation-nav3-warehouse]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node jit/arbitraria-integration/tests/nav03-native.mjs ${{ matrix.experiment }}

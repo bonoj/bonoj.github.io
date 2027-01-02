@@ -1,0 +1,10 @@
+// NAV03 extends the admitted stepped path; ordinary NAV02 flat/ramp path remains exact.
+import {planHabitationVisit as planFlat,sampleHabitationEntity as sampleFlat,habitationSupport as flatSupport,habitationElevation as flatElevation} from './habitation-traversal-motion-v3.mjs';
+import {planSteppedVisit,sampleSteppedVisit,realizeStepSample,stairSolidHeight} from './stepped-contact-motion-v1.mjs';
+import {resolveSupport,stationaryContactContext,validateTraversalLease} from './stepped-support-registry-v2.mjs';
+import {sampleRhythmEntity} from './situated-contact-motion-v1.mjs';
+const req=(x,m)=>{if(!x)throw Error(m)},read=ground=>(x,z)=>ground(x-252,z-252);
+export const planHabitationVisit=args=>args.access.stairs?planSteppedVisit(args):planFlat(args);
+export function sampleHabitationEntity(m,entity,cell,tick,n,s,heights,behavior,ground,intent){if(!intent?.access?.stairs)return sampleFlat(m,entity,cell,tick,n,s,heights,behavior,ground,intent);const {registry,keys}=intent.traversal,v=intent.visit,q=sampleRhythmEntity(m,entity,cell,tick,n,s,heights,cell===intent.cell?null:behavior,ground);if(v&&tick>=v.start&&tick<=v.exited){const a=sampleSteppedVisit(v,tick);req(validateTraversalLease(registry,a.lease),'stale stair traversal');return {...q,...realizeStepSample(a),route:null,routeId:a.event??v.id+':dwell',habitationVisit:v.id,nativeCell:cell,cell};}const support=resolveSupport(registry,keys.groundId,q.position[0]+252,q.position[2]+252,read(ground));req(support,'actual ground stance absent');return {...q,position:[support.worldPoint[0]-252,support.y,support.worldPoint[2]-252],supportId:support.id,supportKind:support.kind,supportLocal:support.localPoint,supportRevision:support.revision,traversalContact:stationaryContactContext(registry,support.id,{terrain:read(ground)})};}
+export const habitationSupport=(intent,x,z,ground,id,lease)=>flatSupport(intent,x,z,ground,id,lease);
+export const habitationElevation=(intent,ground,q)=>q?.stepContacts?(x,z)=>stairSolidHeight(intent,x,z,ground):flatElevation(intent,ground,q);
